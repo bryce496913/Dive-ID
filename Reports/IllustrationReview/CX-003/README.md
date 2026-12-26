@@ -1,5 +1,10 @@
 # Four-way comparison · blocked before rendering
 
+> **Update after synchronizing with main at aeb377d.** CC-002 v1.0 is available.
+> The draft PNG profiles, filenames and prompts below are historical dry runs only.
+> Use Docs/assets/ASSET_CONTRACT.md and Tools/AssetContract for current requirements.
+> Reconcile exports and regenerate the concept plans before rendering.
+
 Global UUID 7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207, Amphiprion ocellaris,
 Clown anemonefish (Ocellaris clownfish), default adult orange-white target.
 Source [research](../../../Data/SpeciesIllustrations/Research/ocellaris.json).

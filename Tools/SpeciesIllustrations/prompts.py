@@ -11,7 +11,8 @@ DATA = ROOT / "Data/SpeciesIllustrations"
 STYLES = DATA / "Styles"
 REPORT = ROOT / "Reports/IllustrationReview"
 CATALOGUE = ROOT / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
-DRAFT = "7a2f924b6c2d1cb1b99e5dcbbc394fbf25b3715c9f8a4b84d429d4480f0dddc4"
+# Only allow historical dry-run replay alongside the reviewed upstream revision.
+CC002 = "80b93b74bd41677ae8096395c41463c71d0c4936342a671e30fc79b6fdbe3d5c"
 VERSION = "cx002.1"
 PROFILE = "6ea9747c3de63e6b6671b41378f0716627496bda8b478e2e095eb919a9b5a357"
 
@@ -20,7 +21,7 @@ def draft_profile():
     path = STYLES / "draft.json"
     source = ROOT / "Docs/assets/ASSET_CONTRACT.md"
     if (hashlib.sha256(path.read_bytes()).hexdigest() != PROFILE or
-            hashlib.sha256(source.read_bytes()).hexdigest() != DRAFT):
+            hashlib.sha256(source.read_bytes()).hexdigest() != CC002):
         raise ValueError("contract changed, reconcile with Claude Code")
     return load(path)
 
@@ -118,7 +119,7 @@ def build(record, concept="baseline", mode="experiment", style=None, group=None,
         require(link, "id digest decision")
     warnings = []
     if mode == "production":
-        warnings.append("No final CC-002 schema, approved style or production adapter")
+        warnings.append("Historical CC-001 profile only. Use Tools/AssetContract for CC-002 records")
     elif mode != "experiment":
         raise ValueError("unknown mode")
     if p["canvas"] != "4:3":

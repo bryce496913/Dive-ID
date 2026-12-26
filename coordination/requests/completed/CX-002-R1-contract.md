@@ -20,4 +20,4 @@ promoting any exports. See [CX-002](../../handovers/codex/CX-002.md).
 
 ## Response
 
-Pending Claude Code.
+Resolved by upstream CC-002 at aeb377d before submission. The schema and validator are in Tools/AssetContract. Codex still needs to adapt the historical dry runs.
