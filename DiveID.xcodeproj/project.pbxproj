@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		J1 /* PilotIllustrations in Resources */ = {isa = PBXBuildFile; fileRef = P4 /* PilotIllustrations */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		X2 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		P1 /* DiveID.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiveID.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		P2 /* DiveIDTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiveIDTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		P3 /* DiveIDUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiveIDUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		P4 /* PilotIllustrations */ = {isa = PBXFileReference; lastKnownFileType = folder; name = PilotIllustrations; path = Data/SpeciesIllustrations/Integration/PilotIllustrations; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -121,6 +126,7 @@
 				G2 /* DiveID */,
 				G3 /* DiveIDTests */,
 				G4 /* DiveIDUITests */,
+				P4 /* PilotIllustrations */,
 				G5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -252,6 +258,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				J1 /* PilotIllustrations in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -423,6 +430,7 @@
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 7ZAXQ2686Z;
 				DIVEID_DISPLAY_NAME = "Dive ID";
+				EXCLUDED_SOURCE_FILE_NAMES = PilotIllustrations;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = DiveID/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Dive ID";
@@ -551,6 +559,7 @@
 				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 7ZAXQ2686Z;
 				DIVEID_DISPLAY_NAME = "Dive ID Internal";
+				EXCLUDED_SOURCE_FILE_NAMES = PilotIllustrations;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = DiveID/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Dive ID Internal";

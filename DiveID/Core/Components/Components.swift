@@ -136,7 +136,7 @@ struct SpeciesResultCard: View {
 
     var body: some View {
         layout {
-            SpeciesIllustrationView(species: match.species, presentation: .row(isSpotlight ? spotlightArtworkSize : artworkSize))
+            SpeciesIllustrationView(species: match.species.id, presentation: .row(isSpotlight ? spotlightArtworkSize : artworkSize))
                 .overlay(alignment: .topLeading) { RankBadge(rank: match.rank).offset(x: -6, y: -6).accessibilityHidden(true) }
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
                 Text("#\(match.rank) · \(match.species.commonName)").font(isSpotlight ? .title3.bold() : .headline)

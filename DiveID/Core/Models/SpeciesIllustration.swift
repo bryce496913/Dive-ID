@@ -51,6 +51,18 @@ struct SpeciesIllustration: Decodable, Hashable, Sendable {
         let width: Int
         let height: Int
         let format: String
+        var sha256: String? = nil
+    }
+
+    /// What CX-005's review says about a pilot candidate. Never in a production manifest.
+    struct Pilot: Decodable, Hashable, Sendable {
+        let number: String
+        let scientificQA: String
+        let technicalQA: String
+        let severity: String
+        let issue: String
+        let action: String
+        let technicalIssues: String
     }
 
     let assetID: String
@@ -65,6 +77,17 @@ struct SpeciesIllustration: Decodable, Hashable, Sendable {
     let display: File
     let thumbnail: File
     let productionEligible: Bool
+    let pilot: Pilot?
+
+    var aspectRatio: Double { Double(display.width) / Double(display.height) }
+
+    /// Width over height of the plate behind it on a species page: the animal's own shape
+    /// plus its padding, so a shark gets no tall empty box. A tall animal is held to a little
+    /// over the page's width, to leave the name on screen.
+    func pagePlateRatio(padding: Double) -> Double {
+        let width = 361.0  // an iPhone's content width; the ratio barely changes with it
+        return max(0.9, width / ((width - 2 * padding) / aspectRatio + 2 * padding))
+    }
 
     static let format = "webp"
     static let displayEdge = 1_024
@@ -74,9 +97,13 @@ struct SpeciesIllustration: Decodable, Hashable, Sendable {
     /// whose picture belongs to another species, variant or revision can't pass.
     var problem: IllustrationDiagnostic.Code? {
         let species = speciesID.uuidString.lowercased()
-        let stem = "\(species)-illus-\(variant.key)-\(view.rawValue)-r\(revision)"
+        let subject = "\(species)-illus-\(variant.key)-\(view.rawValue)-r", stem = subject + "\(revision)"
         guard display.format == Self.format, thumbnail.format == Self.format else { return .unsupportedFormat }
         guard variant.isConsistent else { return .invalidVariant }
+        // The right animal, but another revision's file.
+        if [display.path, thumbnail.path].contains(where: { path in
+            path.contains("/\(subject)") && !path.hasSuffix("/\(stem).webp") && !path.hasSuffix("/\(stem)-thumb.webp")
+        }) { return .revisionMismatch }
         guard assetType == "illustration", revision >= 1, !alternativeText.isEmpty,
               assetID == "illus:\(species):\(variant.key):\(view.rawValue)",
               display.path == "display/\(stem).webp", thumbnail.path == "thumbnails/\(stem)-thumb.webp",
@@ -101,13 +128,32 @@ enum IllustrationEligibility: Hashable, Sendable {
     /// Tests and Debug previews: an `example` manifest whose entries claim no approval.
     /// `withheld` stands in for "not approved", so that path can be tested too.
     case testFixtures(withheld: Set<String> = [])
+#if DEBUG
+    /// The owner's look at unapproved candidates in a Debug build: a `pilot` manifest, whose
+    /// entries say they are not approved. Release and Internal can't express this.
+    case pilot
+#endif
 
-    var purpose: String { self == .production ? "production" : "example" }
+    var purpose: String {
+        switch self {
+        case .production: "production"
+        case .testFixtures: "example"
+#if DEBUG
+        case .pilot: "pilot"
+#endif
+        }
+    }
+
+    /// Production files are checked when the pack is built, and iOS checks the app's signature.
+    var verifiesChecksums: Bool { purpose == "pilot" }
 
     func admits(_ asset: SpeciesIllustration) -> Bool {
         switch self {
         case .production: asset.productionEligible
         case .testFixtures(let withheld): !asset.productionEligible && !withheld.contains(asset.assetID)
+#if DEBUG
+        case .pilot: !asset.productionEligible && asset.pilot != nil
+#endif
         }
     }
 }
@@ -116,9 +162,9 @@ enum IllustrationEligibility: Hashable, Sendable {
 /// diver's photo, and separate from catalogue failures.
 struct IllustrationDiagnostic: Hashable, Sendable {
     enum Code: String, Sendable {
-        case manifestMissing, manifestInvalid, manifestVersionUnsupported, packIncompatible
-        case entryMalformed, entryNotEligible, invalidMapping, invalidVariant, unknownSpecies
-        case thumbnailUnavailable, resourceMissing, resourceUnreadable, resourceCorrupt, unsupportedFormat, decodeFailed
+        case manifestMissing, pilotMissing, manifestInvalid, manifestVersionUnsupported, packIncompatible
+        case entryMalformed, entryNotEligible, invalidMapping, revisionMismatch, invalidVariant, unknownSpecies
+        case thumbnailUnavailable, resourceMissing, resourceUnreadable, resourceCorrupt, checksumMismatch, unsupportedFormat, decodeFailed
     }
     let code: Code
     var assetID: String? = nil
@@ -153,7 +199,9 @@ struct SpeciesIllustrationLibrary: Sendable {
     /// Reads a manifest. One bad entry loses that entry; a bad manifest loses the
     /// illustrations and nothing else.
     init(manifest data: Data?, cataloguePackVersion: Int?, eligibility: IllustrationEligibility = .production) {
-        guard let data else { self.init(status: .missing, diagnostics: [.init(code: .manifestMissing)]); return }
+        guard let data else {
+            self.init(status: .missing, diagnostics: [.init(code: eligibility.purpose == "pilot" ? .pilotMissing : .manifestMissing)]); return
+        }
         let decoder = JSONDecoder()
         guard let version = try? decoder.decode(Version.self, from: data) else {
             self.init(status: .invalid, diagnostics: [.init(code: .manifestInvalid)]); return
@@ -201,6 +249,8 @@ struct SpeciesIllustrationLibrary: Sendable {
 
     private static func order(_ view: SpeciesIllustration.View) -> Int { SpeciesIllustration.View.allCases.firstIndex(of: view) ?? 0 }
 
+    func primary(of species: UUID) -> SpeciesIllustration? { illustratedSpeciesIDs.contains(species) ? assets[species]?.first : nil }
+
     enum Resolution: Hashable, Sendable {
         /// `label` is set when the picture must say what it shows, because it isn't what was asked for.
         case asset(SpeciesIllustration, label: String?)
@@ -212,7 +262,7 @@ struct SpeciesIllustrationLibrary: Sendable {
     /// passed off as another.
     func resolve(_ request: SpeciesIllustrationRequest) -> Resolution {
         let found = assets[request.speciesID] ?? []
-        let primary = illustratedSpeciesIDs.contains(request.speciesID) ? found.first : nil
+        let primary = primary(of: request.speciesID)
         guard let variant = request.variant else { return primary.map { .asset($0, label: nil) } ?? .unassigned }
         let match = found.first { asset in
             switch variant {

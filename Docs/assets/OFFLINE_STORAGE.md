@@ -150,6 +150,34 @@ and the system may purge its files, which would break offline use. The replaceme
 Apple-hosted Background Assets, is reported to need iOS 26 or later, above today's iOS 18.
 Read Apple's documentation again when this is built. No hosting was built or chosen in this pass.
 
+## The pilot collection (measured in CC-004)
+
+20 unapproved CX-005 pictures, in Debug builds only.
+
+| Measured | |
+|---|---:|
+| Display images | 2.89 MB; average 144 KB, 44 KB (blacktip reef shark) to 287 KB (swimcrab) |
+| Thumbnails | 0.30 MB; average 15 KB, 7 to 26 KB |
+| Manifest | 35 KB, 1.7 KB each |
+| Added to a Debug build | **3.23 MB**; 3.21 MB zipped, so a download shrinks by under 1% |
+| Duplicate files | None |
+| Decoded, calculated from dimensions | Display 2.5 MB on average, 3.5 MB at most; thumbnail 0.16 MB |
+
+At the pilot's average of 160 KB for a display image and thumbnail, one per species:
+
+| Estimated MB | 384 species | 1,000 | 2,500 | 5,000 | 10,000 |
+|---|---:|---:|---:|---:|---:|
+| Both sizes | 61 | 160 | 399 | 798 | 1,597 |
+| Thumbnails only | 6 | 15 | 38 | 76 | 152 |
+
+This agrees with Codex's estimate of 798.5 MB for 5,000, and is 40% above the 114 KB expected
+above. So the 250 MB limit recommended in D-CC-11 holds about 1,400 species, given 28 MB of other
+packs, and all 4,798 would add about 766 MB. Twenty detailed show species may not be typical.
+
+**For CC-006:** quality 80 against 90 on this art; decode time and scrolling memory on an iPhone;
+installed size of a Release build; whether display images need a download beyond about 1,400 species.
+No app build was measured in CC-004, because it needs a Mac.
+
 ## To measure on the test collection
 
 Real file sizes at quality 80 and 90; sharpness on a 3x iPhone; decode time and memory

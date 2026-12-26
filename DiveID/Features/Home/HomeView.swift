@@ -68,6 +68,11 @@ struct HomeView: View {
                 HomeLinkRow(title: "Field Guide", symbol: "book.closed.fill") { router.navigate(to: .fieldGuide) }
                     .accessibilityIdentifier("fieldGuideAction")
                     .appCard()
+#if DEBUG
+                HomeLinkRow(title: "Pilot Illustrations (Debug)", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
+                    .accessibilityIdentifier("pilotIllustrationsAction")
+                    .appCard()
+#endif
                 HomeLinkRow(title: "Browse All Species", symbol: "list.bullet.rectangle") {
                     if viewModel.canSearch { router.navigate(to: .speciesCatalogue) }
                 }

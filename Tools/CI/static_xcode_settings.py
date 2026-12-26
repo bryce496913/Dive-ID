@@ -6,6 +6,7 @@ for each configuration straight from the project file (project level, then targe
 level, expanding $(inherited)) and applies validate_xcode_settings.validate_app:
 Release defines neither DEBUG nor DIVEID_INTERNAL and is -O; Debug is DEBUG and -Onone;
 Internal is DIVEID_INTERNAL, -O and installs under its own bundle identifier.
+It also checks that the unapproved pilot illustrations are excluded from Release and Internal.
 
 It only understands settings written in the project file. A value that would come from
 an .xcconfig file or an Xcode default is treated as absent, so the check fails closed.
@@ -20,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / 'DiveID.xcodeproj/project.pbxproj'
 CONFIGURATIONS = ('Debug', 'Release', 'Internal')
 APP_TARGET = 'DiveID'
+PILOT_FOLDER = 'PilotIllustrations'  # unapproved artwork: Debug only
 
 _LIST = re.compile(r'\t\t(\w+) /\* Build configuration list for (PBXProject|PBXNativeTarget) "([^"]+)" \*/ = \{'
                    r'.*?buildConfigurations = \((.*?)\);', re.S)
@@ -64,10 +66,21 @@ def resolve(owners, target, configuration):
     return resolved
 
 
+def check_pilot(text, owners):
+    """The pilot folder is one entry in the app's resources, which every configuration but Debug excludes by name."""
+    if len(re.findall(r'isa = PBXFileReference;[^\n]*PilotIllustrations', text)) != 1 or f'name = {PILOT_FOLDER};' not in text:
+        raise ValueError(f'expected one reference to the pilot folder, named {PILOT_FOLDER}')
+    for configuration in CONFIGURATIONS:
+        excluded = PILOT_FOLDER in resolve(owners, APP_TARGET, configuration).get('EXCLUDED_SOURCE_FILE_NAMES', '').split()
+        if excluded == (configuration == 'Debug'):
+            raise ValueError(f'{configuration} must {"include" if excluded else "exclude"} {PILOT_FOLDER}')
+
+
 def check(text):
     owners = parse(text)
     for configuration in CONFIGURATIONS:
         validate_app(resolve(owners, APP_TARGET, configuration), configuration)
+    check_pilot(text, owners)
 
 
 if __name__ == '__main__':

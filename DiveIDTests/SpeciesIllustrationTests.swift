@@ -242,7 +242,7 @@ final class SpeciesIllustrationTests: XCTestCase {
 
     func testAnUnassignedCatalogueCostsNoReportsAndNoReads() async throws {
         let decoder = CountingDecoder(), logged = Log()
-        let store = SpeciesIllustrationStore(pack: { IllustrationPack(directory: nil, cataloguePackVersion: 26) }, decoder: decoder, log: { logged.add($0) })
+        let store = SpeciesIllustrationStore(packs: { [IllustrationPack(directory: nil, cataloguePackVersion: 26)] }, decoder: decoder, log: { logged.add($0) })
         for _ in 0..<5_000 {
             let state = await store.load(.init(speciesID: UUID()))
             XCTAssertEqual(state, .unassigned)
@@ -283,7 +283,7 @@ final class SpeciesIllustrationTests: XCTestCase {
 
     func testTheCacheStaysWithinItsLimitAndDropsTheOldest() async throws {
         let store = try store(cacheByteLimit: 400_000)
-        let ids = await store.illustratedSpeciesIDs()
+        let ids = await store.primaries().keys
         for species in ids {
             _ = try await loaded(store, .init(speciesID: species))
             let bytes = await store.cachedByteCount
@@ -378,9 +378,9 @@ final class SpeciesIllustrationTests: XCTestCase {
         let pack = IllustrationPack.bundled(in: TestResources.productionBundle)
         XCTAssertEqual(pack.eligibility, .production)
         XCTAssertNotNil(pack.cataloguePackVersion)
-        let store = SpeciesIllustrationStore(pack: { pack }, decoder: CountingDecoder(), log: { _ in })
-        let ids = await store.illustratedSpeciesIDs()
-        XCTAssertEqual(ids, [], "update this when the first approved set is integrated (CC-004)")
+        let store = SpeciesIllustrationStore(packs: { [pack] }, decoder: CountingDecoder(), log: { _ in })
+        let ids = Set(await store.primaries().keys)
+        XCTAssertEqual(ids, [], "update this when the first approved set is integrated")
         if let manifest = try? Data(contentsOf: XCTUnwrap(pack.directory).appendingPathComponent("IllustrationManifest.json")) {
             XCTAssertFalse(String(decoding: manifest, as: UTF8.self).contains(#""example""#), "a test manifest must never ship")
         }
@@ -392,7 +392,7 @@ final class SpeciesIllustrationTests: XCTestCase {
         try FileManager.default.createDirectory(at: broken, withIntermediateDirectories: true)
         addTeardownBlock { try? FileManager.default.removeItem(at: broken) }
         try Data("{ not json".utf8).write(to: broken.appendingPathComponent("IllustrationManifest.json"))
-        let illustrated = await store(in: broken).illustratedSpeciesIDs()
+        let illustrated = Set(await store(in: broken).primaries().keys)
         XCTAssertEqual(illustrated, [])
 
         let catalog = TestResources.catalogRepository(access: .publication)
@@ -519,7 +519,7 @@ final class SpeciesIllustrationTests: XCTestCase {
     }
 
     private func store(in folder: URL, decoder: any IllustrationDecoding = CountingDecoder(), cacheByteLimit: Int = SpeciesIllustrationStore.cacheByteLimit) -> SpeciesIllustrationStore {
-        SpeciesIllustrationStore(pack: { IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .testFixtures()) },
+        SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .testFixtures())] },
                                  decoder: decoder, cacheByteLimit: cacheByteLimit, log: { _ in })
     }
 
@@ -534,7 +534,7 @@ final class SpeciesIllustrationTests: XCTestCase {
 }
 
 /// Stands in for ImageIO, which Linux doesn't have: the size from the header, no pixels.
-private final class CountingDecoder: IllustrationDecoding, @unchecked Sendable {
+final class CountingDecoder: IllustrationDecoding, @unchecked Sendable {
     private let lock = NSLock()
     private var seen: [(width: Int, height: Int)] = []
     private let fails: Bool, delay: TimeInterval
@@ -560,7 +560,7 @@ private final class Log: @unchecked Sendable {
     var codes: [IllustrationDiagnostic.Code] { lock.withLock { entries.map(\.code) } }
 }
 
-private struct NoRegionStore: FieldGuideRegionStore {
+struct NoRegionStore: FieldGuideRegionStore {
     func load() -> String? { nil }
     func save(_ id: String) {}
 }

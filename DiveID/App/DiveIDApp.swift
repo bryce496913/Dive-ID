@@ -87,17 +87,18 @@ struct DiveIDApp: App {
         return PersistentSavedIdentificationRepository()
     }
 
-    /// The app's approved illustrations. A Debug build can be pointed at a folder of test
-    /// illustrations instead (DIVEID_TEST_ILLUSTRATIONS), for UI tests and layout checks;
-    /// Release and Internal have no way in.
+    /// The app's approved illustrations. A Debug build adds the pilot candidates for species
+    /// that have none, unless they are switched off (PilotIllustrations.isEnabled). UI tests can
+    /// point it at a folder of test shapes instead. Release and Internal have only the first.
     private static func makeIllustrationStore() -> SpeciesIllustrationStore {
 #if DEBUG
         if let folder = ProcessInfo.processInfo.environment["DIVEID_TEST_ILLUSTRATIONS"] {
-            return SpeciesIllustrationStore(pack: {
-                IllustrationPack(directory: URL(fileURLWithPath: folder, isDirectory: true),
-                                 cataloguePackVersion: IllustrationPack.bundled().cataloguePackVersion, eligibility: .testFixtures())
+            return SpeciesIllustrationStore(packs: {
+                [IllustrationPack(directory: URL(fileURLWithPath: folder, isDirectory: true),
+                                  cataloguePackVersion: IllustrationPack.bundled().cataloguePackVersion, eligibility: .testFixtures())]
             })
         }
+        if PilotIllustrations.isEnabled { return SpeciesIllustrationStore(packs: { [.bundled(), .pilot()] }) }
 #endif
         return SpeciesIllustrationStore()
     }

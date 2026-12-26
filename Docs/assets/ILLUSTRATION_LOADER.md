@@ -1,7 +1,8 @@
 # How the app loads illustrations
 
 Written in CC-003 (2026-12-26). The [asset contract](ASSET_CONTRACT.md) says what an
-illustration is; this says what the app does with one. The app ships none yet.
+illustration is; this says what the app does with one. The app ships none yet. Debug builds
+also show the unapproved [pilot set](PILOT_ILLUSTRATIONS.md).
 
 | Part | File | Job |
 |---|---|---|
@@ -10,7 +11,7 @@ illustration is; this says what the app does with one. The app ships none yet.
 | `SpeciesIllustrationView` | `Core/Components/SpeciesIllustrationView.swift` | Draws one, or the neutral stand-in |
 
 They look for `IdentificationPacks/Global/Illustrations/IllustrationManifest.json`. The store
-takes a folder and doesn't care where it came from, so an optional pack could be added
+takes a list of folders, best first, and doesn't care where they came from, so an optional pack could be added
 later. Nothing uses the network. Catalogue loading, search, identification and photo
 recognition don't know illustrations exist, and can't be affected by one failing.
 
@@ -26,33 +27,39 @@ variant passed off as another. A species with no valid primary counts as having 
 | Asked for | First file | If missing or damaged |
 |---|---|---|
 | Up to 256 px: most rows | Thumbnail | Display image, scaled to 256 px |
-| Up to 512 px: top result, large text | Display image, scaled to 512 px | Thumbnail |
+| Up to 512 px: top result, larger text | Display image, scaled to 512 px | Thumbnail |
 | Species page | Display image | No picture. A thumbnail enlarged four times is worse than none |
 
 An entry is used only if its asset ID and both file names match its own species, variant,
 view and revision. So a wrongly wired entry is dropped rather than showing the wrong animal.
 Each file's header is checked before decoding, because a decoder may draw half of a cut-off
-file. SHA-256 isn't checked in the app: the build check does that, and iOS verifies the
-app's signature.
+file. SHA-256 is checked in the app only for pilots: for approved files the build check does
+that, and iOS verifies the app's signature.
 
 ## What the diver sees
 
 | State | Lists | Species page |
 |---|---|---|
 | Loading | Plain plate, no spinner | Same |
-| Loaded | Whole animal, 3 pt padding | Whole animal, 16 pt padding, caption |
+| Loaded | Whole animal, 3 pt padding | Whole animal, 8 pt padding, caption |
 | No illustration, damaged, missing, unsupported | Neutral wave symbol, the same for all species | Page starts with the name |
 | No species has one (today) | No image column | Page starts with the name |
 
 No error text, ever. A species with none starts no load, because the app reads the list of
 illustrated species once at launch.
 
-**Plate.** Every illustration sits on a plum gradient, `#75628C` to `#65537D`. The app is
-almost black, where a black fish would vanish. Black has about 3.1:1 contrast or better on it
-and white about 5.4:1 or better. Mid-tone animals are the risk: orange has
-about 2:1 and mid-grey, such as many sharks, about 1.4:1, so they rely on their own outline
-and shading. **Judge it again on the first approved
-pictures.** It is one colour in `AppTheme.swift` and part of no file.
+**Shape.** List pictures are 4:3, 64 pt high in most rows and at most 108 pt, because most
+animals are wider than tall. On a species page the panel follows the animal: about 148 pt high
+for a whale shark and 254 pt for a clownfish on a 393 pt wide iPhone. A tall animal stops at
+about 401 pt. No species has its own layout. Under "Similar species", a species with an
+illustration shows it.
+
+**Plate.** Every illustration sits on a plum gradient, `#5A4870` to `#4A3A60`. The app is
+almost black, where black fins would vanish. CC-004 darkened it after comparing the 20 pilots
+on several plates: on the first one, brown and grey animals looked washed out. Contrast is
+about 1.7–2.1:1 for brown, 2.1–2.6:1 for mid-grey and for black, 2.8:1 or better for orange, and 8:1 or
+better for white. Animals rely on their own outline and shading as well. **Judge it on an
+iPhone.** It is one colour in `AppTheme.swift` and part of no file.
 
 **Accessibility.** On the page, VoiceOver reads the approved alternative text. In lists it
 skips the picture and adds "illustrated" to field guide rows. A missing picture is not
@@ -61,12 +68,12 @@ announced. Frames grow with text size. Increase Contrast strengthens the border.
 ## Memory
 
 - At most 32 MB of decoded images, least recently used dropped first, all dropped on a
-  memory warning. That is about 160 thumbnails at 4:3, or 10 full images.
+  memory warning. That is about 200 pilot thumbnails, or 12 full images.
 - Three sizes only (256, 512, 1,024 px), so screens share images and changing text size
   doesn't decode everything again. Rows never use the largest.
 - Requests for the same picture share one load. A load nobody waits for is cancelled.
 - A damaged file is tried once per launch. A read that failed in passing is tried again.
-- The cache key includes asset ID, revision and size, so a new revision can't show the old picture.
+- The cache key includes the set, asset ID, revision and size, so a new revision can't show the old picture.
 
 **Assumed, for CC-006 to measure on an iPhone:** decoding a thumbnail takes a few
 milliseconds; 32 MB is enough to scroll back without reloading; reading the manifest is

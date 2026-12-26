@@ -14,7 +14,7 @@ final class IllustrationUITests: XCTestCase {
     /// What divers see today.
     @MainActor
     func testWithNoIllustrationsPagesStartWithTheName() {
-        let app = launch()
+        let app = launch(nil, ["-pilotIllustrations", "NO"])
         openSpecies(app, group: "fish", named: "Holacanthus ciliaris", id: undrawn)
         XCTAssertFalse(app.descendants(matching: .any)["speciesIllustration"].exists)
         XCTAssertFalse(app.staticTexts["speciesIllustrationCaption"].exists)

@@ -15,16 +15,18 @@ credit on species pages are gone. No screen reads `bundledImage`.
 
 | Surface | Before | Now, with an illustration | Now, without |
 |---|---|---|---|
-| Description results | Cropped; full image per card, not cached | Fitted, 72 or 96 pt, 256 or 512 px, cached | Stand-in; no image column at all while no species has one |
+| Description results | Cropped; full image per card, not cached | Fitted, 4:3, 72 or 96 pt high, 256 or 512 px, cached | Stand-in; no image column at all while no species has one |
 | Photo-identification results (Debug, Internal) | Same card | Same card. The diver's photo, crop, confidence and warnings are unchanged | Same |
 | Search all species | Cropped, 64 pt; photo filter | Fitted, 64 pt | Same rule |
 | Field guide groups | Photographed member, else gradient | An illustrated member of the group | Same rule |
-| Field guide species | Cropped, 56 pt; "photo" or "no picture" read aloud | Fitted, 56 pt; "illustrated" read aloud | Same rule; nothing about pictures read aloud |
-| Species page | At least 280 pt, name over the image | Fitted, at least 280 pt, name below, caption "AI-generated illustration" | Starts with the name |
+| Field guide species | Cropped, 56 pt; "photo" or "no picture" read aloud | Fitted, 64 pt; "illustrated" read aloud | Same rule; nothing about pictures read aloud |
+| Species page | At least 280 pt, name over the image | Fitted, as high as the animal needs, name below, caption "AI-generated illustration" | Starts with the name |
 | Dive sightings, saved identifications | Photo named in the saved copy | Looked up by species ID, so old sightings gain one too | Same rule |
 | Dive rows | First sighting with a photo, else a wave symbol | First sighting with an illustration | Wave symbol, unchanged |
 | Credits | Photo credits | Adds a note that illustrations are AI-generated | No note |
-| Diver's photo and crop, backups, exports, Home, similar species, variants | – | Not changed | Not changed |
+| Diver's photo and crop, backups, exports, variants | – | Not changed | Not changed |
+| Similar species on a species page (CC-004) | Text only | That species' picture beside each comparison | Text only |
+| Home (CC-004, Debug only) | – | Link to the [pilot gallery](PILOT_ILLUSTRATIONS.md) | – |
 
 Findings 1 to 8 [below](#assumptions-that-would-break-illustrations) are fixed.
 

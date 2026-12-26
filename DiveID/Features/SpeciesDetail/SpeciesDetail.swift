@@ -13,7 +13,7 @@ struct SpeciesDetailView: View {
     @State private var sightingEditor: SightingEditorViewModel?
     /// Called after a sighting edit is saved, so the Dive Log and dive pages refresh.
     var onSightingChanged: (() async -> Void)? = nil
-    @ScaledMetric(relativeTo: .largeTitle) private var artworkHeight: CGFloat = 280
+    @Environment(\.speciesIllustrations) private var illustrations
 
     var body: some View {
         ScrollView {
@@ -54,7 +54,7 @@ struct SpeciesDetailView: View {
                     FeedbackThisIsWhatISawButton(model: feedback, species: viewModel.species)
                 }
                 if !viewModel.species.similarSpecies.isEmpty {
-                    DetailCard { DetailSection(title: "Similar species", text: viewModel.species.similarSpecies.map { $0.distinguishingText }.joined(separator: " • ")) }
+                    DetailCard { similarSpecies }
                 }
                 DetailCard { DetailSection(title: "Identification summary", text: viewModel.species.summary) }
                 appearance
@@ -150,7 +150,7 @@ struct SpeciesDetailView: View {
     /// one the page starts with the name.
     private var hero: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.l) {
-            SpeciesIllustrationView(species: viewModel.species, presentation: .page(artworkHeight))
+            SpeciesIllustrationView(species: viewModel.species.id, presentation: .page)
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
                 if let match = viewModel.match {
                     MatchStrengthBadge(strength: match.matchStrength)
@@ -163,6 +163,21 @@ struct SpeciesDetailView: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    /// Each comparison in words, beside the other species' illustration when it has one.
+    private var similarSpecies: some View {
+        VStack(alignment: .leading, spacing: AppTheme.Spacing.s) {
+            Text("Similar species").font(.headline)
+            ForEach(viewModel.species.similarSpecies, id: \.self) { comparison in
+                HStack(spacing: AppTheme.Spacing.m) {
+                    if illustrations.primaries[comparison.speciesID] != nil {
+                        SpeciesIllustrationView(species: comparison.speciesID, presentation: .row(64))
+                    }
+                    Text(comparison.distinguishingText).foregroundStyle(Color.appTextSecondary)
+                }
+            }
+        }
     }
 
     @ViewBuilder

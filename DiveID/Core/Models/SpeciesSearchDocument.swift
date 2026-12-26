@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(CryptoKit)
+import CryptoKit
+#endif
 
 struct SpeciesSearchMeasurements: Codable, Hashable, Sendable {
     let typicalMinimumCentimeters: Double?
@@ -106,7 +109,7 @@ struct SpeciesSearchDocumentBuilder: SpeciesSearchDocumentBuilding {
     }
 }
 
-private enum StableSHA256 {
+enum StableSHA256 {
     private static let constants: [UInt32] = [
         0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
         0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
@@ -118,8 +121,19 @@ private enum StableSHA256 {
         0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
     ]
 
-    static func hexDigest(_ string: String) -> String {
-        var message = Array(string.utf8)
+    /// For whole files: CryptoKit where there is one, because the code below is slow unoptimized.
+    static func hexDigest(of data: Data) -> String {
+#if canImport(CryptoKit)
+        CryptoKit.SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
+#else
+        hexDigest(Array(data))
+#endif
+    }
+
+    static func hexDigest(_ string: String) -> String { hexDigest(Array(string.utf8)) }
+
+    private static func hexDigest(_ bytes: [UInt8]) -> String {
+        var message = bytes
         let bitLength = UInt64(message.count) * 8
         message.append(0x80)
         while message.count % 64 != 56 { message.append(0) }
