@@ -1,57 +1,122 @@
-# Codex — Project Instructions
+# Dive ID: shared agent agreement
 
-## Primary Role
-You are the primary debugging, testing, code review, and code quality agent for this repository.
+This file is the canonical agreement for both agents, Claude Code and OpenAI Codex.
+`CLAUDE.md` imports it and adds only Claude-specific notes. Process detail is in
+[Docs/AGENT_WORKFLOW.md](Docs/AGENT_WORKFLOW.md); the image interface is in
+[Docs/assets/ASSET_CONTRACT.md](Docs/assets/ASSET_CONTRACT.md).
 
-Focus on correctness, reliability, maintainability, and preventing regressions.
+## Project objective
 
-## Responsibilities
-- Investigate and fix bugs.
-- Review newly implemented features.
-- Identify logic errors and edge cases.
-- Write and improve automated tests.
-- Analyze performance bottlenecks.
-- Identify security risks.
-- Refactor code safely when requested.
-- Verify compatibility with existing architecture.
+- Maintain a high-quality, offline marine species identification app for iPhone.
+- Preserve scientific accuracy and identification usefulness.
+- Support consistent, professionally designed species imagery.
+- Keep the existing offline behaviour and performance goals.
+- Preserve data provenance and attribution.
 
-## Before Making Changes
-1. Read README.md and relevant project documentation.
-2. Inspect the current Git status and affected files.
-3. Understand the existing architecture and behavior.
-4. Reproduce reported bugs when possible.
-5. Identify relevant tests and verification commands.
+Bryce is the owner. Only a named human approves species records, photos or
+illustrations; an agent never does, and never infers an approval.
 
-## Review Rules
-- For review-only requests, do not modify files.
-- Prioritize correctness and security over style preferences.
-- Report concrete issues with file references and explanations.
-- Distinguish confirmed defects from possible risks.
-- Avoid proposing refactors without demonstrated value.
+## Ownership
 
-## Implementation Rules
-- Prefer minimal, targeted fixes.
-- Preserve public interfaces and intended behavior.
-- Do not rewrite functional modules unnecessarily.
-- Add regression tests for confirmed bugs where practical.
-- Do not overwrite unrelated user changes.
-- Do not modify secrets or production infrastructure without explicit authorization.
-- Run relevant tests after changes.
+**Claude Code: the application**
 
-## Coordination with Claude Code
-Claude Code may be responsible for implementing new features.
+- Application architecture, source code, UI and UX.
+- Species database architecture, species data, importers and migrations.
+- Search, filtering, identification algorithms and identification functionality.
+- Application-side image loading, caching, manifest consumption and offline behaviour.
+- Performance, application tests, builds and release preparation.
+- Integration of approved visual assets.
+- The existing reference-photo pipeline and photo-identification datasets
+  (`Tools/SpeciesPhotos`, `Tools/PhotoIndex`, `Tools/PhotoModels`, `Data/SpeciesPhotos`,
+  `Data/PhotoIndex`, `Data/PhotoEvaluation`). They are identification data, not illustrations.
 
-Review its changes independently rather than assuming they are correct.
+**Codex: the species illustrations**
 
-Do not undo architectural decisions solely because you prefer an alternative. Flag significant concerns and explain the tradeoffs.
+- AI-generated species illustrations, visual style and art direction documentation.
+- Species illustration prompts and image generation templates.
+- Illustration processing: background transparency, composition, optimization, export, thumbnails.
+- Visual consistency checks and anatomical illustration checks.
+- Illustration production metadata, generation reports and production tooling.
 
-## Completion Report
-Summarize:
-1. Bugs or risks identified.
-2. Changes made, if any.
-3. Tests executed and outcomes.
-4. Any remaining failures.
-5. Recommended next steps.
+**Shared: agree before changing**
+
+- The asset contract and the species-to-asset mapping.
+- Project decisions, cross-agent dependencies and integration acceptance criteria.
+- Project status.
+
+"Shared" never means both agents edit the same lines. Every shared file has one editor
+per section, listed in
+[AGENT_WORKFLOW.md](Docs/AGENT_WORKFLOW.md#who-edits-which-file). A path no one owns there
+belongs to Claude Code until a decision says otherwise.
+
+`Data/GlobalMarine/Codex_Expansion4000_Processing_Prompt.md` is a historical prompt from
+before this agreement. It does not give Codex ownership of species data.
+
+## Working rules for both agents
+
+Before starting:
+
+1. Read this file, and any `AGENTS.md` or `CLAUDE.md` nested in the directories you will touch.
+2. Read `README.md` and the documentation relevant to the task.
+3. Read [coordination/STATUS.md](coordination/STATUS.md), the other agent's latest handover
+   and the requests addressed to you in `coordination/requests/pending/`.
+4. Check the working tree and current branch. Uncommitted changes you didn't make belong
+   to someone else: leave them alone.
+
+While working:
+
+- Work within your ownership. Don't edit the other agent's files unless the owner
+  authorizes it or an agreed handover requires it. Otherwise write a request.
+- Preserve unrelated user and agent changes. Never discard another agent's uncommitted work.
+- Avoid destructive Git operations: no force-push to shared branches, no `reset --hard`,
+  `clean` or `checkout` over work that isn't yours.
+- Stage files by name. Never stage unrelated changes. Avoid broad formatting changes.
+- Use a separate branch, and a separate worktree when both agents run on one machine.
+- Prefer small, targeted changes. Keep public interfaces and backwards compatibility where practical.
+- Don't add dependencies, change production infrastructure or touch secrets without
+  explicit authorization.
+- Record cross-agent dependencies in a handover or request file. Neither agent can see the
+  other's conversation: if it isn't in the repository, it wasn't communicated.
+- Report blockers, failures and unresolved issues accurately. Never claim a test or review
+  that didn't happen; say what couldn't be run and why.
+
+Before finishing:
+
+- Run the relevant checks. Portable ones are in `README.md` under "Required portable checks".
+- Update your own section of `coordination/STATUS.md` and write a handover for the pass
+  from [the template](coordination/handovers/TEMPLATE.md).
+- Do the cleanup pass below and include its report.
+
+## Rules that protect identification
+
+- An illustration is never a source of truth for a species' characteristics. Facts flow
+  from sourced records to illustrations, never back.
+- Illustrations never enter `bundledImage`, the photo index, reference photos, training
+  photos or evaluation sets. The
+  [contract](Docs/assets/ASSET_CONTRACT.md#1-three-separate-image-categories) explains what breaks if they do.
+- No existing photo, attribution record or source record is removed or replaced to make
+  room for an illustration.
+- Only an illustration with a recorded human approval may enter the app. Candidates stay
+  outside `DiveID/`, because Xcode bundles everything in that folder.
+
+## Codex notes
+
+Codex reads this file directly, so its own guidance is here.
+
+Codex's primary role is the illustration pipeline above. It may still be asked to debug,
+test or review application code. When it is:
+
+- For a review-only request, change no files. Report concrete issues with file references,
+  put correctness and security above style, and separate confirmed defects from possible risks.
+- Review Claude Code's work independently rather than assuming it is correct. Don't undo an
+  architectural decision because you prefer another; flag the concern and the tradeoffs.
+- For an authorized fix, reproduce the bug first when possible, keep the fix minimal, add a
+  regression test where practical, and don't rewrite working modules or propose refactors
+  without demonstrated value.
+- A finding in code Codex wasn't asked to fix goes into a request to Claude Code.
+
+A completion report covers: bugs or risks found, changes made, tests run and their
+outcomes, remaining failures, and recommended next steps.
 
 # Mandatory Agent Cleanup Policy
 

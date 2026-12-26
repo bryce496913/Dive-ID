@@ -1,0 +1,35 @@
+# Decisions
+
+Append only. Claude Code adds `D-CC-nn`, Codex adds `D-CX-nn`. To change a decision, add a
+new entry that says which one it replaces, and add "Replaced by …" to the old one's status.
+Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogReview/`.
+
+| Status | Meaning |
+|---|---|
+| Owner decided | Bryce decided it, in the source named |
+| In effect | An agent chose it within its ownership; the owner may overrule it |
+| **Needs owner** | A recommendation only. Don't act as though it were settled |
+
+## Decided
+
+| ID | Date | Decision | Status |
+|---|---|---|---|
+| D-CC-01 | 2026-12-26 | Claude Code owns the application; Codex owns the AI-generated illustration pipeline. | Owner decided (CC-001 brief) |
+| D-CC-02 | 2026-12-26 | User-facing imagery moves progressively toward one consistent set of AI-generated natural-history illustrations. Photos, identification datasets and attribution stay. Illustrations are never a source of truth. | Owner decided (CC-001 brief) |
+| D-CC-03 | 2026-12-26 | `AGENTS.md` is the shared agreement and `CLAUDE.md` imports it. Codex's earlier role as primary debugger and reviewer becomes secondary, on request; its review guidance is kept in "Codex notes". | In effect, following D-CC-01 |
+| D-CC-04 | 2026-12-26 | Shared documents use the existing `Docs/` folder, not a new `docs/`, because the two collide on a Mac. | In effect |
+| D-CC-05 | 2026-12-26 | Illustrations are keyed by species ID in their own manifest and never use `bundledImage`. Reasons are in the [contract](../Docs/assets/ASSET_CONTRACT.md#1-three-separate-image-categories). | In effect; draft contract |
+| D-CC-06 | 2026-12-26 | Illustration files follow the photo pipeline's layout (`Data/`, `Tools/`, `Reports/`, approval batches), with one record file per species and a generated combined manifest. | In effect; draft contract |
+| D-CC-07 | 2026-12-26 | The reference-photo pipeline and photo-identification datasets stay with Claude Code, although Codex owns "image processing", because they are identification data. | In effect; the owner may prefer otherwise |
+
+## Waiting for the owner
+
+| ID | Question | Recommendation | Needed before |
+|---|---|---|---|
+| D-CC-08 | Who approves illustrations, and does every one get an individual look? | Bryce approves every one, as with photos. At thousands of images that is a lot of review, so agree the pace before CX-008. | CX-005 |
+| D-CC-09 | May licensed reference photos be given to the image generator as input? How are generated images credited and licensed? | No photo input for now; looking at photos is fine. Settle credit and licence once Codex has quoted the generator's terms. This is a legal question worth a professional's view before release. | CX-003 |
+| D-CC-10 | Where a species has both, does the illustration lead everywhere, or only in lists? | Illustration leads; the photo stays on the species page with its credit. Photo-identification results keep the photo. | CC-003 |
+| D-CC-11 | How large may the app grow? | Set a total. For scale, one illustration per species at 100 KB adds about 480 MB to about 132 MB of packs today. | CC-002 |
+| D-CC-12 | Where do masters and candidates live? | Outside Git, in storage the owner controls. Git LFS is the alternative and may cost money. | CX-003 |
+| D-CC-13 | Which species come first? | A test set of about 12 covering different body plans, then the most-seen dive species in each region. Codex proposes the test set in CX-002. | CX-005 |
+| D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. | CX-008 |

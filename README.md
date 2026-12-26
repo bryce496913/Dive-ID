@@ -7,6 +7,10 @@ previous repository build (1); TestFlight/App Store Connect distribution history
 is unavailable and must be checked before any future distribution. Nothing is
 submitted or published by this repository workflow.
 
+**Working on this repository:** two AI agents share it. Start with the
+[agent agreement](AGENTS.md), then the [roadmap](Docs/PROJECT_ROADMAP.md) and
+[current status](coordination/STATUS.md).
+
 ## Current catalogue and availability
 
 | Pack | Version | Bundled records | Human-reviewed | Publication-eligible | V05 gates (development, top10) |
@@ -175,8 +179,10 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   ([calibration](Docs/HybridRankingContract.md#semantic-calibration)). The default
   remains BM25. The Debug strip says whether a search was served by BM25 or by the
   semantic fallback.
-- Artwork is a placeholder, not a verified species photograph. Caribbean SVG
-  marker metadata is bundled, but the current iOS UI does not render those files.
+- **Species photos:** 3,926 of the 4,798 Global species show one approved, credited
+  iNaturalist photo; the other 872 show a placeholder symbol
+  ([pipeline](Tools/SpeciesPhotos/README.md)). There are no illustrations yet; a separate
+  illustration pipeline is planned ([contract](Docs/assets/ASSET_CONTRACT.md)).
 
 ## Build an iPhone app
 
