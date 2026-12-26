@@ -1,0 +1,175 @@
+{
+  "speciesID": "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207",
+  "scientificName": "Amphiprion ocellaris",
+  "commonName": "Clown anemonefish",
+  "variant": {
+    "lifeStage": "adult",
+    "sex": null,
+    "phase": null,
+    "breeding": false,
+    "morph": null,
+    "regionalForm": null,
+    "catalogueVariantID": null,
+    "regions": []
+  },
+  "view": "lateral",
+  "presentationGroup": "landscape",
+  "concept": "concept-d-stylized-realism",
+  "style": "marine-naturalist-0.1 provisional",
+  "medium": "AI-generated illustration, excluded from photo identification and evaluation",
+  "promptVersion": "CX-003.1",
+  "template": "groups-v1/reef with CC-002 landscape adjustment",
+  "sources": [
+    "Global@76647d6",
+    "FishBase:SpecCode:6509",
+    "inaturalist:photo:6466409"
+  ],
+  "tool": "image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "transparent_background": true,
+  "date": "2026-12-26",
+  "history": [
+    {
+      "attempt": 1,
+      "prompt": "Create ONE independent high-resolution transparent PNG, landscape 3:2, ideally 2304 pixels wide. One whole real-world adult Amphiprion ocellaris (common clown anemonefish), normal wild-type orange, isolated in perfect flat left-facing lateral view, mouth at left and tail at right, body axis horizontal, no turn. Fill 89% of width, centered with clear space around ALL fins. Natural laterally compressed moderately deep oval body, gently convex short blunt forehead, small closed terminal mouth with neutral line, one small dark round eye with subdued copper iris high on cheek, no expression. Rich natural tangerine flank, a little darker dorsally. EXACTLY THREE milky white vertical bands edged with narrow fine black pigment: curved nape band just behind eye down to throat, broad irregular midbody saddle with characteristic rounded FORWARD bulge pointing left at mid flank, narrow white collar across caudal peduncle before orange tail fan. Narrow black fin margins with subtle translucent pale outermost edges. Single continuous dorsal fin with low spiny anterior, shallow notch then rounded soft rear, rounded orange caudal fin, one near-side rounded translucent orange pectoral fan behind gill over flank pointing back, near pelvic below pectoral, one posterior anal fin below rear dorsal. Paired far fins naturally occluded in profile. No extra fins. Soft neutral diffuse light from above left. No backdrop, no cast shadow, no water, bubbles, scenery, labels, marks, text, frame or checkerboard. Real alpha. Never cartoon, no character design, no designer morphs. REFINED STYLIZED REALISM. A striking contemporary editorial illustration with flowing, sculpted graphic shapes, large quiet areas of flat warm orange, restrained coral and amber tonal planes, carefully feathered gradients and a few deliberate curved scale accents, elegant tapered fin lines. Simplify surface information dramatically while keeping precise realistic fish anatomy, eye and diagnostic bars. Distinct polished visual economy, no heavy outline, no icon, no mascot, no polygons, no realism noise.",
+      "sourceFile": "exec-78487f56-48d2-4087-9e41-1bbe162f97ee.png",
+      "sha256": "7f0cd9e0740c35de19600d4f29ea867df6066427e502c9a12b0da188636a0750",
+      "inputs": [],
+      "outcome": "Rejected. Too little graphic simplification."
+    },
+    {
+      "attempt": 2,
+      "prompt": "Reinterpret the supplied fish into a beautifully art-directed, very distinctive modern editorial field guide plate with a silky screenprinted cut-paper-like rendering. Retain anatomical fidelity: match all structural landmarks, neutral mouth, side-on silhouette, bars and pose, but COMPLETELY change painting style. Use 5-7 clearly separated large flowing areas of saturated persimmon, vermilion, apricot and deep warm rust for light and shade, with gentle gradients inside shapes. Thin calligraphic curved ray lines on the fins, sparse rhythmic crescent accents following the flank only, no photographic scale texture. Restrained graphic eye with small glint and delicate contour around gill. Very clean, intentional, premium designer finish. No cartoon. No 3D. Natural not geometric. No shadows outside. Keep an empty transparent margin around the animal. Landscape. Create ONE independent high-resolution transparent PNG, landscape 3:2, ideally 2304 pixels wide. One whole real-world adult Amphiprion ocellaris (common clown anemonefish), normal wild-type orange, isolated in perfect flat left-facing lateral view, mouth at left and tail at right, body axis horizontal, no turn. Fill 89% of width, centered with clear space around ALL fins. Natural laterally compressed moderately deep oval body, gently convex short blunt forehead, small closed terminal mouth with neutral line, one small dark round eye with subdued copper iris high on cheek, no expression. Rich natural tangerine flank, a little darker dorsally. EXACTLY THREE milky white vertical bands edged with narrow fine black pigment: curved nape band just behind eye down to throat, broad irregular midbody saddle with characteristic rounded FORWARD bulge pointing left at mid flank, narrow white collar across caudal peduncle before orange tail fan. Narrow black fin margins with subtle translucent pale outermost edges. Single continuous dorsal fin with low spiny anterior, shallow notch then rounded soft rear, rounded orange caudal fin, one near-side rounded translucent orange pectoral fan behind gill over flank pointing back, near pelvic below pectoral, one posterior anal fin below rear dorsal. Paired far fins naturally occluded in profile. No extra fins. Soft neutral diffuse light from above left. No backdrop, no cast shadow, no water, bubbles, scenery, labels, marks, text, frame or checkerboard. Real alpha. Never cartoon, no character design, no designer morphs. ",
+      "sourceFile": "exec-b0e6c9ef-ea7f-4c1c-a82c-a2f8aab3f561.png",
+      "sha256": "6ad00bcf28c5a9d936cc2c0e440da09efd6aa64895a96792cb09f730a0575192",
+      "inputs": [
+        "7f0cd9e0740c35de19600d4f29ea867df6066427e502c9a12b0da188636a0750"
+      ],
+      "outcome": "Rejected. Decorative light crescents could imply real markings."
+    },
+    {
+      "attempt": 3,
+      "prompt": "Remove the four decorative bright crescent lines on the orange body (one above pectoral and three on rear flank), leave the flank completely clean with just smooth tonal planes, no surface markings other than three existing white bars. Preserve the premium flowing color block style, rays, silhouette, eyes, fins and composition exactly. Isolated transparent background.",
+      "sourceFile": "exec-ff369765-6ad3-4c51-ac93-deb098a21727.png",
+      "sha256": "cd31a53acc8a0cfba321fbc30aa98d13efdc3f857d6798996c2fb3fac2ed693c",
+      "inputs": [
+        "6ad00bcf28c5a9d936cc2c0e440da09efd6aa64895a96792cb09f730a0575192"
+      ],
+      "outcome": "Selected for comparison only"
+    }
+  ],
+  "native": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "cd31a53acc8a0cfba321fbc30aa98d13efdc3f857d6798996c2fb3fac2ed693c",
+    "visibleBounds": [
+      26,
+      114,
+      1519,
+      909
+    ],
+    "allAlphaBounds": [
+      0,
+      25,
+      1536,
+      1024
+    ],
+    "partialAlpha": 774972,
+    "profile": "untagged, assumed sRGB"
+  },
+  "processing": "Unmodified PNG retained. Center from alpha >= 8/255. Transparent canvas reframing, Lanczos RGBA resampling, WebP q90. Q80 for size measurement only. No keying or retouching.",
+  "outputs": {
+    "display80": {
+      "bytes": 64896,
+      "dimensions": [
+        1024,
+        600
+      ],
+      "visibleBounds": [
+        51,
+        55,
+        972,
+        546
+      ],
+      "allAlphaBounds": [
+        49,
+        7,
+        982,
+        600
+      ],
+      "sha256": "d7d8eba562653a9587d094e15e82267149fc96766f833fbc593c6463b15e82d3"
+    },
+    "display90": {
+      "bytes": 89864,
+      "dimensions": [
+        1024,
+        600
+      ],
+      "visibleBounds": [
+        51,
+        55,
+        972,
+        546
+      ],
+      "allAlphaBounds": [
+        49,
+        7,
+        982,
+        600
+      ],
+      "sha256": "a8298d3b992d4170bd9139b1dde39f1796b62038b7cd1f05956f710b74fa5110"
+    },
+    "thumbnail80": {
+      "bytes": 10340,
+      "dimensions": [
+        256,
+        150
+      ],
+      "visibleBounds": [
+        12,
+        13,
+        243,
+        137
+      ],
+      "allAlphaBounds": [
+        10,
+        8,
+        246,
+        150
+      ],
+      "sha256": "56c426d7e0c3b50241afdffe39657ab6a77c11e2f0f2e596333c0fc9e77747b8"
+    },
+    "thumbnail90": {
+      "bytes": 12978,
+      "dimensions": [
+        256,
+        150
+      ],
+      "visibleBounds": [
+        12,
+        13,
+        243,
+        137
+      ],
+      "allAlphaBounds": [
+        10,
+        8,
+        246,
+        150
+      ],
+      "sha256": "54b6e581a60a946aa3a46435d84ff47ebc9e1695c171337345c678dd68674b71"
+    }
+  },
+  "state": "candidate",
+  "revision": 3,
+  "approval": null,
+  "scientific": "REVIEW_REQUIRED",
+  "visual": "REVIEW_REQUIRED",
+  "technical": "FAIL native resolution",
+  "issues": "See qa-report.json"
+}

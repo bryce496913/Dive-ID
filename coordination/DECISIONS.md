@@ -43,3 +43,9 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-12 | Where do masters and candidates live? | Outside Git, in storage the owner controls. Git LFS is the alternative and may cost money. | CX-003 |
 | D-CC-13 | Which species come first? | A test set of about 12 covering different body plans, then the most-seen dive species in each region. Codex proposes the test set in CX-002. | CX-005 |
 | D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. Since CC-002A no species has a photo in the app; 1,803 lack both colours and markings. | CX-008 |
+
+## D-CX-01 · 2026-12-26 · Owner decided
+
+In the CX-003 review, Bryce chose “Hybrid — Combine selected characteristics”.
+This selects a direction for CX-004. The precise blend remains open. No
+illustration, style anchor or production revision has been approved.

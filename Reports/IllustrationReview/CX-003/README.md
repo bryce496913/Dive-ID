@@ -1,5 +1,7 @@
 # Four-way comparison · blocked before rendering
 
+**[Open the actual CX-003 concept review](review/README.md)**. Below is the earlier CX-002 planning archive.
+
 > **Update after synchronizing with main at aeb377d.** CC-002 v1.0 is available.
 > The draft PNG profiles, filenames and prompts below are historical dry runs only.
 > Use Docs/assets/ASSET_CONTRACT.md and Tools/AssetContract for current requirements.
