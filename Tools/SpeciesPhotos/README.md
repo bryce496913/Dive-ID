@@ -1,5 +1,11 @@
 # Species photos
 
+> **Legacy since CC-002A (2026-12-26).** The app no longer shows species photos, and
+> `publish_global.py` no longer assigns them. The 3,926 it showed are in
+> [archive/legacy-species-images](../../archive/legacy-species-images/README.md). The
+> commands below are kept as a record of how they were chosen and credited: don't run them
+> to put photos back. Still in use: `holdout.py` and `legacy_images.py`, for photo identification.
+
 Stage 1 of adding licensed species photos to the Global catalogue. It covers the intake
 tool, a reviewed photo manifest and attribution. Bundling beyond the end-to-end proof is
 a later decision (see [size projection](#size)).

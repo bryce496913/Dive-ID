@@ -1,5 +1,9 @@
 # Photo model selection: Vision, BioCLIP, DINOv2
 
+> **Since CC-002A (2026-12-26)** the reference photos this document calls "bundled" are in
+> `archive/legacy-species-images/`, not in the app. There are 3,926. The photo index built
+> from them is unchanged.
+
 **Status (2026-11-04): selection deferred.** No candidate can be selected yet. There are
 no species photos in either evaluation split, so accuracy, coverage and per-group results
 haven't been measured for any candidate. Nothing here changes the app: photo

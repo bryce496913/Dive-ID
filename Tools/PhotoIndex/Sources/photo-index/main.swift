@@ -3,12 +3,14 @@ import Foundation
 import PhotoIndexBuilder
 
 // Builds DiveID/Resources/IdentificationPacks/<pack>/PhotoIndex.bin (bundled) and
-// Data/PhotoIndex/<pack>.json (its sidecar) from the pack's approved bundled photos.
+// Data/PhotoIndex/<pack>.json (its sidecar) from the approved
+// reference photos archived in archive/legacy-species-images/.
 // Run from the repository root:
 //   swift run -c release photo-index [Global]
 let packName = CommandLine.arguments.dropFirst().first ?? "Global"
 let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
 let packDirectory = root.appendingPathComponent("DiveID/Resources/IdentificationPacks/\(packName)")
+let references = root.appendingPathComponent("archive/legacy-species-images/legacy_image_manifest.json")
 let policy = root.appendingPathComponent("Tools/SpeciesPhotos/photo_policy.json")
 
 guard VisionFeaturePrint.isAvailable else {
@@ -17,7 +19,8 @@ guard VisionFeaturePrint.isAvailable else {
 }
 do {
     let start = Date()
-    let builder = try PhotoIndexBuilder(packDirectory: packDirectory, packID: packName.lowercased(), policyURL: policy) { url in
+    let builder = try PhotoIndexBuilder(packDirectory: packDirectory, packID: packName.lowercased(), referencesURL: references, referencesRoot: root,
+                                        policyURL: policy) { url in
         try VisionFeaturePrint.vector(imageData: Data(contentsOf: url))
     }
     let (index, sidecar) = try builder.build()

@@ -285,7 +285,7 @@ final class PhotoEvaluationTests: XCTestCase {
 
 #if canImport(CoreImage)
     func testUnusablePhotosAreDerivedAndLabelledAsSuch() throws {
-        let image = try XCTUnwrap(TestResources.productionBundle.urls(forResourcesWithExtension: "jpg", subdirectory: "IdentificationPacks/Global/Images")?.first)
+        let image = try XCTUnwrap(TestResources.productionBundle.urls(forResourcesWithExtension: "jpg", subdirectory: BundledPhotoIndexProvider.parityPhotoDirectory)?.first)
         let data = try Data(contentsOf: image)
         let derived = Self.unusablePhotos(from: [data, data, data, data, data])
         XCTAssertEqual(derived.count, 5, "two variants each of photos 1 and 5, and blank water")

@@ -76,7 +76,7 @@ struct FieldGuideView: View {
     }
 }
 
-/// One group's species, by family: lazily built rows, a local name filter and Has photo.
+/// One group's species, by family: lazily built rows, a local name filter and, once species have photos, Has photo.
 struct FieldGuideGroupView: View {
     @Bindable var viewModel: FieldGuideViewModel
     let groupID: String
@@ -93,7 +93,9 @@ struct FieldGuideGroupView: View {
         let sections = sections
         List {
             Section {
-                Toggle("Has photo", isOn: $photosOnly).accessibilityIdentifier("fieldGuidePhotosOnly")
+                if viewModel.catalogue?.hasPhotos == true {
+                    Toggle("Has photo", isOn: $photosOnly).accessibilityIdentifier("fieldGuidePhotosOnly")
+                }
                 Text("\(viewModel.region.title) · \(sections.reduce(0) { $0 + $1.species.count }.formatted()) species")
                     .font(.subheadline).foregroundStyle(Color.appTextSecondary)
                     .accessibilityIdentifier("fieldGuideGroupCount")
@@ -134,7 +136,7 @@ struct FieldGuideGroupView: View {
         }
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(species.commonName), \(species.scientificName), \(species.hasPhoto ? "photo" : "illustration")")
+        .accessibilityLabel("\(species.commonName), \(species.scientificName), \(species.hasPhoto ? "photo" : "no picture")")
         .accessibilityHint("Opens the species page")
         .accessibilityAddTraits(.isButton)
     }

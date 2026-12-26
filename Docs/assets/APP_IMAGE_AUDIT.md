@@ -3,6 +3,12 @@
 Audited from the code in CC-002 (2026-12-26). Nothing was run on a device. Line numbers
 are left out because they drift; names are searchable.
 
+**Since CC-002A (2026-12-26) no species has an image,** so every surface below shows the
+placeholder, and the "Has photo" filters and photo credits are hidden. The table still
+describes what each surface does when a species has one, which CC-003 needs. Sightings saved
+earlier keep their old photo's name; `Species.picture` ignores it, so they show the
+placeholder without a photo credit.
+
 ## Shared machinery
 
 | Part | What it does |

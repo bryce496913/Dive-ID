@@ -1,4 +1,5 @@
 import Foundation
+import XCTest
 @testable import DiveID
 
 enum TestResources {
@@ -53,6 +54,15 @@ enum TestResources {
     static func fixturePackFile(_ directory: String, _ path: String) -> URL? {
         let url = fixturePack(directory).appendingPathComponent(path)
         return FileManager.default.fileExists(atPath: url.path) ? url : nil
+    }
+
+    /// A reference photo the photo index was built from. They left the app in CC-002A, so this
+    /// reads the repository's archive: on a Mac or in the simulator. A phone skips the test.
+    static func referencePhoto(_ fileName: String) throws -> Data {
+        let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("archive/legacy-species-images/Images").appendingPathComponent(fileName)
+        guard FileManager.default.fileExists(atPath: url.path) else { throw XCTSkip("\(fileName) is only in the repository's archive") }
+        return try Data(contentsOf: url)
     }
 
     /// The app's packs from the production bundle, falling back to the fixture packs for the

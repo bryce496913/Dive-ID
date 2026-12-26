@@ -49,6 +49,11 @@ enum CatalogueAttribution {
 
     static let photoNotice = "Species photos are by the photographers named, from iNaturalist observations, under the licence shown with each. Dive ID resized them; the photographers do not endorse Dive ID."
 
+    /// The one photo in the app that no species shows: development builds use it to check
+    /// photo recognition on the device (`BundledPhotoIndexProvider.parityPhotoDirectory`).
+    static let recognitionPhotoCredit = "The app includes one test photo for photo recognition, which it never shows as a species picture: Atlantic Blue Tang © Kostas Aristeidou, CC BY-NC 4.0, iNaturalist photo 164616342. Dive ID resized it."
+    static let recognitionPhotoURL = "https://www.inaturalist.org/photos/164616342"
+
     /// One credit per bundled photo across the given packs, by species name. A region drawn
     /// from Global repeats Global's records, so each photo is listed once. Packs exposed in a
     /// Release build hold only approved records, and only approved photos are bundled.

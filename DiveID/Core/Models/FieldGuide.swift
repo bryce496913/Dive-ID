@@ -90,6 +90,8 @@ struct FieldGuideCatalogue: Sendable {
     /// The regions the data supports, in a fixed order, with All regions first.
     let regions: [FieldGuideRegion]
     let unknownDistributionCount: Int
+    /// False while no species has a photo: the Has photo filter would only empty the list.
+    let hasPhotos: Bool
 
     init(profiles: [LocalSpeciesProfile], packContext: PackContext) {
         entries = profiles.map { profile in
@@ -106,6 +108,7 @@ struct FieldGuideCatalogue: Sendable {
         .sorted { $0.species.commonName.localizedCaseInsensitiveCompare($1.species.commonName) == .orderedAscending }
         regions = [.all] + FieldGuideRegion.ordered(Set(entries.flatMap(\.regions)))
         unknownDistributionCount = entries.filter(\.regions.isEmpty).count
+        hasPhotos = entries.contains { $0.species.hasPhoto }
     }
 
     /// "Never exclude on uncertainty": All regions lists everyone, including species whose

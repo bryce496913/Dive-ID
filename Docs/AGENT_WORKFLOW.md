@@ -52,8 +52,11 @@ record: correct it with a dated note, don't rewrite it later.
 | `README.md`, `CLAUDE.md` | Claude Code | |
 | `AGENTS.md` | Claude Code, after the owner agrees | Codex proposes changes with a request; it may edit "Codex notes" itself |
 | `Tools/AssetContract/` | Claude Code | Schemas, validator, examples, fixtures. Codex runs it and asks for changes with a request |
+| `Tools/SpeciesExport/`, `exports/species/` | Claude Code | Generated; never edited by hand. Codex reads them and sends data corrections as requests |
+| `archive/` | Claude Code | Retired species photos and their credits. Not in the app; don't delete |
+| `art-pipeline/` | Codex | CX-001's audit, pilot list and templates |
 | `Tools/SpeciesIllustrations/` | Codex | Tooling and its tests |
-| `Data/SpeciesIllustrations/` (except `Integration/`) | Codex | Production records, prompts, style files |
+| `Data/SpeciesIllustrations/` (except `Integration/`) | Codex | Production records (generation progress), prompts, style files. The species export never writes here |
 | `Data/SpeciesIllustrations/Integration/` | Claude Code | Integration records: `integrated`, `verified` |
 | `Reports/IllustrationReview/` | Codex | Review pages and generation reports |
 | `Data/CatalogReview/IllustrationBatches/` | Written only by the review tool | Stores the owner's decision verbatim. Codex builds the tool; neither agent edits a decision |

@@ -66,7 +66,7 @@ struct SpeciesDetailView: View {
                 }
                 // Source attribution stays expanded: the source licence asks for it on each record.
                 DetailCard {
-                    if let image = viewModel.species.bundledImage { ImageCreditSection(image: image) }
+                    if let image = viewModel.species.picture { ImageCreditSection(image: image) }
                     if !viewModel.species.dataSources.isEmpty { SourceSection(sources: viewModel.species.dataSources) }
                     if let review = viewModel.species.review {
                         DetailSection(title: "Record review status", text: AppCopy.recordReviewStatus(review))

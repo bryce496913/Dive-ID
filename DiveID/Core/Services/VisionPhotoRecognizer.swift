@@ -99,6 +99,11 @@ actor BundledPhotoIndexProvider: PhotoRecognizerProviding {
         self.referencePhoto = referencePhoto
     }
 
+    /// Holds the one reference photo the parity check needs, the index's first. It is a
+    /// recognition resource, never a species image; the other reference photos are in
+    /// archive/legacy-species-images/, outside the app.
+    static let parityPhotoDirectory = "IdentificationPacks/Global/PhotoRecognition"
+
     /// The Global pack's index in the app bundle, checked against one of its photos on first use.
     static func bundled(_ bundle: Bundle = .main) -> BundledPhotoIndexProvider {
         BundledPhotoIndexProvider(loadData: {
@@ -107,7 +112,7 @@ actor BundledPhotoIndexProvider: PhotoRecognizerProviding {
             }
             return try Data(contentsOf: url, options: .mappedIfSafe)
         }, referencePhoto: { fileName in
-            guard let url = bundle.url(forResource: fileName, withExtension: nil, subdirectory: "IdentificationPacks/Global/Images") else {
+            guard let url = bundle.url(forResource: fileName, withExtension: nil, subdirectory: parityPhotoDirectory) else {
                 throw PhotoIndexError.missing
             }
             return try Data(contentsOf: url)

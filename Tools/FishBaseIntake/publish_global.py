@@ -19,11 +19,10 @@ DiveID/Resources/IdentificationPacks/Global/Creatures.json and its PackManifest.
   builds expose only verified records, and only from packs whose definition is
   `availableInRelease`; Global is not (GlobalRegion.swift), so approvals alone never
   put it in Release.
-- Species photos (Tools/SpeciesPhotos) are bundled only once approved in photo review
-  (Tools/CatalogReview/photo_batches.py): a record gets `bundledImage`, and its
-  thumbnail is copied into the pack's Images/, only while a current approval covers the
-  photo's exact attribution and thumbnail bytes. An unapproved photo never reaches the
-  pack, so it can never reach Release. Photo files no longer approved are removed.
+- No record gets an image: every `bundledImage` is null (owner decision, CC-002A,
+  2026-12-26). The approved photos are in archive/legacy-species-images/ and their
+  approvals stay on record, but publishing no longer applies them. Illustrations never
+  use `bundledImage` either (Docs/assets/ASSET_CONTRACT.md).
 - Manifest counts are derived from the written records, and the whole pack is validated
   with the Swift-compatible validator before anything is written. The two files are
   replaced as a pair with rollback (Tools/CatalogReview/paired_write.py). Output is
@@ -51,7 +50,7 @@ CARIBBEAN = REPO / "DiveIDTests/Fixtures/IdentificationPacks/Caribbean/Creatures
 CARIBBEAN_REVIEW = {"status": "draft", "reviewDate": None, "verifiedBy": None,
                     "reviewerNotes": "Caribbean pack record (field-guide text), carried into Global unchanged; "
                                      "awaiting Global batch review."}
-PACK_VERSION = 2  # 1 was the empty placeholder; each approved batch adds 1
+PACK_VERSION = 3  # 1 was the empty placeholder, 3 removed the species photos; each approved batch adds 1
 
 
 def carried_caribbean(drafts, caribbean):
@@ -96,6 +95,9 @@ def applied_approvals_text(reviews, report):
     return json.dumps({"approved": {i: reviews[i]["reviewMethod"] for i in sorted(reviews)},
                        "approvedBatches": report["approvedBatches"], "stale": report["staleRecords"]}, indent=1) + "\n"
 
+
+# MARK: Legacy photo assignment. Publishing hasn't called this since CC-002A; it is kept,
+# with its tests, to show how archive/legacy-species-images/ was assigned. Don't call it.
 
 PHOTO_FILE = re.compile(r"[0-9a-f-]{36}-inat-[0-9]+\.jpg")
 
@@ -159,6 +161,15 @@ def sync_images(image_dir, files, expected_sha256=None):
     return removed
 
 
+# MARK: Publishing
+
+def require_no_images(records):
+    """Species images were retired in CC-002A; a record that has one came from an old source."""
+    found = [r["id"] for r in records if r.get("bundledImage") is not None or r.get("imageAssetName") is not None]
+    if found:
+        raise SystemExit(f"{len(found)} records have an image, first {found[0]}: species images are retired (CC-002A)")
+
+
 def manifest_for(records, template, approved_batches=0):
     """Counts come from the records. The pack is named "Global" even while it holds drafts
     (Bryce, 2026-10-23): Release lists only its approved records, and the description
@@ -198,9 +209,6 @@ def main(argv=None):
     parser.add_argument("--pack", default=PACK)
     parser.add_argument("--batches", default=global_batches.BATCHES)
     parser.add_argument("--caribbean", default=CARIBBEAN, help="the bundled Caribbean pack's Creatures.json")
-    parser.add_argument("--photo-manifest", default=photo_batches.PHOTO_MANIFEST)
-    parser.add_argument("--thumbnails", default=photo_batches.THUMBNAILS)
-    parser.add_argument("--photo-batches", default=photo_batches.BATCHES)
     args = parser.parse_args(argv)
     staging, pack = Path(args.staging), Path(args.pack)
     drafts = [r for f in sorted(glob.glob(str(staging / "Drafts" / "batch-*.json"))) for r in json.loads(Path(f).read_text())]
@@ -208,18 +216,15 @@ def main(argv=None):
     risk = json.loads((staging / "RiskReport.json").read_text())["records"]
     records, excluded, dropped = compose(drafts, risk)
     reviews, review_report = apply_reviews(records, Path(args.batches))
-    photo_files, photo_report = apply_photos(records, args.photo_manifest, args.thumbnails, args.photo_batches)
+    require_no_images(records)
     manifest = manifest_for(records, json.loads((pack / "PackManifest.json").read_text()), review_report["approvalsRecorded"])
-    image_dir = pack / manifest["imageSubdirectory"]
-    hashes = {e["fileName"]: e["sha256"] for e in photo_batches.thumbnail_index(args.thumbnails).values()}
-    sync_images(image_dir, photo_files, hashes)  # copies approved thumbnails before validation checks they exist
     catalogue_validation.validate_catalogue(records, manifest, pack)  # raises on any error; pack files not written
     action = write_pack(pack, creatures_text(records), json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
     applied = Path(args.batches) / "AppliedApprovals.json"
     if not applied.exists() or applied.read_text() != applied_approvals_text(reviews, review_report):
         applied.write_text(applied_approvals_text(reviews, review_report))
     print(json.dumps({"records": len(records), "excludedMissingRequired": excluded, "droppedSimilarSpeciesReferences": dropped,
-                      "verifiedByBatchReview": len(reviews), "batchReview": review_report, "photoReview": photo_report,
+                      "verifiedByBatchReview": len(reviews), "batchReview": review_report,
                       "pack": action}, indent=2))
     return 0
 
