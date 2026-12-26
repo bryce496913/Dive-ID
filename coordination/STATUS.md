@@ -21,5 +21,5 @@ approved image. Photo identification is off in Release.
 ## Codex: visual assets
 
 [CX-005A](handovers/codex/CX-005A.md) reviewed 20 Debug revisions.
-Lionfish r3 proposed separately. All pending human review. CX-005B awaits
+Owner selected lionfish r3 for artwork. Debug retains r2. All pending human review. CX-005B awaits
 device feedback. No change to CC-004 selection or production approval.

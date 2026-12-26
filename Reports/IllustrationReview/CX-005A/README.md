@@ -1,10 +1,8 @@
 # CX-005A · Scientific review · 26 December 2026
 
-**Owner decision requested for 08 only.** Keep r2 in Debug while reviewing
-r3. The new shaft restores the intended visible count. Red contrast increased
-and small spot and membrane details shifted. Judge the colour change on the
-plate before authorizing any later switch. All drafts need human accessibility
-review. No scientific or production approvals were granted.
+**The owner selected lionfish r3** ([D-CX-03](../../../coordination/DECISIONS.md#d-cx-03)).
+The comparison shows the original proposal. Debug retains r2. Scientific,
+technical, accessibility and production reviews remain open.
 
 ![Original and proposed lionfish on CC-004 plate](plate.png)
 

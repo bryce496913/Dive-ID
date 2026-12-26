@@ -76,7 +76,7 @@ art will enter through CC-005's tool.
 | CX-003 | Initial art direction concepts | Hybrid direction selected | CX-002; owner: reference-photo use (D-CC-09), storage (D-CC-12) |
 | CX-004 | Selected art direction refinement | Hybrid B r1 and three studies reviewed | Technical and scientific holds remain |
 | CX-005 | Representative species test collection | 20 review candidates, technical and scientific holds | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
-| CX-005A | Pilot scientific review | 20 reviewed, 08 r3 proposed | Human and specialist review pending, technical work deferred to CX-005B |
+| CX-005A | Pilot scientific review | 20 reviewed, 08 r3 visually selected | Human and specialist review pending, technical work deferred to CX-005B |
 | CX-006 | Production processing pipeline | Not started | CC-002 |
 | CX-007 | Asset validation tooling: picture checks (margin, halo, readability) | Not started | CC-002. Contract checks already exist in `Tools/AssetContract` |
 | CX-008 | First production batch | Not started | CX-005 to CX-007, CC-004, CC-006; owner: species without evidence (D-CC-14) |
