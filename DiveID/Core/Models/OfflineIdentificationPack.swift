@@ -162,9 +162,11 @@ struct SimilarSpeciesComparison: Codable, Hashable, Sendable {
     let distinguishingText: String
 }
 
-/// A bundled species image and its attribution. `sourceURL` is the photo's page at its
-/// source; the optional fields record where a species photo came from
-/// (Tools/SpeciesPhotos), and only photos approved in photo review are bundled.
+/// A bundled species image and its attribution. No record has one since CC-002A, and no
+/// screen shows one: species pictures are illustrations (SpeciesIllustration). The field
+/// stays because saved sightings and backups from earlier versions still carry it.
+/// `sourceURL` is the photo's page at its source; the optional fields record where a species
+/// photo came from (Tools/SpeciesPhotos).
 struct BundledSpeciesImage: Codable, Hashable, Sendable {
     let fileName: String
     let alternativeText: String
@@ -189,11 +191,6 @@ struct BundledSpeciesImage: Codable, Hashable, Sendable {
         let ext = (fileName as NSString).pathExtension.lowercased()
         return ext == "jpg" || ext == "jpeg" || ext == "png"
     }
-
-    /// Species photos all came from iNaturalist and were removed from the app (CC-002A). A
-    /// sighting saved before that keeps its copy of the record, which still names one: the
-    /// saved data stays as it is, and the app shows the placeholder without a photo credit.
-    var isRetired: Bool { sourceName == "iNaturalist" }
 
     /// "Photographer · Licence · Source", as the species page and Credits show it.
     var creditLine: String { "\(creatorName) · \(licenseName) · \(sourceName)" }

@@ -2,7 +2,7 @@ import XCTest
 @testable import DiveID
 
 /// Browse All Species: every species of the selected region, in name order, filterable by
-/// name and by having a photo, each carrying the region so derived packs show Global's photos.
+/// name, each carrying the region it was opened from.
 @MainActor
 final class SpeciesCatalogueTests: XCTestCase {
     private func model(region: OfflineIdentificationPackID) -> SpeciesCatalogueViewModel {
@@ -22,7 +22,7 @@ final class SpeciesCatalogueTests: XCTestCase {
         XCTAssertNil(catalogue.errorMessage)
     }
 
-    func testFiltersByEveryTypedNameWordAndByPhoto() async throws {
+    func testFiltersByEveryTypedNameWord() async throws {
         let catalogue = model(region: .global)
         await catalogue.load()
         catalogue.searchText = "queen ANGELFISH"
@@ -31,11 +31,7 @@ final class SpeciesCatalogueTests: XCTestCase {
         catalogue.searchText = "Holacanthus ciliaris"
         XCTAssertEqual(catalogue.visibleSpecies.map(\.commonName), ["Queen Angelfish"], "scientific names match too")
         catalogue.searchText = ""
-        catalogue.photosOnly = true
-        XCTAssertEqual(catalogue.visibleSpecies.count, catalogue.photoCount)
-        XCTAssertEqual(catalogue.photoCount, 0, "no species has an image assigned (CC-002A)")
-        XCTAssertTrue(catalogue.visibleSpecies.allSatisfy(\.hasPhoto))
-        catalogue.photosOnly = false
+        XCTAssertTrue(catalogue.species.allSatisfy { $0.bundledImage == nil }, "no species has an image assigned (CC-002A)")
         XCTAssertEqual(catalogue.visibleSpecies.count, catalogue.species.count)
     }
 

@@ -12,6 +12,7 @@ struct DiveLogView: View {
     @State private var confirmingRemoval: SavedIdentification?
     @State private var assigning: SavedIdentification?
     @State private var choosingBackup = false
+    @Environment(\.speciesIllustrations) private var illustrations
     @ScaledMetric(relativeTo: .body) private var thumbnail: CGFloat = 58
 
     var body: some View {
@@ -149,13 +150,13 @@ struct DiveLogView: View {
 
     private func diveRow(_ entry: DiveWithSightings) -> some View {
         let dive = entry.dive
-        let photo = entry.sightings.first { $0.species.hasPhoto }?.species
+        let illustrated = entry.sightings.first { illustrations.contains($0.species) }?.species
         let details = [viewModel.regionName(dive.regionID), dive.maximumDepth.map { "max \(DiveForm.format($0.value)) \($0.unit.symbol)" }]
             .compactMap { $0 }.joined(separator: " · ")
         return HStack(spacing: AppTheme.Spacing.m) {
             Group {
-                if let photo {
-                    SpeciesArtwork(species: photo, showsCaption: false, thumbnailSize: thumbnail)
+                if let illustrated {
+                    SpeciesIllustrationView(species: illustrated, presentation: .row(thumbnail))
                 } else {
                     Image(systemName: "water.waves").font(.title2).foregroundStyle(Color.appAccent)
                         .frame(maxWidth: .infinity, maxHeight: .infinity).background(Color.appSurfaceElevated)
@@ -184,9 +185,8 @@ struct SightingRow: View {
 
     var body: some View {
         HStack(spacing: AppTheme.Spacing.m) {
-            SpeciesArtwork(species: item.species, showsCaption: false, thumbnailSize: thumbnail)
-                .frame(width: thumbnail, height: thumbnail)
-                .accessibilityHidden(true)
+            // Looked up by species, so sightings saved long ago gain an illustration too.
+            SpeciesIllustrationView(species: item.species, presentation: .row(thumbnail))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(item.species.commonName).font(.headline)
                 Text(item.species.scientificName).italic().font(.subheadline).foregroundStyle(Color.appTextSecondary)

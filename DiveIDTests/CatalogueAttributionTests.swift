@@ -83,7 +83,6 @@ final class CatalogueAttributionTests: XCTestCase {
         let svg = try JSONDecoder().decode(BundledSpeciesImage.self, from: artwork)
         XCTAssertNil(svg.photoURL)
         XCTAssertFalse(svg.isPhoto, "SVG artwork is not a photo")
-        XCTAssertTrue(decoded.isRetired, "iNaturalist photos left the app; saved sightings may still name one")
         XCTAssertEqual(image.creditLine, "Jane Diver · CC BY-NC 4.0 · iNaturalist")
     }
 

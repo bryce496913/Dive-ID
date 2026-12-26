@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-26 by CC-002A._
+_Updated 2026-12-26 by CC-003._
 
 | | |
 |---|---|
-| Current pass | None. CC-002A is complete on branch `claude/vigilant-goodall-ccz4ki`, waiting for the owner's review. CC-002 is merged |
-| Next pass | CC-003, when the owner starts it |
-| Latest handover | [CC-002A](handovers/claude/CC-002A.md) |
-| Blockers | None for Codex: every species is in [exports/species](../exports/species/README.md). [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) waits for Codex. The app changes haven't been run in Xcode or on an iPhone |
+| Current pass | None. CC-003 is built on branch `claude/vigilant-goodall-ccz4ki`, waiting for the owner's review and the Mac and iPhone checks. CC-002A is merged |
+| Next pass | CC-005 (build the manifest), then CC-004, when the owner starts them |
+| Latest handover | [CC-003](handovers/claude/CC-003.md) |
+| Blockers | None for Codex: every species is in [exports/species](../exports/species/README.md). [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex. Neither CC-002A nor CC-003 has been run in Xcode or on an iPhone, so WebP there is unproved |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 image. Photo identification is off in Release.

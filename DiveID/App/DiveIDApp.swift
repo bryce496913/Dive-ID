@@ -12,6 +12,7 @@ struct DiveIDApp: App {
     private let features = FeatureAvailability.current
     private let retrievalEngine: DescriptionRetrievalEngine
     private let feedback: DiverFeedbackService
+    private let illustrations: SpeciesIllustrationStore
 #if DEBUG
     private let semanticDiagnostics: DebugSemanticDiagnosticsReporter
 #endif
@@ -56,6 +57,7 @@ struct DiveIDApp: App {
         self.router = AppRouter(sessionStore: sessionStore, features: features)
         photoProcessor = DefaultPhotoProcessingService()
         feedback = Self.makeFeedbackService()
+        illustrations = Self.makeIllustrationStore()
     }
 
 #if DEBUG || DIVEID_INTERNAL
@@ -83,6 +85,21 @@ struct DiveIDApp: App {
         }
 #endif
         return PersistentSavedIdentificationRepository()
+    }
+
+    /// The app's approved illustrations. A Debug build can be pointed at a folder of test
+    /// illustrations instead (DIVEID_TEST_ILLUSTRATIONS), for UI tests and layout checks;
+    /// Release and Internal have no way in.
+    private static func makeIllustrationStore() -> SpeciesIllustrationStore {
+#if DEBUG
+        if let folder = ProcessInfo.processInfo.environment["DIVEID_TEST_ILLUSTRATIONS"] {
+            return SpeciesIllustrationStore(pack: {
+                IllustrationPack(directory: URL(fileURLWithPath: folder, isDirectory: true),
+                                 cataloguePackVersion: IllustrationPack.bundled().cataloguePackVersion, eligibility: .testFixtures())
+            })
+        }
+#endif
+        return SpeciesIllustrationStore()
     }
 
     /// Feedback is stored only on this device. UI tests pass -resetFeedbackForUITests for a
@@ -113,7 +130,8 @@ struct DiveIDApp: App {
                 catalogRepository: catalogRepository,
                 regionRepository: regionRepository,
                 features: features,
-                feedback: feedback
+                feedback: feedback,
+                illustrations: illustrations
             )
             .preferredColorScheme(.dark)
             .fontDesign(.rounded)

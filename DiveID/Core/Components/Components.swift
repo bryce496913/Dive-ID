@@ -100,94 +100,6 @@ struct SelectedPackStatusView: View {
     }
 }
 
-/// The species' picture when it has one, otherwise a placeholder. No species has one since
-/// CC-002A; approved illustrations will come from their own manifest (Docs/assets/ASSET_CONTRACT.md).
-struct SpeciesArtwork: View {
-    let species: Species
-    /// Thumbnails sit next to the name already, so they leave the name caption off.
-    var showsCaption = true
-    var loader: any SpeciesImageLoading = BundleSpeciesImageLoader.shared
-    /// Set for list rows: the photo is decoded at this size (points) and cached, not decoded
-    /// full-size each time the row appears.
-    var thumbnailSize: CGFloat? = nil
-    @Environment(\.displayScale) private var displayScale
-    @State private var photo: UIImage?
-
-    private var bundledPhoto: BundledSpeciesImage? { species.picture.flatMap { $0.isPhoto ? $0 : nil } }
-    var showsPlaceholder: Bool { photo == nil }
-    var accessibilityDescription: String {
-        if photo != nil, let image = bundledPhoto { return image.alternativeText }
-        return "Species artwork unavailable"
-    }
-
-    var body: some View {
-        ZStack {
-            if let photo {
-                Color.appSurface
-                Image(uiImage: photo)
-                    .resizable()
-                    .scaledToFill()
-                    .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
-                    .clipped()
-            } else {
-                placeholder
-            }
-            if showsCaption {
-                VStack {
-                    Spacer()
-                    Text(species.commonName)
-                        .font(.caption.bold())
-                        .lineLimit(1)
-                        .padding(AppTheme.Spacing.s)
-                        .frame(maxWidth: .infinity)
-                        .background(Color.black.opacity(0.35))
-                }
-            }
-        }
-        .clipShape(RoundedRectangle(cornerRadius: 14))
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(accessibilityDescription)
-        .task(id: bundledPhoto?.fileName) { await loadPhoto() }
-    }
-
-    private var placeholder: some View {
-        ZStack {
-            RoundedRectangle(cornerRadius: 14)
-                .fill(LinearGradient(colors: [Color.appAccentDeep.opacity(0.9), Color.appHighlightDeep.opacity(0.55), Color.appSurface], startPoint: .topLeading, endPoint: .bottomTrailing))
-            // Sized to the artwork's frame, so the symbol fits a thumbnail as well as the detail header.
-            Image(systemName: symbolName)
-                .resizable()
-                .scaledToFit()
-                .fontWeight(.semibold)
-                .foregroundStyle(Color.appTextPrimary.opacity(0.85))
-                .shadow(color: .black.opacity(0.25), radius: 6, y: 3)
-                .frame(maxWidth: 72, maxHeight: 72)
-                .padding(showsCaption ? AppTheme.Spacing.xxl : AppTheme.Spacing.m)
-        }
-    }
-
-    /// A missing or unreadable file keeps the placeholder; the pack validated it at load.
-    private func loadPhoto() async {
-        guard let image = bundledPhoto else { photo = nil; return }
-        let packID = species.packContext?.packID ?? .global
-        if let thumbnailSize {
-            let decoded = await SpeciesThumbnailCache.shared.thumbnail(for: image, packID: packID, maxPixelSize: Int((thumbnailSize * displayScale).rounded(.up)))
-            guard !Task.isCancelled else { return }
-            photo = decoded
-            return
-        }
-        let data = try? await loader.imageData(for: image, packID: packID)
-        guard !Task.isCancelled else { return }
-        photo = data.flatMap(UIImage.init(data:))
-    }
-
-    private var symbolName: String {
-        if species.commonName.contains("Turtle") { return "tortoise.fill" }
-        if species.commonName.contains("Shark") { return "fish.fill" }
-        return "fish.fill"
-    }
-}
-
 /// A neutral capsule for a match's strength band. Deliberately uncolored: strength is
 /// relative clue similarity, and a traffic-light color would read as confidence.
 struct MatchStrengthBadge: View {
@@ -224,12 +136,8 @@ struct SpeciesResultCard: View {
 
     var body: some View {
         layout {
-            ZStack(alignment: .topLeading) {
-                SpeciesArtwork(species: match.species, showsCaption: false)
-                    .frame(width: isSpotlight ? spotlightArtworkSize : artworkSize, height: isSpotlight ? spotlightArtworkSize : artworkSize)
-                RankBadge(rank: match.rank).offset(x: -6, y: -6)
-            }
-            .accessibilityHidden(true)
+            SpeciesIllustrationView(species: match.species, presentation: .row(isSpotlight ? spotlightArtworkSize : artworkSize))
+                .overlay(alignment: .topLeading) { RankBadge(rank: match.rank).offset(x: -6, y: -6).accessibilityHidden(true) }
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
                 Text("#\(match.rank) · \(match.species.commonName)").font(isSpotlight ? .title3.bold() : .headline)
                 if !match.species.scientificName.isEmpty {
@@ -268,7 +176,7 @@ struct SpeciesResultCard: View {
     }
 }
 
-/// The rank number on a result's thumbnail.
+/// The rank number on a result's illustration. The card's title always gives the rank too.
 private struct RankBadge: View {
     let rank: Int
     @ScaledMetric(relativeTo: .caption) private var size: CGFloat = 26

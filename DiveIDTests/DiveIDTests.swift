@@ -1087,76 +1087,22 @@ final class OfflineCatalogHardeningTests: XCTestCase {
         XCTAssertNil(TestResources.productionBundle.url(forResource: "Images", withExtension: nil, subdirectory: "IdentificationPacks/Global"))
     }
 
+    /// Whatever a record or an old sighting names in `bundledImage`, the screens draw only
+    /// illustrations, found by species ID. The field survives, so nothing saved is lost.
     @MainActor
-    func testASightingSavedWithARetiredPhotoShowsThePlaceholder() throws {
+    func testARecordsOwnImageIsNeverDrawnButIsKept() throws {
         var species = try productionCaribbeanProfiles().first!.species
-        species.bundledImage = BundledSpeciesImage(
+        XCTAssertNotNil(species.bundledImage, "the retired pack's SVG")
+        let retired = BundledSpeciesImage(
             fileName: "x-inat-1.jpg", alternativeText: "Photo", creatorName: "A", sourceName: "iNaturalist",
             sourceURL: "https://www.inaturalist.org/photos/1", licenseName: "CC BY 4.0", licenseURL: "https://creativecommons.org/licenses/by/4.0/")
-        XCTAssertNil(species.picture, "no photo credit")
-        XCTAssertFalse(species.hasPhoto)
-        XCTAssertEqual(SpeciesArtwork(species: species).accessibilityDescription, "Species artwork unavailable")
-    }
-
-    @MainActor
-    func testBundledSpeciesArtworkUsesAccessiblePlaceholderUntilSVGRenderingIsSupported() throws {
-        let profile = try productionCaribbeanProfiles().first!
-
-        let artwork = SpeciesArtwork(species: profile.species)
-        XCTAssertTrue(artwork.showsPlaceholder)
-        XCTAssertEqual(artwork.accessibilityDescription, "Species artwork unavailable")
-        _ = artwork.body
-    }
-
-    @MainActor
-    func testImageLessSpeciesArtworkUsesSameAccessiblePlaceholder() throws {
-        var profile = try productionCaribbeanProfiles().first!
-        profile.bundledImage = nil
-
-        let artwork = SpeciesArtwork(species: profile.species)
-        XCTAssertTrue(artwork.showsPlaceholder)
-        XCTAssertEqual(artwork.accessibilityDescription, "Species artwork unavailable")
-        _ = artwork.body
-    }
-
-    @MainActor
-    func testMissingArtworkFileMetadataStillUsesAccessiblePlaceholder() throws {
-        let profile = try productionCaribbeanProfiles().first!
-        var species = profile.species
-        let image = try XCTUnwrap(species.bundledImage)
-        species.bundledImage = BundledSpeciesImage(
-            fileName: "missing.svg",
-            alternativeText: image.alternativeText,
-            creatorName: image.creatorName,
-            sourceName: image.sourceName,
-            sourceURL: image.sourceURL,
-            licenseName: image.licenseName,
-            licenseURL: image.licenseURL
-        )
-
-        let artwork = SpeciesArtwork(species: species)
-        XCTAssertTrue(artwork.showsPlaceholder)
-        XCTAssertEqual(artwork.accessibilityDescription, "Species artwork unavailable")
-    }
-
-    @MainActor
-    func testInvalidArtworkMetadataCannotLeakSVGAlternativeText() throws {
-        let profile = try productionCaribbeanProfiles().first!
-        var species = profile.species
-        let image = try XCTUnwrap(species.bundledImage)
-        species.bundledImage = BundledSpeciesImage(
-            fileName: image.fileName,
-            alternativeText: "This SVG artwork is visible",
-            creatorName: image.creatorName,
-            sourceName: image.sourceName,
-            sourceURL: image.sourceURL,
-            licenseName: image.licenseName,
-            licenseURL: image.licenseURL
-        )
-
-        let artwork = SpeciesArtwork(species: species)
-        XCTAssertTrue(artwork.showsPlaceholder)
-        XCTAssertEqual(artwork.accessibilityDescription, "Species artwork unavailable")
+        species.bundledImage = retired
+        XCTAssertFalse(SpeciesIllustrations(store: SpeciesIllustrationStore()).contains(species))
+        for presentation in [SpeciesIllustrationView.Presentation.row(58), .page(280)] {
+            _ = SpeciesIllustrationView(species: species, presentation: presentation).body
+        }
+        let saved = try JSONDecoder().decode(Species.self, from: JSONEncoder().encode(species))
+        XCTAssertEqual(saved.bundledImage, retired)
     }
 
     func testStructuredIdentificationQualityFixtures() async throws {

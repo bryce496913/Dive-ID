@@ -31,6 +31,10 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-22 | 2026-12-26 | The archived photos stay the reference set for photo identification, and one stays in the app for its self-check, because the brief keeps recognition data. The index was renamed for the new species file, not rebuilt; its vectors are unchanged. | In effect |
 | D-CC-23 | 2026-12-26 | `exports/species/image_generation_queue.json` is generated input. Codex's progress lives only in its production records, so renewing the export can't reset it. | In effect |
 | D-CC-24 | 2026-12-26 | The export never ranks colours or fills a gap. What the catalogue lacks is null and listed as an issue. | In effect |
+| D-CC-25 | 2026-12-26 | One service and one view load and draw every species illustration. The photo view, loaders, "Has photo" filters and photo credits on species pages are removed; `bundledImage` stays in the schema and in saved data, but no screen reads it. | In effect (CC-003) |
+| D-CC-26 | 2026-12-26 | While no species has an illustration, lists have no image column. Once one does, every row keeps the space. A species page without one starts with the name instead of a large empty frame. | In effect; the owner may prefer a placeholder |
+| D-CC-27 | 2026-12-26 | Illustrations sit on a mid-tone plum plate, because the app is almost black. Every species page says "AI-generated illustration" under the picture. | In effect; plate colour to be judged on the first approved art |
+| D-CC-28 | 2026-12-26 | A species page never enlarges a thumbnail when the display image is missing; it shows no picture. Rows that need up to 512 px may use the thumbnail. | In effect; wording in CC-003-R1 |
 
 ## Waiting for the owner
 

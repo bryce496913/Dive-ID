@@ -66,7 +66,6 @@ struct SpeciesDetailView: View {
                 }
                 // Source attribution stays expanded: the source licence asks for it on each record.
                 DetailCard {
-                    if let image = viewModel.species.picture { ImageCreditSection(image: image) }
                     if !viewModel.species.dataSources.isEmpty { SourceSection(sources: viewModel.species.dataSources) }
                     if let review = viewModel.species.review {
                         DetailSection(title: "Record review status", text: AppCopy.recordReviewStatus(review))
@@ -147,28 +146,23 @@ struct SpeciesDetailView: View {
         return sighting.diveID == nil ? "No dive" : "On a dive (details unavailable)"
     }
 
-    /// The artwork with the name, scientific name and match strength set over its lower edge.
+    /// The illustration, when there is one, then the name: never set over the animal. Without
+    /// one the page starts with the name.
     private var hero: some View {
-        ZStack(alignment: .bottomLeading) {
-            SpeciesArtwork(species: viewModel.species, showsCaption: false)
-            LinearGradient(colors: [.clear, .black.opacity(0.75)], startPoint: .center, endPoint: .bottom)
-                .allowsHitTesting(false)
+        VStack(alignment: .leading, spacing: AppTheme.Spacing.l) {
+            SpeciesIllustrationView(species: viewModel.species, presentation: .page(artworkHeight))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
                 if let match = viewModel.match {
                     MatchStrengthBadge(strength: match.matchStrength)
                 }
                 Text(viewModel.species.commonName).font(.largeTitle.bold())
-                Text(viewModel.species.scientificName).font(.title3).italic().foregroundStyle(Color.appTextPrimary.opacity(0.85))
+                Text(viewModel.species.scientificName).font(.title3).italic().foregroundStyle(Color.appTextSecondary)
                 if let match = viewModel.match, match.taxonomicResolution != .species {
-                    Text("Taxonomic level: \(match.taxonomicResolution.rawValue.capitalized)").font(.caption).foregroundStyle(Color.appTextPrimary.opacity(0.85))
+                    Text("Taxonomic level: \(match.taxonomicResolution.rawValue.capitalized)").font(.caption).foregroundStyle(Color.appTextSecondary)
                 }
             }
-            .padding(AppTheme.Spacing.xl)
         }
-        .frame(minHeight: artworkHeight)
-        .clipShape(RoundedRectangle(cornerRadius: AppTheme.heroRadius, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: AppTheme.heroRadius, style: .continuous).strokeBorder(Color.appStroke, lineWidth: 1))
-        .shadow(color: Color.appAccent.opacity(0.35), radius: 20, y: 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     @ViewBuilder
@@ -291,25 +285,5 @@ private struct SourceSection: View {
             }
         }
         .accessibilityIdentifier("speciesSources")
-    }
-}
-
-/// Who took the photo, under which licence, with links to the photo's page and the licence,
-/// as CC BY and CC BY-NC require.
-private struct ImageCreditSection: View {
-    let image: BundledSpeciesImage
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-            Text(image.isPhoto ? "Photo" : "Image credit").font(.headline)
-            Text("© \(image.creatorName)").foregroundStyle(Color.appTextSecondary)
-            Text("\(image.licenseName) · \(image.sourceName)").font(.subheadline).foregroundStyle(Color.appTextSecondary)
-            HStack(spacing: AppTheme.Spacing.l) {
-                if let url = URL(string: image.sourceURL) { Link("Photo page", destination: url).font(.subheadline) }
-                if let url = URL(string: image.licenseURL) { Link("Licence", destination: url).font(.subheadline) }
-            }
-        }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("imageCredit")
     }
 }

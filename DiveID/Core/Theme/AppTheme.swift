@@ -22,6 +22,11 @@ extension Color {
 extension LinearGradient {
     /// The brand fill for primary actions and hero surfaces: deep accent into deep highlight.
     static var appBrand: LinearGradient { LinearGradient(colors: [.appAccentDeep, .appHighlightDeep], startPoint: .topLeading, endPoint: .bottomTrailing) }
+    /// Behind species illustrations: light enough that a black animal keeps its outline (at
+    /// least 3:1) and dark enough that a white one does (at least 5:1). Not part of any file.
+    static var appIllustrationPlate: LinearGradient {
+        LinearGradient(colors: [Color(red: 0.459, green: 0.384, blue: 0.549), Color(red: 0.396, green: 0.325, blue: 0.490)], startPoint: .top, endPoint: .bottom)
+    }
     /// Card fill: the surface color lifting slightly toward its top edge.
     static var appCard: LinearGradient { LinearGradient(colors: [.appSurfaceElevated, .appSurface], startPoint: .top, endPoint: .bottom) }
 }

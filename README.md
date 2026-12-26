@@ -136,7 +136,7 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   Saved sightings keep the refinement, and so do exports (CSV column
   `observation_details_added`) and backups.
 - **Dive Log** (Home → Dive Log, formerly Saved Identifications): dives newest first
-  (date, site, region, maximum depth, sighting count, first photo), then unassigned
+  (date, site, region, maximum depth, sighting count, first illustration), then unassigned
   sightings. Add or edit a dive; only the date is required, and depth, temperature and
   visibility are entered in metres/°C or feet/°F (a setting that defaults from the
   locale) and stored with their units. Deleting a dive keeps its sightings unassigned
@@ -164,7 +164,7 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   The import is one atomic write. Backups carry no photos: species pictures come from
   the installed app, and photo-search sightings keep only which reference matched.
 - **Field Guide:** browse the catalogue by animal group and ocean region, with a name
-  filter and a Has photo switch; saving from a species page needs no search.
+  filter; saving from a species page needs no search.
 - **"Was this right?"** after a search saves the diver's answer on the device, with
   separate optional consents; Share my feedback (Data Sources and Credits) exports
   consented records only. Nothing is sent automatically.
@@ -179,8 +179,9 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   ([calibration](Docs/HybridRankingContract.md#semantic-calibration)). The default
   remains BM25. The Debug strip says whether a search was served by BM25 or by the
   semantic fallback.
-- **Species images:** none. Every species shows the placeholder symbol until its new
-  illustration is approved ([contract](Docs/assets/ASSET_CONTRACT.md)). The 3,926 photos
+- **Species images:** none yet, so lists and species pages are text. The app is ready to
+  show illustrations as they are approved ([loader](Docs/assets/ILLUSTRATION_LOADER.md),
+  [contract](Docs/assets/ASSET_CONTRACT.md)). The 3,926 photos
   shown before 2026-12-26 are [archived](archive/legacy-species-images/README.md) and still
   serve photo recognition. Every species is exported for illustration in
   [exports/species](exports/species/README.md).

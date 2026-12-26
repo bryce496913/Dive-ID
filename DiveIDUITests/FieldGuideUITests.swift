@@ -10,7 +10,7 @@ final class FieldGuideUITests: XCTestCase {
         tap(app, app.buttons["fieldGuideGroup_shark"])
         let first = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'fieldGuideSpecies_'")).firstMatch
         XCTAssertTrue(first.waitForExistence(timeout: 10))
-        XCTAssertTrue(first.label.hasSuffix(", photo") || first.label.hasSuffix(", illustration"), "VoiceOver says photo or illustration: \(first.label)")
+        XCTAssertFalse(first.label.contains("photo") || first.label.contains("picture"), "a missing picture isn't announced: \(first.label)")
         tap(app, first)
         let save = app.buttons["toggleSaved"]
         XCTAssertTrue(save.waitForExistence(timeout: 5), "the existing species page, with Save")
@@ -52,7 +52,7 @@ final class FieldGuideUITests: XCTestCase {
         field.typeText("Holacanthus ciliaris")
         let row = app.buttons["fieldGuideSpecies_\(queenAngelfish)"]
         XCTAssertTrue(row.waitForExistence(timeout: 5))
-        XCTAssertTrue(row.label.contains("Queen Angelfish") && row.label.hasSuffix("photo"), row.label)
+        XCTAssertTrue(row.label.contains("Queen Angelfish") && row.label.contains("Holacanthus ciliaris"), row.label)
         XCTAssertEqual(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'fieldGuideSpecies_'")).count, 1)
     }
 
