@@ -57,7 +57,7 @@ identification data. The two never share a record field or a folder. See the
 | Pass | Work | Status | Waits for |
 |---|---|---|---|
 | CC-001 | Repository audit and collaboration foundation | Complete, merged 2026-12-26 | – |
-| CC-002 | Finalize asset contract and application requirements | Complete, merged 2026-12-26. Contract 1.0; Codex's comments still open | – |
+| CC-002 | Finalize asset contract and application requirements | Complete, merged 2026-12-26. Contract 1.0; Codex's comments partly in | – |
 | CC-002A | Remove species photos from the app; export the whole catalogue | Complete, awaiting owner review | – |
 | CC-003 | Illustration loading and fallback support | Not started | CC-002A. Can use a test drawing. First step: prove WebP on an iPhone |
 | CC-004 | Approved test collection integration | Not started | CC-003, CC-005, and CX-005 approved |
@@ -70,8 +70,8 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 
 | Pass | Work | Status | Waits for |
 |---|---|---|---|
-| CX-001 | Image pipeline and art direction foundation | Not in the repository as of CC-002A | Codex to push it |
-| CX-002 | Generation templates and visual QA framework | Not started | CX-001 |
+| CX-001 | Image pipeline and art direction foundation | Complete | Nothing |
+| CX-002 | Generation templates and visual QA framework | Partial, dry runs only | CX-001 |
 | CX-003 | Initial art direction concepts | Not started | CX-002; owner: reference-photo use (D-CC-09), storage (D-CC-12) |
 | CX-004 | Selected art direction refinement | Not started | CX-003; owner chooses a direction |
 | CX-005 | Representative species test collection | Not started | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
@@ -81,7 +81,7 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 
 ## What can run at the same time
 
-- **Now:** CX-001 and CX-002, starting from `exports/species/`. They need nothing else from the application. Any outstanding
+- **Now:** Codex's work, starting from `exports/species/`. It needs nothing else from the application. Any outstanding
   application work above can run beside them.
 - **After CC-002 merges:** CC-003 and CC-005 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
 - **Meeting points:** CC-002 (contract agreed), CC-004 (first approved art in the app) and

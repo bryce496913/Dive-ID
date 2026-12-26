@@ -1,0 +1,95 @@
+{
+  "identity": {
+    "speciesID": "50020f47-9605-5ed9-bb79-7a2e43db22b9",
+    "acceptedName": "Taeniura lymma",
+    "commonName": "Ribbontail stingray",
+    "family": "Dasyatidae",
+    "genus": "Taeniura",
+    "synonyms": null,
+    "taxonomy": "verified"
+  },
+  "variant": {
+    "id": "default",
+    "stage": "adult",
+    "sex": null,
+    "phase": null,
+    "geography": null,
+    "morph": null,
+    "other": null
+  },
+  "morphology": {
+    "bodyShape": null,
+    "depth": null,
+    "head": null,
+    "mouth": null,
+    "eye": null,
+    "dorsal": null,
+    "anal": null,
+    "pelvic": null,
+    "pectoral": null,
+    "caudal": null,
+    "structures": null
+  },
+  "coloration": {
+    "primary": "brown in observation",
+    "secondary": null,
+    "head": null,
+    "body": null,
+    "barCount": null,
+    "stripeDirection": null,
+    "spots": "blue over visible disc",
+    "fins": null,
+    "tail": null,
+    "diagnostics": "blue spots"
+  },
+  "identification": {
+    "distinguish": null,
+    "similar": null,
+    "differences": null,
+    "avoid": null,
+    "variation": null,
+    "uncertainties": null
+  },
+  "references": [
+    {
+      "id": "FishBase:SpecCode:5399",
+      "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=5399",
+      "title": "FishBase (v26.06) / Taeniura lymma",
+      "type": "catalogue",
+      "reliability": "Global verified record at 6725914, upstream not independently rechecked",
+      "stage": null,
+      "geography": null,
+      "usage": "Factual extraction only. Retain credit.",
+      "date": "2026-12-26",
+      "scope": "Identity and catalogue traits. Stage is a requested target."
+    },
+    {
+      "id": "inaturalist:photo:245496765",
+      "url": "https://www.inaturalist.org/photos/245496765",
+      "title": "DZIVULA GUBE / Taeniura lymma",
+      "type": "visual",
+      "reliability": "Single bundled 400px observation, stage undetermined",
+      "stage": null,
+      "geography": null,
+      "usage": "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ view only",
+      "date": "2026-12-26",
+      "scope": "Visible colours and broad markings only"
+    }
+  ],
+  "review": {
+    "status": "partial",
+    "conflicts": "Generic rounded tail label cannot resolve ray tail anatomy",
+    "missing": "Full dorsal disc, complete tail and spine placement",
+    "humanReview": "Required before generation",
+    "reviewer": null,
+    "readiness": "blocked"
+  },
+  "presentation": {
+    "group": "ray",
+    "view": "dorsal",
+    "orientation": "head up",
+    "posture": "disc relaxed",
+    "canvas": "4:3",
+    "override": null
+  }
+}

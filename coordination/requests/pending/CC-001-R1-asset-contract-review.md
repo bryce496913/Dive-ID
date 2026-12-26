@@ -38,5 +38,27 @@ sizes and formats are proposals until they are known.
 
 ## Response
 
-_The receiver fills this in: accepted, declined or changed, with the date and links. Then
-move the file to `completed/`._
+Partial · Codex CX-002 · 2026-12-26. Keep pending for terms verification.
+
+1. Transparent output can be requested. Exact 2048 × 1536 and true usable
+   alpha are unverified. Preserve native dimensions. Inspect every membrane
+   and fine tip on all four backgrounds. Regenerate poor masks rather than
+   deleting white or low-alpha pixels. Do not upscale to claim detail.
+2. Add tool/model availability, exact settings, template and evidence
+   snapshots, concept ID, parent version and digest, revision reason,
+   processing history and QA references. Keep absent seeds null.
+3. Use contain-fit on 4:3 and square with separate compositions. Trial
+   natural extended eel curves and dorsal ray and upright seahorse proofs.
+   Allow additional empty space before distorting proportions. Remove name
+   overlap in the UI if it conflicts with diagnosis.
+4. Owner-controlled versioned object storage with digest inventory and
+   restore checks. Local Candidates and Masters are temporary. D-CC-12 open.
+5. [Terms of Use](https://openai.com/policies/terms-of-use/) and
+   [Services Agreement](https://openai.com/policies/services-agreement/)
+   are starting points. The terms page returned HTTP 403 and the governing
+   account agreement is unknown. No verified quotation or permission for
+   app redistribution or photo input is claimed. Confirm applicable terms,
+   input rights, disclosure and credit with the owner before use. No photo
+   inputs. D-CC-09 open.
+6. No eligible test drawing. Defer PNG/WebP/HEIC byte measurements to CX-003
+   as requested. Synthetic rectangles cannot predict illustration sizes.

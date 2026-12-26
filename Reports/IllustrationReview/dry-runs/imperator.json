@@ -1,0 +1,31 @@
+{
+  "promptVersion": "cx002.1",
+  "styleVersion": "marine-naturalist-v1",
+  "concept": "baseline",
+  "templateVersion": "groups-v1/ornate",
+  "speciesID": "90968fc5-1e85-5e26-a844-69f7d1bfdc5d",
+  "variant": "juvenile",
+  "assetID": "illus:90968fc5-1e85-5e26-a844-69f7d1bfdc5d:juvenile:lateral",
+  "evidence": [
+    "FishBase:SpecCode:6504"
+  ],
+  "mode": "experiment",
+  "readiness": "BLOCKED",
+  "warnings": [
+    "Missing visual evidence",
+    "No stage-matched visual evidence",
+    "Missing morphology.bodyShape",
+    "Missing morphology.structures",
+    "Missing coloration.diagnostics",
+    "Missing identification.distinguish",
+    "Independent evidence review incomplete",
+    "Bundled striped adult-like photograph does not support juvenile pattern",
+    "Juvenile-specific stripe paths, caudal outline and lookalike key",
+    "Resolve or justify non-applicability: bodyShape, depth, head, mouth, eye, dorsal, anal, pelvic, pectoral, caudal, structures, secondary, head, body, barCount, stripeDirection, spots, fins, tail, diagnostics",
+    "Resolve age and local pattern"
+  ],
+  "approval": null,
+  "prompt": "A Style: Modern marine identification plate. Preserve true proportions, natural posture, species colours, realistic eyes, fine fins and translucent membranes where present. Use controlled anatomical surface texture, soft neutral light from upper left, subtle dimensional shading and clean contours. Readable at 44 pt with consistent rich detail at full size. Premium natural-history illustration in refined digital paint, with species-appropriate skin or scales.\nB Anatomy: butterflyfish and angelfish. Expose where supported: eye band and fin tips. Review task: map facial marks and ocelli. Species evidence overrides the group.\nC Identity: Pomacanthus imperator — Emperor angelfish\nD Diagnostics: . primary=black, blue and white. Diagnostic comparison unresolved.\nE Variant: id=juvenile, stage=juvenile\nF Composition: group=ornate, view=lateral, orientation=left, posture=level, canvas=4:3. Single complete animal. Fit without stretching or flipping. Target 8% minimum-axis end clearance, at least 5% all sides. Preserve delicate tips. Keep diagnostic features clear of lower-third overlay or flag a layout conflict.\nG Exclusions: No cartoon or mascot styling, human expressions, enlarged eyes, generic fish anatomy, smoothing, toy plastic, excessive gloss, contrast or saturation, cinematic light, blue cast, scenery, particles, bubbles, cast shadows, labels, typography, watermark, measurement graphics, borders or frames. Avoid adult marks on juveniles. Do not apply adult yellow stripes. Never infer unknown traits.\nH Output: Transparent 8-bit sRGB RGBA PNG. Master 2048 × 1536 target, display 1200 × 900, separately fit 300 × 300 thumbnail. No cropping.\nI Style anchors: None. No photo inputs.\nJ Revision: Initial exploration.",
+  "promptSHA256": "0c4c858974fc8f22d7f179ea8806497de168ffea622c5900cd1581426be41456",
+  "inputsSHA256": "e2083f5e3a280f70de1f498c9e157ceadd3ae77452d08a80195d65e1e18472d2"
+}

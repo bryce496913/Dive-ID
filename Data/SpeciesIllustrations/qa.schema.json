@@ -1,0 +1,156 @@
+{
+  "type": "object",
+  "required": [
+    "assetID",
+    "assetVersion",
+    "sha256",
+    "checks"
+  ],
+  "properties": {
+    "assetID": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assetVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "domain",
+          "criterion",
+          "status",
+          "level",
+          "reviewer",
+          "date",
+          "evidence",
+          "observation",
+          "severity",
+          "action"
+        ],
+        "properties": {
+          "domain": {
+            "enum": [
+              "technical",
+              "visual",
+              "science"
+            ]
+          },
+          "criterion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "REVIEW_REQUIRED",
+              "NOT_APPLICABLE",
+              "NOT_TESTED"
+            ]
+          },
+          "level": {
+            "enum": [
+              "automated",
+              "AI-assisted",
+              "human visual",
+              "specialist",
+              null
+            ]
+          },
+          "reviewer": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "observation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              null,
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "action": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "status": {
+              "enum": [
+                "PASS",
+                "FAIL",
+                "REVIEW_REQUIRED",
+                "NOT_APPLICABLE"
+              ]
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "level": {
+              "enum": [
+                "automated",
+                "AI-assisted",
+                "human visual",
+                "specialist"
+              ]
+            },
+            "reviewer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "date": {
+              "type": "string",
+              "minLength": 1
+            },
+            "observation": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,30 @@
+{
+  "promptVersion": "cx002.1",
+  "styleVersion": "marine-naturalist-v1",
+  "concept": "B",
+  "templateVersion": "groups-v1/reef",
+  "speciesID": "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207",
+  "variant": "default",
+  "assetID": "illus:7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207:default:lateral",
+  "evidence": [
+    "FishBase:SpecCode:6509",
+    "inaturalist:photo:6466409"
+  ],
+  "mode": "experiment",
+  "readiness": "BLOCKED",
+  "warnings": [
+    "No stage-matched visual evidence",
+    "Unresolved lookalike comparison",
+    "Missing morphology.structures",
+    "Missing identification.distinguish",
+    "Independent evidence review incomplete",
+    "Adult lateral band map, borders, head and fin geometry, distinction from A. percula",
+    "Frontal view obscures band positions. Fin counts are reference ranges only.",
+    "Resolve or justify non-applicability: depth, head, eye, pelvic, pectoral, caudal, structures, head, barCount, stripeDirection, spots, fins, tail",
+    "Resolve depth and tail profile"
+  ],
+  "approval": null,
+  "prompt": "A Style: Modern marine identification plate. Preserve true proportions, natural posture, species colours, realistic eyes, fine fins and translucent membranes where present. Use controlled anatomical surface texture, soft neutral light from upper left, subtle dimensional shading and clean contours. Readable at 44 pt with consistent rich detail at full size. Modern premium field guide. Refined digital painting, clean detailed surfaces, balanced modelling and controlled natural contrast for mobile readability.\nB Anatomy: standard reef fish. Expose where supported: snout to tail and fin bases. Review task: compare mouth and dorsal origins. Species evidence overrides the group.\nC Identity: Amphiprion ocellaris — Clown anemonefish\nD Diagnostics: bodyShape=compressed, mouth=terminal, dorsal=10–11 spines and 13–17 soft rays, anal=2 spines and 11–13 soft rays. primary=orange, secondary=white, body=white bands, diagnostics=white banding and fin edge pattern. Diagnostic comparison unresolved.\nE Variant: id=default, stage=adult, morph=orange and white target\nF Composition: group=reef, view=lateral, orientation=left, posture=horizontal glide, canvas=4:3. Single complete animal. Fit without stretching or flipping. Target 8% minimum-axis end clearance, at least 5% all sides. Preserve delicate tips. Keep diagnostic features clear of lower-third overlay or flag a layout conflict.\nG Exclusions: No cartoon or mascot styling, human expressions, enlarged eyes, generic fish anatomy, smoothing, toy plastic, excessive gloss, contrast or saturation, cinematic light, blue cast, scenery, particles, bubbles, cast shadows, labels, typography, watermark, measurement graphics, borders or frames. Avoid extra fins. Do not substitute percula or a designer morph. Never infer unknown traits.\nH Output: Transparent 8-bit sRGB RGBA PNG. Master 2048 × 1536 target, display 1200 × 900, separately fit 300 × 300 thumbnail. No cropping.\nI Style anchors: None. No photo inputs.\nJ Revision: Initial exploration.",
+  "promptSHA256": "9a0d56d47cd9ff70596e7980d70b1b028842295d4a28357f55c8df0d63fc01a0",
+  "inputsSHA256": "566f6e337344cac897b5cde815b4fd5fa844388aaa399c1555eb0aab5d6fc4ad"
+}

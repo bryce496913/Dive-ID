@@ -54,6 +54,7 @@ record: correct it with a dated note, don't rewrite it later.
 | `Tools/AssetContract/` | Claude Code | Schemas, validator, examples, fixtures. Codex runs it and asks for changes with a request |
 | `Tools/SpeciesExport/`, `exports/species/` | Claude Code | Generated; never edited by hand. Codex reads them and sends data corrections as requests |
 | `archive/` | Claude Code | Retired species photos and their credits. Not in the app; don't delete |
+| `art-pipeline/` | Codex | CX-001's audit, pilot list and templates |
 | `Tools/SpeciesIllustrations/` | Codex | Tooling and its tests |
 | `Data/SpeciesIllustrations/` (except `Integration/`) | Codex | Production records (generation progress), prompts, style files. The species export never writes here |
 | `Data/SpeciesIllustrations/Integration/` | Claude Code | Integration records: `integrated`, `verified` |

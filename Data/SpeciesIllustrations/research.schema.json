@@ -1,0 +1,540 @@
+{
+  "type": "object",
+  "required": [
+    "identity",
+    "variant",
+    "morphology",
+    "coloration",
+    "identification",
+    "review",
+    "presentation",
+    "references"
+  ],
+  "properties": {
+    "identity": {
+      "type": "object",
+      "required": [
+        "speciesID",
+        "acceptedName",
+        "commonName",
+        "family",
+        "genus",
+        "synonyms",
+        "taxonomy"
+      ],
+      "properties": {
+        "speciesID": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acceptedName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commonName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "genus": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "synonyms": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "taxonomy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "variant": {
+      "type": "object",
+      "required": [
+        "id",
+        "stage",
+        "sex",
+        "phase",
+        "geography",
+        "morph",
+        "other"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "sex": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "phase": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "geography": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "morph": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "other": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "morphology": {
+      "type": "object",
+      "required": [
+        "bodyShape",
+        "depth",
+        "head",
+        "mouth",
+        "eye",
+        "dorsal",
+        "anal",
+        "pelvic",
+        "pectoral",
+        "caudal",
+        "structures"
+      ],
+      "properties": {
+        "bodyShape": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "depth": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "head": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "mouth": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "eye": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "dorsal": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "anal": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "pelvic": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "pectoral": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "caudal": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "structures": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "coloration": {
+      "type": "object",
+      "required": [
+        "primary",
+        "secondary",
+        "head",
+        "body",
+        "barCount",
+        "stripeDirection",
+        "spots",
+        "fins",
+        "tail",
+        "diagnostics"
+      ],
+      "properties": {
+        "primary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "secondary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "head": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "body": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "barCount": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "stripeDirection": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "spots": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "fins": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "tail": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "diagnostics": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "identification": {
+      "type": "object",
+      "required": [
+        "distinguish",
+        "similar",
+        "differences",
+        "avoid",
+        "variation",
+        "uncertainties"
+      ],
+      "properties": {
+        "distinguish": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "similar": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "differences": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "avoid": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "variation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "uncertainties": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "conflicts",
+        "missing",
+        "humanReview",
+        "reviewer",
+        "readiness"
+      ],
+      "properties": {
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "conflicts": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "missing": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "humanReview": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "readiness": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "presentation": {
+      "type": "object",
+      "required": [
+        "group",
+        "view",
+        "orientation",
+        "posture",
+        "canvas",
+        "override"
+      ],
+      "properties": {
+        "group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "view": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orientation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "posture": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canvas": {
+          "type": "string",
+          "minLength": 1
+        },
+        "override": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "url",
+          "title",
+          "type",
+          "reliability",
+          "stage",
+          "geography",
+          "usage",
+          "date",
+          "scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reliability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stage": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "geography": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "usage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "date": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
