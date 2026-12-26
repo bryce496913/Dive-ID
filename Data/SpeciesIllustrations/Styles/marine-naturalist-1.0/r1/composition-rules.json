@@ -1,0 +1,169 @@
+{
+  "marginLongEdge": [
+    0.03,
+    0.06
+  ],
+  "occupancyLongEdge": [
+    0.88,
+    0.94
+  ],
+  "ratios": {
+    "landscape": [
+      1.1,
+      3
+    ],
+    "elongated": [
+      2.5,
+      4
+    ],
+    "square": [
+      0.8,
+      1.25
+    ],
+    "upright": [
+      0.25,
+      0.9
+    ],
+    "dorsal": null,
+    "complex": null
+  },
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "groups": {
+    "reef": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "deep": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "disc": {
+      "presentationGroup": "square",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "long": {
+      "presentationGroup": "elongated",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "benthic": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "predator": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "labroid": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "ornate": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "tang": {
+      "presentationGroup": "landscape",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "puffer": {
+      "presentationGroup": "landscape",
+      "material": "Respect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps."
+    },
+    "trigger": {
+      "presentationGroup": "landscape",
+      "material": "Distinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue."
+    },
+    "spiny": {
+      "presentationGroup": "complex",
+      "material": "Distinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue."
+    },
+    "irregular": {
+      "presentationGroup": "square",
+      "material": "Respect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps."
+    },
+    "flat": {
+      "presentationGroup": "dorsal",
+      "material": "Use fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light."
+    },
+    "moray": {
+      "presentationGroup": "elongated",
+      "material": "Respect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps."
+    },
+    "eel": {
+      "presentationGroup": "elongated",
+      "material": "Respect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps."
+    },
+    "horse": {
+      "presentationGroup": "upright",
+      "material": "Follow documented bony rings, ridges and appendages. Do not substitute ordinary scales."
+    },
+    "pipe": {
+      "presentationGroup": "elongated",
+      "material": "Follow documented bony rings, ridges and appendages. Do not substitute ordinary scales."
+    },
+    "shark": {
+      "presentationGroup": "landscape",
+      "material": "Matte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales."
+    },
+    "ray": {
+      "presentationGroup": "dorsal",
+      "material": "Matte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales."
+    },
+    "turtle": {
+      "presentationGroup": "landscape",
+      "material": "Follow scute seams and shell curvature with broad reflections. Respect leathery shells and flexible flipper skin."
+    },
+    "slug": {
+      "presentationGroup": "landscape",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "octopus": {
+      "presentationGroup": "complex",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "squid": {
+      "presentationGroup": "landscape",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "shrimp": {
+      "presentationGroup": "complex",
+      "material": "Segment chitin at actual joints. Preserve antennae and translucent edges. Show internal forms only where visible."
+    },
+    "crab": {
+      "presentationGroup": "complex",
+      "material": "Segment chitin at actual joints. Preserve antennae and translucent edges. Show internal forms only where visible."
+    },
+    "lobster": {
+      "presentationGroup": "complex",
+      "material": "Segment chitin at actual joints. Preserve antennae and translucent edges. Show internal forms only where visible."
+    },
+    "holothurian": {
+      "presentationGroup": "landscape",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "urchin": {
+      "presentationGroup": "square",
+      "material": "Trace shell sculpture or spine roots with localized highlights. No fish skin."
+    },
+    "worm": {
+      "presentationGroup": "landscape",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "jelly": {
+      "presentationGroup": "upright",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "tunicate": {
+      "presentationGroup": "landscape",
+      "material": "Model soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss."
+    },
+    "horseshoe": {
+      "presentationGroup": "landscape",
+      "material": "Segment chitin at actual joints. Preserve antennae and translucent edges. Show internal forms only where visible."
+    },
+    "shell": {
+      "presentationGroup": "square",
+      "material": "Trace shell sculpture or spine roots with localized highlights. No fish skin."
+    }
+  }
+}

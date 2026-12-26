@@ -139,6 +139,7 @@ known gaps in the data. [Its README](exports/species/README.md) explains the fil
   outside `DiveID/`, because Xcode bundles everything in that folder.
 
 ## Codex notes
+For illustration work read Docs/assets/MASTER_STYLE.md and art-pipeline/AGENTS.md. Preserve the owner-selected hybrid direction and inspect the designated master before generation.
 
 For every code change, push a review branch and open or update a GitHub pull request targeting `main` for owner review. Leave merging to the owner.
 

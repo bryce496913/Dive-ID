@@ -1,6 +1,6 @@
 # Premium natural-history marine illustration
 
-**marine-naturalist-v1 · proposed, awaiting owner review of examples**
+**Active direction — Hybrid (D-CX-01).** Follow the [master specification](MASTER_STYLE.md). D-CX-02 selects CX-003 B as the exact master. The original field-guide guidance below remains historical where superseded.
 
 Aim for a modern field encyclopedia. Paint believable volume within the
 silhouette, with soft neutral light from above, restrained contrast, natural

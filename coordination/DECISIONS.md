@@ -49,3 +49,11 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 In the CX-003 review, Bryce chose “Hybrid — Combine selected characteristics”.
 This selects a direction for CX-004. The precise blend remains open. No
 illustration, style anchor or production revision has been approved.
+
+## D-CX-02
+
+2026-12-26 · Owner answered “Yes” to the proposed Hybrid with CX-003 B
+as master. B governs rendering and clarity, C natural pigment, eyes and
+fin transmission, A restrained painted detail and D crisp edges and
+readability. Anatomy follows each species. This selects the art reference
+only. No species release or production sign-off.

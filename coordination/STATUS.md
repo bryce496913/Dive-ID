@@ -20,8 +20,8 @@ image. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-[CX-003](handovers/codex/CX-003.md) generated four exploratory concepts.
-The owner selected a hybrid for refinement (D-CX-01). Confirm the mix before
-CX-004. The [comparison](../Reports/IllustrationReview/CX-003/review/README.md)
-remains unapproved. CC-002A now confirms the same clownfish UUID. Resolve
-lateral evidence, master resolution, alpha margins and rights before production.
+[CX-004](handovers/codex/CX-004.md) Hybrid B r1 selected under D-CX-02.
+Three [studies and comparisons](../Reports/IllustrationReview/CX-004/) ready for review.
+The [prior comparison](../Reports/IllustrationReview/CX-003/review/README.md)
+and [15-species shortlist](../Reports/IllustrationReview/CX-004/CX-005-pilot.json)
+are available. No production approvals. CX-005 has not started.
