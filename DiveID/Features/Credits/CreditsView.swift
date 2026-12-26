@@ -47,10 +47,10 @@ struct CreditsView: View {
                     }
                     .accessibilityIdentifier("photoCredits")
                 }
-                if !illustrations.speciesIDs.isEmpty {
+                if !illustrations.isEmpty {
                     CreditsCard {
                         Text("Species illustrations").font(.headline)
-                        Text(AppCopy.illustrationNotice).foregroundStyle(Color.appTextSecondary)
+                        Text(illustrations.hasPilots ? AppCopy.pilotIllustrationNotice : AppCopy.illustrationNotice).foregroundStyle(Color.appTextSecondary)
                     }
                     .accessibilityIdentifier("illustrationNotice")
                 }

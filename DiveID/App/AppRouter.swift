@@ -14,6 +14,9 @@ enum AppRoute: Hashable {
     case fieldGuide
     case fieldGuideGroup(id: String)
     case dive(id: UUID)
+#if DEBUG
+    case pilotIllustrations
+#endif
 }
 
 @MainActor @Observable

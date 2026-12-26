@@ -34,6 +34,10 @@ class DeviceReleaseSettingsTests(unittest.TestCase):
             shutil.copytree(ROOT / 'DiveIDTests/Fixtures/IdentificationPacks/Caribbean', app / 'IdentificationPacks/Caribbean')
             with self.assertRaisesRegex(ValueError, 'Retired pack files are in the app'):
                 validate_product(settings, app, generate())
+            shutil.rmtree(app / 'IdentificationPacks/Caribbean')
+            shutil.copytree(ROOT / 'Data/SpeciesIllustrations/Integration/PilotIllustrations', app / 'PilotIllustrations')
+            with self.assertRaisesRegex(ValueError, 'Unapproved pilot illustrations are in the app'):
+                validate_product(settings, app, generate())
 
     def settings(self, **changes):
         return [{'target': 'DiveID', 'buildSettings': dict(

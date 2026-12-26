@@ -1098,8 +1098,8 @@ final class OfflineCatalogHardeningTests: XCTestCase {
             sourceURL: "https://www.inaturalist.org/photos/1", licenseName: "CC BY 4.0", licenseURL: "https://creativecommons.org/licenses/by/4.0/")
         species.bundledImage = retired
         XCTAssertFalse(SpeciesIllustrations(store: SpeciesIllustrationStore()).contains(species))
-        for presentation in [SpeciesIllustrationView.Presentation.row(58), .page(280)] {
-            _ = SpeciesIllustrationView(species: species, presentation: presentation).body
+        for presentation in [SpeciesIllustrationView.Presentation.row(58), .page] {
+            _ = SpeciesIllustrationView(species: species.id, presentation: presentation).body
         }
         let saved = try JSONDecoder().decode(Species.self, from: JSONEncoder().encode(species))
         XCTAssertEqual(saved.bundledImage, retired)

@@ -56,6 +56,15 @@ struct IllustrationPack: Sendable {
             .flatMap { try? JSONDecoder().decode(Version.self, from: $0) }
         return IllustrationPack(directory: global?.appendingPathComponent("Illustrations", isDirectory: true), cataloguePackVersion: version?.packVersion)
     }
+
+#if DEBUG
+    /// The CX-005 pilot candidates (Tools/PilotIllustrations). Xcode copies the folder into
+    /// Debug builds only.
+    static func pilot(in bundle: Bundle = .main) -> IllustrationPack {
+        IllustrationPack(directory: bundle.resourceURL?.appendingPathComponent("PilotIllustrations", isDirectory: true),
+                         cataloguePackVersion: bundled(in: bundle).cataloguePackVersion, eligibility: .pilot)
+    }
+#endif
 }
 
 /// Finds, decodes and keeps species illustrations. The only place the app does so.
@@ -64,18 +73,20 @@ struct IllustrationPack: Sendable {
 /// illustration costs a dictionary lookup. Nothing here can throw into the catalogue,
 /// search or identification, and nothing uses the network.
 actor SpeciesIllustrationStore {
-    private struct Key: Hashable { let assetID: String; let revision: Int; let rendition: IllustrationRendition }
+    private typealias Source = (pack: IllustrationPack, library: SpeciesIllustrationLibrary)
+    /// `source` keeps an approved revision apart from a pilot candidate with the same number.
+    private struct Key: Hashable { let source: Int; let assetID: String; let revision: Int; let rendition: IllustrationRendition }
     private struct Flight { let id: UUID; let task: Task<Outcome, Never>; var waiters: Int }
 
     enum Failure: Error, Hashable, Sendable {
-        case missing, unreadable, corrupt, unsupportedFormat, decodeFailed, cancelled
+        case missing, unreadable, corrupt, checksumMismatch, unsupportedFormat, decodeFailed, cancelled
 
         /// Trying again can't help until the app or the pack changes.
         var isPermanent: Bool { self != .unreadable && self != .cancelled }
         var state: SpeciesIllustrationState {
             switch self {
             case .missing: .resourceUnavailable
-            case .corrupt, .unsupportedFormat, .decodeFailed: .invalidAsset
+            case .corrupt, .checksumMismatch, .unsupportedFormat, .decodeFailed: .invalidAsset
             case .unreadable, .cancelled: .recoverableFailure
             }
         }
@@ -84,6 +95,7 @@ actor SpeciesIllustrationStore {
             case .missing: .resourceMissing
             case .unreadable, .cancelled: .resourceUnreadable
             case .corrupt: .resourceCorrupt
+            case .checksumMismatch: .checksumMismatch
             case .unsupportedFormat: .unsupportedFormat
             case .decodeFailed: .decodeFailed
             }
@@ -96,10 +108,10 @@ actor SpeciesIllustrationStore {
         let problems: [IllustrationDiagnostic]
     }
 
-    private let makePack: @Sendable () -> IllustrationPack
+    private let makePacks: @Sendable () -> [IllustrationPack]
     private let decoder: any IllustrationDecoding
     private let log: @Sendable (IllustrationDiagnostic) -> Void
-    private var opening: Task<(IllustrationPack, SpeciesIllustrationLibrary), Never>?
+    private var opening: Task<[Source], Never>?
     private var images: ByteLimitedCache<Key, IllustrationImage>
     private var flights: [Key: Flight] = [:]
     /// Files known to be bad. At most one per listed file and size; a species with no
@@ -111,39 +123,58 @@ actor SpeciesIllustrationStore {
     /// Enough for every problem worth reading, so a broken pack can't fill memory with reports.
     private static let diagnosticLimit = 200
 
-    init(pack: @escaping @Sendable () -> IllustrationPack = { .bundled() }, decoder: any IllustrationDecoding = ImageIOIllustrationDecoder(),
+    /// The first pack that has a picture wins, so approved illustrations go first.
+    init(packs: @escaping @Sendable () -> [IllustrationPack] = { [.bundled()] }, decoder: any IllustrationDecoding = ImageIOIllustrationDecoder(),
          cacheByteLimit: Int = SpeciesIllustrationStore.cacheByteLimit, log: @escaping @Sendable (IllustrationDiagnostic) -> Void = IllustrationLog.write) {
-        makePack = pack
+        makePacks = packs
         self.decoder = decoder
         self.log = log
         images = ByteLimitedCache(limit: cacheByteLimit)
     }
 
-    /// The species that have an illustration to show, which screens read once.
-    func illustratedSpeciesIDs() async -> Set<UUID> { await open().1.illustratedSpeciesIDs }
+    /// Each illustrated species' primary illustration, which screens read once: whether
+    /// there is one, and its shape, are then known before anything loads.
+    func primaries() async -> [UUID: SpeciesIllustration] {
+        await open().reduce(into: [:]) { found, source in
+            for species in source.library.illustratedSpeciesIDs where found[species] == nil { found[species] = source.library.primary(of: species) }
+        }
+    }
 
-    func resolve(_ request: SpeciesIllustrationRequest) async -> SpeciesIllustrationLibrary.Resolution { await open().1.resolve(request) }
+    /// The pilot candidates in the reviewers' order.
+    func pilots() async -> [SpeciesIllustration] {
+        await open().flatMap { $0.library.assets.values.joined() }.filter { $0.pilot != nil }.sorted { $0.pilot!.number < $1.pilot!.number }
+    }
+
+    /// The variant asked for from any pack, before a labelled stand-in from any.
+    private static func resolve(_ request: SpeciesIllustrationRequest, in sources: [Source]) -> (source: Int, asset: SpeciesIllustration, label: String?)? {
+        for allowsStandIn in request.allowsLabelledPrimary && request.variant != nil ? [false, true] : [false] {
+            var request = request
+            request.allowsLabelledPrimary = allowsStandIn
+            for (index, source) in sources.enumerated() {
+                if case .asset(let asset, let label) = source.library.resolve(request) { return (index, asset, label) }
+            }
+        }
+        return nil
+    }
 
     /// Reports illustrations of species the catalogue doesn't have. They are never shown,
     /// because nothing asks for them, but one means the wrong pack was built.
     func checkSpecies(against catalogue: Set<UUID>) async {
-        let library = await open().1
-        for species in library.assets.keys where !catalogue.contains(species) { report(.init(code: .unknownSpecies, speciesID: species)) }
+        for species in await open().flatMap(\.library.assets.keys) where !catalogue.contains(species) { report(.init(code: .unknownSpecies, speciesID: species)) }
     }
 
     /// The picture for a request, from memory if it is there. A thumbnail falls back to the
     /// scaled display image, and a middling size to the thumbnail; a full-size page never
     /// shows an enlarged thumbnail.
     func load(_ request: SpeciesIllustrationRequest) async -> SpeciesIllustrationState {
-        let (pack, library) = await open()
+        let sources = await open()
         guard !Task.isCancelled else { return .recoverableFailure }
-        let asset: SpeciesIllustration, label: String?
-        switch library.resolve(request) {
-        case .asset(let found, let text): (asset, label) = (found, text)
-        case .unassigned: return library.status == .unsupportedVersion ? .unsupportedVersion : .unassigned
-        case .variantUnavailable: return library.status == .unsupportedVersion ? .unsupportedVersion : .variantUnavailable
+        guard let (index, asset, label) = Self.resolve(request, in: sources) else {
+            if sources.contains(where: { $0.library.status == .unsupportedVersion }) { return .unsupportedVersion }
+            return request.variant == nil ? .unassigned : .variantUnavailable
         }
-        let key = Key(assetID: asset.assetID, revision: asset.revision, rendition: request.rendition)
+        let pack = sources[index].pack
+        let key = Key(source: index, assetID: asset.assetID, revision: asset.revision, rendition: request.rendition)
         if let image = images[key] { return .loaded(.init(asset: asset, image: image, label: label)) }
         if let failure = failures[key] { return failure.state }
 
@@ -153,7 +184,7 @@ actor SpeciesIllustrationStore {
         } else {
             let decoder = decoder
             flight = Flight(id: UUID(), task: Task.detached(priority: .userInitiated) {
-                Self.read(asset, request.rendition, in: pack.directory, decoder: decoder)
+                Self.read(asset, request.rendition, in: pack, decoder: decoder)
             }, waiters: 0)
             flights[key] = flight
         }
@@ -188,16 +219,17 @@ actor SpeciesIllustrationStore {
         if flights[key]?.waiters == 0 { flights[key]?.task.cancel(); flights[key] = nil }
     }
 
-    private func open() async -> (IllustrationPack, SpeciesIllustrationLibrary) {
+    private func open() async -> [Source] {
         if let opening { return await opening.value }
-        let task = Task.detached(priority: .userInitiated) { [makePack] in
-            let pack = makePack()
-            let data = pack.directory.flatMap { try? Data(contentsOf: $0.appendingPathComponent("IllustrationManifest.json")) }
-            return (pack, SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: pack.cataloguePackVersion, eligibility: pack.eligibility))
+        let task = Task.detached(priority: .userInitiated) { [makePacks] in
+            makePacks().map { pack -> Source in
+                let data = pack.directory.flatMap { try? Data(contentsOf: $0.appendingPathComponent("IllustrationManifest.json")) }
+                return (pack, SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: pack.cataloguePackVersion, eligibility: pack.eligibility))
+            }
         }
         opening = task
         let opened = await task.value
-        for problem in opened.1.diagnostics { report(problem) }
+        for problem in opened.flatMap(\.library.diagnostics) { report(problem) }
         return opened
     }
 
@@ -209,7 +241,7 @@ actor SpeciesIllustrationStore {
 
     // MARK: Files, off the actor
 
-    private static func read(_ asset: SpeciesIllustration, _ rendition: IllustrationRendition, in directory: URL?, decoder: any IllustrationDecoding) -> Outcome {
+    private static func read(_ asset: SpeciesIllustration, _ rendition: IllustrationRendition, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Outcome {
         let candidates: [SpeciesIllustration.File] = switch rendition {
         case .thumbnail: [asset.thumbnail, asset.display]
         case .medium: [asset.display, asset.thumbnail]
@@ -218,7 +250,7 @@ actor SpeciesIllustrationStore {
         var problems: [IllustrationDiagnostic] = [], first: Failure?
         for file in candidates {
             guard !Task.isCancelled else { return Outcome(result: .failure(.cancelled), problems: []) }
-            switch read(file, maxPixelSize: rendition.rawValue, in: directory, decoder: decoder) {
+            switch read(file, maxPixelSize: rendition.rawValue, in: pack, decoder: decoder) {
             case .success(let image): return Outcome(result: .success(image), problems: problems)
             case .failure(.cancelled): return Outcome(result: .failure(.cancelled), problems: [])
             case .failure(let failure):
@@ -233,14 +265,15 @@ actor SpeciesIllustrationStore {
         return Outcome(result: .failure(first ?? .missing), problems: problems)
     }
 
-    private static func read(_ file: SpeciesIllustration.File, maxPixelSize: Int, in directory: URL?, decoder: any IllustrationDecoding) -> Result<IllustrationImage, Failure> {
-        guard let url = directory?.appendingPathComponent(file.path), FileManager.default.fileExists(atPath: url.path) else { return .failure(.missing) }
+    private static func read(_ file: SpeciesIllustration.File, maxPixelSize: Int, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Result<IllustrationImage, Failure> {
+        guard let url = pack.directory?.appendingPathComponent(file.path), FileManager.default.fileExists(atPath: url.path) else { return .failure(.missing) }
         guard let data = try? Data(contentsOf: url) else { return .failure(.unreadable) }
         switch WebPHeader.parse(data) {
         case .failure(let failure): return .failure(failure)
         case .success(let size) where size.width != file.width || size.height != file.height: return .failure(.corrupt)
         case .success: break
         }
+        if pack.eligibility.verifiesChecksums, file.sha256 != StableSHA256.hexDigest(of: data) { return .failure(.checksumMismatch) }
         guard !Task.isCancelled else { return .failure(.cancelled) }
         guard let image = decoder.decode(data, maxPixelSize: maxPixelSize), image.width > 0, image.height > 0 else { return .failure(.decodeFailed) }
         return .success(image)

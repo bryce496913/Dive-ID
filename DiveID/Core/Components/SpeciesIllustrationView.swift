@@ -1,16 +1,21 @@
 import SwiftUI
 
-/// The store, and which species have an illustration. Read once when the app opens and put
-/// in the environment, so a screen knows straight away whether there is anything to load.
+/// The store, and each illustrated species' primary illustration. Read once when the app
+/// opens and put in the environment, so a screen knows straight away whether there is
+/// anything to load, and its shape.
 struct SpeciesIllustrations: Sendable {
     let store: SpeciesIllustrationStore
-    var speciesIDs: Set<UUID> = []
+    var primaries: [UUID: SpeciesIllustration] = [:]
 
-    func contains(_ species: Species) -> Bool { speciesIDs.contains(species.id) }
+    var speciesIDs: Set<UUID> { Set(primaries.keys) }
+    var isEmpty: Bool { primaries.isEmpty }
+    /// Unapproved candidates are on show, in a development build.
+    var hasPilots: Bool { primaries.values.contains { $0.pilot != nil } }
+    func contains(_ species: Species) -> Bool { primaries[species.id] != nil }
 }
 
 private struct SpeciesIllustrationsKey: EnvironmentKey {
-    static let defaultValue = SpeciesIllustrations(store: SpeciesIllustrationStore(pack: { IllustrationPack(directory: nil, cataloguePackVersion: nil) }))
+    static let defaultValue = SpeciesIllustrations(store: SpeciesIllustrationStore(packs: { [] }))
 }
 
 extension EnvironmentValues {
@@ -30,7 +35,7 @@ struct SpeciesIllustrationsProvider: ViewModifier {
     func body(content: Content) -> some View {
         content
             .environment(\.speciesIllustrations, illustrations)
-            .task { illustrations.speciesIDs = await illustrations.store.illustratedSpeciesIDs() }
+            .task { illustrations.primaries = await illustrations.store.primaries() }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
                 let store = illustrations.store
                 Task { await store.releaseMemory() }
@@ -45,17 +50,31 @@ struct SpeciesIllustrationsProvider: ViewModifier {
 /// plate because the app is almost black, and a black fish would vanish on it.
 struct SpeciesIllustrationView: View {
     enum Presentation: Hashable {
-        /// A list row, result card or dive row: a square of this many points. The name is
-        /// beside it, so VoiceOver skips it.
+        /// A list row, result card or dive row, this many points tall. The name is beside it,
+        /// so VoiceOver skips it.
         case row(CGFloat)
-        /// The species page: full width, at most this tall, with a caption and a description.
-        case page(CGFloat)
+        /// The species page: full width, as tall as the animal's shape needs, with a caption
+        /// and a description.
+        case page
+
+        /// Rows are 4:3, because most animals are wider than tall: in a square a shark is a
+        /// thin line. They stop growing here, or the largest text would leave no room for names.
+        static func rowSize(_ height: CGFloat) -> CGSize {
+            let height = min(height, 108)
+            return CGSize(width: (height * 4 / 3).rounded(), height: height)
+        }
     }
 
-    let species: Species
+    let speciesID: UUID
     let presentation: Presentation
     /// Nil for the species' primary illustration.
-    var variant: SpeciesIllustrationRequest.Variant? = nil
+    var variant: SpeciesIllustrationRequest.Variant?
+
+    init(species: UUID, presentation: Presentation, variant: SpeciesIllustrationRequest.Variant? = nil) {
+        speciesID = species
+        self.presentation = presentation
+        self.variant = variant
+    }
 
     @Environment(\.speciesIllustrations) private var illustrations
     @Environment(\.displayScale) private var displayScale
@@ -63,45 +82,49 @@ struct SpeciesIllustrationView: View {
     @State private var slot = IllustrationSlot()
 
     private var request: SpeciesIllustrationRequest {
-        // Rows stop at the middle size: at the largest text they'd otherwise each decode a page-sized image.
         let pixels: Double = switch presentation {
-        case .row(let side): min(Double(side * displayScale), Double(IllustrationRendition.medium.rawValue))
+        // A tenth of enlargement can't be seen, and lets ordinary rows use the thumbnail file.
+        case .row(let height): Double((Presentation.rowSize(height).width - 2 * Self.rowPadding) * displayScale) / 1.1
         case .page: Double(IllustrationRendition.full.rawValue)
         }
-        return SpeciesIllustrationRequest(speciesID: species.id, variant: variant, allowsLabelledPrimary: true,
+        return SpeciesIllustrationRequest(speciesID: speciesID, variant: variant, allowsLabelledPrimary: true,
                                           rendition: .fitting(pixels: pixels))
     }
 
+    private static let rowPadding: CGFloat = 3
+    private static let pagePadding: CGFloat = AppTheme.Spacing.s  // the art has its own margin
+
     var body: some View {
         switch presentation {
-        case .row(let side):
+        case .row(let height):
             // With no illustrations at all, lists are text: a column of identical symbols
             // tells a diver nothing. Once any species has one, every row keeps the space, so
             // names stay in line.
-            if !illustrations.speciesIDs.isEmpty {
-                plate(radius: 14, padding: 3)
-                    .frame(width: side, height: side)
+            if !illustrations.isEmpty {
+                let size = Presentation.rowSize(height)
+                plate(radius: 14, padding: Self.rowPadding)
+                    .frame(width: size.width, height: size.height)
                     .accessibilityHidden(true)
             }
-        case .page(let height):
-            if illustrations.contains(species) { page(height) }
+        case .page:
+            if let primary = illustrations.primaries[speciesID] { page(primary) }
         }
     }
 
     /// A page with a missing or damaged picture closes up, as if there were none.
-    @ViewBuilder private func page(_ height: CGFloat) -> some View {
+    @ViewBuilder private func page(_ primary: SpeciesIllustration) -> some View {
         switch slot.state(for: request) {
         case .notRequested, .loading, .loaded:
             let loaded = slot.state(for: request).image
             VStack(alignment: .leading, spacing: AppTheme.Spacing.s) {
-                plate(radius: AppTheme.heroRadius, padding: AppTheme.Spacing.l)
+                plate(radius: AppTheme.heroRadius, padding: Self.pagePadding)
+                    .aspectRatio((loaded?.asset ?? primary).pagePlateRatio(padding: Self.pagePadding), contentMode: .fit)
                     .frame(maxWidth: .infinity)
-                    .frame(height: height)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(loaded?.asset.alternativeText ?? "Illustration loading")
                     .accessibilityAddTraits(.isImage)
                     .accessibilityIdentifier("speciesIllustration")
-                Text(AppCopy.illustrationCaption(loaded.flatMap(Self.caption)))
+                Text(AppCopy.illustrationCaption(loaded.flatMap(Self.caption), pilot: (loaded?.asset ?? primary).pilot?.number))
                     .font(.caption).foregroundStyle(Color.appTextSecondary)
                     .accessibilityIdentifier("speciesIllustrationCaption")
             }
@@ -117,7 +140,7 @@ struct SpeciesIllustrationView: View {
 
     private func plate(radius: CGFloat, padding: CGFloat) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
-        let hasOne = illustrations.contains(species)
+        let hasOne = illustrations.primaries[speciesID] != nil
         let request = request
         let state = hasOne ? slot.state(for: request) : .unassigned
         return ZStack {

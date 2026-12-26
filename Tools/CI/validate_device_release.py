@@ -9,6 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'Tools/CatalogReview'))
+sys.path.insert(0, str(ROOT / 'Tools/PilotIllustrations'))
+from check_build import pilot_files_in
 from publication_expectations import generate
 
 # Retired regions: test fixtures only (DiveIDTests/Fixtures/IdentificationPacks), never in the app.
@@ -52,6 +54,9 @@ def validate_product(settings, app, expected, root=ROOT):
     retired = retired_packs_in(app / 'IdentificationPacks')
     if retired:
         raise ValueError(f'Retired pack files are in the app: {", ".join(retired[:5])}')
+    pilots = pilot_files_in(app)
+    if pilots:
+        raise ValueError(f'Unapproved pilot illustrations are in the app: {", ".join(pilots[:5])}')
     counts = {}
     for region, directory in [('global', 'Global')]:
         relative = Path('IdentificationPacks') / directory

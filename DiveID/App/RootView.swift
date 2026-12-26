@@ -70,6 +70,10 @@ struct RootView: View {
             FieldGuideGroupView(viewModel: router.fieldGuideModel(catalog: catalogRepository), groupID: id, router: router)
         case .speciesCatalogue:
             SpeciesCatalogueView(viewModel: .init(catalog: catalogRepository, regionRepository: regionRepository), router: router)
+#if DEBUG
+        case .pilotIllustrations:
+            PilotIllustrationsView(catalog: catalogRepository, router: router)
+#endif
         }
     }
 }

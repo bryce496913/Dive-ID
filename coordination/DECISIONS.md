@@ -35,6 +35,10 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-26 | 2026-12-26 | While no species has an illustration, lists have no image column. Once one does, every row keeps the space. A species page without one starts with the name instead of a large empty frame. | In effect; the owner may prefer a placeholder |
 | D-CC-27 | 2026-12-26 | Illustrations sit on a mid-tone plum plate, because the app is almost black. Every species page says "AI-generated illustration" under the picture. | In effect; plate colour to be judged on the first approved art |
 | D-CC-28 | 2026-12-26 | A species page never enlarges a thumbnail when the display image is missing; it shows no picture. Rows that need up to 512 px may use the thumbnail. | In effect; wording in CC-003-R1 |
+| D-CC-29 | 2026-12-26 | The 20 CX-005 candidates may be shown in Debug builds for device testing. This approves none of them and lifts no hold. | Owner decided (CC-004 brief) |
+| D-CC-30 | 2026-12-26 | Pilots are selected by species ID and revision, prepared in `Data/SpeciesIllustrations/Integration/`, and excluded from Release and Internal by an Xcode setting, by compilation and by checks on the built app. Internal is excluded because it can be given to testers. | In effect |
+| D-CC-31 | 2026-12-26 | The plate is darker, `#5A4870` to `#4A3A60`, judged on the pilot art: brown and grey animals were washed out on the old one. Black fins are a little weaker. Replaces the colour in D-CC-27. | In effect; the owner judges it on the iPhone |
+| D-CC-32 | 2026-12-26 | List pictures are 4:3, not square, and a species page's panel follows the animal's shape. | In effect; the owner judges it on the iPhone |
 
 ## Waiting for the owner
 

@@ -9,7 +9,8 @@
 #    (validate_xcode_settings.py: DEBUG/DIVEID_INTERNAL boundaries, optimization, bundle IDs).
 # 2. Builds Debug for testing, then runs the unit-test target (and the UI-test target).
 # 3. Builds Release and Internal, and checks the first-use instrumentation is absent from
-#    Release and present in Debug and Internal (check_internal_instrumentation.py).
+#    Release and present in Debug and Internal (check_internal_instrumentation.py), and the
+#    unapproved pilot illustrations are in Debug only (Tools/PilotIllustrations/check_build.py).
 # Builds go to a temporary DerivedData directory that is removed at the end; logs stay in
 # it only on failure, and its path is printed. Nothing is signed, installed or uploaded.
 set -o pipefail  # no -u: macOS bash 3.2 treats an empty array as unbound
@@ -66,7 +67,7 @@ step "Release and Internal builds"
 run release-build xcodebuild "${COMMON[@]}" -configuration Release -derivedDataPath "$WORK/release" build
 run internal-build xcodebuild "${COMMON[@]}" -configuration Internal -derivedDataPath "$WORK/internal" build
 
-step "Instrumentation boundary"
+step "What each build contains"
 APPS=("$WORK/release/Build/Products/Release-iphonesimulator/DiveID.app"
       "$WORK/internal/Build/Products/Internal-iphonesimulator/DiveID.app"
       "$WORK/debug/Build/Products/Debug-iphonesimulator/DiveID.app")
@@ -74,8 +75,11 @@ if [ -d "${APPS[0]}" ] && [ -d "${APPS[1]}" ] && [ -d "${APPS[2]}" ]; then
   run instrumentation-release python3 Tools/CI/check_internal_instrumentation.py --expect absent "${APPS[0]}"
   run instrumentation-internal python3 Tools/CI/check_internal_instrumentation.py --expect present "${APPS[1]}"
   run instrumentation-debug python3 Tools/CI/check_internal_instrumentation.py --expect present "${APPS[2]}"
+  run pilots-release python3 Tools/PilotIllustrations/check_build.py --expect absent "${APPS[0]}"
+  run pilots-internal python3 Tools/PilotIllustrations/check_build.py --expect absent "${APPS[1]}"
+  run pilots-debug python3 Tools/PilotIllustrations/check_build.py --expect present "${APPS[2]}"
 else
-  echo "   skipped: a build failed"; FAILED+=("instrumentation")
+  echo "   skipped: a build failed"; FAILED+=("build-contents")
 fi
 
 echo

@@ -7,8 +7,7 @@ struct FieldGuideView: View {
     let router: AppRouter
     @Environment(\.speciesIllustrations) private var illustrations
     @ScaledMetric(relativeTo: .body) private var thumbnail: CGFloat = 64
-    private static let unassigned = Species(id: UUID(), commonName: "", scientificName: "", summary: "", visualCharacteristics: [],
-                                      habitat: "", geographicRange: "", imageAssetName: nil)
+    private static let unassigned = UUID()
 
     var body: some View {
         Group {
@@ -59,7 +58,7 @@ struct FieldGuideView: View {
     private func row(_ group: FieldGuideGroup) -> some View {
         HStack(spacing: AppTheme.Spacing.m) {
             // With no illustrated member, an unknown species draws the neutral stand-in.
-            SpeciesIllustrationView(species: group.representative ?? Self.unassigned, presentation: .row(thumbnail))
+            SpeciesIllustrationView(species: group.representative?.id ?? Self.unassigned, presentation: .row(thumbnail))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(group.title).font(.headline)
                 Text("\(group.count.formatted()) species").font(.subheadline).foregroundStyle(Color.appTextSecondary)
@@ -81,7 +80,7 @@ struct FieldGuideGroupView: View {
     let router: AppRouter
     @State private var query = ""
     @Environment(\.speciesIllustrations) private var illustrations
-    @ScaledMetric(relativeTo: .body) private var thumbnail: CGFloat = 56
+    @ScaledMetric(relativeTo: .body) private var thumbnail: CGFloat = 64
 
     private var sections: [FieldGuideSection] {
         viewModel.catalogue?.sections(group: groupID, region: viewModel.region, query: query) ?? []
@@ -120,7 +119,7 @@ struct FieldGuideGroupView: View {
 
     private func row(_ species: Species) -> some View {
         HStack(spacing: AppTheme.Spacing.m) {
-            SpeciesIllustrationView(species: species, presentation: .row(thumbnail))
+            SpeciesIllustrationView(species: species.id, presentation: .row(thumbnail))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(species.commonName).font(.headline)
                 Text(species.scientificName).italic().font(.subheadline).foregroundStyle(Color.appTextSecondary)

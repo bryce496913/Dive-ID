@@ -38,6 +38,13 @@ class StaticProjectSettingsTests(unittest.TestCase):
                 with self.subTest(owner=owner, flag=flag), self.assertRaises(ValueError):
                     self.check(text)
 
+    def test_pilot_illustrations_must_be_excluded_outside_debug(self):
+        line = '\t\t\t\tEXCLUDED_SOURCE_FILE_NAMES = PilotIllustrations;\n'
+        self.assertEqual(self.text.count(line), 2, 'Release and Internal')
+        for text in (self.text.replace(line, '', 1), self.text.replace(line, ''), self.text.replace('name = PilotIllustrations;', 'name = Other;')):
+            with self.assertRaises(ValueError):
+                self.check(text)
+
     def test_release_must_be_optimized(self):
         text = self.edit_release('<project>', lambda b: b.replace('SWIFT_OPTIMIZATION_LEVEL = "-O";', 'SWIFT_OPTIMIZATION_LEVEL = "-Onone";'))
         self.assertNotEqual(text, self.text, 'the project sets Release optimization explicitly')

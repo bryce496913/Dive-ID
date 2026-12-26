@@ -57,7 +57,7 @@ struct SpeciesCatalogueView: View {
 
     private func row(_ species: Species) -> some View {
         HStack(spacing: AppTheme.Spacing.m) {
-            SpeciesIllustrationView(species: species, presentation: .row(64))
+            SpeciesIllustrationView(species: species.id, presentation: .row(64))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(species.commonName).font(.headline)
                 Text(species.scientificName).italic().font(.subheadline).foregroundStyle(Color.appTextSecondary)

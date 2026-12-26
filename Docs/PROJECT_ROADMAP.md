@@ -59,12 +59,13 @@ identification data. The two never share a record field or a folder. See the
 | CC-001 | Repository audit and collaboration foundation | Complete, merged 2026-12-26 | – |
 | CC-002 | Finalize asset contract and application requirements | Complete, merged 2026-12-26. Contract 1.0; Codex's comments partly in | – |
 | CC-002A | Remove species photos from the app; export the whole catalogue | Complete, merged 2026-12-26 | – |
-| CC-003 | Illustration loading and fallback support | Built and tested on Linux, awaiting owner review. The Mac and iPhone checks, including WebP, are still to run | – |
-| CC-004 | Approved test collection integration | Not started | CC-003 checked on an iPhone, CC-005, and CX-005 approved |
-| CC-005 | Manifest generation and integration | Not started | CC-002. The validator exists; the tool that builds the manifest and copies files does not |
+| CC-003 | Illustration loading and fallback support | Merged 2026-12-26. The Mac and iPhone checks, including WebP, are still to run, with CC-004's | – |
+| CC-004 | Pilot collection in Debug builds, for the owner's device test. Unapproved: the art keeps its holds | Built and tested on Linux, awaiting the owner's [iPhone test](assets/PILOT_DEVICE_CHECKLIST.md) | – |
+| CC-005 | Manifest generation and integration of **approved** art | Not started | CC-004's device test. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-006 | Offline storage and image performance review | Not started | CC-004 for real measurements |
 
-CC-005 is needed before CC-004: the test collection enters the app through its tool.
+The owner brought CC-004 forward as a development-only pilot, so it has its own importer. Approved
+art will enter through CC-005's tool.
 
 ## Visual asset workstream (Codex)
 
@@ -84,7 +85,7 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 - **Now:** Codex's work, starting from `exports/species/`. It needs nothing else from the application. Any outstanding
   application work above can run beside them.
 - **After CC-002 merges:** CC-003 and CC-005 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
-- **Meeting points:** CC-002 (contract agreed), CC-004 (first approved art in the app) and
+- **Meeting points:** CC-002 (contract agreed), CC-004 (pilot art in the owner's app) and
   CX-008 (mass production starts only after the test collection works in the app).
 
 ## Known technical debt

@@ -44,10 +44,11 @@ enum AppCopy {
     static let savedPlaceholderWarning = "Saved from a test recognizer: a placeholder photo result, not a real match"
     static func savedPhotoSource(_ recognizer: PhotoRecognizerInfo) -> String { "From photo identification (\(recognizer.recognizerID), \(recognizer.recognizerVersion))" }
     /// Under every species illustration, so nobody takes one for a photograph.
-    static func illustrationCaption(_ variant: String?) -> String {
-        "AI-generated illustration" + (variant.map { " · \($0)" } ?? "")
+    static func illustrationCaption(_ variant: String?, pilot: String? = nil) -> String {
+        "AI-generated illustration" + (variant.map { " · \($0)" } ?? "") + (pilot.map { " · Pilot \($0), not approved" } ?? "")
     }
     static let illustrationNotice = "Species illustrations are AI-generated and approved one by one. They are a guide to appearance, not photographs or evidence of an identification."
+    static let pilotIllustrationNotice = "This development build shows AI-generated pilot illustrations. They are not approved, and their anatomy is still being checked."
     static let describeItInstead = "Describe It Instead"
     static let photoMatchingUnavailable = "Photo matching is unavailable in this build. Try describing the animal instead."
     /// Draft records have not been human-verified.

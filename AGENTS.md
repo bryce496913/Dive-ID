@@ -137,6 +137,9 @@ known gaps in the data. [Its README](exports/species/README.md) explains the fil
   (CC-002A); the files and their credits are in `archive/legacy-species-images/`.
 - Only an illustration with a recorded human approval may enter the app. Candidates stay
   outside `DiveID/`, because Xcode bundles everything in that folder.
+- One exception, for the owner's own testing: candidates the owner has authorized may show in
+  **Debug** builds through [Tools/PilotIllustrations](Docs/assets/PILOT_ILLUSTRATIONS.md). They
+  stay unapproved. Release and Internal must never contain them.
 
 ## Codex notes
 For illustration work read Docs/assets/MASTER_STYLE.md and art-pipeline/AGENTS.md. Preserve the owner-selected hybrid direction and inspect the designated master before generation.

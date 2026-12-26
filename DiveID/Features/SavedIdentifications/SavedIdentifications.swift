@@ -156,14 +156,16 @@ struct DiveLogView: View {
         return HStack(spacing: AppTheme.Spacing.m) {
             Group {
                 if let illustrated {
-                    SpeciesIllustrationView(species: illustrated, presentation: .row(thumbnail))
+                    SpeciesIllustrationView(species: illustrated.id, presentation: .row(thumbnail))
                 } else {
                     Image(systemName: "water.waves").font(.title2).foregroundStyle(Color.appAccent)
                         .frame(maxWidth: .infinity, maxHeight: .infinity).background(Color.appSurfaceElevated)
                         .clipShape(RoundedRectangle(cornerRadius: 14))
+                        // As wide as a row's picture, once there are any, so dive names stay in line.
+                        .frame(width: illustrations.isEmpty ? thumbnail : SpeciesIllustrationView.Presentation.rowSize(thumbnail).width,
+                               height: illustrations.isEmpty ? thumbnail : SpeciesIllustrationView.Presentation.rowSize(thumbnail).height)
                 }
             }
-            .frame(width: thumbnail, height: thumbnail)
             .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(DiveText.dateLine(dive)).font(.subheadline).foregroundStyle(Color.appTextSecondary)
@@ -186,7 +188,7 @@ struct SightingRow: View {
     var body: some View {
         HStack(spacing: AppTheme.Spacing.m) {
             // Looked up by species, so sightings saved long ago gain an illustration too.
-            SpeciesIllustrationView(species: item.species, presentation: .row(thumbnail))
+            SpeciesIllustrationView(species: item.species.id, presentation: .row(thumbnail))
             VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
                 Text(item.species.commonName).font(.headline)
                 Text(item.species.scientificName).italic().font(.subheadline).foregroundStyle(Color.appTextSecondary)
