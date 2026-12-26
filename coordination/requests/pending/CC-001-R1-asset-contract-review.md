@@ -62,3 +62,10 @@ Partial · Codex CX-002 · 2026-12-26. Keep pending for terms verification.
    inputs. D-CC-09 open.
 6. No eligible test drawing. Defer PNG/WebP/HEIC byte measurements to CX-003
    as requested. Synthetic rectangles cannot predict illustration sizes.
+
+### CX-003 measurement update · 2026-12-26
+
+[Four Q80 and Q90 WebP measurements](../../../Reports/IllustrationReview/CX-003/review/README.md)
+now cover item 6 for CC-002. Native alpha exists, but each source is 1536 × 1024.
+Landscape fit worked for the clownfish. Other groups remain untested.
+Terms verification and long-term storage remain unresolved.

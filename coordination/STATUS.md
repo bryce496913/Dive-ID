@@ -20,7 +20,8 @@ an approved photo. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-Updated 2026-12-26. CX-001 foundation complete. CX-002 partial, planning
-and dry runs complete. No illustrations or approvals. See
-[CX-002](handovers/codex/CX-002.md). Next is owner-initiated CX-003 after
-independent adult clownfish evidence, D-CC-09 and D-CC-12. CC-002 v1.0 is available. Production awaits adaptation of the draft tooling.
+[CX-003](handovers/codex/CX-003.md) generated four exploratory concepts.
+[Owner review](../Reports/IllustrationReview/CX-003/review/README.md) pending.
+No approvals or integration. Await style selection before CX-004. Resolve
+lateral reference evidence, master resolution, alpha margins and rights
+before production. CC-002A export and queue unavailable at 76647d6.

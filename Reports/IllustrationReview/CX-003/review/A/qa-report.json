@@ -1,0 +1,1144 @@
+{
+  "assetID": "illus:7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207:adult:lateral",
+  "assetVersion": 1,
+  "sha256": "320a9c0b7044cb8e2c2175ee0aed302cd142e8ef6e0897e4b916878f6de4ad87",
+  "checks": [
+    {
+      "domain": "technical",
+      "criterion": "identity and revision",
+      "status": "PASS",
+      "level": "automated",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "generation-record.json",
+        "master.png",
+        "display.webp",
+        "thumbnail.webp"
+      ],
+      "observation": "Catalogue UUID and final attempt checked.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "technical",
+      "criterion": "provenance and digests",
+      "status": "PASS",
+      "level": "automated",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "generation-record.json",
+        "master.png",
+        "display.webp",
+        "thumbnail.webp"
+      ],
+      "observation": "Native and q90 SHA-256 verified. See generation record for prompts.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "technical",
+      "criterion": "format and dimensions",
+      "status": "FAIL",
+      "level": "automated",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "generation-record.json",
+        "master.png",
+        "display.webp",
+        "thumbnail.webp"
+      ],
+      "observation": "1536 × 1024 PNG falls below 2048. Both WebP sizes decode correctly.",
+      "severity": "P1",
+      "action": "Obtain larger native master and inspect alpha residue before production."
+    },
+    {
+      "domain": "technical",
+      "criterion": "alpha and bounds",
+      "status": "REVIEW_REQUIRED",
+      "level": "automated",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "generation-record.json",
+        "master.png",
+        "display.webp",
+        "thumbnail.webp"
+      ],
+      "observation": "Real partial alpha. Visible bounds fit. Faint residue exceeds the safe area.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "technical",
+      "criterion": "profile and size",
+      "status": "REVIEW_REQUIRED",
+      "level": "automated",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "generation-record.json",
+        "master.png",
+        "display.webp",
+        "thumbnail.webp"
+      ],
+      "observation": "Both q90 files under hard limits. Native sRGB unconfirmed.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "anchor match",
+      "status": "NOT_APPLICABLE",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "No approved style anchor exists.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "rendering technique",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for rendering technique. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "surface detail",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for surface detail. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "light direction",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for light direction. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "shading intensity",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for shading intensity. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "colour treatment",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for colour treatment. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "edge quality",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for edge quality. No obvious defect at review scale.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "eye treatment",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for eye treatment. No obvious defect at review scale.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "texture",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for texture. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "realism",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for realism. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "view",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Side profile. No dramatic foreshortening.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "orientation",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Facing left.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "posture",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Horizontal neutral swim.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "whole silhouette",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Mouth, dorsal, underside and tail present.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "framing",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for framing. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "margins",
+      "status": "FAIL",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visible landmarks fit at alpha 8/255. Nonzero traces violate clear margin.",
+      "severity": "P1",
+      "action": "Obtain larger native master and inspect alpha residue before production."
+    },
+    {
+      "domain": "visual",
+      "criterion": "unclipped appendages",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for unclipped appendages. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "foreign objects",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for foreign objects. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "scenery",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for scenery. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "artifacts",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Grain reads as coarse scales on the cheek and bars. Check the small point at the anal leading edge and pale fin fringe.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "duplicate structures",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for duplicate structures. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "intact membranes",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for intact membranes. No obvious defect at review scale.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "continuous outline",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for continuous outline. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "text",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for text. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "watermarks",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for watermarks. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "background contamination",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for background contamination. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "halos",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Light fin rims especially apparent against black. Distinguish natural fin edge from matte before approval.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "visual",
+      "criterion": "transparency",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Background clears on checkerboard. Membrane opacity requires judgment.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "44 pt recognition",
+      "status": "NOT_TESTED",
+      "level": null,
+      "reviewer": null,
+      "date": null,
+      "evidence": [],
+      "observation": null,
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "diagnostic readability",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Three bands readable at 64, 128 and 256 px. Rays lost at 64.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "dark and light contrast",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Grain reads as coarse scales on the cheek and bars. Check the small point at the anal leading edge and pale fin fringe.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "full detail",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for full detail. Textured dry brush, warm cream bars.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "visual",
+      "criterion": "clutter",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Visual inspection of A for clutter. No obvious defect at review scale.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "identity",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Clownfish consistent with target. Cannot exclude A. percula.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "life stage",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Adult requested, age cannot be verified from a drawing.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "sex and phase",
+      "status": "NOT_APPLICABLE",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "No sex-specific form or breeding display requested.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "proportions",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Compressed oval. No calibrated lateral reference for depth.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "head",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Blunt sloped forehead, variable profile. Compare to lateral voucher.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "mouth",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Small terminal mouth at snout tip.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "eyes",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Single near-side eye above mouth anterior to band. Confirm iris and diameter.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "fin arrangement",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Anterior spiny and rear soft dorsal, near pectoral behind first band, pelvic below, anal behind middle band. Counts unresolved.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "tail",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Rounded orange fan behind third band. Confirm caudal outline.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "diagnostic structures",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Meristic ranges cannot be certified. Dorsal peaks are stylized.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "body colours",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Orange body and white to cream bands.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "stripe count",
+      "status": "PASS",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Three white bars visible.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "stripe placement",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Postocular, forward-bulging saddle and tail base in intended order. Exact boundaries unverified.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "spot placement",
+      "status": "NOT_APPLICABLE",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "No diagnostic spots requested.",
+      "severity": null,
+      "action": null
+    },
+    {
+      "domain": "science",
+      "criterion": "fin colour",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Orange with dark edges and pale outer rims. Width and transmission uncertain.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "species marks",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Dark band margins present. Compare widths and central bar shape to a verified profile.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "lookalikes",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "A. percula unresolved. Edging alone cannot settle identity.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "completeness",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Major visible fins present. Far side hidden. Grain reads as coarse scales on the cheek and bars. Check the small point at the anal leading edge and pale fin fringe.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "plausibility",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Grain reads as coarse scales on the cheek and bars. Check the small point at the anal leading edge and pale fin fringe.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    },
+    {
+      "domain": "science",
+      "criterion": "group-specific checks",
+      "status": "REVIEW_REQUIRED",
+      "level": "AI-assisted",
+      "reviewer": "Codex",
+      "date": "2026-12-26",
+      "evidence": [
+        "master.png",
+        "../comparison-card.png",
+        "../comparison-light.png",
+        "../comparison-dark.png",
+        "../comparison-alpha.png",
+        "../comparison-thumbnails.png",
+        "../species-research.json"
+      ],
+      "observation": "Check dorsal spine count, near pelvic insertion and translucent pectoral against an adult voucher.",
+      "severity": null,
+      "action": "Compare with an adult voucher and examine edge treatment at 1:1."
+    }
+  ]
+}

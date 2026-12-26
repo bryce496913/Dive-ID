@@ -18,3 +18,8 @@ rules and export settings at their recorded commit. Issue a new version
 for visual changes, compare identical subjects side by side and require
 fresh owner approval. Keep previous anchors and assets pinned. Log migrations
 per asset with a new revision and decision. Never overwrite earlier approvals.
+
+## CX-003 · unapproved comparisons
+
+[Four AI-generated clownfish treatments](../../Reports/IllustrationReview/CX-003/review/README.md)
+are available for owner review. No decision recorded. Do not use as style anchors.

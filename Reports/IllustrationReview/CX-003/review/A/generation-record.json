@@ -1,0 +1,155 @@
+{
+  "speciesID": "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207",
+  "scientificName": "Amphiprion ocellaris",
+  "commonName": "Clown anemonefish",
+  "variant": {
+    "lifeStage": "adult",
+    "sex": null,
+    "phase": null,
+    "breeding": false,
+    "morph": null,
+    "regionalForm": null,
+    "catalogueVariantID": null,
+    "regions": []
+  },
+  "view": "lateral",
+  "presentationGroup": "landscape",
+  "concept": "concept-a-natural-history",
+  "style": "marine-naturalist-0.1 provisional",
+  "medium": "AI-generated illustration, excluded from photo identification and evaluation",
+  "promptVersion": "CX-003.1",
+  "template": "groups-v1/reef with CC-002 landscape adjustment",
+  "sources": [
+    "Global@76647d6",
+    "FishBase:SpecCode:6509",
+    "inaturalist:photo:6466409"
+  ],
+  "tool": "image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "transparent_background": true,
+  "date": "2026-12-26",
+  "history": [
+    {
+      "attempt": 1,
+      "prompt": "Create ONE independent high-resolution transparent PNG, landscape 3:2, ideally 2304 pixels wide. One whole real-world adult Amphiprion ocellaris (common clown anemonefish), normal wild-type orange, isolated in perfect flat left-facing lateral view, mouth at left and tail at right, body axis horizontal, no turn. Fill 89% of width, centered with clear space around ALL fins. Natural laterally compressed moderately deep oval body, gently convex short blunt forehead, small closed terminal mouth with neutral line, one small dark round eye with subdued copper iris high on cheek, no expression. Rich natural tangerine flank, a little darker dorsally. EXACTLY THREE milky white vertical bands edged with narrow fine black pigment: curved nape band just behind eye down to throat, broad irregular midbody saddle with characteristic rounded FORWARD bulge pointing left at mid flank, narrow white collar across caudal peduncle before orange tail fan. Narrow black fin margins with subtle translucent pale outermost edges. Single continuous dorsal fin with low spiny anterior, shallow notch then rounded soft rear, rounded orange caudal fin, one near-side rounded translucent orange pectoral fan behind gill over flank pointing back, near pelvic below pectoral, one posterior anal fin below rear dorsal. Paired far fins naturally occluded in profile. No extra fins. Soft neutral diffuse light from above left. No backdrop, no cast shadow, no water, bubbles, scenery, labels, marks, text, frame or checkerboard. Real alpha. Never cartoon, no character design, no designer morphs. TRADITIONAL MUSEUM NATURAL HISTORY PLATE. Exceptionally intricate hand-painted opaque gouache and delicate dry brush watercolor. Visible fine pigment stippling and methodical curved hand-inked hatch marks model the volumes. Individually observed fine scalloped scales and fine rayed fin membranes. Muted burnt orange and ivory, restrained vintage naturalist palette. A tactile artisan's painting confined to the silhouette. No paper outside it, no digital gloss.",
+      "sourceFile": "exec-900959e0-874a-460c-aed6-9295d5078174.png",
+      "sha256": "320a9c0b7044cb8e2c2175ee0aed302cd142e8ef6e0897e4b916878f6de4ad87",
+      "inputs": [],
+      "outcome": "Selected for comparison only"
+    }
+  ],
+  "native": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "size": [
+      1536,
+      1024
+    ],
+    "sha256": "320a9c0b7044cb8e2c2175ee0aed302cd142e8ef6e0897e4b916878f6de4ad87",
+    "visibleBounds": [
+      24,
+      103,
+      1517,
+      931
+    ],
+    "allAlphaBounds": [
+      15,
+      9,
+      1524,
+      1024
+    ],
+    "partialAlpha": 772307,
+    "profile": "untagged, assumed sRGB"
+  },
+  "processing": "Unmodified PNG retained. Center from alpha >= 8/255. Transparent canvas reframing, Lanczos RGBA resampling, WebP q90. Q80 for size measurement only. No keying or retouching.",
+  "outputs": {
+    "display80": {
+      "bytes": 127648,
+      "dimensions": [
+        1024,
+        600
+      ],
+      "visibleBounds": [
+        52,
+        45,
+        971,
+        555
+      ],
+      "allAlphaBounds": [
+        46,
+        4,
+        976,
+        593
+      ],
+      "sha256": "c5dce51b1fb40a989d2fc28877613294f10f40012a8e0802ee6a37280d81cf71"
+    },
+    "display90": {
+      "bytes": 179468,
+      "dimensions": [
+        1024,
+        600
+      ],
+      "visibleBounds": [
+        52,
+        45,
+        971,
+        555
+      ],
+      "allAlphaBounds": [
+        46,
+        4,
+        976,
+        593
+      ],
+      "sha256": "449753b33bfc32b8eb648b525dd18a3a77df6d90ba09eb8850b503a985166dec"
+    },
+    "thumbnail80": {
+      "bytes": 11690,
+      "dimensions": [
+        256,
+        150
+      ],
+      "visibleBounds": [
+        13,
+        11,
+        243,
+        139
+      ],
+      "allAlphaBounds": [
+        10,
+        9,
+        245,
+        141
+      ],
+      "sha256": "a950790aef84a1e5aa67211dfaf2d02acc56135af90c0e8751c4b6a3ce826274"
+    },
+    "thumbnail90": {
+      "bytes": 14922,
+      "dimensions": [
+        256,
+        150
+      ],
+      "visibleBounds": [
+        13,
+        11,
+        243,
+        139
+      ],
+      "allAlphaBounds": [
+        10,
+        9,
+        245,
+        141
+      ],
+      "sha256": "82ef20474ac6a66ae394ab0f6fd8123e48608d8638c56902f87a60188f52de83"
+    }
+  },
+  "state": "candidate",
+  "revision": 1,
+  "approval": null,
+  "scientific": "REVIEW_REQUIRED",
+  "visual": "REVIEW_REQUIRED",
+  "technical": "FAIL native resolution",
+  "issues": "See qa-report.json"
+}
