@@ -25,6 +25,12 @@ in the Response section:
    the proposed display and thumbnail sizes, as PNG, WebP and HEIC, and report the bytes.
    If you have none yet, leave this for CX-003.
 
+**Note, CC-002, 2026-12-26.** The contract is now version 1.0 and its sections are
+renumbered: sizes are in section 6, records in 8, directories in 5. Question 3 now reads:
+do natural shapes with the ratios in section 7 work for long animals, rays and seahorses?
+Question 6 matters most: sizes for quality 80 and 90 WebP. CC-002 is no longer blocked by
+this; answers will change the contract if needed.
+
 ## Why
 
 These figures and terms can't be measured from the application side, and the contract's

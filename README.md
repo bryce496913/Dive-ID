@@ -232,7 +232,7 @@ worksheet. No actual iPhone latency or memory measurement is currently available
 python3 -m pip install -r Tools/TropicalPacificWorkbook/requirements.txt \
   -r Tools/CatalogImport/requirements.txt
 suite_failures=0
-for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation; do
+for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract; do
   python3 -m unittest discover -s "Tools/$suite" -p 'test_*.py' -v || suite_failures=1
 done
 test "$suite_failures" = 0
@@ -244,7 +244,7 @@ python3 Tools/Evaluation/run_v05.py --configuration debug
 GitHub CI runs only the Python suites (including a project-file check that Release never
 defines `DEBUG` or `DIVEID_INTERNAL`) and requires them to succeed. Since 2026-11-04 it
 runs no Swift: run `swift test` here and `Tools/CI/local_xcode_checks.sh` on a Mac with
-Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all nine suites and aggregates
+Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all ten suites and aggregates
 their status; every command keeps a nonzero exit status on failure, and
 `run_v05.py` returns the evaluation test's status.
 

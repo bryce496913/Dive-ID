@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Species illustration runtime manifest (IllustrationManifest.json)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "purpose",
+    "assetPackID",
+    "assetPackVersion",
+    "catalogue",
+    "styleVersion",
+    "assets"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "purpose": {
+      "$ref": "common.schema.json#/$defs/purpose"
+    },
+    "assetPackID": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "assetPackVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "catalogue": {
+      "type": "object",
+      "required": [
+        "packID",
+        "minimumPackVersion",
+        "maximumPackVersion"
+      ],
+      "properties": {
+        "packID": {
+          "const": "global"
+        },
+        "minimumPackVersion": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maximumPackVersion": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "styleVersion": {
+      "$ref": "common.schema.json#/$defs/styleVersion"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "assetID",
+          "speciesID",
+          "scientificName",
+          "assetType",
+          "variant",
+          "primary",
+          "view",
+          "presentationGroup",
+          "styleVersion",
+          "revision",
+          "alternativeText",
+          "display",
+          "thumbnail",
+          "productionEligible"
+        ],
+        "properties": {
+          "assetID": {
+            "$ref": "common.schema.json#/$defs/assetID"
+          },
+          "speciesID": {
+            "$ref": "common.schema.json#/$defs/speciesID"
+          },
+          "scientificName": {
+            "$ref": "common.schema.json#/$defs/scientificName"
+          },
+          "assetType": {
+            "const": "illustration"
+          },
+          "variant": {
+            "$ref": "common.schema.json#/$defs/variant"
+          },
+          "primary": {
+            "type": "boolean"
+          },
+          "view": {
+            "$ref": "common.schema.json#/$defs/view"
+          },
+          "presentationGroup": {
+            "$ref": "common.schema.json#/$defs/presentationGroup"
+          },
+          "styleVersion": {
+            "$ref": "common.schema.json#/$defs/styleVersion"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "alternativeText": {
+            "$ref": "common.schema.json#/$defs/text"
+          },
+          "display": {
+            "$ref": "common.schema.json#/$defs/displayImage"
+          },
+          "thumbnail": {
+            "$ref": "common.schema.json#/$defs/thumbnailImage"
+          },
+          "productionEligible": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
