@@ -27,6 +27,7 @@ import time
 from pathlib import Path
 
 import inat
+import legacy_images
 import licences
 import species_photos as sp
 import thumbnails
@@ -128,9 +129,9 @@ def select_species(row, observations, reference, policy, excluded, covered, grou
     return picked
 
 
-def select(client, records, policy, excluded=frozenset()):
+def select(client, records, policy, excluded=frozenset(), refs=None):
     """(manifests by split, counts). Uses cached responses only; species not yet fetched are counted."""
-    refs = references(records)
+    refs = references(records) if refs is None else refs
     groups = {r["id"].lower(): (r.get("categories") or ["unknown"])[0] for r in records}
     picked = {"holdout": [], "development": []}
     counts = {"species": 0, "notYetFetched": 0, "unresolved": 0}
@@ -279,7 +280,7 @@ def main(argv=None):
     records = json.loads(sp.GLOBAL.read_text())
     client = inat.Client(sp.CACHE, offline=args.mode == "select", minimum_interval=args.interval, log=log)
     if args.mode == "select":
-        picked, counts = select(client, records, policy, excluded_photos())
+        picked, counts = select(client, records, policy, excluded_photos(), references(legacy_images.as_records()))
         existing = {split: [p for p in json.loads(path.read_text())["photos"] if p["expected"] == "noMatch"] if path.exists() else []
                     for split, path in MANIFESTS.items()}
     else:

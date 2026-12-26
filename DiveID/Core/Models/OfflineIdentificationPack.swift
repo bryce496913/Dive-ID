@@ -190,6 +190,11 @@ struct BundledSpeciesImage: Codable, Hashable, Sendable {
         return ext == "jpg" || ext == "jpeg" || ext == "png"
     }
 
+    /// Species photos all came from iNaturalist and were removed from the app (CC-002A). A
+    /// sighting saved before that keeps its copy of the record, which still names one: the
+    /// saved data stays as it is, and the app shows the placeholder without a photo credit.
+    var isRetired: Bool { sourceName == "iNaturalist" }
+
     /// "Photographer · Licence · Source", as the species page and Credits show it.
     var creditLine: String { "\(creatorName) · \(licenseName) · \(sourceName)" }
 }

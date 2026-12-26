@@ -83,6 +83,7 @@ final class CatalogueAttributionTests: XCTestCase {
         let svg = try JSONDecoder().decode(BundledSpeciesImage.self, from: artwork)
         XCTAssertNil(svg.photoURL)
         XCTAssertFalse(svg.isPhoto, "SVG artwork is not a photo")
+        XCTAssertTrue(decoded.isRetired, "iNaturalist photos left the app; saved sightings may still name one")
         XCTAssertEqual(image.creditLine, "Jane Diver · CC BY-NC 4.0 · iNaturalist")
     }
 
@@ -106,6 +107,7 @@ final class CatalogueAttributionTests: XCTestCase {
 
     /// Only approved photos are bundled (Tools/FishBaseIntake/publish_global.py), so every
     /// photo in the shipped packs carries complete attribution and an allowed licence.
+    /// None is, since CC-002A; the rule stays for any image a record names later.
     func testEveryBundledGlobalPhotoIsFullyAttributed() async throws {
         for profile in try await globalProfiles(Int.max) {
             guard let image = profile.bundledImage else { continue }

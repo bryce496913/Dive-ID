@@ -1077,19 +1077,25 @@ final class OfflineCatalogHardeningTests: XCTestCase {
         XCTAssertTrue(String(decoding: data.prefix(100), as: UTF8.self).contains("<svg"))
     }
 
-    func testApprovedGlobalPhotosLoadInGlobalAndItsDerivedRegions() async throws {
+    func testNoGlobalSpeciesHasAnImageAndNoneIsBundled() throws {
         let url = try XCTUnwrap(TestResources.productionBundle.url(forResource: "Creatures", withExtension: "json",
                                                                   subdirectory: "IdentificationPacks/Global"))
         struct Record: Decodable { let commonName: String; let bundledImage: BundledSpeciesImage? }
-        let photos = try JSONDecoder().decode([Record].self, from: Data(contentsOf: url)).filter { $0.bundledImage?.isPhoto == true }
-        XCTAssertFalse(photos.isEmpty, "approved photos are bundled")
-        let loader = BundleSpeciesImageLoader(bundle: TestResources.productionBundle)
-        for record in photos {
-            for packID in [OfflineIdentificationPackID.global, .tropicalAtlantic] {
-                let data = try await loader.imageData(for: try XCTUnwrap(record.bundledImage), packID: packID)
-                XCTAssertEqual(Array(data.prefix(2)), [0xFF, 0xD8], "\(record.commonName) in \(packID.rawValue) is a JPEG")
-            }
-        }
+        let records = try JSONDecoder().decode([Record].self, from: Data(contentsOf: url))
+        XCTAssertEqual(records.count, 4_798)
+        XCTAssertTrue(records.allSatisfy { $0.bundledImage == nil }, "species images were retired in CC-002A")
+        XCTAssertNil(TestResources.productionBundle.url(forResource: "Images", withExtension: nil, subdirectory: "IdentificationPacks/Global"))
+    }
+
+    @MainActor
+    func testASightingSavedWithARetiredPhotoShowsThePlaceholder() throws {
+        var species = try productionCaribbeanProfiles().first!.species
+        species.bundledImage = BundledSpeciesImage(
+            fileName: "x-inat-1.jpg", alternativeText: "Photo", creatorName: "A", sourceName: "iNaturalist",
+            sourceURL: "https://www.inaturalist.org/photos/1", licenseName: "CC BY 4.0", licenseURL: "https://creativecommons.org/licenses/by/4.0/")
+        XCTAssertNil(species.picture, "no photo credit")
+        XCTAssertFalse(species.hasPhoto)
+        XCTAssertEqual(SpeciesArtwork(species: species).accessibilityDescription, "Species artwork unavailable")
     }
 
     @MainActor

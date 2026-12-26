@@ -30,8 +30,10 @@ final class PhotoIndexTests: XCTestCase {
     }
 
     private func photoData(_ fileName: String) throws -> Data {
-        let url = try XCTUnwrap(bundle.url(forResource: fileName, withExtension: nil, subdirectory: "IdentificationPacks/Global/Images"))
-        return try Data(contentsOf: url)
+        if let url = bundle.url(forResource: fileName, withExtension: nil, subdirectory: BundledPhotoIndexProvider.parityPhotoDirectory) {
+            return try Data(contentsOf: url)
+        }
+        return try TestResources.referencePhoto(fileName)
     }
 
     private static func provider(_ data: Data) -> BundledPhotoIndexProvider { BundledPhotoIndexProvider { data } }
@@ -43,9 +45,10 @@ final class PhotoIndexTests: XCTestCase {
         let pack = try await repository().loadPack(id: .global)
         XCTAssertEqual(index.requestRevision, VisionFeaturePrint.requestRevision)
         XCTAssertEqual(index.catalogueContentVersion, pack.photoCatalogueContentVersion, "the index was built from this species file")
-        let withPhotos = Set(pack.profiles.filter { $0.bundledImage != nil }.map(\.id))
-        XCTAssertEqual(index.coveredSpeciesIDs, withPhotos, "coverage is every species with an approved bundled photo")
-        XCTAssertEqual(Set(index.entries.map(\.fileName)), Set(pack.profiles.compactMap { $0.bundledImage?.fileName }))
+        XCTAssertEqual(index.entries.count, 3_926, "removing the species images removed no reference photo")
+        XCTAssertTrue(index.coveredSpeciesIDs.isSubset(of: Set(pack.profiles.map(\.id))))
+        XCTAssertNotNil(bundle.url(forResource: index.entries[0].fileName, withExtension: nil, subdirectory: BundledPhotoIndexProvider.parityPhotoDirectory),
+                        "the parity check's photo is in the app")
     }
 
     func testRegionsDrawnFromGlobalUseTheGlobalIndexAndOtherPacksAreNotCovered() async throws {

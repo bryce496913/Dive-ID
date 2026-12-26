@@ -1,7 +1,9 @@
 import DiveID
 import Foundation
 
-/// Builds the photo reference index for one pack from its bundled, approved photos.
+/// Builds the photo reference index for one pack from its approved reference photos. They are
+/// listed, with the species they show, in archive/legacy-species-images/legacy_image_manifest.json:
+/// the species records no longer name any photo (CC-002A).
 /// Refuses to build when an approved photo is missing or carries a licence the photo
 /// policy (Tools/SpeciesPhotos/photo_policy.json) doesn't allow.
 public struct PhotoIndexBuilder {
@@ -39,6 +41,9 @@ public struct PhotoIndexBuilder {
     ]
 
     public let packDirectory: URL
+    /// The reference photo list and the folder its `archivedPath`s are relative to.
+    public let referencesURL: URL
+    public let referencesRoot: URL
     public let packID: String
     public let allowedLicences: Set<String>
     /// The feature print of one image file. Vision in the tool; a fake in tests; a candidate
@@ -47,11 +52,13 @@ public struct PhotoIndexBuilder {
     /// Recorded in the index header: the Vision request revision, or a candidate model's code.
     public let requestRevision: Int
 
-    public init(packDirectory: URL, packID: String, policyURL: URL, requestRevision: Int = VisionFeaturePrint.requestRevision,
+    public init(packDirectory: URL, packID: String, referencesURL: URL, referencesRoot: URL, policyURL: URL, requestRevision: Int = VisionFeaturePrint.requestRevision,
                 featurePrint: @escaping (URL) throws -> [Float]) throws {
         self.requestRevision = requestRevision
         struct Policy: Decodable { let allowedLicences: [String] }
         self.packDirectory = packDirectory
+        self.referencesURL = referencesURL
+        self.referencesRoot = referencesRoot
         self.packID = packID
         allowedLicences = Set(try JSONDecoder().decode(Policy.self, from: Data(contentsOf: policyURL)).allowedLicences)
         self.featurePrint = featurePrint
@@ -60,38 +67,47 @@ public struct PhotoIndexBuilder {
     /// The index and its sidecar. Nothing is written; the caller does that.
     public func build() throws -> (index: PhotoReferenceIndex, sidecar: Sidecar) {
         let manifest = try JSONSerialization.jsonObject(with: Data(contentsOf: packDirectory.appendingPathComponent("PackManifest.json"))) as? [String: Any]
-        guard let speciesName = manifest?["speciesResourceName"] as? String, let imageDirectory = manifest?["imageSubdirectory"] as? String else {
-            throw Failure(problems: ["PackManifest.json: speciesResourceName and imageSubdirectory are required"])
+        guard let speciesName = manifest?["speciesResourceName"] as? String else {
+            throw Failure(problems: ["PackManifest.json: speciesResourceName is required"])
         }
         let speciesFile = speciesName + ".json"
         let speciesData = try Data(contentsOf: packDirectory.appendingPathComponent(speciesFile))
         guard let records = try JSONSerialization.jsonObject(with: speciesData) as? [[String: Any]] else {
             throw Failure(problems: ["\(speciesFile): expected an array of records"])
         }
+        let catalogue = Set(records.compactMap { ($0["id"] as? String).flatMap(UUID.init(uuidString:)) })
+        let list = try JSONSerialization.jsonObject(with: Data(contentsOf: referencesURL)) as? [String: Any]
+        guard let references = list?["images"] as? [[String: Any]] else {
+            throw Failure(problems: ["\(referencesURL.lastPathComponent): expected an images list"])
+        }
 
         var problems: [String] = []
         var photos: [(entry: PhotoReferenceIndex.Entry, url: URL, licence: String)] = []
-        for record in records {
-            guard let image = record["bundledImage"] as? [String: Any] else { continue }
-            let id = record["id"] as? String ?? "?"
-            guard let speciesID = UUID(uuidString: id), let fileName = image["fileName"] as? String, !fileName.isEmpty else {
-                problems.append("species \(id): bundledImage needs a species UUID and a file name")
+        for reference in references {
+            let id = reference["speciesID"] as? String ?? "?"
+            guard let speciesID = UUID(uuidString: id), let path = reference["archivedPath"] as? String, !path.isEmpty else {
+                problems.append("species \(id): a reference photo needs a species UUID and an archivedPath")
                 continue
             }
-            let licenceName = image["licenseName"] as? String ?? ""
+            let url = referencesRoot.appendingPathComponent(path)
+            let fileName = url.lastPathComponent
+            guard catalogue.contains(speciesID) else {
+                problems.append("species \(id), \(fileName): not in \(speciesFile)")
+                continue
+            }
+            let licenceName = reference["licence"] as? String ?? ""
             guard let code = Self.licenceCodes[licenceName], allowedLicences.contains(code) else {
                 problems.append("species \(id), \(fileName): licence \(licenceName.isEmpty ? "(none)" : licenceName) is not allowed by photo_policy.json")
                 continue
             }
-            let url = packDirectory.appendingPathComponent(imageDirectory).appendingPathComponent(fileName)
             guard FileManager.default.fileExists(atPath: url.path) else {
-                problems.append("species \(id): approved photo \(imageDirectory)/\(fileName) is missing")
+                problems.append("species \(id): approved photo \(path) is missing")
                 continue
             }
             photos.append((PhotoReferenceIndex.Entry(speciesID: speciesID, fileName: fileName), url, licenceName))
         }
         guard problems.isEmpty else { throw Failure(problems: problems) }
-        guard !photos.isEmpty else { throw Failure(problems: ["\(speciesFile): no approved photos to index"]) }
+        guard !photos.isEmpty else { throw Failure(problems: ["\(referencesURL.lastPathComponent): no approved photos to index"]) }
         photos.sort { ($0.entry.speciesID.uuidString, $0.entry.fileName) < ($1.entry.speciesID.uuidString, $1.entry.fileName) }
 
         var vectors: [[Float]] = []

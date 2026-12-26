@@ -13,24 +13,26 @@ final class PhotoIndexBuilderTests: XCTestCase {
     override func setUpWithError() throws {
         directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
         try FileManager.default.createDirectory(at: directory.appendingPathComponent("Images"), withIntermediateDirectories: true)
-        try Data(#"{"speciesResourceName": "Creatures", "imageSubdirectory": "Images"}"#.utf8)
+        try Data(#"{"speciesResourceName": "Creatures"}"#.utf8)
             .write(to: directory.appendingPathComponent("PackManifest.json"))
     }
 
     override func tearDownWithError() throws { try? FileManager.default.removeItem(at: directory) }
 
     private func writePack(_ records: [(UUID, String?, String)], photos: [String]) throws {
-        let json = records.map { id, file, licence in
-            file.map { #"{"id": "\#(id.uuidString)", "bundledImage": {"fileName": "\#($0)", "licenseName": "\#(licence)"}}"# }
-                ?? #"{"id": "\#(id.uuidString)"}"#
+        let json = records.map { id, _, _ in #"{"id": "\#(id.uuidString)", "bundledImage": null}"# }
+        let references = records.compactMap { id, file, licence in
+            file.map { #"{"speciesID": "\#(id.uuidString)", "archivedPath": "Images/\#($0)", "licence": "\#(licence)"}"# }
         }
+        try Data((#"{"images": ["# + references.joined(separator: ",") + "]}").utf8).write(to: directory.appendingPathComponent("references.json"))
         try Data(("[" + json.joined(separator: ",") + "]").utf8).write(to: directory.appendingPathComponent("Creatures.json"))
         for photo in photos { try Data(photo.utf8).write(to: directory.appendingPathComponent("Images/\(photo)")) }
     }
 
     /// A fake print from the file's bytes: deterministic and different per file.
     private func builder() throws -> PhotoIndexBuilder {
-        try PhotoIndexBuilder(packDirectory: directory, packID: "global", policyURL: policy) { url in
+        try PhotoIndexBuilder(packDirectory: directory, packID: "global", referencesURL: directory.appendingPathComponent("references.json"),
+                              referencesRoot: directory, policyURL: policy) { url in
             let bytes = Array(try Data(contentsOf: url))
             return (0..<8).map { Float(bytes[$0 % bytes.count]) + Float($0) }
         }
@@ -63,6 +65,12 @@ final class PhotoIndexBuilderTests: XCTestCase {
             XCTAssertEqual(problems.count, 1)
             XCTAssertTrue(problems[0].contains("eel.jpg is missing"), "\(problems)")
         }
+    }
+
+    func testFailsOnAReferenceWhoseSpeciesLeftTheCatalogue() throws {
+        try writePack([(ray, "ray.jpg", "CC BY 4.0")], photos: ["ray.jpg"])
+        try Data(#"[{"id": "\#(eel.uuidString)"}]"#.utf8).write(to: directory.appendingPathComponent("Creatures.json"))
+        XCTAssertThrowsError(try builder().build()) { XCTAssertTrue("\($0)".contains("not in Creatures.json"), "\($0)") }
     }
 
     func testFailsOnALicenceThePolicyDoesNotAllow() throws {
