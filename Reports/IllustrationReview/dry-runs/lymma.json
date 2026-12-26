@@ -1,0 +1,31 @@
+{
+  "promptVersion": "cx002.1",
+  "styleVersion": "marine-naturalist-v1",
+  "concept": "baseline",
+  "templateVersion": "groups-v1/ray",
+  "speciesID": "50020f47-9605-5ed9-bb79-7a2e43db22b9",
+  "variant": "default",
+  "assetID": "illus:50020f47-9605-5ed9-bb79-7a2e43db22b9:default:dorsal",
+  "evidence": [
+    "FishBase:SpecCode:5399",
+    "inaturalist:photo:245496765"
+  ],
+  "mode": "experiment",
+  "readiness": "BLOCKED",
+  "warnings": [
+    "No stage-matched visual evidence",
+    "Missing morphology.bodyShape",
+    "Missing morphology.structures",
+    "Missing identification.distinguish",
+    "Missing identification.avoid",
+    "Independent evidence review incomplete",
+    "Generic rounded tail label cannot resolve ray tail anatomy",
+    "Full dorsal disc, complete tail and spine placement",
+    "Resolve or justify non-applicability: bodyShape, depth, head, mouth, eye, dorsal, anal, pelvic, pectoral, caudal, structures, secondary, head, body, barCount, stripeDirection, fins, tail",
+    "Resolve disc shape and tail armature"
+  ],
+  "approval": null,
+  "prompt": "A Style: Modern marine identification plate. Preserve true proportions, natural posture, species colours, realistic eyes, fine fins and translucent membranes where present. Use controlled anatomical surface texture, soft neutral light from upper left, subtle dimensional shading and clean contours. Readable at 44 pt with consistent rich detail at full size. Premium natural-history illustration in refined digital paint, with species-appropriate skin or scales.\nB Anatomy: rays. Expose where supported: spiracles and tail base. Review task: trace disc edge and spot map. Species evidence overrides the group.\nC Identity: Taeniura lymma — Ribbontail stingray\nD Diagnostics: . primary=brown in observation, spots=blue over visible disc, diagnostics=blue spots. Diagnostic comparison unresolved.\nE Variant: id=default, stage=adult\nF Composition: group=ray, view=dorsal, orientation=head up, posture=disc relaxed, canvas=4:3. Single complete animal. Fit without stretching or flipping. Target 8% minimum-axis end clearance, at least 5% all sides. Preserve delicate tips. Keep diagnostic features clear of lower-third overlay or flag a layout conflict.\nG Exclusions: No cartoon or mascot styling, human expressions, enlarged eyes, generic fish anatomy, smoothing, toy plastic, excessive gloss, contrast or saturation, cinematic light, blue cast, scenery, particles, bubbles, cast shadows, labels, typography, watermark, measurement graphics, borders or frames. Avoid added stings. . Never infer unknown traits.\nH Output: Transparent 8-bit sRGB RGBA PNG. Master 2048 × 1536 target, display 1200 × 900, separately fit 300 × 300 thumbnail. No cropping.\nI Style anchors: None. No photo inputs.\nJ Revision: Initial exploration.",
+  "promptSHA256": "4d85591a8f1545ea0918a08c7dbf092bf7a6bc94e8c5197419beb824a1d20a7a",
+  "inputsSHA256": "295206556df51c9c0c5acbac018d811374f82e07bf1ed66fea3a5f7fe643ef23"
+}

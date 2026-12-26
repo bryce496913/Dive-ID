@@ -1,0 +1,95 @@
+{
+  "identity": {
+    "speciesID": "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207",
+    "acceptedName": "Amphiprion ocellaris",
+    "commonName": "Clown anemonefish",
+    "family": "Pomacentridae",
+    "genus": "Amphiprion",
+    "synonyms": null,
+    "taxonomy": "verified"
+  },
+  "variant": {
+    "id": "default",
+    "stage": "adult",
+    "sex": null,
+    "phase": null,
+    "geography": null,
+    "morph": "orange and white target",
+    "other": null
+  },
+  "morphology": {
+    "bodyShape": "compressed",
+    "depth": null,
+    "head": null,
+    "mouth": "terminal",
+    "eye": null,
+    "dorsal": "10–11 spines and 13–17 soft rays",
+    "anal": "2 spines and 11–13 soft rays",
+    "pelvic": null,
+    "pectoral": null,
+    "caudal": null,
+    "structures": null
+  },
+  "coloration": {
+    "primary": "orange",
+    "secondary": "white",
+    "head": null,
+    "body": "white bands",
+    "barCount": null,
+    "stripeDirection": null,
+    "spots": null,
+    "fins": null,
+    "tail": null,
+    "diagnostics": "white banding and fin edge pattern"
+  },
+  "identification": {
+    "distinguish": null,
+    "similar": "Amphiprion percula",
+    "differences": null,
+    "avoid": "Do not substitute percula or a designer morph",
+    "variation": null,
+    "uncertainties": "Frontal view obscures band positions. Fin counts are reference ranges only."
+  },
+  "references": [
+    {
+      "id": "FishBase:SpecCode:6509",
+      "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=6509",
+      "title": "FishBase (v26.06) / Amphiprion ocellaris",
+      "type": "catalogue",
+      "reliability": "Global verified record at 6725914, upstream not independently rechecked",
+      "stage": null,
+      "geography": null,
+      "usage": "Factual extraction only. Retain credit.",
+      "date": "2026-12-26",
+      "scope": "Identity and catalogue traits. Stage is a requested target."
+    },
+    {
+      "id": "inaturalist:photo:6466409",
+      "url": "https://www.inaturalist.org/photos/6466409",
+      "title": "Kimberly Tripp Randal / Amphiprion ocellaris",
+      "type": "visual",
+      "reliability": "Single bundled 400px observation, stage undetermined",
+      "stage": null,
+      "geography": null,
+      "usage": "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ view only",
+      "date": "2026-12-26",
+      "scope": "Visible colours and broad markings only"
+    }
+  ],
+  "review": {
+    "status": "partial",
+    "conflicts": null,
+    "missing": "Adult lateral band map, borders, head and fin geometry, distinction from A. percula",
+    "humanReview": "Required before generation",
+    "reviewer": null,
+    "readiness": "blocked"
+  },
+  "presentation": {
+    "group": "reef",
+    "view": "lateral",
+    "orientation": "left",
+    "posture": "horizontal glide",
+    "canvas": "4:3",
+    "override": null
+  }
+}

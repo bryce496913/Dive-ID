@@ -1,0 +1,33 @@
+{
+  "promptVersion": "cx002.1",
+  "styleVersion": "marine-naturalist-v1",
+  "concept": "baseline",
+  "templateVersion": "groups-v1/octopus",
+  "speciesID": "c48ef9c6-f1c6-538f-94d0-b44c40613e0c",
+  "variant": "default",
+  "assetID": "illus:c48ef9c6-f1c6-538f-94d0-b44c40613e0c:default:oblique",
+  "evidence": [
+    "SeaLifeBase:SpecCode:58190",
+    "inaturalist:photo:215505229"
+  ],
+  "mode": "experiment",
+  "readiness": "BLOCKED",
+  "warnings": [
+    "No stage-matched visual evidence",
+    "Missing morphology.bodyShape",
+    "Missing morphology.structures",
+    "Missing coloration.primary",
+    "Missing coloration.diagnostics",
+    "Missing identification.distinguish",
+    "Missing identification.avoid",
+    "Independent evidence review incomplete",
+    "Regional taxon confirmation, mantle ratios and arm morphology",
+    "Only family in catalogue diagnostics. Photograph shows overlapping arms and variable mottling.",
+    "Resolve or justify non-applicability: bodyShape, depth, head, mouth, eye, dorsal, anal, pelvic, pectoral, caudal, structures, primary, secondary, head, body, barCount, stripeDirection, spots, fins, tail, diagnostics",
+    "Resolve web depth and arm proportions"
+  ],
+  "approval": null,
+  "prompt": "A Style: Modern marine identification plate. Preserve true proportions, natural posture, species colours, realistic eyes, fine fins and translucent membranes where present. Use controlled anatomical surface texture, soft neutral light from upper left, subtle dimensional shading and clean contours. Readable at 44 pt with consistent rich detail at full size. Premium natural-history illustration in refined digital paint, with species-appropriate skin or scales.\nB Anatomy: octopuses. Expose where supported: eyes web and suckers. Review task: trace each arm to base. Species evidence overrides the group.\nC Identity: Octopus vulgaris — Common octopus\nD Diagnostics: . . Diagnostic comparison unresolved.\nE Variant: id=default, stage=adult\nF Composition: group=octopus, view=oblique, orientation=eyes forward elevated, posture=arms loosely spread, canvas=4:3. Single complete animal. Fit without stretching or flipping. Target 8% minimum-axis end clearance, at least 5% all sides. Preserve delicate tips. Keep diagnostic features clear of lower-third overlay or flag a layout conflict.\nG Exclusions: No cartoon or mascot styling, human expressions, enlarged eyes, generic fish anatomy, smoothing, toy plastic, excessive gloss, contrast or saturation, cinematic light, blue cast, scenery, particles, bubbles, cast shadows, labels, typography, watermark, measurement graphics, borders or frames. Avoid excess overlap. . Never infer unknown traits.\nH Output: Transparent 8-bit sRGB RGBA PNG. Master 2048 × 1536 target, display 1200 × 900, separately fit 300 × 300 thumbnail. No cropping.\nI Style anchors: None. No photo inputs.\nJ Revision: Initial exploration.",
+  "promptSHA256": "929d91fa6ffbd6ab43ffa2a2cbe8ea61f469132fd5b7030deb4e535b0ab90acd",
+  "inputsSHA256": "2ad19d7a676ec9cc3aaecf1950ddd10ce4c8a6798cf4ffb5934f457299e668d1"
+}
