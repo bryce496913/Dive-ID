@@ -1,17 +1,32 @@
 # Dive-ID hybrid reference system
 
-**Active direction** — Hybrid, owner decision D-CX-01. The owner selected
-the direction without naming one specific PNG. No blend or master has
-been inferred. Do not use the earlier recommendation as consent.
-[Source inventory](../../Reports/IllustrationReview/CX-004/source-inventory.json)
-pins the four preserved originals, their generation records and QA. None is
-the active input until explicitly selected. No CC-003 handover was present.
+**Active direction** — Hybrid, D-CX-02. Use CX-003 B alone as image input.
+The [four originals](../../Reports/IllustrationReview/CX-004/source-inventory.json)
+remain immutable. See [review and evidence](../../Reports/IllustrationReview/CX-004/).
+
+## Reading B
+
+B uses a continuous silhouette without an ink outline. Thin dark edges
+belong to pigment. Preserve transitions from firm bar boundaries to softer
+cheek shading. Fine overlapping brush marks follow the flank, soften on
+the face and yield to tapered radial strokes on membranes. Keep broad
+planes readable before adding scales. Diffuse upper-left light rounds the
+back into a gently shaded belly. Use local reflected colour in shadows,
+a small glint over a dark pupil and a narrow iris where appropriate.
+Reserve peak contrast for identifying marks. The forward saddle, nape
+band, tail collar, orange fan and copper iris belong to this individual.
+At 64 px the three bars carry identification while fine rays disappear.
+
+Use C for textual guidance on pigment variation and light passing through
+thin fins, A for sparse natural-history brushwork and D for clean edges
+and mass separation. Never trace the pale fin rim around another animal.
+Test on black and white before deciding that a pale edge is an artifact.
 
 ## Versions and reference custody
 
-The historical proposal marine-naturalist-v1 is reserved as
+The active study reference is
 [marine-naturalist-1.0/r1](../../Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/)
-using CC-002 syntax. Version 1.0 is reserved, not signed off.
+using CC-002 syntax. Production clearance remains open.
 Use master-reference.json for the exact selection, immutable repository
 path, digest and measured finish. Preserve the selected native bytes
 unchanged. Pin the existing original when identical, or add a separate
@@ -46,8 +61,8 @@ blocked packet, 2 rejects malformed inputs and 0 permits a study only.
 The [ten-section template](../../Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-prompt.md)
 is shared across species. The assembler combines CC-002A identity, description,
 variant, evidence IDs, reviewed diagnostics, group, reference roles, output
-rules and revision instructions. Resolve all uncertainties before citing
-reviewEvidence. Verify human decisions independently. A string is not proof.
+rules and revision instructions. Resolve study uncertainties before citing reviewEvidence. Keep outstanding
+production checks in productionHolds. These remain visible in packet warnings. Verify human decisions independently. A string is not proof.
 Record a separate input packet before changing any research. Save exact
 expanded text, input hashes and actual outputs. Historical CX-002 prompt
 tools only replay the old PNG proposal.

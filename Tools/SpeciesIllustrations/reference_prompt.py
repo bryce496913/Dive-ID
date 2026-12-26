@@ -56,7 +56,7 @@ def assemble(study, folder=DEFAULT):
     group = groups()[study['group']]
     rule = rules['groups'][group['id']]
     blockers = []
-    warnings = list(req['dataQualityWarnings'])
+    warnings = list(req['dataQualityWarnings']) + study.get('productionHolds', [])
     refs = []
     if checksum(ROOT / 'Docs/assets/ASSET_CONTRACT.md') != CC002:
         blockers.append('Technical contract changed')

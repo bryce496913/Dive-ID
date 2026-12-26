@@ -24,7 +24,8 @@ records out of Records/, integration, owner decisions and the app.
 Read Docs/assets/MASTER_STYLE.md and the active version under
 Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1. Inspect the actual
 designated artwork and verify its digest. Stop without a precise selection.
-Preserve Hybrid. Do not reopen style exploration or borrow arbitrary art.
+Use D-CX-02 B for finish only. Compare with Reports/IllustrationReview/CX-004
+and retain production holds. Preserve Hybrid. Do not reopen style exploration or borrow arbitrary art.
 Retrieve both exported rows, read the description and named group rules,
 verify diagnostic evidence and assemble the master prompt. Use CC-002
 composition and export checks. Record provenance, visual drift and science

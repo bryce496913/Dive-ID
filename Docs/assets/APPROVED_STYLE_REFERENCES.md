@@ -1,5 +1,7 @@
 # Style register
-**Current direction — Hybrid.** See [MASTER_STYLE.md](MASTER_STYLE.md) before using any previous material. No individual reference has been approved.
+**Current direction — Hybrid.** See [MASTER_STYLE.md](MASTER_STYLE.md) before using any previous material. D-CX-02 selects [B](../../Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.json) for artistic conditioning only. Adult lateral 7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207, r1, 2026-12-26. See its origin and history for the digest and generation record.
+
+## Historical proposals
 
 **marine-naturalist-v1 / draft 1 / unapproved / no approved references.**
 Owner approval awaits generated examples. No photograph or fixture is a style anchor.

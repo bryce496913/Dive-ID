@@ -29,7 +29,11 @@ class ReferenceTests(unittest.TestCase):
             packet = assemble(study)
             self.assertIn(study['scientificName'], packet['prompt'])
             self.assertIsNone(packet['approval'])
-            self.assertEqual('BLOCKED', packet['readiness'])
+            self.assertEqual('STUDY_ONLY', packet['readiness'])
+            self.assertEqual(packet, load(PACK/key/'packet.json'))
+            self.assertTrue(set(study['productionHolds']) <= set(packet['warnings']))
+            for change in (dict(reviewEvidence=None), dict(uncertainties=['unknown']), dict(evidence=[])):
+                self.assertEqual('BLOCKED', assemble(dict(study, **change))['readiness'])
             self.assertEqual(packet, assemble(study))
             self.assertNotIn('1200', packet['output'])
 
@@ -53,3 +57,19 @@ class ReferenceTests(unittest.TestCase):
         # Byte verification only, no reference selection or model call.
         self.assertEqual(image_input('test', dict(source=path+'/master.png',
                                                   sha256=native['sha256']))['role'], 'test')
+
+    def test_missing_reference(self):
+        with self.assertRaises(ValueError):
+            image_input('style', dict(source='missing.png', sha256='0'*64))
+
+    def test_originals(self):
+        from reference_prompt import checksum
+        spec = load(DEFAULT/'master-reference.json')
+        self.assertIsNone(spec['productionApproval'])
+        self.assertEqual(spec['sha256'], checksum(PACK.parent/'CX-003/review/B/master.png'))
+        for key in ('master','reef','tang','shark'):
+            record = load(PACK/key/'generation-record.json')
+            self.assertEqual(record['native']['sha256'], checksum(ROOT/record['source']))
+            self.assertIsNone(record['approval'])
+            for name in ('display','thumbnail'):
+                self.assertEqual(record[name]['sha256'], checksum(PACK/key/(name+'.webp')))

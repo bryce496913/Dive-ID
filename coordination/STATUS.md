@@ -20,8 +20,8 @@ image. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-[CX-004](handovers/codex/CX-004.md) partial. Hybrid is selected.
-Awaiting owner identification of the exact source artwork before generation.
+[CX-004](handovers/codex/CX-004.md) Hybrid B r1 selected under D-CX-02.
+Three [studies and comparisons](../Reports/IllustrationReview/CX-004/) ready for review.
 The [prior comparison](../Reports/IllustrationReview/CX-003/review/README.md)
 and [15-species shortlist](../Reports/IllustrationReview/CX-004/CX-005-pilot.json)
 are available. No production approvals. CX-005 has not started.
