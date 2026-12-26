@@ -10,6 +10,7 @@ struct RootView: View {
     let regionRepository: any SelectedDiveRegionRepository
     let features: FeatureAvailability
     let feedback: DiverFeedbackService
+    var illustrations = SpeciesIllustrationStore()
 
     var body: some View {
         NavigationStack(path: $router.path) {
@@ -17,6 +18,7 @@ struct RootView: View {
                 .navigationDestination(for: AppRoute.self) { route in destination(for: route) }
         }
         .tint(.appAccent)
+        .modifier(SpeciesIllustrationsProvider(store: illustrations))
     }
 
     @ViewBuilder

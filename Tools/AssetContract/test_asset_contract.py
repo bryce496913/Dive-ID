@@ -180,6 +180,14 @@ class LocationTests(unittest.TestCase):
         found = [p for p in (contract.REPO / "DiveID").rglob("*.json") if re.search(r'"purpose"\s*:\s*"example"', p.read_text())]
         self.assertEqual(found, [])
 
+    def test_the_app_test_shapes_are_valid_but_can_never_ship(self):
+        folder = contract.REPO / "DiveIDTests/Fixtures/Illustrations"
+        manifest = json.loads((folder / "IllustrationManifest.json").read_text())
+        self.assertEqual(contract.validate_manifest(manifest, CATALOGUE, folder), ([], []))
+        self.assertTrue(contract.validate_manifest(manifest, CATALOGUE, folder, production=True)[0])
+        shipped = {p.name for p in (contract.REPO / "DiveID").rglob("*.webp")}
+        self.assertFalse(shipped & {p.name for p in folder.rglob("*.webp")})
+
     def test_no_illustration_is_used_as_a_photo(self):
         for record in json.loads((contract.PACKS / "Global/Creatures.json").read_text()):
             if record["bundledImage"]: self.assertNotIn("-illus-", record["bundledImage"]["fileName"])

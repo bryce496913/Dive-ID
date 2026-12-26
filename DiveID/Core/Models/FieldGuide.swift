@@ -49,7 +49,7 @@ struct FieldGuideGroup: Hashable, Identifiable, Sendable {
     let id: String
     let title: String
     let count: Int
-    /// A species with a photo, when the group has one, to show on the group's row.
+    /// A species with an illustration, when the group has one, to show on the group's row.
     let representative: Species?
 
     static func groupID(forCategory category: String) -> String {
@@ -90,8 +90,6 @@ struct FieldGuideCatalogue: Sendable {
     /// The regions the data supports, in a fixed order, with All regions first.
     let regions: [FieldGuideRegion]
     let unknownDistributionCount: Int
-    /// False while no species has a photo: the Has photo filter would only empty the list.
-    let hasPhotos: Bool
 
     init(profiles: [LocalSpeciesProfile], packContext: PackContext) {
         entries = profiles.map { profile in
@@ -108,7 +106,6 @@ struct FieldGuideCatalogue: Sendable {
         .sorted { $0.species.commonName.localizedCaseInsensitiveCompare($1.species.commonName) == .orderedAscending }
         regions = [.all] + FieldGuideRegion.ordered(Set(entries.flatMap(\.regions)))
         unknownDistributionCount = entries.filter(\.regions.isEmpty).count
-        hasPhotos = entries.contains { $0.species.hasPhoto }
     }
 
     /// "Never exclude on uncertainty": All regions lists everyone, including species whose
@@ -117,24 +114,24 @@ struct FieldGuideCatalogue: Sendable {
         region == .all ? entries : entries.filter { $0.regions.contains(region) }
     }
 
-    /// The groups with species in this region, largest first, each with a representative photo.
-    func groups(in region: FieldGuideRegion) -> [FieldGuideGroup] {
+    /// The groups with species in this region, largest first, each represented by one of
+    /// its `illustrated` species when it has any.
+    func groups(in region: FieldGuideRegion, illustrated: Set<UUID> = []) -> [FieldGuideGroup] {
         let byGroup = Dictionary(grouping: entries(in: region), by: \.groupID)
         return byGroup.map { id, members in
             FieldGuideGroup(id: id, title: FieldGuideGroup.title(for: id), count: members.count,
-                            representative: Self.representative(of: members))
+                            representative: Self.representative(of: members, illustrated: illustrated))
         }
         .sorted { $0.count == $1.count ? $0.title < $1.title : $0.count > $1.count }
     }
 
     func count(in region: FieldGuideRegion) -> Int { entries(in: region).count }
 
-    /// A group's species by family (unrecorded family last), filtered by name and photo.
-    func sections(group: String, region: FieldGuideRegion, query: String = "", photosOnly: Bool = false) -> [FieldGuideSection] {
+    /// A group's species by family (unrecorded family last), filtered by name.
+    func sections(group: String, region: FieldGuideRegion, query: String = "") -> [FieldGuideSection] {
         let words = query.lowercased().split(whereSeparator: \.isWhitespace).map(String.init)
         let members = entries(in: region).filter { entry in
             entry.groupID == group
-                && (!photosOnly || entry.species.hasPhoto)
                 && words.allSatisfy(entry.names.contains)
         }
         return Dictionary(grouping: members, by: \.family)
@@ -145,14 +142,14 @@ struct FieldGuideCatalogue: Sendable {
             }
     }
 
-    /// The photographed member of the group's largest family, first by name: deterministic,
+    /// The illustrated member of the group's largest family, first by name: deterministic,
     /// and typical of the group rather than of its alphabet.
-    private static func representative(of members: [Entry]) -> Species? {
-        let photographed = members.filter(\.species.hasPhoto)
-        guard !photographed.isEmpty else { return nil }
-        let family = Dictionary(grouping: photographed, by: \.family)
+    private static func representative(of members: [Entry], illustrated: Set<UUID>) -> Species? {
+        let candidates = members.filter { illustrated.contains($0.species.id) }
+        guard !candidates.isEmpty else { return nil }
+        let family = Dictionary(grouping: candidates, by: \.family)
             .max { $0.value.count == $1.value.count ? $0.key > $1.key : $0.value.count < $1.value.count }?.key
-        return photographed.first { $0.family == family }?.species
+        return candidates.first { $0.family == family }?.species
     }
 }
 
@@ -188,7 +185,7 @@ final class FieldGuideViewModel {
         self.regionStore = regionStore
     }
 
-    var groups: [FieldGuideGroup] { catalogue?.groups(in: region) ?? [] }
+    func groups(illustrated: Set<UUID> = []) -> [FieldGuideGroup] { catalogue?.groups(in: region, illustrated: illustrated) ?? [] }
     var regionCount: Int { catalogue?.count(in: region) ?? 0 }
 
     /// The note under a specific region: species with unknown distribution aren't excluded,

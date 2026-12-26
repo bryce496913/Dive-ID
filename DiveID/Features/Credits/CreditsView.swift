@@ -7,6 +7,7 @@ struct CreditsView: View {
     /// Consent and Share my feedback; nil in previews.
     @State var feedback: FeedbackSharingViewModel? = nil
     @State private var photoCredits: [PhotoCredit] = []
+    @Environment(\.speciesIllustrations) private var illustrations
 
     var body: some View {
         ScrollView {
@@ -45,6 +46,13 @@ struct CreditsView: View {
                         }
                     }
                     .accessibilityIdentifier("photoCredits")
+                }
+                if !illustrations.speciesIDs.isEmpty {
+                    CreditsCard {
+                        Text("Species illustrations").font(.headline)
+                        Text(AppCopy.illustrationNotice).foregroundStyle(Color.appTextSecondary)
+                    }
+                    .accessibilityIdentifier("illustrationNotice")
                 }
                 CreditsCard {
                     Text("Photo recognition").font(.headline)

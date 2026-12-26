@@ -44,8 +44,8 @@ the owner chooses the order. All belong to Claude Code unless marked.
 
 ## Image direction
 
-**Today:** no species has an image. All 4,798 show a placeholder symbol. The earlier photos
-are archived, outside the app.
+**Today:** no species has an image, so lists and pages are text. The app can show
+illustrations as soon as approved ones exist. The earlier photos are archived, outside the app.
 
 **Next:** a consistent set of AI-generated natural-history illustrations becomes the
 species image, species by species. Photos stay in the archive as reference and as
@@ -58,9 +58,9 @@ identification data. The two never share a record field or a folder. See the
 |---|---|---|---|
 | CC-001 | Repository audit and collaboration foundation | Complete, merged 2026-12-26 | – |
 | CC-002 | Finalize asset contract and application requirements | Complete, merged 2026-12-26. Contract 1.0; Codex's comments partly in | – |
-| CC-002A | Remove species photos from the app; export the whole catalogue | Complete, awaiting owner review | – |
-| CC-003 | Illustration loading and fallback support | Not started | CC-002A. Can use a test drawing. First step: prove WebP on an iPhone |
-| CC-004 | Approved test collection integration | Not started | CC-003, CC-005, and CX-005 approved |
+| CC-002A | Remove species photos from the app; export the whole catalogue | Complete, merged 2026-12-26 | – |
+| CC-003 | Illustration loading and fallback support | Built and tested on Linux, awaiting owner review. The Mac and iPhone checks, including WebP, are still to run | – |
+| CC-004 | Approved test collection integration | Not started | CC-003 checked on an iPhone, CC-005, and CX-005 approved |
 | CC-005 | Manifest generation and integration | Not started | CC-002. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-006 | Offline storage and image performance review | Not started | CC-004 for real measurements |
 
@@ -95,7 +95,6 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 | A changed reference photo needs the photo index rebuilt on a Mac | A change to species data alone doesn't: `restamp.py` handles it |
 | `Tools/SpeciesPhotos/README.md` links to `Docs/SpeciesPhotos.md` and names `Reports/SpeciesPhotoSizeProjection.json`; neither was ever committed | Dead references |
 | Some photo-identification documents still describe 1,934 bundled photos | The gallery is now 3,926, so thresholds measured on the old one need recalibrating |
-| The species page and result cards crop images to fill their frame, and result cards decode the full image | Fine for 400-pixel photos; both must change for illustrations (CC-003) |
 | The Git history is about 129 MB with no large-file storage | Limits how many images can be committed |
 | An image that isn't SVG counts as a photo | The reason illustrations need their own manifest |
-| Photo code paths (loader, thumbnail cache, "Has photo" filters) have nothing to show | Kept for CC-003 to reuse or remove |
+| SwiftUI screens compile only on a Mac | Linux tests cover the loading logic, not the views |

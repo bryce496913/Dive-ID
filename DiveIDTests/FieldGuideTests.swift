@@ -28,9 +28,7 @@ final class FieldGuideTests: XCTestCase {
         for name in ["Sharks", "Rays", "Eels", "Seahorses and pipefish", "Turtles", "Invertebrates", "Fish"] {
             XCTAssertTrue(groups.contains { $0.title == name }, name)
         }
-        for group in groups {
-            if let representative = group.representative { XCTAssertTrue(representative.hasPhoto, group.title) }
-        }
+        XCTAssertTrue(groups.allSatisfy { $0.representative == nil }, "none without an illustration; see SpeciesIllustrationTests")
     }
 
     func testRegionsAreTheOceansTheDataSupportsAndUnknownDistributionIsNeverExcluded() async throws {
@@ -58,7 +56,7 @@ final class FieldGuideTests: XCTestCase {
         XCTAssertEqual(FieldGuideRegion.regions(subregions: [], regions: ["indo-pacific"]).map(\.id), ["pacific"])
     }
 
-    func testFamilySectionsNameFilterAndHasPhoto() async throws {
+    func testFamilySectionsAndNameFilter() async throws {
         let (catalogue, _) = try await globalCatalogue()
         let sections = catalogue.sections(group: "fish", region: .all)
         let families = sections.map(\.family)
@@ -79,10 +77,8 @@ final class FieldGuideTests: XCTestCase {
         XCTAssertTrue(byAlias.contains { $0.id == aliased.species.id }, "aliases match too")
         XCTAssertTrue(catalogue.sections(group: "fish", region: .all, query: "zzzz-no-such").isEmpty)
 
-        let photographed = catalogue.sections(group: "fish", region: .all, photosOnly: true).flatMap(\.species)
-        XCTAssertTrue(photographed.isEmpty, "no species has an image assigned (CC-002A)")
-        XCTAssertFalse(catalogue.hasPhotos, "so the Has photo filter is hidden")
-        XCTAssertTrue(catalogue.entries.allSatisfy { $0.species.packContext?.packID == .global }, "photos load from Global")
+        XCTAssertTrue(catalogue.entries.allSatisfy { $0.species.bundledImage == nil }, "no species has an image assigned (CC-002A)")
+        XCTAssertTrue(catalogue.entries.allSatisfy { $0.species.packContext?.packID == .global })
     }
 
     func testTheLastRegionIsRememberedAndTheUnknownNoteShowsOnlyForARegion() async throws {
@@ -171,7 +167,7 @@ final class FieldGuideTests: XCTestCase {
         let groups = clock.measure { _ = catalogue.groups(in: .all) }
         var largest = 0
         let sections = clock.measure { largest = catalogue.sections(group: "fish", region: .all).reduce(0) { $0 + $1.species.count } }
-        let filtered = clock.measure { _ = catalogue.sections(group: "fish", region: .all, query: "angel", photosOnly: true) }
+        let filtered = clock.measure { _ = catalogue.sections(group: "fish", region: .all, query: "angel") }
         XCTAssertGreaterThan(largest, 3000, "the largest group has more than 3,000 rows")
         let ms = { (d: Duration) in Double(d.components.attoseconds) / 1e15 + Double(d.components.seconds) * 1000 }
         print(String(format: "FIELD_GUIDE_TIMING records=%d build=%.1fms groups=%.1fms fishSections(%d rows)=%.1fms filter=%.1fms",
