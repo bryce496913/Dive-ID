@@ -1,0 +1,35 @@
+{
+  "speciesId": "5f7f428a-5382-5056-af3c-c86af81e06d1",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5950",
+    "inaturalist:photo:30586287"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nZanclus cornutus (Moorish idol), 5f7f428a-5382-5056-af3c-c86af81e06d1. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Zanclidae (moorish idol), recorded from the Indian and Pacific Oceans. Reaches about 23 cm total length. Recorded at depths of 0–182 m.\n\nG — Biology\nAdult with intact streamer. Very deep white laterally compressed disc, broad black bands, yellow posterior flank, black tail with pale edge. Long projecting tubular white snout with orange yellow saddle. Extremely long white filament from front dorsal curves gracefully back well past tail, intact to finest tip. Keep all extremities well clear of canvas. No environmental elements. Full native 2048 pixels or larger.\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx005.1",
+  "researchDigest": "67a1cd409e0f498701db3816bfaedb3f99f35b39fb3d12b0f92626adc22d59b2",
+  "appearanceSHA256": "4f10d724a2df131a950189f4999f3034d11d74804aaf78754a11d5e009adcc92",
+  "identitySHA256": "a92e5df321a2ad9103eabfbcec94b6ff4db66f07afd18baa5cb8b36c064c27b8",
+  "promptSHA256": "853ee929e54a499988f2284ae61639b33f4d364dc3ca9ca5d3e219ee457e079f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors, features. Some may be missing here.",
+    "bannerfish confusion, streamer and snout saddle"
+  ]
+}

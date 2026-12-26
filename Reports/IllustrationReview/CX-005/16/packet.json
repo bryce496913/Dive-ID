@@ -1,0 +1,35 @@
+{
+  "speciesId": "00000000-0000-0000-0000-000000000009",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    }
+  ],
+  "evidence": [
+    "00000000-0000-0000-0000-000000000009:source:1",
+    "inaturalist:photo:6483342"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nFollow scute seams and shell curvature with broad reflections. Respect leathery shells and flexible flipper skin.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChelonia mydas (Green Sea Turtle), 00000000-0000-0000-0000-000000000009. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A large sea turtle named for the color of its body fat, not its shell; the carapace may appear brown, olive, gray, black, or greenish.\n\nG — Biology\nBrown carapace adult. Elevated left facing green sea turtle. Smooth oval olive brown radiating scute pattern with five vertebrals and four pairs of costals, small rounded head with single pair prefrontal scales, dark facial plates outlined cream. Two long paddle front flippers and two short rear flippers. Keep all extremities well clear of canvas. No environmental elements. Full native 2048 pixels or larger.\nCompare against map scutes and flippers. Prevent extra scutes and walking feet. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, oblique, left elevated, natural glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx005.1",
+  "researchDigest": "b46b7cbea4fac282e596c90755a6f0f2a2f653505fe7f5b698adff9443b34f52",
+  "appearanceSHA256": "c23ebff8bb3462fd14da38412c8ccd22f5d6d2086eed341df147f22e637a6d1c",
+  "identitySHA256": "86073d37b144fd2ce26f96db5241dac09ba34b74bccf145fe6afaba5f16191e1",
+  "promptSHA256": "e1789675a60aeae7362bcdb08961a95da274b92992b7e085b1cf7b32ef758f33",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "incomplete_taxonomy: Not recorded: family, order, taxonomicClass.",
+    "scute topology and prefrontal pair"
+  ]
+}

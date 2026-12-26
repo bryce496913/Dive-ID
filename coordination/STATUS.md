@@ -20,8 +20,6 @@ image. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-[CX-004](handovers/codex/CX-004.md) Hybrid B r1 selected under D-CX-02.
-Three [studies and comparisons](../Reports/IllustrationReview/CX-004/) ready for review.
-The [prior comparison](../Reports/IllustrationReview/CX-003/review/README.md)
-and [15-species shortlist](../Reports/IllustrationReview/CX-004/CX-005-pilot.json)
-are available. No production approvals. CX-005 has not started.
+[CX-005](handovers/codex/CX-005.md) · 20 [review candidates](../Reports/IllustrationReview/CX-005/),
+four targeted revisions. B r1 unchanged. All pending owner review with
+technical and scientific holds. No production integration or CX-006 start.
