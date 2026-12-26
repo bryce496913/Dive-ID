@@ -31,7 +31,6 @@ final class FieldGuideTests: XCTestCase {
         for group in groups {
             if let representative = group.representative { XCTAssertTrue(representative.hasPhoto, group.title) }
         }
-        XCTAssertNotNil(groups.first { $0.id == "fish" }?.representative)
     }
 
     func testRegionsAreTheOceansTheDataSupportsAndUnknownDistributionIsNeverExcluded() async throws {
@@ -81,8 +80,8 @@ final class FieldGuideTests: XCTestCase {
         XCTAssertTrue(catalogue.sections(group: "fish", region: .all, query: "zzzz-no-such").isEmpty)
 
         let photographed = catalogue.sections(group: "fish", region: .all, photosOnly: true).flatMap(\.species)
-        XCTAssertFalse(photographed.isEmpty)
-        XCTAssertTrue(photographed.allSatisfy(\.hasPhoto))
+        XCTAssertTrue(photographed.isEmpty, "no species has an image assigned (CC-002A)")
+        XCTAssertFalse(catalogue.hasPhotos, "so the Has photo filter is hidden")
         XCTAssertTrue(catalogue.entries.allSatisfy { $0.species.packContext?.packID == .global }, "photos load from Global")
     }
 

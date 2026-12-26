@@ -1,5 +1,9 @@
 # Photo identification: plan
 
+> **Since CC-002A (2026-12-26)** the reference photos this document calls "bundled" are in
+> `archive/legacy-species-images/`, not in the app. There are 3,926. The photo index built
+> from them is unchanged.
+
 **Scope:** a diver submits a photo of a creature in the app (today from the photo
 library; later the camera), and the app suggests which species it is, on the device and
 offline. The bundled species photos are only the reference material it matches against.

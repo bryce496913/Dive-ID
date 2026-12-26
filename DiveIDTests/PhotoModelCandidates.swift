@@ -133,7 +133,7 @@ final class PhotoModelCandidateTests: XCTestCase {
     }
 
 #if canImport(PhotoIndexBuilder) && canImport(CoreML) && canImport(Vision)
-    /// Builds each candidate's reference index from the approved bundled photos, with the
+    /// Builds each candidate's reference index from the approved reference photos, with the
     /// photo index tool's builder (licence and missing-photo checks included). BioCLIP also
     /// gets index-text.bin: the photos plus a species-name text vector for every species
     /// without a photo (Tools/PhotoModels/convert.py writes text-vectors.json).
@@ -145,7 +145,9 @@ final class PhotoModelCandidateTests: XCTestCase {
             guard FileManager.default.fileExists(atPath: folder.appendingPathComponent("model.mlpackage").path) else { continue }
             let embedder = try CoreMLImageEmbedder(compiledModelURL: try await CoreMLImageEmbedder.compiled(folder.appendingPathComponent("model.mlpackage")))
             let start = ContinuousClock.now
-            let builder = try PhotoIndexBuilder(packDirectory: pack, packID: "global", policyURL: root.appendingPathComponent("Tools/SpeciesPhotos/photo_policy.json"),
+            let builder = try PhotoIndexBuilder(packDirectory: pack, packID: "global",
+                                                referencesURL: root.appendingPathComponent("archive/legacy-species-images/legacy_image_manifest.json"),
+                                                referencesRoot: root, policyURL: root.appendingPathComponent("Tools/SpeciesPhotos/photo_policy.json"),
                                                 requestRevision: candidate.code) { url in try embedder.vector(Data(contentsOf: url)) }
             let (index, sidecar) = try builder.build()
             try PhotoIndexBuilder.write(index, sidecar, index: folder.appendingPathComponent("index.bin"), sidecar: folder.appendingPathComponent("index.json"))
@@ -201,8 +203,7 @@ final class PhotoModelCandidateTests: XCTestCase {
             let load = ContinuousClock.now - start
             var times: [Duration] = []
             for position in Array(stride(from: 3, to: index.entries.count, by: index.entries.count / 10).prefix(10)) {
-                let data = try Data(contentsOf: try XCTUnwrap(TestResources.productionBundle.url(
-                    forResource: index.entries[position].fileName, withExtension: nil, subdirectory: "IdentificationPacks/Global/Images")))
+                let data = try TestResources.referencePhoto(index.entries[position].fileName)
                 let t = ContinuousClock.now
                 _ = index.nearestSpecies(to: try VisionFeaturePrint.vector(imageData: data), limit: 20)
                 times.append(ContinuousClock.now - t)
@@ -234,8 +235,7 @@ final class PhotoModelCandidateTests: XCTestCase {
             let sample = Array(stride(from: 3, to: index.entries.count, by: index.entries.count / 10).prefix(10))
             for position in sample {
                 let entry = index.entries[position]
-                let data = try Data(contentsOf: try XCTUnwrap(TestResources.productionBundle.url(
-                    forResource: entry.fileName, withExtension: nil, subdirectory: "IdentificationPacks/Global/Images")))
+                let data = try TestResources.referencePhoto(entry.fileName)
                 let t = ContinuousClock.now
                 let vector = try provider.recognizer.embedder.vector(data)
                 let matches = index.nearestSpecies(to: vector, limit: 20)

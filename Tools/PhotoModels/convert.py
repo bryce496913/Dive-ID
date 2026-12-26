@@ -157,10 +157,9 @@ def main(argv=None):
     parser.add_argument("--only", choices=["bioclip", "dinov2"])
     args = parser.parse_args(argv)
     torch.manual_seed(0)
-    records = json.loads((GLOBAL / "Creatures.json").read_text())
-    photos = sorted(r["bundledImage"]["fileName"] for r in records if r.get("bundledImage"))
+    photos = sorted(e["fileName"] for e in json.loads((ROOT / "Data/PhotoIndex/Global.json").read_text())["entries"])
     step = max(1, len(photos) // args.fixtures)
-    images = [GLOBAL / "Images" / f for f in photos[::step][:args.fixtures]]
+    images = [ROOT / "archive/legacy-species-images/Images" / f for f in photos[::step][:args.fixtures]]
     for name, load in (("bioclip", bioclip), ("dinov2", dinov2)):
         if args.only and args.only != name:
             continue

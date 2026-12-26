@@ -46,6 +46,11 @@ struct CreditsView: View {
                     }
                     .accessibilityIdentifier("photoCredits")
                 }
+                CreditsCard {
+                    Text("Photo recognition").font(.headline)
+                    Text(CatalogueAttribution.recognitionPhotoCredit).foregroundStyle(Color.appTextSecondary)
+                    if let url = URL(string: CatalogueAttribution.recognitionPhotoURL) { CreditsLink(text: "Photo page", url: url) }
+                }
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)

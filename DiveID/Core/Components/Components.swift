@@ -100,8 +100,8 @@ struct SelectedPackStatusView: View {
     }
 }
 
-/// The species' approved photo when one is bundled, otherwise a placeholder. Photos reach
-/// the pack only once approved in photo review, so whatever loads here may be shown.
+/// The species' picture when it has one, otherwise a placeholder. No species has one since
+/// CC-002A; approved illustrations will come from their own manifest (Docs/assets/ASSET_CONTRACT.md).
 struct SpeciesArtwork: View {
     let species: Species
     /// Thumbnails sit next to the name already, so they leave the name caption off.
@@ -113,7 +113,7 @@ struct SpeciesArtwork: View {
     @Environment(\.displayScale) private var displayScale
     @State private var photo: UIImage?
 
-    private var bundledPhoto: BundledSpeciesImage? { species.bundledImage.flatMap { $0.isPhoto ? $0 : nil } }
+    private var bundledPhoto: BundledSpeciesImage? { species.picture.flatMap { $0.isPhoto ? $0 : nil } }
     var showsPlaceholder: Bool { photo == nil }
     var accessibilityDescription: String {
         if photo != nil, let image = bundledPhoto { return image.alternativeText }

@@ -33,7 +33,7 @@ final class SpeciesCatalogueTests: XCTestCase {
         catalogue.searchText = ""
         catalogue.photosOnly = true
         XCTAssertEqual(catalogue.visibleSpecies.count, catalogue.photoCount)
-        XCTAssertGreaterThan(catalogue.photoCount, 0)
+        XCTAssertEqual(catalogue.photoCount, 0, "no species has an image assigned (CC-002A)")
         XCTAssertTrue(catalogue.visibleSpecies.allSatisfy(\.hasPhoto))
         catalogue.photosOnly = false
         XCTAssertEqual(catalogue.visibleSpecies.count, catalogue.species.count)

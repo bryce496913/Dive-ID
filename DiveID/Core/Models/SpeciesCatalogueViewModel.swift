@@ -55,6 +55,8 @@ final class SpeciesCatalogueViewModel {
 }
 
 extension Species {
-    /// True when the species has an approved photo (not just placeholder artwork).
-    var hasPhoto: Bool { bundledImage?.isPhoto == true }
+    /// The picture the app can show for this species; nil means the placeholder.
+    var picture: BundledSpeciesImage? { bundledImage.flatMap { $0.isRetired ? nil : $0 } }
+    /// True when the species has a photo to show (not just placeholder artwork).
+    var hasPhoto: Bool { picture?.isPhoto == true }
 }
