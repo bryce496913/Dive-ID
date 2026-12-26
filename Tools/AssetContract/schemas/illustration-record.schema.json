@@ -1,0 +1,370 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Species illustration production record (Records/<speciesID>.json), written by Codex",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "purpose",
+    "speciesID",
+    "scientificName",
+    "commonName",
+    "assets"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "purpose": {
+      "$ref": "common.schema.json#/$defs/purpose"
+    },
+    "speciesID": {
+      "$ref": "common.schema.json#/$defs/speciesID"
+    },
+    "scientificName": {
+      "$ref": "common.schema.json#/$defs/scientificName"
+    },
+    "commonName": {
+      "$ref": "common.schema.json#/$defs/text"
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "assetID",
+          "variant",
+          "primary",
+          "view",
+          "presentationGroup",
+          "revisions"
+        ],
+        "properties": {
+          "assetID": {
+            "$ref": "common.schema.json#/$defs/assetID"
+          },
+          "variant": {
+            "$ref": "common.schema.json#/$defs/variant"
+          },
+          "primary": {
+            "type": "boolean"
+          },
+          "view": {
+            "$ref": "common.schema.json#/$defs/view"
+          },
+          "presentationGroup": {
+            "$ref": "common.schema.json#/$defs/presentationGroup"
+          },
+          "revisions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "revision",
+                "history",
+                "styleVersion",
+                "alternativeText",
+                "display",
+                "thumbnail",
+                "master",
+                "evidence",
+                "provenance",
+                "checks",
+                "approval"
+              ],
+              "properties": {
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "history": {
+                  "description": "Every state in order. The last entry is the current state.",
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "state",
+                      "date",
+                      "by",
+                      "reason"
+                    ],
+                    "properties": {
+                      "state": {
+                        "enum": [
+                          "requested",
+                          "researching",
+                          "generating",
+                          "candidate",
+                          "revision_required",
+                          "pending_approval",
+                          "approved",
+                          "blocked"
+                        ]
+                      },
+                      "date": {
+                        "$ref": "common.schema.json#/$defs/date"
+                      },
+                      "by": {
+                        "enum": [
+                          "codex",
+                          "owner",
+                          "claude-code"
+                        ]
+                      },
+                      "reason": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "minLength": 1
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "styleVersion": {
+                  "anyOf": [
+                    {
+                      "$ref": "common.schema.json#/$defs/styleVersion"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "alternativeText": {
+                  "anyOf": [
+                    {
+                      "$ref": "common.schema.json#/$defs/text"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "display": {
+                  "anyOf": [
+                    {
+                      "$ref": "common.schema.json#/$defs/displayImage"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "thumbnail": {
+                  "anyOf": [
+                    {
+                      "$ref": "common.schema.json#/$defs/thumbnailImage"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "master": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "required": [
+                        "location",
+                        "width",
+                        "height",
+                        "sha256"
+                      ],
+                      "properties": {
+                        "location": {
+                          "$ref": "common.schema.json#/$defs/text"
+                        },
+                        "width": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "height": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "sha256": {
+                          "$ref": "common.schema.json#/$defs/sha256"
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "trait",
+                      "sourceURL",
+                      "accessedDate"
+                    ],
+                    "properties": {
+                      "trait": {
+                        "$ref": "common.schema.json#/$defs/text"
+                      },
+                      "sourceURL": {
+                        "$ref": "common.schema.json#/$defs/url"
+                      },
+                      "accessedDate": {
+                        "$ref": "common.schema.json#/$defs/date"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "provenance": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "required": [
+                        "generatedBy",
+                        "generatedDate",
+                        "promptFile",
+                        "inputImages",
+                        "edits",
+                        "termsURL"
+                      ],
+                      "properties": {
+                        "generatedBy": {
+                          "$ref": "common.schema.json#/$defs/text"
+                        },
+                        "generatedDate": {
+                          "$ref": "common.schema.json#/$defs/date"
+                        },
+                        "promptFile": {
+                          "$ref": "common.schema.json#/$defs/text"
+                        },
+                        "inputImages": {
+                          "description": "Every image given to the generator. Empty states that none was used.",
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "kind",
+                              "source",
+                              "licence"
+                            ],
+                            "properties": {
+                              "kind": {
+                                "enum": [
+                                  "own-illustration",
+                                  "photograph",
+                                  "other"
+                                ]
+                              },
+                              "source": {
+                                "$ref": "common.schema.json#/$defs/text"
+                              },
+                              "licence": {
+                                "$ref": "common.schema.json#/$defs/text"
+                              }
+                            },
+                            "additionalProperties": false
+                          }
+                        },
+                        "edits": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "common.schema.json#/$defs/text"
+                          }
+                        },
+                        "termsURL": {
+                          "$ref": "common.schema.json#/$defs/url"
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "checks": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "required": [
+                        "technical",
+                        "anatomy",
+                        "consistency"
+                      ],
+                      "properties": {
+                        "technical": {
+                          "enum": [
+                            "passed",
+                            "failed",
+                            "not_run"
+                          ]
+                        },
+                        "anatomy": {
+                          "enum": [
+                            "passed",
+                            "failed",
+                            "not_run"
+                          ]
+                        },
+                        "consistency": {
+                          "enum": [
+                            "passed",
+                            "failed",
+                            "not_run"
+                          ]
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "approval": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "required": [
+                        "approvedBy",
+                        "approvedDate",
+                        "decisionFile",
+                        "fingerprint"
+                      ],
+                      "properties": {
+                        "approvedBy": {
+                          "$ref": "common.schema.json#/$defs/text"
+                        },
+                        "approvedDate": {
+                          "$ref": "common.schema.json#/$defs/date"
+                        },
+                        "decisionFile": {
+                          "$ref": "common.schema.json#/$defs/text"
+                        },
+                        "fingerprint": {
+                          "$ref": "common.schema.json#/$defs/sha256"
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

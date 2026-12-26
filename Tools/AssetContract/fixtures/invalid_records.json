@@ -1,0 +1,175 @@
+{
+ "note": "Test fixtures. Each case changes the valid base and must be rejected with a message containing expect.",
+ "base": "examples/records/5cc1021f-8f93-5324-91d2-97e94ced46ae.json",
+ "cases": [
+  {
+   "name": "integrated isn't a production state",
+   "set": {
+    "assets.0.revisions.0.history.5.state": "integrated"
+   },
+   "expect": "is not one of"
+  },
+  {
+   "name": "skips review",
+   "set": {
+    "assets.0.revisions.0.history.4": {
+     "state": "candidate",
+     "date": "2026-12-26",
+     "by": "codex",
+     "reason": null
+    }
+   },
+   "expect": "'candidate' can't become"
+  },
+  {
+   "name": "approved by an agent's entry",
+   "set": {
+    "assets.0.revisions.0.history.5.by": "codex"
+   },
+   "expect": "'approved' can't be set by 'codex'"
+  },
+  {
+   "name": "approved by an agent's name",
+   "set": {
+    "assets.0.revisions.0.approval.approvedBy": "Codex"
+   },
+   "expect": "an agent can't approve"
+  },
+  {
+   "name": "approved without an approval",
+   "set": {
+    "assets.0.revisions.0.approval": null
+   },
+   "expect": "approved without an approval"
+  },
+  {
+   "name": "image changed after approval",
+   "set": {
+    "assets.0.revisions.0.display.sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+   },
+   "expect": "changed since it was approved"
+  },
+  {
+   "name": "text changed after approval",
+   "set": {
+    "assets.0.revisions.0.alternativeText": "Illustration of something else"
+   },
+   "expect": "changed since it was approved"
+  },
+  {
+   "name": "starts as approved",
+   "set": {
+    "assets.0.revisions.0.history": [
+     {
+      "state": "approved",
+      "date": "2026-12-26",
+      "by": "owner",
+      "reason": null
+     }
+    ]
+   },
+   "expect": "can't start as 'approved'"
+  },
+  {
+   "name": "no evidence",
+   "set": {
+    "assets.0.revisions.0.evidence": []
+   },
+   "expect": "at least one sourced trait"
+  },
+  {
+   "name": "failed anatomy check",
+   "set": {
+    "assets.0.revisions.0.checks.anatomy": "failed"
+   },
+   "expect": "check 'anatomy' is 'failed'"
+  },
+  {
+   "name": "photo given to the generator",
+   "set": {
+    "assets.0.revisions.0.provenance.inputImages": [
+     {
+      "kind": "photograph",
+      "source": "x",
+      "licence": "CC BY-NC 4.0"
+     }
+    ]
+   },
+   "expect": "a photograph was given to the generator"
+  },
+  {
+   "name": "small master",
+   "set": {
+    "assets.0.revisions.0.master.width": 1500,
+    "assets.0.revisions.0.master.height": 1000
+   },
+   "expect": "at least 2048 px"
+  },
+  {
+   "name": "revision number repeated",
+   "set": {
+    "assets.0.revisions.1.revision": 1
+   },
+   "expect": "numbered 1, 2, 3"
+  },
+  {
+   "name": "rejection without a reason",
+   "set": {
+    "assets.1.revisions.0.history.5.reason": null
+   },
+   "expect": "needs a reason"
+  },
+  {
+   "name": "new revision over unfinished work",
+   "set": {
+    "assets.0.revisions.0.history.5": {
+     "state": "revision_required",
+     "date": "2026-12-26",
+     "by": "owner",
+     "reason": "x"
+    }
+   },
+   "expect": "finish or block this revision"
+  },
+  {
+   "name": "dates go backwards",
+   "set": {
+    "assets.0.revisions.0.history.5.date": "2026-01-01"
+   },
+   "expect": "dates go backwards"
+  },
+  {
+   "name": "blocked work resumes elsewhere",
+   "set": {
+    "assets.0.revisions.1.history": [
+     {
+      "state": "generating",
+      "date": "2026-12-26",
+      "by": "codex",
+      "reason": null
+     },
+     {
+      "state": "blocked",
+      "date": "2026-12-26",
+      "by": "codex",
+      "reason": "x"
+     },
+     {
+      "state": "pending_approval",
+      "date": "2026-12-26",
+      "by": "codex",
+      "reason": null
+     }
+    ]
+   },
+   "expect": "resumes at 'generating'"
+  },
+  {
+   "name": "duplicate asset",
+   "set": {
+    "assets.1.assetID": "illus:5cc1021f-8f93-5324-91d2-97e94ced46ae:adult:lateral"
+   },
+   "expect": "duplicate asset"
+  }
+ ]
+}

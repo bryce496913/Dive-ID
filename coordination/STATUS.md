@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-26 by CC-001._
+_Updated 2026-12-26 by CC-002._
 
 | | |
 |---|---|
-| Current pass | None. CC-001 is complete on branch `claude/vigilant-goodall-ccz4ki`, waiting for the owner's review |
-| Next pass | CC-002, after Codex answers [CC-001-R1](requests/pending/CC-001-R1-asset-contract-review.md) and the owner settles D-CC-11 |
-| Latest handover | [CC-001](handovers/claude/CC-001.md) |
-| Blockers | None for CX-001. No Mac was available, so Swift and Xcode checks weren't run in CC-001; no Swift changed |
+| Current pass | None. CC-002 is complete on branch `claude/vigilant-goodall-ccz4ki`, waiting for the owner's review. CC-001 is merged |
+| Next pass | CC-003, when the owner starts it and settles D-CC-10 |
+| Latest handover | [CC-002](handovers/claude/CC-002.md) |
+| Blockers | None for Codex. CX-001's work isn't in the repository, and [CC-001-R1](requests/pending/CC-001-R1-asset-contract-review.md) is unanswered. No Mac was available, so Swift and Xcode checks weren't run; no Swift changed |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, 3,926 with
 an approved photo. Photo identification is off in Release.

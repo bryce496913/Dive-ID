@@ -1,0 +1,241 @@
+{
+ "note": "Test fixtures. Each case changes the valid base and must be rejected with a message containing expect.",
+ "base": "examples/manifest.example.json",
+ "cases": [
+  {
+   "name": "unknown schema version",
+   "set": {
+    "schemaVersion": 2
+   },
+   "expect": "unsupported version 2"
+  },
+  {
+   "name": "missing required field",
+   "set": {},
+   "delete": "assets.0.alternativeText",
+   "expect": "missing required field 'alternativeText'"
+  },
+  {
+   "name": "unknown field",
+   "set": {
+    "assets.0.prompt": "x"
+   },
+   "expect": "unknown field 'prompt'"
+  },
+  {
+   "name": "boolean where a number belongs",
+   "set": {
+    "assets.0.revision": true
+   },
+   "expect": "expected integer"
+  },
+  {
+   "name": "species not in the catalogue",
+   "set": {
+    "assets.0.speciesID": "00000000-0000-0000-0000-000000000099"
+   },
+   "expect": "not in the catalogue"
+  },
+  {
+   "name": "uppercase species ID",
+   "set": {
+    "assets.0.speciesID": "5CC1021F-8F93-5324-91D2-97E94CED46AE"
+   },
+   "expect": "doesn't match"
+  },
+  {
+   "name": "asset ID disagrees with its variant",
+   "set": {
+    "assets.0.variant.sex": "male"
+   },
+   "expect": "assetID should be"
+  },
+  {
+   "name": "path climbs out of the folder",
+   "set": {
+    "assets.0.display.path": "display/../../secret.webp"
+   },
+   "expect": "doesn't match"
+  },
+  {
+   "name": "absolute path",
+   "set": {
+    "assets.0.display.path": "/display/a.webp"
+   },
+   "expect": "doesn't match"
+  },
+  {
+   "name": "path isn't the deterministic name",
+   "set": {
+    "assets.0.display.path": "display/blue-tang.webp"
+   },
+   "expect": "path should be"
+  },
+  {
+   "name": "PNG file",
+   "set": {
+    "assets.0.display.format": "png"
+   },
+   "expect": "expected \"webp\""
+  },
+  {
+   "name": "photo format",
+   "set": {
+    "assets.0.thumbnail.path": "thumbnails/a.jpg"
+   },
+   "expect": "doesn't match"
+  },
+  {
+   "name": "display too large",
+   "set": {
+    "assets.0.display.width": 2048
+   },
+   "expect": "breaks maximum 1024"
+  },
+  {
+   "name": "display too small",
+   "set": {
+    "assets.0.display.width": 800,
+    "assets.0.display.height": 534
+   },
+   "expect": "longest edge must be 1024"
+  },
+  {
+   "name": "too thin",
+   "set": {
+    "assets.0.display.height": 200,
+    "assets.0.thumbnail.height": 50
+   },
+   "expect": "shortest edge must be at least 256"
+  },
+  {
+   "name": "thumbnail has another shape",
+   "set": {
+    "assets.0.thumbnail.height": 256
+   },
+   "expect": "must have the display image's shape"
+  },
+  {
+   "name": "shape doesn't fit its group",
+   "set": {
+    "assets.0.presentationGroup": "upright"
+   },
+   "expect": "doesn't fit presentation group"
+  },
+  {
+   "name": "file over the byte limit",
+   "set": {
+    "assets.0.display.bytes": 300001
+   },
+   "expect": "breaks maximum 300000"
+  },
+  {
+   "name": "no transparency",
+   "set": {
+    "assets.0.display.hasAlpha": false
+   },
+   "expect": "expected true"
+  },
+  {
+   "name": "called a photo",
+   "set": {
+    "assets.0.alternativeText": "Photo of a tang"
+   },
+   "expect": "must start with 'Illustration of '"
+  },
+  {
+   "name": "juvenile not called one",
+   "set": {
+    "assets.2.alternativeText": "Illustration of Angelfish"
+   },
+   "expect": "must say 'juvenile'"
+  },
+  {
+   "name": "two primaries",
+   "set": {
+    "assets.2.primary": true
+   },
+   "expect": "more than one primary"
+  },
+  {
+   "name": "adult without a primary",
+   "set": {
+    "assets.0.primary": false
+   },
+   "expect": "has an adult illustration but no primary"
+  },
+  {
+   "name": "juvenile as primary",
+   "set": {
+    "assets.1.primary": false,
+    "assets.2.primary": true
+   },
+   "expect": "must show an adult"
+  },
+  {
+   "name": "juvenile in terminal phase",
+   "set": {
+    "assets.2.variant.phase": "terminal"
+   },
+   "expect": "only an adult has an initial or terminal phase"
+  },
+  {
+   "name": "female in terminal phase",
+   "set": {
+    "assets.4.variant.sex": "female"
+   },
+   "expect": "a terminal-phase animal is male"
+  },
+  {
+   "name": "morph without a description",
+   "set": {
+    "assets.0.variant.morph": "golden"
+   },
+   "expect": "needs a description"
+  },
+  {
+   "name": "catalogue variant that doesn't exist",
+   "set": {
+    "assets.0.variant.catalogueVariantID": "juvenile"
+   },
+   "expect": "has no variant 'juvenile'"
+  },
+  {
+   "name": "adult linked to the juvenile variant",
+   "set": {
+    "assets.1.variant.catalogueVariantID": "juvenile"
+   },
+   "expect": "disagree with catalogue variant"
+  },
+  {
+   "name": "unknown region",
+   "set": {
+    "assets.0.variant.regions": [
+     "atlantis"
+    ]
+   },
+   "expect": "unknown region atlantis"
+  },
+  {
+   "name": "other style",
+   "set": {
+    "assets.0.styleVersion": "other-style-1.0"
+   },
+   "expect": "doesn't match the manifest's"
+  },
+  {
+   "name": "other major style version",
+   "set": {
+    "assets.0.styleVersion": "example-style-2.0"
+   },
+   "expect": "doesn't match the manifest's"
+  },
+  {
+   "name": "needs a newer catalogue",
+   "set": {
+    "catalogue.minimumPackVersion": 9999
+   },
+   "expect": "not compatible with Global pack version"
+  }
+ ]
+}

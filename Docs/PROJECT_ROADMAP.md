@@ -57,11 +57,11 @@ identification data. The two never share a record field or a folder. See the
 
 | Pass | Work | Status | Waits for |
 |---|---|---|---|
-| CC-001 | Repository audit and collaboration foundation | Complete, awaiting owner review | – |
-| CC-002 | Finalize asset contract and application requirements | Not started | CX-001's answers to CC-001-R1; owner: app size (D-CC-11) |
-| CC-003 | Illustration loading and fallback support | Not started | CC-002; owner: which image leads (D-CC-10). Can use a test drawing |
+| CC-001 | Repository audit and collaboration foundation | Complete, merged 2026-12-26 | – |
+| CC-002 | Finalize asset contract and application requirements | Complete, awaiting owner review. Contract 1.0; Codex's comments still open | – |
+| CC-003 | Illustration loading and fallback support | Not started | CC-002; owner: which image leads (D-CC-10). Can use a test drawing. First step: prove WebP on an iPhone |
 | CC-004 | Approved test collection integration | Not started | CC-003, CC-005, and CX-005 approved |
-| CC-005 | Manifest validation and integration | Not started | CC-002. Can be built with fixtures before any art exists |
+| CC-005 | Manifest generation and integration | Not started | CC-002. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-006 | Offline storage and image performance review | Not started | CC-004 for real measurements |
 
 CC-005 is needed before CC-004: the test collection enters the app through its tool.
@@ -70,20 +70,20 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 
 | Pass | Work | Status | Waits for |
 |---|---|---|---|
-| CX-001 | Image pipeline and art direction foundation | Not started | Nothing |
+| CX-001 | Image pipeline and art direction foundation | Not in the repository as of CC-002 | Codex to push it |
 | CX-002 | Generation templates and visual QA framework | Not started | CX-001 |
 | CX-003 | Initial art direction concepts | Not started | CX-002; owner: reference-photo use (D-CC-09), storage (D-CC-12) |
 | CX-004 | Selected art direction refinement | Not started | CX-003; owner chooses a direction |
 | CX-005 | Representative species test collection | Not started | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
 | CX-006 | Production processing pipeline | Not started | CC-002 |
-| CX-007 | Asset validation tooling | Not started | CC-002 |
+| CX-007 | Asset validation tooling: picture checks (margin, halo, readability) | Not started | CC-002. Contract checks already exist in `Tools/AssetContract` |
 | CX-008 | First production batch | Not started | CX-005 to CX-007, CC-004, CC-006; owner: species without evidence (D-CC-14) |
 
 ## What can run at the same time
 
 - **Now:** CX-001 and CX-002. They need nothing from the application. Any outstanding
   application work above can run beside them.
-- **After CC-002:** CC-003 and CC-005 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
+- **After CC-002 merges:** CC-003 and CC-005 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
 - **Meeting points:** CC-002 (contract agreed), CC-004 (first approved art in the app) and
   CX-008 (mass production starts only after the test collection works in the app).
 

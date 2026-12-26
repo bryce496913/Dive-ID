@@ -11,7 +11,7 @@ ownership are in [AGENTS.md](../AGENTS.md); this page is the practical detail.
 | What is planned, and what is finished | [PROJECT_ROADMAP.md](PROJECT_ROADMAP.md) |
 | Which pass is running, blockers now | [coordination/STATUS.md](../coordination/STATUS.md) |
 | What was decided, and what awaits the owner | [coordination/DECISIONS.md](../coordination/DECISIONS.md) |
-| The image interface | [assets/ASSET_CONTRACT.md](assets/ASSET_CONTRACT.md) |
+| The image interface | [assets/ASSET_CONTRACT.md](assets/ASSET_CONTRACT.md); validator in [Tools/AssetContract](../Tools/AssetContract/README.md) |
 | What a pass did | `coordination/handovers/<agent>/<pass>.md` |
 | What one agent needs from the other | `coordination/requests/pending/` |
 
@@ -51,13 +51,14 @@ record: correct it with a dated note, don't rewrite it later.
 | `Data/` and `Reports/` (except the rows below) | Claude Code | Generated files change only through their tool |
 | `README.md`, `CLAUDE.md` | Claude Code | |
 | `AGENTS.md` | Claude Code, after the owner agrees | Codex proposes changes with a request; it may edit "Codex notes" itself |
+| `Tools/AssetContract/` | Claude Code | Schemas, validator, examples, fixtures. Codex runs it and asks for changes with a request |
 | `Tools/SpeciesIllustrations/` | Codex | Tooling and its tests |
 | `Data/SpeciesIllustrations/` (except `Integration/`) | Codex | Production records, prompts, style files |
 | `Data/SpeciesIllustrations/Integration/` | Claude Code | Integration records: `integrated`, `verified` |
 | `Reports/IllustrationReview/` | Codex | Review pages and generation reports |
 | `Data/CatalogReview/IllustrationBatches/` | Written only by the review tool | Stores the owner's decision verbatim. Codex builds the tool; neither agent edits a decision |
-| `DiveID/Resources/IdentificationPacks/Global/Illustrations/` and `Illustrations.json` | Claude Code's integration tool | Generated from approved records; never edited by hand |
-| `Docs/assets/ASSET_CONTRACT.md` | Claude Code | Codex proposes changes with a request. A change needs both agents' agreement, and the owner's where marked |
+| `DiveID/Resources/IdentificationPacks/Global/Illustrations/`, with its `IllustrationManifest.json` | Claude Code's integration tool | Generated from approved records; never edited by hand |
+| `Docs/assets/ASSET_CONTRACT.md`, `APP_IMAGE_AUDIT.md`, `OFFLINE_STORAGE.md` | Claude Code | Codex proposes changes with a request. A change to the contract needs both agents' agreement, and the owner's where marked |
 | `Docs/assets/` art direction and style documents | Codex | |
 | `Docs/PROJECT_ROADMAP.md` | Each agent edits its own workstream table | Claude Code edits everything else |
 | `coordination/STATUS.md` | Each agent edits its own section | |

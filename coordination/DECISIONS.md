@@ -21,6 +21,12 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-05 | 2026-12-26 | Illustrations are keyed by species ID in their own manifest and never use `bundledImage`. Reasons are in the [contract](../Docs/assets/ASSET_CONTRACT.md#1-three-separate-image-categories). | In effect; draft contract |
 | D-CC-06 | 2026-12-26 | Illustration files follow the photo pipeline's layout (`Data/`, `Tools/`, `Reports/`, approval batches), with one record file per species and a generated combined manifest. | In effect; draft contract |
 | D-CC-07 | 2026-12-26 | The reference-photo pipeline and photo-identification datasets stay with Claude Code, although Codex owns "image processing", because they are identification data. | In effect; the owner may prefer otherwise |
+| D-CC-15 | 2026-12-26 | Production illustrations are WebP, 1,024 px and 256 px on the longest edge, in the animal's natural shape. Masters are PNG, 2,048 px or more. [Why](../Docs/assets/OFFLINE_STORAGE.md). | In effect; provisional until the test collection |
+| D-CC-16 | 2026-12-26 | A variant is a set of attributes (life stage, sex, phase, breeding, morph, regional form), not one name, because they combine. | In effect; contract 1.0 |
+| D-CC-17 | 2026-12-26 | Schemas and a dependency-free validator live in `Tools/AssetContract/`. The runtime manifest is generated from production records; nothing is copied by hand. | In effect |
+| D-CC-18 | 2026-12-26 | Illustration failures never affect catalogue loading. The build check is strict; the app is tolerant. Photo validation stays strict. | In effect |
+| D-CC-19 | 2026-12-26 | The first release bundles its illustrations. Downloads, if ever needed, use packs that don't overlap. No network feature is approved by this. | In effect; the size limit is D-CC-11 |
+| D-CC-20 | 2026-12-26 | Contract 1.0 was issued before Codex answered CC-001-R1, so Codex can start. Its comments can still change it. | In effect |
 
 ## Waiting for the owner
 
@@ -29,7 +35,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-08 | Who approves illustrations, and does every one get an individual look? | Bryce approves every one, as with photos. At thousands of images that is a lot of review, so agree the pace before CX-008. | CX-005 |
 | D-CC-09 | May licensed reference photos be given to the image generator as input? How are generated images credited and licensed? | No photo input for now; looking at photos is fine. Settle credit and licence once Codex has quoted the generator's terms. This is a legal question worth a professional's view before release. | CX-003 |
 | D-CC-10 | Where a species has both, does the illustration lead everywhere, or only in lists? | Illustration leads; the photo stays on the species page with its credit. Photo-identification results keep the photo. | CC-003 |
-| D-CC-11 | How large may the app grow? | Set a total. For scale, one illustration per species at 100 KB adds about 480 MB to about 132 MB of packs today. | CC-002 |
+| D-CC-11 | How large may the app grow? | At most 250 MB of packs, against about 132 MB today. That fits about 1,000 species at the expected 114 KB each. All 4,798 would add about 547 MB. | CX-008 |
 | D-CC-12 | Where do masters and candidates live? | Outside Git, in storage the owner controls. Git LFS is the alternative and may cost money. | CX-003 |
 | D-CC-13 | Which species come first? | A test set of about 12 covering different body plans, then the most-seen dive species in each region. Codex proposes the test set in CX-002. | CX-005 |
 | D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. | CX-008 |

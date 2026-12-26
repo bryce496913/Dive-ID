@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "purpose": "example",
+  "speciesID": "5cc1021f-8f93-5324-91d2-97e94ced46ae",
+  "scientificName": "Holacanthus bermudensis",
+  "commonName": "Angelfish",
+  "assets": [
+    {
+      "assetID": "illus:5cc1021f-8f93-5324-91d2-97e94ced46ae:adult:lateral",
+      "variant": {
+        "lifeStage": "adult",
+        "sex": null,
+        "phase": null,
+        "breeding": false,
+        "morph": null,
+        "regionalForm": null,
+        "description": null,
+        "catalogueVariantID": null,
+        "regions": []
+      },
+      "primary": true,
+      "view": "lateral",
+      "presentationGroup": "landscape",
+      "revisions": [
+        {
+          "revision": 1,
+          "history": [
+            {
+              "state": "requested",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "researching",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "generating",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "candidate",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "pending_approval",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "approved",
+              "date": "2026-12-26",
+              "by": "owner",
+              "reason": null
+            }
+          ],
+          "styleVersion": "example-style-1.0",
+          "alternativeText": "Illustration of Angelfish (Holacanthus bermudensis), adult: example text.",
+          "display": {
+            "path": "display/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-adult-lateral-r1.webp",
+            "width": 1024,
+            "height": 768,
+            "format": "webp",
+            "bytes": 90000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "thumbnail": {
+            "path": "thumbnails/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-adult-lateral-r1-thumb.webp",
+            "width": 256,
+            "height": 192,
+            "format": "webp",
+            "bytes": 14000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "master": {
+            "location": "example storage",
+            "width": 2048,
+            "height": 1536,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "evidence": [
+            {
+              "trait": "example trait",
+              "sourceURL": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=3608",
+              "accessedDate": "2026-12-26"
+            }
+          ],
+          "provenance": {
+            "generatedBy": "example tool",
+            "generatedDate": "2026-12-26",
+            "promptFile": "Styles/example.md",
+            "inputImages": [],
+            "edits": [
+              "background removed"
+            ],
+            "termsURL": "https://example.com/terms"
+          },
+          "checks": {
+            "technical": "passed",
+            "anatomy": "passed",
+            "consistency": "passed"
+          },
+          "approval": {
+            "approvedBy": "Example Person",
+            "approvedDate": "2026-12-26",
+            "decisionFile": "example decision",
+            "fingerprint": "190859af4debdbc8ebace9c99822d9bb1d09d5b079d31e6dfe773b1a04c532f3"
+          }
+        },
+        {
+          "revision": 2,
+          "history": [
+            {
+              "state": "generating",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "candidate",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "pending_approval",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            }
+          ],
+          "styleVersion": "example-style-1.0",
+          "alternativeText": "Illustration of Angelfish (Holacanthus bermudensis), adult: example text.",
+          "display": {
+            "path": "display/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-adult-lateral-r2.webp",
+            "width": 1024,
+            "height": 768,
+            "format": "webp",
+            "bytes": 90000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "thumbnail": {
+            "path": "thumbnails/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-adult-lateral-r2-thumb.webp",
+            "width": 256,
+            "height": 192,
+            "format": "webp",
+            "bytes": 14000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "master": {
+            "location": "example storage",
+            "width": 2048,
+            "height": 1536,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "evidence": [
+            {
+              "trait": "example trait",
+              "sourceURL": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=3608",
+              "accessedDate": "2026-12-26"
+            }
+          ],
+          "provenance": {
+            "generatedBy": "example tool",
+            "generatedDate": "2026-12-26",
+            "promptFile": "Styles/example.md",
+            "inputImages": [],
+            "edits": [
+              "background removed"
+            ],
+            "termsURL": "https://example.com/terms"
+          },
+          "checks": {
+            "technical": "passed",
+            "anatomy": "passed",
+            "consistency": "passed"
+          },
+          "approval": null
+        }
+      ]
+    },
+    {
+      "assetID": "illus:5cc1021f-8f93-5324-91d2-97e94ced46ae:juvenile:lateral",
+      "variant": {
+        "lifeStage": "juvenile",
+        "sex": null,
+        "phase": null,
+        "breeding": false,
+        "morph": null,
+        "regionalForm": null,
+        "description": null,
+        "catalogueVariantID": "juvenile",
+        "regions": []
+      },
+      "primary": false,
+      "view": "lateral",
+      "presentationGroup": "landscape",
+      "revisions": [
+        {
+          "revision": 1,
+          "history": [
+            {
+              "state": "requested",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "researching",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "generating",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "candidate",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "pending_approval",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "revision_required",
+              "date": "2026-12-26",
+              "by": "owner",
+              "reason": "Example: tail bands too narrow."
+            },
+            {
+              "state": "generating",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "candidate",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "pending_approval",
+              "date": "2026-12-26",
+              "by": "codex",
+              "reason": null
+            },
+            {
+              "state": "approved",
+              "date": "2026-12-26",
+              "by": "owner",
+              "reason": null
+            }
+          ],
+          "styleVersion": "example-style-1.0",
+          "alternativeText": "Illustration of Angelfish (Holacanthus bermudensis), juvenile: example text.",
+          "display": {
+            "path": "display/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-juvenile-lateral-r1.webp",
+            "width": 1024,
+            "height": 768,
+            "format": "webp",
+            "bytes": 90000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "thumbnail": {
+            "path": "thumbnails/5cc1021f-8f93-5324-91d2-97e94ced46ae-illus-juvenile-lateral-r1-thumb.webp",
+            "width": 256,
+            "height": 192,
+            "format": "webp",
+            "bytes": 14000,
+            "hasAlpha": true,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "master": {
+            "location": "example storage",
+            "width": 2048,
+            "height": 1536,
+            "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "evidence": [
+            {
+              "trait": "example trait",
+              "sourceURL": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=3608",
+              "accessedDate": "2026-12-26"
+            }
+          ],
+          "provenance": {
+            "generatedBy": "example tool",
+            "generatedDate": "2026-12-26",
+            "promptFile": "Styles/example.md",
+            "inputImages": [],
+            "edits": [
+              "background removed"
+            ],
+            "termsURL": "https://example.com/terms"
+          },
+          "checks": {
+            "technical": "passed",
+            "anatomy": "passed",
+            "consistency": "passed"
+          },
+          "approval": {
+            "approvedBy": "Example Person",
+            "approvedDate": "2026-12-26",
+            "decisionFile": "example decision",
+            "fingerprint": "b4139b5f3e8616643f56761d82baf832eeca8611a6372baf151e63f6c0f051fd"
+          }
+        }
+      ]
+    }
+  ]
+}
