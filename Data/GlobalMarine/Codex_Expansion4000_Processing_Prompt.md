@@ -1,5 +1,9 @@
 # Codex pass: Process the 4,000 globally sourced Dive-ID candidates without bypassing review
 
+> **Historical (noted 2026-12-26).** This prompt predates the shared agent agreement.
+> Species data and importers now belong to Claude Code; see [AGENTS.md](../../AGENTS.md).
+> The text below is kept unchanged as a record.
+
 ## Repository and baseline
 Repository: https://github.com/bryce496913/Dive-ID
 Input branch: `data/global-marine-4000-candidate-queue-20261015`
