@@ -1,0 +1,120 @@
+{
+  "speciesId": "00000000-0000-0000-0000-000000000006",
+  "scientificName": "Pterois volitans",
+  "variant": "adult",
+  "view": "lateral",
+  "pilot": "08",
+  "previousRevision": 2,
+  "revision": 3,
+  "styleVersion": "marine-naturalist-1.0",
+  "referenceRevision": 1,
+  "reviewer": "Codex AI-assisted",
+  "date": "2026-12-26",
+  "tool": "image_gen",
+  "seed": null,
+  "model": null,
+  "transparent_background": true,
+  "prompt": "Perform one localized scientific correction to this exact transparent adult Pterois volitans painting. Insert ONE extra distinct red and white banded rigid dorsal spine in the large open V-shaped gap BETWEEN the second and third tall spines from the LEFT above the head. Give it its own visible base between them at x390 and an independent sharp tip around x480 near the top. Split the connecting membrane there. The existing twelve pointed spines must all stay, so there are now THIRTEEN independently visible dorsal spines BEFORE the round black-spotted soft dorsal. No other change. Keep the head tentacles, body bands, eyes, pectoral fans, spotted fins, shape and all original details, colours, illumination and painterly technique unchanged. Whole fish left facing, untouched pose and scale. Transparent background PNG, no labels, no shadow, no glow, no crop. Highest native resolution.",
+  "input": "Reports/IllustrationReview/CX-005/08/native.png",
+  "previous": {
+    "native": "f98ec6545b4e92cae8254c1c7afcb64ce1a50d2d83ea710f53ebd77e9f0623ef",
+    "display": "5c4494bc786f1a439d9ba5cd35d32fb3d5d4761ab43123459ae7faef046ae66d",
+    "thumbnail": "55d125d387fb6a2e183a5dc05adccf650cdc96a0175cd1fbaaa7d7ce8f984af0"
+  },
+  "issue": "12 visible rigid shafts in lateral r2 against target XIII. See register and dorsal.png.",
+  "result": "CORRECTED_PENDING_REVIEW",
+  "review": "13 visible shafts. Red bands brighter, membrane boundaries and spot spacing changed. Specialist to check terminal spine, soft rays and miles differential.",
+  "humanDecision": null,
+  "productionEligible": false,
+  "processing": "Full native canvas plus 64 transparent pixels each side. Lanczos WebP q90. Untagged sRGB assumption only.",
+  "native": {
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "bytes": 2717616,
+    "sha256": "631b9e42560d99e0e54226e370d19deb3fa91c86281b123fd023fc48daf85e62",
+    "icc": false,
+    "alphaBounds": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "alpha8": [
+      47,
+      16,
+      1517,
+      1007
+    ],
+    "margins": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "safe": false,
+    "path": "08/r3/native.png"
+  },
+  "display": {
+    "size": [
+      1024,
+      709
+    ],
+    "mode": "RGBA",
+    "bytes": 230032,
+    "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+    "icc": false,
+    "alphaBounds": [
+      39,
+      39,
+      985,
+      670
+    ],
+    "alpha8": [
+      68,
+      49,
+      973,
+      659
+    ],
+    "margins": [
+      0.0381,
+      0.0381,
+      0.0381,
+      0.0381
+    ],
+    "safe": true,
+    "path": "08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp"
+  },
+  "thumbnail": {
+    "size": [
+      256,
+      177
+    ],
+    "mode": "RGBA",
+    "bytes": 23276,
+    "sha256": "703c6723115c6720ccdf29722b875a2758d6771e75404dd8088f6a0b35e26398",
+    "icc": false,
+    "alphaBounds": [
+      15,
+      10,
+      246,
+      167
+    ],
+    "alpha8": [
+      17,
+      12,
+      243,
+      165
+    ],
+    "margins": [
+      0.0586,
+      0.0391,
+      0.0391,
+      0.0391
+    ],
+    "safe": true,
+    "path": "08/r3/thumbnails/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3-thumb.webp"
+  }
+}
