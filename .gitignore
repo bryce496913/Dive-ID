@@ -34,3 +34,9 @@ DiveIDTests/CandidateModels/
 # Species illustration candidates and masters (Docs/assets/ASSET_CONTRACT.md); approved exports are committed
 Data/SpeciesIllustrations/Candidates/
 Data/SpeciesIllustrations/Masters/
+
+# Local art review only. Archive approved masters separately.
+/art-pipeline/candidates/*
+/art-pipeline/approved/*
+!/art-pipeline/*/.gitkeep
+/art-pipeline/**/__pycache__/

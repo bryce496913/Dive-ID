@@ -20,11 +20,7 @@ an approved photo. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-_Not started. Codex replaces this section in CX-001._
-
-| | |
-|---|---|
-| Current pass | None |
-| Next pass | CX-001 |
-| Latest handover | None |
-| Blockers | None for CX-001 |
+Updated 2026-12-26. CX-001 foundation complete. CX-002 partial, planning
+and dry runs complete. No illustrations or approvals. See
+[CX-002](handovers/codex/CX-002.md). Next is owner-initiated CX-003 after
+independent adult clownfish evidence, D-CC-09 and D-CC-12. CC-002 v1.0 is available. Production awaits adaptation of the draft tooling.

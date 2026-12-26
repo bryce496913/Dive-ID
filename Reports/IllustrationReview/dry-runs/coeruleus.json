@@ -1,0 +1,29 @@
+{
+  "promptVersion": "cx002.1",
+  "styleVersion": "marine-naturalist-v1",
+  "concept": "baseline",
+  "templateVersion": "groups-v1/tang",
+  "speciesID": "00000000-0000-0000-0000-000000000003",
+  "variant": "juvenile-yellow",
+  "assetID": "illus:00000000-0000-0000-0000-000000000003:juvenile-yellow:lateral",
+  "evidence": [
+    "00000000-0000-0000-0000-000000000003:source:1"
+  ],
+  "mode": "experiment",
+  "readiness": "BLOCKED",
+  "warnings": [
+    "Missing visual evidence",
+    "No stage-matched visual evidence",
+    "Missing morphology.bodyShape",
+    "Missing morphology.structures",
+    "Missing identification.distinguish",
+    "Independent evidence review incomplete",
+    "Yellow juvenile view and distinction from intermediate phase",
+    "Resolve or justify non-applicability: bodyShape, depth, head, mouth, eye, dorsal, anal, pelvic, pectoral, caudal, structures, secondary, head, body, barCount, stripeDirection, spots, fins, tail",
+    "Resolve peduncle armature"
+  ],
+  "approval": null,
+  "prompt": "A Style: Modern marine identification plate. Preserve true proportions, natural posture, species colours, realistic eyes, fine fins and translucent membranes where present. Use controlled anatomical surface texture, soft neutral light from upper left, subtle dimensional shading and clean contours. Readable at 44 pt with consistent rich detail at full size. Premium natural-history illustration in refined digital paint, with species-appropriate skin or scales.\nB Anatomy: surgeonfish. Expose where supported: peduncle and tail. Review task: check spine position and colour phase. Species evidence overrides the group.\nC Identity: Acanthurus coeruleus — Atlantic Blue Tang\nD Diagnostics: . primary=yellow, diagnostics=yellow juvenile appearance. Diagnostic comparison unresolved.\nE Variant: id=juvenile-yellow, stage=juvenile, phase=yellow juvenile\nF Composition: group=tang, view=lateral, orientation=left, posture=level, canvas=4:3. Single complete animal. Fit without stretching or flipping. Target 8% minimum-axis end clearance, at least 5% all sides. Preserve delicate tips. Keep diagnostic features clear of lower-third overlay or flag a layout conflict.\nG Exclusions: No cartoon or mascot styling, human expressions, enlarged eyes, generic fish anatomy, smoothing, toy plastic, excessive gloss, contrast or saturation, cinematic light, blue cast, scenery, particles, bubbles, cast shadows, labels, typography, watermark, measurement graphics, borders or frames. Avoid decorative spines. Do not mix juvenile and intermediate phases. Never infer unknown traits.\nH Output: Transparent 8-bit sRGB RGBA PNG. Master 2048 × 1536 target, display 1200 × 900, separately fit 300 × 300 thumbnail. No cropping.\nI Style anchors: None. No photo inputs.\nJ Revision: Initial exploration.",
+  "promptSHA256": "80aa28269f94bf365c08b528337da32f8fdf26a117806b4258272b8bd4bf8b48",
+  "inputsSHA256": "bb83b6fe60d3a500b54ca52e94b0b2200a39d4afe4e8ec0c960d3f0ee8d81158"
+}

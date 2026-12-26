@@ -118,6 +118,8 @@ Before finishing:
 
 ## Codex notes
 
+For every code change, push a review branch and open or update a GitHub pull request targeting `main` for owner review. Leave merging to the owner.
+
 Codex reads this file directly, so its own guidance is here.
 
 Codex's primary role is the illustration pipeline above. It may still be asked to debug,
@@ -244,3 +246,15 @@ A task is not considered complete until:
 - A cleanup summary has been provided.
 
 Cleanup must never compromise project integrity, reproducibility, active development processes, or the ability to investigate unresolved defects.
+
+## Species illustrations
+Codex owns visual production, art direction, processing tools and visual QA.
+Claude Code owns application architecture, database, identification and integration.
+Follow the agreed asset contract and art-pipeline/AGENTS.md. Until a contract
+is agreed, keep candidates separate from approved work and production.
+Preserve stable species IDs, reference photographs and scientific sources.
+Distinguish generated art from photography, retain provenance and generation
+and revision history, and maintain consistent styling. Flag uncertain anatomy.
+Never invent traits or claim human approval without recorded evidence.
+Keep generated art out of identification indexes, training and evaluation.
+Provide Claude Code a handover for every integration.

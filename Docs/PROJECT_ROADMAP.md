@@ -70,8 +70,8 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 
 | Pass | Work | Status | Waits for |
 |---|---|---|---|
-| CX-001 | Image pipeline and art direction foundation | Not in the repository as of CC-002 | Codex to push it |
-| CX-002 | Generation templates and visual QA framework | Not started | CX-001 |
+| CX-001 | Image pipeline and art direction foundation | Complete | Nothing |
+| CX-002 | Generation templates and visual QA framework | Partial, dry runs only | CX-001 |
 | CX-003 | Initial art direction concepts | Not started | CX-002; owner: reference-photo use (D-CC-09), storage (D-CC-12) |
 | CX-004 | Selected art direction refinement | Not started | CX-003; owner chooses a direction |
 | CX-005 | Representative species test collection | Not started | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
