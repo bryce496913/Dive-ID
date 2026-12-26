@@ -21,7 +21,7 @@ image. Photo identification is off in Release.
 ## Codex: visual assets
 
 [CX-003](handovers/codex/CX-003.md) generated four exploratory concepts.
-[Owner review](../Reports/IllustrationReview/CX-003/review/README.md) pending.
-No approvals or integration. Await style selection before CX-004. Resolve
-lateral reference evidence, master resolution, alpha margins and rights
-before production. CC-002A export and queue unavailable at 76647d6.
+The owner selected a hybrid for refinement (D-CX-01). Confirm the mix before
+CX-004. The [comparison](../Reports/IllustrationReview/CX-003/review/README.md)
+remains unapproved. CC-002A now confirms the same clownfish UUID. Resolve
+lateral evidence, master resolution, alpha margins and rights before production.

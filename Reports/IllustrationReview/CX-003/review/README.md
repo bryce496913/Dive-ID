@@ -1,4 +1,5 @@
 # CX-003 · One species, four treatments
+**Owner update · D-CX-01** — Hybrid selected for refinement. The exact blend remains open. The scores and recommendation below are the original assessment.
 
 ![Black app background](comparison-dark.png)
 
@@ -15,7 +16,7 @@
 
 ## Recommendation
 
-**Consider B for refinement.** Its pale saddle remains clear behind the pectoral at small sizes. The scale texture becomes visible as the image grows without dominating the face. Retain that hierarchy and soften the bright fin rims. D has the strongest graphic identity, but its curved shading could suggest additional markings. A is a convincing book plate with unusually coarse texture on the cheek. C gives the best sense of living tissue but loses pelvic contrast on black. No style is selected.
+**Consider B for refinement.** Its pale saddle remains clear behind the pectoral at small sizes. The scale texture becomes visible as the image grows without dominating the face. Retain that hierarchy and soften the bright fin rims. D has the strongest graphic identity, but its curved shading could suggest additional markings. A is a convincing book plate with unusually coarse texture on the cheek. C gives the best sense of living tissue but loses pelvic contrast on black.
 
 ![Mobile comparison](comparison-thumbnails.png)
 
@@ -64,4 +65,4 @@ Native 1536 × 1024 RGBA PNG files are unmodified. Untagged colour assumed sRGB,
 
 Q90 retained, Q80 measurement only. All within 300000/40000 hard limits. Q90 averages 139316 and 13832.5 bytes, exceeding the display target. Proof names are local to concepts, outside the production manifest. Four candidates share one subject key. No style version is locked.
 
-Sheets use actual Q90 proofs, black appBackground, the AppTheme.swift card gradient from #2E1445 to #1F0A33, white and a checkerboard. Labels are outside the images. AI-assisted inspection only. Real device, 44 pt, colour calibration, specialist review, owner approval, long-term storage and licensing remain open. Choose A, B, C, D, a combination or none before CX-004.
+Sheets use actual Q90 proofs, black appBackground, the AppTheme.swift card gradient from #2E1445 to #1F0A33, white and a checkerboard. Labels are outside the images. AI-assisted inspection only. Real device, 44 pt, colour calibration, specialist review, owner approval, long-term storage and licensing remain open. Confirm the hybrid characteristics before CX-004.
