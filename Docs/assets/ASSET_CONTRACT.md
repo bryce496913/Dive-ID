@@ -4,6 +4,8 @@
 ([CC-001-R1](../../coordination/requests/pending/CC-001-R1-asset-contract-review.md)) hadn't
 arrived when it was written, so values marked *provisional* are checked again on the test
 collection (section 14). No illustration, app manifest or loader exists yet.
+**Amended 2026-12-26 (CC-002A, owner's direction):** species photos left the app, so the
+fallback is the placeholder, not a photo. Fields, files and schemas are unchanged.
 
 Codex produces illustrations and their production records. Claude Code integrates approved
 ones and shows them in the app. This file is the interface between them.
@@ -27,13 +29,13 @@ ones and shows them in the app. This file is the interface between them.
 
 ## 1. Three separate image categories
 
-| | A. Generated illustrations | B. Reference photography | C. Photo-identification datasets |
+| | A. Generated illustrations | B. Reference photography (retired from display) | C. Photo-identification datasets |
 |---|---|---|---|
-| Purpose | Show what the animal looks like, in one style | Real photos, shown to divers and matched against | Building, tuning and measuring photo identification |
-| Stored | `Data/SpeciesIllustrations/`; approved copies in the Global pack | `Data/SpeciesPhotos/`; approved copies in `Global/Images/` | `Data/PhotoIndex/`, `Data/PhotoEvaluation/`; `Global/PhotoIndex.bin` |
-| Referenced by | `IllustrationManifest.json`, by species ID | `bundledImage` in `Creatures.json` | Their own manifests |
-| Consumed by | The illustration loader (CC-003) | `BundleSpeciesImageLoader`, `SpeciesThumbnailCache` | `Tools/PhotoIndex`, the photo recognizer |
-| Today | 0 | 3,926 of 4,798 species | One index entry per bundled photo |
+| Purpose | Show what the animal looks like, in one style | Real photos. No longer shown; still what photo identification was built from | Building, tuning and measuring photo identification |
+| Stored | `Data/SpeciesIllustrations/`; approved copies in the Global pack | `archive/legacy-species-images/`, with sources in `Data/SpeciesPhotos/` | `Data/PhotoIndex/`, `Data/PhotoEvaluation/`; `Global/PhotoIndex.bin` |
+| Referenced by | `IllustrationManifest.json`, by species ID | `legacy_image_manifest.json`. `bundledImage` is null for every species | Their own manifests |
+| Consumed by | The illustration loader (CC-003) | Photo index and evaluation tools | `Tools/PhotoIndex`, the photo recognizer |
+| Today | 0 | 3,926 archived, 0 shown | One index entry per archived photo |
 | Owner | Codex | Claude Code | Claude Code |
 
 **An illustration must never be written to `bundledImage`.** The app treats any JPEG or PNG
@@ -266,21 +268,21 @@ The owner also has the final say on art direction and on any exception to this c
 
 ## 10. Failures and fallback
 
-Order for a species image: **approved illustration, then approved photo, then placeholder.**
+Order for a species image: **approved illustration, then placeholder.**
 A failure affects one image, never the catalogue, search or identification.
 
 | Failure | The app | Diagnostic (Debug and Internal) |
 |---|---|---|
-| No illustration, or no manifest entry | Photo, else placeholder | None: normal |
+| No illustration, or no manifest entry | Placeholder | None: normal |
 | No manifest, or it can't be read | No illustrations | `manifestMissing`, `manifestInvalid` |
 | Unknown `schemaVersion`, or catalogue out of range | No illustrations from that pack | `packIncompatible` |
 | Entry for an unknown species, or a malformed entry | Skip that entry, keep the rest | `entryInvalid` |
 | Not production eligible | Skip. The build check should have stopped it | `entryNotEligible` |
 | Thumbnail missing or damaged | Scale the display image down | `thumbnailUnavailable` |
-| Display image missing, damaged, unsupported or the wrong size | Photo, else placeholder | `imageUnavailable` |
+| Display image missing, damaged, unsupported or the wrong size | Placeholder | `imageUnavailable` |
 | Variant not drawn | Primary with its true label, or nothing (section 3) | None: normal |
 | Older revision than the catalogue expects | Show it: it is still approved | None |
-| Optional pack not installed | Photo, else placeholder | None: normal |
+| Optional pack not installed | Placeholder | None: normal |
 | Update interrupted | Keep the previous complete pack; discard the partial one | `updateIncomplete` |
 
 - Never show a photo as an illustration, an illustration as a photo, or a similar species as a stand-in.
@@ -312,6 +314,9 @@ species in `similarSpecies`; consistent with the approved set.
 ## 12. Compatibility
 
 - `Creatures.json`, `bundledImage`, `imageAssetName` and record approvals don't change.
+  Both image fields are null for every species and stay null.
+- Every species has a request in `exports/species/image_generation_queue.json`. Its
+  `variantKey` is this contract's; Codex adds the view to make the asset ID.
 - Saved sightings, exports and backups don't change format. The app looks illustrations up
   by species ID as it draws, so old sightings gain them.
 - An app without illustration support ignores the new folder.

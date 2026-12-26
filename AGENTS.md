@@ -25,6 +25,8 @@ illustrations; an agent never does, and never infers an approval.
 - Search, filtering, identification algorithms and identification functionality.
 - Application-side image loading, caching, manifest consumption and offline behaviour.
 - Performance, application tests, builds and release preparation.
+- The authoritative species export and the initial image request data
+  (`Tools/SpeciesExport`, `exports/species`), with their quality reports.
 - Integration of approved visual assets.
 - The existing reference-photo pipeline and photo-identification datasets
   (`Tools/SpeciesPhotos`, `Tools/PhotoIndex`, `Tools/PhotoModels`, `Data/SpeciesPhotos`,
@@ -33,6 +35,7 @@ illustrations; an agent never does, and never infers an approval.
 **Codex: the species illustrations**
 
 - AI-generated species illustrations, visual style and art direction documentation.
+- Research for each illustration, generation progress, candidates and revisions.
 - Species illustration prompts and image generation templates.
 - Illustration processing: background transparency, composition, optimization, export, thumbnails.
 - Visual consistency checks and anatomical illustration checks.
@@ -104,6 +107,24 @@ Before finishing:
   with no errors, and the handover lists the asset IDs and revisions, the validator's output
   and the decision file.
 
+## Species export and image requests
+
+`exports/species/` holds every species in the app, one primary image request each, and the
+known gaps in the data. [Its README](exports/species/README.md) explains the files.
+
+- **Codex starts from these files** and may consult other reliable sources. It doesn't edit
+  them or the species database. A wrong or missing fact becomes a request to Claude Code
+  (see [Requests](Docs/AGENT_WORKFLOW.md#requests)), with its source.
+- **The queue is input, not progress.** Progress lives only in
+  `Data/SpeciesIllustrations/Records/`. The export never writes there, and Claude Code never
+  resets it.
+- **After any change to the species data,** Claude Code runs
+  `python3 Tools/SpeciesExport/export_species.py`. It lists new, changed and removed species,
+  and illustrations whose species changed. Put that list in the handover.
+- **No species record gets an image.** Every `bundledImage` stays null: the publishing tool
+  and CI refuse one. Don't bring back the photos in `archive/legacy-species-images/`, and
+  don't move them into `DiveID/`.
+
 ## Rules that protect identification
 
 - An illustration is never a source of truth for a species' characteristics. Facts flow
@@ -111,8 +132,9 @@ Before finishing:
 - Illustrations never enter `bundledImage`, the photo index, reference photos, training
   photos or evaluation sets. The
   [contract](Docs/assets/ASSET_CONTRACT.md#1-three-separate-image-categories) explains what breaks if they do.
-- No existing photo, attribution record or source record is removed or replaced to make
-  room for an illustration.
+- No photo, attribution record or source record is destroyed to make room for an
+  illustration. The owner had the species photos removed from the app on 2026-12-26
+  (CC-002A); the files and their credits are in `archive/legacy-species-images/`.
 - Only an illustration with a recorded human approval may enter the app. Candidates stay
   outside `DiveID/`, because Xcode bundles everything in that folder.
 

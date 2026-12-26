@@ -5,6 +5,20 @@ Written in CC-002 (2026-12-26). 1 KB is 1,000 bytes and 1 MB is 1,000,000.
 
 ## Today (measured)
 
+CC-002A removed the species photos from the app the same day. One 400 px photo remains, for
+the photo-recognition self-check.
+
+| | Before CC-002A, MB | Now, MB |
+|---|---:|---:|
+| Species photos | 102.3 | 0 |
+| Species data | 17.4 | 15.1 |
+| Photo index and its check photo | 12.3 | 12.4 |
+| **Packs together** | **about 132** | **about 28** |
+
+The size budget further down was written against 132 MB, so it is now cautious.
+
+## Before CC-002A (measured)
+
 | | MB |
 |---|---:|
 | 3,926 reference photos, 400 px JPEG, average 26 KB | 102.3 |

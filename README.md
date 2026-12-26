@@ -17,7 +17,7 @@ submitted or published by this repository workflow.
 | --- | ---: | ---: | ---: | ---: | --- |
 | Caribbean | 3 | 8 | 2 | 2 | pass (16/16); retired region, development fixture only |
 | Tropical Pacific (Experimental) | 3 | 1000 | 0 | 0 | pass (18/18); retired region, development fixture only |
-| Global | 25 | 4798 | 4798 | 4798 | pass, opt-in (31/34; three positive cases miss the top ten) |
+| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (31/34; three positive cases miss the top ten) |
 | Tropical Atlantic Regions | 1 | 1039 | 1039 | 1039 | drawn from Global |
 | Indo-Pacific Regions | 1 | 3592 | 3592 | 3592 | drawn from Global |
 | Pacific Coast Regions | 1 | 566 | 566 | 566 | drawn from Global |
@@ -179,10 +179,11 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   ([calibration](Docs/HybridRankingContract.md#semantic-calibration)). The default
   remains BM25. The Debug strip says whether a search was served by BM25 or by the
   semantic fallback.
-- **Species photos:** 3,926 of the 4,798 Global species show one approved, credited
-  iNaturalist photo; the other 872 show a placeholder symbol
-  ([pipeline](Tools/SpeciesPhotos/README.md)). There are no illustrations yet; a separate
-  illustration pipeline is planned ([contract](Docs/assets/ASSET_CONTRACT.md)).
+- **Species images:** none. Every species shows the placeholder symbol until its new
+  illustration is approved ([contract](Docs/assets/ASSET_CONTRACT.md)). The 3,926 photos
+  shown before 2026-12-26 are [archived](archive/legacy-species-images/README.md) and still
+  serve photo recognition. Every species is exported for illustration in
+  [exports/species](exports/species/README.md).
 
 ## Build an iPhone app
 
@@ -232,7 +233,7 @@ worksheet. No actual iPhone latency or memory measurement is currently available
 python3 -m pip install -r Tools/TropicalPacificWorkbook/requirements.txt \
   -r Tools/CatalogImport/requirements.txt
 suite_failures=0
-for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract; do
+for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract SpeciesExport; do
   python3 -m unittest discover -s "Tools/$suite" -p 'test_*.py' -v || suite_failures=1
 done
 test "$suite_failures" = 0
@@ -244,7 +245,7 @@ python3 Tools/Evaluation/run_v05.py --configuration debug
 GitHub CI runs only the Python suites (including a project-file check that Release never
 defines `DEBUG` or `DIVEID_INTERNAL`) and requires them to succeed. Since 2026-11-04 it
 runs no Swift: run `swift test` here and `Tools/CI/local_xcode_checks.sh` on a Mac with
-Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all ten suites and aggregates
+Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all eleven suites and aggregates
 their status; every command keeps a nonzero exit status on failure, and
 `run_v05.py` returns the evaluation test's status.
 
@@ -280,7 +281,10 @@ python3 Tools/CatalogReview/prepare_source_review_pass.py
 python3 Tools/CatalogReview/prepare_review_batch.py
 python3 Tools/CatalogReview/verify_source_review_reproducibility.py
 python3 Tools/FishBaseIntake/publish_global.py   # Global: drafts plus recorded batch approvals
-swift run -c release photo-index                  # Global photo index (Mac only); rerun after Global or its photos change
+python3 Tools/FishBaseIntake/derive_regions.py   # the four regions drawn from Global
+python3 Tools/PhotoIndex/restamp.py              # name the new species file in the photo index
+python3 Tools/SpeciesExport/export_species.py    # exports/species, for illustration
+swift run -c release photo-index                 # only if a reference photo changed (Mac only)
 ```
 
 Global approvals come only from batch decisions recorded with
