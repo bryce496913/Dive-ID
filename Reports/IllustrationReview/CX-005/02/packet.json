@@ -1,0 +1,39 @@
+{
+  "speciesId": "c0054f78-e7a1-52b2-9643-835008ea5438",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "preserve successful traits of this revision",
+      "path": "Reports/IllustrationReview/CX-004/tang/native.png",
+      "sha256": "ffbc93cb75867e5c4cd2846850174d1d75c996fa4e021d2f3230fab7d1e0423a"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6017",
+    "inaturalist:photo:608063078"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: preserve successful traits of this revision Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParacanthurus hepatus (Palette surgeonfish), c0054f78-e7a1-52b2-9643-835008ea5438. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 31 cm total length. Recorded at depths of 2–40 m.\n\nG — Biology\nNormal blue adult. Black palette encloses blue oval, yellow wedge tail with black borders. Keep resting blade small and flush in groove. Natural royal blue. Keep all extremities well clear of canvas. No environmental elements. Full native 2048 pixels or larger.\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nEdit image 2 only, keeping all other markings and anatomy, pose and painting. Image 1 is finish only. Replace the large protruding silver blade on the tail base with a very subtle short closed horizontal slit, flush with blue skin. Reduce excessive saturation slightly.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx005.1",
+  "researchDigest": "862c9ef77b378a1b6399068d2f641e8ca3c1f12ca3e108604e1c0a8e85171d79",
+  "appearanceSHA256": "b710a53d28940ee95b81da794b63c61d90e82e5c9c5a1aa9a1fc052fb6cf5889",
+  "identitySHA256": "b1a2005a5b0051e2fecdccfadc0bd1752f46be5675909f67600389225530ae91",
+  "promptSHA256": "66e45b6dedfb3af0e7231c55d8f9bbcabdbc553f6ce0c45d727296b2f50d22f3",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "scale of peduncular blade and pelvic visibility"
+  ]
+}

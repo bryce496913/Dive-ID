@@ -1,0 +1,34 @@
+{
+  "speciesId": "b21f6b66-e27f-53f5-a189-2b64882a888f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5955",
+    "inaturalist:photo:182657372"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nFollow documented bony rings, ridges and appendages. Do not substitute ordinary scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHippocampus kuda (Spotted seahorse), b21f6b66-e27f-53f5-a189-2b64882a888f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated seahorse of the family Syngnathidae (pipefishes and seahorses), recorded from the Indian and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 30 cm total length. Recorded at depths of 0–68 m.\n\nG — Biology\nDark mottled adult, no obvious pouch. Spotted seahorse, upright left profile. Dark brown mottled smooth ringed trunk, low blunt coronet, tubular snout, tiny clear dorsal on back and small pectoral behind cheek, long curled prehensile tapering tail. No caudal fan or long spines. Keep all extremities well clear of canvas. No environmental elements. Full native 2048 pixels or larger.\nCompare against verify coronet and pouch. Prevent tight spiral and straightened tail. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nupright, lateral, left upright, loose tail curl. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx005.1",
+  "researchDigest": "59bff27c08a4f6c1ae039c93485b71d4b2d70586a2bd820159bc6dc6974e9c17",
+  "appearanceSHA256": "a1f564d48d733a4c5d9a2a89090abc3c84267036da32651422c865b339ea1675",
+  "identitySHA256": "297a35086cec19cb957ce03aed1175a002ad425d3e5c591d6f5a59e4b1a52b71",
+  "promptSHA256": "226fc1f908352b36ee46f2bf1d1c4c4e9fdd5237934ec5100e59783a487e775a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "coronet and H. kuda complex"
+  ]
+}
