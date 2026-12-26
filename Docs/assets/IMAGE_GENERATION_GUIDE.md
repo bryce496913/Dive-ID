@@ -1,4 +1,5 @@
 # Candidate to handover
+For CX-004 onward use [the reference workflow](MASTER_STYLE.md). The sections below document earlier passes.
 
 **CX-002 update.** Use [the current workflow](CX-002.md) for all new
 work. The paths, budgets, approval sequence and commands below are

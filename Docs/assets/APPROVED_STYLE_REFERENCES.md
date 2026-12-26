@@ -1,4 +1,5 @@
 # Style register
+**Current direction — Hybrid.** See [MASTER_STYLE.md](MASTER_STYLE.md) before using any previous material. No individual reference has been approved.
 
 **marine-naturalist-v1 / draft 1 / unapproved / no approved references.**
 Owner approval awaits generated examples. No photograph or fixture is a style anchor.

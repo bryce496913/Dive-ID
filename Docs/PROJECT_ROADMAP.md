@@ -73,8 +73,8 @@ CC-005 is needed before CC-004: the test collection enters the app through its t
 | CX-001 | Image pipeline and art direction foundation | Complete | Nothing |
 | CX-002 | Generation templates and visual QA framework | Partial, dry runs only | CX-001 |
 | CX-003 | Initial art direction concepts | Hybrid direction selected | CX-002; owner: reference-photo use (D-CC-09), storage (D-CC-12) |
-| CX-004 | Selected art direction refinement | Not started | Confirm hybrid characteristics |
-| CX-005 | Representative species test collection | Not started | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
+| CX-004 | Selected art direction refinement | Partial, reference tools ready | Owner to identify exact hybrid source |
+| CX-005 | Representative species test collection | Shortlist only, generation not started | CX-004, CC-002; owner: approver (D-CC-08), species (D-CC-13) |
 | CX-006 | Production processing pipeline | Not started | CC-002 |
 | CX-007 | Asset validation tooling: picture checks (margin, halo, readability) | Not started | CC-002. Contract checks already exist in `Tools/AssetContract` |
 | CX-008 | First production batch | Not started | CX-005 to CX-007, CC-004, CC-006; owner: species without evidence (D-CC-14) |
