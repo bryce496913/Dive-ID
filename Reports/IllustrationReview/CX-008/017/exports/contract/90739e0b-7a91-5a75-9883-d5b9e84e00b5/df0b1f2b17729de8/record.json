@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "90739e0b-7a91-5a75-9883-d5b9e84e00b5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "90739e0b-7a91-5a75-9883-d5b9e84e00b5",
+    "assetID": "illus:90739e0b-7a91-5a75-9883-d5b9e84e00b5:adult:lateral",
+    "scientificName": "Pomacentrus aurifrons",
+    "commonName": "Yellowhead damselfish",
+    "master": "Reports/IllustrationReview/CX-008/017/90739e0b-7a91-5a75-9883-d5b9e84e00b5/native.png",
+    "nativeSHA256": "fe3b144ecb75dfa10644ace7d122f32b1b33efe249515cecf33cfd5571c1da30",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm rim thickness and forehead boundary. More saturated blue than archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/90739e0b-7a91-5a75-9883-d5b9e84e00b5/generation.json",
+    "generationSHA256": "7dc9fc9f669f8789fd6558fe17a6729b0a59dae9bf15300a61bf610defc23213",
+    "origin": "Reports/IllustrationReview/CX-008/017/90739e0b-7a91-5a75-9883-d5b9e84e00b5/generation.json",
+    "originSHA256": "7dc9fc9f669f8789fd6558fe17a6729b0a59dae9bf15300a61bf610defc23213"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "df0b1f2b17729de82032d2e21b1fca5abfb5bb5eea84816b5ed113a1230a0120",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/90739e0b-7a91-5a75-9883-d5b9e84e00b5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11620,
+  "format": "webp",
+  "sha256": "c4f516053565e8251ef2170f6eadb6bd2858b6e097f6596a09ce2952e2ab84af",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          242,
+          126
+        ],
+        "margins": [
+          18,
+          12,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          23,
+          239,
+          118
+        ],
+        "margins": [
+          20,
+          23,
+          17,
+          22
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          24,
+          238,
+          118
+        ],
+        "margins": [
+          21,
+          24,
+          18,
+          22
+        ],
+        "occupancy": [
+          0.84765625,
+          0.6714285714285714
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 50,
+    "outsideLargest": 135,
+    "enclosedTransparent": 423,
+    "faint": 796,
+    "possibleMatte": 190
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.4803,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:48.717753+00:00"
+}

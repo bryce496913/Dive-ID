@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "45371b57-ccd7-579d-b7ae-c4b9738006a8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "45371b57-ccd7-579d-b7ae-c4b9738006a8",
+    "assetID": "illus:45371b57-ccd7-579d-b7ae-c4b9738006a8:adult:lateral",
+    "scientificName": "Pomacentrus alexanderae",
+    "commonName": "Alexander's damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/45371b57-ccd7-579d-b7ae-c4b9738006a8/native.png",
+    "nativeSHA256": "b539c2598ce3195085e39509a014a44e4d2c153a92c69ee41810b56fdfa2b473",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check size of dorsal spot and degree of scale contrast on live adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/45371b57-ccd7-579d-b7ae-c4b9738006a8/generation.json",
+    "generationSHA256": "c73d20085e56a64e39a303c4c854bb224cc504194def5f9a907f6f7fade2dc43",
+    "origin": "Reports/IllustrationReview/CX-008/017/45371b57-ccd7-579d-b7ae-c4b9738006a8/generation.json",
+    "originSHA256": "c73d20085e56a64e39a303c4c854bb224cc504194def5f9a907f6f7fade2dc43"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d3fd6d66f827dcfc05b774548ae8436f4ff596477b9ed848f179d9986b0065ce",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/45371b57-ccd7-579d-b7ae-c4b9738006a8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11876,
+  "format": "webp",
+  "sha256": "adf2aa5b2259208a3588dd65cb944eb2497429e7b66ade35cfd2b783e9d0553a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          15,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          20,
+          18,
+          242,
+          124
+        ],
+        "margins": [
+          20,
+          18,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          19,
+          241,
+          123
+        ],
+        "margins": [
+          21,
+          19,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 25,
+    "enclosedTransparent": 436,
+    "faint": 693,
+    "possibleMatte": 201
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.346,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:48.164526+00:00"
+}

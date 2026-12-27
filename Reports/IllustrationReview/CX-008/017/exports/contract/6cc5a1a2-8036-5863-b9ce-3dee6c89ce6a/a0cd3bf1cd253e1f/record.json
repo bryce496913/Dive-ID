@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a",
+    "assetID": "illus:6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a:adult:lateral",
+    "scientificName": "Pomacentrus albicaudatus",
+    "commonName": "Whitefin damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a/native.png",
+    "nativeSHA256": "1dadc4934a0d44f00ad1cf9412490112099c4444e91564eed5e95e13134f1f29",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Reject background haze on purple plate. Verify blue to charcoal transition."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a/generation.json",
+    "generationSHA256": "d99824dfe9d98ef5079209c2683bdaca9ea346446b0e3820d3dcfa91562dd5d1",
+    "origin": "Reports/IllustrationReview/CX-008/017/6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a/generation.json",
+    "originSHA256": "d99824dfe9d98ef5079209c2683bdaca9ea346446b0e3820d3dcfa91562dd5d1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a0cd3bf1cd253e1fb7e4dccd0431b4c786e900ba5bb5005c36e5d577d352ec4d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/6cc5a1a2-8036-5863-b9ce-3dee6c89ce6a-illus-adult-lateral-r1.webp",
+  "bytes": 173790,
+  "format": "webp",
+  "sha256": "728823e278963d7aa40fe9da3b3ea2ee53f5c0395c6ff9a321b9c5184d6d655c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          97,
+          64,
+          945,
+          500
+        ],
+        "margins": [
+          97,
+          64,
+          79,
+          58
+        ],
+        "occupancy": [
+          0.828125,
+          0.7813620071684588
+        ],
+        "centerOffset": [
+          9.0,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1,
+    "outsideLargest": 0,
+    "enclosedTransparent": 27,
+    "faint": 74546,
+    "possibleMatte": 64870
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1369,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:49.319808+00:00"
+}
