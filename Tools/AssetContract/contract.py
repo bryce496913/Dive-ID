@@ -12,6 +12,7 @@ rules a schema can't express are here. Standard library only, and it never write
 Exit status 0 means no errors. Warnings don't fail.
 """
 import argparse
+from datetime import date
 import hashlib
 import json
 import re
@@ -22,6 +23,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 SCHEMAS = HERE / "schemas"
 PACKS = REPO / "DiveID/Resources/IdentificationPacks"
+DECISIONS = REPO / "Data/CatalogReview/IllustrationBatches"
 RECORDS = REPO / "Data/SpeciesIllustrations/Records"
 
 DISPLAY_EDGE, THUMBNAIL_EDGE, MINIMUM_SHORT_EDGE = 1024, 256, 256
@@ -136,12 +138,14 @@ def file_paths(species_id, variant, view, revision):
     return {"display": f"display/{stem}.webp", "thumbnail": f"thumbnails/{stem}-thumb.webp"}
 
 
-def approval_fingerprint(asset, revision):
+def approval_fingerprint(asset, revision, *, runtime_only=False):
     """What the owner approved. Any change to these needs a new approval. Works on a record's
     asset and revision, and on a manifest entry passed as both."""
     covered = {"assetID": asset["assetID"], "variant": asset["variant"], "view": asset["view"], "revision": revision["revision"],
                "alternativeText": revision["alternativeText"], "displaySHA256": revision["display"]["sha256"],
                "thumbnailSHA256": revision["thumbnail"]["sha256"]}
+    if not runtime_only and "nativeException" in revision:
+        covered["nativeException"] = revision["nativeException"]
     return hashlib.sha256(json.dumps(covered, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
@@ -291,26 +295,34 @@ def validate_manifest(document, catalogue, files=None, production=False, records
             for path in sorted((Path(files) / folder).glob("*")):
                 if f"{folder}/{path.name}" not in listed: errors.append(f"unlisted file: {folder}/{path.name}")
     if production:
-        errors += _production_errors(document, files, records)
+        errors += _production_errors(document, files, records, catalogue)
     return errors, warnings
 
 
-def _production_errors(document, files, records):
+def _production_errors(document, files, records, catalogue):
     errors = []
     if document["purpose"] != "production": errors.append(f"$.purpose: {document['purpose']!r} must never ship")
     if files is None: errors.append("a production check needs the image files (--files)")
     if records is None: return errors + ["a production check needs the production records (--records)"]
     approved = {}
     for record in records:
+        problems, _ = validate_record(record, catalogue)
+        if problems:
+            errors.extend(problems)
+            continue
         if record["purpose"] != "production": continue
         for asset in record["assets"]:
             for revision in asset["revisions"]:
-                if revision["history"][-1]["state"] == "approved": approved[(asset["assetID"], revision["revision"])] = (asset, revision)
+                if revision["history"][-1]["state"] == "approved":
+                    key = (asset["assetID"], revision["revision"])
+                    if key in approved:
+                        errors.append(f"duplicate approved revision {key}")
+                    approved[key] = (asset, revision)
     for i, entry in enumerate(document["assets"]):
         where, source = f"$.assets[{i}]", approved.get((entry["assetID"], entry["revision"]))
         if not entry["productionEligible"]: errors.append(f"{where}: not production eligible")
         if source is None: errors.append(f"{where}: revision {entry['revision']} has no approved production record")
-        elif approval_fingerprint(entry, entry) != source[1]["approval"]["fingerprint"]: errors.append(f"{where}: differs from what was approved")
+        elif approval_fingerprint(entry, entry) != approval_fingerprint(*source, runtime_only=True): errors.append(f"{where}: differs from what was approved")
         elif entry["primary"] != source[0]["primary"]: errors.append(f"{where}: primary differs from the production record")
     return errors
 
@@ -334,6 +346,79 @@ def history_errors(history, where):
     return errors
 
 
+def native_errors(asset, revision, where):
+    """The exception waives only the preferred long edge, never other checks."""
+    master = revision["master"]
+    provenance = revision["provenance"]
+    review = revision.get("nativeException")
+    if not master or not provenance:
+        return [f"{where}: native exception needs master and provenance"] if review else []
+
+    errors = []
+    source = provenance.get("nativeSource")
+    expected = {k: master[k] for k in ("width", "height", "sha256")}
+    expected["upscaled"] = False
+    if source and source != expected:
+        errors.append(f"{where}: master differs from native source")
+    if any(re.search(r"\b(?:up[ -]?scal\w*|up[ -]?sampl\w*|super[ -]?resolution)\b", edit, re.I)
+           for edit in provenance["edits"]):
+        errors.append(f"{where}: upscaling cannot establish native resolution")
+
+    small = max(master["width"], master["height"]) < 2048
+    if not review:
+        if small and revision["history"][-1]["state"] in REVIEWABLE:
+            errors.append(f"{where}: need at least 2048 px or a reviewed native exception")
+        return errors
+    if not small:
+        errors.append(f"{where}: unexpected native exception at preferred size")
+    if source != review["native"] or review["native"] != expected:
+        errors.append(f"{where}: exception must match the original native source and master")
+    if review["assetID"] != asset["assetID"] or review["revision"] != revision["revision"]:
+        errors.append(f"{where}: exception for a different asset or revision")
+    for kind in ("display", "thumbnail"):
+        if not revision[kind] or review[kind + "SHA256"] != revision[kind]["sha256"]:
+            errors.append(f"{where}: stale {kind} review")
+
+    # Compare the retained decision, not just a record claiming one exists.
+    decision = DECISIONS / review["decisionFile"]
+    try:
+        if decision.is_symlink() or not decision.is_file():
+            raise ValueError("missing decision")
+        retained = json.loads(decision.read_text(encoding="utf-8"))
+        # JSON equality must distinguish false from 0 and true from 1.
+        if json.dumps(retained, sort_keys=True) != json.dumps(review, sort_keys=True):
+            errors.append(f"{where}: native exception differs from retained decision")
+    except (OSError, ValueError):
+        errors.append(f"{where}: missing or invalid native decision file")
+
+    device = review["deviceReview"]
+    if re.search(r"\b(?:simulator|simulated|emulator|mock)\b", device["device"], re.I):
+        errors.append(f"{where}: physical device evidence required")
+    for value in (review["reviewedBy"], review["ownerReply"], review["detailReview"]["findings"],
+                  device["device"], device["os"], device["findings"]):
+        if value.strip().casefold() in {"", "pending", "unknown", "none", "n/a", "tbd", "todo"}:
+            errors.append(f"{where}: missing human exception evidence")
+    name = review["reviewedBy"].strip().casefold()
+    if name in AGENT_NAMES or re.search(r"\b(?:ai|codex|claude|chatgpt|bot|automated)\b", name):
+        errors.append(f"{where}: only a named human owner may grant a native exception")
+    try:
+        reviewed = date.fromisoformat(review["reviewedDate"])
+        earliest = max([date.fromisoformat(provenance["generatedDate"])] +
+                       [date.fromisoformat(h["date"]) for h in revision["history"] if h["state"] == "candidate"])
+        latest = date.today()
+        if revision["history"][-1]["state"] in REVIEWABLE:
+            pending = [h["date"] for h in revision["history"] if h["state"] == "pending_approval"]
+            if pending:
+                latest = min(latest, date.fromisoformat(pending[-1]))
+        if revision["approval"]:
+            latest = min(latest, date.fromisoformat(revision["approval"]["approvedDate"]))
+        if not earliest <= reviewed <= latest:
+            errors.append(f"{where}: stale or future native exception")
+    except ValueError:
+        errors.append(f"{where}: invalid native review chronology")
+    return errors
+
+
 def _reviewable_errors(asset, revision, species_id, where):
     """What a revision needs before the owner may be asked, and to stay approved."""
     needed = ("styleVersion", "alternativeText", "display", "thumbnail", "master", "provenance", "checks")
@@ -342,7 +427,6 @@ def _reviewable_errors(asset, revision, species_id, where):
     if errors: return errors
     errors += image_errors(asset, revision, species_id, where)
     errors += [f"{where}: check {k!r} is {v!r}, not passed" for k, v in revision["checks"].items() if v != "passed"]
-    if max(revision["master"]["width"], revision["master"]["height"]) < 2048: errors.append(f"{where}: the master's longest edge must be at least 2048 px")
     if any(i["kind"] == "photograph" for i in revision["provenance"]["inputImages"]):
         errors.append(f"{where}: a photograph was given to the generator; not allowed unless the owner decides so (D-CC-09)")
     return errors
@@ -365,6 +449,7 @@ def validate_record(document, catalogue, files=None, state="approved", file_name
         for revision in asset["revisions"]:
             at, current = f"{where} r{revision['revision']}", revision["history"][-1]["state"]
             errors += history_errors(revision["history"], at)
+            errors += native_errors(asset, revision, at)
             if revision is not asset["revisions"][-1] and current not in ("approved", "blocked"):
                 errors.append(f"{at}: finish or block this revision before starting another")
             approval = revision["approval"]

@@ -1,9 +1,8 @@
 # Species illustration asset contract
 
-**Version 1.0 (CC-002, 2026-12-26). Codex may produce against it.** Codex's comments
-([CC-001-R1](../../coordination/requests/pending/CC-001-R1-asset-contract-review.md)) hadn't
-arrived when it was written, so values marked *provisional* are checked again on the test
-collection (section 14). No illustration, app manifest or loader exists yet.
+**Version 1.0 with CX-006-R1 amendment (2026-12-27).** The runtime schema
+remains version 1. Production tools must support the amendment before
+accepting a native exception. See [D-CX-04](../../coordination/DECISIONS.md).
 
 Codex produces illustrations and their production records. Claude Code integrates approved
 ones and shows them in the app. This file is the interface between them.
@@ -21,7 +20,7 @@ ones and shows them in the app. This file is the interface between them.
 |---|---|
 | Display image | WebP, longest edge exactly 1,024 px, real transparency, sRGB, target 100 KB, limit 300,000 bytes |
 | Thumbnail | WebP, longest edge exactly 256 px, same shape, real transparency, target 14 KB, limit 40,000 bytes |
-| Master | Lossless PNG, longest edge 2,048 px or more, transparent, sRGB, never in the app |
+| Master | Lossless PNG, 2,048 px preferred on the long edge, smaller only under section 6, transparent, sRGB, never in the app |
 | Name | `display/<speciesID>-illus-<variant key>-<view>-r<revision>.webp` |
 | Before review | `python3 Tools/AssetContract/contract.py records --files Data/SpeciesIllustrations/Candidates --state pending_approval` |
 
@@ -148,12 +147,54 @@ DiveID/Resources/IdentificationPacks/Global/Illustrations/
 
 | | Master | Display | Thumbnail |
 |---|---|---|---|
-| Longest edge | 2,048 px or more | Exactly 1,024 px | Exactly 256 px |
+| Longest edge | 2,048 px preferred, exception below | Exactly 1,024 px | Exactly 256 px |
 | Shortest edge | – | 256 px or more | Follows the display image, within 1 px |
-| Format | PNG, lossless | WebP, lossy, quality 90 *provisional* | WebP, lossy, quality 90 *provisional* |
+| Format | PNG, lossless | WebP, lossy, Q90 standard | WebP, lossy, Q90 standard |
 | Colour | sRGB, 8-bit | sRGB, 8-bit, converted before export; don't rely on an embedded profile | Same |
 | Transparency | Real alpha | Real alpha | Real alpha |
 | Size target / limit | – | 100 KB average *provisional* / 300,000 bytes | 14 KB average *provisional* / 40,000 bytes |
+
+Q80 is conditional on visual review of the exact compressed output for
+diagnostic clarity, including at row size. Q90 remains standard. A 512 px
+rendition is experimental only. Keep it out of production and runtime files.
+
+### Native resolution exceptions
+
+The master is the original native PNG. Record its actual dimensions and
+SHA-256 before processing. Enlarging, padding or super-resolution cannot
+establish native detail. Record edits truthfully. Never substitute an
+enlarged file for the native source. Check the archived original against
+generation evidence. Metadata checks cannot detect an undisclosed resize.
+
+A longest edge below 2,048 requires an individual owner decision before
+`pending_approval` and throughout approval. There is no alternate minimum.
+The CX-006 review queue confers no exception. Record only on the exact
+production revision, using the [record schema](../../Tools/AssetContract/schemas/illustration-record.schema.json).
+
+* Record `provenance.nativeSource` with width, height, sha256 and upscaled
+  false. Required for an exception. Where present it must match the master
+  at any size. Existing preferred-size records retain their original shape.
+* Include `nativeException` with decision `approved_native_exception`,
+  reviewerRole `human_owner`, named reviewedBy, reviewedDate and decisionFile
+  naming a JSON file directly inside `Data/CatalogReview/IllustrationBatches/`.
+  Save the owner's verbatim response in ownerReply. The retained decision
+  file must contain the complete nativeException object, including the file
+  name and findings, with no wrapper. Use one regular file per exception.
+  The validator compares the parsed contents exactly. The human must confirm the
+  attached findings after generation and candidate creation, by entry into
+  pending_approval. The separate final approval is still required.
+  Bind assetID, revision, native (the same nativeSource values), displaySHA256
+  and thumbnailSHA256. New source or output bytes require new evidence.
+* Include passed detailReview with findings on the diagnostic anatomy at
+  native size, and passed deviceReview with physical device, OS and findings
+  on the exact pair at row and page sizes. Retain the observation and original
+  decision for human audit. A simulated plate alone is insufficient.
+* This waives only the native-size preference. Keep all scientific evidence,
+  anatomy, consistency, technical, colour, file and final approval gates.
+  The record approval fingerprint also covers the entire exception object.
+  The manifest carries no decision data. Production validates the record
+  first and compares its runtime fields separately. Unexcepted fingerprints
+  and historical processing identities are unchanged.
 
 Why WebP and why these sizes: [OFFLINE_STORAGE.md](OFFLINE_STORAGE.md). WebP must be shown
 to decode correctly on an iPhone before the first production batch; HEIC is the fallback.
@@ -172,6 +213,9 @@ The canvas follows the animal. There is no fixed aspect ratio.
 | `square` | Round or disc-shaped animals from the side | 0.8–1.25 |
 | `dorsal` | Rays, flatfish and others drawn from above | Any |
 | `complex` | Octopus, lobster, jellyfish: limbs or tentacles spread out | Any |
+
+Pilot 09 adult lateral spotfin frogfish uses **landscape** for presentation.
+Its anatomical group remains irregular. This rule is specific to that view.
 
 **In the image**
 
@@ -332,7 +376,7 @@ species in `similarSpecies`; consistent with the approved set.
 | Value | Confirmed by | How |
 |---|---|---|
 | WebP decodes with correct colour and edges on iOS 18 | CC-003 | One licensed test drawing on an iPhone |
-| Quality 90, and the 100 KB and 14 KB targets | CX-005, CC-004 | Measured on about 12 approved illustrations |
+| 100 KB and 14 KB average size targets at standard Q90 | CX-005, CC-004 | Measured on about 12 approved illustrations |
 | 1,024 px is sharp enough on the species page | CC-004 | Side by side on a 3x iPhone |
 | 256 px thumbnails, 3–6% margin, group ratios | CC-004 | Lists at default and largest text size |
 | Bundled count and later download packs | Owner, D-CC-11 | [OFFLINE_STORAGE.md](OFFLINE_STORAGE.md) |
@@ -342,5 +386,6 @@ schemas and the validator together, and notes it below.
 
 | Version | Change |
 |---|---|
+| 1.0 amendment, CX-006-R1 | Individual native exceptions under D-CX-04, compression roles and pilot 09 presentation |
 | 1.0, CC-002 | Attribute variants instead of one name; `r` revisions; natural shapes instead of 4:3 and a square thumbnail; WebP; schemas and validator; integration records per pass; failure table |
 | 0.1, CC-001 | First draft |

@@ -32,7 +32,7 @@ For other batches supply --records with a JSON array shaped like inspection.sour
 
 ## Configuration and safeguards
 
-[processing.json](../../Tools/SpeciesIllustrations/processing.json) version 1 records finalized dimensions and caps alongside provisional settings. Format is single-frame 8-bit RGBA PNG to transparent WebP. No enlarging, sharpening, background removal or changes to source pixels on disk. Native longest edge must reach 2048 for production. Display 1024 with shortest edge at least 256, thumbnail 256 with proportional rounding. Average targets 100000 and 14000 bytes, hard limits 300000 and 40000. No exceptions authorized.
+[processing.json](../../Tools/SpeciesIllustrations/processing.json) version 1 records finalized dimensions and caps alongside provisional settings. Format is single-frame 8-bit RGBA PNG to transparent WebP. No enlarging, sharpening, background removal or changes to source pixels on disk. Native longest edge below 2048 triggers individual review. Display 1024 with shortest edge at least 256, thumbnail 256 with proportional rounding. Average targets 100000 and 14000 bytes, hard limits 300000 and 40000. No individual exception has been granted.
 
 Profile | Settings and purpose
 ---|---
@@ -63,7 +63,8 @@ anatomical group and archived measurements stay intact.
 2048 px is preferred. Queue 1536–2047 px for individual exception review.
 Inspect smaller sources separately. Require a native detail check against
 diagnostic anatomy, the exact device evidence and an explicit owner decision
-bound to the original revision and digest. Until the
-[contract update](../../coordination/requests/pending/CX-006-R1-native-exceptions.md),
-the shared release validator still enforces 2048. No exception overrides
+bound to the original revision and digest. Follow the
+[shared exception procedure](ASSET_CONTRACT.md#native-resolution-exceptions).
+CX-006 staging always flags sub-2048 sources. Only the production record
+validator can accept an exact reviewed exception. No exception overrides
 colour, science, accessibility or final human approval.

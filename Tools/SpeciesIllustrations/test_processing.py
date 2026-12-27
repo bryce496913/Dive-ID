@@ -141,3 +141,22 @@ class ProcessingTests(unittest.TestCase):
         self.assertEqual(review_output(dict(entry,width=701))['issues'][-1],'group aspect ratio')
         other = dict(self.rows[8],assetID='another-view')
         self.assertEqual(review_output(dict(entry,source=other))['issues'],findings)
+
+    def test_contract_amendment_and_replay(self):
+        from unittest.mock import patch
+        from prompts import CC002, CX006_R1, CONTRACT_DIGESTS, draft_profile
+        active = ROOT/'Docs/assets/ASSET_CONTRACT.md'
+        self.assertEqual(checksum(active),CX006_R1)
+        self.assertEqual(CONTRACT_DIGESTS,{CC002,CX006_R1})
+        self.assertNotEqual(CC002,CX006_R1)
+        self.assertTrue(draft_profile())
+        # Simulate a frozen checkout and an unreviewed change independently
+        # of the installed image codec. Any other checksum must fail closed.
+        for sha in (CC002, '0'*64):
+            with patch('process.checksum',side_effect=lambda path: sha if path==active else checksum(path)):
+                result = run(self.rows[:1],['contract'],[],self.out,dry=True)
+                if sha == CC002:
+                    self.assertEqual(next(result)['errors'],[])
+                else:
+                    with self.assertRaisesRegex(ValueError,'Reconcile'):
+                        next(result)

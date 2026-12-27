@@ -15,7 +15,7 @@ import time
 from PIL import Image, ImageOps, features, __version__ as pillow
 from image_processing import colour, encode, frame, resize, transparency
 from presentation import PACK, ROOT, SCIENCE, load, checksum
-from prompts import CC002, digest, groups, require
+from prompts import CONTRACT_DIGESTS, digest, groups, require
 from reference_prompt import DEFAULT, resolve
 sys.path.insert(0, str(ROOT/'Tools'))
 from AssetContract.contract import file_errors
@@ -275,7 +275,7 @@ def run(rows,profiles,keys,out,mode='process',dry=False,cfg=None):
     cfg = cfg or load(CONFIG)
     if cfg['contract']!='1.0' or cfg['mode']!='RGBA' or cfg['source']!='PNG' or cfg['output']!='WEBP' or cfg['colour']!='sRGB':
         raise ValueError('Unsupported contract or format')
-    if checksum(ROOT/'Docs/assets/ASSET_CONTRACT.md')!=CC002:
+    if checksum(ROOT/'Docs/assets/ASSET_CONTRACT.md') not in CONTRACT_DIGESTS:
         raise ValueError('Reconcile changed contract')
     rows = [r if isinstance(r,dict) else {} for r in rows]
     duplicates = {k:Counter(str(r.get(k)) for r in rows) for k in ('id','assetID','nativeSHA256')}

@@ -5,7 +5,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-from prompts import ROOT, STYLES, groups, load, require, digest, CC002
+from prompts import ROOT, STYLES, groups, load, require, digest, CONTRACT_DIGESTS
 
 DEFAULT = STYLES / 'marine-naturalist-1.0/r1'
 EXPORT = ROOT / 'exports/species'
@@ -58,7 +58,7 @@ def assemble(study, folder=DEFAULT):
     blockers = []
     warnings = list(req['dataQualityWarnings']) + study.get('productionHolds', [])
     refs = []
-    if checksum(ROOT / 'Docs/assets/ASSET_CONTRACT.md') != CC002:
+    if checksum(ROOT / 'Docs/assets/ASSET_CONTRACT.md') not in CONTRACT_DIGESTS:
         blockers.append('Technical contract changed')
     if spec['status'] != 'selected' or not spec['selectionEvidence']:
         blockers.append('Owner must identify the exact master')

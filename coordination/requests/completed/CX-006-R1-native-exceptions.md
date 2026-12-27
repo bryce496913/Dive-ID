@@ -22,10 +22,20 @@ compatibility tests before merging. Keep historical hashes reproducible.
 
 ## Why
 
-The current contract.py rejects all sub-2048 masters. The candidate review
+Before this amendment, contract.py rejected all sub-2048 masters. The candidate review
 queue can proceed independently. Only the shared validator can enforce an
 exception at release.
 
 ## Response
 
-Pending Claude Code.
+Implemented by Codex at the owner's explicit request on 2026-12-27.
+The [amended contract](../../../Docs/assets/ASSET_CONTRACT.md#native-resolution-exceptions),
+production record schema and validator support one retained human decision
+per smaller master. Both reviewable records and production manifest checks
+enforce identity, original dimensions, source and rendition digests, physical
+device and detail findings, chronology and independent approval. No actual
+exception granted. Q90, conditional Q80, experimental 512 and the 09
+landscape rule are documented.
+
+The Codex tools recognize the exact CC-002 and amended digests. All 188
+historical processing outputs verified unchanged. See the [handover](../../handovers/codex/CX-006-R1.md).

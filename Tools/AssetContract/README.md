@@ -37,3 +37,22 @@ It reads WebP headers only. It doesn't decode pictures, check margins or halos, 
 - `fixtures/`: invalid cases, each with the message it must produce.
 
 All are marked `"purpose": "example"`, which the production check refuses.
+
+## Native master exceptions
+
+See [section 6](../../Docs/assets/ASSET_CONTRACT.md#native-resolution-exceptions).
+Keep masters native. Below 2048 px the original dimensions and digest in
+provenance.nativeSource must match both the master and nativeException.native.
+The non-upscaled declaration is mandatory for this route. Review the
+archived source yourself, including any edits. The validator compares
+metadata and rejects declared enlargement. It cannot infer undisclosed
+processing from a checksum or authenticate a person's identity.
+
+Keep the owner's decision JSON in Data/CatalogReview/IllustrationBatches.
+The record's nativeException is the same JSON object. A file pointer alone
+cannot substitute for the decision, device observations or detail findings.
+Validate it before requesting separate final approval. Generate that
+fingerprint from approval_fingerprint(asset, revision) on the record.
+The runtime-only comparison is internal to validated production checks.
+Do not put the decision or its evidence in the app. No migration is needed
+for existing preferred-size records or manifests.

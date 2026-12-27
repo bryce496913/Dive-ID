@@ -1,5 +1,130 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "nativeSource": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "sha256",
+        "upscaled"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "upscaled": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "nativeException": {
+      "type": "object",
+      "required": [
+        "assetID",
+        "revision",
+        "native",
+        "displaySHA256",
+        "thumbnailSHA256",
+        "decision",
+        "reviewerRole",
+        "reviewedBy",
+        "reviewedDate",
+        "decisionFile",
+        "ownerReply",
+        "detailReview",
+        "deviceReview"
+      ],
+      "properties": {
+        "assetID": {
+          "$ref": "common.schema.json#/$defs/assetID"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "native": {
+          "$ref": "#/$defs/nativeSource"
+        },
+        "displaySHA256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "thumbnailSHA256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "decision": {
+          "const": "approved_native_exception"
+        },
+        "reviewerRole": {
+          "const": "human_owner"
+        },
+        "reviewedBy": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "reviewedDate": {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        "decisionFile": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*[.]json$",
+          "maxLength": 200
+        },
+        "ownerReply": {
+          "$ref": "common.schema.json#/$defs/text"
+        },
+        "detailReview": {
+          "type": "object",
+          "required": [
+            "result",
+            "findings"
+          ],
+          "properties": {
+            "result": {
+              "const": "passed"
+            },
+            "findings": {
+              "$ref": "common.schema.json#/$defs/text"
+            }
+          },
+          "additionalProperties": false
+        },
+        "deviceReview": {
+          "type": "object",
+          "required": [
+            "result",
+            "device",
+            "os",
+            "findings"
+          ],
+          "properties": {
+            "result": {
+              "const": "passed"
+            },
+            "device": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "os": {
+              "$ref": "common.schema.json#/$defs/text"
+            },
+            "findings": {
+              "$ref": "common.schema.json#/$defs/text"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
   "title": "Species illustration production record (Records/<speciesID>.json), written by Codex",
   "type": "object",
   "required": [
@@ -164,6 +289,9 @@
                     }
                   ]
                 },
+                "nativeException": {
+                  "$ref": "#/$defs/nativeException"
+                },
                 "master": {
                   "anyOf": [
                     {
@@ -233,6 +361,9 @@
                         "termsURL"
                       ],
                       "properties": {
+                        "nativeSource": {
+                          "$ref": "#/$defs/nativeSource"
+                        },
                         "generatedBy": {
                           "$ref": "common.schema.json#/$defs/text"
                         },
