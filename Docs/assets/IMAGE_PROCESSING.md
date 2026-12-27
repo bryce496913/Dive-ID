@@ -47,3 +47,23 @@ compact / fine / lossless | q80 / q95 / lossless same framing as contract
 * Alpha bounds are half-open at 1, 8 and 128. Report left/top/right/bottom, fractional occupancy and pixel center offset. Test margins against 3–6% of the long edge at 1. Count border samples, eight-connected components, enclosed zeros, alpha 1–7 and near-black/white faint samples. These are inspection signals. Look for clipping, missed antennae, matte and true holes over all plates before requesting any edit. Crop only zero-alpha exterior, pad symmetrically around all remaining pixels and preserve aspect. Resize independently in premultiplied alpha with Lanczos. Raster reduction can lose faint samples. Require exact alpha across encoding and check reopened dimensions, bytes and SHA-256.
 * Staging uses profile/id/processing-ID-prefix with a full SHA-256 in record.json. It binds source, effective settings, engine, Pillow, WebP and rendition. Bump the engine for processing or dependency changes, version configuration updates and add new named trials after device review. Never edit a reviewed record. Rerun the same command after interruption. Complete files are checked and reused, missing files reconstructed, conflicting bytes rejected. Timestamps and timing logs vary. Preserve each historical processing root. Rollback means reselecting an exact previously approved digest and its original sign-off via the contract workflow. No pilot is approved.
 * Check source holds, output issues, diagnostic art, paired shape, visual fit, device results, accessibility and scientific review before a separate production submission. Candidate records always have null approval and false eligibility. Any changed pixels require fresh review and the release contract's revision and validation process.
+
+## Owner decisions after the CX-006 study
+
+[D-CX-04](../../coordination/DECISIONS.md) sets the default q90 candidate,
+conditional q80 and experimental-only 512 roles in
+[review_policy.json](../../Tools/SpeciesIllustrations/review_policy.json).
+This review policy is separate from the immutable encoding recipe.
+Run process.py validate --profiles current contract compact medium to
+reassess the existing outputs. Inspect nativeReview, usage, presentationGroup
+and issues. historicalIssues retains the original rule results. The landscape
+override applies only to the listed adult lateral asset. The original
+anatomical group and archived measurements stay intact.
+
+2048 px is preferred. Queue 1536–2047 px for individual exception review.
+Inspect smaller sources separately. Require a native detail check against
+diagnostic anatomy, the exact device evidence and an explicit owner decision
+bound to the original revision and digest. Until the
+[contract update](../../coordination/requests/pending/CX-006-R1-native-exceptions.md),
+the shared release validator still enforces 2048. No exception overrides
+colour, science, accessibility or final human approval.
