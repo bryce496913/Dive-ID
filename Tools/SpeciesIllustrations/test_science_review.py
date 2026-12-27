@@ -2,6 +2,8 @@
 import csv
 import unittest
 
+from presentation import validate_debug
+
 from pilot import PACK, ROOT, checksum, inspect, load
 
 REVIEW = PACK.parent/'CX-005A'
@@ -13,17 +15,26 @@ class ScientificReviewTests(unittest.TestCase):
         rows = load(REVIEW/'scientific-register.json')
         drafts = load(REVIEW/'alternative-text.json')
         pilot = load(PACK/'pilot-register.json')
+        selection = load(ROOT/'Tools/PilotIllustrations/selection.json')['pilots']
+        assets = load(DEBUG/'PilotIllustrations/IllustrationManifest.json')['assets']
+        validate_debug(selection,assets)
+        by_species = {a['speciesID']:a for a in assets}
         with (DEBUG/'pilot-inventory.csv').open() as stream:
-            inventory = list(csv.DictReader(stream))
+            for item,chosen in zip(csv.DictReader(stream),selection,strict=True):
+                self.assertEqual(item['pilot'],chosen['id'])
+                self.assertEqual(item['speciesID'],chosen['speciesID'])
+                self.assertEqual(item['revision'],str(chosen['revision']))
+                for key in ('display','thumbnail'):
+                    expected = by_species[item['speciesID']][key]
+                    self.assertEqual(item[key],expected['path'])
+                    self.assertEqual(item[key+'SHA256'],expected['sha256'])
         self.assertEqual(len(rows), 20)
         self.assertEqual(len(drafts), 21)
-        for row, source, debug in zip(rows, pilot, inventory, strict=True):
+        for row, source in zip(rows, pilot, strict=True):
             with self.subTest(pilot=row['id']):
                 for k in ('id','speciesId','scientificName','revision','variant','view'):
                     self.assertEqual(row[k],source[k])
                 self.assertEqual(row['taxonomy']['acceptedName'], row['scientificName'])
-                self.assertEqual(row['speciesId'],debug['speciesID'])
-                self.assertEqual(str(row['revision']),debug['revision'])
                 self.assertFalse(row['productionEligible'])
                 self.assertEqual(row['humanReview'],'PENDING')
                 self.assertTrue(row['assessments'])
@@ -32,7 +43,6 @@ class ScientificReviewTests(unittest.TestCase):
                 for key in ('display','thumbnail'):
                     digest = row[key+'SHA256']
                     self.assertEqual(checksum(PACK/source[key]),digest)
-                    self.assertEqual(checksum(DEBUG/'PilotIllustrations'/debug[key]),digest)
                 self.check_draft(drafts,row)
 
     def check_draft(self, drafts, row):

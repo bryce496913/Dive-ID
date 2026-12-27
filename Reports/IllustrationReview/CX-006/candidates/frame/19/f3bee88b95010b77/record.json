@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "19",
+    "speciesId": "3b47e173-bb90-5dcc-8e7b-0c58f004c23e",
+    "scientificName": "Holothuria fuscopunctata",
+    "commonName": "Elephant trunkfish",
+    "variant": "adult",
+    "view": "oblique",
+    "group": "holothurian",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/19/native.png",
+    "nativeSHA256": "e23048a7580e1730540a08f86a1d30afb8cf2ea6a176e878e04837432d17aa58",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:3b47e173-bb90-5dcc-8e7b-0c58f004c23e:adult:oblique",
+    "review": [
+      "Check puncture pattern against a close dorsal voucher. Retain the export label but clarify sea cucumber for accessibility."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+        "sha256": "b7778310e5bc30df3d1bc8413800c911cc4b914948fc4cf6fb6a4918117fd6ac"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1-thumb.webp",
+        "sha256": "67f014a7ea81646846f7c5c3f1b57342444dd92d8a481fb7b2d9cfcd8f6a7bc0"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/19/packet.json",
+    "generationSHA256": "e2c989813f946dcdcdb52077015f8b5fdfa01b99c6de8a6100f6fdfdcd4f50f8",
+    "origin": "Reports/IllustrationReview/CX-005/19/origin.json",
+    "originSHA256": "b7762add496a05ff3d574c60a56bbc965b0b53d0a4deb78be591d32bc66f066e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f3bee88b95010b77253fda6421b62bb943f73159e5f87151e77a9c1b7d655335",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1759,
+      875
+    ],
+    "pad": 66
+  },
+  "width": 1024,
+  "height": 537,
+  "path": "display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+  "bytes": 137802,
+  "format": "webp",
+  "sha256": "b02264a97ec37aac3384d2813c7ca59286bae966780c413934445a3dbce25445",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          49,
+          36,
+          988,
+          499
+        ],
+        "margins": [
+          49,
+          36,
+          36,
+          38
+        ],
+        "occupancy": [
+          0.9169921875,
+          0.8621973929236499
+        ],
+        "centerOffset": [
+          6.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          56,
+          84,
+          985,
+          460
+        ],
+        "margins": [
+          56,
+          84,
+          39,
+          77
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7001862197392924
+        ],
+        "centerOffset": [
+          8.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          57,
+          85,
+          984,
+          459
+        ],
+        "margins": [
+          57,
+          85,
+          40,
+          78
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.6964618249534451
+        ],
+        "centerOffset": [
+          8.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 72,
+    "outsideLargest": 167,
+    "enclosedTransparent": 1892,
+    "faint": 5130,
+    "possibleMatte": 1534
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8337,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:17.585756+00:00"
+}

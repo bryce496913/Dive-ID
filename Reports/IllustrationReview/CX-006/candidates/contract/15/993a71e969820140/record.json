@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "15",
+    "speciesId": "b21f6b66-e27f-53f5-a189-2b64882a888f",
+    "scientificName": "Hippocampus kuda",
+    "commonName": "Spotted seahorse",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "horse",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/15/native.png",
+    "nativeSHA256": "fbb2e17429135dd51cd181604687d9d7432d2005997952214bd07edede1b182c",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:b21f6b66-e27f-53f5-a189-2b64882a888f:adult:lateral",
+    "review": [
+      "Tail curvature hides some ring boundaries.",
+      "Transverse ridges do not resolve a full count. Check trunk rings, tail rings and crown against a locality-matched H. kuda voucher. The archive view is obscured."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+        "sha256": "4c25b4082178dc9c7fff5ed17a079111df8633a7fa4d4fbd76478eed63c54c84"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "4db665b68b55502e857362e6408cb11d7c8e7f203743afcbadb8c81b04cf085f"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/15/packet.json",
+    "generationSHA256": "5addc10d781b90a1fd8d9bcca554d283d585c58f388d859283fbe7151f6b2102",
+    "origin": "Reports/IllustrationReview/CX-005/15/origin.json",
+    "originSHA256": "12033dc520f02c8d846c5f3486f1133544385d68b3ee5a455911151afe32fe89"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "993a71e9698201405ee516728f1308d54cac707e68a5439054225e26f08cd4d6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1024,
+      1536
+    ],
+    "pad": 75
+  },
+  "width": 719,
+  "height": 1024,
+  "path": "display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+  "bytes": 115056,
+  "format": "webp",
+  "sha256": "69643ede874d900db9cff2fc12333306e5813665ca8f2a26f1b90bde4bbaa69e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          48,
+          673,
+          978
+        ],
+        "margins": [
+          46,
+          48,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8720445062586927,
+          0.908203125
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          111,
+          70,
+          568,
+          955
+        ],
+        "margins": [
+          111,
+          70,
+          151,
+          69
+        ],
+        "occupancy": [
+          0.6356050069541029,
+          0.8642578125
+        ],
+        "centerOffset": [
+          -20.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          112,
+          70,
+          568,
+          955
+        ],
+        "margins": [
+          112,
+          70,
+          151,
+          69
+        ],
+        "occupancy": [
+          0.6342141863699583,
+          0.8642578125
+        ],
+        "centerOffset": [
+          -19.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1009,
+    "outsideLargest": 8145,
+    "enclosedTransparent": 2919,
+    "faint": 15802,
+    "possibleMatte": 11997
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7474,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:43.780575+00:00"
+}

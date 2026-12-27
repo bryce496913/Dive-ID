@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "20",
+    "speciesId": "96a0d75a-9e64-5ab4-8d7c-a803ea30c540",
+    "scientificName": "Callinectes bocourti",
+    "commonName": "Blunttooth swimcrab",
+    "variant": "adult",
+    "view": "dorsal",
+    "group": "crab",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/20/native.png",
+    "nativeSHA256": "5a15d083f70da38b35f0308385c40c2b9f335bf7e1f3e1bd7148bf84ea2e8171",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:96a0d75a-9e64-5ab4-8d7c-a803ea30c540:adult:dorsal",
+    "review": [
+      "The oblique reference cannot settle frontal tooth count or lateral tooth length against C. sapidus (SLB 26794). Obtain a keyed dorsal specimen."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/96a0d75a-9e64-5ab4-8d7c-a803ea30c540-illus-adult-dorsal-r1.webp",
+        "sha256": "222d865a931eb64b4217051b6eb8f558a6db06e7702d86445632da07432063b8"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/96a0d75a-9e64-5ab4-8d7c-a803ea30c540-illus-adult-dorsal-r1-thumb.webp",
+        "sha256": "28346f1452250a63c16a818e0b55b78e7d7f59b8630aa422cf19e92237940daf"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/20/packet.json",
+    "generationSHA256": "2b28e59504df0a1e762ebdcb79063324564d5cbe53985dff604e292a147ad895",
+    "origin": "Reports/IllustrationReview/CX-005/20/origin.json",
+    "originSHA256": "a4aa2da559030752df7fb476066dad9131b4c231a58138de05c252d91b1a5992"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "517c56de8e73e91e97701285199f09085b3b1b120b99ec473390580a11c56c1f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 58
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/96a0d75a-9e64-5ab4-8d7c-a803ea30c540-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 26862,
+  "format": "webp",
+  "sha256": "bc697cdc0b98258861371c53a0c89178bbb174f0811f5797b14f03fed2bbf760",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          9,
+          247,
+          168
+        ],
+        "margins": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8983050847457628
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          240,
+          164
+        ],
+        "margins": [
+          17,
+          13,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8531073446327684
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          239,
+          163
+        ],
+        "margins": [
+          17,
+          13,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.847457627118644
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 48,
+    "outsideLargest": 311,
+    "enclosedTransparent": 3156,
+    "faint": 10445,
+    "possibleMatte": 6310
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0514,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:18.522006+00:00"
+}

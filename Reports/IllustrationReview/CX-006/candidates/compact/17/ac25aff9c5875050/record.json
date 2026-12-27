@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "17",
+    "speciesId": "fc132830-2f6d-5c15-a8fe-734fa23b7827",
+    "scientificName": "Amphioctopus aegina",
+    "commonName": "Sandbird octopus",
+    "variant": "adult",
+    "view": "oblique",
+    "group": "octopus",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/17/native.png",
+    "nativeSHA256": "4f7bb020e700cc96bcabbbc730ffd762e6b50ef349f4584c4217ce7ee21d9f99",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:fc132830-2f6d-5c15-a8fe-734fa23b7827:adult:oblique",
+    "review": [
+      "Only narrow strips of the undersides face the viewer. A single visible sucker edge cannot establish the number of rows.",
+      "Confirm the sandbird identification and sucker arrangement with an oral view and a locality voucher. Avoid duplicating suckers on hidden surfaces."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/fc132830-2f6d-5c15-a8fe-734fa23b7827-illus-adult-oblique-r1.webp",
+        "sha256": "de8aae62af402009835fceb0a6c9b3df450b079784fae6d1ee2b24ff8a053d79"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/fc132830-2f6d-5c15-a8fe-734fa23b7827-illus-adult-oblique-r1-thumb.webp",
+        "sha256": "7fcee5235aa88c6fa9cd900cc40b3a0263e0c84f11ffa2ef18304d38890122d8"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/17/packet.json",
+    "generationSHA256": "756772ded9667db51d2bb7dfc13dcf05e6867b4ddec23024ba9a27e8cb641e97",
+    "origin": "Reports/IllustrationReview/CX-005/17/origin.json",
+    "originSHA256": "7daa9f990173eba6a2f665e0f59e7927d2d0050a94fe7c04b43ae791b4b51912"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "compact",
+    "settings": {
+      "pad": 0.045,
+      "quality": 80,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ac25aff9c5875050751bb5b8fdf66de7df747b1f08e3edb6a943d44a36514440",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/fc132830-2f6d-5c15-a8fe-734fa23b7827-illus-adult-oblique-r1-thumb.webp",
+  "bytes": 18504,
+  "format": "webp",
+  "sha256": "e8afc2929f242314dd6cd89e26b4b6da67ddd5f7c2b44d6810ff30a51e4125fb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          243,
+          164
+        ],
+        "margins": [
+          12,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8539325842696629
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          18,
+          241,
+          161
+        ],
+        "margins": [
+          15,
+          18,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8033707865168539
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          19,
+          240,
+          161
+        ],
+        "margins": [
+          15,
+          19,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.87890625,
+          0.797752808988764
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 122,
+    "outsideLargest": 743,
+    "enclosedTransparent": 1062,
+    "faint": 2869,
+    "possibleMatte": 1013
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9748,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:47.863077+00:00"
+}

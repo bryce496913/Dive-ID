@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "13",
+    "speciesId": "1d261790-6fa0-5a02-bcec-4e1596eabd4c",
+    "scientificName": "Rhincodon typus",
+    "commonName": "Whale shark",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "shark",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/13/native.png",
+    "nativeSHA256": "9189efe0ef0e0f6c8d706a9e5c69a5063b58b409e7fede049043a4ceab7bc1fd",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:1d261790-6fa0-5a02-bcec-4e1596eabd4c:adult:lateral",
+    "review": [
+      "Tail is poorly resolved in the oblique photo. Measure adult lobe ratio from a lateral voucher before editing."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/1d261790-6fa0-5a02-bcec-4e1596eabd4c-illus-adult-lateral-r1.webp",
+        "sha256": "80ef4b3a1cb995c32b416c2aef6890a2113f63fb8a58790f00d33667bec80440"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/1d261790-6fa0-5a02-bcec-4e1596eabd4c-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "5b6730c604f537aecfd638eca3fa083af81e0278e47d52546e57303ae632394a"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/13/packet.json",
+    "generationSHA256": "2b6de3679aff884ec530d3e5b49aa7d70721f73c990932f03757610274b58756",
+    "origin": "Reports/IllustrationReview/CX-005/13/origin.json",
+    "originSHA256": "16f10a4ce192b63f40fd4f56efa5b777778c79f095a753c42377b1bb305517ad"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8974d9ab77cd95a686bfd1024adeb63d4c6a57ad3504796cda8d84dd4b0493a1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2172,
+      724
+    ],
+    "pad": 82
+  },
+  "width": 256,
+  "height": 96,
+  "path": "thumbnails/1d261790-6fa0-5a02-bcec-4e1596eabd4c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8688,
+  "format": "webp",
+  "sha256": "aa69d2424ccd0654e49205b0b0f6189a84b50b036f2c3ed467391bf8dd4e5dcd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          8,
+          247,
+          88
+        ],
+        "margins": [
+          9,
+          8,
+          9,
+          8
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          10,
+          245,
+          86
+        ],
+        "margins": [
+          11,
+          10,
+          11,
+          10
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7916666666666666
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          10,
+          244,
+          85
+        ],
+        "margins": [
+          12,
+          10,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.90625,
+          0.78125
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 15,
+    "enclosedTransparent": 399,
+    "faint": 673,
+    "possibleMatte": 186
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0867,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:13.075490+00:00"
+}

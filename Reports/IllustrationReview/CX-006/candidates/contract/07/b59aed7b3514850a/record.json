@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "07",
+    "speciesId": "845f1e00-595a-522d-a802-329d78aa438c",
+    "scientificName": "Ostracion cubicum",
+    "commonName": "Yellow boxfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "reef",
+    "revision": 2,
+    "master": "Reports/IllustrationReview/CX-005/07/native.png",
+    "nativeSHA256": "ca51a580cdea387f9f229d5fc3b803ba87c3b3f87bed8e50c45c60b1e498b6bb",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:845f1e00-595a-522d-a802-329d78aa438c:adult:lateral",
+    "review": [
+      "The partly occluded photo shows spotting but does not establish age, hue or density. Compare a mature specimen before changing pigment."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+        "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2-thumb.webp",
+        "sha256": "999f2f4c0203c25fa864ce0481548e51fd417f0a82878a6564f9c17cd77eef61"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/07/packet.json",
+    "generationSHA256": "7927e2a29458131ed30441b09ffcfbcb66aa3d16deb498fa1003822ae914d8f4",
+    "origin": "Reports/IllustrationReview/CX-005/07/origin.json",
+    "originSHA256": "82bf60509133e978cdc1c3a4e040555e0b0875dc4e976158101b5001e8e85abe"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b59aed7b3514850a53c9b754f12d8a60072ae40908aacb7a847256ff153683f1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      33,
+      9,
+      1746,
+      855
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12234,
+  "format": "webp",
+  "sha256": "48c5e06915ea965d3de9efd56cef92701586791d89a57550d83a75fa081de48d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          19,
+          246,
+          115
+        ],
+        "margins": [
+          10,
+          19,
+          10,
+          23
+        ],
+        "occupancy": [
+          0.921875,
+          0.6956521739130435
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          21,
+          244,
+          113
+        ],
+        "margins": [
+          12,
+          21,
+          12,
+          25
+        ],
+        "occupancy": [
+          0.90625,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          21,
+          243,
+          112
+        ],
+        "margins": [
+          13,
+          21,
+          13,
+          26
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6594202898550725
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 22,
+    "enclosedTransparent": 482,
+    "faint": 718,
+    "possibleMatte": 97
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.6457,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:34.722936+00:00"
+}
