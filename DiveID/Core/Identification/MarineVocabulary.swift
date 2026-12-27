@@ -304,7 +304,7 @@ enum DescriptionNormalizer {
         }
         for (index, scalar) in characters.enumerated() {
             switch scalar {
-            case "a"..."z", "0"..."9": 
+            case "a"..."z", "0"..."9":
                 // "30cm" is two words; "1.5m" too.
                 if let last = current.unicodeScalars.last, ("0"..."9").contains(last), ("a"..."z").contains(scalar) { flush() }
                 current.unicodeScalars.append(scalar)

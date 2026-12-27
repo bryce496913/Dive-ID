@@ -305,7 +305,7 @@ struct SpeciesEvidenceRanker: Sendable {
             }
             // Not recorded for that part: the colour being on the animal at all is a weaker sign.
             let general = look.hasColors ? (listed >= 0.5 ? max(0, ratio(fit: listed, share: share, hit: hit)) * 0.75 : -0.45) : 0
-            if let best, best.0 > max(0, general) || best.0 < 0 && general <= 0 { 
+            if let best, best.0 > max(0, general) || best.0 < 0 && general <= 0 {
                 // A near colour is named as the record has it.
                 let isNear = best.0 > 0 && color.fit(best.fact.colors) < 0.6
                 add(.regionalColor, isNear ? Self.nearSummary(color, best.fact.colors, best.fact.region) : summary, min(best.0, 2.4), best.1); return
