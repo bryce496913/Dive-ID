@@ -34,6 +34,9 @@ enum CatalogueAttribution {
 
     static let licenseNotice = "Species text and data from FishBase and SeaLifeBase are licensed under \(licenseName) and are used non-commercially."
     static let modificationNotice = "Dive ID changed this content: facts were summarised in new wording, mapped to Dive ID's descriptive vocabulary and ranges, and grouped into dive regions. FishBase and SeaLifeBase do not endorse Dive ID."
+    /// For the search evidence beside the records (`SpeciesEnrichment`), which no species page shows.
+    static let searchEvidenceNotice = "To find species by description, Dive ID also uses details from FishBase and SeaLifeBase descriptions, from English Wikipedia articles (June 2023, by their contributors, CC BY-SA 3.0) and, for a few species, from other published descriptions. Dive ID turned them into its own terms for colours, markings and places on the body. Nobody has reviewed them species by species, and species pages do not show them."
+    static let searchEvidenceLicenseURL = "https://creativecommons.org/licenses/by-sa/3.0/"
     static let perRecordNotice = "Each species page links to its source record and cites its main reference."
 
     /// One line per source of a species, citing its reference and licence, with the

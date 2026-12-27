@@ -153,7 +153,8 @@ actor BundleMarineSpeciesCatalogRepository: MarineSpeciesCatalogRepository {
         let sorted = profiles.sorted { $0.commonName.localizedStandardCompare($1.commonName) == .orderedAscending }
         let pack = OfflineIdentificationPack(metadata: metadata, profiles: sorted,
                                              persistentContentKey: "development-" + StableDigest.fnv1a64Hex(data),
-                                             photoReferenceVersion: PhotoReferenceIndex.catalogueContentVersion(packID: id.rawValue, speciesData: data))
+                                             photoReferenceVersion: PhotoReferenceIndex.catalogueContentVersion(packID: id.rawValue, speciesData: data),
+                                             enrichment: loadEnrichment(root))
         cachedRawPacks[id] = pack
         return pack
     }
@@ -184,7 +185,13 @@ actor BundleMarineSpeciesCatalogRepository: MarineSpeciesCatalogRepository {
         }
         let content = source.persistentContentKey.map { "\($0)-\(id.rawValue)-" + StableDigest.fnv1a64Hex(membershipData) }
         return OfflineIdentificationPack(metadata: metadata, profiles: profiles, persistentContentKey: content,
-                                         photoReferenceVersion: source.photoReferenceVersion)
+                                         photoReferenceVersion: source.photoReferenceVersion, enrichment: source.enrichment.covering(profiles))
+    }
+
+    /// Optional: a missing or unreadable file leaves the search with the records alone.
+    private func loadEnrichment(_ root: String) -> SpeciesEnrichment {
+        guard let url = resourceURL(path: root + "/Enrichment", ext: "json"), let data = try? Data(contentsOf: url) else { return .none }
+        return SpeciesEnrichment(data: data) ?? .none
     }
 
     private static func isPublicationEligible(_ profile: LocalSpeciesProfile) -> Bool {
@@ -227,7 +234,7 @@ actor BundleMarineSpeciesCatalogRepository: MarineSpeciesCatalogRepository {
         // The same resource filtered by review status, so the same digest under its own name.
         let exposed = OfflineIdentificationPack(metadata: metadata, profiles: eligible,
                                                 persistentContentKey: pack.persistentContentKey.map { "publication-" + $0.replacingOccurrences(of: "development-", with: "") },
-                                                photoReferenceVersion: pack.photoReferenceVersion)
+                                                photoReferenceVersion: pack.photoReferenceVersion, enrichment: pack.enrichment.covering(eligible))
         guard exposed.profiles.count == exposed.metadata.speciesCount else {
             throw failure(pack.metadata.id, .reviewAccountingInvalid, .reviewAccountingInvalid,
                           "IdentificationPacks/\(pack.metadata.id.rawValue)/PackManifest.json", .validation)

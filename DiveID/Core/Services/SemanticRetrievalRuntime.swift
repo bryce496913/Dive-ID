@@ -1,12 +1,15 @@
 import Foundation
 
-enum DescriptionRetrievalEngine: String, Sendable {
-    case productionBM25, experimentalCoreML
+enum DescriptionRetrievalEngine: String, Sendable, CaseIterable {
+    /// `evidence` compares structured observations with every species (Docs/IDENTIFICATION_ENGINE.md).
+    /// `productionBM25` is the engine before it, kept unchanged as the fallback.
+    case evidence, productionBM25, experimentalCoreML
 
-    /// This constant is deliberately machine-tested. Experimental availability is not
-    /// evidence of production approval; promotion additionally requires the external,
+    /// This constant is deliberately machine-tested. Setting it back to `.productionBM25`
+    /// restores the previous engine everywhere. Experimental availability is not evidence of
+    /// production approval; promoting the semantic engine additionally requires the external,
     /// fingerprint-bound production-readiness gate.
-    static let productionDefault: Self = .productionBM25
+    static let productionDefault: Self = .evidence
 }
 
 /// What the experimental semantic fallback did for one search.

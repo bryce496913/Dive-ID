@@ -93,7 +93,7 @@ that verified subset. A source directory inventory is not packaged-resource evid
 
 ## Engine and unchanged cases
 
-Release source selects `.productionDefault` = `.productionBM25`; the configured
+Release source selects `.productionDefault` = `.productionBM25` (since CC-005, `.evidence`); the configured
 engine dispatches to HybridDescriptionSearchEngine (BM25 candidate retrieval plus
 biological ranking). Repository default is `.publication` outside DEBUG. Record
 resolved settings, build log and installed binary identity. For runtime proof,

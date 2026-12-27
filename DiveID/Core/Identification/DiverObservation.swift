@@ -1,0 +1,276 @@
+import Foundation
+
+// The structured form of what a diver saw. The same types describe what a species record
+// says, so both sides are read by one parser and compared like for like.
+
+enum MarineColor: Int, CaseIterable, Codable, Sendable {
+    case black, blue, brown, gray, green, olive, orange, red, silver, white, yellow, pink, purple
+    var name: String { String(describing: self) }
+}
+
+struct ColorSet: OptionSet, Hashable, Codable, Sendable {
+    let rawValue: UInt16
+    init(rawValue: UInt16) { self.rawValue = rawValue }
+    init(_ color: MarineColor) { rawValue = 1 << UInt16(color.rawValue) }
+    init(names: some Sequence<String>) {
+        self = names.reduce(into: ColorSet()) { set, name in
+            if let color = MarineColor.allCases.first(where: { $0.name == name.lowercased() }) { set.insert(ColorSet(color)) }
+        }
+    }
+    var colors: [MarineColor] { MarineColor.allCases.filter { contains(ColorSet($0)) } }
+}
+
+/// One colour as described. "Blue" is blue; "turquoise" could be blue or green; "dark" is
+/// mostly black or brown. Each weight says how well a recorded colour would fit the words.
+struct ColorDescription: Hashable, Codable, Sendable {
+    let words: String
+    /// Indexed by `MarineColor.rawValue`, 0...1.
+    let weights: [Double]
+
+    init(words: String, _ pairs: [MarineColor: Double]) {
+        self.words = words
+        weights = MarineColor.allCases.map { pairs[$0] ?? 0 }
+    }
+    init(_ color: MarineColor) { self.init(words: color.name, Self.near[color]!) }
+
+    /// How well the best of `recorded` fits.
+    func fit(_ recorded: ColorSet) -> Double {
+        var best = 0.0
+        for color in MarineColor.allCases where recorded.contains(ColorSet(color)) { best = max(best, weights[color.rawValue]) }
+        return best
+    }
+    /// The colours that fit at full strength.
+    var main: ColorSet { MarineColor.allCases.reduce(into: ColorSet()) { if weights[$1.rawValue] >= 0.75 { $0.insert(ColorSet($1)) } } }
+
+    /// "Blue-green", "reddish brown": either may be how the record puts it.
+    func merged(_ other: ColorDescription) -> ColorDescription {
+        ColorDescription(words: words + " " + other.words,
+                         Dictionary(uniqueKeysWithValues: MarineColor.allCases.map { ($0, max(weights[$0.rawValue], other.weights[$0.rawValue])) }))
+    }
+
+    /// Colours that people swap under water, or that records name differently. The catalogue's
+    /// colour lists have no pink or purple: the source's are stored as red and blue.
+    static let near: [MarineColor: [MarineColor: Double]] = [
+        .black: [.black: 1, .brown: 0.4, .gray: 0.25, .blue: 0.15],
+        .blue: [.blue: 1, .purple: 0.6, .green: 0.35, .gray: 0.15, .black: 0.1],
+        .brown: [.brown: 1, .olive: 0.6, .red: 0.35, .orange: 0.25, .gray: 0.3, .black: 0.3, .yellow: 0.15],
+        .gray: [.gray: 1, .silver: 0.7, .white: 0.35, .brown: 0.3, .black: 0.25, .olive: 0.25, .blue: 0.2],
+        .green: [.green: 1, .olive: 0.7, .blue: 0.35, .yellow: 0.2, .brown: 0.1],
+        .olive: [.olive: 1, .green: 0.7, .brown: 0.7, .gray: 0.3, .yellow: 0.2],
+        .orange: [.orange: 1, .red: 0.5, .yellow: 0.45, .pink: 0.3, .brown: 0.25],
+        .red: [.red: 1, .orange: 0.5, .pink: 0.55, .brown: 0.35, .purple: 0.2],
+        .silver: [.silver: 1, .gray: 0.75, .white: 0.5, .blue: 0.15],
+        .white: [.white: 1, .silver: 0.5, .gray: 0.35, .yellow: 0.1, .pink: 0.15],
+        .yellow: [.yellow: 1, .orange: 0.4, .green: 0.15, .white: 0.1, .brown: 0.1, .olive: 0.2],
+        .pink: [.pink: 1, .red: 0.85, .orange: 0.45, .purple: 0.4, .white: 0.3],
+        .purple: [.purple: 1, .blue: 0.8, .pink: 0.5, .red: 0.45, .brown: 0.2, .black: 0.1],
+    ]
+}
+
+enum BodyRegion: Int, CaseIterable, Codable, Sendable {
+    case body, head, face, eye, mouth, snout, forehead, chin, cheek, gill, back, belly, side, front, rear
+    case dorsalFin, pectoralFin, pelvicFin, analFin, fins, tail, tailBase
+
+    /// The part's plain name.
+    var name: String {
+        switch self {
+        case .dorsalFin: "back fin"
+        case .pectoralFin: "side fins"
+        case .pelvicFin: "belly fins"
+        case .analFin: "rear underside fin"
+        case .tailBase: "tail base"
+        case .rear: "rear half"
+        case .front: "front half"
+        default: String(describing: self)
+        }
+    }
+
+    /// How far a statement about `other` can stand for one about this part.
+    func overlap(_ other: BodyRegion) -> Double {
+        if self == other { return 1 }
+        for group in Self.related where group.contains(self) && group.contains(other) { return 0.6 }
+        return 0
+    }
+    private static let related: [Set<BodyRegion>] = [
+        [.head, .face, .forehead, .cheek, .snout, .chin, .mouth], [.face, .eye, .cheek, .head], [.gill, .cheek, .side, .front],
+        [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin], [.back, .dorsalFin], [.belly, .pelvicFin, .analFin],
+        [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back],
+    ]
+}
+
+enum PatternKind: Int, CaseIterable, Codable, Sendable {
+    /// `marks` is a diver's "markings" or "bits": some pattern, unspecified.
+    case stripes, spots, eyespot, patches, saddles, net, marks
+    var name: String {
+        switch self {
+        case .stripes: "stripes or bars"
+        case .net: "a net-like pattern"
+        case .eyespot: "eye-like spot"
+        case .marks: "markings"
+        default: String(describing: self)
+        }
+    }
+    /// How well a recorded pattern explains a described one.
+    func fit(_ recorded: PatternKind) -> Double {
+        if self == recorded { return 1 }
+        switch (self, recorded) {
+        case (.spots, .eyespot), (.eyespot, .spots): return 0.8
+        case (.patches, .spots), (.patches, .saddles), (.saddles, .patches): return 0.5
+        case (.spots, .patches), (.net, .spots), (.net, .patches), (.saddles, .stripes): return 0.4
+        case (.stripes, .saddles): return 0.35
+        case (.net, .stripes): return 0.3
+        case (.marks, _): return 0.7
+        default: return 0
+        }
+    }
+}
+
+enum PatternOrientation: String, Codable, Sendable { case vertical, horizontal, diagonal, ring }
+
+enum ShapeClass: Int, CaseIterable, Codable, Sendable {
+    case serpentine, elongated, torpedo, compressed, round, flat, boxy, leaflike, lumpy
+    var name: String {
+        switch self {
+        case .serpentine: "snake-like body"
+        case .elongated: "long, slender body"
+        case .torpedo: "torpedo-shaped body"
+        case .compressed: "tall, thin body"
+        case .round: "round body"
+        case .flat: "flat body"
+        case .boxy: "box-shaped body"
+        case .leaflike: "leaf-like body"
+        case .lumpy: "lumpy, rock-like body"
+        }
+    }
+    func fit(_ recorded: ShapeClass) -> Double {
+        if self == recorded { return 1 }
+        switch (self, recorded) {
+        case (.elongated, .serpentine): return 0.85
+        case (.serpentine, .elongated): return 0.45
+        case (.elongated, .torpedo): return 0.35
+        case (.torpedo, .elongated): return 0.6
+        case (.compressed, .round), (.round, .compressed): return 0.7
+        case (.flat, .compressed): return 0.55
+        case (.flat, .round), (.round, .flat): return 0.4
+        case (.boxy, .round): return 0.3
+        case (.leaflike, .compressed), (.lumpy, .round): return 0.3
+        default: return 0
+        }
+    }
+}
+
+/// Anatomy a diver can describe without its technical name.
+enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
+    case beak, longSnout, tubeMouth, barbels, longSpines, tallDorsal, streamer, forkedTail, crescentTail, roundedTail, pointedTail
+    case squareTail, longTail, whipTail, tailSpine, cheekSpine, upturnedMouth, projectingJaw, bigTeeth, shell, flippers, humpHead
+    case bluntHead, horns, headTufts, wings, claws, antennae, arms, bigEyes, thickLips, inflates, ridges, hammerHead, saw, smallMouth
+    case eyesOneSide, bigMouth, fanFins, sucker, legs, pointedHead, stinger, frill
+
+    var name: String {
+        switch self {
+        case .beak: "beak-like mouth"
+        case .longSnout: "long snout"
+        case .tubeMouth: "tube-like mouth"
+        case .barbels: "whiskers"
+        case .longSpines: "long spines"
+        case .tallDorsal: "tall back fin"
+        case .streamer: "long trailing fin"
+        case .forkedTail: "forked tail"
+        case .crescentTail: "crescent tail"
+        case .roundedTail: "rounded tail"
+        case .pointedTail: "pointed tail"
+        case .squareTail: "square-ended tail"
+        case .longTail: "long tail"
+        case .whipTail: "whip-like tail"
+        case .tailSpine: "sharp spine by the tail"
+        case .cheekSpine: "spine on the cheek"
+        case .upturnedMouth: "upturned mouth"
+        case .projectingJaw: "jutting lower jaw"
+        case .bigTeeth: "obvious teeth"
+        case .shell: "shell"
+        case .flippers: "flippers"
+        case .humpHead: "hump on the head"
+        case .bluntHead: "blunt head"
+        case .horns: "horns"
+        case .headTufts: "tufts or tentacles on the head"
+        case .wings: "wing-like fins"
+        case .claws: "claws"
+        case .antennae: "long antennae"
+        case .arms: "arms or tentacles"
+        case .bigEyes: "large eyes"
+        case .thickLips: "thick lips"
+        case .inflates: "puffs up"
+        case .ridges: "ridges along the back"
+        case .hammerHead: "hammer-shaped head"
+        case .saw: "saw-like snout"
+        case .smallMouth: "small mouth"
+        case .eyesOneSide: "both eyes on one side"
+        case .bigMouth: "wide mouth"
+        case .fanFins: "large fan-like fins"
+        case .sucker: "clings to other animals"
+        case .legs: "legs or leg-like fins"
+        case .pointedHead: "pointed head"
+        case .stinger: "stinging tentacles"
+        case .frill: "frilly fin around the body"
+        }
+    }
+}
+
+struct FeatureSet: OptionSet, Hashable, Sendable {
+    let rawValue: UInt64
+    init(rawValue: UInt64) { self.rawValue = rawValue }
+    init(_ feature: AnatomyFeature) { rawValue = 1 << UInt64(feature.rawValue) }
+    init(_ features: [AnatomyFeature]) { rawValue = features.reduce(0) { $0 | 1 << UInt64($1.rawValue) } }
+}
+
+/// A range of centimetres or metres; how it was given decides how much it is trusted.
+struct MeasuredRange: Hashable, Codable, Sendable {
+    enum Basis: String, Codable, Sendable { case measured, comparison, word }
+    let lower: Double
+    let upper: Double
+    let basis: Basis
+    var middle: Double { (lower * upper).squareRoot() }
+}
+
+struct DiverObservation: Hashable, Codable, Sendable {
+    enum Kind: Hashable, Codable, Sendable {
+        case color(ColorDescription, region: BodyRegion, edge: Bool)
+        case pattern(PatternKind, colors: [ColorDescription], region: BodyRegion?, orientation: PatternOrientation?, count: ClosedRange<Int>?)
+        case shape(ShapeClass)
+        case feature(AnatomyFeature)
+        /// A `MarineGroup` id.
+        case group(String)
+        case habitat(String)
+        case behavior(String)
+        case size(MeasuredRange)
+        case depth(MeasuredRange)
+        case location(Set<String>)
+    }
+    let kind: Kind
+    /// False for "no stripes", "it wasn't a shark".
+    var isPresent = true
+    /// 1 when stated, lower for "maybe", "sort of", "I think".
+    var certainty = 1.0
+    /// The diver's own words this came from.
+    var phrase = ""
+}
+
+/// Everything read from one description.
+struct ParsedDescription: Sendable, Codable, Equatable {
+    var original = ""
+    var normalized = ""
+    var observations: [DiverObservation] = []
+    /// What the diver said they could not see or remember. Never evidence.
+    var unobserved: [String] = []
+    /// Words corrected to a known term, as "written → read as".
+    var corrections: [String] = []
+    /// Words no rule used, which may still be part of a species' name.
+    var unusedWords: [String] = []
+    /// Normalized words, for matching species names.
+    var words: [String] = []
+    /// Positions in `words` under a negation, or naming something other than the animal.
+    var excludedWords: Set<Int> = []
+    var lifeStages: Set<SpeciesLifeStage> = []
+    /// Animals named as the subject that no catalogue record belongs to are found through this.
+    var subjectGroups: [String] = []
+}

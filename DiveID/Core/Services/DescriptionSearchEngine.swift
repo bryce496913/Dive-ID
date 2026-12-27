@@ -27,6 +27,8 @@ struct DescriptionSearchResult: Sendable {
     /// the complete pack, which makes candidate recall comparable across engines.
     let retrievedSpeciesIDs: [UUID]
     let retrievalLimit: Int
+    /// What the evidence engine made of the description; nil from the previous engine.
+    var assessment: IdentificationAssessment? = nil
     var diagnostics: DescriptionSearchDiagnostics {
         .init(
             disposition: retrievedSpeciesIDs.isEmpty ? .noRetrievedCandidates : (candidates.isEmpty ? .allCandidatesRejectedByRanker : .rankedCandidates),
@@ -53,6 +55,8 @@ struct DescriptionSearchCandidate: Sendable {
     let conflictingEvidence: [String]
     let informationLevel: ObservationInformationLevel
     let matchedAppearanceVariant: SpeciesAppearanceVariant?
+    /// Matched, conflicting and unrecorded traits; nil from the previous engine.
+    var evidence: MatchEvidence? = nil
 }
 
 /// Adapter for the original structured parser/ranker pipeline. Keeping all score and
@@ -229,7 +233,8 @@ struct HybridDescriptionSearchEngine: DescriptionSearching {
     }
 }
 
-/// Production BM25, or (Debug, experimental) BM25 with a semantic fallback. The fallback
+/// The engine the app uses: evidence matching, the previous BM25 engine, or (Debug,
+/// experimental) BM25 with a semantic fallback. That fallback
 /// runs only when BM25 ranks nothing; see Docs/HybridRankingContract.md#semantic-calibration.
 struct ConfiguredDescriptionSearchEngine: DescriptionSearching {
     let selection: DescriptionRetrievalEngine
@@ -252,6 +257,7 @@ struct ConfiguredDescriptionSearchEngine: DescriptionSearching {
     }
 
     func search(description: String, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
+        if selection == .evidence { return try await EvidenceIdentificationEngine().search(description: description, pack: pack) }
         let bm25Engine = HybridDescriptionSearchEngine(ranker: LocalSpeciesRanker(weights: weights))
         guard selection == .experimentalCoreML else { return try await bm25Engine.search(description: description, pack: pack) }
         let start = ContinuousClock.now

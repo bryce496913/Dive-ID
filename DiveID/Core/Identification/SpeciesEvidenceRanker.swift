@@ -1,0 +1,475 @@
+import Foundation
+
+/// What one observation says about one species.
+struct EvidenceContribution: Hashable, Codable, Sendable {
+    enum Kind: String, Codable, Sendable { case name, group, color, regionalColor, pattern, shape, feature, size, depth, habitat, behavior, location, words }
+    let kind: Kind
+    /// In plain words, for the diver: "yellow tail".
+    let summary: String
+    /// Positive supports, negative counts against, in natural-log likelihood units.
+    let value: Double
+    /// The trait's source; nil when the evidence is not a recorded trait.
+    var source: TraitSource? = nil
+}
+
+struct SpeciesEvidence: Sendable {
+    let index: Int
+    var contributions: [EvidenceContribution] = []
+    /// Observations this record has nothing about: neither for nor against.
+    var unrecorded: [String] = []
+    var appearance = 0
+    var namesSpecies = false
+    var familiarity = 0.0
+    /// How closely the record's own wording matches; orders near-equal species and is never evidence.
+    var wording = 0.0
+    var evidence: Double { contributions.reduce(0) { $0 + $1.value } }
+    /// What the order uses.
+    var total: Double { evidence + familiarity + wording + (namesSpecies ? 100 : 0) }
+}
+
+/// The constants of the evidence model. Each is a stated belief about descriptions, not a
+/// fitted weight; Docs/IDENTIFICATION_ENGINE.md gives the reasoning for each.
+struct EvidenceWeights: Sendable {
+    /// Chance that a diver mentions something the species doesn't show: mistakes, light, records.
+    var noise = 0.12
+    /// Chance that a stated group ("a ray") is right.
+    var groupHit = 0.95, groupNoise = 0.012
+    var habitat = 0.5, behavior = 0.55, location = 0.8, depth = 0.6
+    var familiarity = 1.0
+    /// The most a record's wording can add.
+    var wording = 1.0
+    /// How much whole-body traits count for a juvenile without a juvenile record.
+    var unknownJuvenile = 0.45
+    /// Whether a known body colour counts for more than one listed somewhere on the animal.
+    var usesBodyColors = true
+    static let standard = EvidenceWeights()
+}
+
+/// Compares a description with every profile. For each observation the value is
+/// log(chance of saying this about the species / chance of saying it about any species), so
+/// - a trait few species have counts for more than one most have,
+/// - a recorded difference counts against, gently, and
+/// - a trait the record doesn't have counts for nothing either way.
+struct SpeciesEvidenceRanker: Sendable {
+    var weights = EvidenceWeights.standard
+
+    init(weights: EvidenceWeights = .standard) { self.weights = weights }
+
+    /// `fit` 0...1 is how well the species' recorded trait matches; `share` how common a match is.
+    func ratio(fit: Double, share: Double, hit: Double, noise: Double? = nil) -> Double {
+        let noise = noise ?? weights.noise
+        let value = log((hit * fit + noise * (1 - fit)) / (hit * share + noise * (1 - share)))
+        // A loose fit to a rare trait is still a loose fit.
+        return value > 0 ? value * min(1, fit * 1.15) : value
+    }
+
+    /// Every species with its evidence, best first.
+    func rank(_ query: ParsedDescription, index: SpeciesProfileIndex, among candidates: [Int]? = nil, wording: [Int: Double] = [:]) throws -> [SpeciesEvidence] {
+        let prepared = Prepared(query: query, index: index, weights: weights)
+        let names = nameMatches(query, index: index)
+        let words = wordMatches(query, index: index)
+        var results: [SpeciesEvidence] = []
+        results.reserveCapacity(candidates?.count ?? index.profiles.count)
+        for (offset, position) in (candidates ?? Array(index.profiles.indices)).enumerated() {
+            if offset % 512 == 0 { try Task.checkCancellation() }
+            var evidence = score(prepared, profile: index.profiles[position], position: position, index: index)
+            if let name = names[position] {
+                evidence.namesSpecies = name.isDecisive
+                evidence.contributions.append(EvidenceContribution(kind: .name, summary: "the name “\(name.name)”", value: name.value))
+            } else if let word = words[position] {
+                evidence.contributions.append(EvidenceContribution(kind: .words, summary: "the word “\(word.word)” in its name", value: word.value))
+            }
+            evidence.wording = (wording[position] ?? 0) * weights.wording
+            results.append(evidence)
+        }
+        return results.sorted { a, b in
+            if a.total != b.total { return a.total > b.total }
+            return index.profiles[a.index].id.uuidString < index.profiles[b.index].id.uuidString
+        }
+    }
+
+    // MARK: One species
+
+    /// Per-query values that don't depend on the species.
+    struct Prepared: Sendable {
+        let query: ParsedDescription
+        let colorShare: [Double]
+        let sizeBackground: Double
+        /// Each distinct set of recorded regions against the described places: many records share one.
+        let regionFit: [Set<String>: RegionCompatibility]
+
+        init(query: ParsedDescription, index: SpeciesProfileIndex, weights: EvidenceWeights) {
+            self.query = query
+            // The average fit of each described colour over the coloured records.
+            colorShare = query.observations.map { item in
+                let color: ColorDescription? = switch item.kind { case .color(let value, _, _): value; case .pattern(_, let values, _, _, _): values.first; default: nil }
+                guard let color else { return 0 }
+                var total = 0.0, count = 0.0
+                for profile in index.profiles where profile.appearances[0].hasColors { total += color.fit(profile.appearances[0].colors); count += 1 }
+                return (total + 1) / (count + 10)
+            }
+            var background = 1.0
+            for item in query.observations { if case .size(let range) = item.kind {
+                let sum = index.logSizes.reduce(0) { $0 + SpeciesEvidenceRanker.sizeProbability(range, logMaximum: $1) }
+                background = (sum + 0.5) / Double(index.logSizes.count + 2)
+            } }
+            sizeBackground = background
+            var fits: [Set<String>: RegionCompatibility] = [:]
+            for item in query.observations { if case .location(let places) = item.kind {
+                let named = places.filter { !$0.hasPrefix("@") }, resolver = RegionCompatibilityResolver()
+                if !named.isEmpty { for profile in index.profiles where fits[profile.regions] == nil { fits[profile.regions] = resolver.compatibility(observedRegions: named, supportedRegions: profile.regions) } }
+            } }
+            regionFit = fits
+        }
+    }
+
+    private func score(_ prepared: Prepared, profile: SpeciesIdentificationProfile, position: Int, index: SpeciesProfileIndex) -> SpeciesEvidence {
+        var result = SpeciesEvidence(index: position)
+        result.familiarity = profile.familiarity * weights.familiarity
+        for item in prepared.query.observations { structural(item, prepared, profile, index, &result) }
+        // One real form is compared, the best of those the stated life stage allows.
+        let stages = prepared.query.lifeStages
+        // Another form than the usual one needs a little more to be preferred. Where only the forms
+        // are described (a parrotfish's phases), they are what a diver usually sees.
+        let hasUsualLook = profile.appearances[0].hasColors || !profile.appearances[0].patterns.isEmpty || !profile.appearances[0].regional.isEmpty || !weights.usesBodyColors
+        var best: (index: Int, items: [EvidenceContribution], unrecorded: [String], total: Double)? = nil
+        for (offset, appearance) in profile.appearances.enumerated() {
+            if let stage = appearance.lifeStage, !stages.isEmpty, !stages.contains(stage) { continue }
+            var items: [EvidenceContribution] = [], unrecorded: [String] = []
+            for (observation, share) in zip(prepared.query.observations, prepared.colorShare) { look(observation, share, appearance, profile, index, &items, &unrecorded) }
+            if stages.contains(.juvenile), appearance.lifeStage != .juvenile {
+                // The main record describes adults; a juvenile may look different.
+                items = items.map { EvidenceContribution(kind: $0.kind, summary: $0.summary, value: $0.value * weights.unknownJuvenile, source: $0.source) }
+            }
+            let total = items.reduce(0) { $0 + $1.value } - (offset > 0 && stages.isEmpty && hasUsualLook ? 0.35 : 0) + (offset > 0 && !stages.isEmpty ? 0.3 : 0)
+            if best == nil || total > best!.total { best = (offset, items, unrecorded, total) }
+        }
+        if let best {
+            result.appearance = best.index; result.contributions += best.items; result.unrecorded += best.unrecorded
+        }
+        return result
+    }
+
+    private static let tailFeatures: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
+
+    /// Traits all forms of the species share.
+    private func structural(_ item: DiverObservation, _ prepared: Prepared, _ profile: SpeciesIdentificationProfile, _ index: SpeciesProfileIndex, _ result: inout SpeciesEvidence) {
+        func add(_ kind: EvidenceContribution.Kind, _ summary: String, _ value: Double, _ source: TraitSource? = nil) {
+            let scaled = value * item.certainty
+            if abs(scaled) > 0.02 { result.contributions.append(EvidenceContribution(kind: kind, summary: item.isPresent ? summary : "no " + summary, value: scaled, source: source)) }
+        }
+        /// "It wasn't a shark", "no whiskers".
+        func denied(_ kind: EvidenceContribution.Kind, _ summary: String, has: Bool, strength: Double, _ source: TraitSource? = nil) { if has { add(kind, summary, -strength, source) } }
+
+        switch item.kind {
+        case .group(let id):
+            guard let group = MarineGroups.byID[id] else { return }
+            let isMember = profile.groups.contains(id)
+            guard item.isPresent else { return denied(.group, id, has: isMember, strength: group.isBroad ? 1.5 : 4) }
+            if group.isBroad {
+                // Divers call sharks and rays fish too.
+                let isNearly = !profile.groups.isDisjoint(with: ["shark", "ray"])
+                add(.group, id, isMember ? 0.05 : isNearly ? -0.8 : -4)
+                return
+            }
+            let share = SpeciesProfileIndex.share(index.groupSizes[id] ?? 0, index.profiles.count)
+            add(.group, isMember ? "\(article(id)) \(id)" : id, max(-4.5, ratio(fit: isMember ? 1 : 0, share: share, hit: weights.groupHit, noise: weights.groupNoise) - (isMember ? 0 : 2.5)), isMember ? .recordField : nil)
+
+        case .shape(let shape):
+            let recorded = profile.shapes.map { shape.fit($0) }.max(), known = profile.groupShapes.map { shape.fit($0) }.max() ?? 0
+            guard item.isPresent else { return denied(.shape, shape.name, has: (recorded ?? 0) >= 0.85, strength: 1.2, .recordField) }
+            let share = index.shapeShare[shape] ?? 0.1
+            // Named as recorded when that isn't quite the shape described.
+            func nearest(_ shapes: Set<ShapeClass>, _ value: Double) -> String {
+                guard value > 0, let best = shapes.max(by: { (shape.fit($0), $1.rawValue) < (shape.fit($1), $0.rawValue) }), shape.fit(best) < 0.85 else { return shape.name }
+                return best.name
+            }
+            // Divers' round, flat and tall-and-thin overlap; records mostly list one shape.
+            // An unusual shape is rarely said of an animal without it.
+            let noise = [.boxy, .leaflike, .lumpy, .flat, .serpentine].contains(shape) ? 0.06 : 0.15
+            let byRecord = recorded.map { ratio(fit: $0, share: share, hit: 0.8, noise: noise) }
+            let byGroup = known > 0 ? ratio(fit: known, share: share, hit: 0.8, noise: noise) * TraitSource.groupKnowledge.trust : 0
+            if let byRecord, byRecord >= byGroup || byGroup == 0 { add(.shape, nearest(profile.shapes, byRecord), max(-1.2, byRecord), .recordField) }
+            else if byGroup > 0 { add(.shape, nearest(profile.groupShapes, byGroup), byGroup, .groupKnowledge) }
+            else if byRecord == nil { result.unrecorded.append("body shape") }
+
+        case .feature(let feature):
+            let bit = FeatureSet(feature), share = index.featureShare[feature.rawValue]
+            let source: TraitSource? = profile.features.contains(bit) ? .recordText : profile.nameFeatures.contains(bit) ? .nameDerived : profile.groupFeatures.contains(bit) ? .groupKnowledge : nil
+            guard item.isPresent else { return denied(.feature, feature.name, has: source != nil, strength: source == .groupKnowledge ? 0.6 : 1.4, source) }
+            if let source {
+                add(.feature, feature.name, min(3, ratio(fit: 1, share: share, hit: 0.8, noise: 0.03)) * (source == .groupKnowledge && profile.definingFeatures.contains(bit) ? 0.95 : source.trust), source)
+            } else if Self.tailFeatures.contains(feature), profile.knowsTailShape {
+                let isNear = feature == .crescentTail && profile.features.contains(FeatureSet(.forkedTail)) || feature == .forkedTail && profile.features.contains(FeatureSet(.crescentTail)) || feature == .roundedTail && profile.features.contains(FeatureSet(.squareTail))
+                if !isNear { add(.feature, feature.name, -0.7, .recordField) }
+            } else { result.unrecorded.append(feature.name) }
+
+        case .size(let range):
+            guard let maximum = profile.maximumSize else { result.unrecorded.append("size"); return }
+            let trust = (range.basis == .measured ? 1.0 : range.basis == .comparison ? 0.85 : 0.6) * (profile.sizeIsWidth ? 0.5 : 1)
+            let probability = Self.sizeProbability(range, logMaximum: log(maximum))
+            var value = log((probability + 0.01) / (prepared.sizeBackground + 0.01))
+            // Several stages are smaller than the adult the record measures.
+            if prepared.query.lifeStages.contains(.juvenile), range.middle < maximum { value = max(value, -0.2) }
+            add(.size, value >= 0 ? "a size that fits" : "described size", max(-3, min(1.6, value)) * trust * (item.isPresent ? 1 : -0.3), .recordField)
+
+        case .depth(let range):
+            guard let depth = profile.depth else { return }
+            let middle = (range.lower + range.upper) / 2, slack = 4 + middle * 0.25
+            if middle >= depth.lowerBound - slack, middle <= depth.upperBound + slack { add(.depth, "a depth that fits", 0.25 * weights.depth, .recordField) }
+            else {
+                let distance = middle < depth.lowerBound ? depth.lowerBound - middle : middle - depth.upperBound
+                add(.depth, "described depth", -min(1.6, 0.4 + distance / 40) * weights.depth, .recordField)
+            }
+
+        case .habitat(let habitat):
+            let isRecorded = profile.habitats.contains(habitat) || habitat == "rock" && profile.habitats.contains("reef")
+            let isGroup = !isRecorded && profile.groupHabitats.contains(habitat)
+            guard item.isPresent else { return }
+            let share = index.habitatShare[habitat] ?? 0.02
+            // Living in an anemone is what a few species do; most places are only where it was.
+            // Anemonefish always do; others are only recorded there, often as juveniles.
+            let scale = habitat != "anemone" ? weights.habitat : profile.groupHabitats.contains(habitat) ? 1 : 0.75
+            if isRecorded || isGroup {
+                add(.habitat, habitat == "anemone" ? "lives with anemones" : "\(habitat) habitat", ratio(fit: 1, share: share, hit: 0.7, noise: 0.15) * scale * (isGroup ? TraitSource.groupKnowledge.trust : 1), isGroup ? .groupKnowledge : .recordField)
+            } else if !profile.habitats.isEmpty, !["rock", "wreck", "deep", "shallow", "mud"].contains(habitat) {
+                add(.habitat, "\(habitat) habitat", habitat == "anemone" ? -0.6 : -0.3, .recordField)
+            }
+
+        case .behavior(let behavior):
+            guard item.isPresent else { return }
+            let isRecorded = profile.behaviors.contains(behavior), isGroup = profile.groupBehaviors.contains(behavior)
+            if isRecorded || isGroup {
+                add(.behavior, Self.behaviorName(behavior), min(2.2, ratio(fit: 1, share: index.behaviorShare[behavior] ?? 0.02, hit: 0.6, noise: 0.1)) * weights.behavior * (isRecorded ? 1 : 0.9), isRecorded ? .recordField : .groupKnowledge)
+            } else if behavior == "schooling" && profile.behaviors.contains("solitary") || behavior == "solitary" && profile.behaviors.contains("schooling") { add(.behavior, Self.behaviorName(behavior), -0.3, .recordField) }
+
+        case .location(let places):
+            guard item.isPresent else { return }
+            let areas = Set(places.filter { $0.hasPrefix("@") }.map { String($0.dropFirst()) }), named = places.filter { !$0.hasPrefix("@") }
+            var fits: Bool? = nil
+            if !areas.isEmpty, !profile.subregions.isEmpty, profile.subregions.contains(where: { $0.contains("Pacific") || $0.contains("Atlantic") || $0.contains("Indian") || $0.contains("Sea") }) { fits = !profile.subregions.isDisjoint(with: areas) }
+            if !named.isEmpty {
+                switch prepared.regionFit[profile.regions] ?? .unspecified {
+                case .compatible: fits = fits ?? true
+                case .conflicting: fits = false
+                case .unspecified: break
+                }
+            }
+            // A stray is possible and a range can be incomplete: never more than a moderate doubt.
+            if let fits { add(.location, fits ? "geographic range" : "described location", (fits ? 0.6 : -2) * weights.location, .recordField) }
+
+        case .color, .pattern: break
+        }
+    }
+
+    // MARK: Colours and patterns of one form
+
+    private func look(_ item: DiverObservation, _ share: Double, _ look: SpeciesIdentificationProfile.Appearance, _ profile: SpeciesIdentificationProfile, _ index: SpeciesProfileIndex,
+                      _ items: inout [EvidenceContribution], _ unrecorded: inout [String]) {
+        func add(_ kind: EvidenceContribution.Kind, _ summary: String, _ value: Double, _ source: TraitSource) {
+            let scaled = value * item.certainty
+            if abs(scaled) > 0.02 { items.append(EvidenceContribution(kind: kind, summary: item.isPresent ? summary : "no " + summary, value: scaled, source: source)) }
+        }
+        switch item.kind {
+        case .color(let color, let region, let isEdge):
+            // Records list one to seven colours without saying which stand out: the more
+            // listed, the less each one says.
+            func certainty(_ colors: ColorSet) -> Double { let count = Double(max(1, colors.colors.count)); return max(0.5, 1.08 / count.squareRoot().squareRoot() / (1 + 0.07 * (count - 1))) }
+            let colorCount = Double(max(1, look.colors.colors.count)), hit = certainty(look.colors)
+            let listed = color.fit(look.colors)
+            if region == .body, !isEdge {
+                let named = color.fit(look.nameColors)
+                guard item.isPresent else { if listed >= 0.9 { add(.color, color.words, -1.1, .recordField) }; return }
+                if named >= 0.75, named >= listed || colorCount > 2 {
+                    add(.color, color.words, max(ratio(fit: named, share: share, hit: 0.9), listed > 0 ? ratio(fit: listed, share: share, hit: hit) : 0) , look.hasColors && listed >= 0.75 ? .recordField : .nameDerived)
+                } else if weights.usesBodyColors, !look.bodyColors.isEmpty, case let own = color.fit(look.bodyColors), own >= listed || listed >= 0.75 {
+                    // A source gives the body's own colour: that is what "a yellow fish" means.
+                    let isBody = own >= listed * 0.6
+                    add(.color, isBody && own > 0 && own < 0.6 ? Self.nearSummary(color, look.bodyColors, nil) : color.words, ratio(fit: isBody ? own : listed * 0.6, share: share, hit: isBody ? certainty(look.bodyColors) : hit), isBody ? .supplement : .recordField)
+                } else if look.hasColors {
+                    // The record puts this colour only on the tail, a fin or the markings.
+                    let isElsewhere = listed >= 0.75 && !color.main.isDisjoint(with: elsewhere(look)) && colorCount > 1
+                    add(.color, listed > 0 && listed < 0.6 ? Self.nearSummary(color, look.colors, nil) : color.words, ratio(fit: listed * (isElsewhere ? 0.6 : 1), share: share, hit: hit), .recordField)
+                } else if !unrecorded.contains("colours") { unrecorded.append("colours") }
+                return
+            }
+            let summary = isEdge ? "\(color.words) edge on the \(region.name)" : Self.regionalSummary(color.words, region)
+            let facts = look.regional.filter { $0.region.overlap(region) > 0 }
+            guard item.isPresent else {
+                if facts.contains(where: { $0.region.overlap(region) == 1 && color.fit($0.colors) >= 0.9 }) { add(.regionalColor, summary, -1.5, .recordText) }
+                return
+            }
+            var best: (value: Double, source: TraitSource, fact: SpeciesIdentificationProfile.RegionalColor)? = nil
+            for fact in facts {
+                let overlap = fact.region.overlap(region) * (fact.isEdge == isEdge ? 1 : 0.6), fit = color.fit(fact.colors)
+                // Few species share a given colour on a given part.
+                let value = fit >= 0.3 ? ratio(fit: fit * overlap, share: share * 0.2, hit: 0.85, noise: 0.08) * fact.source.trust : (overlap == 1 ? -0.9 : 0)
+                if best == nil || value > best!.value { best = (value, fact.source, fact) }
+            }
+            // "Pale blue band at the base of the dorsal fin" also makes that fin partly pale blue.
+            for fact in look.patterns where !fact.colors.isEmpty {
+                guard let place = fact.region, case let fit = color.fit(fact.colors), fit >= 0.5 else { continue }
+                let overlap = place.overlap(region) * (fact.kind == .spots ? 0.5 : 0.8)
+                let value = ratio(fit: fit * overlap, share: share * 0.2, hit: 0.85, noise: 0.08) * fact.source.trust
+                if value > max(0, best?.value ?? 0) { best = (value, fact.source, .init(region: place, colors: fact.colors, isEdge: isEdge, source: fact.source)) }
+            }
+            // Not recorded for that part: the colour being on the animal at all is a weaker sign.
+            let general = look.hasColors ? (listed >= 0.5 ? max(0, ratio(fit: listed, share: share, hit: hit)) * 0.75 : -0.45) : 0
+            if let best, best.0 > max(0, general) || best.0 < 0 && general <= 0 {
+                // A near colour is named as the record has it.
+                let isNear = best.0 > 0 && color.fit(best.fact.colors) < 0.6
+                add(.regionalColor, isNear ? Self.nearSummary(color, best.fact.colors, best.fact.region) : summary, min(best.0, 2.4), best.1); return
+            }
+            if general > 0 { add(.color, listed >= 0.6 ? "\(color.words) colouring" : Self.nearSummary(color, look.colors, nil), general, .recordField) }
+            else if general < 0 { add(.regionalColor, summary, general, .recordField) }
+            if best == nil { unrecorded.append(summary) }
+
+        case .pattern(let kind, let colors, let region, let orientation, let count):
+            let summary = Self.patternSummary(kind, colors, region, orientation, count)
+            let known = look.patterns
+            guard item.isPresent else {
+                let hits = known.filter { kind.fit($0.kind) >= 0.8 && (region == nil || $0.region.map { $0.overlap(region!) > 0 } ?? false) && (colors.isEmpty || $0.colors.isEmpty || colors[0].fit($0.colors) > 0.5) }
+                if !hits.isEmpty { add(.pattern, summary, -1.2, .recordField) } else if !known.isEmpty { items.append(EvidenceContribution(kind: .pattern, summary: "no \(kind.name)", value: 0.2 * item.certainty, source: .recordField)) }
+                return
+            }
+            guard !known.isEmpty else {
+                // A record with colours and no markings may just not mention them.
+                if look.hasColors { add(.pattern, summary, -0.25, .recordField) }
+                unrecorded.append(kind.name); return
+            }
+            let patternShare = index.patternShare[kind] ?? 0.3
+            var best = -Double.infinity, bestSource = TraitSource.recordField, bestFact = known[0]
+            for fact in known {
+                let fit = kind.fit(fact.kind)
+                var value = ratio(fit: fit, share: patternShare, hit: 0.75, noise: 0.15)
+                if fit >= 0.35 {
+                    if let region {
+                        if let place = fact.region { let overlap = place.overlap(region); value += overlap > 0 ? 1.4 * overlap : -0.5 } else { value += 0 }
+                    } else if fact.region != nil { value -= 0.35 }  // the record's is on one part only
+                    if !colors.isEmpty {
+                        if !fact.colors.isEmpty {
+                            let fits = colors.map { $0.fit(fact.colors) }, mean = fits.reduce(0, +) / Double(fits.count)
+                            value += mean >= 0.3 ? ratio(fit: mean, share: 0.25, hit: 0.85, noise: 0.15) : -0.6
+                        } else if look.hasColors {
+                            let mean = colors.map { $0.fit(look.colors) }.reduce(0, +) / Double(colors.count)
+                            value += mean >= 0.5 ? max(0, ratio(fit: mean, share: share, hit: 0.7)) * 0.6 : -0.4
+                        }
+                    }
+                    if let orientation, let recorded = fact.orientation { value += orientation == recorded ? 0.6 : -0.7 }
+                    if let count, let recorded = fact.count {
+                        let gap = count.overlaps(recorded) ? 0 : min(abs(count.lowerBound - recorded.upperBound), abs(recorded.lowerBound - count.upperBound))
+                        value += gap == 0 ? 0.9 : gap == 1 ? 0.2 : -0.5
+                    }
+                    if fact.source == .nameDerived, value > 0 { value *= fact.source.trust }
+                }
+                if value > best { best = value; bestSource = fact.source; bestFact = fact }
+            }
+            // Support is worded by what the record itself says: a spot recorded without its place
+            // supports "a black spot", never "a black spot on the tail".
+            let place = region.flatMap { region in bestFact.region.flatMap { $0.overlap(region) > 0 ? region : nil } }
+            let supported = best <= 0 ? summary : Self.patternSummary(kind, colors.filter { $0.fit(bestFact.colors) >= 0.6 }, place, orientation == bestFact.orientation ? orientation : nil, count.flatMap { count in bestFact.count.flatMap { count.overlaps($0) ? count : nil } })
+            add(.pattern, supported, max(-1, min(4, best)), bestSource)
+            if best > 0, region != nil, bestFact.region == nil { unrecorded.append("where its \(kind == .spots ? "spots are" : kind == .stripes ? "stripes are" : "markings are")") }
+        default: break
+        }
+    }
+
+    /// Colours the record gives only to a part or a marking.
+    private func elsewhere(_ look: SpeciesIdentificationProfile.Appearance) -> ColorSet {
+        var set = ColorSet()
+        for fact in look.regional where [.tail, .tailBase, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .fins, .eye, .mouth].contains(fact.region) || fact.isEdge { set.formUnion(fact.colors) }
+        for fact in look.patterns { set.formUnion(fact.colors) }
+        return set
+    }
+
+    // MARK: Size
+
+    /// The chance of meeting an individual in this range: most are about 40–90% of the
+    /// longest ever recorded, and an estimate under water is easily a third off.
+    static func sizeProbability(_ range: MeasuredRange, logMaximum: Double) -> Double {
+        let mean = logMaximum - 0.45, spread = 0.48
+        let slack = range.basis == .measured ? 1.2 : 1.1
+        return normal((log(range.upper * slack) - mean) / spread) - normal((log(max(range.lower / slack, 0.05)) - mean) / spread)
+    }
+    private static func normal(_ z: Double) -> Double { 0.5 * erfc(-z / 2.0.squareRoot()) }
+
+    // MARK: Names
+
+    /// Species the description names. A name of ordinary trait and group words ("blue tang")
+    /// may be a description, so unless it is all that was written it only adds evidence.
+    func nameMatches(_ query: ParsedDescription, index: SpeciesProfileIndex) -> [Int: (name: String, isDecisive: Bool, value: Double)] {
+        let words = query.words.enumerated().flatMap { position, word in (MarineObservationParser.compound(word) ?? [word]).map { (position, $0) } }
+        var found: [(range: Range<Int>, key: String, owners: [Int])] = []
+        for length in stride(from: min(6, words.count), through: 1, by: -1) {
+            for start in 0...(words.count - length) {
+                let range = start..<start + length
+                if found.contains(where: { $0.range.lowerBound <= range.lowerBound && $0.range.upperBound >= range.upperBound }) { continue }
+                if range.contains(where: { query.excludedWords.contains(words[$0].0) }) { continue }
+                let key = range.map { words[$0].1 }.joined(separator: " ")
+                if let owners = index.names[key], !isBesideAnother(words.map(\.1), before: start) { found.append((range, key, owners)) }
+            }
+        }
+        let ignorable: Set<String> = ["a", "an", "the", ".", ",", "it", "was", "is", "maybe", "i", "saw", "think", "fish", "looked", "like", "in", "on"]
+        var result: [Int: (String, Bool, Double)] = [:]
+        for item in found {
+            let isPlain = item.range.allSatisfy { MarineVocabulary.lexicon[words[$0].1] != nil }
+            let isWhole = words.indices.allSatisfy { item.range.contains($0) || ignorable.contains(words[$0].1) }
+            // Two different animals named: neither is certain.
+            // One word that is a name to someone ("chunk") is one here only on its own or as "a …".
+            let isLoose = item.range.count == 1 && !(item.range.lowerBound > 0 && ["a", "an", "the"].contains(words[item.range.lowerBound - 1].1))
+            let isDecisive = isWhole || !isPlain && !isLoose
+            for owner in item.owners where result[owner].map({ !$0.1 }) ?? true { result[owner] = (item.key, isDecisive, isDecisive ? 8 : item.range.count > 2 ? 2 : 0.5) }
+        }
+        return result
+    }
+
+    /// "Eating a …", "near a …": the name is of something else.
+    private func isBesideAnother(_ words: [String], before start: Int) -> Bool {
+        var index = start - 1
+        while index >= 0, ["a", "an", "the", "some", "large", "small", "big"].contains(words[index]) { index -= 1 }
+        guard index >= 0 else { return false }
+        let last = words[index], two = index > 0 ? words[index - 1] + " " + last : last
+        return ["near", "following", "eating", "chasing", "riding", "beside", "under", "behind", "than", "cleaning"].contains(last) || ["on to", "next to", "stuck to", "attached to", "clinging to"].contains(two)
+    }
+
+    /// Words no rule used that are part of species' names ("napoleon"): weak, capped evidence.
+    private func wordMatches(_ query: ParsedDescription, index: SpeciesProfileIndex) -> [Int: (word: String, value: Double)] {
+        var result: [Int: (String, Double)] = [:]
+        // A nickname in a name ("convict", "leopard") counts beside the pattern it describes.
+        let nicknames = query.words.enumerated().filter { !query.excludedWords.contains($0.offset) && Self.nicknames.contains($0.element) }.map(\.element)
+        for word in Set(query.unusedWords + nicknames) where word.count > 3 && !MarineVocabulary.everydayWords.contains(word) {
+            guard let owners = index.nameWordOwners[word], owners.count <= 60 else { continue }
+            let value = min(1.8, log(Double(index.profiles.count + 20) / Double(owners.count + 10)) * 0.3)
+            for owner in owners { result[owner] = (result[owner]?.0 ?? word, min(2.2, (result[owner]?.1 ?? 0) + value)) }
+        }
+        return result
+    }
+
+    private static let nicknames: Set<String> = ["convict", "zebra", "leopard", "honeycomb", "tiger", "polka", "maze", "scribbled", "scrawled", "marbled", "leaf", "ribbon", "whale", "trumpet", "sailfin", "thresher", "hammerhead", "crocodile"]
+
+    // MARK: Words
+
+    private func article(_ word: String) -> String { "aeiou".contains(word.first ?? "x") ? "an" : "a" }
+    static func behaviorName(_ behavior: String) -> String {
+        switch behavior { case "schooling": "seen in schools"; case "solitary": "seen alone"; case "pairs": "seen in pairs"; case "camouflage": "well camouflaged"; case "vertical": "hangs upright"; case "mouthbrooding": "carries eggs in its mouth"; case "mound": "stays by a rubble mound"; case "attacking": "can be aggressive"; case "flying": "glides through the water"; default: behavior }
+    }
+    /// "Orange tail, close to red": what the record says when it isn't quite what was described.
+    static func nearSummary(_ described: ColorDescription, _ recorded: ColorSet, _ region: BodyRegion?) -> String {
+        let nearest = recorded.colors.max { described.weights[$0.rawValue] < described.weights[$1.rawValue] }
+        let color = nearest?.name ?? described.words
+        return (region.map { regionalSummary(color, $0) } ?? color) + ", close to \(described.words)"
+    }
+    static func regionalSummary(_ color: String, _ region: BodyRegion) -> String {
+        switch region { case .side: "\(color) sides"; case .front, .rear, .tailBase: "\(color) \(region.name)"; default: "\(color) \(region.name)" }
+    }
+    static func patternSummary(_ kind: PatternKind, _ colors: [ColorDescription], _ region: BodyRegion?, _ orientation: PatternOrientation?, _ count: ClosedRange<Int>?) -> String {
+        var words: [String] = []
+        if let count { words.append(count.lowerBound == count.upperBound ? "\(count.lowerBound)" : count.lowerBound >= 6 ? "many" : "\(count.lowerBound)–\(count.upperBound)") }
+        if let orientation, orientation != .ring { words.append(orientation.rawValue) }
+        words += colors.count > 1 ? [colors.map(\.words).joined(separator: " and ")] : colors.map(\.words)
+        let one = count == 1...1
+        let noun = switch kind { case .stripes: one ? "stripe" : "stripes"; case .spots: one ? "spot" : "spots"; case .patches: one ? "patch" : "patches"; case .eyespot: "eye-like spot"; default: kind.name }
+        words.append(noun)
+        return words.joined(separator: " ") + (region.map { " on the \($0.name)" } ?? "")
+    }
+}

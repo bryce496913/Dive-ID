@@ -79,7 +79,7 @@ Expected Release: Caribbean available, exactly two approved species; Pacific
 unavailable. Atlantic Blue Tang ID `00000000-0000-0000-0000-000000000003`;
 Queen Angelfish ID `fc213eff-6ba6-53ab-b288-f6e654299e68`. All 390 drafts excluded.
 Source inspection confirms the Release app selects `.productionDefault`
-(`productionBM25`); the experimental preference is compiled only under DEBUG.
+(`productionBM25` then; `evidence` since CC-005); the experimental preference is compiled only under DEBUG.
 For runtime evidence, retain an Instruments call-tree trace showing
 `BM25SpeciesCandidateRetriever` and `LocalSpeciesRanker` during a search. Check
 symbols/dSYMs from this product if needed. A UI label or successful search alone

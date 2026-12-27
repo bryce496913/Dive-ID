@@ -1,5 +1,10 @@
 # Global production ranking: development misses and fixes (2026-10-27)
 
+> **About the previous engine.** Since CC-005 the app uses the
+> [evidence engine](IDENTIFICATION_ENGINE.md). This page and
+> `Reports/GlobalProductionRankingDevelopment.json` stay as the record of the engine before it,
+> which is still in the app as the fallback and is the baseline for every comparison.
+
 This records how production search (BM25 retrieval of 50 candidates, then
 `LocalSpeciesRanker`) was improved on the Global pack. Every change is a general
 linguistic or biological rule; there are no per-case or per-species exceptions.

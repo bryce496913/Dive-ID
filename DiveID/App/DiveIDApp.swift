@@ -21,11 +21,12 @@ struct DiveIDApp: App {
         let catalogRepository = BundleMarineSpeciesCatalogRepository()
         self.catalogRepository = catalogRepository
         self.regionRepository = UserDefaultsSelectedDiveRegionRepository()
-        // Deliberately opt-in: production installations continue to use BM25 unless a
-        // developer build sets DiveIDExperimentalSemanticSearch to true.
+        // Deliberately opt-in: production installations use the production default unless a
+        // developer build sets DiveIDExperimentalSemanticSearch, or DiveIDPreviousSearch to
+        // compare with the engine before evidence matching.
         #if DEBUG
-        retrievalEngine = UserDefaults.standard.bool(forKey: "DiveIDExperimentalSemanticSearch")
-            ? .experimentalCoreML : .productionDefault
+        retrievalEngine = UserDefaults.standard.bool(forKey: "DiveIDExperimentalSemanticSearch") ? .experimentalCoreML
+            : UserDefaults.standard.bool(forKey: "DiveIDPreviousSearch") ? .productionBM25 : .productionDefault
         let semanticDiagnostics = DebugSemanticDiagnosticsReporter()
         self.semanticDiagnostics = semanticDiagnostics
         #else

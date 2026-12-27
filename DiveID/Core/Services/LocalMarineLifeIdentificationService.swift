@@ -34,9 +34,13 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
     }
 
     func identify(request: IdentificationRequest, processedPhoto: ProcessedPhoto?) async throws -> [IdentificationMatch] {
+        try await identifyOutcome(request: request, processedPhoto: processedPhoto).matches
+    }
+
+    func identifyOutcome(request: IdentificationRequest, processedPhoto: ProcessedPhoto?) async throws -> IdentificationOutcome {
         try Task.checkCancellation()
         switch request.source {
-        case .processedPhoto: return try await identifyOutcome(request: request, processedPhoto: processedPhoto).matches
+        case .processedPhoto: return try await identifyPhoto(request: request, processedPhoto: processedPhoto)
         case .description(let description):
             let trimmed = description.trimmingCharacters(in: .whitespacesAndNewlines)
             guard trimmed.count >= 3 else { throw LocalIdentificationError.invalidDescription }
@@ -53,19 +57,16 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
                let outside = result.queryAnalysis.observedRegions.sorted().first {
                 throw LocalIdentificationError.regionMismatch(selected: packID, mentionedRegion: outside.capitalized)
             }
-            return result.candidates.prefix(10).enumerated().map { index, ranked in
+            let matches = result.candidates.prefix(10).enumerated().map { index, ranked in
                 var match = Self.match(for: ranked, pack: pack, observationDescription: trimmed)
                 match.rank = index + 1
                 return match
             }
+            return IdentificationOutcome(matches: matches, assessment: result.assessment)
         }
     }
 
-    func identifyOutcome(request: IdentificationRequest, processedPhoto: ProcessedPhoto?) async throws -> IdentificationOutcome {
-        guard case .processedPhoto = request.source else {
-            return IdentificationOutcome(matches: try await identify(request: request, processedPhoto: processedPhoto))
-        }
-        try Task.checkCancellation()
+    private func identifyPhoto(request: IdentificationRequest, processedPhoto: ProcessedPhoto?) async throws -> IdentificationOutcome {
         // Release never gets here: the service is nil there, and the flag is checked as well.
         guard features.photoIdentificationEnabled, let photoIdentification else { throw LocalIdentificationError.unsupportedSource }
         guard let processedPhoto else { throw IdentificationSessionStoreError.photoNotFound }
@@ -78,8 +79,8 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
     static func match(for ranked: DescriptionSearchCandidate, pack: OfflineIdentificationPack, observationDescription: String) -> IdentificationMatch {
         var species = ranked.profile.species
         species.packContext = PackContext(packID: pack.metadata.id, displayName: pack.metadata.displayName, packVersion: pack.metadata.packVersion)
-        var match = IdentificationMatch(id: ranked.profile.id, species: species, score: ranked.score, scoreKind: .relativeMatch, strength: MatchStrength.band(for: ranked.score), explanation: explanation(matched: ranked.matchedEvidence, conflicts: ranked.conflictingEvidence, variant: ranked.matchedAppearanceVariant), distinguishingFeatures: ranked.profile.distinguishingFeatures, cautions: ranked.profile.cautions, taxonomicResolution: .species, observationDescription: observationDescription)
-        match.packContext = species.packContext; match.matchedLifeStage = ranked.matchedAppearanceVariant?.lifeStage; match.informationLevel = ranked.informationLevel
+        var match = IdentificationMatch(id: ranked.profile.id, species: species, score: ranked.score, scoreKind: .relativeMatch, strength: MatchStrength.band(for: ranked.score), explanation: ranked.evidence.map { IdentificationExplanationBuilder.sentence($0, variant: ranked.matchedAppearanceVariant) } ?? explanation(matched: ranked.matchedEvidence, conflicts: ranked.conflictingEvidence, variant: ranked.matchedAppearanceVariant), distinguishingFeatures: ranked.profile.distinguishingFeatures, cautions: ranked.profile.cautions, taxonomicResolution: .species, observationDescription: observationDescription)
+        match.packContext = species.packContext; match.matchedLifeStage = ranked.matchedAppearanceVariant?.lifeStage; match.informationLevel = ranked.informationLevel; match.evidence = ranked.evidence
         return match
     }
 

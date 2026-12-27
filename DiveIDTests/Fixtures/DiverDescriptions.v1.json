@@ -1,0 +1,3427 @@
+{
+ "schemaVersion": 1,
+ "suiteID": "DiverDescriptions.v1",
+ "provenance": "Synthetic. Written by an AI agent from general diving knowledge on 2026-12-27, before the CC-005 engine existed and without reading any species record or search result. Not independent diver data and not evidence of real-world accuracy.",
+ "kinds": {
+  "species": "The description fits the listed species; any of them is acceptable.",
+  "broadGroup": "Only the group can be told; any member is acceptable.",
+  "abstain": "Too little to identify anything; the search must return nothing.",
+  "outsideCatalogue": "Names something the catalogue does not hold; no confident result is acceptable.",
+  "notInCatalogue": "Describes a real species the catalogue does not hold; no confident result is acceptable."
+ },
+ "splits": {
+  "tuning": "Results may be inspected while the engine is developed.",
+  "check": "Only totals were looked at until the engine was final; see Docs/IDENTIFICATION_ENGINE.md."
+ },
+ "cases": [
+  {
+   "id": "diver-001",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "short",
+    "morphology",
+    "habitat"
+   ],
+   "description": "Long brown snake thing sticking out of the rocks.",
+   "acceptable": {
+    "families": [
+     "Muraenidae",
+     "Ophichthidae",
+     "Congridae"
+    ],
+    "categories": [
+     "eel"
+    ]
+   }
+  },
+  {
+   "id": "diver-002",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "short",
+    "morphology"
+   ],
+   "description": "some kind of eel with its mouth open poking out of a hole in the reef",
+   "acceptable": {
+    "families": [
+     "Muraenidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-003",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "typo",
+    "morphology"
+   ],
+   "description": "really big green eel, lookd like a snake, hiding under a ledge",
+   "acceptable": {
+    "scientificNames": [
+     "Gymnothorax funebris"
+    ]
+   }
+  },
+  {
+   "id": "diver-004",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "spotted eel with its head out of a crevice opening and closing its mouth",
+   "acceptable": {
+    "families": [
+     "Muraenidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-005",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "white snakey thing with yellow and black blotches in the rocks, about 50 cm",
+   "acceptable": {
+    "scientificNames": [
+     "Echidna nebulosa",
+     "Gymnothorax meleagris",
+     "Gymnothorax moringa",
+     "Gymnothorax ocellatus",
+     "Gymnothorax fimbriatus",
+     "Gymnothorax favagineus"
+    ]
+   }
+  },
+  {
+   "id": "diver-006",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation",
+    "morphology"
+   ],
+   "description": "thin bright blue ribbon like eel with a yellow fin along its back",
+   "acceptable": {
+    "scientificNames": [
+     "Rhinomuraena quaesita"
+    ]
+   }
+  },
+  {
+   "id": "diver-007",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "habitat"
+   ],
+   "description": "loads of thin eels sticking up out of the sand swaying in the current",
+   "acceptable": {
+    "genera": [
+     "Heteroconger",
+     "Gorgasia"
+    ],
+    "families": [
+     "Congridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-008",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "snake like thing with black and white rings crawling along the sand",
+   "acceptable": {
+    "families": [
+     "Ophichthidae",
+     "Muraenidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-009",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "Blue fish with a yellow tail and black markings.",
+   "acceptable": {
+    "scientificNames": [
+     "Paracanthurus hepatus",
+     "Chrysiptera parasema",
+     "Chrysiptera hemicyanea",
+     "Acanthurus coeruleus"
+    ]
+   }
+  },
+  {
+   "id": "diver-010",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "it looked like Dory, blue body with a black swirl and a yellow tail",
+   "acceptable": {
+    "scientificNames": [
+     "Paracanthurus hepatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-011",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "purple blue fish, only the tail was yellow",
+   "acceptable": {
+    "scientificNames": [
+     "Holacanthus ciliaris",
+     "Zebrasoma xanthurum",
+     "Centropyge flavicauda",
+     "Chrysiptera parasema",
+     "Chrysiptera hemicyanea",
+     "Paracanthurus hepatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-012",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "completely yellow flat round fish with a pointy little mouth, Hawaii, lots of them",
+   "acceptable": {
+    "scientificNames": [
+     "Zebrasoma flavescens"
+    ]
+   }
+  },
+  {
+   "id": "diver-013",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "blue oval fish with a little blade at the base of the tail",
+   "acceptable": {
+    "families": [
+     "Acanthuridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-014",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "bright blue surgeonfish with a black face, white throat and yellow fin on top",
+   "acceptable": {
+    "scientificNames": [
+     "Acanthurus leucosternon"
+    ]
+   }
+  },
+  {
+   "id": "diver-015",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "black surgeonfish with an orange teardrop near the tail",
+   "acceptable": {
+    "scientificNames": [
+     "Acanthurus achilles"
+    ]
+   }
+  },
+  {
+   "id": "diver-016",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "pale grey tang with five or six thin black vertical bars, like a convict",
+   "acceptable": {
+    "scientificNames": [
+     "Acanthurus triostegus"
+    ]
+   }
+  },
+  {
+   "id": "diver-017",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "grey fish with a horn sticking out of its forehead",
+   "acceptable": {
+    "genera": [
+     "Naso"
+    ]
+   }
+  },
+  {
+   "id": "diver-018",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation",
+    "morphology"
+   ],
+   "description": "greyish tang with an orange tail base and orange lips",
+   "acceptable": {
+    "scientificNames": [
+     "Naso lituratus"
+    ]
+   }
+  },
+  {
+   "id": "diver-019",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "Yellow fish with a blue tail.",
+   "acceptable": {
+    "families": [
+     "Pomacentridae",
+     "Labridae",
+     "Acanthuridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-020",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "pattern"
+   ],
+   "description": "Flat animal covered in little blue dots with a long tail.",
+   "acceptable": {
+    "categories": [
+     "ray"
+    ]
+   }
+  },
+  {
+   "id": "diver-021",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "pattern"
+   ],
+   "description": "stingray with bright blue spots hiding under a coral head",
+   "acceptable": {
+    "scientificNames": [
+     "Taeniura lymma",
+     "Neotrygon kuhlii"
+    ]
+   }
+  },
+  {
+   "id": "diver-022",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "size"
+   ],
+   "description": "giant ray with huge wings and two horns at the front, swimming over us with its mouth open",
+   "acceptable": {
+    "scientificNames": [
+     "Mobula birostris",
+     "Mobula alfredi",
+     "Manta birostris",
+     "Manta alfredi"
+    ]
+   }
+  },
+  {
+   "id": "diver-023",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern",
+    "behaviour"
+   ],
+   "description": "big ray flapping its wings in the blue, white spots all over its back and a beak like a duck",
+   "acceptable": {
+    "scientificNames": [
+     "Aetobatus narinari",
+     "Aetobatus ocellatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-024",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "habitat"
+   ],
+   "description": "Flat round thing buried in the sand with just its eyes sticking out and a thin tail",
+   "acceptable": {
+    "categories": [
+     "ray"
+    ]
+   }
+  },
+  {
+   "id": "diver-025",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "a ray, dark brown, lying on the sand with a tail like a whip",
+   "acceptable": {
+    "categories": [
+     "ray"
+    ]
+   }
+  },
+  {
+   "id": "diver-026",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "negation",
+    "morphology"
+   ],
+   "description": "It wasn't a shark but had a flat body and wings.",
+   "acceptable": {
+    "categories": [
+     "ray"
+    ]
+   }
+  },
+  {
+   "id": "diver-027",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation",
+    "morphology"
+   ],
+   "description": "White and red striped fish with long spikes everywhere.",
+   "acceptable": {
+    "genera": [
+     "Pterois",
+     "Dendrochirus"
+    ]
+   }
+  },
+  {
+   "id": "diver-028",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "informal",
+    "morphology"
+   ],
+   "description": "spiky stripy fish with fins like feathers floating upside down under the overhang",
+   "acceptable": {
+    "genera": [
+     "Pterois",
+     "Dendrochirus"
+    ]
+   }
+  },
+  {
+   "id": "diver-029",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "lion fish, reddish brown, just hanging there under the boat",
+   "acceptable": {
+    "genera": [
+     "Pterois",
+     "Dendrochirus"
+    ]
+   }
+  },
+  {
+   "id": "diver-030",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation",
+    "morphology"
+   ],
+   "description": "Tiny yellow square fish with black dots.",
+   "acceptable": {
+    "scientificNames": [
+     "Ostracion cubicus",
+     "Ostracion cubicum"
+    ]
+   }
+  },
+  {
+   "id": "diver-031",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "little fish shaped like a box, could hardly swim",
+   "acceptable": {
+    "families": [
+     "Ostraciidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-032",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "yellow boxy fish with two horns on its head like a cow",
+   "acceptable": {
+    "scientificNames": [
+     "Lactoria cornuta"
+    ]
+   }
+  },
+  {
+   "id": "diver-033",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "triangular looking fish with honeycomb pattern and puckered lips",
+   "acceptable": {
+    "families": [
+     "Ostraciidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-034",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "size"
+   ],
+   "description": "Big grey shark with loads of white spots.",
+   "acceptable": {
+    "scientificNames": [
+     "Rhincodon typus"
+    ]
+   }
+  },
+  {
+   "id": "diver-035",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "size"
+   ],
+   "description": "absolutely enormous shark, about 8 metres long, spotted, with a huge wide mouth",
+   "acceptable": {
+    "scientificNames": [
+     "Rhincodon typus"
+    ]
+   }
+  },
+  {
+   "id": "diver-036",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-region"
+   ],
+   "description": "grey shark with white tips on its fins sleeping on the bottom in a cave",
+   "acceptable": {
+    "scientificNames": [
+     "Triaenodon obesus"
+    ]
+   }
+  },
+  {
+   "id": "diver-037",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-region"
+   ],
+   "description": "shark with black tips on the fins in really shallow water",
+   "acceptable": {
+    "scientificNames": [
+     "Carcharhinus melanopterus",
+     "Carcharhinus limbatus",
+     "Carcharhinus brevipinna"
+    ]
+   }
+  },
+  {
+   "id": "diver-038",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-region"
+   ],
+   "description": "grey shark about two metres swimming along the wall",
+   "acceptable": {
+    "scientificNames": [
+     "Carcharhinus amblyrhynchos",
+     "Carcharhinus perezii",
+     "Carcharhinus plumbeus",
+     "Carcharhinus leucas",
+     "Carcharhinus galapagensis"
+    ]
+   }
+  },
+  {
+   "id": "diver-039",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "shark with a head like a hammer",
+   "acceptable": {
+    "families": [
+     "Sphyrnidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-040",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "shark with a ridiculously long tail, longer than its body almost",
+   "acceptable": {
+    "families": [
+     "Alopiidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-041",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "morphology"
+   ],
+   "description": "big brown shark lying on the sand under a ledge, it had whiskers",
+   "acceptable": {
+    "scientificNames": [
+     "Ginglymostoma cirratum",
+     "Nebrius ferrugineus"
+    ]
+   }
+  },
+  {
+   "id": "diver-042",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "sandy coloured shark covered in small dark spots with a very long tail resting on the bottom",
+   "acceptable": {
+    "scientificNames": [
+     "Stegostoma tigrinum",
+     "Stegostoma fasciatum",
+     "Stegostoma varium"
+    ]
+   }
+  },
+  {
+   "id": "diver-043",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "huge shark with vertical dark stripes down its side",
+   "acceptable": {
+    "scientificNames": [
+     "Galeocerdo cuvier"
+    ]
+   }
+  },
+  {
+   "id": "diver-044",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "a shark, about a metre and a half, greyish",
+   "acceptable": {
+    "families": [
+     "Orectolobidae",
+     "Squatinidae",
+     "Ginglymostomatidae"
+    ],
+    "categories": [
+     "shark"
+    ]
+   }
+  },
+  {
+   "id": "diver-045",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "colour-region"
+   ],
+   "description": "Really long thin yellow nose and a black mark by its tail.",
+   "acceptable": {
+    "scientificNames": [
+     "Forcipiger flavissimus",
+     "Forcipiger longirostris"
+    ]
+   }
+  },
+  {
+   "id": "diver-046",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "yellow butterfly fish with a super long pointy snout and black on top of its head",
+   "acceptable": {
+    "scientificNames": [
+     "Forcipiger flavissimus",
+     "Forcipiger longirostris"
+    ]
+   }
+  },
+  {
+   "id": "diver-047",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "white and orange striped butterflyfish with a long beak like nose and a black spot near the back",
+   "acceptable": {
+    "scientificNames": [
+     "Chelmon rostratus"
+    ]
+   }
+  },
+  {
+   "id": "diver-048",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab",
+    "pattern"
+   ],
+   "description": "small yellow and white butterflyfish with a black stripe through the eye, always in pairs",
+   "acceptable": {
+    "families": [
+     "Chaetodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-049",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "two flat disc shaped yellow fish swimming together, black line through their eyes",
+   "acceptable": {
+    "families": [
+     "Chaetodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-050",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation",
+    "count"
+   ],
+   "description": "butterflyfish with one big black spot near the tail",
+   "acceptable": {
+    "scientificNames": [
+     "Chaetodon capistratus",
+     "Chaetodon unimaculatus",
+     "Chaetodon ocellatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-051",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "short",
+    "habitat"
+   ],
+   "description": "Small orange fish hiding in an anemone.",
+   "acceptable": {
+    "genera": [
+     "Amphiprion",
+     "Premnas"
+    ]
+   }
+  },
+  {
+   "id": "diver-052",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "count",
+    "habitat"
+   ],
+   "description": "nemo! orange with three white bands living in an anemone",
+   "acceptable": {
+    "scientificNames": [
+     "Amphiprion ocellaris",
+     "Amphiprion percula",
+     "Amphiprion clarkii"
+    ]
+   }
+  },
+  {
+   "id": "diver-053",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "habitat"
+   ],
+   "description": "pinkish clownfish with a white line down its back",
+   "acceptable": {
+    "scientificNames": [
+     "Amphiprion perideraion",
+     "Amphiprion akallopisos",
+     "Amphiprion sandaracinos"
+    ]
+   }
+  },
+  {
+   "id": "diver-054",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation",
+    "habitat"
+   ],
+   "description": "black clownfish with white bars and a yellow tail in an anemone",
+   "acceptable": {
+    "scientificNames": [
+     "Amphiprion clarkii",
+     "Amphiprion polymnus",
+     "Amphiprion sebae",
+     "Amphiprion chrysopterus"
+    ]
+   }
+  },
+  {
+   "id": "diver-055",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "colour"
+   ],
+   "description": "Big green fish with thick lips and a massive forehead.",
+   "acceptable": {
+    "scientificNames": [
+     "Cheilinus undulatus",
+     "Bolbometopon muricatum"
+    ]
+   }
+  },
+  {
+   "id": "diver-056",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "size",
+    "morphology"
+   ],
+   "description": "huge school of big green fish with a bump on the head crunching the coral, over a metre long",
+   "acceptable": {
+    "scientificNames": [
+     "Bolbometopon muricatum"
+    ]
+   }
+  },
+  {
+   "id": "diver-057",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "size",
+    "morphology"
+   ],
+   "description": "giant blue green wrasse with a hump on its head, really friendly",
+   "acceptable": {
+    "scientificNames": [
+     "Cheilinus undulatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-058",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "behaviour"
+   ],
+   "description": "colourful fish with a beak biting chunks off the coral",
+   "acceptable": {
+    "genera": [
+     "Scarus",
+     "Sparisoma",
+     "Chlorurus",
+     "Cetoscarus",
+     "Bolbometopon",
+     "Hipposcarus",
+     "Calotomus"
+    ]
+   }
+  },
+  {
+   "id": "diver-059",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab",
+    "colour"
+   ],
+   "description": "a turquoise and pink parrot fish munching on the reef",
+   "acceptable": {
+    "genera": [
+     "Scarus",
+     "Sparisoma",
+     "Chlorurus",
+     "Cetoscarus",
+     "Bolbometopon",
+     "Hipposcarus",
+     "Calotomus"
+    ]
+   }
+  },
+  {
+   "id": "diver-060",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "Black and white fish with a really long streamer.",
+   "acceptable": {
+    "scientificNames": [
+     "Zanclus cornutus",
+     "Heniochus acuminatus",
+     "Heniochus diphreutes",
+     "Heniochus chrysostomus",
+     "Heniochus monoceros",
+     "Heniochus singularius",
+     "Heniochus varius"
+    ]
+   }
+  },
+  {
+   "id": "diver-061",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "black white and yellow fish, thin like a plate, long trailing fin off its back",
+   "acceptable": {
+    "scientificNames": [
+     "Zanclus cornutus",
+     "Heniochus acuminatus",
+     "Heniochus diphreutes"
+    ]
+   }
+  },
+  {
+   "id": "diver-062",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "behaviour"
+   ],
+   "description": "school of black and white banded fish with yellow tails and a long white fin on top",
+   "acceptable": {
+    "scientificNames": [
+     "Heniochus diphreutes",
+     "Heniochus acuminatus",
+     "Zanclus cornutus"
+    ]
+   }
+  },
+  {
+   "id": "diver-063",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "short",
+    "coverage"
+   ],
+   "description": "Little colourful slug crawling on the reef.",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-064",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "tiny blue and yellow nudibranch on a sponge",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-065",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a big orange starfish with five arms",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-066",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "pod of dolphins riding the bow",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-067",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a whale jumping out of the water",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-068",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a seal was chasing us around in the kelp",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-069",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "bright purple coral shaped like a fan",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-070",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a seagull floating on the surface",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-071",
+   "kind": "outsideCatalogue",
+   "split": "check",
+   "tags": [
+    "coverage"
+   ],
+   "description": "black dog running on the beach",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-072",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a crocodile in the mangroves",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-073",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "negation",
+    "uncertainty"
+   ],
+   "description": "Blue fish, no stripes, maybe a yellow fin.",
+   "acceptable": {
+    "categories": [
+     "fish"
+    ]
+   }
+  },
+  {
+   "id": "diver-074",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "short",
+    "behaviour"
+   ],
+   "description": "Something silver swimming in a school.",
+   "acceptable": {
+    "categories": [
+     "fish"
+    ]
+   }
+  },
+  {
+   "id": "diver-075",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "morphology"
+   ],
+   "description": "massive school of big silver fish going round in a tornado, forked tails",
+   "acceptable": {
+    "scientificNames": [
+     "Caranx sexfasciatus",
+     "Caranx ignobilis",
+     "Caranx melampygus",
+     "Caranx latus",
+     "Caranx hippos",
+     "Caranx crysos"
+    ]
+   }
+  },
+  {
+   "id": "diver-076",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "silvery blue trevally with small blue dots, about 70 cm, hunting along the drop off",
+   "acceptable": {
+    "scientificNames": [
+     "Caranx melampygus"
+    ]
+   }
+  },
+  {
+   "id": "diver-077",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "size"
+   ],
+   "description": "long silver fish with nasty teeth just hanging in the water watching us",
+   "acceptable": {
+    "genera": [
+     "Sphyraena"
+    ]
+   }
+  },
+  {
+   "id": "diver-078",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "vocab",
+    "typo"
+   ],
+   "description": "baracuda about a metre long, silver",
+   "acceptable": {
+    "genera": [
+     "Sphyraena"
+    ]
+   }
+  },
+  {
+   "id": "diver-079",
+   "kind": "abstain",
+   "split": "check",
+   "tags": [
+    "short"
+   ],
+   "description": "fish",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-080",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "blue",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-081",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "small",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-082",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "big fish",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-083",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "something swimming",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-084",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "it was moving",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-085",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "I saw something cool today",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-086",
+   "kind": "abstain",
+   "split": "check",
+   "tags": [
+    "short"
+   ],
+   "description": "a nice fish",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-087",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short",
+    "uncertainty"
+   ],
+   "description": "no idea what it was, couldn't see it properly",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-088",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short",
+    "uncertainty"
+   ],
+   "description": "I don't remember its colour or its shape",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-089",
+   "kind": "abstain",
+   "split": "check",
+   "tags": [
+    "short"
+   ],
+   "description": "small blue fish",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-090",
+   "kind": "abstain",
+   "split": "check",
+   "tags": [
+    "short"
+   ],
+   "description": "it was dark",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-091",
+   "kind": "abstain",
+   "split": "check",
+   "tags": [
+    "short"
+   ],
+   "description": "we had great visibility and the water was warm",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-092",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "the dive lasted 45 minutes at 18 metres",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-093",
+   "kind": "abstain",
+   "split": "tuning",
+   "tags": [
+    "short"
+   ],
+   "description": "what lives on the reef?",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-094",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "little horse shaped thing holding on to the seagrass with its tail",
+   "acceptable": {
+    "genera": [
+     "Hippocampus"
+    ]
+   }
+  },
+  {
+   "id": "diver-095",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "a yellow sea horse, tiny, on a sea fan",
+   "acceptable": {
+    "genera": [
+     "Hippocampus"
+    ]
+   }
+  },
+  {
+   "id": "diver-096",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "thin stick like fish with a tube for a mouth hovering vertically in the grass",
+   "acceptable": {
+    "families": [
+     "Syngnathidae",
+     "Solenostomidae",
+     "Fistulariidae",
+     "Aulostomidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-097",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "size"
+   ],
+   "description": "really long skinny fish with a trumpet mouth, like a metre long, hovering above the reef",
+   "acceptable": {
+    "genera": [
+     "Fistularia",
+     "Aulostomus"
+    ]
+   }
+  },
+  {
+   "id": "diver-098",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "looked like a bit of floating seaweed, pair of them drifting upside down next to a crinoid",
+   "acceptable": {
+    "families": [
+     "Solenostomidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-099",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "looked like a dead leaf rocking side to side on the bottom",
+   "acceptable": {
+    "families": [
+     "Tetrarogidae",
+     "Scorpaenidae",
+     "Antennariidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-100",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "behaviour"
+   ],
+   "description": "lumpy yellow thing like a sponge sitting on the reef with little feet and an upturned mouth",
+   "acceptable": {
+    "families": [
+     "Antennariidae",
+     "Tathicarpidae",
+     "Histiophrynidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-101",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "looked like a rock until it moved, ugly face with an upturned mouth",
+   "acceptable": {
+    "families": [
+     "Synanceiidae",
+     "Scorpaenidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-102",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "scorpion fish, mottled red and brown, sat on the bottom not moving",
+   "acceptable": {
+    "families": [
+     "Scorpaenidae",
+     "Synanceiidae",
+     "Tetrarogidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-103",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "behaviour"
+   ],
+   "description": "round fish that blew itself up like a balloon",
+   "acceptable": {
+    "families": [
+     "Tetraodontidae",
+     "Diodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-104",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "puffed up ball covered in spikes with big eyes",
+   "acceptable": {
+    "families": [
+     "Diodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-105",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "fat grey puffer fish with a dog face and black spots",
+   "acceptable": {
+    "scientificNames": [
+     "Arothron nigropunctatus",
+     "Arothron meleagris",
+     "Arothron hispidus",
+     "Arothron stellatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-106",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour"
+   ],
+   "description": "bright yellow puffer about 30 cm",
+   "acceptable": {
+    "scientificNames": [
+     "Arothron meleagris",
+     "Arothron nigropunctatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-107",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "tiny puffer with a pointy nose, white with dark saddles on its back",
+   "acceptable": {
+    "genera": [
+     "Canthigaster"
+    ]
+   }
+  },
+  {
+   "id": "diver-108",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "dark blue trigger fish with red teeth",
+   "acceptable": {
+    "scientificNames": [
+     "Odonus niger",
+     "Melichthys niger",
+     "Balistoides conspicillum",
+     "Balistapus undulatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-109",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "black triggerfish with big white spots on its belly and yellow lips",
+   "acceptable": {
+    "scientificNames": [
+     "Balistoides conspicillum"
+    ]
+   }
+  },
+  {
+   "id": "diver-110",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "size"
+   ],
+   "description": "massive triggerfish that chased us away from its nest in the sand",
+   "acceptable": {
+    "scientificNames": [
+     "Balistoides viridescens",
+     "Pseudobalistes flavimarginatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-111",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "green trigger fish with wavy orange lines",
+   "acceptable": {
+    "scientificNames": [
+     "Balistapus undulatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-112",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern"
+   ],
+   "description": "triggerfish that looked like a Picasso painting, white belly and blue lines on the face",
+   "acceptable": {
+    "scientificNames": [
+     "Rhinecanthus aculeatus",
+     "Rhinecanthus rectangulus",
+     "Rhinecanthus verrucosus"
+    ]
+   }
+  },
+  {
+   "id": "diver-113",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "filefish, skinny, swimming head down in the soft coral",
+   "acceptable": {
+    "families": [
+     "Monacanthidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-114",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern"
+   ],
+   "description": "small green fish with orange spots and a long pointy snout picking at the coral",
+   "acceptable": {
+    "scientificNames": [
+     "Oxymonacanthus longirostris"
+    ]
+   }
+  },
+  {
+   "id": "diver-115",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "behaviour"
+   ],
+   "description": "small thin blue fish with a black stripe cleaning a bigger fish",
+   "acceptable": {
+    "scientificNames": [
+     "Labroides dimidiatus",
+     "Labroides bicolor",
+     "Elacatinus oceanops",
+     "Labroides phthirophagus"
+    ]
+   }
+  },
+  {
+   "id": "diver-116",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "behaviour",
+    "uncertainty"
+   ],
+   "description": "tiny stripey fish going into the mouth of a grouper and cleaning it",
+   "acceptable": {
+    "genera": [
+     "Labroides",
+     "Elacatinus"
+    ]
+   }
+  },
+  {
+   "id": "diver-117",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "vocab",
+    "size"
+   ],
+   "description": "huge brown grouper about 1.5m sitting under the wreck",
+   "acceptable": {
+    "families": [
+     "Epinephelidae",
+     "Serranidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-118",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation",
+    "pattern"
+   ],
+   "description": "bright red grouper with small blue spots",
+   "acceptable": {
+    "scientificNames": [
+     "Cephalopholis miniata",
+     "Variola louti",
+     "Cephalopholis cyanostigma"
+    ]
+   }
+  },
+  {
+   "id": "diver-119",
+   "kind": "notInCatalogue",
+   "split": "check",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "white grouper with black polka dots and a small pointy head",
+   "acceptable": {
+    "scientificNames": [
+     "Cromileptes altivelis"
+    ]
+   }
+  },
+  {
+   "id": "diver-120",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "behaviour"
+   ],
+   "description": "clouds of little orange fish all over the reef above the coral",
+   "acceptable": {
+    "families": [
+     "Anthiadidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-121",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "purple and orange anthias in big groups",
+   "acceptable": {
+    "families": [
+     "Anthiadidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-122",
+   "kind": "notInCatalogue",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "tiny fish half purple half yellow under a ledge in the Caribbean",
+   "acceptable": {
+    "scientificNames": [
+     "Gramma loreto"
+    ]
+   }
+  },
+  {
+   "id": "diver-123",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "front half purple back half yellow small fish in Indonesia",
+   "acceptable": {
+    "scientificNames": [
+     "Pseudochromis paccagnellae",
+     "Pictichromis paccagnellae",
+     "Pictichromis diadema",
+     "Pictichromis paccagnella"
+    ]
+   }
+  },
+  {
+   "id": "diver-124",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "little green fish with a blue head and black and white collar",
+   "acceptable": {
+    "scientificNames": [
+     "Thalassoma bifasciatum"
+    ]
+   }
+  },
+  {
+   "id": "diver-125",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "vocab",
+    "colour"
+   ],
+   "description": "long green and pink wrasse always moving",
+   "acceptable": {
+    "families": [
+     "Labridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-126",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "green fish with a nose like a bird",
+   "acceptable": {
+    "scientificNames": [
+     "Gomphosus varius",
+     "Gomphosus caeruleus"
+    ]
+   }
+  },
+  {
+   "id": "diver-127",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "juvenile",
+    "pattern"
+   ],
+   "description": "small bright orange juvenile wrasse with white blotches edged in black",
+   "acceptable": {
+    "scientificNames": [
+     "Coris gaimard",
+     "Coris aygula",
+     "Coris formosa"
+    ]
+   }
+  },
+  {
+   "id": "diver-128",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "juvenile",
+    "pattern"
+   ],
+   "description": "juvenile angelfish, dark blue with white circles",
+   "acceptable": {
+    "scientificNames": [
+     "Pomacanthus imperator",
+     "Pomacanthus semicirculatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-129",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "angelfish with blue and yellow horizontal stripes and a black mask",
+   "acceptable": {
+    "scientificNames": [
+     "Pomacanthus imperator"
+    ]
+   }
+  },
+  {
+   "id": "diver-130",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "orange angelfish with blue and white vertical stripes",
+   "acceptable": {
+    "scientificNames": [
+     "Pygoplites diacanthus"
+    ]
+   }
+  },
+  {
+   "id": "diver-131",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "big black angelfish with yellow edges on its scales, two of them following us",
+   "acceptable": {
+    "scientificNames": [
+     "Pomacanthus paru",
+     "Pomacanthus arcuatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-132",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "blue and yellow angelfish with a spot like a crown on its head",
+   "acceptable": {
+    "scientificNames": [
+     "Holacanthus ciliaris",
+     "Holacanthus bermudensis"
+    ]
+   }
+  },
+  {
+   "id": "diver-133",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "yellow and black angelfish, yellow face and tail with black body",
+   "acceptable": {
+    "scientificNames": [
+     "Holacanthus tricolor"
+    ]
+   }
+  },
+  {
+   "id": "diver-134",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab",
+    "colour"
+   ],
+   "description": "dwarf angelfish, tiny, dark blue",
+   "acceptable": {
+    "genera": [
+     "Centropyge"
+    ]
+   }
+  },
+  {
+   "id": "diver-135",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "juvenile"
+   ],
+   "description": "small black fish with bright yellow curved bands, a baby angelfish I think",
+   "acceptable": {
+    "scientificNames": [
+     "Pomacanthus paru",
+     "Pomacanthus arcuatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-136",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "juvenile"
+   ],
+   "description": "small bright yellow baby tang in Bonaire",
+   "acceptable": {
+    "scientificNames": [
+     "Acanthurus coeruleus"
+    ]
+   }
+  },
+  {
+   "id": "diver-137",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "small silver fish with five black vertical bars and yellow on the back near the surface",
+   "acceptable": {
+    "scientificNames": [
+     "Abudefduf saxatilis",
+     "Abudefduf vaigiensis",
+     "Abudefduf sexfasciatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-138",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "pattern"
+   ],
+   "description": "tiny white fish with three black bars hiding in branching coral",
+   "acceptable": {
+    "scientificNames": [
+     "Dascyllus aruanus",
+     "Dascyllus melanurus"
+    ]
+   }
+  },
+  {
+   "id": "diver-139",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation",
+    "count"
+   ],
+   "description": "little black fish with one white spot on each side hanging around an anemone",
+   "acceptable": {
+    "scientificNames": [
+     "Dascyllus trimaculatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-140",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour"
+   ],
+   "description": "little blue green fish in a big cloud above staghorn coral",
+   "acceptable": {
+    "genera": [
+     "Chromis",
+     "Azurina"
+    ]
+   }
+  },
+  {
+   "id": "diver-141",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "tiny electric blue fish darting around the coral",
+   "acceptable": {
+    "scientificNames": [
+     "Chrysiptera cyanea",
+     "Pomacentrus caeruleus",
+     "Pomacentrus pavo",
+     "Chrysiptera taupou"
+    ]
+   }
+  },
+  {
+   "id": "diver-142",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "behaviour"
+   ],
+   "description": "small dark damselfish that kept attacking my hand",
+   "acceptable": {
+    "families": [
+     "Pomacentridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-143",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "pattern"
+   ],
+   "description": "fat lipped fish white with lots of dark spots, sweetlips",
+   "acceptable": {
+    "scientificNames": [
+     "Plectorhinchus chaetodonoides"
+    ]
+   }
+  },
+  {
+   "id": "diver-144",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "sweetlips with yellow and black stripes hanging under a table coral",
+   "acceptable": {
+    "genera": [
+     "Plectorhinchus",
+     "Diagramma"
+    ]
+   }
+  },
+  {
+   "id": "diver-145",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab",
+    "behaviour"
+   ],
+   "description": "school of grunts with yellow and blue stripes under the pier in Florida",
+   "acceptable": {
+    "families": [
+     "Haemulidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-146",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "pattern"
+   ],
+   "description": "school of yellow snappers with blue stripes",
+   "acceptable": {
+    "scientificNames": [
+     "Lutjanus kasmira",
+     "Lutjanus quinquelineatus",
+     "Lutjanus bengalensis"
+    ]
+   }
+  },
+  {
+   "id": "diver-147",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour"
+   ],
+   "description": "big red snapper",
+   "acceptable": {
+    "scientificNames": [
+     "Lutjanus sebae",
+     "Lutjanus bohar",
+     "Lutjanus campechanus",
+     "Lutjanus gibbus",
+     "Lutjanus erythropterus"
+    ]
+   }
+  },
+  {
+   "id": "diver-148",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "fish with two whiskers under its chin digging in the sand",
+   "acceptable": {
+    "families": [
+     "Mullidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-149",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "yellow goatfish digging about in the sand with its whiskers",
+   "acceptable": {
+    "scientificNames": [
+     "Parupeneus cyclostomus",
+     "Mulloidichthys martinicus",
+     "Mulloidichthys flavolineatus",
+     "Mulloidichthys vanicolensis"
+    ]
+   }
+  },
+  {
+   "id": "diver-150",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "habitat"
+   ],
+   "description": "red fish with huge eyes hiding in a dark hole",
+   "acceptable": {
+    "families": [
+     "Holocentridae",
+     "Priacanthidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-151",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "squirrelfish, red with white stripes, under a ledge",
+   "acceptable": {
+    "families": [
+     "Holocentridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-152",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "little cardinalfish with stripes hovering in a group inside a cave",
+   "acceptable": {
+    "families": [
+     "Apogonidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-153",
+   "kind": "notInCatalogue",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "small cardinalfish with red eyes, polka dots on the back half and yellow face",
+   "acceptable": {
+    "scientificNames": [
+     "Sphaeramia nematoptera"
+    ]
+   }
+  },
+  {
+   "id": "diver-154",
+   "kind": "notInCatalogue",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "silver and black cardinal fish with long fins from Banggai",
+   "acceptable": {
+    "scientificNames": [
+     "Pterapogon kauderni"
+    ]
+   }
+  },
+  {
+   "id": "diver-155",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "behaviour",
+    "habitat"
+   ],
+   "description": "little fish sharing a burrow with a shrimp in the sand",
+   "acceptable": {
+    "families": [
+     "Gobiidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-156",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "habitat"
+   ],
+   "description": "tiny fish perched on the coral sitting on its fins",
+   "acceptable": {
+    "families": [
+     "Gobiidae",
+     "Blenniidae",
+     "Cirrhitidae",
+     "Tripterygiidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-157",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation",
+    "morphology"
+   ],
+   "description": "white fish with a red tail and a long spike on its back hovering above a hole",
+   "acceptable": {
+    "scientificNames": [
+     "Nemateleotris magnifica"
+    ]
+   }
+  },
+  {
+   "id": "diver-158",
+   "kind": "notInCatalogue",
+   "split": "check",
+   "tags": [
+    "colour"
+   ],
+   "description": "small purple dartfish with a tall front fin",
+   "acceptable": {
+    "scientificNames": [
+     "Nemateleotris decora"
+    ]
+   }
+  },
+  {
+   "id": "diver-159",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "little blenny with funny tufts over its eyes looking out of a hole",
+   "acceptable": {
+    "families": [
+     "Blenniidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-160",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "habitat",
+    "behaviour"
+   ],
+   "description": "big headed little fish popping up and down out of its burrow, had eggs in its mouth",
+   "acceptable": {
+    "families": [
+     "Opistognathidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-161",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "tiny blue and orange psychedelic fish in the rubble at dusk",
+   "acceptable": {
+    "scientificNames": [
+     "Synchiropus splendidus"
+    ]
+   }
+  },
+  {
+   "id": "diver-162",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "behaviour"
+   ],
+   "description": "long thin fish with loads of teeth lying still on the sand, looked like a lizard",
+   "acceptable": {
+    "families": [
+     "Synodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-163",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "habitat"
+   ],
+   "description": "flat fish with both eyes on one side lying on the sand",
+   "acceptable": {
+    "families": [
+     "Bothidae",
+     "Soleidae",
+     "Paralichthyidae",
+     "Pleuronectidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-164",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "flounder with blue rings all over it",
+   "acceptable": {
+    "scientificNames": [
+     "Bothus lunatus",
+     "Bothus mancus"
+    ]
+   }
+  },
+  {
+   "id": "diver-165",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "brown bottom fish that spread out huge wings with blue edges when we got close",
+   "acceptable": {
+    "genera": [
+     "Dactyloptena",
+     "Dactylopterus"
+    ]
+   }
+  },
+  {
+   "id": "diver-166",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "behaviour"
+   ],
+   "description": "skinny grey fish stuck to a turtle",
+   "acceptable": {
+    "families": [
+     "Echeneidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-167",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "hawkfish with a long nose and red checkered pattern on a sea fan",
+   "acceptable": {
+    "scientificNames": [
+     "Oxycirrhites typus"
+    ]
+   }
+  },
+  {
+   "id": "diver-168",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern",
+    "habitat"
+   ],
+   "description": "little red and white hawk fish sitting on top of the coral",
+   "acceptable": {
+    "families": [
+     "Cirrhitidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-169",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "size"
+   ],
+   "description": "gold and green fish with a blunt square forehead out in the open ocean",
+   "acceptable": {
+    "scientificNames": [
+     "Coryphaena hippurus"
+    ]
+   }
+  },
+  {
+   "id": "diver-170",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "size"
+   ],
+   "description": "big round flat silver fish following us up at the safety stop, bat fish i think",
+   "acceptable": {
+    "scientificNames": [
+     "Platax teira",
+     "Platax orbicularis",
+     "Platax pinnatus",
+     "Chaetodipterus faber"
+    ]
+   }
+  },
+  {
+   "id": "diver-171",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "a turtle eating seagrass",
+   "acceptable": {
+    "categories": [
+     "turtle"
+    ]
+   }
+  },
+  {
+   "id": "diver-172",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "turtle with a pointed beak munching on sponges",
+   "acceptable": {
+    "scientificNames": [
+     "Eretmochelys imbricata",
+     "Chelonia mydas"
+    ]
+   }
+  },
+  {
+   "id": "diver-173",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "size"
+   ],
+   "description": "enormous black turtle with ridges along its back and no hard shell",
+   "acceptable": {
+    "scientificNames": [
+     "Dermochelys coriacea"
+    ]
+   }
+  },
+  {
+   "id": "diver-174",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "something with a shell and flippers came up for air",
+   "acceptable": {
+    "categories": [
+     "turtle"
+    ]
+   }
+  },
+  {
+   "id": "diver-175",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "category"
+   ],
+   "description": "octopus changing colour and squeezing into a hole",
+   "acceptable": {
+    "categories": [
+     "octopus"
+    ]
+   }
+  },
+  {
+   "id": "diver-176",
+   "kind": "notInCatalogue",
+   "split": "tuning",
+   "tags": [
+    "pattern"
+   ],
+   "description": "tiny octopus with blue rings",
+   "acceptable": {
+    "genera": [
+     "Hapalochlaena"
+    ]
+   }
+  },
+  {
+   "id": "diver-177",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "category"
+   ],
+   "description": "group of squid hovering in midwater flashing colours",
+   "acceptable": {
+    "categories": [
+     "squid"
+    ]
+   }
+  },
+  {
+   "id": "diver-178",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "cuttlefish hovering over the sand with a frilly skirt",
+   "acceptable": {
+    "families": [
+     "Sepiidae"
+    ],
+    "categories": [
+     "squid",
+     "octopus"
+    ]
+   }
+  },
+  {
+   "id": "diver-179",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology"
+   ],
+   "description": "thing with eight arms and big eyes",
+   "acceptable": {
+    "families": [
+     "Sepiidae"
+    ],
+    "categories": [
+     "squid",
+     "octopus"
+    ]
+   }
+  },
+  {
+   "id": "diver-180",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "crab with big claws under a rock",
+   "acceptable": {
+    "categories": [
+     "crustacean"
+    ]
+   }
+  },
+  {
+   "id": "diver-181",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "morphology",
+    "vocab"
+   ],
+   "description": "lobster with long antennae and no big claws hiding in a crack",
+   "acceptable": {
+    "families": [
+     "Palinuridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-182",
+   "kind": "notInCatalogue",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "morphology"
+   ],
+   "description": "red and white banded shrimp with long white whiskers",
+   "acceptable": {
+    "scientificNames": [
+     "Stenopus hispidus"
+    ]
+   }
+  },
+  {
+   "id": "diver-183",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "morphology"
+   ],
+   "description": "flat lobster with shovels for a nose",
+   "acceptable": {
+    "families": [
+     "Scyllaridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-184",
+   "kind": "notInCatalogue",
+   "split": "check",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "colourful shrimp thing that punches, green with orange legs and googly eyes",
+   "acceptable": {
+    "families": [
+     "Odontodactylidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-185",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "black ball with really long spines in a crack",
+   "acceptable": {
+    "categories": [
+     "sea urchin"
+    ]
+   }
+  },
+  {
+   "id": "diver-186",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "big fat sausage lying on the sand",
+   "acceptable": {
+    "categories": [
+     "sea cucumber"
+    ]
+   }
+  },
+  {
+   "id": "diver-187",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "see through jelly thing pulsing along near the surface with stinging tentacles",
+   "acceptable": {
+    "categories": [
+     "jellyfish"
+    ]
+   }
+  },
+  {
+   "id": "diver-188",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "category"
+   ],
+   "description": "giant clam with blue lips",
+   "acceptable": {
+    "categories": [
+     "mollusk"
+    ]
+   }
+  },
+  {
+   "id": "diver-189",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "category"
+   ],
+   "description": "big pink conch shell crawling on the sand",
+   "acceptable": {
+    "categories": [
+     "mollusk"
+    ]
+   }
+  },
+  {
+   "id": "diver-190",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "depth",
+    "colour"
+   ],
+   "description": "small red fish with big eyes and white edges on the fins at 25 metres under a ledge",
+   "acceptable": {
+    "families": [
+     "Holocentridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-191",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "imperial",
+    "size"
+   ],
+   "description": "spotted brown grouper maybe 3 feet long at 60 ft",
+   "acceptable": {
+    "families": [
+     "Epinephelidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-192",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "size",
+    "morphology"
+   ],
+   "description": "tiny fish smaller than my finger sitting on a sponge",
+   "acceptable": {
+    "families": [
+     "Gobiidae",
+     "Blenniidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-193",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "region",
+    "vocab"
+   ],
+   "description": "lionfish in the Bahamas",
+   "acceptable": {
+    "scientificNames": [
+     "Pterois volitans",
+     "Pterois miles"
+    ]
+   }
+  },
+  {
+   "id": "diver-194",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "region",
+    "colour"
+   ],
+   "description": "dark blue angelfish with a yellow patch on its side in the Red Sea",
+   "acceptable": {
+    "scientificNames": [
+     "Pomacanthus maculosus",
+     "Pomacanthus asfur",
+     "Holacanthus ciliaris",
+     "Pomacanthus paru"
+    ]
+   }
+  },
+  {
+   "id": "diver-195",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "region",
+    "colour"
+   ],
+   "description": "yellow round butterflyfish with a blue grey patch around its eye, red sea",
+   "acceptable": {
+    "scientificNames": [
+     "Chaetodon semilarvatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-196",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "conflict",
+    "colour"
+   ],
+   "description": "clownfish, no wait it was red not orange, one white bar behind the head",
+   "acceptable": {
+    "genera": [
+     "Amphiprion",
+     "Premnas"
+    ]
+   }
+  },
+  {
+   "id": "diver-197",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "conflict",
+    "morphology"
+   ],
+   "description": "long and thin but also kind of round, brown with spots under the rocks",
+   "acceptable": {
+    "categories": [
+     "eel",
+     "fish"
+    ]
+   }
+  },
+  {
+   "id": "diver-198",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "repeat",
+    "colour"
+   ],
+   "description": "blue blue blue, really really blue little fish with yellow tail on the coral",
+   "acceptable": {
+    "families": [
+     "Pomacentridae",
+     "Acanthuridae",
+     "Labridae",
+     "Pomacanthidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-199",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "long",
+    "colour"
+   ],
+   "description": "We were on the reef in Fiji at about ten metres and there was this gorgeous little fish, royal blue, sort of oval, with a thick black marking on its side a bit like a painter's palette and the tail was bright yellow. There were maybe ten of them together.",
+   "acceptable": {
+    "scientificNames": [
+     "Paracanthurus hepatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-200",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "long",
+    "pattern"
+   ],
+   "description": "At the end of the dive two fish came past, about hand sized, tall and thin, black white and yellow bands, and each one had a really long white thread trailing from the top fin. Pointy mouth too.",
+   "acceptable": {
+    "scientificNames": [
+     "Zanclus cornutus",
+     "Heniochus acuminatus",
+     "Heniochus diphreutes",
+     "Heniochus singularius"
+    ]
+   }
+  },
+  {
+   "id": "diver-201",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "long",
+    "morphology"
+   ],
+   "description": "My buddy pointed at something under the ledge. Reddish brown with white stripes, loads of long spines on the back and big fan fins on the side. It didn't move at all, didn't seem scared of us.",
+   "acceptable": {
+    "genera": [
+     "Pterois",
+     "Dendrochirus"
+    ]
+   }
+  },
+  {
+   "id": "diver-202",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "long",
+    "morphology"
+   ],
+   "description": "I looked in a crack and there was a really thick brown head with small pale spots looking back at me, mouth opening and closing, it must have been two metres long but I couldn't see the tail.",
+   "acceptable": {
+    "categories": [
+     "eel"
+    ]
+   }
+  },
+  {
+   "id": "diver-203",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "spelling",
+    "colour"
+   ],
+   "description": "grey and yelow angel fish with bleu lines",
+   "acceptable": {
+    "families": [
+     "Pomacanthidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-204",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "spelling",
+    "pattern"
+   ],
+   "description": "orang clown fish with wite stripes in anenome",
+   "acceptable": {
+    "genera": [
+     "Amphiprion"
+    ]
+   }
+  },
+  {
+   "id": "diver-205",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "spelling",
+    "morphology"
+   ],
+   "description": "porcupin fish with big eyes and spikes",
+   "acceptable": {
+    "families": [
+     "Diodontidae",
+     "Tetraodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-206",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "spelling",
+    "pattern"
+   ],
+   "description": "spoted eagel ray over the sandd",
+   "acceptable": {
+    "categories": [
+     "ray"
+    ]
+   }
+  },
+  {
+   "id": "diver-207",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "punctuation"
+   ],
+   "description": "WRASSE!!! green... with; red stripes???",
+   "acceptable": {
+    "families": [
+     "Labridae"
+    ]
+   }
+  },
+  {
+   "id": "diver-208",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "colour"
+   ],
+   "description": "yellow fish with thin blue horizontal lines in a school",
+   "acceptable": {
+    "scientificNames": [
+     "Lutjanus kasmira",
+     "Haemulon flavolineatum",
+     "Haemulon sciurus",
+     "Lutjanus quinquelineatus",
+     "Lutjanus notatus",
+     "Lutjanus bengalensis",
+     "Anisotremus virginicus"
+    ]
+   }
+  },
+  {
+   "id": "diver-209",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "pattern",
+    "colour"
+   ],
+   "description": "white and yellow striped fish with two black bars on its head in the Caribbean",
+   "acceptable": {
+    "scientificNames": [
+     "Anisotremus virginicus"
+    ]
+   }
+  },
+  {
+   "id": "diver-210",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "colour-region"
+   ],
+   "description": "silver fish with a yellow stripe down the side and a yellow forked tail",
+   "acceptable": {
+    "scientificNames": [
+     "Ocyurus chrysurus",
+     "Caesio cuning",
+     "Caesio xanthonota",
+     "Caesio teres"
+    ]
+   }
+  },
+  {
+   "id": "diver-211",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-region"
+   ],
+   "description": "purple tang with yellow tail",
+   "acceptable": {
+    "scientificNames": [
+     "Zebrasoma xanthurum"
+    ]
+   }
+  },
+  {
+   "id": "diver-212",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "morphology",
+    "colour"
+   ],
+   "description": "brown tang with huge sail like fins",
+   "acceptable": {
+    "genera": [
+     "Zebrasoma"
+    ]
+   }
+  },
+  {
+   "id": "diver-213",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "pattern"
+   ],
+   "description": "black and white striped fish with a very tall front fin like a sail under a ledge in the Caribbean",
+   "acceptable": {
+    "scientificNames": [
+     "Equetus punctatus",
+     "Equetus lanceolatus",
+     "Eques lanceolatus",
+     "Eques punctatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-214",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "dark fish with white lines along its body, slimy looking, about 20 cm",
+   "acceptable": {
+    "scientificNames": [
+     "Rypticus saponaceus",
+     "Grammistes sexlineatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-215",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour-relation"
+   ],
+   "description": "hawkfish with freckles on its face",
+   "acceptable": {
+    "scientificNames": [
+     "Paracirrhites forsteri",
+     "Paracirrhites arcatus"
+    ]
+   }
+  },
+  {
+   "id": "diver-216",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "size",
+    "colour"
+   ],
+   "description": "grouper as big as me, grey and blotchy",
+   "acceptable": {
+    "scientificNames": [
+     "Epinephelus lanceolatus",
+     "Epinephelus itajara",
+     "Epinephelus tukula"
+    ]
+   }
+  },
+  {
+   "id": "diver-217",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "behaviour",
+    "colour"
+   ],
+   "description": "long yellow stick fish hanging vertically next to the coral",
+   "acceptable": {
+    "scientificNames": [
+     "Aulostomus maculatus",
+     "Aulostomus chinensis",
+     "Fistularia commersonii",
+     "Fistularia tabacaria"
+    ]
+   }
+  },
+  {
+   "id": "diver-218",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "colour",
+    "morphology"
+   ],
+   "description": "small fish that looked like floating weed with antlers and dived into the sand",
+   "acceptable": {
+    "scientificNames": [
+     "Novaculichthys taeniourus"
+    ]
+   }
+  },
+  {
+   "id": "diver-219",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "two yellow rabbitfish with a black patch",
+   "acceptable": {
+    "families": [
+     "Siganidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-220",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "vocab",
+    "colour"
+   ],
+   "description": "yellow fish with a black and white striped face like a fox or badger",
+   "acceptable": {
+    "scientificNames": [
+     "Siganus vulpinus",
+     "Siganus unimaculatus",
+     "Siganus uspi",
+     "Siganus magnificus"
+    ]
+   }
+  },
+  {
+   "id": "diver-221",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "vocab"
+   ],
+   "description": "copper coloured sweepers packed in a cave",
+   "acceptable": {
+    "families": [
+     "Pempheridae",
+     "Apogonidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-222",
+   "kind": "species",
+   "split": "check",
+   "tags": [
+    "behaviour"
+   ],
+   "description": "pale blue skinny fish hovering over a pile of rubble",
+   "acceptable": {
+    "families": [
+     "Malacanthidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-223",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a red crinoid feather star waving its arms",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-224",
+   "kind": "outsideCatalogue",
+   "split": "tuning",
+   "tags": [
+    "coverage"
+   ],
+   "description": "a pelican diving for fish",
+   "acceptable": {}
+  },
+  {
+   "id": "diver-225",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "informal",
+    "morphology"
+   ],
+   "description": "flat headed crocodile looking fish lying on the sand",
+   "acceptable": {
+    "families": [
+     "Platycephalidae",
+     "Synodontidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-226",
+   "kind": "broadGroup",
+   "split": "tuning",
+   "tags": [
+    "informal",
+    "morphology"
+   ],
+   "description": "half shark half ray lying on the sand",
+   "acceptable": {
+    "families": [
+     "Rhinobatidae",
+     "Rhinidae",
+     "Glaucostegidae"
+    ],
+    "categories": [
+     "ray",
+     "shark"
+    ]
+   }
+  },
+  {
+   "id": "diver-227",
+   "kind": "species",
+   "split": "tuning",
+   "tags": [
+    "informal",
+    "morphology"
+   ],
+   "description": "had a saw for a nose",
+   "acceptable": {
+    "families": [
+     "Pristidae"
+    ]
+   }
+  },
+  {
+   "id": "diver-228",
+   "kind": "broadGroup",
+   "split": "check",
+   "tags": [
+    "informal",
+    "morphology"
+   ],
+   "description": "thin like a ribbon, long and brown in the sand",
+   "acceptable": {
+    "categories": [
+     "eel",
+     "fish"
+    ],
+    "families": [
+     "Muraenidae"
+    ]
+   }
+  }
+ ]
+}

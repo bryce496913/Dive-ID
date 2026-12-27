@@ -31,6 +31,11 @@ struct CreditsView: View {
                     Text(CatalogueAttribution.modificationNotice).foregroundStyle(Color.appTextSecondary)
                     Text(CatalogueAttribution.perRecordNotice).foregroundStyle(Color.appTextSecondary)
                 }
+                CreditsCard {
+                    Text("Description search").font(.headline)
+                    Text(CatalogueAttribution.searchEvidenceNotice).foregroundStyle(Color.appTextSecondary)
+                    if let url = URL(string: CatalogueAttribution.searchEvidenceLicenseURL) { CreditsLink(text: CatalogueAttribution.searchEvidenceLicenseURL, url: url) }
+                }
                 if !photoCredits.isEmpty {
                     CreditsCard {
                         Text("Species photos").font(.headline)

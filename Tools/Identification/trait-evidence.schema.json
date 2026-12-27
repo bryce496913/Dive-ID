@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trait-evidence.schema.json",
+  "title": "Trait evidence for one species",
+  "description": "What Codex, or anyone doing research, hands back for a species in Data/Identification/EnrichmentQueue.json. It is evidence for a person to accept, not a catalogue change. Checked by trait_evidence.py, which reads this file.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "speciesID",
+    "scientificName",
+    "researchedBy",
+    "researchedDate",
+    "traits"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "speciesID": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$",
+      "description": "The catalogue's ID."
+    },
+    "scientificName": {
+      "type": "string",
+      "minLength": 3,
+      "description": "As in the catalogue. A mismatch is an error: it means the wrong species was researched."
+    },
+    "researchedBy": {
+      "type": "string",
+      "minLength": 2
+    },
+    "researchedDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "traits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/trait"
+      }
+    }
+  },
+  "$defs": {
+    "trait": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trait",
+        "value",
+        "location",
+        "variant",
+        "sources",
+        "confidence",
+        "conflicts",
+        "review"
+      ],
+      "properties": {
+        "trait": {
+          "enum": [
+            "primary_colour",
+            "secondary_colour",
+            "pattern",
+            "pattern_location",
+            "tail_colour",
+            "fin_colour",
+            "body_shape",
+            "diagnostic_anatomy",
+            "distinguishing_feature",
+            "life_stage_appearance",
+            "behaviour",
+            "habitat",
+            "size",
+            "depth",
+            "similar_species",
+            "correction"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 2,
+          "description": "Plain words a diver would use, e.g. \"three white bars\". Null when the sources don't say: a search that found nothing is worth recording."
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Body part, e.g. \"tail edge\". Null for the whole animal, or when it doesn't apply."
+        },
+        "variant": {
+          "enum": [
+            "all",
+            "adult",
+            "juvenile",
+            "male",
+            "female",
+            "initial_phase",
+            "terminal_phase",
+            "regional_form",
+            "colour_form"
+          ],
+          "description": "Which form shows it. Never mix two forms in one entry."
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "citation",
+              "url",
+              "accessedDate",
+              "statement"
+            ],
+            "properties": {
+              "citation": {
+                "type": "string",
+                "minLength": 5
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^https://"
+              },
+              "accessedDate": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 5,
+                "description": "What the source says, in your own words or a short quotation."
+              }
+            }
+          }
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "description": "high: two independent sources agree. medium: one reliable source. low: anything else."
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5
+          },
+          "description": "Where sources disagree, or disagree with the catalogue. Empty when none were found."
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "reviewer",
+            "date",
+            "note"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "unreviewed",
+                "accepted",
+                "rejected"
+              ]
+            },
+            "reviewer": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 2,
+              "description": "The named human who decided. An agent never does."
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

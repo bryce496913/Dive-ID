@@ -1,6 +1,12 @@
 # Global pack: search quality and performance at full size (2026-10-22)
 
-**Current state (2026-10-26):** the Global pack holds **4,798 records**, all approved
+> **Rerun with the [evidence engine](IDENTIFICATION_ENGINE.md) and the evidence
+> beside the records ([CC-006](SPECIES_ENRICHMENT.md)), 2026-12-27.** `Reports/GlobalPackEvaluation.json`
+> now holds its results: recall 34/34, first 27/34, top three 32/34, top ten 32/34, no-match 6/6,
+> confidence 46/46. Two cases miss the top ten: `v05-05-paraphrase` and `v05-10-paraphrase`.
+> Everything below is about the engine before it.
+
+**State on 2026-10-26:** the Global pack holds **4,798 records**, all approved
 and in Release, including the four owner-requested sharks and rays (batch-21) and the
 two re-reviewed sharks (batch-18-rereview, [GlobalBatchReview.md](GlobalBatchReview.md#owner-additions-2026-10-23)).
 Rerun over all 4,798 records (`Reports/GlobalPackEvaluation.json`), the evaluation of

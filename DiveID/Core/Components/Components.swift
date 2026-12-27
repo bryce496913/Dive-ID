@@ -144,14 +144,18 @@ struct SpeciesResultCard: View {
                     Text(match.species.scientificName).italic().font(.subheadline).foregroundStyle(Color.appTextSecondary)
                 }
                 MatchStrengthBadge(strength: match.matchStrength)
-                if !match.explanation.isEmpty {
-                    Text(match.explanation).font(.subheadline).lineLimit(isSpotlight ? 4 : 3)
-                }
-                ForEach(match.distinguishingFeatures.prefix(2), id: \.self) { feature in
-                    Label(feature, systemImage: "checkmark.circle")
-                        .font(.caption)
-                        .foregroundStyle(Color.appTextSecondary)
-                        .labelStyle(CompactLabelStyle())
+                if let evidence = match.evidence, !evidence.matched.isEmpty {
+                    MatchEvidenceSummary(evidence: evidence, limit: isSpotlight ? 5 : 3)
+                } else {
+                    if !match.explanation.isEmpty {
+                        Text(match.explanation).font(.subheadline).lineLimit(isSpotlight ? 4 : 3)
+                    }
+                    ForEach(match.distinguishingFeatures.prefix(2), id: \.self) { feature in
+                        Label(feature, systemImage: "checkmark.circle")
+                            .font(.caption)
+                            .foregroundStyle(Color.appTextSecondary)
+                            .labelStyle(CompactLabelStyle())
+                    }
                 }
             }
             .multilineTextAlignment(.leading)
@@ -173,6 +177,29 @@ struct SpeciesResultCard: View {
             }
         }
         .contentShape(RoundedRectangle(cornerRadius: AppTheme.radius))
+    }
+}
+
+/// What you described that this species' record supports, and the first thing it doesn't.
+struct MatchEvidenceSummary: View {
+    let evidence: MatchEvidence
+    let limit: Int
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
+            ForEach(evidence.matched.prefix(limit), id: \.self) { item in
+                Label(item.sentenceCased, systemImage: "checkmark.circle").labelStyle(CompactLabelStyle())
+                    .accessibilityLabel("Fits: \(item)")
+            }
+            if let conflict = evidence.conflicts.first {
+                Label("Doesn’t fit: \(conflict)", systemImage: "minus.circle").labelStyle(CompactLabelStyle())
+                    .foregroundStyle(Color.appTextSecondary)
+            }
+            if let uncertainty = evidence.uncertainty {
+                Text(uncertainty).foregroundStyle(Color.appTextSecondary)
+            }
+        }
+        .font(.footnote)
     }
 }
 
