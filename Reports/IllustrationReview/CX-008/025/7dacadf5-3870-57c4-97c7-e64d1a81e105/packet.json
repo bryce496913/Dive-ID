@@ -1,0 +1,70 @@
+{
+  "speciesId": "7dacadf5-3870-57c4-97c7-e64d1a81e105",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:52889",
+    "inaturalist:photo:610738647"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nGymnothorax albimarginatus (Whitemargin moray), 7dacadf5-3870-57c4-97c7-e64d1a81e105. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated eel of the family Muraenidae (moray eels), recorded from the Indian and Pacific Oceans. Reaches about 89 cm total length. Recorded at depths of 6–180 m.\n\nG — Biology\nadult. Long slender moray with pale tan head and forebody, deep chocolate brown posterior shading darker along raised continuous dorsal fold with conspicuous narrow white rim running down to tapered tail. Small round eye, short slanted gill aperture, no paired fins. \nCompare against trace dorsal start and jaw. Prevent added paired fins and tight coils. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended shallow S. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "c93888c7787c7ac62acbcb1316d822acacf5d3bfe6169a768ca64b0670f8e6a3",
+  "appearanceSHA256": "992dc4f860de62df18dadceb0ddde9cc3ee14102b2fdbcfaccca604cff4bca04",
+  "identitySHA256": "62d9c63ceac9301ee3dde7209d7a891ebf70ee34b1905e512c0c989b4c269fe7",
+  "promptSHA256": "0b88e5df4a2bd1cf7f3138b8510d80216a4e7bb07270edbce57b88671cacccab",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "7dacadf5-3870-57c4-97c7-e64d1a81e105",
+    "scientificName": "Gymnothorax albimarginatus",
+    "commonName": "Whitemargin moray",
+    "group": "moray",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Long slender moray with pale tan head and forebody, deep chocolate brown posterior shading darker along raised continuous dorsal fold with conspicuous narrow white rim running down to tapered tail. Small round eye, short slanted gill aperture, no paired fins. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:52889",
+      "inaturalist:photo:610738647"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "moray"
+    }
+  },
+  "group": "moray",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/7dacadf5-3870-57c4-97c7-e64d1a81e105-inat-610738647.jpg",
+  "photoSHA256": "2859ef9663979d1cb26babea01863382e2e0b63d357411b1d7eff765a64d9533",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

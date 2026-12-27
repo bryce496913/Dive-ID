@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "80d44e2a-9643-55a1-8980-2add36929b42",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "80d44e2a-9643-55a1-8980-2add36929b42",
+    "assetID": "illus:80d44e2a-9643-55a1-8980-2add36929b42:adult:lateral",
+    "scientificName": "Gymnothorax chlamydatus",
+    "commonName": "Banded mud moray",
+    "master": "Reports/IllustrationReview/CX-008/025/80d44e2a-9643-55a1-8980-2add36929b42/native.png",
+    "nativeSHA256": "5f93dba3f4a1885da3b2a5ed85bc485bb43dc7ba859c4fd879ce86bb6823ff80",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Distinct from unspotted broadbanded draft. Check band count, jaw length and posterior spot distribution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/80d44e2a-9643-55a1-8980-2add36929b42/generation.json",
+    "generationSHA256": "ebaf7fd52e7cd909be252c3b2b9ebd44a2e6d3f7feec40b042df3e22ad67ce01",
+    "origin": "Reports/IllustrationReview/CX-008/025/80d44e2a-9643-55a1-8980-2add36929b42/generation.json",
+    "originSHA256": "ebaf7fd52e7cd909be252c3b2b9ebd44a2e6d3f7feec40b042df3e22ad67ce01"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6713b0ccc63017aa06efda51de0c86053659de2b841650886ba9b4eb133a38d0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      0,
+      2164,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/80d44e2a-9643-55a1-8980-2add36929b42-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7780,
+  "format": "webp",
+  "sha256": "33006331fc0e1456b341d1f40ef2588cee933620ab7bb274e4fa1340a51d2a4b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          23,
+          244,
+          83
+        ],
+        "margins": [
+          15,
+          23,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.89453125,
+          0.5882352941176471
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          25,
+          241,
+          77
+        ],
+        "margins": [
+          17,
+          25,
+          15,
+          25
+        ],
+        "occupancy": [
+          0.875,
+          0.5098039215686274
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          25,
+          240,
+          76
+        ],
+        "margins": [
+          17,
+          25,
+          16,
+          26
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 27,
+    "enclosedTransparent": 350,
+    "faint": 493,
+    "possibleMatte": 142
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6916,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:42:29.772317+00:00"
+}
