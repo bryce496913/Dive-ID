@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c5b59ebc-6c42-5b6a-9af6-8e228649a41e",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c5b59ebc-6c42-5b6a-9af6-8e228649a41e",
+    "assetID": "illus:c5b59ebc-6c42-5b6a-9af6-8e228649a41e:adult:lateral",
+    "scientificName": "Scuticaria tigrina",
+    "commonName": "Tiger reef-eel",
+    "master": "Reports/IllustrationReview/CX-008/027/c5b59ebc-6c42-5b6a-9af6-8e228649a41e/native.png",
+    "nativeSHA256": "c7924a5800c7e69bad128f4e31b27c7591d4b3481bfdefd6826938d4b7b2f06e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot gradient present. Check relative head depth and terminal fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/c5b59ebc-6c42-5b6a-9af6-8e228649a41e/generation.json",
+    "generationSHA256": "a77d43019d2a7ea56e79547acb1442322c777024b100a6377dc3f570418bf3e0",
+    "origin": "Reports/IllustrationReview/CX-008/027/c5b59ebc-6c42-5b6a-9af6-8e228649a41e/generation.json",
+    "originSHA256": "a77d43019d2a7ea56e79547acb1442322c777024b100a6377dc3f570418bf3e0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "99201c44e46d268521706baa6a8b1f04ba611ba3bee2764a29268f1437aaa202",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/c5b59ebc-6c42-5b6a-9af6-8e228649a41e-illus-adult-lateral-r1.webp",
+  "bytes": 67934,
+  "format": "webp",
+  "sha256": "508d587b795f8884281162b48283e5ba075824d91d475025b0eec7c6c9233459",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          963,
+          357
+        ],
+        "margins": [
+          46,
+          46,
+          61,
+          46
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.771712158808933
+        ],
+        "centerOffset": [
+          -7.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          105,
+          960,
+          285
+        ],
+        "margins": [
+          68,
+          105,
+          64,
+          118
+        ],
+        "occupancy": [
+          0.87109375,
+          0.4466501240694789
+        ],
+        "centerOffset": [
+          2.0,
+          -6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          106,
+          959,
+          285
+        ],
+        "margins": [
+          69,
+          106,
+          65,
+          118
+        ],
+        "occupancy": [
+          0.869140625,
+          0.4441687344913151
+        ],
+        "centerOffset": [
+          2.0,
+          -6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 261,
+    "outsideLargest": 1995,
+    "enclosedTransparent": 1592,
+    "faint": 4670,
+    "possibleMatte": 2964
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9748,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:30.569442+00:00"
+}

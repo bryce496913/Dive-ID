@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6ff98495-eb2e-50c2-b537-55553f613b9d",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6ff98495-eb2e-50c2-b537-55553f613b9d",
+    "assetID": "illus:6ff98495-eb2e-50c2-b537-55553f613b9d:adult:lateral",
+    "scientificName": "Muraena retifera",
+    "commonName": "Reticulate moray",
+    "master": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/native.png",
+    "nativeSHA256": "b18a5a1e392e8843842b2f5154a5cb11dab8fff3d93ce8d9d6d196b35221d8bb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Lattice retained. Check polygon size, nostrils and mouth profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/generation.json",
+    "generationSHA256": "1aca7fab0ac40231ad64be3ae23bb2bc64e089159fa070792fc853854fe674a3",
+    "origin": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/generation.json",
+    "originSHA256": "1aca7fab0ac40231ad64be3ae23bb2bc64e089159fa070792fc853854fe674a3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b7e2a16c8cc195ea77e67d6653d27533b6534780fdd9b3ec67c5de96376a9e11",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      59,
+      12,
+      2132,
+      700
+    ],
+    "pad": 103
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/6ff98495-eb2e-50c2-b537-55553f613b9d-illus-adult-lateral-r1.webp",
+  "bytes": 63154,
+  "format": "webp",
+  "sha256": "a8713e94ed365dd1b9fb29edfbc47c6f4531bc673bf89af0626a1cfd2b140d3a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          53,
+          976,
+          354
+        ],
+        "margins": [
+          46,
+          53,
+          48,
+          48
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7487562189054726
+        ],
+        "centerOffset": [
+          -1.0,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          100,
+          974,
+          296
+        ],
+        "margins": [
+          48,
+          100,
+          50,
+          106
+        ],
+        "occupancy": [
+          0.904296875,
+          0.48756218905472637
+        ],
+        "centerOffset": [
+          -1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          100,
+          973,
+          295
+        ],
+        "margins": [
+          49,
+          100,
+          51,
+          107
+        ],
+        "occupancy": [
+          0.90234375,
+          0.48507462686567165
+        ],
+        "centerOffset": [
+          -1.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 47,
+    "outsideLargest": 218,
+    "enclosedTransparent": 1730,
+    "faint": 3105,
+    "possibleMatte": 1179
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7178,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:29.787508+00:00"
+}

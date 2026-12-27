@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6ff98495-eb2e-50c2-b537-55553f613b9d",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6ff98495-eb2e-50c2-b537-55553f613b9d",
+    "assetID": "illus:6ff98495-eb2e-50c2-b537-55553f613b9d:adult:lateral",
+    "scientificName": "Muraena retifera",
+    "commonName": "Reticulate moray",
+    "master": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/native.png",
+    "nativeSHA256": "b18a5a1e392e8843842b2f5154a5cb11dab8fff3d93ce8d9d6d196b35221d8bb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Lattice retained. Check polygon size, nostrils and mouth profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/generation.json",
+    "generationSHA256": "1aca7fab0ac40231ad64be3ae23bb2bc64e089159fa070792fc853854fe674a3",
+    "origin": "Reports/IllustrationReview/CX-008/027/6ff98495-eb2e-50c2-b537-55553f613b9d/generation.json",
+    "originSHA256": "1aca7fab0ac40231ad64be3ae23bb2bc64e089159fa070792fc853854fe674a3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e05ae143fd05dc75ffb3688480c4ff754cc20d38a08d3eed0f579c443734ad22",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      59,
+      12,
+      2132,
+      700
+    ],
+    "pad": 103
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/6ff98495-eb2e-50c2-b537-55553f613b9d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7986,
+  "format": "webp",
+  "sha256": "59c559b1d0ef222fd7c70c7806fefe7132798b7fdd9fdfc858d71001357c4957",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          19,
+          246,
+          76
+        ],
+        "margins": [
+          10,
+          19,
+          10,
+          24
+        ],
+        "occupancy": [
+          0.921875,
+          0.57
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          24,
+          244,
+          74
+        ],
+        "margins": [
+          12,
+          24,
+          12,
+          26
+        ],
+        "occupancy": [
+          0.90625,
+          0.5
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          25,
+          243,
+          73
+        ],
+        "margins": [
+          12,
+          25,
+          13,
+          27
+        ],
+        "occupancy": [
+          0.90234375,
+          0.48
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 9,
+    "enclosedTransparent": 351,
+    "faint": 509,
+    "possibleMatte": 108
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.054,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:29.838941+00:00"
+}
