@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "assetID": "illus:2b6413ac-08c3-5507-9639-91d37eedc101:adult:lateral",
+    "scientificName": "Pycnochromis iomelas",
+    "commonName": "Half-and-half chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/native.png",
+    "nativeSHA256": "48bfb8cd626557fe2f18df92183b03c2cb286e20c5c77f4025ed5d7293528e1b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Division slopes forward toward belly instead of aft as in archive. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/generation.json",
+    "generationSHA256": "81ce916038c54ffc40d358ce03ee866c147a852146f6853f6b96c9c297d75a1e",
+    "origin": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/generation.json",
+    "originSHA256": "81ce916038c54ffc40d358ce03ee866c147a852146f6853f6b96c9c297d75a1e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "52f8c50fc31c540617383ec0e4f83f41c9007cd43d7e8c758b18f41ceb000649",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      16,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/2b6413ac-08c3-5507-9639-91d37eedc101-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11816,
+  "format": "webp",
+  "sha256": "562e3129b7417cada68310d421ec2fb93a6efdd0b16ee5ebd2620f07a36be2fa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          15,
+          246,
+          156
+        ],
+        "margins": [
+          14,
+          15,
+          10,
+          21
+        ],
+        "occupancy": [
+          0.90625,
+          0.7966101694915254
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          20,
+          244,
+          154
+        ],
+        "margins": [
+          16,
+          20,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.890625,
+          0.7570621468926554
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          21,
+          243,
+          153
+        ],
+        "margins": [
+          17,
+          21,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7457627118644068
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 45,
+    "enclosedTransparent": 524,
+    "faint": 811,
+    "possibleMatte": 344
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6912,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:20:29.807353+00:00"
+}

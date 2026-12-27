@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "assetID": "illus:2b6413ac-08c3-5507-9639-91d37eedc101:adult:lateral",
+    "scientificName": "Pycnochromis iomelas",
+    "commonName": "Half-and-half chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/native.png",
+    "nativeSHA256": "e816b83586a8a8df580f7dde4ad4f7e5c816fbe993743ba613628033be060f44",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Slope now runs aft toward belly. White starts farther forward than in observation. Verify dorsal extent, tail depth and angle with lateral evidence."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/generation.json",
+    "generationSHA256": "bae8e562607faa3559df0cfff7f49834e22d3417bb7a614527ac399d601cc08d",
+    "origin": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/generation.json",
+    "originSHA256": "bae8e562607faa3559df0cfff7f49834e22d3417bb7a614527ac399d601cc08d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "68d7e241bed9410aaf0a2b6881b121a2a162757141f41e79d19bfc1dd5ede4e2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      23,
+      17,
+      1522,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/2b6413ac-08c3-5507-9639-91d37eedc101-illus-adult-lateral-r2.webp",
+  "bytes": 126592,
+  "format": "webp",
+  "sha256": "36875083f852d3c214ee9c208d03cfc24e853a89055c4bb5fa8820a064f121ca",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          51,
+          46,
+          978,
+          672
+        ],
+        "margins": [
+          51,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          53,
+          79,
+          970,
+          624
+        ],
+        "margins": [
+          53,
+          79,
+          54,
+          94
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.7590529247910863
+        ],
+        "centerOffset": [
+          -0.5,
+          -7.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          54,
+          81,
+          968,
+          623
+        ],
+        "margins": [
+          54,
+          81,
+          56,
+          95
+        ],
+        "occupancy": [
+          0.892578125,
+          0.754874651810585
+        ],
+        "centerOffset": [
+          -1.0,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 204,
+    "outsideLargest": 705,
+    "enclosedTransparent": 2308,
+    "faint": 8259,
+    "possibleMatte": 5497
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7075,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:21:21.123698+00:00"
+}

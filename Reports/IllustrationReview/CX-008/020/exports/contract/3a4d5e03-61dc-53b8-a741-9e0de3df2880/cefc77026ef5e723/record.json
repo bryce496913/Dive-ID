@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3a4d5e03-61dc-53b8-a741-9e0de3df2880",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3a4d5e03-61dc-53b8-a741-9e0de3df2880",
+    "assetID": "illus:3a4d5e03-61dc-53b8-a741-9e0de3df2880:adult:lateral",
+    "scientificName": "Stegastes nigricans",
+    "commonName": "Dusky farmerfish",
+    "master": "Reports/IllustrationReview/CX-008/020/3a4d5e03-61dc-53b8-a741-9e0de3df2880/native.png",
+    "nativeSHA256": "243b6bcea9d3fa44b6c30374957bff2914e92dd37023c768d9fc73a240865fe2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both marks visible. Body band narrower than photo. Check phase and fin margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/3a4d5e03-61dc-53b8-a741-9e0de3df2880/generation.json",
+    "generationSHA256": "28bc468e54fdf0bd63f31639c13ed2aed6903e4e122197fccdafb6c362c1aa66",
+    "origin": "Reports/IllustrationReview/CX-008/020/3a4d5e03-61dc-53b8-a741-9e0de3df2880/generation.json",
+    "originSHA256": "28bc468e54fdf0bd63f31639c13ed2aed6903e4e122197fccdafb6c362c1aa66"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cefc77026ef5e7237abfa4c37771f6e2a0d8a33cf25e148474dd852cb69e3f9a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/3a4d5e03-61dc-53b8-a741-9e0de3df2880-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14700,
+  "format": "webp",
+  "sha256": "5fc26edb0481ab12fb50f6dc6d8349a57c8639f82b81c78b3c2a168ed02bc2f6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          16,
+          244,
+          162
+        ],
+        "margins": [
+          16,
+          16,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.8202247191011236
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          18,
+          242,
+          160
+        ],
+        "margins": [
+          18,
+          18,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.797752808988764
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          18,
+          241,
+          159
+        ],
+        "margins": [
+          18,
+          18,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7921348314606742
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 24,
+    "outsideLargest": 140,
+    "enclosedTransparent": 533,
+    "faint": 841,
+    "possibleMatte": 316
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3469,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:20:32.835038+00:00"
+}
