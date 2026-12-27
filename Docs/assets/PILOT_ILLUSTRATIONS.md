@@ -1,9 +1,10 @@
 # Pilot illustrations in Debug builds
 
-Written in CC-004 (2026-12-26). The 20 CX-005 candidates appear in **Debug builds only**, so
+Written in CC-004 (2026-12-26), updated in CC-004A. Twenty candidates, 19 from CX-005 and lionfish r3
+from CX-005A, appear in **Debug builds only**, so
 the owner can judge them in the real app. **None is approved.** Their anatomical and technical
 holds stand, and nothing here changes a review record. To test on an iPhone, follow
-[the checklist](PILOT_DEVICE_CHECKLIST.md).
+[the checklist](PILOT_DEVICE_CHECKLIST.md); to compare sizes and take notes, [the review steps](PILOT_REVIEW.md).
 
 ## How it works
 
@@ -16,8 +17,8 @@ holds stand, and nothing here changes a review record. To test on an iPhone, fol
 | 5. The ordinary loader reads it after the approved set | `DiveIDApp.makeIllustrationStore()` |
 
 The prepared folder is committed, so a build needs no preparation. Git stores a file with the
-same bytes once, so the copies add nothing to the repository. Source folder:
-`Reports/IllustrationReview/CX-005/`, which the importer only reads.
+same bytes once, so the copies add nothing to the repository. The importer only reads the sources:
+`Reports/IllustrationReview/CX-005/` and `CX-005A/08/r3/`.
 
 ## Changing the selection
 
@@ -37,6 +38,29 @@ Each candidate must match on species ID, catalogue names, revision, file names, 
 format, dimensions and shape. One that doesn't is left out, listed as `BLOCKED` in the
 inventory with the reason, and the command fails. One whose `humanDecision` becomes `REVISE`,
 `REGENERATE` or `REJECT` is left out too.
+
+## A revision newer than its collection
+
+Red Lionfish (08) is revision 3, which the owner chose in
+[D-CX-03](../../coordination/DECISIONS.md#d-cx-03). CX-005's own records still say r2, so its line in
+`selection.json` also names two things, and the importer requires both:
+
+- `record`: the revision's own record. It must be the same species, variant and view, follow directly
+  from the reviewed revision with matching checksums for all three old files, and match the new files.
+- `decision`: an owner decision that exists in `DECISIONS.md`.
+
+This is a visual choice for testing. r3 keeps its scientific, technical and accessibility holds, and
+its page says it isn't approved. r2 stays in Codex's folder. The app holds one revision of each.
+
+## Revisions in the app
+
+| Revision | Pilots |
+|---|---|
+| r1 | 01, 03, 04, 05, 06, 09, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20 |
+| r2 | 02, 07, 18 |
+| r3 | 08 |
+
+Checksums, sizes, sources and statuses: [pilot-inventory.csv](../../Data/SpeciesIllustrations/Integration/pilot-inventory.csv).
 
 ## Manifest
 
@@ -75,9 +99,11 @@ because this pass had no Mac. `local_xcode_checks.sh` proves it.
 ## Gallery
 
 Home > **Pilot Illustrations (Debug)**. All 20 in Codex's order with names, revision and
-scientific status. Tap one for a large preview with its open issues; swipe or use the arrows.
-**Open species page** goes to the ordinary page. **Load every picture** loads all 40 files,
-names any that fail, and shows how long it took. It stores nothing and changes no review.
+number of notes. Controls change the row size, picture size and background. Tap one for a large
+preview, full screen, notes and its open issues; swipe or use the arrows. **Open species page** goes to
+the ordinary page. **Load every picture** loads all 40 files, and the 512 px size, names any that
+fail, and shows how long it took. Your notes stay on the phone and change no review record.
+Everything is explained in [PILOT_REVIEW.md](PILOT_REVIEW.md).
 
 ## Extra diagnostics
 

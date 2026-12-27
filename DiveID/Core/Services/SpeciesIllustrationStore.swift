@@ -75,7 +75,8 @@ struct IllustrationPack: Sendable {
 actor SpeciesIllustrationStore {
     private typealias Source = (pack: IllustrationPack, library: SpeciesIllustrationLibrary)
     /// `source` keeps an approved revision apart from a pilot candidate with the same number.
-    private struct Key: Hashable { let source: Int; let assetID: String; let revision: Int; let rendition: IllustrationRendition }
+    private struct Key: Hashable { let source: Int; let assetID: String; let revision: Int; let rendition: IllustrationRendition; let exact: Bool }
+    private struct Picture: Sendable { let image: IllustrationImage; let file: SpeciesIllustration.File; let reading: Duration; let decoding: Duration }
     private struct Flight { let id: UUID; let task: Task<Outcome, Never>; var waiters: Int }
 
     enum Failure: Error, Hashable, Sendable {
@@ -103,7 +104,7 @@ actor SpeciesIllustrationStore {
     }
 
     private struct Outcome: Sendable {
-        let result: Result<IllustrationImage, Failure>
+        let result: Result<Picture, Failure>
         /// Files that failed on the way, including one that a fallback then covered.
         let problems: [IllustrationDiagnostic]
     }
@@ -112,7 +113,7 @@ actor SpeciesIllustrationStore {
     private let decoder: any IllustrationDecoding
     private let log: @Sendable (IllustrationDiagnostic) -> Void
     private var opening: Task<[Source], Never>?
-    private var images: ByteLimitedCache<Key, IllustrationImage>
+    private var images: ByteLimitedCache<Key, Picture>
     private var flights: [Key: Flight] = [:]
     /// Files known to be bad. At most one per listed file and size; a species with no
     /// illustration is never recorded.
@@ -167,6 +168,7 @@ actor SpeciesIllustrationStore {
     /// scaled display image, and a middling size to the thumbnail; a full-size page never
     /// shows an enlarged thumbnail.
     func load(_ request: SpeciesIllustrationRequest) async -> SpeciesIllustrationState {
+        let start = ContinuousClock.now
         let sources = await open()
         guard !Task.isCancelled else { return .recoverableFailure }
         guard let (index, asset, label) = Self.resolve(request, in: sources) else {
@@ -174,8 +176,12 @@ actor SpeciesIllustrationStore {
             return request.variant == nil ? .unassigned : .variantUnavailable
         }
         let pack = sources[index].pack
-        let key = Key(source: index, assetID: asset.assetID, revision: asset.revision, rendition: request.rendition)
-        if let image = images[key] { return .loaded(.init(asset: asset, image: image, label: label)) }
+        let key = Key(source: index, assetID: asset.assetID, revision: asset.revision, rendition: request.rendition, exact: request.exact)
+        func loaded(_ picture: Picture, fromMemory: Bool) -> SpeciesIllustrationState {
+            .loaded(.init(asset: asset, image: picture.image, label: label, load: IllustrationLoad(
+                file: picture.file, fromMemory: fromMemory, waited: ContinuousClock.now - start, reading: picture.reading, decoding: picture.decoding)))
+        }
+        if let picture = images[key] { return loaded(picture, fromMemory: true) }
         if let failure = failures[key] { return failure.state }
 
         let flight: Flight
@@ -184,7 +190,7 @@ actor SpeciesIllustrationStore {
         } else {
             let decoder = decoder
             flight = Flight(id: UUID(), task: Task.detached(priority: .userInitiated) {
-                Self.read(asset, request.rendition, in: pack, decoder: decoder)
+                Self.read(asset, request.rendition, exact: request.exact, in: pack, decoder: decoder)
             }, waiters: 0)
             flights[key] = flight
         }
@@ -195,12 +201,12 @@ actor SpeciesIllustrationStore {
             flights[key] = nil
             for problem in outcome.problems { report(problem) }
             switch outcome.result {
-            case .success(let image): images.insert(image, for: key, bytes: image.byteCount)
+            case .success(let picture): images.insert(picture, for: key, bytes: picture.image.byteCount)
             case .failure(let failure): if failure.isPermanent { failures[key] = failure }
             }
         }
         switch outcome.result {
-        case .success(let image): return .loaded(.init(asset: asset, image: image, label: label))
+        case .success(let picture): return loaded(picture, fromMemory: false)
         case .failure(let failure): return failure.state
         }
     }
@@ -241,17 +247,17 @@ actor SpeciesIllustrationStore {
 
     // MARK: Files, off the actor
 
-    private static func read(_ asset: SpeciesIllustration, _ rendition: IllustrationRendition, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Outcome {
+    private static func read(_ asset: SpeciesIllustration, _ rendition: IllustrationRendition, exact: Bool, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Outcome {
         let candidates: [SpeciesIllustration.File] = switch rendition {
         case .thumbnail: [asset.thumbnail, asset.display]
         case .medium: [asset.display, asset.thumbnail]
         case .full: [asset.display]
         }
         var problems: [IllustrationDiagnostic] = [], first: Failure?
-        for file in candidates {
+        for file in exact ? Array(candidates.prefix(1)) : candidates {
             guard !Task.isCancelled else { return Outcome(result: .failure(.cancelled), problems: []) }
             switch read(file, maxPixelSize: rendition.rawValue, in: pack, decoder: decoder) {
-            case .success(let image): return Outcome(result: .success(image), problems: problems)
+            case .success(let picture): return Outcome(result: .success(picture), problems: problems)
             case .failure(.cancelled): return Outcome(result: .failure(.cancelled), problems: [])
             case .failure(let failure):
                 first = first ?? failure
@@ -265,7 +271,8 @@ actor SpeciesIllustrationStore {
         return Outcome(result: .failure(first ?? .missing), problems: problems)
     }
 
-    private static func read(_ file: SpeciesIllustration.File, maxPixelSize: Int, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Result<IllustrationImage, Failure> {
+    private static func read(_ file: SpeciesIllustration.File, maxPixelSize: Int, in pack: IllustrationPack, decoder: any IllustrationDecoding) -> Result<Picture, Failure> {
+        let start = ContinuousClock.now
         guard let url = pack.directory?.appendingPathComponent(file.path), FileManager.default.fileExists(atPath: url.path) else { return .failure(.missing) }
         guard let data = try? Data(contentsOf: url) else { return .failure(.unreadable) }
         switch WebPHeader.parse(data) {
@@ -275,8 +282,9 @@ actor SpeciesIllustrationStore {
         }
         if pack.eligibility.verifiesChecksums, file.sha256 != StableSHA256.hexDigest(of: data) { return .failure(.checksumMismatch) }
         guard !Task.isCancelled else { return .failure(.cancelled) }
+        let read = ContinuousClock.now
         guard let image = decoder.decode(data, maxPixelSize: maxPixelSize), image.width > 0, image.height > 0 else { return .failure(.decodeFailed) }
-        return .success(image)
+        return .success(Picture(image: image, file: file, reading: read - start, decoding: ContinuousClock.now - read))
     }
 }
 

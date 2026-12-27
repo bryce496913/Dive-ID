@@ -74,6 +74,8 @@ announced. Frames grow with text size. Increase Contrast strengthens the border.
 - Requests for the same picture share one load. A load nobody waits for is cancelled.
 - A damaged file is tried once per launch. A read that failed in passing is tried again.
 - The cache key includes the set, asset ID, revision and size, so a new revision can't show the old picture.
+- An `exact` request (the [pilot gallery](PILOT_REVIEW.md) only) refuses the stand-in sizes above and is kept under its own
+  key. A full-size picture is about 2.9 MB, so the limit holds about 11; the rest are decoded again when needed.
 
 **Assumed, for CC-006 to measure on an iPhone:** decoding a thumbnail takes a few
 milliseconds; 32 MB is enough to scroll back without reloading; reading the manifest is

@@ -2,7 +2,7 @@ import Foundation
 import XCTest
 @testable import DiveID
 
-/// The CX-005 pilot candidates, read from the folder Xcode copies into Debug builds: every
+/// The pilot candidates, read from the folder Xcode copies into Debug builds: every
 /// one is found, loads and stays marked unapproved, and nothing else in the app changes.
 final class PilotIllustrationTests: XCTestCase {
     private typealias JSON = [String: Any]
@@ -29,7 +29,8 @@ final class PilotIllustrationTests: XCTestCase {
         XCTAssertEqual(pilots.map(\.pilot!.number), (1...20).map { String(format: "%02d", $0) })
         XCTAssertEqual(Set(pilots.map(\.speciesID)).count, 20)
         XCTAssertTrue(pilots.allSatisfy { !$0.productionEligible && $0.styleVersion == "marine-naturalist-1.0" })
-        XCTAssertEqual(pilots.filter { $0.revision == 2 }.map(\.pilot!.number), ["02", "07", "08", "18"], "the corrected revisions")
+        XCTAssertEqual(pilots.filter { $0.revision == 2 }.map(\.pilot!.number), ["02", "07", "18"], "the corrected revisions")
+        XCTAssertEqual(pilots.filter { $0.revision == 3 }.map(\.speciesID), [lionfish], "the owner's choice, D-CX-03")
         XCTAssertEqual(pilots.filter { $0.variant.key == "adult_male" }.map(\.pilot!.number), ["05", "06"])
         let catalogue = try await TestResources.catalogRepository(access: .publication).loadPack(id: .global)
         await store.checkSpecies(against: Set(catalogue.profiles.map(\.id)))
@@ -99,7 +100,7 @@ final class PilotIllustrationTests: XCTestCase {
         XCTAssertEqual(SpeciesIllustrationLibrary(manifest: nil, cataloguePackVersion: 26, eligibility: .pilot).diagnostics.map(\.code), [.pilotMissing])
 
         // A valid picture of another animal of the same size, and one that isn't there.
-        let folder = try pack { _ in }, display = "display/\(id)-illus-adult-lateral-r2.webp"
+        let folder = try pack { _ in }, display = "display/\(id)-illus-adult-lateral-r3.webp"
         for (code, state) in [(IllustrationDiagnostic.Code.checksumMismatch, SpeciesIllustrationState.invalidAsset), (.resourceMissing, .resourceUnavailable)] {
             let file = folder.appendingPathComponent(display)
             if code == .resourceMissing { try FileManager.default.removeItem(at: file) } else {

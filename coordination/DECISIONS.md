@@ -39,6 +39,9 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-30 | 2026-12-26 | Pilots are selected by species ID and revision, prepared in `Data/SpeciesIllustrations/Integration/`, and excluded from Release and Internal by an Xcode setting, by compilation and by checks on the built app. Internal is excluded because it can be given to testers. | In effect |
 | D-CC-31 | 2026-12-26 | The plate is darker, `#5A4870` to `#4A3A60`, judged on the pilot art: brown and grey animals were washed out on the old one. Black fins are a little weaker. Replaces the colour in D-CC-27. | In effect; the owner judges it on the iPhone |
 | D-CC-32 | 2026-12-26 | List pictures are 4:3, not square, and a species page's panel follows the animal's shape. | In effect; the owner judges it on the iPhone |
+| D-CC-33 | 2026-12-27 | Debug shows lionfish r3 in place of r2, following D-CX-03. A pilot revision newer than its collection must name its record and the owner's decision. This approves nothing and lifts no hold. | Owner decided (CC-004A brief) |
+| D-CC-34 | 2026-12-27 | Row sizes, renditions and backgrounds can be tried in the Debug gallery only. The app's own presentation (D-CC-31, D-CC-32) stays until the owner has judged it on an iPhone. | Owner decided (CC-004A brief) |
+| D-CC-35 | 2026-12-27 | A pilot review note belongs to one revision and its checksums, and is never carried to another. It is evidence for a decision, not an approval. | Owner decided (CC-004A brief) |
 
 ## Waiting for the owner
 

@@ -4,8 +4,9 @@
     python3 Tools/PilotIllustrations/import_pilot.py           # copy the files, write the manifest and inventory
     python3 Tools/PilotIllustrations/import_pilot.py --check   # change nothing; fail if anything is out of date
 
-Reads the candidates named in selection.json from Codex's review pack, which it never
-changes. Copies their display and thumbnail files, byte for byte, to
+Reads the candidates named in selection.json from Codex's review packs, which it never
+changes. A revision newer than the collection's own needs its revision record and the
+owner's decision, both named in selection.json. Copies their display and thumbnail files, byte for byte, to
 Data/SpeciesIllustrations/Integration/PilotIllustrations, which only the Debug build
 packages. A candidate that fails any check is left out and reported, and the exit status is 1.
 
@@ -37,7 +38,7 @@ PRESENTATION = {"moray": "elongated", "horse": "upright", "ray": "dorsal", "crab
 WITHDRAWN = {"REVISE", "REGENERATE", "REJECT"}
 COLUMNS = ["pilot", "speciesID", "commonName", "scientificName", "group", "variant", "view", "revision", "display", "displayWidth", "displayHeight",
            "displayBytes", "displaySHA256", "thumbnail", "thumbnailWidth", "thumbnailHeight", "thumbnailBytes", "thumbnailSHA256",
-           "scientificQA", "technicalQA", "visualQA", "severity", "humanDecision", "integration", "problem"]
+           "scientificQA", "technicalQA", "visualQA", "severity", "humanDecision", "source", "decision", "integration", "problem"]
 
 
 @functools.lru_cache(maxsize=1)
@@ -58,12 +59,48 @@ def need(condition, reason):
     if not condition: raise Blocked(reason)
 
 
-def candidate(choice, pack, rows, records):
+def revised(choice, record, root):
+    """(record, folder) for a revision made after the collection, in the collection's own terms.
+
+    It must follow directly from the revision that was reviewed, file by file, and the owner
+    must have chosen it. Nothing it says about itself is upgraded: no field here is an approval."""
+    path = root / choice["record"]
+    need(path.is_file(), "the revision record is missing")
+    new = json.loads(path.read_text())
+    need(choice.get("decision") and f"## {choice['decision']}" in (ROOT / "coordination/DECISIONS.md").read_text().splitlines(),
+         "a later revision needs an owner decision recorded in DECISIONS.md")
+    need(new["pilot"] == choice["id"] and all(new[k] == record[k] for k in ("speciesId", "scientificName", "variant", "view")),
+         "the revision record names another species, variant or view")
+    need(new["previousRevision"] == record["revision"] and all(new["previous"][k] == record[f"{k}SHA256"] for k in ("native", "display", "thumbnail")),
+         "the revision wasn't made from the reviewed one")
+    need(new["productionEligible"] is False, "a pilot can't be production eligible")
+    native, folder = new["native"], path.parent
+    # Codex's own three technical checks, from the numbers in the record.
+    issues = [text for text, failed in (("native size", max(native["size"]) < 2048), ("native margins", not native["safe"]), ("profile unconfirmed", not native["icc"])) if failed]
+    result = record | {
+        "revision": new["revision"], "style": new["styleVersion"], "scientificQA": new["result"], "visualQA": "NOT_RECORDED",
+        "technicalQA": "FAIL" if issues else "PENDING", "technicalIssues": ", ".join(issues), "issue": new["review"],
+        "action": f"Chosen by the owner to look at ({choice['decision']}). Not approved: every review of this revision is open.",
+        "humanDecision": new["humanDecision"] or ""}
+    for kind in ("display", "thumbnail"):
+        # The record's paths start at the pack; the file is beside the record.
+        need(new[kind]["path"].startswith(f"{choice['id']}/r{new['revision']}/"), f"the {kind} path isn't in this revision's folder")
+        result[kind], result[f"{kind}SHA256"] = new[kind]["path"].split("/", 2)[2], new[kind]["sha256"]
+    return result, folder
+
+
+def candidate(choice, pack, rows, records, root):
     """(inventory row, manifest entry, {relative path: bytes}) for one selected candidate."""
     record = json.loads((pack / choice["id"] / "review.json").read_text())
     row = rows.get(choice["id"])
     need(row is not None, "not in human-review.csv")
     need(record["speciesId"] == row["speciesId"] == choice["speciesID"], "the review records name another species")
+    if "record" in choice:
+        need(record["revision"] == int(row["revision"]), "Codex's two review files name different revisions")
+        need(all(record[f"{k}SHA256"] == row[f"{k}SHA256"] for k in ("display", "thumbnail")), "Codex's two review files name different pictures")
+        record, folder = revised(choice, record, root)
+        row = record
+    else: folder = pack
     need(record["revision"] == int(row["revision"]) == choice["revision"],
          f"r{choice['revision']} is selected but the review is at r{record['revision']}: look at it, then update selection.json")
     need(row["humanDecision"].strip().upper() not in WITHDRAWN, f"the owner's decision is {row['humanDecision']}")
@@ -77,7 +114,7 @@ def candidate(choice, pack, rows, records):
     paths, images, files = contract.file_paths(choice["speciesID"], variant, record["view"], choice["revision"]), {}, {}
     for kind in ("display", "thumbnail"):
         need(record[kind] == row[kind] == paths[kind], f"the {kind} file isn't named for this species, variant, view and revision")
-        source = pack / record[kind]
+        source = folder / record[kind]
         need(source.is_file(), f"the {kind} file is missing")
         data = source.read_bytes()
         digest = hashlib.sha256(data).hexdigest()
@@ -94,9 +131,13 @@ def candidate(choice, pack, rows, records):
         **images, "productionEligible": False}
     errors, _ = contract.validate_manifest(manifest([entry], record["style"], example=True), catalogue())
     need(not errors, "; ".join(errors))
-    entry["pilot"] = {"number": choice["id"], "source": f"{pack.name}/{choice['id']}/review.json"} | {
+    entry["pilot"] = {"number": choice["id"], "source": source_of(choice, pack)} | {
         key: record[key] for key in ("scientificQA", "technicalQA", "visualQA", "severity", "issue", "action", "technicalIssues")}
     return entry, files
+
+
+def source_of(choice, pack):
+    return "/".join(Path(choice["record"]).parts[-4:]) if "record" in choice else f"{pack.name}/{choice['id']}/review.json"
 
 
 def manifest(entries, style, example=False):
@@ -117,12 +158,14 @@ def build(selection, root=ROOT):
     for choice in sorted(selection["pilots"], key=lambda c: c["id"]):
         row, problem = rows.get(choice["id"], {}), ""
         line = {"pilot": choice["id"], "speciesID": choice["speciesID"], "revision": choice["revision"]} | {
-            k: row.get(k, "") for k in ("commonName", "scientificName", "group", "variant", "view", "display", "thumbnail", "scientificQA", "technicalQA", "visualQA", "severity", "humanDecision")}
+            k: row.get(k, "") for k in ("commonName", "scientificName", "group", "variant", "view", "display", "thumbnail", "scientificQA", "technicalQA", "visualQA", "severity", "humanDecision")} | {
+            "source": source_of(choice, pack), "decision": choice.get("decision", "")}
         try:
-            entry, new = candidate(choice, pack, rows, records)
+            entry, new = candidate(choice, pack, rows, records, root)
             entries.append(entry); files |= new
+            line |= {k: entry["pilot"][k] for k in ("scientificQA", "technicalQA", "visualQA", "severity")}
             for kind in ("display", "thumbnail"):
-                line |= {f"{kind}Width": entry[kind]["width"], f"{kind}Height": entry[kind]["height"], f"{kind}Bytes": entry[kind]["bytes"], f"{kind}SHA256": entry[kind]["sha256"]}
+                line |= {kind: entry[kind]["path"], f"{kind}Width": entry[kind]["width"], f"{kind}Height": entry[kind]["height"], f"{kind}Bytes": entry[kind]["bytes"], f"{kind}SHA256": entry[kind]["sha256"]}
         except (Blocked, OSError, KeyError, ValueError) as error:
             problem = str(error) if isinstance(error, Blocked) else f"unreadable record: {error!r}"
             problems.append(f"{choice['id']}: {problem}")
