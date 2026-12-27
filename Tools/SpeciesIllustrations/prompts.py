@@ -11,8 +11,10 @@ DATA = ROOT / "Data/SpeciesIllustrations"
 STYLES = DATA / "Styles"
 REPORT = ROOT / "Reports/IllustrationReview"
 CATALOGUE = ROOT / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
-# Only allow historical dry-run replay alongside the reviewed upstream revision.
+# Frozen CC-002 replay and the owner-authorized CX-006-R1 amendment only.
 CC002 = "80b93b74bd41677ae8096395c41463c71d0c4936342a671e30fc79b6fdbe3d5c"
+CX006_R1 = "7ed9e2fc8830a72cd3b581f60b2f33c9020a8958f382982e6e6921bcf1c31028"
+CONTRACT_DIGESTS = frozenset((CC002, CX006_R1))
 VERSION = "cx002.1"
 PROFILE = "6ea9747c3de63e6b6671b41378f0716627496bda8b478e2e095eb919a9b5a357"
 
@@ -21,7 +23,7 @@ def draft_profile():
     path = STYLES / "draft.json"
     source = ROOT / "Docs/assets/ASSET_CONTRACT.md"
     if (hashlib.sha256(path.read_bytes()).hexdigest() != PROFILE or
-            hashlib.sha256(source.read_bytes()).hexdigest() != CC002):
+            hashlib.sha256(source.read_bytes()).hexdigest() not in CONTRACT_DIGESTS):
         raise ValueError("contract changed, reconcile with Claude Code")
     return load(path)
 

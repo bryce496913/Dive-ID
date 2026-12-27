@@ -26,4 +26,5 @@ Device feedback pending. CC-004A now uses 08 r3 in Debug and proofs. All release
 [CX-006](handovers/codex/CX-006.md) offline processing complete. All 20
 processed, 188 trial files verified, none approved. CC-004A device results,
 source colour evidence and final framing pending. CX-007 not started.
-[Owner decisions applied](handovers/codex/CX-006-decisions.md). Native exceptions await shared validator support.
+[Owner decisions applied](handovers/codex/CX-006-decisions.md). [CX-006-R1](handovers/codex/CX-006-R1.md)
+implements shared native exception support. No individual exception granted.

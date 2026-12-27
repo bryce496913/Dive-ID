@@ -24,7 +24,7 @@ No iOS or device results.
 
 ## Dependencies and next action
 
-[CX-006-R1](../../requests/pending/CX-006-R1-native-exceptions.md) requests
+[CX-006-R1](../../requests/completed/CX-006-R1-native-exceptions.md) requests
 the shared contract and validator changes from Claude Code. No individual
 exception is in force. Collect matching device evidence and verified colour
 specifications. Keep all production holds. CX-007 has not started.
