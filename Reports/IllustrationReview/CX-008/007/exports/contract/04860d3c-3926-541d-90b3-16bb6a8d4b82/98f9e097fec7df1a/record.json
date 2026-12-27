@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+    "assetID": "illus:04860d3c-3926-541d-90b3-16bb6a8d4b82:adult:lateral",
+    "scientificName": "Mulloidichthys martinicus",
+    "commonName": "Yellow goatfish",
+    "master": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/native.png",
+    "nativeSHA256": "d3ffb5e3e7c2757e86bb2bb92cf561bd6ad0889f012cdd28f8f80d3d4d26d0e8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Two dorsal fins present. Folded barbels merge in profile. Verify stripe width and colour compared with vanicolensis."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/generation.json",
+    "generationSHA256": "23d3e69f56f62d6090146d38b17b99cc375fc6caddfd6edc78bbfc8cfdef951c",
+    "origin": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/generation.json",
+    "originSHA256": "23d3e69f56f62d6090146d38b17b99cc375fc6caddfd6edc78bbfc8cfdef951c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "98f9e097fec7df1af466891990798dae64f77a6dabdc0dddf9d89f5c95c54c2c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      18,
+      2154,
+      711
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 392,
+  "path": "display/04860d3c-3926-541d-90b3-16bb6a8d4b82-illus-adult-lateral-r1.webp",
+  "bytes": 77834,
+  "format": "webp",
+  "sha256": "36a73ca5a05ee381803b0cf854f72fcd1e825f68e0da2b69ea058e7efbfcb8fe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          78,
+          45,
+          971,
+          346
+        ],
+        "margins": [
+          78,
+          45,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7678571428571429
+        ],
+        "centerOffset": [
+          12.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          80,
+          47,
+          969,
+          344
+        ],
+        "margins": [
+          80,
+          47,
+          55,
+          48
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.7576530612244898
+        ],
+        "centerOffset": [
+          12.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          48,
+          968,
+          343
+        ],
+        "margins": [
+          80,
+          48,
+          56,
+          49
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7525510204081632
+        ],
+        "centerOffset": [
+          12.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 39,
+    "enclosedTransparent": 2009,
+    "faint": 3468,
+    "possibleMatte": 918
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0138,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:08.737687+00:00"
+}

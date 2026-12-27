@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6c4a07c6-f2ff-5103-9a4a-f6775b876a3d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c4a07c6-f2ff-5103-9a4a-f6775b876a3d",
+    "assetID": "illus:6c4a07c6-f2ff-5103-9a4a-f6775b876a3d:adult:lateral",
+    "scientificName": "Mulloidichthys vanicolensis",
+    "commonName": "Yellowfin goatfish",
+    "master": "Reports/IllustrationReview/CX-008/007/6c4a07c6-f2ff-5103-9a4a-f6775b876a3d/native.png",
+    "nativeSHA256": "825af7e223bd832d46e45f9dddd6db9b1b6d1adbe6cef4b9a53ee4b828cf6415",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Paired barbels visible. Verify dorsal counts, yellow extent and stripe position against martinicus."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/6c4a07c6-f2ff-5103-9a4a-f6775b876a3d/generation.json",
+    "generationSHA256": "29e643d291a0831a4580c16375f1c25dc90a4a58301884a07e3e9b19e45cb086",
+    "origin": "Reports/IllustrationReview/CX-008/007/6c4a07c6-f2ff-5103-9a4a-f6775b876a3d/generation.json",
+    "originSHA256": "29e643d291a0831a4580c16375f1c25dc90a4a58301884a07e3e9b19e45cb086"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "30f8921790d209e614936491983f025b0352792d23f03dc33f6faffcbeefc738",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      77,
+      3,
+      2171,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 413,
+  "path": "display/6c4a07c6-f2ff-5103-9a4a-f6775b876a3d-illus-adult-lateral-r1.webp",
+  "bytes": 78502,
+  "format": "webp",
+  "sha256": "be25d23bba758a55c29bb218136398b0ed6223aa069efa00629e0d558a5e5ef7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          52,
+          956,
+          360
+        ],
+        "margins": [
+          45,
+          52,
+          68,
+          53
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7457627118644068
+        ],
+        "centerOffset": [
+          -11.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          47,
+          54,
+          954,
+          357
+        ],
+        "margins": [
+          47,
+          54,
+          70,
+          56
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.7336561743341404
+        ],
+        "centerOffset": [
+          -11.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          55,
+          953,
+          356
+        ],
+        "margins": [
+          48,
+          55,
+          71,
+          57
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7288135593220338
+        ],
+        "centerOffset": [
+          -11.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 127,
+    "enclosedTransparent": 1796,
+    "faint": 4710,
+    "possibleMatte": 519
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6281,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:09.150529+00:00"
+}

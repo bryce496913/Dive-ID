@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6c74fd36-e41b-5717-a03a-1883a8333b7d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c74fd36-e41b-5717-a03a-1883a8333b7d",
+    "assetID": "illus:6c74fd36-e41b-5717-a03a-1883a8333b7d:adult:lateral",
+    "scientificName": "Pomadasys striatus",
+    "commonName": "Striped grunter",
+    "master": "Reports/IllustrationReview/CX-008/007/6c74fd36-e41b-5717-a03a-1883a8333b7d/native.png",
+    "nativeSHA256": "2bb77f30b5a31d9656369bf4cf665eb24b4d4424982b9494dd283636317d0d95",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check eye stripe termination, mouth length and yellow saturation against side view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/6c74fd36-e41b-5717-a03a-1883a8333b7d/generation.json",
+    "generationSHA256": "fd89eacdd45f890e98673972f6b5c44dbf761533125dd2af7430a36f81f44ef1",
+    "origin": "Reports/IllustrationReview/CX-008/007/6c74fd36-e41b-5717-a03a-1883a8333b7d/generation.json",
+    "originSHA256": "fd89eacdd45f890e98673972f6b5c44dbf761533125dd2af7430a36f81f44ef1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "374f481da06df5e5e50a853e6b7d82401a32c9ab2d1cb30c2db4d41b8cc4737f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      0,
+      1758,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 571,
+  "path": "display/6c74fd36-e41b-5717-a03a-1883a8333b7d-illus-adult-lateral-r1.webp",
+  "bytes": 143644,
+  "format": "webp",
+  "sha256": "f7ce3a053e93524631d378e12fc9d9dc05975340ed24eeca41e22a0bac68cf2c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          55,
+          978,
+          519
+        ],
+        "margins": [
+          45,
+          55,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8126094570928196
+        ],
+        "centerOffset": [
+          -0.5,
+          1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          60,
+          975,
+          512
+        ],
+        "margins": [
+          47,
+          60,
+          49,
+          59
+        ],
+        "occupancy": [
+          0.90625,
+          0.7915936952714536
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          61,
+          974,
+          511
+        ],
+        "margins": [
+          48,
+          61,
+          50,
+          60
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7880910683012259
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 163,
+    "outsideLargest": 695,
+    "enclosedTransparent": 2255,
+    "faint": 7502,
+    "possibleMatte": 1884
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6637,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:08.330737+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "bb67ee89-ae7d-540c-94df-bb7fb5676102",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bb67ee89-ae7d-540c-94df-bb7fb5676102",
+    "assetID": "illus:bb67ee89-ae7d-540c-94df-bb7fb5676102:adult:lateral",
+    "scientificName": "Plectorhinchus plagiodesmus",
+    "commonName": "Barred rubberlip",
+    "master": "Reports/IllustrationReview/CX-008/007/bb67ee89-ae7d-540c-94df-bb7fb5676102/native.png",
+    "nativeSHA256": "dc69dada77eaf6d219194b6dd1c1ef0a70b4e6b7c48ec4f96058b541e4d81ef0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar slope and number against a level lateral view. Dorsal appears paler than archived fish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/bb67ee89-ae7d-540c-94df-bb7fb5676102/generation.json",
+    "generationSHA256": "4e4f3e3e489bf89beef31519d730e2948991d77c53b4d6f8d930f8a418b71261",
+    "origin": "Reports/IllustrationReview/CX-008/007/bb67ee89-ae7d-540c-94df-bb7fb5676102/generation.json",
+    "originSHA256": "4e4f3e3e489bf89beef31519d730e2948991d77c53b4d6f8d930f8a418b71261"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "35fe51d3d64d2d3e2103ba217c36550058fcabc547e4d4aa5f51558f8b75bd59",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/bb67ee89-ae7d-540c-94df-bb7fb5676102-illus-adult-lateral-r1.webp",
+  "bytes": 142170,
+  "format": "webp",
+  "sha256": "b9d8fb707f8f93803ea6518f118251749591729151b98e6d7e4957a286e261fe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          513
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8354203935599285
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          63,
+          963,
+          503
+        ],
+        "margins": [
+          70,
+          63,
+          61,
+          56
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7871198568872988
+        ],
+        "centerOffset": [
+          4.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          64,
+          962,
+          502
+        ],
+        "margins": [
+          71,
+          64,
+          62,
+          57
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7835420393559929
+        ],
+        "centerOffset": [
+          4.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 559,
+    "outsideLargest": 3197,
+    "enclosedTransparent": 2407,
+    "faint": 11496,
+    "possibleMatte": 8290
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2154,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:06.322832+00:00"
+}
