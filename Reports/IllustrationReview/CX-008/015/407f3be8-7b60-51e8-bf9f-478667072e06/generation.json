@@ -1,0 +1,77 @@
+{
+  "speciesId": "407f3be8-7b60-51e8-bf9f-478667072e06",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5111",
+    "inaturalist:photo:38379775"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nDascyllus melanurus (Blacktail humbug), 407f3be8-7b60-51e8-bf9f-478667072e06. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 8 cm total length. Recorded at depths of 1–68 m.\n\nG — Biology\nadult. High short white body with three strong black vertical bands, first through eye, second broad under mid dorsal into pelvic and third across rear body into anal. Separate black caudal blade with fine white outer rim after pale narrow stalk. Black pointed pelvic with fine blue edge. Not a white-tailed humbug. Dorsal fin: 12 spines, 12–13 soft rays. Anal fin: 2 spines, 12–13 soft rays. Black pelvic fins\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "e1437f2a4980e5b7d9921185936b7bb791723a0a5bbacc33c10c03214d98f309",
+  "appearanceSHA256": "938820a386665bbcddb94f078c52f0c45ee1573200707c519b43a8b6b251e11c",
+  "identitySHA256": "c26e52f5a5407b97d36f76a48f78a0045344fd012d0d3699adcfeda6079d59eb",
+  "promptSHA256": "968dc7e9b765b3d80ee2ca54c3acbba96aa4c6fda9668a5fe13696cc550b757a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Jascyllus melanurus."
+  ],
+  "study": {
+    "speciesId": "407f3be8-7b60-51e8-bf9f-478667072e06",
+    "scientificName": "Dascyllus melanurus",
+    "commonName": "Blacktail humbug",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. High short white body with three strong black vertical bands, first through eye, second broad under mid dorsal into pelvic and third across rear body into anal. Separate black caudal blade with fine white outer rim after pale narrow stalk. Black pointed pelvic with fine blue edge. Not a white-tailed humbug. Dorsal fin: 12 spines, 12–13 soft rays. Anal fin: 2 spines, 12–13 soft rays. Black pelvic fins",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5111",
+      "inaturalist:photo:38379775"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/407f3be8-7b60-51e8-bf9f-478667072e06-inat-38379775.jpg",
+  "photoSHA256": "ba4dea9f36e15c47d115de487c11cb5bdedb823ae9ccb8e231f40b8274bc73d4",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/015/407f3be8-7b60-51e8-bf9f-478667072e06/native.png",
+    "sha256": "198af91096b0a0d2015dca0c40119a55baf6c3367f8c81906c9a93ae902835bf"
+  }
+}

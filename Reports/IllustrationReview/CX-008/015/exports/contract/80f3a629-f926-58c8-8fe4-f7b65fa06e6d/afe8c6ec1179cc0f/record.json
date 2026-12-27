@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "80f3a629-f926-58c8-8fe4-f7b65fa06e6d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "80f3a629-f926-58c8-8fe4-f7b65fa06e6d",
+    "assetID": "illus:80f3a629-f926-58c8-8fe4-f7b65fa06e6d:adult:lateral",
+    "scientificName": "Dischistodus pseudochrysopoecilus",
+    "commonName": "Monarch damsel",
+    "master": "Reports/IllustrationReview/CX-008/015/80f3a629-f926-58c8-8fe4-f7b65fa06e6d/native.png",
+    "nativeSHA256": "57a42ea2ec1e66d5ee55f6c5181a1e3ead436c713b2935d51fb96f0501007b81",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot appears smaller than in reference. Verify tail and cheek shades."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/80f3a629-f926-58c8-8fe4-f7b65fa06e6d/generation.json",
+    "generationSHA256": "3265fa7c91f55ea240a0bc2895100e0250b0ade66b4cd0ac8443a78e6cdcb11d",
+    "origin": "Reports/IllustrationReview/CX-008/015/80f3a629-f926-58c8-8fe4-f7b65fa06e6d/generation.json",
+    "originSHA256": "3265fa7c91f55ea240a0bc2895100e0250b0ade66b4cd0ac8443a78e6cdcb11d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "afe8c6ec1179cc0fb48bf737b9ee70af2956abfcc5e66ef80da4e82b93f02ae1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1748,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/80f3a629-f926-58c8-8fe4-f7b65fa06e6d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12532,
+  "format": "webp",
+  "sha256": "0b1861653f8ae45b2afee8952f6215104cce5f1d7baa587b548f53eaad74557b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          13,
+          243,
+          128
+        ],
+        "margins": [
+          17,
+          13,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8273381294964028
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          15,
+          241,
+          126
+        ],
+        "margins": [
+          19,
+          15,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          241,
+          125
+        ],
+        "margins": [
+          19,
+          15,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 36,
+    "outsideLargest": 284,
+    "enclosedTransparent": 410,
+    "faint": 898,
+    "possibleMatte": 387
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5427,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:20:41.115562+00:00"
+}

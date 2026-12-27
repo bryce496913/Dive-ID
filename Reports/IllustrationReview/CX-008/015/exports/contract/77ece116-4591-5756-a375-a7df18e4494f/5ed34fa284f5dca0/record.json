@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "77ece116-4591-5756-a375-a7df18e4494f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "77ece116-4591-5756-a375-a7df18e4494f",
+    "assetID": "illus:77ece116-4591-5756-a375-a7df18e4494f:adult:lateral",
+    "scientificName": "Dischistodus chrysopoecilus",
+    "commonName": "White-spot damsel",
+    "master": "Reports/IllustrationReview/CX-008/015/77ece116-4591-5756-a375-a7df18e4494f/native.png",
+    "nativeSHA256": "38106ddeb264269f060ecdf755446054cd0d367d4e03efeef60abbbbf6d36b70",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White patch present. Check position and warm cast on dark trunk against monarch damsel."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/77ece116-4591-5756-a375-a7df18e4494f/generation.json",
+    "generationSHA256": "bce527f5ffb5a631404a0d44215fc0811ae14e87a1c32de9a28c773e0b98ac9a",
+    "origin": "Reports/IllustrationReview/CX-008/015/77ece116-4591-5756-a375-a7df18e4494f/generation.json",
+    "originSHA256": "bce527f5ffb5a631404a0d44215fc0811ae14e87a1c32de9a28c773e0b98ac9a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5ed34fa284f5dca09d712247920ccec28bd576069fe34b8a8219d4a5b3754474",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1510,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 705,
+  "path": "display/77ece116-4591-5756-a375-a7df18e4494f-illus-adult-lateral-r1.webp",
+  "bytes": 131734,
+  "format": "webp",
+  "sha256": "d0f0fedf67972503818ca4366931606b1b761c43478b77579157c0eac4c7a9b5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          979,
+          654
+        ],
+        "margins": [
+          46,
+          47,
+          45,
+          51
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8609929078014185
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          86,
+          976,
+          637
+        ],
+        "margins": [
+          74,
+          86,
+          48,
+          68
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7815602836879433
+        ],
+        "centerOffset": [
+          13.0,
+          9.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          87,
+          976,
+          635
+        ],
+        "margins": [
+          74,
+          87,
+          48,
+          70
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7773049645390071
+        ],
+        "centerOffset": [
+          13.0,
+          8.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 163,
+    "outsideLargest": 557,
+    "enclosedTransparent": 2065,
+    "faint": 6384,
+    "possibleMatte": 4221
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9837,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:20:40.498175+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "speciesId": "32b4d3dd-8e04-5e64-b6cd-65a76c60bb73",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12457",
+    "inaturalist:photo:434345095"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNeoglyphidodon crossi (Cross' damsel), 32b4d3dd-8e04-5e64-b6cd-65a76c60bb73. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 10 cm standard length. Recorded at depths of 1–12 m.\n\nG — Biology\nadult. Dark olive brown damselfish with golden eye ring, subtle darker scale margins and small blunt muzzle. Long continuous low dorsal. Dark anal and sharply pointed dark pelvic fins. Dark slightly notched tail. Narrow pale slit near rear tip of dark anal fin, no pale body marking. Subtle blue edging. Keep markings subdued. Dorsal fin: 13 spines, 14–16 soft rays. Anal fin: 2 spines, 13–14 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "dde87a9f2bbcfcc64c5a323524e1b97df5092217396c667a9a8a797323f9ed92",
+  "appearanceSHA256": "8697199bd39be7e22e72ae6dd3ad6ce1a45fb6551a8907ca4b3e6bd8b38e1fa5",
+  "identitySHA256": "03855c9cf3f5bce97dde23d7188b3f59950df8397a0772bcfcea5894e14af821",
+  "promptSHA256": "ec92f0b40bb05cf56f29f450ef9a49220cd5c8f15c55d0e0e4c1ac02bd514da5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: blue and orange; stripes."
+  ],
+  "study": {
+    "speciesId": "32b4d3dd-8e04-5e64-b6cd-65a76c60bb73",
+    "scientificName": "Neoglyphidodon crossi",
+    "commonName": "Cross' damsel",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Dark olive brown damselfish with golden eye ring, subtle darker scale margins and small blunt muzzle. Long continuous low dorsal. Dark anal and sharply pointed dark pelvic fins. Dark slightly notched tail. Narrow pale slit near rear tip of dark anal fin, no pale body marking. Subtle blue edging. Keep markings subdued. Dorsal fin: 13 spines, 14–16 soft rays. Anal fin: 2 spines, 13–14 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:12457",
+      "inaturalist:photo:434345095"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/32b4d3dd-8e04-5e64-b6cd-65a76c60bb73-inat-434345095.jpg",
+  "photoSHA256": "010e8a10a75491ed3185406222219f5634f3c47a8af0868c4607d209f0a405d2",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/015/32b4d3dd-8e04-5e64-b6cd-65a76c60bb73/native.png",
+    "sha256": "32236752aa67a800f08482f2520dbcc20282dcf5da8a603a5fec974c4ec30f99"
+  }
+}
