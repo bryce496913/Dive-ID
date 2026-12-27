@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e12d3b93-567b-51ee-8a9a-0b8dcfccff33",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e12d3b93-567b-51ee-8a9a-0b8dcfccff33",
+    "assetID": "illus:e12d3b93-567b-51ee-8a9a-0b8dcfccff33:adult:lateral",
+    "scientificName": "Plectorhinchus gaterinus",
+    "commonName": "Blackspotted rubberlip",
+    "master": "Reports/IllustrationReview/CX-008/006/e12d3b93-567b-51ee-8a9a-0b8dcfccff33/native.png",
+    "nativeSHA256": "9edd6a20940e5ae401233e0530923717714c7df057c10f21c3af1bd95a3dd848",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot gradient present. Check yellow extent on pelvic and anal fins and distribution on forehead."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/e12d3b93-567b-51ee-8a9a-0b8dcfccff33/generation.json",
+    "generationSHA256": "3c4602c17eb0208553103780ca52c1215a7f9ae4731d0f50d1345796329738e7",
+    "origin": "Reports/IllustrationReview/CX-008/006/e12d3b93-567b-51ee-8a9a-0b8dcfccff33/generation.json",
+    "originSHA256": "3c4602c17eb0208553103780ca52c1215a7f9ae4731d0f50d1345796329738e7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fa189b1e0f8b1b4bbd7ce8901eeff1061640b82fc79929e19fe14289d8acdfc5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/e12d3b93-567b-51ee-8a9a-0b8dcfccff33-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15244,
+  "format": "webp",
+  "sha256": "654e970c5b630b29854cbd66f28f17a5f62f8b1e2fbadedeb087b970bd795e67",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          244,
+          129
+        ],
+        "margins": [
+          14,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          242,
+          127
+        ],
+        "margins": [
+          16,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          16,
+          14,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 81,
+    "enclosedTransparent": 498,
+    "faint": 743,
+    "possibleMatte": 153
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0268,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:58.496236+00:00"
+}

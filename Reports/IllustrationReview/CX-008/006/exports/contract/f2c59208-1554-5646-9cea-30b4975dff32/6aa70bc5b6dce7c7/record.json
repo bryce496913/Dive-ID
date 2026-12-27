@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f2c59208-1554-5646-9cea-30b4975dff32",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f2c59208-1554-5646-9cea-30b4975dff32",
+    "assetID": "illus:f2c59208-1554-5646-9cea-30b4975dff32:adult:lateral",
+    "scientificName": "Haemulon flaviguttatum",
+    "commonName": "Yellowspotted grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/f2c59208-1554-5646-9cea-30b4975dff32/native.png",
+    "nativeSHA256": "53806bcf75e6bbc4940e5148a856ff1ab419f6642686de8d2022473e82d0fee3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail spot matches. Check spot spacing, fin yellow and depth against an adult in profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/f2c59208-1554-5646-9cea-30b4975dff32/generation.json",
+    "generationSHA256": "45d425a44cfad9ce48d9a74fee126dd67f2f0313d18e9a8e847289b4cfab54f3",
+    "origin": "Reports/IllustrationReview/CX-008/006/f2c59208-1554-5646-9cea-30b4975dff32/generation.json",
+    "originSHA256": "45d425a44cfad9ce48d9a74fee126dd67f2f0313d18e9a8e847289b4cfab54f3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6aa70bc5b6dce7c7139d6c94a207d92afd63071d0a1835fbe5c595f5f57c77d6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      10,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f2c59208-1554-5646-9cea-30b4975dff32-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13570,
+  "format": "webp",
+  "sha256": "caa67ad4976815412ea07b095c48e0ebb56d15e79a1eeb73ec3a46fae9c8db9b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          246,
+          128
+        ],
+        "margins": [
+          12,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8489208633093526
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          243,
+          125
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 445,
+    "faint": 707,
+    "possibleMatte": 166
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.0928,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:53.237438+00:00"
+}

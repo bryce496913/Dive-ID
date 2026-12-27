@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "dbd67381-5934-56e9-9075-7ae2aedfe2af",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "dbd67381-5934-56e9-9075-7ae2aedfe2af",
+    "assetID": "illus:dbd67381-5934-56e9-9075-7ae2aedfe2af:adult:lateral",
+    "scientificName": "Haemulon striatum",
+    "commonName": "Striped grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/dbd67381-5934-56e9-9075-7ae2aedfe2af/native.png",
+    "nativeSHA256": "20614086a50abaada86b3787c1991d5cd6b611202f448b8003d83913982995ea",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Slender outline and gold lines present. Check stripe count, eye crossing and relative body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/dbd67381-5934-56e9-9075-7ae2aedfe2af/generation.json",
+    "generationSHA256": "0dd3a0c51191955514be297c2aa49c466fb54ff3d0c8fea6b90c78c48a58581e",
+    "origin": "Reports/IllustrationReview/CX-008/006/dbd67381-5934-56e9-9075-7ae2aedfe2af/generation.json",
+    "originSHA256": "0dd3a0c51191955514be297c2aa49c466fb54ff3d0c8fea6b90c78c48a58581e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3c363d4e69c37ebed8232f4deca8a5710bb2f586737d6fb66cbd5244853670fb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/dbd67381-5934-56e9-9075-7ae2aedfe2af-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11246,
+  "format": "webp",
+  "sha256": "dfba9455bce1e4f8fe862d3b3fa16a31aa3fb2744ab89c7affdecded5fb9b3af",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          13,
+          243,
+          123
+        ],
+        "margins": [
+          17,
+          13,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          21,
+          241,
+          121
+        ],
+        "margins": [
+          19,
+          21,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7194244604316546
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          22,
+          240,
+          120
+        ],
+        "margins": [
+          19,
+          22,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7050359712230215
+        ],
+        "centerOffset": [
+          1.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 34,
+    "enclosedTransparent": 420,
+    "faint": 685,
+    "possibleMatte": 172
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.1488,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:56.564608+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "cc54c78a-c397-56bc-9e95-cc7ca5a83b87",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cc54c78a-c397-56bc-9e95-cc7ca5a83b87",
+    "assetID": "illus:cc54c78a-c397-56bc-9e95-cc7ca5a83b87:adult:lateral",
+    "scientificName": "Haemulon sciurus",
+    "commonName": "Bluestriped grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/native.png",
+    "nativeSHA256": "02137450227f12b4e27eaaa173c87073ec041e9a562161b4a231086b37864210",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe contrast reads well. Dorsal looks more yellow than dark. Resolve conflicting dorsal flags before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/generation.json",
+    "generationSHA256": "ed2669770055584486f7d1754df7f7f717903d0ab60f12be1529169ca21c17ac",
+    "origin": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/generation.json",
+    "originSHA256": "ed2669770055584486f7d1754df7f7f717903d0ab60f12be1529169ca21c17ac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "53bcf05c8d99459cf865ac0e507c36b2d36bbdd3db84d6515db4e358031e5b4a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/cc54c78a-c397-56bc-9e95-cc7ca5a83b87-illus-adult-lateral-r1.webp",
+  "bytes": 144266,
+  "format": "webp",
+  "sha256": "640111405b4417721719821b8fda7d83565ba08225f18ca392ebd716812bd3dc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          515
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8360071301247772
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          56,
+          977,
+          509
+        ],
+        "margins": [
+          68,
+          56,
+          47,
+          52
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.8074866310160428
+        ],
+        "centerOffset": [
+          10.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          57,
+          976,
+          509
+        ],
+        "margins": [
+          69,
+          57,
+          48,
+          52
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.8057040998217468
+        ],
+        "centerOffset": [
+          10.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 447,
+    "outsideLargest": 3572,
+    "enclosedTransparent": 2318,
+    "faint": 11370,
+    "possibleMatte": 5116
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.9986,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:55.874125+00:00"
+}

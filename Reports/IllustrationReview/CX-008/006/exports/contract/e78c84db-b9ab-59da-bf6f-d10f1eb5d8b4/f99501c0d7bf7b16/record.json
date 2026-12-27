@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4",
+    "assetID": "illus:e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4:adult:lateral",
+    "scientificName": "Haemulon melanurum",
+    "commonName": "Cottonwick grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4/native.png",
+    "nativeSHA256": "36d6811979b3e4224304589071d98fa01dedf3000825a49dfe015dc3aa737421",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dark wedge and pale edges read clearly. Verify maturity and tail fork depth against larger specimens."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4/generation.json",
+    "generationSHA256": "cfa320ce5d255da5204a3c0866ac6bb98c3bbaa25a07456c6406305eddda827a",
+    "origin": "Reports/IllustrationReview/CX-008/006/e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4/generation.json",
+    "originSHA256": "cfa320ce5d255da5204a3c0866ac6bb98c3bbaa25a07456c6406305eddda827a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f99501c0d7bf7b1670b706bf9b99911481a81d89dadf988e46ce6671e06e2150",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/e78c84db-b9ab-59da-bf6f-d10f1eb5d8b4-illus-adult-lateral-r1.webp",
+  "bytes": 122318,
+  "format": "webp",
+  "sha256": "effdeeb52c95c511fb38b020c875c570ffe59f4dafa2afb3ff0c1e8636454664",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          977,
+          513
+        ],
+        "margins": [
+          46,
+          47,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8336314847942755
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          60,
+          973,
+          494
+        ],
+        "margins": [
+          59,
+          60,
+          51,
+          65
+        ],
+        "occupancy": [
+          0.892578125,
+          0.776386404293381
+        ],
+        "centerOffset": [
+          4.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          60,
+          61,
+          972,
+          494
+        ],
+        "margins": [
+          60,
+          61,
+          52,
+          65
+        ],
+        "occupancy": [
+          0.890625,
+          0.774597495527728
+        ],
+        "centerOffset": [
+          4.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 177,
+    "outsideLargest": 495,
+    "enclosedTransparent": 2082,
+    "faint": 6957,
+    "possibleMatte": 4149
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8132,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:54.473709+00:00"
+}
