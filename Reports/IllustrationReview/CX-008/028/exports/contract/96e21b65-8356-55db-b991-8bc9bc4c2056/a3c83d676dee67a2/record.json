@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "96e21b65-8356-55db-b991-8bc9bc4c2056",
+    "variant": "adult",
+    "group": "eel",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96e21b65-8356-55db-b991-8bc9bc4c2056",
+    "assetID": "illus:96e21b65-8356-55db-b991-8bc9bc4c2056:adult:lateral",
+    "scientificName": "Myrichthys magnificus",
+    "commonName": "Magnificent snake eel",
+    "master": "Reports/IllustrationReview/CX-008/028/96e21b65-8356-55db-b991-8bc9bc4c2056/native.png",
+    "nativeSHA256": "8d33ae26f4fb6236ba71eddedec69e8be9e64c28c95994809678dcae09ecb461",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Staggered blotches visible. Body appears deep and head large versus archive. Verify proportions and spot count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/028/96e21b65-8356-55db-b991-8bc9bc4c2056/generation.json",
+    "generationSHA256": "650562eca690fcbb65e1e5e5ec7fac3212362c715a8c2d8f14ee0bc07a014730",
+    "origin": "Reports/IllustrationReview/CX-008/028/96e21b65-8356-55db-b991-8bc9bc4c2056/generation.json",
+    "originSHA256": "650562eca690fcbb65e1e5e5ec7fac3212362c715a8c2d8f14ee0bc07a014730"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a3c83d676dee67a27d9028b7438c12c908036cc8b70c29e85f7ddf970f99cdac",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      2124,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/96e21b65-8356-55db-b991-8bc9bc4c2056-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6156,
+  "format": "webp",
+  "sha256": "2f53eb87c53447b2795930641beb9e3dd1744d0cb0059e6aff99e60b34034f53",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          30,
+          246,
+          84
+        ],
+        "margins": [
+          15,
+          30,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.90234375,
+          0.54
+        ],
+        "centerOffset": [
+          2.5,
+          7.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          33,
+          244,
+          65
+        ],
+        "margins": [
+          17,
+          33,
+          12,
+          35
+        ],
+        "occupancy": [
+          0.88671875,
+          0.32
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          34,
+          243,
+          65
+        ],
+        "margins": [
+          18,
+          34,
+          13,
+          35
+        ],
+        "occupancy": [
+          0.87890625,
+          0.31
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 70,
+    "enclosedTransparent": 242,
+    "faint": 481,
+    "possibleMatte": 102
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0562,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:53:16.871007+00:00"
+}

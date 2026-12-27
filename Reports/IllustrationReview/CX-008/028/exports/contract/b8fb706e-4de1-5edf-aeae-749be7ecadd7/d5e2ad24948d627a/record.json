@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b8fb706e-4de1-5edf-aeae-749be7ecadd7",
+    "variant": "adult",
+    "group": "eel",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b8fb706e-4de1-5edf-aeae-749be7ecadd7",
+    "assetID": "illus:b8fb706e-4de1-5edf-aeae-749be7ecadd7:adult:lateral",
+    "scientificName": "Leiuranus semicinctus",
+    "commonName": "Saddled snake-eel",
+    "master": "Reports/IllustrationReview/CX-008/028/b8fb706e-4de1-5edf-aeae-749be7ecadd7/native.png",
+    "nativeSHA256": "4a50ceea367bdd05da534cab84488a0dbdef0badc84b75cb7fa31ffc3144785e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pointed tip and small pectoral present. Verify saddle count and length relative to body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/028/b8fb706e-4de1-5edf-aeae-749be7ecadd7/generation.json",
+    "generationSHA256": "8e527f5cca22f01a1fd154e803522fc8d1f9b98f47d4921d1b60bfe85c58db2f",
+    "origin": "Reports/IllustrationReview/CX-008/028/b8fb706e-4de1-5edf-aeae-749be7ecadd7/generation.json",
+    "originSHA256": "8e527f5cca22f01a1fd154e803522fc8d1f9b98f47d4921d1b60bfe85c58db2f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d5e2ad24948d627a42deb4cdb53c75adcee35291c5a31b884d3e51393de025b3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      2162,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/b8fb706e-4de1-5edf-aeae-749be7ecadd7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5462,
+  "format": "webp",
+  "sha256": "f30ee0c11558f1586e1a386afb8fd9d3443dd5ab59b5839002ddda73e3f39ffd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          21,
+          242,
+          86
+        ],
+        "margins": [
+          15,
+          21,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6565656565656566
+        ],
+        "centerOffset": [
+          0.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          38,
+          240,
+          64
+        ],
+        "margins": [
+          17,
+          38,
+          16,
+          35
+        ],
+        "occupancy": [
+          0.87109375,
+          0.26262626262626265
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          39,
+          239,
+          63
+        ],
+        "margins": [
+          18,
+          39,
+          17,
+          36
+        ],
+        "occupancy": [
+          0.86328125,
+          0.24242424242424243
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 189,
+    "enclosedTransparent": 172,
+    "faint": 609,
+    "possibleMatte": 238
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6194,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:53:16.122445+00:00"
+}
