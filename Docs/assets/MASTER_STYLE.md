@@ -122,3 +122,11 @@ prompt differences, alpha and size checks, drift and independent scientific
 review. Change one instruction at a time, preferring target-local fixes.
 Require explicit owner confirmation before replacing the prior workflow.
 No group example supersedes the collection master.
+
+## CX-008 acceptance
+
+[D-CX-05](../../coordination/DECISIONS.md#d-cx-05--cx-008-owner-decision--2026-12-27)
+retains all 20 current pilots including Red Lionfish r3. Keep the default
+row size, picture and app plate, including current Mandarinfish and Spotted
+Seahorse positioning. The original B reference remains primary. The matching
+accepted pilot may guide group presentation. Never transfer its biology.

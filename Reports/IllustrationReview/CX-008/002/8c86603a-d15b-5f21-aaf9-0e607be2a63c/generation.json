@@ -1,0 +1,76 @@
+{
+  "speciesId": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:67937",
+    "inaturalist:photo:625228389"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nApogon ceramensis (Mangrove cardinalfish), 8c86603a-d15b-5f21-aaf9-0e607be2a63c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Apogonidae (cardinalfishes), recorded from the Pacific Ocean. Reaches about 8 cm total length. Recorded at depths of 0–3 m.\n\nG — Biology\nAdult compressed translucent silver cardinalfish, prominent dark eye with bright silver ring, short pointed head with slanted mouth, faint narrow yellowish silver stripe down the side, small black dot at slender tail base. Two separate triangular nearly clear dorsal fins, wide clear forked caudal fin, clear pelvic and triangular anal fins. No broad yellow field as in five-lined cardinalfish. Dorsal fin: 7 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "962fab0fadb02108bfda0ff950e5fb68f6038988d3aee20b6e25d62ba159e05c",
+  "appearanceSHA256": "3a6dc6e41bf85aac5e0750b93f65365a2372ccd4219dd7544cb36239920857ec",
+  "identitySHA256": "44bf9d7d4b1da88f3d894517f9ca2e3250eeb53449e960cad8d40047331d8119",
+  "promptSHA256": "f4fabe7122cc7304c50b1823d01a4ff78e5cf08fe2deea5069f75fb81934273f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Female: black; spots."
+  ],
+  "study": {
+    "speciesId": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+    "scientificName": "Apogon ceramensis",
+    "commonName": "Mangrove cardinalfish",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult compressed translucent silver cardinalfish, prominent dark eye with bright silver ring, short pointed head with slanted mouth, faint narrow yellowish silver stripe down the side, small black dot at slender tail base. Two separate triangular nearly clear dorsal fins, wide clear forked caudal fin, clear pelvic and triangular anal fins. No broad yellow field as in five-lined cardinalfish. Dorsal fin: 7 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays",
+    "reviewEvidence": "Export and archived photograph reviewed by AI",
+    "evidence": [
+      "FishBase:SpecCode:67937",
+      "inaturalist:photo:625228389"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/8c86603a-d15b-5f21-aaf9-0e607be2a63c-inat-625228389.jpg",
+  "photoSHA256": "0ae491e66b23e2cac02d4c7037567cf3b6e6a598cdf99aa252516aa3209e8ac4",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/002/8c86603a-d15b-5f21-aaf9-0e607be2a63c/native.png",
+    "sha256": "13a91278b7c2aa5f3ea93daac354b984eddaf9622025ecab49dab92b545640b6"
+  }
+}

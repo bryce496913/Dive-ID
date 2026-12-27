@@ -1,0 +1,82 @@
+{
+  "speciesId": "1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/001/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659/native.png",
+      "sha256": "6b767e21866d1fcb6c46d140f4c4c369c0d1f38fa042d38318eae66e42f95065",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1257",
+    "inaturalist:photo:254822213"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAcanthurus leucosternon (Powderblue surgeonfish), 1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian Ocean. Reaches about 54 cm total length. Recorded at depths of 0–25 m.\n\nG — Biology\nAdult powder blue surgeonfish. Powder sky-blue oval body, solid black face and snout, distinct white throat bib beneath mask. Continuous lemon-yellow dorsal reaching yellow upper peduncle. Whitish pale blue anal and pelvic fins. Nearly straight-edged pale white tail with broad black crescent bands, dark upper and lower tips. Unlike A. nigricans blue flank and large white throat, no isolated cheek spot. Dorsal fin: 9 spines, 28–30 soft rays. Anal fin: 3 spines, 23–26 soft rays. Yellow dorsal fin. White anal and pelvic fins. White tail. Sharp spine on each side of the tail base\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n\nEDIT ONLY the caudal fin in image 3, the earlier candidate. Preserve entire rest of body and style exactly. Add a slender black curved vertical band along BASE of white tail immediately after yellow peduncle and a second narrow black vertical stripe near trailing edge, leaving white between. Keep existing black tips. No other changes. No background.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "06843a4f5583a30de401563c645e88ceb445db2d39a3195962acaaa276c8d2d4",
+  "appearanceSHA256": "411799dad405ce7689626ca3b043846f2fe68f84e1e361d9f88cbac46fb38544",
+  "identitySHA256": "d8fd65255e43661be589711ef693acebaf3db4d1c329b203bd61bff5f52fbcf4",
+  "promptSHA256": "5f9c021b3054d669634f2a14ab2d99698d6aef46eafb429bbf5afc9b16bda90e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659",
+    "scientificName": "Acanthurus leucosternon",
+    "commonName": "Powderblue surgeonfish",
+    "group": "tang",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult powder blue surgeonfish. Powder sky-blue oval body, solid black face and snout, distinct white throat bib beneath mask. Continuous lemon-yellow dorsal reaching yellow upper peduncle. Whitish pale blue anal and pelvic fins. Nearly straight-edged pale white tail with broad black crescent bands, dark upper and lower tips. Unlike A. nigricans blue flank and large white throat, no isolated cheek spot. Dorsal fin: 9 spines, 28–30 soft rays. Anal fin: 3 spines, 23–26 soft rays. Yellow dorsal fin. White anal and pelvic fins. White tail. Sharp spine on each side of the tail base",
+    "reviewEvidence": "Catalogue and archived photo comparison, AI assisted",
+    "evidence": [
+      "FishBase:SpecCode:1257",
+      "inaturalist:photo:254822213"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 owner instruction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    }
+  },
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659-inat-254822213.jpg",
+  "photoSHA256": "7316291922b8307f8b54847d1e2419a3e679a4d29656af7179bce86a4f5d9b3e",
+  "limitations": "Photo is a single observation. Sex, location-specific variation and exact meristics unresolved; use ordinary adult, no breeding display. FishBase traits via existing export.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Compare photo 254822213: r1 omits black bands delimiting white tail field.",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/001/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659/r2/native.png",
+    "sha256": "8e042cbf170907e7aa83f6a837ac416a6bd401816fbea800a7ed6e8fd9472e02"
+  }
+}

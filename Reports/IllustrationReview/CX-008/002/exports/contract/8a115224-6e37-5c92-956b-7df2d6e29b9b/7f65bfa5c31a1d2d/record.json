@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8a115224-6e37-5c92-956b-7df2d6e29b9b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8a115224-6e37-5c92-956b-7df2d6e29b9b",
+    "assetID": "illus:8a115224-6e37-5c92-956b-7df2d6e29b9b:adult:lateral",
+    "scientificName": "Cheilodipterus arabicus",
+    "commonName": "Tiger cardinal",
+    "master": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/native.png",
+    "nativeSHA256": "fa4844a4432dd9df8a5eb713917b8f7851dfd83aebfde018f15b73215ed0ddfb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail band visible. Check stripe density, fin tone and separation from lachneri with a live reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/generation.json",
+    "generationSHA256": "42880a3ed65057138c41d9463c087830995bb8b24482b953eb0498f76b901ecc",
+    "origin": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/generation.json",
+    "originSHA256": "42880a3ed65057138c41d9463c087830995bb8b24482b953eb0498f76b901ecc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7f65bfa5c31a1d2dbb74666a1f5699f52ccfc987a70cf446eab6a55c2ebcd7f6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      19,
+      1740,
+      873
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/8a115224-6e37-5c92-956b-7df2d6e29b9b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12330,
+  "format": "webp",
+  "sha256": "636987f9527ea31426fee000f77d4c8020a857699abbe7083097f156ae71682e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          17,
+          246,
+          124
+        ],
+        "margins": [
+          11,
+          17,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.91796875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          19,
+          244,
+          122
+        ],
+        "margins": [
+          13,
+          19,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7357142857142858
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          21,
+          243,
+          121
+        ],
+        "margins": [
+          13,
+          21,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 14,
+    "enclosedTransparent": 475,
+    "faint": 745,
+    "possibleMatte": 207
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4713,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T03:07:55.569771+00:00"
+}

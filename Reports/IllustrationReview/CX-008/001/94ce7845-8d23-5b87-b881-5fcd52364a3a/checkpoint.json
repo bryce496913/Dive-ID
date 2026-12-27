@@ -1,0 +1,185 @@
+{
+  "id": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "89daba568352d185377c70e8d2e53db875d75cb6586c7933f0d9988a56daf8d5",
+      "usage": "standard candidate",
+      "processingID": "25bf38e7f0109a412104220dff6d557e1be8aa63c61b6fba9b8f78dc9c55ee7a",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/001/exports/contract/94ce7845-8d23-5b87-b881-5fcd52364a3a/25bf38e7f0109a41/display/94ce7845-8d23-5b87-b881-5fcd52364a3a-illus-adult-lateral-r1.webp",
+      "bytes": 106696,
+      "size": [
+        1024,
+        555
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "e8363e5460dfdd2f6d71b8bdea46e49f1a048fd67094193a3cd66abfc258e7d5",
+      "usage": "standard candidate",
+      "processingID": "474e1a6633a9b50f2451451cdb41b78c737396565430dcaa80a8a13c2d52c7ef",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/001/exports/contract/94ce7845-8d23-5b87-b881-5fcd52364a3a/474e1a6633a9b50f/thumbnails/94ce7845-8d23-5b87-b881-5fcd52364a3a-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10788,
+      "size": [
+        256,
+        139
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+      "variant": "adult",
+      "group": "tang",
+      "view": "lateral",
+      "revision": 1,
+      "id": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+      "assetID": "illus:94ce7845-8d23-5b87-b881-5fcd52364a3a:adult:lateral",
+      "scientificName": "Naso unicornis",
+      "commonName": "Bluespine unicornfish",
+      "master": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/native.png",
+      "nativeSHA256": "a8121e4513cac52e299be1c9c715ef9347edd0a4023f0854af54b5946cc84a3f",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Revision needed. Paired blue peduncle plates should be arranged fore and aft, not stacked. Check horn projection and color intensity."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/generation.json",
+      "generationSHA256": "2ebc7cda5c66301571160da0e317123d3d49fc39e951d852264dda5013f5aa70",
+      "origin": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/generation.json",
+      "originSHA256": "2ebc7cda5c66301571160da0e317123d3d49fc39e951d852264dda5013f5aa70"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1854734,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            19,
+            1746,
+            887
+          ],
+          "margins": [
+            0,
+            19,
+            28,
+            0
+          ],
+          "occupancy": [
+            0.9842164599774521,
+            0.9785794813979707
+          ],
+          "centerOffset": [
+            -14.0,
+            9.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            35,
+            72,
+            1739,
+            798
+          ],
+          "margins": [
+            35,
+            72,
+            35,
+            89
+          ],
+          "occupancy": [
+            0.9605411499436303,
+            0.818489289740699
+          ],
+          "centerOffset": [
+            0.0,
+            -8.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            36,
+            73,
+            1737,
+            796
+          ],
+          "margins": [
+            36,
+            73,
+            37,
+            91
+          ],
+          "occupancy": [
+            0.9588500563697858,
+            0.8151071025930101
+          ],
+          "centerOffset": [
+            -0.5,
+            -9.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 17,
+      "opaqueEdge": 0,
+      "components": 937,
+      "outsideLargest": 6203,
+      "enclosedTransparent": 3585,
+      "faint": 28709,
+      "possibleMatte": 18147
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "001",
+  "processed": "2026-12-27",
+  "scientificReview": "Revision needed. Paired blue peduncle plates should be arranged fore and aft, not stacked. Check horn projection and color intensity.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "revision": 1,
+    "text": "Olive gray unicornfish with a forward horn, yellow fins edged in blue and two blue spots above one another near the orange tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "a8121e4513cac52e299be1c9c715ef9347edd0a4023f0854af54b5946cc84a3f",
+    "hashes": [
+      "89daba568352d185377c70e8d2e53db875d75cb6586c7933f0d9988a56daf8d5",
+      "e8363e5460dfdd2f6d71b8bdea46e49f1a048fd67094193a3cd66abfc258e7d5"
+    ]
+  }
+}

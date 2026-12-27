@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5379e6a4-e10f-5321-b09e-b9fe5fa0961e",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5379e6a4-e10f-5321-b09e-b9fe5fa0961e",
+    "assetID": "illus:5379e6a4-e10f-5321-b09e-b9fe5fa0961e:adult:lateral",
+    "scientificName": "Acanthurus nigricans",
+    "commonName": "Whitecheek surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/native.png",
+    "nativeSHA256": "eb4c1c3174ccf768f9756ab29c343354b6c3fc28d06166cdc2228062a93cb7ec",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Small isolated cheek mark contrasts with japonicus. Check yellow tail band placement versus photo. Export yellow-tail text conflicts with pale caudal field."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/generation.json",
+    "generationSHA256": "a09297896047a33bf754295b7e9534f2144067154dee75f30367f749d85985ae",
+    "origin": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/generation.json",
+    "originSHA256": "a09297896047a33bf754295b7e9534f2144067154dee75f30367f749d85985ae"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "23bfb1655c64f6a5b289a1eb8854f24819777dfd1b0317c6808adbd4132312a7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      1,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5379e6a4-e10f-5321-b09e-b9fe5fa0961e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10838,
+  "format": "webp",
+  "sha256": "4b41f1e78aa4d9993cff24d128a3fb48ed98765b9997898e39bc2ac46eb9b21c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          10,
+          242,
+          129
+        ],
+        "margins": [
+          15,
+          10,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.85
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          240,
+          127
+        ],
+        "margins": [
+          18,
+          12,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          240,
+          126
+        ],
+        "margins": [
+          19,
+          13,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 53,
+    "enclosedTransparent": 431,
+    "faint": 666,
+    "possibleMatte": 196
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.045,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:26.257219+00:00"
+}

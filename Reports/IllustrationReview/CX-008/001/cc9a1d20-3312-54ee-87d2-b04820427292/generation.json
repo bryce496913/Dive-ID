@@ -1,0 +1,78 @@
+{
+  "speciesId": "cc9a1d20-3312-54ee-87d2-b04820427292",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1264",
+    "inaturalist:photo:6635721"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNaso lituratus (Orangespine unicornfish), cc9a1d20-3312-54ee-87d2-b04820427292. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Pacific Ocean. Reaches about 46 cm standard length. Recorded at depths of 0–90 m.\n\nG — Biology\nAdult Pacific Naso lituratus, non-streamered female form. Long oval gray olive deep body, no horn. Orange lips. Thin yellow bridle from snout to eye and broad yellow blaze above eye. Dark charcoal dorsal with blue piping, rusty orange anal, two vivid orange short fixed blades in a horizontal row on visible side of peduncle. Crescent tail edged blue-black. No yellow dorsal like elegans. Dorsal fin: 6 spines, 26–29 soft rays. Anal fin: 2 spines, 27–30 soft rays. Blue tail. Yellow pelvic fins\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "9834fec80b7aabae835198afe7d3d7e51398c3c8db1c1a75d508cd7bfd77747c",
+  "appearanceSHA256": "4b062a9e7a3e6fff57033fa0da255813881aa9800d1c93bf7ca81b94d40b4c72",
+  "identitySHA256": "09841c66b2260507672b60788212eefc6f9efe6f187e75f1a434e99764eb1946",
+  "promptSHA256": "654f6bbb6a0c01b1b0c88c18555476f13f3628c9a7ec4c06fee7397183bffe72",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: tail_shapes. Some may be missing here.",
+    "recorded_variation: Recorded forms: Male: blue and white; stripes."
+  ],
+  "study": {
+    "speciesId": "cc9a1d20-3312-54ee-87d2-b04820427292",
+    "scientificName": "Naso lituratus",
+    "commonName": "Orangespine unicornfish",
+    "group": "tang",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult Pacific Naso lituratus, non-streamered female form. Long oval gray olive deep body, no horn. Orange lips. Thin yellow bridle from snout to eye and broad yellow blaze above eye. Dark charcoal dorsal with blue piping, rusty orange anal, two vivid orange short fixed blades in a horizontal row on visible side of peduncle. Crescent tail edged blue-black. No yellow dorsal like elegans. Dorsal fin: 6 spines, 26–29 soft rays. Anal fin: 2 spines, 27–30 soft rays. Blue tail. Yellow pelvic fins",
+    "reviewEvidence": "Catalogue and archived photo comparison, AI assisted",
+    "evidence": [
+      "FishBase:SpecCode:1264",
+      "inaturalist:photo:6635721"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 owner instruction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    }
+  },
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/cc9a1d20-3312-54ee-87d2-b04820427292-inat-6635721.jpg",
+  "photoSHA256": "1125b78fe5380035a9330636b92a6cba179ae5dbc5eaa0223cd483be518707a9",
+  "limitations": "Photo is a single observation. Sex, location-specific variation and exact meristics unresolved; use ordinary adult, no breeding display. FishBase traits via existing export.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/native.png",
+    "sha256": "1b8abf3c34bb930d2f40fc6a501cb1ac7d2b76975ddede57011f78ed5ab3f0f9"
+  }
+}
