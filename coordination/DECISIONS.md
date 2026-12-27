@@ -42,6 +42,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-33 | 2026-12-27 | Debug shows lionfish r3 in place of r2, following D-CX-03. A pilot revision newer than its collection must name its record and the owner's decision. This approves nothing and lifts no hold. | Owner decided (CC-004A brief) |
 | D-CC-34 | 2026-12-27 | Row sizes, renditions and backgrounds can be tried in the Debug gallery only. The app's own presentation (D-CC-31, D-CC-32) stays until the owner has judged it on an iPhone. | Owner decided (CC-004A brief) |
 | D-CC-35 | 2026-12-27 | A pilot review note belongs to one revision and its checksums, and is never carried to another. It is evidence for a decision, not an approval. | Owner decided (CC-004A brief) |
+| D-CC-36 | 2026-12-27 | The pilot review export stays at schema version 1, documented in [PILOT_REVIEW_EXPORT.md](../Docs/assets/PILOT_REVIEW_EXPORT.md) for CX-007. New optional fields keep the version; renaming or removing one makes version 2. | In effect |
 
 ## Waiting for the owner
 

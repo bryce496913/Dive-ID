@@ -38,6 +38,29 @@ final class PilotIllustrationTests: XCTestCase {
         XCTAssertEqual(reported, [])
     }
 
+    /// The layout Xcode builds: the folder at the top of the app, beside IdentificationPacks.
+    func testPilotsAreFoundInABuiltAppAndOnlyThere() async throws {
+        let app = FileManager.default.temporaryDirectory.appendingPathComponent("\(UUID().uuidString).bundle", isDirectory: true)
+        addTeardownBlock { try? FileManager.default.removeItem(at: app) }
+        let global = app.appendingPathComponent("IdentificationPacks/Global", isDirectory: true)
+        try FileManager.default.createDirectory(at: global, withIntermediateDirectories: true)
+        try Data(#"{"packVersion": 26}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
+        let bundle = try XCTUnwrap(Bundle(url: app))
+        let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle), .pilot(in: bundle)] }
+        // As in Release and Internal: no folder, no pilots, and nothing found in the repository instead.
+        let without = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), none = await without.pilots()
+        XCTAssertEqual(none, [])
+        let state = await without.load(.init(speciesID: lionfish)), reported = await without.diagnostics
+        XCTAssertEqual(state, .unassigned)
+        XCTAssertEqual(Set(reported.map(\.code)), [.manifestMissing, .pilotMissing])
+
+        try FileManager.default.copyItem(at: Self.folder, to: app.appendingPathComponent("PilotIllustrations"))
+        let with = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), pilots = await with.pilots()
+        XCTAssertEqual(pilots.count, 20)
+        let picture = await with.load(.init(speciesID: lionfish, rendition: .full))
+        XCTAssertEqual(picture.image?.asset.revision, 3)
+    }
+
     func testEveryPictureLoadsAtBothSizesWithoutItsChecksumFailing() async throws {
         let store = SpeciesIllustrationStore(packs: { [Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
         for pilot in await store.pilots() {

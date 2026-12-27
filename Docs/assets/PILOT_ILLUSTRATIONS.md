@@ -4,7 +4,7 @@ Written in CC-004 (2026-12-26), updated in CC-004A. Twenty candidates, 19 from C
 from CX-005A, appear in **Debug builds only**, so
 the owner can judge them in the real app. **None is approved.** Their anatomical and technical
 holds stand, and nothing here changes a review record. To test on an iPhone, follow
-[the checklist](PILOT_DEVICE_CHECKLIST.md); to compare sizes and take notes, [the review steps](PILOT_REVIEW.md).
+[the iPhone testing guide](../DEVICE_TESTING.md); to compare sizes and take notes, [the review steps](PILOT_REVIEW.md).
 
 ## How it works
 

@@ -100,6 +100,26 @@ final class PilotReviewTests: XCTestCase {
         XCTAssertEqual(zoom, PilotZoom())
     }
 
+    func testZoomStaysFiniteAndInBoundsWhateverIsReported() {
+        let size = CGSize(width: 400, height: 600), far = CGSize(width: 9_999, height: -9_999)
+        var zoom = PilotZoom()
+        zoom.zoom(to: 4, about: .zero, in: size)
+        let before = zoom
+        for bad in [Double.nan, .infinity, -.infinity] {
+            zoom.zoom(to: bad, about: .zero, in: size)
+            zoom.zoom(to: 2, about: CGSize(width: bad, height: 0), in: size)
+            zoom.pan(to: CGSize(width: 0, height: bad), in: size)
+        }
+        XCTAssertEqual(zoom, before)
+        // The space shrinks, as when the phone turns: the edge stays outside it.
+        zoom.pan(to: far, in: size)
+        XCTAssertEqual(zoom.offset, CGSize(width: 600, height: -900))
+        zoom.clamp(in: CGSize(width: 600, height: 200))
+        XCTAssertEqual(zoom.offset, CGSize(width: 600, height: -300))
+        zoom.clamp(in: .zero)
+        XCTAssertEqual(zoom.offset, .zero)
+    }
+
     func testObservationsThatContradictReplaceEachOther() {
         var chosen: Set<PilotObservation> = []
         chosen.toggle(.tooSmall); chosen.toggle(.poorContrast)
@@ -124,7 +144,7 @@ final class PilotReviewTests: XCTestCase {
         XCTAssertFalse(model.add([], "  ", about: asset), "an empty note is not a note")
         XCTAssertTrue(model.add([.poorContrast, .tooSmall], " Tail fades ", about: asset, now: Date(timeIntervalSince1970: 1_800_000_000)))
 
-        let reopened = PilotReviewModel(store: notes), note = try XCTUnwrap(reopened.notes(for: asset).first)
+        let reopened = open(notes), note = try XCTUnwrap(reopened.notes(for: asset).first)
         XCTAssertEqual(reopened.notes, model.notes)
         XCTAssertEqual(note.observations, [.tooSmall, .poorContrast])
         XCTAssertEqual(note.note, "Tail fades")
@@ -134,7 +154,7 @@ final class PilotReviewTests: XCTestCase {
         XCTAssertFalse(note.device.model.isEmpty)
         XCTAssertTrue(pilots.filter { $0 != asset }.allSatisfy { reopened.notes(for: $0).isEmpty })
         reopened.delete(note)
-        XCTAssertEqual(PilotReviewModel(store: notes).notes, [])
+        XCTAssertEqual(open(notes).notes, [])
     }
 
     @MainActor
@@ -158,12 +178,12 @@ final class PilotReviewTests: XCTestCase {
         let notes = try notesFile(), folder = notes.file.deletingLastPathComponent()
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         try Data("not json".utf8).write(to: notes.file)
-        let model = PilotReviewModel(store: notes), asset = try lionfishAsset()
+        let model = open(notes), asset = try lionfishAsset()
         XCTAssertNotNil(model.problem)
         XCTAssertTrue(model.add([.other], "", about: asset))
         let kept = try FileManager.default.contentsOfDirectory(atPath: folder.path).filter { $0.hasPrefix("notes-unreadable") }
         XCTAssertEqual(try kept.map { try String(contentsOf: folder.appendingPathComponent($0), encoding: .utf8) }, ["not json"])
-        XCTAssertEqual(PilotReviewModel(store: notes).notes.count, 1)
+        XCTAssertEqual(open(notes).notes.count, 1)
     }
 
     @MainActor
@@ -177,7 +197,135 @@ final class PilotReviewTests: XCTestCase {
         XCTAssertNotNil(model.problem)
     }
 
+    /// Not damaged, only unreadable at that moment: the notes come back, and nothing replaced them.
+    @MainActor
+    func testNotesThatCannotBeReadForAMomentAreNeverSavedOver() async throws {
+        let notes = try notesFile(), asset = try lionfishAsset(), file = notes.file, away = file.appendingPathExtension("away")
+        XCTAssertTrue(open(notes).add([.tooSmall], "first", about: asset))
+        // A folder in the file's place exists and can't be read as one.
+        try FileManager.default.moveItem(at: file, to: away)
+        try FileManager.default.createDirectory(at: file, withIntermediateDirectories: false)
+        let model = open(notes)
+        XCTAssertNotNil(model.problem)
+        XCTAssertFalse(model.add([.other], "second", about: asset))
+        let exported = await model.export([asset], names: [:], from: store(), to: temporaryFolder())
+        XCTAssertNil(exported, "an export without the notes would look like a review of nothing")
+        var isFolder: ObjCBool = false
+        XCTAssertTrue(FileManager.default.fileExists(atPath: file.path, isDirectory: &isFolder) && isFolder.boolValue, "left alone")
+
+        try FileManager.default.removeItem(at: file)
+        try FileManager.default.moveItem(at: away, to: file)
+        XCTAssertTrue(model.add([.other], "second", about: asset))
+        XCTAssertNil(model.problem)
+        XCTAssertEqual(open(notes).notes.map(\.note), ["first", "second"])
+    }
+
+    /// SwiftUI may make a model it throws away, so making one must not touch the file.
+    @MainActor
+    func testMakingAModelReadsNothing() throws {
+        let notes = try notesFile(), folder = notes.file.deletingLastPathComponent()
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        try Data("damaged".utf8).write(to: notes.file)
+        for _ in 1...3 { _ = PilotReviewModel(store: notes) }
+        XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: folder.path), ["notes.json"])
+    }
+
+    @MainActor
+    func testAHalfWrittenNoteSurvivesAndBecomesANoteOnce() async throws {
+        let notes = try notesFile(), pilots = await store().pilots(), asset = try XCTUnwrap(pilots.first { $0.speciesID == lionfish }), other = pilots[0]
+        let model = open(notes)
+        model[draft: asset] = PilotDraft(observations: [.tooSmall], note: "The tail")
+        model[draft: other] = PilotDraft(note: " \n")
+        XCTAssertEqual(model.notes, [])
+        model.saveDrafts()
+
+        let reopened = open(notes)
+        XCTAssertEqual(reopened[draft: asset], PilotDraft(observations: [.tooSmall], note: "The tail"))
+        XCTAssertTrue(reopened[draft: other].isEmpty)
+        XCTAssertTrue(reopened.addDraft(for: asset))
+        XCTAssertFalse(reopened.addDraft(for: asset), "nothing left to save")
+        let last = open(notes)
+        XCTAssertEqual(last.notes.map(\.note), ["The tail"])
+        XCTAssertTrue(last[draft: asset].isEmpty)
+        // Another revision's draft is another draft.
+        let old = try lionfishAsset { $0.replacingOccurrences(of: "adult-lateral-r3", with: "adult-lateral-r2").replacingOccurrences(of: "\"revision\": 3", with: "\"revision\": 2") }
+        last[draft: old] = PilotDraft(note: "r2")
+        XCTAssertTrue(last[draft: asset].isEmpty)
+    }
+
+    /// Storage full: what was typed stays on screen to try again.
+    @MainActor
+    func testADraftThatCannotBeSavedIsKept() throws {
+        let notes = try notesFile(), model = open(notes), asset = try lionfishAsset()
+        model[draft: asset] = PilotDraft(note: "keep me")
+        try FileManager.default.createDirectory(at: notes.file.deletingLastPathComponent().deletingLastPathComponent(), withIntermediateDirectories: true)
+        try Data().write(to: notes.file.deletingLastPathComponent())
+        XCTAssertFalse(model.addDraft(for: asset))
+        XCTAssertEqual(model[draft: asset].note, "keep me")
+        XCTAssertNotNil(model.problem)
+        try FileManager.default.removeItem(at: notes.file.deletingLastPathComponent())
+        XCTAssertTrue(model.addDraft(for: asset))
+        XCTAssertEqual(open(notes).notes.map(\.note), ["keep me"])
+    }
+
+    /// CC-004A wrote this shape. Its notes must open unchanged.
+    @MainActor
+    func testAFileFromBeforeDraftsStillOpens() throws {
+        let notes = try notesFile(), asset = try lionfishAsset(), model = open(notes)
+        XCTAssertTrue(model.add([.tooLarge], "", about: asset))
+        let object = try XCTUnwrap(JSONSerialization.jsonObject(with: Data(contentsOf: notes.file)) as? [String: Any])
+        XCTAssertEqual(Set(object.keys), ["schemaVersion", "notes"], "the same file, unless something is half written")
+        XCTAssertEqual(open(notes).notes, model.notes)
+    }
+
+    @MainActor
+    func testAnyTextComesBackExactlyFromTheFileAndTheExport() async throws {
+        let texts = [String(repeating: "long ", count: 4_000) + "end", "Línea ñ 深海 🐠👩🏽‍🔬 e\u{301}", "one\ntwo\r\n\nthree", "\"quoted\" \\ /\ttab",
+                     "# *not* a [link](x) `code` | <b>&amp;</b> ~~ _it_", "\u{0}\u{7}\u{2028}x"]
+        let notes = try notesFile(), asset = try lionfishAsset(), model = open(notes)
+        for (index, text) in texts.enumerated() { XCTAssertTrue(model.add([], text, about: asset, now: Date(timeIntervalSince1970: Double(1_800_000_000 + index)))) }
+        XCTAssertEqual(open(notes).notes.map(\.note), texts)
+        let written = await model.export([asset], names: [:], from: store(), to: temporaryFolder()), files = try XCTUnwrap(written)
+        let export = try PilotReviewStore.decoder.decode(PilotReviewExport.self, from: Data(contentsOf: files[0]))
+        XCTAssertEqual(export.pilots[0].notes.map(\.note), texts)
+        let lines = try String(contentsOf: files[1], encoding: .utf8).split(separator: "\n").filter { $0.hasPrefix("- Note: ") }
+        XCTAssertEqual(lines.count, texts.count, "one line each, whatever was typed")
+        XCTAssertTrue(lines[2].hasPrefix("- Note: one two three ("), String(lines[2]))
+        XCTAssertTrue(lines[4].hasPrefix(#"- Note: # \*not\* a \[link\](x) \`code\` \| \<b\>\&amp;\</b\> \~\~ \_it\_ ("#), String(lines[4]))
+    }
+
     // MARK: Loading check and export
+
+    @MainActor
+    func testAnExportNeverRemovesTheOneBeingShared() async throws {
+        let model = open(try notesFile()), store = store(), pilots = await store.pilots(), folder = temporaryFolder()
+        let first = await model.export(pilots, names: [:], from: store, to: folder), second = await model.export(pilots, names: [:], from: store, to: folder)
+        let files = try XCTUnwrap(first) + XCTUnwrap(second)
+        XCTAssertEqual(Set(files.map(\.path)).count, 4)
+        XCTAssertTrue(files.allSatisfy { FileManager.default.fileExists(atPath: $0.path) })
+        let export = try PilotReviewStore.decoder.decode(PilotReviewExport.self, from: Data(contentsOf: files[0]))
+        XCTAssertEqual(export.pilots.count, 20)
+        XCTAssertTrue(export.pilots.allSatisfy(\.notes.isEmpty))
+        XCTAssertTrue(export.summary.contains("Reviewed: 0 of 20"))
+
+        // An hour later nobody is still copying them.
+        for file in files { try FileManager.default.setAttributes([.modificationDate: Date.now.addingTimeInterval(-7_200)], ofItemAtPath: file.deletingLastPathComponent().path) }
+        let third = await model.export(pilots, names: [:], from: store, to: folder)
+        XCTAssertFalse(files.contains { FileManager.default.fileExists(atPath: $0.path) })
+        XCTAssertTrue(try XCTUnwrap(third).allSatisfy { FileManager.default.fileExists(atPath: $0.path) })
+    }
+
+    @MainActor
+    func testAnExportWithNoPilotsIsStillAReview() async throws {
+        let folder = temporaryFolder(), store = SpeciesIllustrationStore(packs: { [Self.pack(folder)] }, decoder: CountingDecoder(), log: { _ in }), model = open(try notesFile())
+        let pilots = await store.pilots()
+        XCTAssertEqual(pilots, [])
+        await model.loadAll(pilots, from: store)
+        let written = await model.export(pilots, names: [:], from: store, to: temporaryFolder()), files = try XCTUnwrap(written)
+        let export = try PilotReviewStore.decoder.decode(PilotReviewExport.self, from: Data(contentsOf: files[0]))
+        XCTAssertEqual(export.pilots, [])
+        XCTAssertEqual(export.failures.count, 1, "says why there are none")
+    }
 
     @MainActor
     func testTheLoadingCheckReadsAllFortyFilesAndTheExportReportsThem() async throws {
@@ -262,6 +410,13 @@ final class PilotReviewTests: XCTestCase {
         try FileManager.default.copyItem(at: Self.folder, to: copy)
         try Data(change(String(contentsOf: manifest, encoding: .utf8)).utf8).write(to: manifest)
         return copy
+    }
+
+    /// A model that has read its notes, as the gallery's has.
+    @MainActor private func open(_ store: PilotReviewStore) -> PilotReviewModel {
+        let model = PilotReviewModel(store: store)
+        model.open()
+        return model
     }
 
     private func notesFile() throws -> PilotReviewStore { PilotReviewStore(file: temporaryFolder().appendingPathComponent("PilotReview/notes.json")) }

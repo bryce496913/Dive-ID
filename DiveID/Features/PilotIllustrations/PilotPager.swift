@@ -11,6 +11,7 @@ struct PilotPager: View {
     let openPage: (Species) -> Void
     @State private var isInspecting = false
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.scenePhase) private var scenePhase
     @ScaledMetric(relativeTo: .body) private var appHeight: CGFloat = 64
 
     private var rowHeight: CGFloat { model.presentation.rowSize.points.map { CGFloat($0) } ?? appHeight }
@@ -33,6 +34,9 @@ struct PilotPager: View {
                 }
             }
         }
+        // A half-written note outlives this page, and the app.
+        .onDisappear { model.saveDrafts() }
+        .onChange(of: scenePhase) { if scenePhase != .active { model.saveDrafts() } }
         .fullScreenCover(isPresented: $isInspecting) {
             PilotInspector(pilots: pilots, selection: $selection, model: model, name: { species($0)?.commonName ?? "Not in the catalogue" })
                 .environment(\.pilotPresentation, model.presentation)
@@ -139,17 +143,17 @@ struct PilotDetails: View {
 /// What the owner saw. Each note keeps the settings and exact pictures it was made with.
 struct PilotNotes: View {
     let pilot: SpeciesIllustration
-    let model: PilotReviewModel
-    @State private var chosen: Set<PilotObservation> = []
-    @State private var text = ""
+    @Bindable var model: PilotReviewModel
 
     var body: some View {
+        // Kept by the model, because this page goes away when it is swiped past.
+        let draft = $model[draft: pilot]
         VStack(alignment: .leading, spacing: AppTheme.Spacing.m) {
             Text("Your notes on r\(pilot.revision)").font(.headline)
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: AppTheme.Spacing.s)], alignment: .leading, spacing: AppTheme.Spacing.s) {
                 ForEach(PilotObservation.allCases, id: \.self) { observation in
-                    let isChosen = chosen.contains(observation)
-                    Button { chosen.toggle(observation) } label: {
+                    let isChosen = draft.wrappedValue.observations.contains(observation)
+                    Button { draft.wrappedValue.observations.toggle(observation) } label: {
                         Label(observation.title, systemImage: isChosen ? "checkmark.circle.fill" : "circle")
                             .font(.subheadline).frame(maxWidth: .infinity, minHeight: 32, alignment: .leading)
                     }
@@ -158,14 +162,12 @@ struct PilotNotes: View {
                     .accessibilityIdentifier("pilotObservation_\(observation.rawValue)")
                 }
             }
-            TextField("Anything else (optional)", text: $text, axis: .vertical)
+            TextField("Anything else (optional)", text: draft.note, axis: .vertical)
                 .lineLimit(1...5).textFieldStyle(.roundedBorder).accessibilityIdentifier("pilotNoteText")
-            Button("Save note") {
-                if model.add(chosen, text, about: pilot) { chosen = []; text = "" }
-            }
-            .buttonStyle(.borderedProminent)
-            .disabled(chosen.isEmpty && text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-            .accessibilityIdentifier("pilotSaveNote")
+            Button("Save note") { model.addDraft(for: pilot) }
+                .buttonStyle(.borderedProminent)
+                .disabled(draft.wrappedValue.isEmpty)
+                .accessibilityIdentifier("pilotSaveNote")
             Text("Saved with the settings now chosen. A good note is not an approval.").font(.footnote).foregroundStyle(Color.appTextSecondary)
             if let problem = model.problem { Text(problem).foregroundStyle(Color.appError) }
             ForEach(model.notes(for: pilot)) { saved($0) }

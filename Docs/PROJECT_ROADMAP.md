@@ -61,8 +61,9 @@ identification data. The two never share a record field or a folder. See the
 | CC-002A | Remove species photos from the app; export the whole catalogue | Complete, merged 2026-12-26 | – |
 | CC-003 | Illustration loading and fallback support | Merged 2026-12-26. The Mac and iPhone checks, including WebP, are still to run, with CC-004's | – |
 | CC-004 | Pilot collection in Debug builds, for the owner's device test. Unapproved: the art keeps its holds | Merged 2026-12-26. Mac and iPhone checks are still to run, with CC-004A's | – |
-| CC-004A | Lionfish r3 in the pilot, and presentation trials, notes and export in the gallery | Built and tested on Linux, awaiting the owner's [iPhone review](assets/PILOT_REVIEW.md) | – |
-| CC-005 | Manifest generation and integration of **approved** art | Not started | CC-004A's device review. The validator exists; the tool that builds the manifest and copies files does not |
+| CC-004A | Lionfish r3 in the pilot, and presentation trials, notes and export in the gallery | Merged 2026-12-27. Awaiting the owner's [iPhone review](assets/PILOT_REVIEW.md) | – |
+| CC-004B | Stability review before the owner's device test: fixes, [testing guide](DEVICE_TESTING.md), [export format](assets/PILOT_REVIEW_EXPORT.md) | Tested on Linux. Not yet built in Xcode | – |
+| CC-005 | Manifest generation and integration of **approved** art | Not started | The [device test](DEVICE_TESTING.md). The validator exists; the tool that builds the manifest and copies files does not |
 | CC-006 | Offline storage and image performance review | Not started | CC-004 for real measurements |
 
 The owner brought CC-004 forward as a development-only pilot, so it has its own importer. Approved

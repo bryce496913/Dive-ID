@@ -64,6 +64,7 @@ struct PilotIllustrationsView: View {
         .navigationTitle("Pilot Illustrations")
         .navigationBarTitleDisplayMode(.inline)
         .task {
+            model.open()
             await guide.load()
             pilots = await illustrations.store.pilots()
         }
@@ -84,8 +85,13 @@ struct PilotIllustrationsView: View {
         Section("Review") {
             Text("\(pilots.filter { !model.notes(for: $0).isEmpty }.count) of \(pilots.count) have notes")
                 .accessibilityIdentifier("pilotReviewed")
-            if let problem = model.problem { Text(problem).foregroundStyle(Color.appError) }
-            Button("Load every picture") { Task { await model.loadAll(pilots, from: illustrations.store) } }.accessibilityIdentifier("pilotLoadAll")
+            let unfinished = pilots.filter { !model[draft: $0].isEmpty }.compactMap(\.pilot?.number)
+            if !unfinished.isEmpty {
+                Text("Not saved yet, so not in the export: \(unfinished.joined(separator: ", "))").foregroundStyle(Color.appWarning).accessibilityIdentifier("pilotUnfinished")
+            }
+            if let problem = model.problem { Text(problem).foregroundStyle(Color.appError).accessibilityIdentifier("pilotProblem") }
+            Button("Load every picture") { Task { await model.loadAll(pilots, from: illustrations.store) } }
+                .disabled(model.isLoadingAll).accessibilityIdentifier("pilotLoadAll")
             if let check = model.loadCheck { Text(check).font(.footnote).accessibilityIdentifier("pilotLoadResult") }
             Button("Prepare export") { Task { await prepareExport(pilots) } }.accessibilityIdentifier("pilotExport")
             if let exportFiles {
@@ -186,6 +192,8 @@ struct PilotControls: View {
         .padding(.vertical, AppTheme.Spacing.s)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Color.appSurface)
+        // Larger than this, the controls would take the room the pictures need.
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
     }
 
     private func menu<Value: Hashable>(_ title: String, _ symbol: String, _ identifier: String, _ value: Binding<Value>, _ all: [Value],

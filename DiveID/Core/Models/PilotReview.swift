@@ -79,6 +79,8 @@ struct PilotZoom: Equatable, Sendable {
 
     /// Scales about a point, given from the centre, so what is under the fingers stays there.
     mutating func zoom(to newScale: Double, about point: CGSize, in size: CGSize) {
+        // A pinch that starts with both fingers on one spot can report no real number.
+        guard newScale.isFinite, point.width.isFinite, point.height.isFinite else { return }
         let target = min(max(newScale, Self.range.lowerBound), Self.range.upperBound)
         let change = target / scale
         offset = CGSize(width: point.width - (point.width - offset.width) * change, height: point.height - (point.height - offset.height) * change)
@@ -86,11 +88,16 @@ struct PilotZoom: Equatable, Sendable {
         clamp(in: size)
     }
 
-    mutating func pan(to newOffset: CGSize, in size: CGSize) { offset = newOffset; clamp(in: size) }
+    mutating func pan(to newOffset: CGSize, in size: CGSize) {
+        guard newOffset.width.isFinite, newOffset.height.isFinite else { return }
+        offset = newOffset
+        clamp(in: size)
+    }
 
     mutating func reset() { self = PilotZoom() }
 
-    private mutating func clamp(in size: CGSize) {
+    /// Also called when the space itself changes, as when the phone turns.
+    mutating func clamp(in size: CGSize) {
         let limit = CGSize(width: size.width * (scale - 1) / 2, height: size.height * (scale - 1) / 2)
         offset = CGSize(width: min(max(offset.width, -limit.width), limit.width), height: min(max(offset.height, -limit.height), limit.height))
     }
@@ -175,9 +182,25 @@ struct PilotReviewNote: Codable, Hashable, Identifiable, Sendable {
     let createdAt: Date
 }
 
+/// A note being written: kept as it goes, so leaving the page or the app doesn't lose it.
+struct PilotDraft: Codable, Hashable, Sendable {
+    var observations: Set<PilotObservation> = []
+    var note = ""
+
+    var isEmpty: Bool { observations.isEmpty && note.allSatisfy(\.isWhitespace) }
+}
+
 /// Notes in a file of their own, apart from dives, sightings and feedback.
 struct PilotReviewStore: Sendable {
     let file: URL
+
+    struct Contents: Equatable, Sendable {
+        var notes: [PilotReviewNote] = []
+        var drafts: [PilotSubject: PilotDraft] = [:]
+    }
+
+    /// The file was no review this build can read, and is now beside `file` under another name.
+    struct SetAside: Error {}
 
     static func standard() throws -> PilotReviewStore {
         let support = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
@@ -186,26 +209,30 @@ struct PilotReviewStore: Sendable {
         return PilotReviewStore(file: support.appendingPathComponent(folder, isDirectory: true).appendingPathComponent("notes.json"))
     }
 
-    private struct Contents: Codable { var schemaVersion = 1; var notes: [PilotReviewNote] }
-
-    /// A file that can't be read is set aside, never overwritten, and the caller is told.
-    func load() throws -> [PilotReviewNote] {
-        guard FileManager.default.fileExists(atPath: file.path) else { return [] }
-        let data = try Data(contentsOf: file)
-        do {
-            let contents = try Self.decoder.decode(Contents.self, from: data)
-            guard contents.schemaVersion == 1 else { throw CocoaError(.fileReadCorruptFile) }
-            return contents.notes
-        } catch {
-            let aside = file.deletingLastPathComponent().appendingPathComponent("notes-unreadable-\(UUID().uuidString).json")
-            try FileManager.default.moveItem(at: file, to: aside)
-            throw CocoaError(.fileReadCorruptFile)
-        }
+    private struct Document: Codable {
+        struct Draft: Codable { let subject: PilotSubject; let draft: PilotDraft }
+        var schemaVersion = 1
+        var notes: [PilotReviewNote]
+        /// Added in CC-004B. Older files have none, and an older build skips them.
+        var drafts: [Draft]?
     }
 
-    func save(_ notes: [PilotReviewNote]) throws {
+    /// Damaged contents are set aside and reported as `SetAside`. Any other error means the file
+    /// is still where it was, unread, so it must not be saved over.
+    func load() throws -> Contents {
+        let data: Data
+        do { data = try Data(contentsOf: file) } catch CocoaError.fileReadNoSuchFile { return Contents() }
+        if let document = try? Self.decoder.decode(Document.self, from: data), document.schemaVersion == 1 {
+            return Contents(notes: document.notes, drafts: Dictionary((document.drafts ?? []).map { ($0.subject, $0.draft) }) { $1 })
+        }
+        try FileManager.default.moveItem(at: file, to: file.deletingLastPathComponent().appendingPathComponent("notes-unreadable-\(UUID().uuidString).json"))
+        throw SetAside()
+    }
+
+    func save(_ contents: Contents) throws {
         try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
-        try Self.encoder.encode(Contents(notes: notes)).write(to: file, options: .atomic)
+        let drafts = contents.drafts.map { Document.Draft(subject: $0, draft: $1) }.sorted { $0.subject.pilotID < $1.subject.pilotID }
+        try Self.encoder.encode(Document(notes: contents.notes, drafts: drafts.isEmpty ? nil : drafts)).write(to: file, options: .atomic)
     }
 
     static var encoder: JSONEncoder {
@@ -338,15 +365,27 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
     }
 
     private static func line(_ note: PilotReviewNote) -> String {
-        let text = note.note.split(whereSeparator: \.isNewline).joined(separator: " ")
-        return "- " + note.observations.map(\.title).joined(separator: ", ") + (text.isEmpty ? "" : "\(note.observations.isEmpty ? "" : ": ")\(text)") + " (\(note.presentation.summary))"
+        let text = plain(note.note)
+        let title = note.observations.isEmpty ? "Note" : note.observations.map(\.title).joined(separator: ", ")
+        return "- " + title + (text.isEmpty ? "" : ": \(text)") + " (\(note.presentation.summary))"
     }
 
-    /// Writes both files to a temporary folder for the share sheet.
+    /// Typed text on one line, with Markdown's own characters shown as typed. The JSON file has
+    /// the text untouched.
+    private static func plain(_ text: String) -> String {
+        text.split(whereSeparator: \.isNewline).joined(separator: " ")
+            .reduce(into: "") { if "\\`*_[]<>~|&".contains($1) { $0.append("\\") }; $0.append($1) }
+    }
+
+    /// Writes both files to a temporary folder for the share sheet. Each export has a folder of
+    /// its own, because an app that was sent the last one may still be copying it.
     func write(to directory: URL = FileManager.default.temporaryDirectory) throws -> [URL] {
-        let folder = directory.appendingPathComponent("PilotReview", isDirectory: true)
-        // Only ever this function's own last export.
-        try? FileManager.default.removeItem(at: folder)
+        let exports = directory.appendingPathComponent("PilotReview", isDirectory: true)
+        for old in (try? FileManager.default.contentsOfDirectory(at: exports, includingPropertiesForKeys: [.contentModificationDateKey])) ?? [] {
+            guard let made = try? old.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate, made < Date.now.addingTimeInterval(-3_600) else { continue }
+            try? FileManager.default.removeItem(at: old)
+        }
+        let folder = exports.appendingPathComponent(UUID().uuidString, isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         let name = "DiveID-pilot-review-" + exportedAt.formatted(.iso8601.dateSeparator(.omitted).timeSeparator(.omitted))
         let json = folder.appendingPathComponent(name + ".json"), text = folder.appendingPathComponent(name + ".md")
@@ -365,18 +404,42 @@ final class PilotReviewModel {
 
     var presentation = PilotPresentation()
     var showsDetails = false
-    private(set) var notes: [PilotReviewNote] = []
+    private var contents = PilotReviewStore.Contents()
+    var notes: [PilotReviewNote] { contents.notes }
     /// Something went wrong with the notes file.
     private(set) var problem: String?
     private(set) var loadCheck: String?
+    private(set) var isLoadingAll = false
     private var shown: [String: Shown] = [:]
     @ObservationIgnored private(set) var measurements: [String: PilotMeasurement] = [:]
     @ObservationIgnored private let store: PilotReviewStore?
+    /// What the file holds. Nil until it has been read, and nothing is saved before that.
+    @ObservationIgnored private var saved: PilotReviewStore.Contents?
 
-    init(store: PilotReviewStore? = try? .standard()) {
-        self.store = store
-        guard let store else { problem = "There is nowhere to keep notes on this device."; return }
-        do { notes = try store.load() } catch { problem = "Earlier notes could not be read. The file was kept, and new notes start empty." }
+    /// Reads nothing: SwiftUI may make a model it never uses.
+    init(store: PilotReviewStore? = try? .standard()) { self.store = store }
+
+    /// Reads the notes, once. Everything that saves calls it first, so notes that can't be read
+    /// at one moment are tried again at the next, and never replaced by an empty list.
+    @discardableResult
+    func open() -> Bool {
+        if saved != nil { return true }
+        guard let store else { problem = "There is nowhere to keep notes on this device."; return false }
+        do {
+            let read = try store.load()
+            saved = read
+            contents.notes = read.notes
+            contents.drafts.merge(read.drafts) { typed, _ in typed }
+            problem = nil
+            return true
+        } catch is PilotReviewStore.SetAside {
+            saved = .init()
+            problem = "Earlier notes could not be read. The file was kept, and new notes start empty."
+            return true
+        } catch {
+            problem = "Your notes can't be read just now. They are still on this phone, and nothing can be saved over them. Try again, or reopen the app."
+            return false
+        }
     }
 
     func notes(for illustration: SpeciesIllustration) -> [PilotReviewNote] {
@@ -393,21 +456,49 @@ final class PilotReviewModel {
     func add(_ observations: Set<PilotObservation>, _ text: String, about illustration: SpeciesIllustration, now: Date = .now) -> Bool {
         let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let subject = PilotSubject(illustration), !observations.isEmpty || !text.isEmpty else { return false }
-        return replace(notes + [PilotReviewNote(id: UUID(), subject: subject, observations: PilotObservation.allCases.filter(observations.contains), note: text,
-                                                presentation: presentation, device: .current,
-                                                // Whole seconds, as the file keeps them, so a note reads back the same.
-                                                createdAt: Date(timeIntervalSince1970: now.timeIntervalSince1970.rounded(.down)))])
+        return change {
+            $0.drafts[subject] = nil
+            $0.notes.append(PilotReviewNote(id: UUID(), subject: subject, observations: PilotObservation.allCases.filter(observations.contains), note: text,
+                                            presentation: presentation, device: .current,
+                                            // Whole seconds, as the file keeps them, so a note reads back the same.
+                                            createdAt: Date(timeIntervalSince1970: now.timeIntervalSince1970.rounded(.down))))
+        }
     }
 
-    func delete(_ note: PilotReviewNote) { replace(notes.filter { $0.id != note.id }) }
+    func delete(_ note: PilotReviewNote) { change { $0.notes.removeAll { $0.id == note.id } } }
 
-    /// Keeps what is on screen the same as what is on disk.
+    // MARK: Notes being written
+
+    /// Setting changes memory only, for each key press. `saveDrafts` writes them.
+    subscript(draft illustration: SpeciesIllustration) -> PilotDraft {
+        get { PilotSubject(illustration).flatMap { contents.drafts[$0] } ?? PilotDraft() }
+        // Spaces alone are kept here, so typing one is not undone; they are never saved as a note.
+        set { if let subject = PilotSubject(illustration) { contents.drafts[subject] = newValue == PilotDraft() ? nil : newValue } }
+    }
+
+    /// Turns the draft into a note. A draft that can't be saved stays as it is.
     @discardableResult
-    private func replace(_ new: [PilotReviewNote]) -> Bool {
+    func addDraft(for illustration: SpeciesIllustration) -> Bool {
+        let draft = self[draft: illustration]
+        return add(draft.observations, draft.note, about: illustration)
+    }
+
+    /// Called when the preview closes and when the app leaves the screen.
+    func saveDrafts() {
+        guard contents.drafts != saved?.drafts ?? [:] else { return }
+        change { _ in }
+    }
+
+    /// Shows a change only once it is on disk.
+    @discardableResult
+    private func change(_ body: (inout PilotReviewStore.Contents) -> Void) -> Bool {
+        guard open(), let store else { return false }
+        var new = contents
+        body(&new)
         do {
-            guard let store else { throw CocoaError(.fileWriteUnknown) }
             try store.save(new)
-            notes = new
+            saved = new
+            contents = new
             problem = nil
             return true
         } catch {
@@ -435,6 +526,9 @@ final class PilotReviewModel {
     /// Reads every file again, each at its own size, and says which failed. The 512 px size is
     /// made from the display file, so it is counted apart.
     func loadAll(_ pilots: [SpeciesIllustration], from store: SpeciesIllustrationStore) async {
+        guard !isLoadingAll else { return }
+        isLoadingAll = true
+        defer { isLoadingAll = false }
         loadCheck = "Loading…"
         await store.releaseMemory()
         var loaded: [IllustrationRendition: Int] = [:], failed: [String] = [], waited: [IllustrationRendition: Double] = [:]
@@ -455,9 +549,11 @@ final class PilotReviewModel {
                      + (failed.isEmpty ? [] : ["Failed: " + failed.joined(separator: ", ")])).joined(separator: "\n")
     }
 
-    /// Writes the review and returns its files, for the share sheet.
+    /// Writes the review and returns its files, for the share sheet. Without the notes there is
+    /// no review, so it doesn't write one that looks empty.
     func export(_ pilots: [SpeciesIllustration], names: [UUID: (common: String, scientific: String)], from store: SpeciesIllustrationStore, app: AppInfo = .current,
                 to directory: URL = FileManager.default.temporaryDirectory) async -> [URL]? {
+        guard open() else { return nil }
         let diagnostics = await store.diagnostics.filter { $0.code != .manifestMissing }.map(\.message)
         let review = PilotReviewExport(illustrations: pilots, names: names, notes: notes, presentation: presentation, measurements: Array(measurements.values),
                                        cachedBytes: await store.cachedByteCount, diagnostics: diagnostics,

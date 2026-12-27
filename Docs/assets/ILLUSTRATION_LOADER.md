@@ -77,6 +77,12 @@ announced. Frames grow with text size. Increase Contrast strengthens the border.
 - An `exact` request (the [pilot gallery](PILOT_REVIEW.md) only) refuses the stand-in sizes above and is kept under its own
   key. A full-size picture is about 2.9 MB, so the limit holds about 11; the rest are decoded again when needed.
 
+- Views on screen hold their own picture, outside the 32 MB. In the pilot gallery a page or row gives its picture up
+  when it leaves the screen, because the swiped-past pages of a `TabView` can stay alive: 20 full-size pictures are about 50 MB.
+
+**For CC-006, once there are measurements:** whether ordinary lists should give pictures up as well (their thumbnails are
+about 0.2 MB each); whether to empty the cache when the app goes to the background; and whether 32 MB is right.
+
 **Assumed, for CC-006 to measure on an iPhone:** decoding a thumbnail takes a few
 milliseconds; 32 MB is enough to scroll back without reloading; reading the manifest is
 unnoticeable at 1,000 entries. None has been measured.
