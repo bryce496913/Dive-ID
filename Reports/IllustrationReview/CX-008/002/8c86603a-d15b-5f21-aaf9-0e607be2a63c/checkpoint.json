@@ -1,0 +1,185 @@
+{
+  "id": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "ed37af39b4abf41afc815b5c0f7102792d35d61b3ccfc4d953de89f0765c38f7",
+      "usage": "standard candidate",
+      "processingID": "5cc251c694bb903c5d5fa17b34c8b66a379485675d24cdea70eb3ed8de582bc5",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/002/exports/contract/8c86603a-d15b-5f21-aaf9-0e607be2a63c/5cc251c694bb903c/display/8c86603a-d15b-5f21-aaf9-0e607be2a63c-illus-adult-lateral-r1.webp",
+      "bytes": 108376,
+      "size": [
+        1024,
+        560
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "6eaf842983e1cfe60fc0abd76ae3d7def2a64155f94c1056e8fe5c988ea8ad5d",
+      "usage": "standard candidate",
+      "processingID": "2db51fbe9adab38a55186acab860b948fbae232d9e00f719e20481a2c208c7d3",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/002/exports/contract/8c86603a-d15b-5f21-aaf9-0e607be2a63c/2db51fbe9adab38a/thumbnails/8c86603a-d15b-5f21-aaf9-0e607be2a63c-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11078,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+      "assetID": "illus:8c86603a-d15b-5f21-aaf9-0e607be2a63c:adult:lateral",
+      "scientificName": "Apogon ceramensis",
+      "commonName": "Mangrove cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/002/8c86603a-d15b-5f21-aaf9-0e607be2a63c/native.png",
+      "nativeSHA256": "13a91278b7c2aa5f3ea93daac354b984eddaf9622025ecab49dab92b545640b6",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Stripe and spot visible. Check dot size, transparency and dorsal spine count."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/002/8c86603a-d15b-5f21-aaf9-0e607be2a63c/generation.json",
+      "generationSHA256": "d61ef4ab4f704dbbda756890d0f84339e18f89b2c3035d92c3fff45a50f19c3a",
+      "origin": "Reports/IllustrationReview/CX-008/002/8c86603a-d15b-5f21-aaf9-0e607be2a63c/generation.json",
+      "originSHA256": "d61ef4ab4f704dbbda756890d0f84339e18f89b2c3035d92c3fff45a50f19c3a"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1694777,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1766,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            8,
+            0
+          ],
+          "occupancy": [
+            0.9954904171364148,
+            1.0
+          ],
+          "centerOffset": [
+            -4.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            54,
+            26,
+            1757,
+            865
+          ],
+          "margins": [
+            54,
+            26,
+            17,
+            22
+          ],
+          "occupancy": [
+            0.9599774520856821,
+            0.9458850056369785
+          ],
+          "centerOffset": [
+            18.5,
+            2.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            55,
+            27,
+            1757,
+            865
+          ],
+          "margins": [
+            55,
+            27,
+            17,
+            22
+          ],
+          "occupancy": [
+            0.9594137542277339,
+            0.9447576099210823
+          ],
+          "centerOffset": [
+            19.0,
+            2.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 64,
+      "opaqueEdge": 0,
+      "components": 1302,
+      "outsideLargest": 4406,
+      "enclosedTransparent": 3595,
+      "faint": 29965,
+      "possibleMatte": 21193
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "002",
+  "processed": "2026-12-27",
+  "scientificReview": "Stripe and spot visible. Check dot size, transparency and dorsal spine count.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "8c86603a-d15b-5f21-aaf9-0e607be2a63c",
+    "revision": 1,
+    "text": "Silver cardinalfish with a narrow yellow stripe, a small black dot before the forked tail and two pale dorsal fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "13a91278b7c2aa5f3ea93daac354b984eddaf9622025ecab49dab92b545640b6",
+    "hashes": [
+      "ed37af39b4abf41afc815b5c0f7102792d35d61b3ccfc4d953de89f0765c38f7",
+      "6eaf842983e1cfe60fc0abd76ae3d7def2a64155f94c1056e8fe5c988ea8ad5d"
+    ]
+  }
+}

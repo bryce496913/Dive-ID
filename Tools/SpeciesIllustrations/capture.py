@@ -73,4 +73,3 @@ if __name__=='__main__':
     if not args.batch.isdigit() or args.species not in load(BASE/args.batch/'order.json'):
         parser.error('Unknown batch or species')
     print(capture(args.batch,args.species,Path(args.native),args.alt,args.notes,args.revision)['outputs'])
-

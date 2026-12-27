@@ -1,11 +1,11 @@
 """Reconcile the catalogue with immutable pilot and production-study evidence."""
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 import csv
 import json
 from capture import BASE
-from pilot import save
-from process import ROOT, checksum, load, pilot_records, verified, immutable, validate_record
+
+from process import ROOT, checksum, load, pilot_records, verified, immutable
 from reference_prompt import EXPORT, DEFAULT, image_input, resolve
 from presentation import DEBUG, validate_debug
 from AssetContract.contract import file_errors
@@ -76,6 +76,10 @@ def verify_checkpoint(path):
     gen=load(verified(r['generation'],r['generationSHA256']))
     if gen['speciesId']!=data['id'] or gen['native']['sha256']!=r['nativeSHA256']:
         raise ValueError('Generation mismatch')
+    if (load(path.parent/'packet.json')!={k:v for k,v in gen.items() if k!='native'}
+            or gen['revision']!=r['revision'] or gen['native']['path']!=r['master']
+            or data['humanReview']!='pending' or not data['scientificReview'].strip()):
+        raise ValueError('Changed packet or review')
     for ref in gen['references']:
         verified(ref['path'],ref['sha256'])
     verified(gen['photo'],gen['photoSHA256'])
@@ -90,6 +94,7 @@ def verify_checkpoint(path):
             raise ValueError('Changed processing record')
     alt=data['accessibility']
     if (alt['speciesId']!=r['speciesId'] or alt['revision']!=r['revision'] or
+            alt['nativeSHA256']!=r['nativeSHA256'] or alt['status']!='DRAFT_PENDING_HUMAN_REVIEW' or
             alt['hashes']!=[f['sha256'] for f in data['outputs']] or not alt['text'].strip()):
         raise ValueError('Changed accessibility binding')
     return data
@@ -128,6 +133,7 @@ def queue():
                 not requests[sid]['referencePhotoId'],priority,r['family'] or '',r['scientificName'],sid)
     order=list(previous) if previous else list(accepted)+first
     order.extend(sorted(master.keys()-set(order),key=rank))
+    holds={p.parent.name:load(p) for p in BASE.glob('*/research-holds.json')}
     result=[]
     variants=[]
     slot=0
@@ -169,11 +175,12 @@ def queue():
             if (folder/'native.png').exists():
                 row.update(status='candidate generated',attempts=1,revision=1,master=str((folder/'native.png').relative_to(ROOT)))
             checkpoints=[verify_checkpoint(p) for p in sorted(folder.glob('**/checkpoint.json'))]
+            if any(c['id']!=sid or c['batch']!=batch for c in checkpoints):
+                raise ValueError(folder)
             if checkpoints:
                 data=max(checkpoints,key=lambda d:d['inspection']['source']['revision'])
                 source=data['inspection']['source']
-                if data['id']!=sid or data['batch']!=batch:
-                    raise ValueError(folder)
+
                 notes=[k['key']+' '+issue for k in data['outputs'] for issue in k['issues']]
                 row.update(status='awaiting human review',processing='Q90 validated',scientificQA='review',
                            technicalQA='held',visualQA='AI inspected',revision=source['revision'],
@@ -181,6 +188,8 @@ def queue():
                            display=data['outputs'][0]['path'],thumbnail=data['outputs'][1]['path'],
                            issues=' | '.join(notes+data['inspection']['holds']+[data['scientificReview']]),
                            processed=data['processed'])
+            elif sid in holds.get(batch,{}):
+                row.update(status='blocked',research='needs evidence',issues=holds[batch][sid])
             elif q['generationReadiness']!='READY_FOR_RESEARCH' or not q['referencePhotoId']:
                 row.update(status='blocked',research='needs evidence',
                            issues=q['generationReadiness'] if q['generationReadiness']!='READY_FOR_RESEARCH' else 'source photo needed')
@@ -201,4 +210,3 @@ if __name__=='__main__':
     print(Counter(r['status'] for r in rows))
     print(next(((r['batch'],r['scientificName'],r['speciesId']) for r in rows
                 if r['status'] in ('candidate generated','research complete','requested')),None))
-

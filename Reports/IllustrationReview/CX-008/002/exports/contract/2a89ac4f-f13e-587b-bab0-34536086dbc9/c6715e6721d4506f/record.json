@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2a89ac4f-f13e-587b-bab0-34536086dbc9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2a89ac4f-f13e-587b-bab0-34536086dbc9",
+    "assetID": "illus:2a89ac4f-f13e-587b-bab0-34536086dbc9:adult:lateral",
+    "scientificName": "Apogon talboti",
+    "commonName": "Flame cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/2a89ac4f-f13e-587b-bab0-34536086dbc9/native.png",
+    "nativeSHA256": "22bef42127c3160e483b5b8cb6ee5c83b23e864151b92eb9181c02cd421de538",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Red body and separated dorsals visible. Check red intensity and tail shape against similar red species."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/2a89ac4f-f13e-587b-bab0-34536086dbc9/generation.json",
+    "generationSHA256": "a627c9b73072707354588db7115e54029f27b4511d2ccd8fdae72bd56df4aeff",
+    "origin": "Reports/IllustrationReview/CX-008/002/2a89ac4f-f13e-587b-bab0-34536086dbc9/generation.json",
+    "originSHA256": "a627c9b73072707354588db7115e54029f27b4511d2ccd8fdae72bd56df4aeff"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c6715e6721d4506f59de87040d288b5c58215cdf51894fd463a419d9d8627918",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/2a89ac4f-f13e-587b-bab0-34536086dbc9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12790,
+  "format": "webp",
+  "sha256": "6fa6367d19059501f801a61fa2c35edc5599d2c625fa152c708ea9faf2774641",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          246,
+          129
+        ],
+        "margins": [
+          13,
+          12,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          15,
+          244,
+          127
+        ],
+        "margins": [
+          15,
+          15,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          16,
+          243,
+          126
+        ],
+        "margins": [
+          15,
+          16,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 104,
+    "enclosedTransparent": 504,
+    "faint": 854,
+    "possibleMatte": 168
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5697,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:52:08.759876+00:00"
+}

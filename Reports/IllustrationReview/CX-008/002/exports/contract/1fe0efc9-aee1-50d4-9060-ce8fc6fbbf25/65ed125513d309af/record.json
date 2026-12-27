@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25",
+    "assetID": "illus:1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25:adult:lateral",
+    "scientificName": "Apogonichthyoides melas",
+    "commonName": "Black cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25/native.png",
+    "nativeSHA256": "04fec5719f6ac791aae1342544100a89dacd373a482f89871424ad3c66b5bb2a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Distinct dorsal spot present. Verify location and light fin margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25/generation.json",
+    "generationSHA256": "e94b847b29ce455b88b5ad4a25df693ea1496238329c1d57b9570504ced225e8",
+    "origin": "Reports/IllustrationReview/CX-008/002/1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25/generation.json",
+    "originSHA256": "e94b847b29ce455b88b5ad4a25df693ea1496238329c1d57b9570504ced225e8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "65ed125513d309afbf3dca5c267d6696b6bf17715f6d2682999f70371ee9092b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/1fe0efc9-aee1-50d4-9060-ce8fc6fbbf25-illus-adult-lateral-r1.webp",
+  "bytes": 128898,
+  "format": "webp",
+  "sha256": "209f208e6431b2f5f60a6169e0cdfbcc2fb2d13de434b6fd73d9607c9c7240b7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          99,
+          67,
+          938,
+          502
+        ],
+        "margins": [
+          99,
+          67,
+          86,
+          60
+        ],
+        "occupancy": [
+          0.8193359375,
+          0.7740213523131673
+        ],
+        "centerOffset": [
+          6.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          100,
+          68,
+          938,
+          501
+        ],
+        "margins": [
+          100,
+          68,
+          86,
+          61
+        ],
+        "occupancy": [
+          0.818359375,
+          0.7704626334519573
+        ],
+        "centerOffset": [
+          7.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 712,
+    "outsideLargest": 6567,
+    "enclosedTransparent": 2496,
+    "faint": 14446,
+    "possibleMatte": 10622
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9978,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:52:09.233947+00:00"
+}
