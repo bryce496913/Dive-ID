@@ -43,7 +43,7 @@ For the whole set:
 3. **Masters.** Only 11, 12 and 13 reach 2,048 px.
 4. **Alternative text.** The records hold none, so the app builds plain text. Contract 1.0 needs reviewed text before approval.
 5. **Check colours.** The app's plate is now `#5A4870` to `#4A3A60`. It replaces the colours in row 1 of
-   [CC-003-R1](CC-003-R1-contract-runtime-behaviour.md), which was edited to match.
+   [CC-003-R1](../pending/CC-003-R1-contract-runtime-behaviour.md), which was edited to match.
 
 A new revision doesn't enter the app by itself. Name it in a handover and Claude Code selects it.
 
@@ -53,5 +53,7 @@ The next look at these pictures should be for approval, not to find the same fau
 
 ## Response
 
-_The receiver fills this in: accepted, declined or changed, with the date and links. Then
-move the file to `completed/`._
+Accepted with split scope, 2026-12-26. [CX-005A](../../../Reports/IllustrationReview/CX-005A/)
+records the scientific review and draft descriptions. 08 r3 is proposed
+only. Technical processing and presentation await [CX-005B](../../handovers/codex/CX-005A.md)
+and device feedback. Approval remains blocked.

@@ -65,3 +65,10 @@ as master. B governs rendering and clarity, C natural pigment, eyes and
 fin transmission, A restrained painted detail and D crisp edges and
 readability. Anatomy follows each species. This selects the art reference
 only. No species release or production sign-off.
+
+## D-CX-03
+
+2026-12-26 · Bryce chose “R3 for the lion fish” for pilot 08, Red Lionfish
+(*Pterois volitans*). [Revision 3 and file hashes](../Reports/IllustrationReview/CX-005A/08/r3/revision.json)
+identify the preferred artwork. Debug retains r2. Scientific, technical,
+accessibility and production reviews remain open.
