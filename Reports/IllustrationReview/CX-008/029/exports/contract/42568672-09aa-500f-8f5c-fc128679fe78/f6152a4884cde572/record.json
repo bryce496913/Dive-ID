@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "42568672-09aa-500f-8f5c-fc128679fe78",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "42568672-09aa-500f-8f5c-fc128679fe78",
+    "assetID": "illus:42568672-09aa-500f-8f5c-fc128679fe78:adult:lateral",
+    "scientificName": "Chaetodon auripes",
+    "commonName": "Oriental butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/029/42568672-09aa-500f-8f5c-fc128679fe78/native.png",
+    "nativeSHA256": "481598db52dc7cd7f6dbcece84e8a90846d4265529112a0a0d8e14b4c7d794b0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check shoulder shading and fin trim."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/029/42568672-09aa-500f-8f5c-fc128679fe78/generation.json",
+    "generationSHA256": "852e15c61659b22b8df62b0803cf0ec46d247b6493b50a9a41745cc6f9b57727",
+    "origin": "Reports/IllustrationReview/CX-008/029/42568672-09aa-500f-8f5c-fc128679fe78/generation.json",
+    "originSHA256": "852e15c61659b22b8df62b0803cf0ec46d247b6493b50a9a41745cc6f9b57727"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f6152a4884cde57218609a588d9cd4d3d35cb49032b3ba7cc5ac5299dd68ae5a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1508,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 721,
+  "path": "display/42568672-09aa-500f-8f5c-fc128679fe78-illus-adult-lateral-r1.webp",
+  "bytes": 163912,
+  "format": "webp",
+  "sha256": "daca41c46a790cd083c4ec72c7c205aab0decd943b9dd218f1fe176ff81f95cf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          77,
+          46,
+          978,
+          675
+        ],
+        "margins": [
+          77,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.8723994452149791
+        ],
+        "centerOffset": [
+          15.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          91,
+          56,
+          962,
+          656
+        ],
+        "margins": [
+          91,
+          56,
+          62,
+          65
+        ],
+        "occupancy": [
+          0.8505859375,
+          0.8321775312066574
+        ],
+        "centerOffset": [
+          14.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          92,
+          57,
+          961,
+          655
+        ],
+        "margins": [
+          92,
+          57,
+          63,
+          66
+        ],
+        "occupancy": [
+          0.8486328125,
+          0.8294036061026352
+        ],
+        "centerOffset": [
+          14.5,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 179,
+    "outsideLargest": 620,
+    "enclosedTransparent": 2347,
+    "faint": 9242,
+    "possibleMatte": 2734
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6842,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:58:36.153165+00:00"
+}

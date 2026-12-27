@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7cd78fa6-71cf-51c8-b533-29274bdfa53a",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7cd78fa6-71cf-51c8-b533-29274bdfa53a",
+    "assetID": "illus:7cd78fa6-71cf-51c8-b533-29274bdfa53a:adult:lateral",
+    "scientificName": "Chaetodon argentatus",
+    "commonName": "Asian butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/029/7cd78fa6-71cf-51c8-b533-29274bdfa53a/native.png",
+    "nativeSHA256": "b187ced3417a76ebf60ce876e3bbabb969e44f107b4e3fc230fcf14a6fe722db",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Net visible. Verify joined saddle edges and tail stripe."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/029/7cd78fa6-71cf-51c8-b533-29274bdfa53a/generation.json",
+    "generationSHA256": "5fe4fe086a9f721858fe169891e752bf1613930ad73edc4f0fdfa59214381ec5",
+    "origin": "Reports/IllustrationReview/CX-008/029/7cd78fa6-71cf-51c8-b533-29274bdfa53a/generation.json",
+    "originSHA256": "5fe4fe086a9f721858fe169891e752bf1613930ad73edc4f0fdfa59214381ec5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bf497629e638c06da6649c55d271aa131372905aede1ac0cc8fb3e46d393dbdd",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1506,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 1024,
+  "height": 715,
+  "path": "display/7cd78fa6-71cf-51c8-b533-29274bdfa53a-illus-adult-lateral-r1.webp",
+  "bytes": 171644,
+  "format": "webp",
+  "sha256": "d253057d26d749f6f719e112d94d2bfc518b81b2ced82266fa46f2f5d1acac13",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          76,
+          48,
+          977,
+          662
+        ],
+        "margins": [
+          76,
+          48,
+          47,
+          53
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.8587412587412587
+        ],
+        "centerOffset": [
+          14.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          85,
+          51,
+          960,
+          659
+        ],
+        "margins": [
+          85,
+          51,
+          64,
+          56
+        ],
+        "occupancy": [
+          0.8544921875,
+          0.8503496503496504
+        ],
+        "centerOffset": [
+          10.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          51,
+          960,
+          658
+        ],
+        "margins": [
+          85,
+          51,
+          64,
+          57
+        ],
+        "occupancy": [
+          0.8544921875,
+          0.848951048951049
+        ],
+        "centerOffset": [
+          10.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 165,
+    "outsideLargest": 477,
+    "enclosedTransparent": 2486,
+    "faint": 9543,
+    "possibleMatte": 6407
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.049,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:58:34.827465+00:00"
+}

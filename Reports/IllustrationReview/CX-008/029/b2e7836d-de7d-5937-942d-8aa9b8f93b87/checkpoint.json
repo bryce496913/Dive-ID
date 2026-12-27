@@ -1,0 +1,185 @@
+{
+  "id": "b2e7836d-de7d-5937-942d-8aa9b8f93b87",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "4d7bf7f9f68a5b90c30232497a9f81518680cfe13119d3fd63968e15ed0f3597",
+      "usage": "standard candidate",
+      "processingID": "ef7453b26e6e86f4d7c876aeade670d57f8ae633e162e819438d3b2a8b88ffbb",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/029/exports/contract/b2e7836d-de7d-5937-942d-8aa9b8f93b87/ef7453b26e6e86f4/display/b2e7836d-de7d-5937-942d-8aa9b8f93b87-illus-adult-lateral-r1.webp",
+      "bytes": 162732,
+      "size": [
+        1024,
+        720
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "c1bb0394e1095f79b6fd770bcb9b9202a820b9d05a3e2765ea3a2d82329f12ee",
+      "usage": "standard candidate",
+      "processingID": "555650c934a627b48ddf3fa525bfc33c5b259616170bf671084b8dea242972f0",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/029/exports/contract/b2e7836d-de7d-5937-942d-8aa9b8f93b87/555650c934a627b4/thumbnails/b2e7836d-de7d-5937-942d-8aa9b8f93b87-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 16788,
+      "size": [
+        256,
+        180
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "b2e7836d-de7d-5937-942d-8aa9b8f93b87",
+      "variant": "adult",
+      "group": "ornate",
+      "view": "lateral",
+      "revision": 1,
+      "id": "b2e7836d-de7d-5937-942d-8aa9b8f93b87",
+      "assetID": "illus:b2e7836d-de7d-5937-942d-8aa9b8f93b87:adult:lateral",
+      "scientificName": "Chaetodon adiergastos",
+      "commonName": "Philippine butterflyfish",
+      "master": "Reports/IllustrationReview/CX-008/029/b2e7836d-de7d-5937-942d-8aa9b8f93b87/native.png",
+      "nativeSHA256": "e9aa4dbb5813e7b8ccda102a28f37b9474f9d6d8327ebe40e060a8ee1e155eb9",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check line direction and tail trim against oriented photo."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/029/b2e7836d-de7d-5937-942d-8aa9b8f93b87/generation.json",
+      "generationSHA256": "f59d8d2bd07d5b486b512187b02cc1a13c66c78b227a63512b9d622270d05f3b",
+      "origin": "Reports/IllustrationReview/CX-008/029/b2e7836d-de7d-5937-942d-8aa9b8f93b87/generation.json",
+      "originSHA256": "f59d8d2bd07d5b486b512187b02cc1a13c66c78b227a63512b9d622270d05f3b"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2507816,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1520,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9895833333333334,
+            1.0
+          ],
+          "centerOffset": [
+            -8.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            81,
+            13,
+            1471,
+            1006
+          ],
+          "margins": [
+            81,
+            13,
+            65,
+            18
+          ],
+          "occupancy": [
+            0.9049479166666666,
+            0.9697265625
+          ],
+          "centerOffset": [
+            8.0,
+            -2.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            82,
+            15,
+            1470,
+            1005
+          ],
+          "margins": [
+            82,
+            15,
+            66,
+            19
+          ],
+          "occupancy": [
+            0.9036458333333334,
+            0.966796875
+          ],
+          "centerOffset": [
+            8.0,
+            -2.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 109,
+      "opaqueEdge": 0,
+      "components": 1105,
+      "outsideLargest": 3047,
+      "enclosedTransparent": 2250,
+      "faint": 30039,
+      "possibleMatte": 1076
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "029",
+  "processed": "2026-12-27",
+  "scientificReview": "Check line direction and tail trim against oriented photo.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "b2e7836d-de7d-5937-942d-8aa9b8f93b87",
+    "revision": 1,
+    "text": "Philippine butterflyfish with a black mask, fine diagonal lines on white sides and yellow fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "e9aa4dbb5813e7b8ccda102a28f37b9474f9d6d8327ebe40e060a8ee1e155eb9",
+    "hashes": [
+      "4d7bf7f9f68a5b90c30232497a9f81518680cfe13119d3fd63968e15ed0f3597",
+      "c1bb0394e1095f79b6fd770bcb9b9202a820b9d05a3e2765ea3a2d82329f12ee"
+    ]
+  }
+}
