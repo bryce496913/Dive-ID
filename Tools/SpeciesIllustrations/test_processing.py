@@ -121,3 +121,23 @@ class ProcessingTests(unittest.TestCase):
         asset['display']['sha256']='unlisted'
         with self.assertRaises(ValueError):
             validate_debug(selection,assets,self.out)
+
+    def test_owner_policy(self):
+        from process import POLICY, native_review, profile_review, review_output
+        profiles = self.cfg['profiles']
+        self.assertEqual(profiles[POLICY['standard']]['quality'],90)
+        self.assertEqual(profiles[POLICY['reducedAfterVisualReview']]['quality'],80)
+        self.assertTrue(profiles[POLICY['experimentalIntermediate']]['experimental'])
+        self.assertIn('visual review',profile_review('compact'))
+        self.assertIn('exclude from app',profile_review('medium'))
+        self.assertEqual(native_review(2048),'meets preference')
+        for edge in (1536,1774,2047):
+            self.assertEqual(native_review(edge),'individual exception review')
+        self.assertEqual(native_review(1371),'separate native detail review')
+        findings = ['group aspect ratio','strict margins']
+        entry = dict(source=self.rows[8],width=1024,height=701,issues=list(findings))
+        self.assertEqual(review_output(entry),dict(presentationGroup='landscape',issues=['strict margins']))
+        self.assertEqual(entry['issues'],findings)
+        self.assertEqual(review_output(dict(entry,width=701))['issues'][-1],'group aspect ratio')
+        other = dict(self.rows[8],assetID='another-view')
+        self.assertEqual(review_output(dict(entry,source=other))['issues'],findings)

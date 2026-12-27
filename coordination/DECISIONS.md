@@ -75,3 +75,17 @@ only. No species release or production sign-off.
 (*Pterois volitans*). [Revision 3 and file hashes](../Reports/IllustrationReview/CX-005A/08/r3/revision.json)
 identify the preferred artwork. Debug retains r2. Scientific, technical,
 accessibility and production reviews remain open.
+
+## D-CX-04 · 2026-12-27 · Owner accepted CX-006 recommendations
+
+Bryce supported the [CX-006 recommendations](../Reports/IllustrationReview/CX-006/).
+Use q90 as the standard candidate. Consider q80 only after visual review.
+Keep 512 files experimental. Prefer 2048 px native masters with individually
+reviewed exceptions (option C). Prioritize 1536–2047 for review and assess
+14 separately. No specific exception or artwork was approved.
+
+Use landscape for the adult lateral spotfin frogfish, consistent with the
+Debug manifest and the measured shape. Keep its anatomical group irregular.
+Require documented source colour evidence. Wait for physical-device results
+before changing margins or 05/15 positioning. CC-004A has now moved Debug
+to 08 r3. [Implementation and review list](../Reports/IllustrationReview/CX-006/decisions.md).
