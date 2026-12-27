@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "assetID": "illus:94ce7845-8d23-5b87-b881-5fcd52364a3a:adult:lateral",
+    "scientificName": "Naso unicornis",
+    "commonName": "Bluespine unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/native.png",
+    "nativeSHA256": "a8121e4513cac52e299be1c9c715ef9347edd0a4023f0854af54b5946cc84a3f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Revision needed. Paired blue peduncle plates should be arranged fore and aft, not stacked. Check horn projection and color intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/generation.json",
+    "generationSHA256": "2ebc7cda5c66301571160da0e317123d3d49fc39e951d852264dda5013f5aa70",
+    "origin": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/generation.json",
+    "originSHA256": "2ebc7cda5c66301571160da0e317123d3d49fc39e951d852264dda5013f5aa70"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "25bf38e7f0109a412104220dff6d557e1be8aa63c61b6fba9b8f78dc9c55ee7a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/94ce7845-8d23-5b87-b881-5fcd52364a3a-illus-adult-lateral-r1.webp",
+  "bytes": 106696,
+  "format": "webp",
+  "sha256": "89daba568352d185377c70e8d2e53db875d75cb6586c7933f0d9988a56daf8d5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          502
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          53
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8198198198198198
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          74,
+          974,
+          462
+        ],
+        "margins": [
+          64,
+          74,
+          50,
+          93
+        ],
+        "occupancy": [
+          0.888671875,
+          0.6990990990990991
+        ],
+        "centerOffset": [
+          7.0,
+          -9.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          65,
+          75,
+          973,
+          461
+        ],
+        "margins": [
+          65,
+          75,
+          51,
+          94
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6954954954954955
+        ],
+        "centerOffset": [
+          7.0,
+          -9.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 188,
+    "outsideLargest": 1619,
+    "enclosedTransparent": 2033,
+    "faint": 7259,
+    "possibleMatte": 4228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5556,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:28.729702+00:00"
+}

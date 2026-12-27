@@ -11,12 +11,14 @@ from reference_prompt import resolve
 BASE = REPORT.parent/'CX-008'
 
 
-def capture(batch, sid, source, alt, notes):
+def capture(batch, sid, source, alt, notes, revision=1):
     folder = BASE/batch/sid
+    if revision>1:
+        folder=folder/f'r{revision}'
     packet = folder/'packet.json'
     gen = load(packet)
     species,request = resolve(sid)
-    if (gen['speciesId']!=sid or gen['blockers'] or gen['appearanceSHA256']!=species['appearanceSHA256']
+    if (gen['revision']!=revision or gen['speciesId']!=sid or gen['blockers'] or gen['appearanceSHA256']!=species['appearanceSHA256']
             or gen['variant']!=request['variantKey'] or not alt.strip() or not notes.strip()):
         raise ValueError('Review source, study and variant')
     for ref in gen['references']:
@@ -66,8 +68,9 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for field in ('batch','species','native','alt','notes'):
         parser.add_argument(field)
+    parser.add_argument('--revision',type=int,default=1)
     args=parser.parse_args()
     if not args.batch.isdigit() or args.species not in load(BASE/args.batch/'order.json'):
         parser.error('Unknown batch or species')
-    print(capture(args.batch,args.species,Path(args.native),args.alt,args.notes)['outputs'])
+    print(capture(args.batch,args.species,Path(args.native),args.alt,args.notes,args.revision)['outputs'])
 

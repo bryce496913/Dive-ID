@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "bd8e2fa5-6f2b-5d12-ab95-d980722bd16a",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bd8e2fa5-6f2b-5d12-ab95-d980722bd16a",
+    "assetID": "illus:bd8e2fa5-6f2b-5d12-ab95-d980722bd16a:adult:lateral",
+    "scientificName": "Acanthurus nubilus",
+    "commonName": "Pinstripe surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/bd8e2fa5-6f2b-5d12-ab95-d980722bd16a/native.png",
+    "nativeSHA256": "bb6253fc2b0b721b0c7f6dfc400ecc83b55de1b130f6d58a12fa05252d50cae4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Fine diagonal lines unlike the horizontal stripes on flavicauda. Confirm pinstripe density and angle. White tail remains legible."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/bd8e2fa5-6f2b-5d12-ab95-d980722bd16a/generation.json",
+    "generationSHA256": "5ea6a92d0d20d8117af6761287ebf975ad0769a04777b5327e4dcbdfcf2501c0",
+    "origin": "Reports/IllustrationReview/CX-008/001/bd8e2fa5-6f2b-5d12-ab95-d980722bd16a/generation.json",
+    "originSHA256": "5ea6a92d0d20d8117af6761287ebf975ad0769a04777b5327e4dcbdfcf2501c0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d69a6c180df8a6a29ec88619e20a97d2540caed2aa400c591172e380e3bd445b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1740,
+      861
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 545,
+  "path": "display/bd8e2fa5-6f2b-5d12-ab95-d980722bd16a-illus-adult-lateral-r1.webp",
+  "bytes": 124838,
+  "format": "webp",
+  "sha256": "297d28855092bc3eac01b778cdc12dc3068b1bfa9f6dbfb786736a54609d3fdf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          48,
+          978,
+          494
+        ],
+        "margins": [
+          46,
+          48,
+          46,
+          51
+        ],
+        "occupancy": [
+          0.91015625,
+          0.818348623853211
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          75,
+          56,
+          976,
+          490
+        ],
+        "margins": [
+          75,
+          56,
+          48,
+          55
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7963302752293578
+        ],
+        "centerOffset": [
+          13.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          57,
+          975,
+          489
+        ],
+        "margins": [
+          76,
+          57,
+          49,
+          56
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7926605504587156
+        ],
+        "centerOffset": [
+          13.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 23,
+    "enclosedTransparent": 2002,
+    "faint": 4264,
+    "possibleMatte": 2108
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8406,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:31.054382+00:00"
+}

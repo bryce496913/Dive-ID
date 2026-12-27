@@ -1,0 +1,185 @@
+{
+  "id": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "531a350ca041d67ee3900e94b794ee7e270d91819f5687a4b03efe6e40e7b8a3",
+      "usage": "standard candidate",
+      "processingID": "1b5f893b5e67e50aa7a15c7d3adfa4a00a731b38208bb401cc5a28114bba89ba",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/001/exports/contract/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/1b5f893b5e67e50a/display/b237f66a-ede5-5371-9ed6-9b8f57db6f4c-illus-adult-lateral-r1.webp",
+      "bytes": 104252,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "a08398130f38db31e8e1f7b7f19b46f209266877b8096626d7ec3f6e433ae417",
+      "usage": "standard candidate",
+      "processingID": "633ca8610783208ed670e0bb1fbef73d9111d18f0839a3e4e025f7215efb471a",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/001/exports/contract/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/633ca8610783208e/thumbnails/b237f66a-ede5-5371-9ed6-9b8f57db6f4c-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10756,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+      "variant": "adult",
+      "group": "tang",
+      "view": "lateral",
+      "revision": 1,
+      "id": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+      "assetID": "illus:b237f66a-ede5-5371-9ed6-9b8f57db6f4c:adult:lateral",
+      "scientificName": "Acanthurus reversus",
+      "commonName": "Acanthurus reversus",
+      "master": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/native.png",
+      "nativeSHA256": "e6d4a0b6b10404c681e9cfccb31dfac08a542384d5bb7f36176c439174b73fb5",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "White crescent and orange mark retained. Violet patch appears too tall and extends above photo position, needs second view."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+      "generationSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3",
+      "origin": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+      "originSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1845669,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1762,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            12,
+            0
+          ],
+          "occupancy": [
+            0.9932356257046223,
+            1.0
+          ],
+          "centerOffset": [
+            -6.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            51,
+            16,
+            1760,
+            825
+          ],
+          "margins": [
+            51,
+            16,
+            14,
+            62
+          ],
+          "occupancy": [
+            0.9633596392333709,
+            0.9120631341600902
+          ],
+          "centerOffset": [
+            18.5,
+            -23.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            52,
+            18,
+            1757,
+            824
+          ],
+          "margins": [
+            52,
+            18,
+            17,
+            63
+          ],
+          "occupancy": [
+            0.9611048478015783,
+            0.9086809470124013
+          ],
+          "centerOffset": [
+            17.5,
+            -22.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 63,
+      "opaqueEdge": 0,
+      "components": 1910,
+      "outsideLargest": 35478,
+      "enclosedTransparent": 7103,
+      "faint": 63526,
+      "possibleMatte": 47879
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "001",
+  "processed": "2026-12-27",
+  "scientificReview": "White crescent and orange mark retained. Violet patch appears too tall and extends above photo position, needs second view.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+    "revision": 1,
+    "text": "Olive surgeonfish with an orange dash behind the eye, violet shoulder patch, dark rear body and long white tail lobes.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "e6d4a0b6b10404c681e9cfccb31dfac08a542384d5bb7f36176c439174b73fb5",
+    "hashes": [
+      "531a350ca041d67ee3900e94b794ee7e270d91819f5687a4b03efe6e40e7b8a3",
+      "a08398130f38db31e8e1f7b7f19b46f209266877b8096626d7ec3f6e433ae417"
+    ]
+  }
+}

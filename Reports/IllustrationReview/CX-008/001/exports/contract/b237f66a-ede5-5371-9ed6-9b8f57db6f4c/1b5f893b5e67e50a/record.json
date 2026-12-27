@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+    "assetID": "illus:b237f66a-ede5-5371-9ed6-9b8f57db6f4c:adult:lateral",
+    "scientificName": "Acanthurus reversus",
+    "commonName": "Acanthurus reversus",
+    "master": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/native.png",
+    "nativeSHA256": "e6d4a0b6b10404c681e9cfccb31dfac08a542384d5bb7f36176c439174b73fb5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White crescent and orange mark retained. Violet patch appears too tall and extends above photo position, needs second view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+    "generationSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3",
+    "origin": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+    "originSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1b5f893b5e67e50aa7a15c7d3adfa4a00a731b38208bb401cc5a28114bba89ba",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/b237f66a-ede5-5371-9ed6-9b8f57db6f4c-illus-adult-lateral-r1.webp",
+  "bytes": 104252,
+  "format": "webp",
+  "sha256": "531a350ca041d67ee3900e94b794ee7e270d91819f5687a4b03efe6e40e7b8a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          508
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          53
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          0.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          73,
+          54,
+          977,
+          482
+        ],
+        "margins": [
+          73,
+          54,
+          47,
+          79
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7629233511586453
+        ],
+        "centerOffset": [
+          13.0,
+          -12.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          73,
+          56,
+          972,
+          481
+        ],
+        "margins": [
+          73,
+          56,
+          52,
+          80
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7575757575757576
+        ],
+        "centerOffset": [
+          10.5,
+          -12.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 376,
+    "outsideLargest": 9811,
+    "enclosedTransparent": 2837,
+    "faint": 16840,
+    "possibleMatte": 12688
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8032,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:32.889499+00:00"
+}

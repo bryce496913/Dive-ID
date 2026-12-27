@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3f4b6e4d-fb62-5ce4-baf0-adf27743cad2",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3f4b6e4d-fb62-5ce4-baf0-adf27743cad2",
+    "assetID": "illus:3f4b6e4d-fb62-5ce4-baf0-adf27743cad2:adult:lateral",
+    "scientificName": "Naso brevirostris",
+    "commonName": "Spotted unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/001/3f4b6e4d-fb62-5ce4-baf0-adf27743cad2/native.png",
+    "nativeSHA256": "a6884a9f0c0bb06bece56eb0658915d0f534688e737c069ce9055e5eb7bfc538",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spotted head and two sequential plates visible. Photo shows banded phase. Verify horn maturity and tail contour, export says rounded."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/3f4b6e4d-fb62-5ce4-baf0-adf27743cad2/generation.json",
+    "generationSHA256": "96c79957f70047b84e5fca89c62f8c50420ab5da99ecd57384af9007814a0b18",
+    "origin": "Reports/IllustrationReview/CX-008/001/3f4b6e4d-fb62-5ce4-baf0-adf27743cad2/generation.json",
+    "originSHA256": "96c79957f70047b84e5fca89c62f8c50420ab5da99ecd57384af9007814a0b18"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d08b851aa5e0a76ffa5c42d831604bbe8c19f9f2b2c59bc241c58b5b16a0d596",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/3f4b6e4d-fb62-5ce4-baf0-adf27743cad2-illus-adult-lateral-r1.webp",
+  "bytes": 105652,
+  "format": "webp",
+  "sha256": "d24ab86ee29f6a0b398f1e4ae4b5b7f0d2b7ec488cb6f2a185423f7dad0b07d9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          88,
+          955,
+          467
+        ],
+        "margins": [
+          79,
+          88,
+          69,
+          91
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6792114695340502
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          89,
+          955,
+          466
+        ],
+        "margins": [
+          79,
+          89,
+          69,
+          92
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6756272401433692
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 227,
+    "outsideLargest": 3065,
+    "enclosedTransparent": 2091,
+    "faint": 7924,
+    "possibleMatte": 5550
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7892,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:28.004311+00:00"
+}

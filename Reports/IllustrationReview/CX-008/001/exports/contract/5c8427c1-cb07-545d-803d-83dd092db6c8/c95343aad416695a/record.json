@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+    "assetID": "illus:5c8427c1-cb07-545d-803d-83dd092db6c8:adult:lateral",
+    "scientificName": "Acanthurus fowleri",
+    "commonName": "Fowler's surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/native.png",
+    "nativeSHA256": "d36f079a2b6390f8d1d3c41aeff21c4e2163a88f865409a11af3e578ae516c14",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing dark horizontal sheath in orange field. Reduce intensity of face lines. Check white lobe placement against photograph."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/generation.json",
+    "generationSHA256": "369635e2adf30f5555838ce8e269eacf21a1d99abc87c035567d5014ecf8d85c",
+    "origin": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/generation.json",
+    "originSHA256": "369635e2adf30f5555838ce8e269eacf21a1d99abc87c035567d5014ecf8d85c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c95343aad416695a3247fe8f2bf2939054ac2d5ec69871dd17d35e31b95182fa",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      17,
+      1760,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5c8427c1-cb07-545d-803d-83dd092db6c8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11456,
+  "format": "webp",
+  "sha256": "821c4a0fec9de2c66d1251c78d2f8bf975f30219c88472a28343379bb492f929",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          245,
+          128
+        ],
+        "margins": [
+          14,
+          10,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          243,
+          126
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          242,
+          126
+        ],
+        "margins": [
+          17,
+          13,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 51,
+    "enclosedTransparent": 454,
+    "faint": 700,
+    "possibleMatte": 219
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.9548,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:30.529337+00:00"
+}

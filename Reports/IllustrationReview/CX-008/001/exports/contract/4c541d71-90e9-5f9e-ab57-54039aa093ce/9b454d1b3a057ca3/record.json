@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4c541d71-90e9-5f9e-ab57-54039aa093ce",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4c541d71-90e9-5f9e-ab57-54039aa093ce",
+    "assetID": "illus:4c541d71-90e9-5f9e-ab57-54039aa093ce:adult:lateral",
+    "scientificName": "Acanthurus nigricauda",
+    "commonName": "Epaulette surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/4c541d71-90e9-5f9e-ab57-54039aa093ce/native.png",
+    "nativeSHA256": "aab699fa9dee9c7b76d81f2f9a8c3ca059bac454df1defc89040c2b63602c751",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Epaulette and white ring clear. Dark streak extends excessively forward and is too broad compared with photo. Request reduction."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/4c541d71-90e9-5f9e-ab57-54039aa093ce/generation.json",
+    "generationSHA256": "e8897dacd60710b9f0105a8f0767824ed85a082299c65f93fa4332f3ce32774a",
+    "origin": "Reports/IllustrationReview/CX-008/001/4c541d71-90e9-5f9e-ab57-54039aa093ce/generation.json",
+    "originSHA256": "e8897dacd60710b9f0105a8f0767824ed85a082299c65f93fa4332f3ce32774a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9b454d1b3a057ca3761be36c47ce044dcae354d73a19eca20d559e95daa6e816",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      39,
+      7,
+      1752,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4c541d71-90e9-5f9e-ab57-54039aa093ce-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11198,
+  "format": "webp",
+  "sha256": "919daf75c9f4be630414c68998f9ded1f94d107a0eb229cd42d98c38eca81253",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          246,
+          128
+        ],
+        "margins": [
+          9,
+          10,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.92578125,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          11,
+          12,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          243,
+          126
+        ],
+        "margins": [
+          12,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 8,
+    "enclosedTransparent": 438,
+    "faint": 670,
+    "possibleMatte": 144
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1554,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:29.785678+00:00"
+}
