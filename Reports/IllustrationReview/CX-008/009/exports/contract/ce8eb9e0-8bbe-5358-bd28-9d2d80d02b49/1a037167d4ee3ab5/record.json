@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49",
+    "assetID": "illus:ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49:adult:lateral",
+    "scientificName": "Scolopsis ghanam",
+    "commonName": "Arabian monocle bream",
+    "master": "Reports/IllustrationReview/CX-008/009/ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49/native.png",
+    "nativeSHA256": "879e6fe37c3a8c56d120cc73138fae0e3b066809cb0bf97a485acea29797324b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check number of pale lines and angle of wedge. Body appears deep."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49/generation.json",
+    "generationSHA256": "1311789749e27380a3ae29e1752c4d4927c0a1087912662140f6c8c2371cd88a",
+    "origin": "Reports/IllustrationReview/CX-008/009/ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49/generation.json",
+    "originSHA256": "1311789749e27380a3ae29e1752c4d4927c0a1087912662140f6c8c2371cd88a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1a037167d4ee3ab5ee046350f03b3ff590061d8d26d4c07573c0e18d14faae63",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/ce8eb9e0-8bbe-5358-bd28-9d2d80d02b49-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11626,
+  "format": "webp",
+  "sha256": "cc94037cc4b0611ff9446362fcf9c539d22754575064f9359d896710306f34b3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          242,
+          127
+        ],
+        "margins": [
+          16,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          21,
+          240,
+          121
+        ],
+        "margins": [
+          18,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          22,
+          239,
+          120
+        ],
+        "margins": [
+          19,
+          22,
+          17,
+          20
+        ],
+        "occupancy": [
+          0.859375,
+          0.7
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 183,
+    "enclosedTransparent": 467,
+    "faint": 859,
+    "possibleMatte": 373
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8304,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:41:02.574199+00:00"
+}

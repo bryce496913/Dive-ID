@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e006c449-1e3d-55f4-8118-85377e64a4e0",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "e006c449-1e3d-55f4-8118-85377e64a4e0",
+    "assetID": "illus:e006c449-1e3d-55f4-8118-85377e64a4e0:adult:lateral",
+    "scientificName": "Pentapodus emeryii",
+    "commonName": "Double whiptail",
+    "master": "Reports/IllustrationReview/CX-008/009/e006c449-1e3d-55f4-8118-85377e64a4e0/r2/native.png",
+    "nativeSHA256": "9b29b3f0d5baee30243bd4358f4880028bb4c736ff02e6b19d1f57bab2197720",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Haze removed. Check dorsal markings, stripe width and streamer curvature against the reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/e006c449-1e3d-55f4-8118-85377e64a4e0/r2/generation.json",
+    "generationSHA256": "d1922a8bc73601f5ed3eecf119e78df19b57162e414c1335ea436c3721004a1c",
+    "origin": "Reports/IllustrationReview/CX-008/009/e006c449-1e3d-55f4-8118-85377e64a4e0/r2/generation.json",
+    "originSHA256": "d1922a8bc73601f5ed3eecf119e78df19b57162e414c1335ea436c3721004a1c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ebf4553ed00b57611f9636b8b771a4b3f9c5109b9c833f6f7f344ecd750c4d30",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      49,
+      16,
+      2144,
+      696
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 395,
+  "path": "display/e006c449-1e3d-55f4-8118-85377e64a4e0-illus-adult-lateral-r2.webp",
+  "bytes": 76202,
+  "format": "webp",
+  "sha256": "738a8b1bebe70fc9e94c5ed2cbd9f251f1dd767d33ae5ce2aaae169b47c1d9ef",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          45,
+          977,
+          350
+        ],
+        "margins": [
+          45,
+          45,
+          47,
+          45
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7721518987341772
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          47,
+          975,
+          348
+        ],
+        "margins": [
+          47,
+          47,
+          49,
+          47
+        ],
+        "occupancy": [
+          0.90625,
+          0.7620253164556962
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          48,
+          974,
+          347
+        ],
+        "margins": [
+          48,
+          48,
+          50,
+          48
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7569620253164557
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 26,
+    "enclosedTransparent": 2079,
+    "faint": 3813,
+    "possibleMatte": 1252
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4243,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:41:57.777074+00:00"
+}

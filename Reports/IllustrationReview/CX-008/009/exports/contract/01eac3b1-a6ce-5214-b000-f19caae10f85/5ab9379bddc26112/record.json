@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "01eac3b1-a6ce-5214-b000-f19caae10f85",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "01eac3b1-a6ce-5214-b000-f19caae10f85",
+    "assetID": "illus:01eac3b1-a6ce-5214-b000-f19caae10f85:adult:lateral",
+    "scientificName": "Upeneus tragula",
+    "commonName": "Freckled goatfish",
+    "master": "Reports/IllustrationReview/CX-008/009/01eac3b1-a6ce-5214-b000-f19caae10f85/native.png",
+    "nativeSHA256": "13b60c90b53c3e01c0d8c897df7f373d448586d33af155b9582a051982cfdd87",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both lobes barred. Confirm bar counts, freckle spacing and barbel length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/01eac3b1-a6ce-5214-b000-f19caae10f85/generation.json",
+    "generationSHA256": "28fb28208fa49fb853ad3359d9adca6f1a1ed55b878316f601a158b1fb414242",
+    "origin": "Reports/IllustrationReview/CX-008/009/01eac3b1-a6ce-5214-b000-f19caae10f85/generation.json",
+    "originSHA256": "28fb28208fa49fb853ad3359d9adca6f1a1ed55b878316f601a158b1fb414242"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5ab9379bddc2611265ac3a085e304a62ad94c2f3663252ac8f660a8bb9d06468",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/01eac3b1-a6ce-5214-b000-f19caae10f85-illus-adult-lateral-r1.webp",
+  "bytes": 97770,
+  "format": "webp",
+  "sha256": "55651c446193e3d2393d4a0888d09cafc8f1b76cb5cbcf77845daf8af71a5bd8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          69,
+          46,
+          964,
+          356
+        ],
+        "margins": [
+          69,
+          46,
+          60,
+          46
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7711442786069652
+        ],
+        "centerOffset": [
+          4.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          72,
+          48,
+          962,
+          349
+        ],
+        "margins": [
+          72,
+          48,
+          62,
+          53
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7487562189054726
+        ],
+        "centerOffset": [
+          5.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          49,
+          961,
+          348
+        ],
+        "margins": [
+          72,
+          49,
+          63,
+          54
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.7437810945273632
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 101,
+    "outsideLargest": 733,
+    "enclosedTransparent": 2165,
+    "faint": 5471,
+    "possibleMatte": 1721
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3878,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:41:00.537199+00:00"
+}
