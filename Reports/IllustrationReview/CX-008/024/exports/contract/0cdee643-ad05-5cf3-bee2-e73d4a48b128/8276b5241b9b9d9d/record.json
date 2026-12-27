@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0cdee643-ad05-5cf3-bee2-e73d4a48b128",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "0cdee643-ad05-5cf3-bee2-e73d4a48b128",
+    "assetID": "illus:0cdee643-ad05-5cf3-bee2-e73d4a48b128:adult:dorsal",
+    "scientificName": "Raja montagui",
+    "commonName": "Spotted ray",
+    "master": "Reports/IllustrationReview/CX-008/024/0cdee643-ad05-5cf3-bee2-e73d4a48b128/native.png",
+    "nativeSHA256": "672ec6b38cec2d1902e9b642f5533c6dfdeda7c2f02687cbdb12b2255936ef18",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Clear margins visible. Check spot density and thorn pattern against additional examples."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/024/0cdee643-ad05-5cf3-bee2-e73d4a48b128/generation.json",
+    "generationSHA256": "89b6367033bc9200fb1e1745c444587c34f7518fb349070102984c0d95ece836",
+    "origin": "Reports/IllustrationReview/CX-008/024/0cdee643-ad05-5cf3-bee2-e73d4a48b128/generation.json",
+    "originSHA256": "89b6367033bc9200fb1e1745c444587c34f7518fb349070102984c0d95ece836"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8276b5241b9b9d9dec3330f35c9022cc440be2ea4a76d8dab22ca8118bde210f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      14,
+      1128,
+      1357
+    ],
+    "pad": 66
+  },
+  "width": 875,
+  "height": 1024,
+  "path": "display/0cdee643-ad05-5cf3-bee2-e73d4a48b128-illus-adult-dorsal-r1.webp",
+  "bytes": 112118,
+  "format": "webp",
+  "sha256": "d82faca8ba576fce4c7502164d64b4fc3dbcad06b3cca9599014043bc56da3fc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          829,
+          979
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          45
+        ],
+        "occupancy": [
+          0.8948571428571429,
+          0.9111328125
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          115,
+          48,
+          770,
+          977
+        ],
+        "margins": [
+          115,
+          48,
+          105,
+          47
+        ],
+        "occupancy": [
+          0.7485714285714286,
+          0.9072265625
+        ],
+        "centerOffset": [
+          5.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          116,
+          49,
+          769,
+          976
+        ],
+        "margins": [
+          116,
+          49,
+          106,
+          48
+        ],
+        "occupancy": [
+          0.7462857142857143,
+          0.9052734375
+        ],
+        "centerOffset": [
+          5.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 169,
+    "outsideLargest": 526,
+    "enclosedTransparent": 1917,
+    "faint": 7443,
+    "possibleMatte": 3826
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6593,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:38:31.094741+00:00"
+}

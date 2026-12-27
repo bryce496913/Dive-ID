@@ -1,0 +1,70 @@
+{
+  "speciesId": "84da4e58-d20c-55e6-9fe8-9ddae22df55e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5503",
+    "inaturalist:photo:42391876"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nRhynchobatus djiddensis (Giant guitarfish), 84da4e58-d20c-55e6-9fe8-9ddae22df55e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated ray of the family Rhinidae (wedgefishes), recorded from the Indian Ocean. Reaches about 310 cm total length. Recorded at depths of 1–75 m.\n\nG — Biology\nadult. Olive grey giant guitarfish, elongated wedge-shaped pointed snout, eyes and spiracles, broad triangular pointed pectoral wings with rows of small white spots, dark patch near each shoulder. Narrower pelvic fins, long muscular tail with more white spots, two triangular dorsal fins followed by asymmetric sharklike caudal fin. \nCompare against trace disc edge and spot map. Prevent short tail and added stings. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ndorsal, dorsal, head up, disc relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "0db51479c05e8302f69562005f55ab4a01e543db789d984358840fd59ed9b854",
+  "appearanceSHA256": "0338fd5fc650d6ef0dafc11532674ac5351d520f3ccf69d2d69e34bc0f087c03",
+  "identitySHA256": "e029e57bcbe9d612f19ca84f3ba76f71b9f93e4c1f3c257372caf94f5727095b",
+  "promptSHA256": "daabe7743b28896f58a8f19e80a59dc0df5c1c321a832d75e9ea9ef703eb6a74",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "84da4e58-d20c-55e6-9fe8-9ddae22df55e",
+    "scientificName": "Rhynchobatus djiddensis",
+    "commonName": "Giant guitarfish",
+    "group": "ray",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Olive grey giant guitarfish, elongated wedge-shaped pointed snout, eyes and spiracles, broad triangular pointed pectoral wings with rows of small white spots, dark patch near each shoulder. Narrower pelvic fins, long muscular tail with more white spots, two triangular dorsal fins followed by asymmetric sharklike caudal fin. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5503",
+      "inaturalist:photo:42391876"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ray"
+    }
+  },
+  "group": "ray",
+  "variant": "adult",
+  "view": "dorsal",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/84da4e58-d20c-55e6-9fe8-9ddae22df55e-inat-42391876.jpg",
+  "photoSHA256": "57c899f290a1c64368c4d5c6bd5909e850d17287d40fb9de36d6b3a463682ca4",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

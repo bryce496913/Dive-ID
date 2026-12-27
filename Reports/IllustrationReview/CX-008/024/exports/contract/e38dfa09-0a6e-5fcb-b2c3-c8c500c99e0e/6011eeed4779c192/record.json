@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 2,
+    "id": "e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e",
+    "assetID": "illus:e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e:adult:dorsal",
+    "scientificName": "Aetomylaeus bovinus",
+    "commonName": "Bull ray",
+    "master": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/r2/native.png",
+    "nativeSHA256": "c54b797500ba3fe80ec0ec700e48d21436f17623f26e03a732104a3d2eaf50ac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six gently curved bands and longer whip visible. Verify band contrast, head profile and tail length against intact adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/r2/generation.json",
+    "generationSHA256": "329d96698aaa95baee2c778bbae5db62fa2ae21c474c18d3542f5b72903c9fca",
+    "origin": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/r2/generation.json",
+    "originSHA256": "329d96698aaa95baee2c778bbae5db62fa2ae21c474c18d3542f5b72903c9fca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6011eeed4779c19246d3526e5cb27711f5621a0ee4e79598aa09a24f3a123fe6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      15,
+      5,
+      1104,
+      1391
+    ],
+    "pad": 69
+  },
+  "width": 824,
+  "height": 1024,
+  "path": "display/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e-illus-adult-dorsal-r2.webp",
+  "bytes": 71588,
+  "format": "webp",
+  "sha256": "8539899434b723fd144aa455d23235ca73a99f309b2b801a9f5492c33d2a4327",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          46,
+          778,
+          978
+        ],
+        "margins": [
+          45,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8895631067961165,
+          0.91015625
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          51,
+          776,
+          976
+        ],
+        "margins": [
+          48,
+          51,
+          48,
+          48
+        ],
+        "occupancy": [
+          0.883495145631068,
+          0.9033203125
+        ],
+        "centerOffset": [
+          0.0,
+          1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          52,
+          775,
+          973
+        ],
+        "margins": [
+          48,
+          52,
+          49,
+          51
+        ],
+        "occupancy": [
+          0.8822815533980582,
+          0.8994140625
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 51,
+    "outsideLargest": 158,
+    "enclosedTransparent": 1965,
+    "faint": 4380,
+    "possibleMatte": 1279
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4046,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:39:22.142910+00:00"
+}
