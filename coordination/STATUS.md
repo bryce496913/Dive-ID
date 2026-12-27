@@ -13,7 +13,7 @@ _Updated 2026-12-27 by CC-004B._
 | Current pass | None. CC-004B reviewed the app before the owner's iPhone test and fixed what it found, on branch `claude/vigilant-goodall-ccz4ki`. Waiting for the owner to follow the [testing guide](../Docs/DEVICE_TESTING.md). CC-004A is merged |
 | Next pass | CC-005 (manifest and approved art), when the owner starts it |
 | Latest handover | [CC-004B](handovers/claude/CC-004B.md) |
-| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex. CC-002A to CC-004B have not been built in Xcode or run on an iPhone, so WebP there is unproved |
+| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex. [CX-006-R1](requests/pending/CX-006-R1-native-exceptions.md) waits for me, before CC-005. CC-002A to CC-004B have not been built in Xcode or run on an iPhone, so WebP there is unproved |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.
