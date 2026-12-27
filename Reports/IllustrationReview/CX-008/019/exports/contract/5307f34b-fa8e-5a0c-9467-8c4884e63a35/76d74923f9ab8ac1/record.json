@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5307f34b-fa8e-5a0c-9467-8c4884e63a35",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5307f34b-fa8e-5a0c-9467-8c4884e63a35",
+    "assetID": "illus:5307f34b-fa8e-5a0c-9467-8c4884e63a35:adult:lateral",
+    "scientificName": "Pomachromis exilis",
+    "commonName": "Slender reef-damsel",
+    "master": "Reports/IllustrationReview/CX-008/019/5307f34b-fa8e-5a0c-9467-8c4884e63a35/native.png",
+    "nativeSHA256": "a637143849f385e6e08022f284224ea63aec362bb369829a6d465124c4479799",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Caudal blotch visible. Verify body depth and size of eye."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/019/5307f34b-fa8e-5a0c-9467-8c4884e63a35/generation.json",
+    "generationSHA256": "b50aeded7222de99106c04999184754d87a158614754fd5f8ccebdbd0a177bd3",
+    "origin": "Reports/IllustrationReview/CX-008/019/5307f34b-fa8e-5a0c-9467-8c4884e63a35/generation.json",
+    "originSHA256": "b50aeded7222de99106c04999184754d87a158614754fd5f8ccebdbd0a177bd3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "76d74923f9ab8ac1fcd7592a3eba318dea9e3c30252d370ee4a59d92f0872c08",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      37,
+      9,
+      1760,
+      871
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5307f34b-fa8e-5a0c-9467-8c4884e63a35-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11342,
+  "format": "webp",
+  "sha256": "14f30369272dbc16987d6a558a5d6521b2575ca116d592af25cc694a4694bb86",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          13,
+          243,
+          124
+        ],
+        "margins": [
+          12,
+          13,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          19,
+          241,
+          122
+        ],
+        "margins": [
+          14,
+          19,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7357142857142858
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          21,
+          240,
+          121
+        ],
+        "margins": [
+          15,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 29,
+    "enclosedTransparent": 497,
+    "faint": 753,
+    "possibleMatte": 239
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3845,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:14:41.639960+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "378f77ff-9847-5979-8a22-f9bbad6efad6",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "378f77ff-9847-5979-8a22-f9bbad6efad6",
+    "assetID": "illus:378f77ff-9847-5979-8a22-f9bbad6efad6:adult:lateral",
+    "scientificName": "Pomacentrus trichrourus",
+    "commonName": "Paletail damsel",
+    "master": "Reports/IllustrationReview/CX-008/019/378f77ff-9847-5979-8a22-f9bbad6efad6/native.png",
+    "nativeSHA256": "1ffa3d666524a3a4113f17c126ef928382e71a2be46e8e540cbd6d40cc6d3662",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both head marks clear. Check dorsal spot placement and cheek fleck density."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/019/378f77ff-9847-5979-8a22-f9bbad6efad6/generation.json",
+    "generationSHA256": "36b63856a63bf36e9a2685e2452f73ed7b04c79611756ec321dad2751d1d81f7",
+    "origin": "Reports/IllustrationReview/CX-008/019/378f77ff-9847-5979-8a22-f9bbad6efad6/generation.json",
+    "originSHA256": "36b63856a63bf36e9a2685e2452f73ed7b04c79611756ec321dad2751d1d81f7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b0a1d94b976d6ca5fb51a5bda5f31169b2128d88fe66c71aa59cfeab55283538",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/378f77ff-9847-5979-8a22-f9bbad6efad6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12504,
+  "format": "webp",
+  "sha256": "81365fa61b7d32c0ed2d3ff26e044e31cfc2dc4ed2c1fe7cc781645bbe6d2d32",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          243,
+          128
+        ],
+        "margins": [
+          17,
+          11,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          239,
+          126
+        ],
+        "margins": [
+          19,
+          14,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          239,
+          126
+        ],
+        "margins": [
+          20,
+          15,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 28,
+    "outsideLargest": 74,
+    "enclosedTransparent": 485,
+    "faint": 766,
+    "possibleMatte": 285
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1256,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:14:40.552123+00:00"
+}

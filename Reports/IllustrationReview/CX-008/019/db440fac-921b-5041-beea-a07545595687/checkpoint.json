@@ -1,0 +1,185 @@
+{
+  "id": "db440fac-921b-5041-beea-a07545595687",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "2c4f4c4253f415d11f440cc434837506e8cea3f114ca8508353c0bd128cd0f32",
+      "usage": "standard candidate",
+      "processingID": "6c53917638a334bd2b7a6a430b88852e578253bfc5c7cdeb39779ae5efa22007",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/019/exports/contract/db440fac-921b-5041-beea-a07545595687/6c53917638a334bd/display/db440fac-921b-5041-beea-a07545595687-illus-adult-lateral-r1.webp",
+      "bytes": 120814,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "3d9b43c437803ec72c94ed36735b86ea84b11e8ed62ea1d34c680f865d7dab4d",
+      "usage": "standard candidate",
+      "processingID": "2f74ae2ae42d623fcb9b0b8a70c2ece51149678709fa1817ffed76c03abf9e4a",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/019/exports/contract/db440fac-921b-5041-beea-a07545595687/2f74ae2ae42d623f/thumbnails/db440fac-921b-5041-beea-a07545595687-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11624,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "db440fac-921b-5041-beea-a07545595687",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "db440fac-921b-5041-beea-a07545595687",
+      "assetID": "illus:db440fac-921b-5041-beea-a07545595687:adult:lateral",
+      "scientificName": "Pycnochromis abruptus",
+      "commonName": "Pycnochromis abruptus",
+      "master": "Reports/IllustrationReview/CX-008/019/db440fac-921b-5041-beea-a07545595687/native.png",
+      "nativeSHA256": "927a053d6c8b1fbecfa378c309922fcc074597a82acf6ce58607489a8c22f370",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Sharp colour break visible. Verify tail opacity and facial spotting."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/019/db440fac-921b-5041-beea-a07545595687/generation.json",
+      "generationSHA256": "beb6c4d71455b05882450fb4fed8780fdff8ae4836e9a4eef6d738e1f69620c8",
+      "origin": "Reports/IllustrationReview/CX-008/019/db440fac-921b-5041-beea-a07545595687/generation.json",
+      "originSHA256": "beb6c4d71455b05882450fb4fed8780fdff8ae4836e9a4eef6d738e1f69620c8"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2038288,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            3,
+            1766,
+            887
+          ],
+          "margins": [
+            0,
+            3,
+            8,
+            0
+          ],
+          "occupancy": [
+            0.9954904171364148,
+            0.9966178128523112
+          ],
+          "centerOffset": [
+            -4.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            54,
+            22,
+            1738,
+            871
+          ],
+          "margins": [
+            54,
+            22,
+            36,
+            16
+          ],
+          "occupancy": [
+            0.9492671927846674,
+            0.9571589627959414
+          ],
+          "centerOffset": [
+            9.0,
+            3.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            55,
+            23,
+            1736,
+            870
+          ],
+          "margins": [
+            55,
+            23,
+            38,
+            17
+          ],
+          "occupancy": [
+            0.947576099210823,
+            0.9549041713641488
+          ],
+          "centerOffset": [
+            8.5,
+            3.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 53,
+      "opaqueEdge": 0,
+      "components": 830,
+      "outsideLargest": 2566,
+      "enclosedTransparent": 2923,
+      "faint": 27891,
+      "possibleMatte": 18687
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "019",
+  "processed": "2026-12-27",
+  "scientificReview": "Sharp colour break visible. Verify tail opacity and facial spotting.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "db440fac-921b-5041-beea-a07545595687",
+    "revision": 1,
+    "text": "Dark brown chromis with violet highlights, blue cheek flecks and a contrasting pale tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "927a053d6c8b1fbecfa378c309922fcc074597a82acf6ce58607489a8c22f370",
+    "hashes": [
+      "2c4f4c4253f415d11f440cc434837506e8cea3f114ca8508353c0bd128cd0f32",
+      "3d9b43c437803ec72c94ed36735b86ea84b11e8ed62ea1d34c680f865d7dab4d"
+    ]
+  }
+}
