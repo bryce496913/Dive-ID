@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ceadf742-7880-5aee-a514-d6e2611c386b",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ceadf742-7880-5aee-a514-d6e2611c386b",
+    "assetID": "illus:ceadf742-7880-5aee-a514-d6e2611c386b:adult:lateral",
+    "scientificName": "Ctenochaetus flavicauda",
+    "commonName": "Ctenochaetus flavicauda",
+    "master": "Reports/IllustrationReview/CX-008/001/ceadf742-7880-5aee-a514-d6e2611c386b/native.png",
+    "nativeSHA256": "afa1031145ce8ea44ba5469b0917a7c55b73cc18f13f7ce26587daa055710318",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Distinct from tominiensis by absence of orange fin wedges. Verify line density, real eye ring hue and blade visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/ceadf742-7880-5aee-a514-d6e2611c386b/generation.json",
+    "generationSHA256": "170282ac1020421bdac771269fcc18a616df0a6d5fc298cc6a7df57373a23c12",
+    "origin": "Reports/IllustrationReview/CX-008/001/ceadf742-7880-5aee-a514-d6e2611c386b/generation.json",
+    "originSHA256": "170282ac1020421bdac771269fcc18a616df0a6d5fc298cc6a7df57373a23c12"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "757db21627e7214e0095a13b2dbe2cfa842633c2ab6ebcc37285bbe59bf1dae4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      66,
+      17,
+      1754,
+      873
+    ],
+    "pad": 83
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/ceadf742-7880-5aee-a514-d6e2611c386b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13324,
+  "format": "webp",
+  "sha256": "673511b9bd44a5cb4f5f6dd7dcc0f4fcfc8f1e7f16c2f60f20aa1ed1720d4dd7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          9,
+          241,
+          131
+        ],
+        "margins": [
+          9,
+          9,
+          15,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.8652482269503546
+        ],
+        "centerOffset": [
+          -3.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          11,
+          239,
+          129
+        ],
+        "margins": [
+          11,
+          11,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8368794326241135
+        ],
+        "centerOffset": [
+          -3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          12,
+          239,
+          129
+        ],
+        "margins": [
+          12,
+          12,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          -2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 10,
+    "enclosedTransparent": 456,
+    "faint": 660,
+    "possibleMatte": 192
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.2932,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:28.964480+00:00"
+}

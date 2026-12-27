@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae",
+    "assetID": "illus:0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae:adult:lateral",
+    "scientificName": "Ctenochaetus tominiensis",
+    "commonName": "Tomini surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae/native.png",
+    "nativeSHA256": "744f4948b6c88dc667f073f2b0debd3af999ac00160405de1f6e704e2b13d3f8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both orange fin wedges distinguish it from yellow-eyed congeners. Check tail fork depth and blade detail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae/generation.json",
+    "generationSHA256": "cb126bcfd6827cfcd355842a1c156b54ccf85758528b5662cb61b0d936ef0072",
+    "origin": "Reports/IllustrationReview/CX-008/001/0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae/generation.json",
+    "originSHA256": "cb126bcfd6827cfcd355842a1c156b54ccf85758528b5662cb61b0d936ef0072"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7ae41630eb19b1e2a07b86785169ce18e3a0b86b2dd5973ff3eba85065a90c2e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1729,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/0b9e25b8-0e0e-5a2e-ba2d-f939cb9c05ae-illus-adult-lateral-r1.webp",
+  "bytes": 122820,
+  "format": "webp",
+  "sha256": "cc9281f88e8175d690bbd83d7389269d18307f5d4a1eb19c910ff704a20fe612",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          80,
+          47,
+          978,
+          507
+        ],
+        "margins": [
+          80,
+          47,
+          46,
+          54
+        ],
+        "occupancy": [
+          0.876953125,
+          0.8199643493761141
+        ],
+        "centerOffset": [
+          17.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          82,
+          53,
+          975,
+          490
+        ],
+        "margins": [
+          82,
+          53,
+          49,
+          71
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7789661319073083
+        ],
+        "centerOffset": [
+          16.5,
+          -9.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          84,
+          54,
+          974,
+          489
+        ],
+        "margins": [
+          84,
+          54,
+          50,
+          72
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7754010695187166
+        ],
+        "centerOffset": [
+          17.0,
+          -9.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 113,
+    "outsideLargest": 254,
+    "enclosedTransparent": 1868,
+    "faint": 6293,
+    "possibleMatte": 2632
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1419,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:24.432836+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0a911ecb-4206-5fc8-82dd-ff718c7d1b07",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0a911ecb-4206-5fc8-82dd-ff718c7d1b07",
+    "assetID": "illus:0a911ecb-4206-5fc8-82dd-ff718c7d1b07:adult:lateral",
+    "scientificName": "Ctenochaetus strigosus",
+    "commonName": "Spotted surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/0a911ecb-4206-5fc8-82dd-ff718c7d1b07/native.png",
+    "nativeSHA256": "7028d5df950cac66cd9e806436e9009d19827e98104bc0ea2bf6de9b983ace8f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White tail absent as expected versus flavicauda. Eye ring clear. Verify location and adult hue, the photograph is blue cast. Check small mouth and caudal blade at full size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/0a911ecb-4206-5fc8-82dd-ff718c7d1b07/generation.json",
+    "generationSHA256": "5e69e117867aba1149638c9098efe780b0485518e8d4fbe5acf26858c8a9fd21",
+    "origin": "Reports/IllustrationReview/CX-008/001/0a911ecb-4206-5fc8-82dd-ff718c7d1b07/generation.json",
+    "originSHA256": "5e69e117867aba1149638c9098efe780b0485518e8d4fbe5acf26858c8a9fd21"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8b3a826482346736c969f377bf2ad122ad6dacb8ecd62820c5bba65352bef662",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/0a911ecb-4206-5fc8-82dd-ff718c7d1b07-illus-adult-lateral-r1.webp",
+  "bytes": 131252,
+  "format": "webp",
+  "sha256": "3c20a22a11d189c22ffa3500b333319eea2be852801785b9d3dc18c52714abb9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          54,
+          978,
+          506
+        ],
+        "margins": [
+          46,
+          54,
+          46,
+          53
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8085867620751341
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          64,
+          961,
+          488
+        ],
+        "margins": [
+          74,
+          64,
+          63,
+          71
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7584973166368515
+        ],
+        "centerOffset": [
+          5.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          64,
+          960,
+          488
+        ],
+        "margins": [
+          74,
+          64,
+          64,
+          71
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7584973166368515
+        ],
+        "centerOffset": [
+          5.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 266,
+    "outsideLargest": 1768,
+    "enclosedTransparent": 2038,
+    "faint": 5834,
+    "possibleMatte": 4501
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9156,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:23.929079+00:00"
+}

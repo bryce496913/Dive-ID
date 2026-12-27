@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3d41bc59-193c-5a25-930a-2d84dcff55fd",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3d41bc59-193c-5a25-930a-2d84dcff55fd",
+    "assetID": "illus:3d41bc59-193c-5a25-930a-2d84dcff55fd:adult:lateral",
+    "scientificName": "Zebrasoma rostratum",
+    "commonName": "Longnose surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/3d41bc59-193c-5a25-930a-2d84dcff55fd/native.png",
+    "nativeSHA256": "bcccbe3aa35bf6decdb540b06be87c4c6e054916adef0e92a09231d5f4f6ae92",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Snout projects well beyond mouth position in other tangs. Review mouth opening and dark fin contrast. White scalpel visible."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/3d41bc59-193c-5a25-930a-2d84dcff55fd/generation.json",
+    "generationSHA256": "c78da125e602f138265056e5e59fe1ed703196ba6e7c7f379bec5bf824bf0431",
+    "origin": "Reports/IllustrationReview/CX-008/001/3d41bc59-193c-5a25-930a-2d84dcff55fd/generation.json",
+    "originSHA256": "c78da125e602f138265056e5e59fe1ed703196ba6e7c7f379bec5bf824bf0431"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "76aae540853b5f00e434c9b2e0f1df90398e88f1e0864d287d17f4181bb5dbd2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      37,
+      21,
+      1508,
+      1024
+    ],
+    "pad": 73
+  },
+  "width": 256,
+  "height": 182,
+  "path": "thumbnails/3d41bc59-193c-5a25-930a-2d84dcff55fd-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9990,
+  "format": "webp",
+  "sha256": "83332476079dfba0d906eb331ef67f15530641a7da53f13a37ed8ec57203e46e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          14,
+          246,
+          165
+        ],
+        "margins": [
+          10,
+          14,
+          10,
+          17
+        ],
+        "occupancy": [
+          0.921875,
+          0.8296703296703297
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          19,
+          244,
+          158
+        ],
+        "margins": [
+          12,
+          19,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.90625,
+          0.7637362637362637
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          20,
+          243,
+          158
+        ],
+        "margins": [
+          12,
+          20,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7582417582417582
+        ],
+        "centerOffset": [
+          -0.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 15,
+    "enclosedTransparent": 447,
+    "faint": 689,
+    "possibleMatte": 273
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6244,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:25.112681+00:00"
+}
