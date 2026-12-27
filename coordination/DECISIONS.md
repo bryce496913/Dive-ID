@@ -48,6 +48,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-39 | 2026-12-27 | A trait that isn't recorded counts for nothing. A recorded difference counts against a species but never excludes it. No probability is shown. | In effect |
 | D-CC-40 | 2026-12-27 | Researched traits come back in one format, with sources, and enter the catalogue only after a named human accepts each one. The search reads nothing but the catalogue, and never an illustration. | In effect |
 | D-CC-42 | 2026-12-27 | The search also reads evidence kept beside the records: facts from FishBase, SeaLifeBase and Wikipedia, and hand research that was checked and listed. **No person reviewed them one by one.** They change no record and no species page shows them; the credits say so. Replaces the last sentence of D-CC-40; the catalogue itself still needs a named human. | In effect (the CC-006 brief asked for it); the owner confirms before release, D-CC-43 |
+| D-CC-44 | 2026-12-27 | Follow-up answers are kept beside the description and weighed by the same engine. A later answer that contradicts the description replaces that clue, and nothing shows as more than possible until the diver corrects one of them. At most five questions before asking whether to go on. | In effect (the CC-007 brief) |
 
 ## Waiting for the owner
 

@@ -25,7 +25,7 @@ records yet.
 | Ranking | `SpeciesEvidenceRanker.swift` | Weighs each observation against each species |
 | Confidence | `IdentificationAssessment.swift` | Decides how much the evidence supports: an answer, a group, or a request for more |
 | Explanation | `IdentificationAssessment.swift` | Says what matched, what didn't, what isn't recorded and what stays uncertain |
-| Follow-up questions | `IdentificationRefinementService.swift` | Which question would separate the leading species best |
+| Follow-up questions | `IdentificationRefinementService.swift` | Which question would separate the leading species best ([more](GUIDED_IDENTIFICATION.md)) |
 | Engine | `EvidenceIdentificationEngine.swift` | Runs the stages. Stops when a search is cancelled |
 
 Each stage can be tested alone. `LocalMarineLifeIdentificationService` and the screens call the
@@ -161,11 +161,10 @@ well.
 
 ## Follow-up questions
 
-`IdentificationRefinementService` looks at the leading species and returns the questions whose
-answers would separate them most, with only options that differ between them. It skips what was
-already said, and always allows "not sure". An answer is added to the words of the description,
-so it goes through the same reading. **No screen uses it yet.** The existing "Add details" screen
-keeps its fixed questions, by design; the owner's planned pass for this is CC-007.
+Since CC-007 the results screen can ask one question at a time, chosen for the species still in the running.
+[Guided identification](GUIDED_IDENTIFICATION.md) explains how it chooses, what an answer means and how well it works.
+An answer is an observation like those above, weighed by the same rules and beside the description's own. It is never
+added to the text. "Add Details" feeds the same reading. **Without answers, results are exactly what they were.**
 
 ## Results
 

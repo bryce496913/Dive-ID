@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-27 by CC-006._
+_Updated 2026-12-27 by CC-007._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 rebuilt the [description search](../Docs/IDENTIFICATION_ENGINE.md) and CC-006 gave it [evidence for 3,975 species](../Docs/SPECIES_ENRICHMENT.md). Both are on branch `claude/vigilant-goodall-ccz4ki`, pull request 202, not merged. No species record changed |
-| Next pass | The owner chooses: CC-007 (follow-up questions on screen), CC-008 (approved art) or more research from the [enrichment queue](../Data/Identification/EnrichmentQueue.json) |
-| Latest handover | [CC-006](handovers/claude/CC-006.md) |
-| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-006 have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
+| Current pass | None. CC-005 and CC-006 are merged. CC-007 puts [follow-up questions](../Docs/GUIDED_IDENTIFICATION.md) on the results screen, on branch `claude/vigilant-goodall-ccz4ki`, not merged. No species record changed |
+| Next pass | The owner chooses: an iPhone try-out of the search ([F and K](../Docs/DEVICE_TESTING.md)), CC-008 (approved art) or more research from the [enrichment queue](../Data/Identification/EnrichmentQueue.json) |
+| Latest handover | [CC-007](handovers/claude/CC-007.md) |
+| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007 have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.

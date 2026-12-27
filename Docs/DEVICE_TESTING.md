@@ -6,9 +6,11 @@ illustrations. It needs no source code. **No results are recorded here yet.**
 Updated in CC-005: you have accepted the 20 pictures and how the app shows them, so C and D only need a look if something
 seems wrong. **F10 to F15 are new**: descriptions are now identified by a new engine that no phone has run.
 
+Updated in CC-007: **[K](#k-guided-questions) is new**. After a description, the app can ask short questions about what you saw.
+
 | | Tests | Time |
 |---|---|---|
-| **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About 30 minutes |
+| **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About 45 minutes |
 | **Extended** | The rest | About an hour more |
 
 You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and a few MB free.
@@ -132,7 +134,7 @@ Pilots must never change which species are found. Use the region **Global**.
 | **F8** | In the gallery, turn off **Show pilots in the app**. Close the app from the app switcher, reopen, repeat F1 | The same species in the same order, with no pictures. Turn it on again and reopen |
 | **F9** | Identify From Photo > choose a photo of a fish | Your photo is unchanged. You see possible matches or a clear reason for none. It is experimental and off in Release |
 | **F10 E** | Search "Long brown snake thing sticking out of the rocks" 📷 | Eels and other snake-shaped fish, each saying what matched |
-| **F11 E** | Search "blue fish" | "Not enough to go on yet", with ideas for what to add. No list of blue fish |
+| **F11 E** | Search "blue fish" | "Not enough to go on yet", with a first question about what you saw. No list of blue fish |
 | **F12 E** | Search "blue fish with yellow tail", then "yellow fish with blue tail" | Two different lists |
 | **F13 E** | Open the first result of F12 | **What matched**, and where they apply **What didn't fit**, **Not in this species' record** and **Possible uncertainty**. No percentage |
 | **F14 E** | Close the app from the app switcher, reopen, and search F10 at once. Then search it again. Time both with a stopwatch | Say both times. The second should feel immediate |
@@ -181,6 +183,55 @@ Times from an app started by Xcode are slow and don't count for I1 and I2.
 | **J1 E** | Restart the iPhone and open the app | Dives, sightings, edits, gallery notes and region are all as you left them |
 | **J2 E** | Press Run in Xcode again, which installs over the top | The same |
 | **J3** | Compare the Dive Log with your backup from A0 | Nothing older is missing |
+
+## K. Guided questions
+
+Use the region **Global**. [How it works](GUIDED_IDENTIFICATION.md).
+
+| ID | Do this | Expected |
+|---|---|---|
+| **K1 E** | Search "yellow fish with stripes" 📷 | Matches first. **Help narrow it down** sits just above them, with one question. Nothing is cut off |
+| **K2 E** | Tap one answer | The list below updates by itself, without a full loading screen or a jump. A new question appears |
+| **K3 E** | Tap an answer twice, fast | Only the first question is answered |
+| **K4 E** | Tap **Not sure** | The matches don't change. Another question comes |
+| **K5 E** | Open a match, then go back | The same answers and the same matches |
+| **K6 E** | Open "2 answers" (or however many). **Change** one, then **remove** one, then **Clear answers and show the first matches** | The list follows each time and ends as it was in K1 |
+| **K7** | Tap **Something else** on a colour question | The other colours appear, for the same question |
+| **K8** | Tap **Skip**, then **Answer Another Question** or **Help narrow it down** | The question goes away and comes back. The matches stay |
+| **K9** | Search "blue fish with a yellow tail". Open **What I described**, tap **Correct** beside the tail colour, choose Black | Different matches. The card lists "Tail colour: Black". Your description still says yellow |
+| **K10 E** | Search "Amphiprion ocellaris" | One match and no question |
+| **K11 E** | Search "Fish.", answer until matches appear | A question at once, then matches. None is called good or strong |
+| **K12** | Answer one question, then **Add Details**, choose a place, **Search Again** | "Your answers so far" is on the sheet. The new results keep the answer |
+| **K13 E** | Answer two questions, open a match, **Save Identification**. Open it from the Dive Log | Your description as written, and your answers below it |
+| **K14** | Settings > Accessibility > Display & Text Size > Larger Text, at the largest. Repeat K1 and K2 📷 | One answer per row, all readable |
+| **K15** | Turn on VoiceOver. Answer one question | Every answer is read out, and then "Matches updated" with the first match |
+| **K16 E** | Airplane Mode on. Repeat K1 and K2 | No difference |
+| **K17** | Time K2 with a stopwatch: tap to new list | Say the time. It should feel immediate |
+| **K18** | Answer, and at once press Home. Return | Either the answer counted, or it is asked again. Never a stuck spinner |
+
+### Fifteen searches to judge
+
+Answer from the photo or memory of a real animal if you can. The answers here are examples. "Measured" is what a scripted run
+gave on Linux with those answers, in the order the app asked; it is **not** a target to reach. Say for each: were the questions
+ones you could answer, and did the list get better or worse?
+
+| | Search | Think of | Answers, in order | Measured | Fine if | Look for |
+|---|---|---|---|---|---|---|
+| 1 | Blue fish with a yellow tail | Palette surgeonfish | Tall or round; hand to forearm; patches; blue fins; in a group | First, then 4th | In the first ten | Falling after "patches": its record has none |
+| 2 | Long brown thing hiding in a hole | Giant moray | Eel or snake; longer than my arm; spots; black; reef | 39th to 6th | Morays lead | The first match staying a shark |
+| 3 | Flat animal on the sand | Ribbontail stingray | Brown; shark or ray; spots; blue | 30th to 11th | Rays lead | A question about fins or tail shape |
+| 4 | Bright yellow fish with black markings | Foxface | Tall or round; hand to forearm; Not sure; with one other; yellow tail | 128th to 61st | Yellow reef fishes | Known to be weak |
+| 5 | Tiny colourful thing crawling on the reef | A small shrimp or crab | Shell, legs or arms; legs or claws; its colour | Not measured | Crustaceans appear | Questions that only fit fish |
+| 6 | Big shark with spots | Whale shark | Grey; white spots; open water; Not sure | 45th to 7th | Only sharks | Confidence above "possible" |
+| 7 | Yellow fish with a long nose | Forcepsfish | Tall or round; no clear markings; hand to forearm; Not sure; with one other | First throughout | Stays first | |
+| 8 | Striped fish with a lot of spikes | Red Lionfish | Red; white; Not sure; up and down; more than six | First throughout | Stays first | |
+| 9 | Small orange fish | Clown anemonefish | Tall or round; stripes; white; two or three; up and down | 28th to 3rd | Anemonefishes lead | |
+| 10 | Weird fish that looked like a rock | Stonefish | Brown; lumpy; then Not sure | First after "lumpy" | Stonefish near the top | "Patches" pushes it to 55th |
+| 11 | Silver fish in a large school | Bigeye trevally | Tall or round; no clear markings; up to my arm; Not sure; forked | 196th to 25th | Jacks and trevallies | Too many alike to settle |
+| 12 | Small creature with long antennae | Caribbean spiny lobster | Shell, legs or arms; brown; spots; reef; legs or claws | 25th to 44th | Lobsters and shrimps | Records are thin here |
+| 13 | Black and white fish | Whitetail dascyllus | Tall or round; stripes; black; up and down; two or three | 4th to first | In the first three | |
+| 14 | Big fish with a bump on its head | Humphead wrasse | Green; tall or round; rounded; no clear markings; alone | 3rd to 6th | In the first ten | Juvenile markings in its record count against it |
+| 15 | Creature like a snake in the reef | Ribbon moray | Blue; up to my arm; no clear markings | 91st to first | Eels lead | |
 
 ## Not faults
 
