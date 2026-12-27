@@ -190,6 +190,12 @@ struct SpeciesIllustrationView: View {
             onLoad?(request, result)
 #endif
         }
+#if DEBUG
+        // The gallery's pages stay alive once visited: without this, twenty full-size pictures
+        // would outlast the cache's limit. Coming back loads again, usually from the cache. Only
+        // a picture is dropped: forgetting a failure would bring its closed-up page back to fail again.
+        .onDisappear { if trial != nil, slot.state(for: request).image != nil { slot = IllustrationSlot() } }
+#endif
     }
 
     private var background: AnyShapeStyle {

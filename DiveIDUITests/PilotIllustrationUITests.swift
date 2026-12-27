@@ -118,6 +118,15 @@ final class PilotIllustrationUITests: XCTestCase {
         tap(app, app.buttons["pilotIllustrationsAction"])
         tap(app, app.buttons["pilot_02"])
         tapShown(app, "pilotObservation_poorContrast")
+        // Half written, it waits while the preview is closed and the app is reopened.
+        app.buttons["Done"].tap()
+        XCTAssertTrue(app.buttons["pilot_02"].waitForExistence(timeout: 5))
+        app.terminate()
+        app = launch(arguments)
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        tap(app, app.buttons["pilot_02"])
+        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_poorContrast").firstMatch.waitForExistence(timeout: 10))
+        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_poorContrast").allElementsBoundByIndex.contains { $0.isSelected })
         tapShown(app, "pilotSaveNote")
         XCTAssertTrue(app.descendants(matching: .any)["pilotSavedNote"].firstMatch.waitForExistence(timeout: 5))
         app.terminate()
@@ -156,7 +165,7 @@ final class PilotIllustrationUITests: XCTestCase {
         let buttons = app.buttons.matching(identifier: identifier)
         XCTAssertTrue(buttons.firstMatch.waitForExistence(timeout: 10), identifier)
         for _ in 0..<8 {
-            if let shown = buttons.allElementsBoundByIndex.first(where: \.isHittable) { shown.tap(); return }
+            if let shown = buttons.allElementsBoundByIndex.first(where: { $0.isHittable }) { shown.tap(); return }
             app.swipeUp(velocity: .slow)
         }
         XCTFail("\(identifier) never came on screen")

@@ -49,6 +49,8 @@ struct PilotInspector: View {
             .labelStyle(.titleAndIcon)
             .padding()
         }
+        // Larger than this, the title and buttons would leave no room for the picture.
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         .appScreenBackground()
         .onChange(of: selection) { zoom.reset() }
     }
@@ -67,23 +69,35 @@ private struct PilotZoomArea<Content: View>: View {
     @ViewBuilder let content: Content
     @State private var pinchStart: PilotZoom?
     @State private var dragStart: (offset: CGSize, translation: CGSize)?
+    // Unlike onEnded, these also turn false when the system interrupts a gesture. A start left
+    // behind would block the next drag and make the next pinch jump.
+    @GestureState private var isPinching = false
+    @GestureState private var isDragging = false
 
     var body: some View {
         GeometryReader { space in
             let size = space.size
             Color.clear
-                .overlay { content.frame(width: size.width, height: size.height).scaleEffect(zoom.scale).offset(zoom.offset) }
+                .overlay {
+                    content.frame(width: size.width, height: size.height).scaleEffect(zoom.scale).offset(zoom.offset)
+                        // Clipping hides the rest of a zoomed picture but would still let it take taps meant for the buttons.
+                        .allowsHitTesting(false)
+                }
                 .clipped()
                 .contentShape(Rectangle())
                 .onTapGesture(count: 2) { location in
                     withAnimation { if zoom.isZoomed { zoom.reset() } else { zoom.zoom(to: 3, about: fromCentre(location, size), in: size) } }
                 }
                 .gesture(pinch(size).simultaneously(with: drag(size)))
+                .onChange(of: isPinching) { if !isPinching { pinchStart = nil } }
+                .onChange(of: isDragging) { if !isDragging { dragStart = nil } }
+                .onChange(of: size) { zoom.clamp(in: size) }
         }
     }
 
     private func pinch(_ size: CGSize) -> some Gesture {
         MagnifyGesture()
+            .updating($isPinching) { _, state, _ in state = true }
             .onChanged { value in
                 let start = pinchStart ?? zoom
                 pinchStart = start
@@ -92,11 +106,11 @@ private struct PilotZoomArea<Content: View>: View {
                 next.zoom(to: start.scale * value.magnification, about: fromCentre(value.startLocation, size), in: size)
                 zoom = next
             }
-            .onEnded { _ in pinchStart = nil }
     }
 
     private func drag(_ size: CGSize) -> some Gesture {
         DragGesture()
+            .updating($isDragging) { _, state, _ in state = true }
             .onChanged { value in
                 guard pinchStart == nil, zoom.isZoomed else { return }
                 let start = dragStart ?? (zoom.offset, value.translation)
@@ -104,7 +118,6 @@ private struct PilotZoomArea<Content: View>: View {
                 zoom.pan(to: CGSize(width: start.offset.width + value.translation.width - start.translation.width,
                                     height: start.offset.height + value.translation.height - start.translation.height), in: size)
             }
-            .onEnded { _ in dragStart = nil }
     }
 
     private func fromCentre(_ point: CGPoint, _ size: CGSize) -> CGSize { CGSize(width: point.x - size.width / 2, height: point.y - size.height / 2) }

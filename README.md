@@ -79,7 +79,7 @@ custodian's records; never from engine results. In-app collection is described i
 > holdout; independent diver testing is still needed. Passing the search gates
 > approves no record; Global's records are approved by the recorded batch decisions.
 
-The iPhone checklist is in [V05CandidateValidation.md](Docs/V05CandidateValidation.md#release-device-checklist-prepared-2026-10-22-unexecuted).
+To test the app on an iPhone, follow [the testing guide](Docs/DEVICE_TESTING.md). The older Release checklist is in [V05CandidateValidation.md](Docs/V05CandidateValidation.md#release-device-checklist-prepared-2026-10-22-unexecuted).
 
 - **Caribbean:** Bryce approved Atlantic Blue Tang and Queen Angelfish on October 12, 2026.
 - **Global:** Bryce approved all 20

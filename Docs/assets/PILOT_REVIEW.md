@@ -4,7 +4,8 @@ Written in CC-004A (2026-12-27). Debug builds only. You try sizes, pictures and 
 app, note what you see and share the result. **A good note is not an approval**, and no setting
 here changes the rest of the app.
 
-**Not yet run by anyone on an iPhone.**
+**Not yet run by anyone on an iPhone.** To test the whole app, with numbered steps to tick off, use
+[the iPhone testing guide](../DEVICE_TESTING.md).
 
 ## Steps
 
@@ -76,7 +77,11 @@ from memory, and its size in memory.
 - "Looks correct" clears the faults, and choosing a fault clears it. Too small and too large replace each other.
 - Notes are in `Application Support/PilotReview/notes.json` in the app, apart from your dives and sightings.
   Deleting the app deletes them, so export first.
-- If the file can't be read, it is kept beside a new one and the gallery says so.
+- **Unfinished notes** wait where you left them when you swipe on, close the preview or leave the app. They aren't in the
+  export until you tap **Save note**; the gallery lists the animals that have one. One written on an earlier revision stays in the file,
+  unshown.
+- If the file is damaged, it is kept beside a new one and the gallery says so. If it can't be read just at that moment, the
+  gallery says so, saves nothing over it and tries again at your next save.
 
 ## Export
 
@@ -90,7 +95,9 @@ Two files with the same review: `DiveID-pilot-review-<time>.json` and `.md`. Not
 | Your notes, and separately any on earlier revisions | Places |
 | Loading times, picture memory, failures | Anything about other species |
 
-A note's free text is exported as you typed it.
+A note's free text is exported as you typed it. In the `.md` file it is put on one line.
+
+Every field, for whoever reads the JSON: [PILOT_REVIEW_EXPORT.md](PILOT_REVIEW_EXPORT.md).
 
 ## In the code
 
