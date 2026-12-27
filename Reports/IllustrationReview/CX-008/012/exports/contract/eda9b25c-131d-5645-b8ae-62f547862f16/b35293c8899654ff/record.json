@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "eda9b25c-131d-5645-b8ae-62f547862f16",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "eda9b25c-131d-5645-b8ae-62f547862f16",
+    "assetID": "illus:eda9b25c-131d-5645-b8ae-62f547862f16:adult:lateral",
+    "scientificName": "Chromis analis",
+    "commonName": "Yellow chromis",
+    "master": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/native.png",
+    "nativeSHA256": "e8d0e9bd6d0d5cd8e4599506c79f48bce934fc2d0f62f6f3b4e1178b0bf76448",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow dorsal coverage, eye ring and lower fin shape against source."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/generation.json",
+    "generationSHA256": "0d81f824183851bcc41a9d3e83a71c35903820479504c3f0a53a5d537da6dc1f",
+    "origin": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/generation.json",
+    "originSHA256": "0d81f824183851bcc41a9d3e83a71c35903820479504c3f0a53a5d537da6dc1f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b35293c8899654ff83098e9225204cfb75d4e7ce90e0c86966a519c318108d85",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/eda9b25c-131d-5645-b8ae-62f547862f16-illus-adult-lateral-r1.webp",
+  "bytes": 120474,
+  "format": "webp",
+  "sha256": "ce0514c7c23c46994baf01e725c975ad993cf5262e7e1e60a92ce281d3106ab9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          46,
+          977,
+          505
+        ],
+        "margins": [
+          59,
+          46,
+          47,
+          56
+        ],
+        "occupancy": [
+          0.896484375,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          6.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          87,
+          63,
+          960,
+          498
+        ],
+        "margins": [
+          87,
+          63,
+          64,
+          63
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.7754010695187166
+        ],
+        "centerOffset": [
+          11.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          63,
+          959,
+          497
+        ],
+        "margins": [
+          88,
+          63,
+          65,
+          64
+        ],
+        "occupancy": [
+          0.8505859375,
+          0.7736185383244206
+        ],
+        "centerOffset": [
+          11.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 597,
+    "outsideLargest": 5850,
+    "enclosedTransparent": 2706,
+    "faint": 15139,
+    "possibleMatte": 4482
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4928,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:59:41.682967+00:00"
+}

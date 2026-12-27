@@ -1,0 +1,185 @@
+{
+  "id": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "53a4c46481b9ffbb1db72fc85350e7609048d9724f0b25de7a954cb386b1d7d5",
+      "usage": "standard candidate",
+      "processingID": "ade17a4aa77c3d5bd5fa488adb8902dc39b6ab1bdcdb5d5983ca3e2663317d46",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/012/exports/contract/f9414f38-e8eb-5b28-ae57-731db7defcba/ade17a4aa77c3d5b/display/f9414f38-e8eb-5b28-ae57-731db7defcba-illus-adult-lateral-r1.webp",
+      "bytes": 141360,
+      "size": [
+        1024,
+        718
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "a63868e40139835eb96a41adcfd3340392b8131632e05ecced9baba15c072450",
+      "usage": "standard candidate",
+      "processingID": "7809ad47e05ff109bda2a202a89c5e47d0d72c08456ec56ec0e03dcf37b8a9c3",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/012/exports/contract/f9414f38-e8eb-5b28-ae57-731db7defcba/7809ad47e05ff109/thumbnails/f9414f38-e8eb-5b28-ae57-731db7defcba-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12990,
+      "size": [
+        256,
+        180
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+      "assetID": "illus:f9414f38-e8eb-5b28-ae57-731db7defcba:adult:lateral",
+      "scientificName": "Chromis alpha",
+      "commonName": "Yellow-speckled chromis",
+      "master": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/native.png",
+      "nativeSHA256": "e332b5217b5f48fc1db0357d3c8ea587e997e3e701a965cfce022b933fe5c472",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check blue intensity and extent of yellow on caudal peduncle in daylight."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/generation.json",
+      "generationSHA256": "d0ae518cfa2e6da8c730127c29b5a6470ca5e6faa850a25005b1c524ba22d12c",
+      "origin": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/generation.json",
+      "originSHA256": "d0ae518cfa2e6da8c730127c29b5a6470ca5e6faa850a25005b1c524ba22d12c"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2263605,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            9,
+            1511,
+            1024
+          ],
+          "margins": [
+            0,
+            9,
+            25,
+            0
+          ],
+          "occupancy": [
+            0.9837239583333334,
+            0.9912109375
+          ],
+          "centerOffset": [
+            -12.5,
+            4.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            48,
+            122,
+            1509,
+            827
+          ],
+          "margins": [
+            48,
+            122,
+            27,
+            197
+          ],
+          "occupancy": [
+            0.951171875,
+            0.6884765625
+          ],
+          "centerOffset": [
+            10.5,
+            -37.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            48,
+            123,
+            1508,
+            826
+          ],
+          "margins": [
+            48,
+            123,
+            28,
+            198
+          ],
+          "occupancy": [
+            0.9505208333333334,
+            0.6865234375
+          ],
+          "centerOffset": [
+            10.0,
+            -37.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 135,
+      "opaqueEdge": 0,
+      "components": 1340,
+      "outsideLargest": 7708,
+      "enclosedTransparent": 1731,
+      "faint": 30510,
+      "possibleMatte": 4944
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "012",
+  "processed": "2026-12-27",
+  "scientificReview": "Check blue intensity and extent of yellow on caudal peduncle in daylight.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+    "revision": 1,
+    "text": "Brown chromis with small golden speckles, pale blue belly, blue lower fin and yellow tail base.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "e332b5217b5f48fc1db0357d3c8ea587e997e3e701a965cfce022b933fe5c472",
+    "hashes": [
+      "53a4c46481b9ffbb1db72fc85350e7609048d9724f0b25de7a954cb386b1d7d5",
+      "a63868e40139835eb96a41adcfd3340392b8131632e05ecced9baba15c072450"
+    ]
+  }
+}

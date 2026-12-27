@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "96286484-6a1a-599a-af20-aa32f53d780a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96286484-6a1a-599a-af20-aa32f53d780a",
+    "assetID": "illus:96286484-6a1a-599a-af20-aa32f53d780a:adult:lateral",
+    "scientificName": "Amphiprion percula",
+    "commonName": "Orange clownfish",
+    "master": "Reports/IllustrationReview/CX-008/012/96286484-6a1a-599a-af20-aa32f53d780a/native.png",
+    "nativeSHA256": "1e9050dbb6fb15aa050bd8fc5338eed84d382ae697d9c6cec192834ab725fd75",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Broad dark field above pectoral distinguishes this draft from pilot. Check dorsal counts and black coverage against ocellaris."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/96286484-6a1a-599a-af20-aa32f53d780a/generation.json",
+    "generationSHA256": "e69da4e5712d5e285f8e77cac81970b2e33453dcc152bcb842015e8630d925cb",
+    "origin": "Reports/IllustrationReview/CX-008/012/96286484-6a1a-599a-af20-aa32f53d780a/generation.json",
+    "originSHA256": "e69da4e5712d5e285f8e77cac81970b2e33453dcc152bcb842015e8630d925cb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "31a2e1b4603ad7b988c08e74a8183e4fab6d963cac33aa1b2493c6bd0d67f30f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/96286484-6a1a-599a-af20-aa32f53d780a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14462,
+  "format": "webp",
+  "sha256": "b9a770b1939442c16bcbb72cc8187657114d940b7cff8ba02dd8eeab8f8ed6de",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          244,
+          163
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90234375,
+          0.848314606741573
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          20,
+          23,
+          238,
+          154
+        ],
+        "margins": [
+          20,
+          23,
+          18,
+          24
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7359550561797753
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          24,
+          237,
+          154
+        ],
+        "margins": [
+          20,
+          24,
+          19,
+          24
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7303370786516854
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 96,
+    "outsideLargest": 1590,
+    "enclosedTransparent": 611,
+    "faint": 2884,
+    "possibleMatte": 2432
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4586,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:59:38.987588+00:00"
+}
