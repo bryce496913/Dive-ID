@@ -15,6 +15,8 @@ import import_pilot as P  # noqa: E402
 contract = P.contract
 SELECTION = json.loads((HERE / "selection.json").read_text())
 PACK = P.ROOT / SELECTION["collection"]
+LIONFISH = next(c for c in SELECTION["pilots"] if c["id"] == "08")
+RECORD = P.ROOT / LIONFISH["record"]
 
 
 class ImportTests(unittest.TestCase):
@@ -31,12 +33,15 @@ class ImportTests(unittest.TestCase):
 
     def test_all_twenty_are_there_once_as_reviewed(self):
         rows = list(csv.DictReader((PACK / "human-review.csv").open(newline="")))
+        chosen = json.loads(RECORD.read_text())
         self.assertEqual({(a["pilot"]["number"], a["speciesID"], a["revision"], a["display"]["sha256"], a["thumbnail"]["sha256"]) for a in self.manifest["assets"]},
-                         {(r["id"], r["speciesId"], int(r["revision"]), r["displaySHA256"], r["thumbnailSHA256"]) for r in rows})
+                         {(r["id"], r["speciesId"], int(r["revision"]), r["displaySHA256"], r["thumbnailSHA256"]) for r in rows if r["id"] != "08"}
+                         | {("08", LIONFISH["speciesID"], 3, chosen["display"]["sha256"], chosen["thumbnail"]["sha256"])})
         self.assertEqual(len(rows), 20)
         self.assertEqual(len(self.files), 41, "two pictures each and the manifest: no masters, sheets or records")
         for asset in self.manifest["assets"]:
             row = next(r for r in rows if r["id"] == asset["pilot"]["number"])
+            if row["id"] == "08": continue
             for status in ("scientificQA", "technicalQA", "visualQA", "severity"): self.assertEqual(asset["pilot"][status], row[status])
 
     def test_the_manifest_follows_the_contract_but_can_never_be_a_production_one(self):
@@ -61,8 +66,42 @@ class ImportTests(unittest.TestCase):
             self.assertEqual(P.differences(self.files, self.inventory, out, inventory), [])
             self.assertEqual(P.build(SELECTION), (self.files, self.inventory, self.problems))
 
-    def blocked(self, change, selection=None):
-        """The problem reported for pilot 02 when `change` is made to a copy of the pack; the others are unaffected."""
+    def test_the_lionfish_is_the_owners_revision_3_with_its_holds(self):
+        lionfish, = (a for a in self.manifest["assets"] if a["pilot"]["number"] == "08")
+        self.assertEqual((lionfish["assetID"], lionfish["revision"], lionfish["productionEligible"]), (f"illus:{LIONFISH['speciesID']}:adult:lateral", 3, False))
+        self.assertTrue(all("-r3" in lionfish[kind]["path"] for kind in ("display", "thumbnail")))
+        review = lionfish["pilot"]
+        self.assertEqual((review["scientificQA"], review["technicalQA"], review["severity"]), ("CORRECTED_PENDING_REVIEW", "FAIL", "P1"))
+        self.assertEqual(review["technicalIssues"], "native size, native margins, profile unconfirmed")
+        self.assertIn("Not approved", review["action"])
+        self.assertFalse([name for name in self.files if "000006" in name and "-r2" in name])
+        self.assertTrue(list((PACK / "display").glob("*000006*-r2.webp")), "Codex's r2 stays where it was")
+
+    def test_a_later_revision_needs_its_lineage_its_files_and_the_owner(self):
+        def record(**values):
+            def change(pack):
+                path = pack.parent / LIONFISH["record"]
+                path.write_text(json.dumps(json.loads(path.read_text()) | values))
+            return change
+        def lionfish(**values):
+            return SELECTION | {"pilots": [{k: v for k, v in (c | values).items() if v is not None} if c["id"] == "08" else c for c in SELECTION["pilots"]]}
+        display = next((RECORD.parent / "display").iterdir()).name
+        same = lambda pack: None
+        for expected, change, selection in [
+                ("made from the reviewed one", record(previousRevision=1), None),
+                ("made from the reviewed one", record(previous={"native": "", "display": "", "thumbnail": ""}), None),
+                ("another species", record(speciesId="7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207"), None),
+                ("can't be production eligible", record(productionEligible=True), None),
+                ("the owner's decision is REJECT", record(humanDecision="REJECT"), None),
+                ("isn't the one that was reviewed", lambda p: (p.parent / LIONFISH["record"]).parent.joinpath("display", display).write_bytes(b"x"), None),
+                ("needs an owner decision", same, lionfish(decision=None)),
+                ("needs an owner decision", same, lionfish(decision="D-CX-99")),
+                ("r4 is selected but the review is at r3", same, lionfish(revision=4)),
+                ("r3 is selected but the review is at r2", same, lionfish(record=None))]:
+            with self.subTest(expected): self.assertIn(expected, self.blocked(change, selection, pilot="08"))
+
+    def blocked(self, change, selection=None, pilot="02"):
+        """The problem reported for one pilot when `change` is made to a copy of the pack; the others are unaffected."""
         with tempfile.TemporaryDirectory() as directory:
             pack = Path(directory) / "pack"
             pack.mkdir()
@@ -71,12 +110,13 @@ class ImportTests(unittest.TestCase):
             for choice in SELECTION["pilots"]:
                 (pack / choice["id"]).mkdir()
                 shutil.copy(PACK / choice["id"] / "review.json", pack / choice["id"])
+            shutil.copytree(RECORD.parent, (Path(directory) / LIONFISH["record"]).parent, ignore=shutil.ignore_patterns("native.png"))
             change(pack)
             files, inventory, problems = P.build((selection or SELECTION) | {"collection": "pack"}, root=Path(directory))
         self.assertEqual(len(problems), 1, problems)
-        self.assertTrue(problems[0].startswith("02: "))
+        self.assertTrue(problems[0].startswith(f"{pilot}: "))
         self.assertEqual(len(json.loads(files[P.MANIFEST])["assets"]), 19)
-        row = next(r for r in csv.DictReader(io.StringIO(inventory)) if r["pilot"] == "02")
+        row = next(r for r in csv.DictReader(io.StringIO(inventory)) if r["pilot"] == pilot)
         self.assertEqual(row["integration"], "BLOCKED")
         self.assertIn(row["problem"], problems[0])
         return problems[0]

@@ -1,6 +1,6 @@
 import XCTest
 
-/// The CX-005 pilot candidates in the ordinary Debug app, on a simulator or an iPhone. The
+/// The pilot candidates in the ordinary Debug app, on a simulator or an iPhone. The
 /// screenshots are kept in the test report for a person to judge.
 final class PilotIllustrationUITests: XCTestCase {
     @MainActor
@@ -55,6 +55,90 @@ final class PilotIllustrationUITests: XCTestCase {
         keep(app, "field-guide-sharks")
     }
 
+    /// Every row size, picture and background, on the animals that need the closest look.
+    @MainActor
+    func testThePresentationControlsChangeTheListAndReset() {
+        let app = launch()
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        XCTAssertTrue(app.buttons["pilot_01"].waitForExistence(timeout: 20))
+        let frame = app.staticTexts["pilotFrameSize"], reset = app.buttons["pilotReset"]
+        XCTAssertFalse(reset.isEnabled)
+        keep(app, "row-default")
+        for (size, text) in [("64 pt", "85 × 64"), ("72 pt", "96 × 72"), ("96 pt", "128 × 96"), ("108 pt", "144 × 108")] {
+            choose(app, "pilotRowSize", size)
+            XCTAssertTrue(frame.label.contains(text), frame.label)
+            keep(app, "row-\(size)")
+        }
+        for picture in ["A. Thumbnail, 256 px", "B. Display at 512 px", "C. Display, 1,024 px"] {
+            choose(app, "pilotRendition", picture)
+            Thread.sleep(forTimeInterval: 1)
+            keep(app, "picture-\(picture.prefix(1))")
+        }
+        for background in ["App screen", "Black", "Light grey", "White"] {
+            choose(app, "pilotBackground", background)
+            keep(app, "background-\(background)")
+        }
+        XCTAssertTrue(app.buttons["pilot_01"].label.contains("01 ·"), "names stay")
+        reset.tap()
+        XCTAssertFalse(reset.isEnabled)
+        XCTAssertFalse(frame.label.contains("144 × 108"), frame.label)
+    }
+
+    @MainActor
+    func testFullScreenZoomsMovesOnAndStartsAgain() {
+        let app = launch()
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        tap(app, app.buttons["pilot_01"])
+        tapShown(app, "pilotFullScreen")
+        let title = app.staticTexts["pilotInspectorTitle"], reset = app.buttons["pilotResetZoom"]
+        XCTAssertTrue(title.waitForExistence(timeout: 10))
+        for number in 1...20 {
+            XCTAssertTrue(title.label.hasPrefix(String(format: "%02d ·", number)), title.label)
+            if number == 8 { XCTAssertTrue(title.label.hasSuffix("r3"), title.label) }
+            Thread.sleep(forTimeInterval: 1)
+            keep(app, String(format: "full-screen-%02d", number))
+            let picture = app.descendants(matching: .any)["pilotInspectorPicture"].firstMatch
+            XCTAssertFalse(reset.isEnabled, "each animal starts unzoomed")
+            if number == 1 { picture.pinch(withScale: 3, velocity: 2) } else { picture.doubleTap() }
+            XCTAssertTrue(reset.isEnabled)
+            keep(app, String(format: "zoomed-%02d", number))
+            if number < 20 { app.buttons["pilotInspectorNext"].tap() }
+        }
+        reset.tap()
+        XCTAssertFalse(reset.isEnabled)
+        app.buttons["pilotInspectorDone"].tap()
+        XCTAssertTrue(app.navigationBars["20 of 20"].waitForExistence(timeout: 10), "the preview follows")
+    }
+
+    /// In a notes file of its own, which it leaves empty.
+    @MainActor
+    func testANoteSurvivesARelaunchAndIsInTheExport() {
+        let arguments = ["-pilotIllustrations", "YES", "-pilotReviewFolder", "PilotReviewUITests"]
+        var app = launch(arguments)
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        tap(app, app.buttons["pilot_02"])
+        tapShown(app, "pilotObservation_poorContrast")
+        tapShown(app, "pilotSaveNote")
+        XCTAssertTrue(app.descendants(matching: .any)["pilotSavedNote"].firstMatch.waitForExistence(timeout: 5))
+        app.terminate()
+
+        app = launch(arguments)
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        XCTAssertTrue(app.buttons["pilot_02"].waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["pilot_02"].label.contains("note"), app.buttons["pilot_02"].label)
+        tap(app, app.buttons["pilotExport"])
+        XCTAssertTrue(app.buttons["pilotShare"].waitForExistence(timeout: 10))
+        keep(app, "export")
+        for _ in 0..<8 where !app.buttons["pilot_02"].isHittable { app.swipeDown() }
+        app.buttons["pilot_02"].tap()
+        let delete = app.buttons["Delete note"].firstMatch
+        for _ in 0..<20 where delete.waitForExistence(timeout: 1) {
+            for _ in 0..<6 where !delete.isHittable { app.swipeUp(velocity: .slow) }
+            delete.tap()
+        }
+        XCTAssertFalse(delete.exists)
+    }
+
     /// Switched off, the same build looks as it does for divers.
     @MainActor
     func testPilotsCanBeSwitchedOff() {
@@ -65,6 +149,28 @@ final class PilotIllustrationUITests: XCTestCase {
     }
 
     // MARK: Helpers
+
+    /// The preview keeps its neighbours loaded, so the same button can exist three times.
+    @MainActor
+    private func tapShown(_ app: XCUIApplication, _ identifier: String) {
+        let buttons = app.buttons.matching(identifier: identifier)
+        XCTAssertTrue(buttons.firstMatch.waitForExistence(timeout: 10), identifier)
+        for _ in 0..<8 {
+            if let shown = buttons.allElementsBoundByIndex.first(where: \.isHittable) { shown.tap(); return }
+            app.swipeUp(velocity: .slow)
+        }
+        XCTFail("\(identifier) never came on screen")
+    }
+
+    @MainActor
+    private func choose(_ app: XCUIApplication, _ menu: String, _ choice: String) {
+        let button = app.buttons[menu]
+        button.tap()  // scrolls the row of controls to it first
+        let item = app.buttons[choice].firstMatch
+        XCTAssertTrue(item.waitForExistence(timeout: 5), choice)
+        item.tap()
+        XCTAssertTrue(button.waitForExistence(timeout: 5))
+    }
 
     @MainActor
     private func launch(_ arguments: [String] = ["-pilotIllustrations", "YES"]) -> XCUIApplication {

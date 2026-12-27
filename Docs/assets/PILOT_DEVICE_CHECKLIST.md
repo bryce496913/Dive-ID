@@ -1,20 +1,20 @@
 # Test the pilot illustrations on an iPhone
 
-For CC-004. You need your Mac with Xcode, and an iPhone with iOS 18 or later. No code reading
+For CC-004 and CC-004A. You need your Mac with Xcode, and an iPhone with iOS 18 or later. No code reading
 and no preparation: the pictures are already in the project.
 
 **Not yet run by anyone.** The layouts were designed from the art, not seen in the app.
 
 ## Install
 
-1. On the Mac, open the pull request's branch, `claude/vigilant-goodall-ccz4ki`, or `main` once it is merged.
+1. On the Mac, open the branch `claude/vigilant-goodall-ccz4ki`, or `main` once its pull request is merged.
 2. Open `DiveID.xcodeproj`.
 3. At the top, choose the scheme **DiveID** and your iPhone.
 4. Product > Scheme > Edit Scheme > Run: **Build Configuration is Debug** (the default).
 5. Press Run. *Expected: the app opens. Your dive log is unchanged, because it is the same app.*
-6. On Home, scroll down and tap **Pilot Illustrations (Debug)**. *Expected: "20 candidates".*
+6. On Home, scroll down and tap **Pilot Illustrations (Debug)**. *Expected: "20 candidates", and Red Lionfish says r3.*
    If it says none are in this build, step 4 was not Debug.
-7. At the bottom, tap **Load every picture**. *Expected: "40 of 40 pictures loaded", no "Failed" line.
+7. At the bottom, tap **Load every picture**. *Expected: "40 of 40 pictures loaded", "Also at 512 px: 20 of 20", no "Failed" line.
    Note the times and memory shown.* This proves the files are inside the app.
 
 ## Pictures
@@ -23,7 +23,8 @@ and no preparation: the pictures are already in the project.
    no box or pale edge around it, colours as in the review sheets.*
 9. Look hardest at: the idol's long fin (03), black fin tips (02, 12), pale fins (07, 08, 10),
    the ray's tail (14), the seahorse's tail (15), the prawn's antennae (18).
-10. On 08, read the issue shown. *Expected: about 12 dorsal spines are drawn; 13 are expected.*
+10. On 08, use **Full screen** and count the pointed dorsal spines. *Expected: 13, in revision 3.*
+    Then try the row sizes, pictures and backgrounds, and take notes: [the review steps](PILOT_REVIEW.md).
 11. On any, tap **Open species page**. *Expected: the picture, a caption ending "not approved", then the
     name, scientific name and every section of text as before.*
 12. Compare sharks (12, 13) and moray (11) with the seahorse (15) and ray (14). *Expected: wide animals
@@ -64,8 +65,9 @@ do not archive the app; send the message to Claude Code.
 
 ## Report
 
+Take notes in the gallery and export them ([steps 7 and 8](PILOT_REVIEW.md#steps)).
 For each picture: fine, or what is wrong. Say whether it looks wrong in the **preview** (the art:
 Codex) or only in a **list or page** (the app: Claude Code). Add the times from 7 and the peak from 22.
 
-The UI tests also keep screenshots of the gallery, all 20 previews and the main screens: in Xcode,
+The UI tests also keep screenshots of the gallery, all 20 previews, every row size, picture and background, full screen, and the main screens: in Xcode,
 run `PilotIllustrationUITests` and open the test report.

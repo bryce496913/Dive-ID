@@ -52,6 +52,7 @@ struct SpeciesIllustration: Decodable, Hashable, Sendable {
         let height: Int
         let format: String
         var sha256: String? = nil
+        var bytes: Int? = nil
     }
 
     /// What CX-005's review says about a pilot candidate. Never in a production manifest.
@@ -312,6 +313,20 @@ struct SpeciesIllustrationRequest: Hashable, Sendable {
     /// Show the primary, labelled with what it is, when the variant isn't drawn.
     var allowsLabelledPrimary = false
     var rendition: IllustrationRendition = .thumbnail
+    /// Only from the file this size is meant to come from, never a stand-in. For comparing
+    /// renditions: a stand-in would be judged as the real one.
+    var exact = false
+}
+
+/// How one picture came to be on screen, for the pilot's diagnostics.
+struct IllustrationLoad: Hashable, Sendable {
+    /// The file it was decoded from.
+    let file: SpeciesIllustration.File
+    let fromMemory: Bool
+    /// What the view waited, and what reading (with checks) and decoding took when the file was read.
+    let waited: Duration
+    let reading: Duration
+    let decoding: Duration
 }
 
 /// The decoded sizes the app keeps. A few fixed sizes, not one per row height, so screens
@@ -352,8 +367,11 @@ struct LoadedIllustration: Hashable, Sendable {
     let image: IllustrationImage
     /// Says what is shown when it isn't the variant asked for.
     let label: String?
+    let load: IllustrationLoad
 
-    static func == (a: Self, b: Self) -> Bool { a.asset == b.asset && a.label == b.label && a.image.width == b.image.width }
+    static func == (a: Self, b: Self) -> Bool {
+        a.asset == b.asset && a.label == b.label && a.image.width == b.image.width && a.load.file == b.load.file
+    }
     func hash(into hasher: inout Hasher) { hasher.combine(asset); hasher.combine(label) }
 }
 

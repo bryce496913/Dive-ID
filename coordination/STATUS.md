@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-26 by CC-004._
+_Updated 2026-12-27 by CC-004A._
 
 | | |
 |---|---|
-| Current pass | None. CC-004 is built on branch `claude/vigilant-goodall-ccz4ki`: the 20 CX-005 candidates show in Debug builds only. It waits for the owner's [iPhone test](../Docs/assets/PILOT_DEVICE_CHECKLIST.md). CC-003 is merged |
+| Current pass | None. CC-004A is built on branch `claude/vigilant-goodall-ccz4ki`: Debug shows lionfish r3, and the pilot gallery can try sizes, pictures and backgrounds and take notes. It waits for the owner's [iPhone review](../Docs/assets/PILOT_REVIEW.md). CC-004 is merged |
 | Next pass | CC-005 (manifest and approved art), when the owner starts it |
-| Latest handover | [CC-004](handovers/claude/CC-004.md) |
-| Blockers | None for Codex: every species is in [exports/species](../exports/species/README.md). [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, with the art faults in [CC-004-R1](requests/completed/CC-004-R1-pilot-art-corrections.md). CC-002A to CC-004 have not been run in Xcode or on an iPhone, so WebP there is unproved |
+| Latest handover | [CC-004A](handovers/claude/CC-004A.md) |
+| Blockers | For Codex: [CC-004A-R1](requests/pending/CC-004A-R1-presentation-tools-and-r3.md), one test and one script that expect r2 in Debug. [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) also wait for Codex. CC-002A to CC-004A have not been run in Xcode or on an iPhone, so WebP there is unproved |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.

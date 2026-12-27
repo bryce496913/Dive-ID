@@ -56,6 +56,10 @@ struct SpeciesIllustrationView: View {
         /// The species page: full width, as tall as the animal's shape needs, with a caption
         /// and a description.
         case page
+#if DEBUG
+        /// The pilot's full-screen view: the whole space, always from the display file.
+        case fill
+#endif
 
         /// Rows are 4:3, because most animals are wider than tall: in a square a shark is a
         /// thin line. They stop growing here, or the largest text would leave no room for names.
@@ -80,13 +84,25 @@ struct SpeciesIllustrationView: View {
     @Environment(\.displayScale) private var displayScale
     @Environment(\.colorSchemeContrast) private var contrast
     @State private var slot = IllustrationSlot()
+#if DEBUG
+    @Environment(\.pilotPresentation) private var trial
+    fileprivate var onLoad: (@MainActor (SpeciesIllustrationRequest, SpeciesIllustrationState) -> Void)?
+#endif
 
     private var request: SpeciesIllustrationRequest {
         let pixels: Double = switch presentation {
         // A tenth of enlargement can't be seen, and lets ordinary rows use the thumbnail file.
         case .row(let height): Double((Presentation.rowSize(height).width - 2 * Self.rowPadding) * displayScale) / 1.1
         case .page: Double(IllustrationRendition.full.rawValue)
+#if DEBUG
+        case .fill: Double(IllustrationRendition.full.rawValue)
+#endif
         }
+#if DEBUG
+        if presentation != .fill, let rendition = trial?.rendition.rendition {
+            return SpeciesIllustrationRequest(speciesID: speciesID, variant: variant, allowsLabelledPrimary: true, rendition: rendition, exact: true)
+        }
+#endif
         return SpeciesIllustrationRequest(speciesID: speciesID, variant: variant, allowsLabelledPrimary: true,
                                           rendition: .fitting(pixels: pixels))
     }
@@ -108,6 +124,9 @@ struct SpeciesIllustrationView: View {
             }
         case .page:
             if let primary = illustrations.primaries[speciesID] { page(primary) }
+#if DEBUG
+        case .fill: plate(radius: 0, padding: Self.pagePadding)
+#endif
         }
     }
 
@@ -146,11 +165,11 @@ struct SpeciesIllustrationView: View {
         return ZStack {
             switch state {
             case .loaded(let loaded):
-                shape.fill(LinearGradient.appIllustrationPlate)
+                shape.fill(background)
                 picture(loaded.image).padding(padding)
             case .notRequested, .loading:
                 // The empty plate, without a spinner: the picture is a moment away.
-                shape.fill(LinearGradient.appIllustrationPlate)
+                shape.fill(background)
             default:
                 shape.fill(Color.appSurfaceElevated)
                 Image(systemName: "water.waves")
@@ -167,7 +186,17 @@ struct SpeciesIllustrationView: View {
             let result = await illustrations.store.load(request)
             guard !Task.isCancelled else { return }
             slot.finish(request, result)
+#if DEBUG
+            onLoad?(request, result)
+#endif
         }
+    }
+
+    private var background: AnyShapeStyle {
+#if DEBUG
+        if let trial { return trial.background.style }
+#endif
+        return AnyShapeStyle(LinearGradient.appIllustrationPlate)
     }
 
     @ViewBuilder private func picture(_ image: IllustrationImage) -> some View {
@@ -176,3 +205,37 @@ struct SpeciesIllustrationView: View {
         }
     }
 }
+
+#if DEBUG
+extension SpeciesIllustrationView {
+    /// Tells the pilot's diagnostics what was asked for and what came, each time that changes.
+    func onLoad(_ action: @escaping @MainActor (SpeciesIllustrationRequest, SpeciesIllustrationState) -> Void) -> Self {
+        var copy = self
+        copy.onLoad = action
+        return copy
+    }
+}
+
+private struct PilotPresentationKey: EnvironmentKey { static let defaultValue: PilotPresentation? = nil }
+
+extension EnvironmentValues {
+    /// Set only by the pilot gallery. Nil everywhere else, which is the app's own presentation.
+    var pilotPresentation: PilotPresentation? {
+        get { self[PilotPresentationKey.self] }
+        set { self[PilotPresentationKey.self] = newValue }
+    }
+}
+
+extension PilotPresentation.Background {
+    /// Drawn behind the picture, which is never changed.
+    var style: AnyShapeStyle {
+        switch self {
+        case .plate: AnyShapeStyle(LinearGradient.appIllustrationPlate)
+        case .screen: AnyShapeStyle(Color.clear)  // what is behind shows through
+        case .black: AnyShapeStyle(Color.black)
+        case .lightGrey: AnyShapeStyle(Color(red: 0.85, green: 0.85, blue: 0.85))
+        case .white: AnyShapeStyle(Color.white)
+        }
+    }
+}
+#endif
