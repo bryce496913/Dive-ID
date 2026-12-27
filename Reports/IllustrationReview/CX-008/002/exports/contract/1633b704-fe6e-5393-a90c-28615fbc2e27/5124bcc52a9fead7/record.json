@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1633b704-fe6e-5393-a90c-28615fbc2e27",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1633b704-fe6e-5393-a90c-28615fbc2e27",
+    "assetID": "illus:1633b704-fe6e-5393-a90c-28615fbc2e27:adult:lateral",
+    "scientificName": "Apogon maculatus",
+    "commonName": "Flamefish",
+    "master": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/native.png",
+    "nativeSHA256": "d15bc52c0607f82185ec168ddaa0c9aa2ad9bd9cfce6578defe10f71faaa55ba",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mask and spots distinguish this from talboti. Check spot size and red saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/generation.json",
+    "generationSHA256": "6036f9c35dbf96c66befd7a2ddd8338df6cc5881241906c6d6c5d3ea145b3b53",
+    "origin": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/generation.json",
+    "originSHA256": "6036f9c35dbf96c66befd7a2ddd8338df6cc5881241906c6d6c5d3ea145b3b53"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5124bcc52a9fead753744ef298242ddf65bceb76c9108a77ea3226dd31fc1305",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/1633b704-fe6e-5393-a90c-28615fbc2e27-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12394,
+  "format": "webp",
+  "sha256": "2adcd33a79d209efb002e8edd85c397f80e619d35f51c4ffb02727d8d16dcfdc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          243,
+          126
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          241,
+          124
+        ],
+        "margins": [
+          17,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          16,
+          241,
+          124
+        ],
+        "margins": [
+          17,
+          16,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 158,
+    "enclosedTransparent": 476,
+    "faint": 903,
+    "possibleMatte": 228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3309,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:55:15.396991+00:00"
+}

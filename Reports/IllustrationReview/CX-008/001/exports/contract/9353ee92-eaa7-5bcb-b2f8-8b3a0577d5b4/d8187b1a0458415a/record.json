@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4",
+    "assetID": "illus:9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4:adult:lateral",
+    "scientificName": "Acanthurus lineatus",
+    "commonName": "Lined surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4/native.png",
+    "nativeSHA256": "6347ff2b23184a3c71befc0cb659794e5fed0cf4fcc980d76083b996867a2ddf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe direction and tail contrast clear. Check blade shape for doubling and very regular stripe spacing against photo before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4/generation.json",
+    "generationSHA256": "f616cbf591821ddb3d22cd41d62b8ee052930a2cf62a0dca0466d3860154c9ac",
+    "origin": "Reports/IllustrationReview/CX-008/001/9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4/generation.json",
+    "originSHA256": "f616cbf591821ddb3d22cd41d62b8ee052930a2cf62a0dca0466d3860154c9ac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d8187b1a0458415ade7373387b19b4a9bf81a8bea54d0dd58299becc5ee414e8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      29,
+      1738,
+      873
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/9353ee92-eaa7-5bcb-b2f8-8b3a0577d5b4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13186,
+  "format": "webp",
+  "sha256": "597748d860b67e5972f57b0646eac188ea37db9aa73d917994ebcae6ceefc523",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          10,
+          246,
+          125
+        ],
+        "margins": [
+          21,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8455882352941176
+        ],
+        "centerOffset": [
+          5.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          12,
+          244,
+          123
+        ],
+        "margins": [
+          23,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8161764705882353
+        ],
+        "centerOffset": [
+          5.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          12,
+          243,
+          123
+        ],
+        "margins": [
+          24,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8161764705882353
+        ],
+        "centerOffset": [
+          5.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 25,
+    "enclosedTransparent": 431,
+    "faint": 655,
+    "possibleMatte": 178
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 12.9781,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:28.270056+00:00"
+}

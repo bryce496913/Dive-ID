@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "cc9a1d20-3312-54ee-87d2-b04820427292",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 2,
+    "id": "cc9a1d20-3312-54ee-87d2-b04820427292",
+    "assetID": "illus:cc9a1d20-3312-54ee-87d2-b04820427292:adult:lateral",
+    "scientificName": "Naso lituratus",
+    "commonName": "Orangespine unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/r2/native.png",
+    "nativeSHA256": "a21505e210650e9c9de674168c80c280302a8e7e04ae26e059ea9701643d73b4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Keels now in series. Check tail colour and dorsal rim."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/r2/generation.json",
+    "generationSHA256": "3dc1ebadc3c7e66626f459c210fd4d7858498bcd5a572c4065e65e0a7d7575ec",
+    "origin": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/r2/generation.json",
+    "originSHA256": "3dc1ebadc3c7e66626f459c210fd4d7858498bcd5a572c4065e65e0a7d7575ec"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "26ccdd86aa22412a0b4cfb9814f8666eb0cb0c81f7b5ca091984566aa34daa0f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/cc9a1d20-3312-54ee-87d2-b04820427292-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10172,
+  "format": "webp",
+  "sha256": "d6d1c80ba5dcd9fa08d64b1aed9182e2f77b65a61caa7850a8284a57717620ad",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          245,
+          127
+        ],
+        "margins": [
+          17,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          243,
+          125
+        ],
+        "margins": [
+          19,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          13,
+          242,
+          124
+        ],
+        "margins": [
+          20,
+          13,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 23,
+    "enclosedTransparent": 463,
+    "faint": 690,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.004,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:52:07.178432+00:00"
+}

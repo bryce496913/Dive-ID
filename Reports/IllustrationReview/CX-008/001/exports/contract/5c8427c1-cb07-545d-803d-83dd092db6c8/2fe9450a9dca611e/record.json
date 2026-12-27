@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 2,
+    "id": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+    "assetID": "illus:5c8427c1-cb07-545d-803d-83dd092db6c8:adult:lateral",
+    "scientificName": "Acanthurus fowleri",
+    "commonName": "Fowler's surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/r2/native.png",
+    "nativeSHA256": "906c48d36c15a3f8f63d9b918b59b3e4cbf4abf46fd6ca739271a91a9ca57498",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Sheath now visible. Facial lines remain conspicuous, check intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/r2/generation.json",
+    "generationSHA256": "86a1683a20b8939768a40636d279f891b6f57e71d3e1c1246e290d157d239f94",
+    "origin": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/r2/generation.json",
+    "originSHA256": "86a1683a20b8939768a40636d279f891b6f57e71d3e1c1246e290d157d239f94"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2fe9450a9dca611e09ad4f4e94005829a75f17ff35d0cc992c72dbfc63041501",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1753,
+      872
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/5c8427c1-cb07-545d-803d-83dd092db6c8-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10444,
+  "format": "webp",
+  "sha256": "c53d51e1942f8b382ce2031933bec74a5df985af17607bef58694ff275b8741b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          246,
+          129
+        ],
+        "margins": [
+          18,
+          10,
+          10,
+          9
+        ],
+        "occupancy": [
+          0.890625,
+          0.8623188405797102
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          20,
+          12,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.875,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          13,
+          242,
+          126
+        ],
+        "margins": [
+          20,
+          13,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 36,
+    "enclosedTransparent": 487,
+    "faint": 728,
+    "possibleMatte": 213
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.0291,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:52:08.216975+00:00"
+}

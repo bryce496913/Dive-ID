@@ -1,0 +1,76 @@
+{
+  "speciesId": "31ec28d0-9453-5d3b-ae22-3c43a47ce007",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5780",
+    "inaturalist:photo:8406644"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCheilodipterus artus (Wolf cardinalfish), 31ec28d0-9453-5d3b-ae22-3c43a47ce007. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Apogonidae (cardinalfishes), recorded from the Indian and Pacific Oceans. Reaches about 18.7 cm standard length. Recorded at depths of 3–158 m.\n\nG — Biology\nAdult manylined cardinalfish, elongated silvery bronze body with numerous thin brown-black horizontal lines running from face through eye to tail base, far more than five. Large round eye, slightly projecting lower jaw. Two separate translucent triangular dorsal fins and clear reddish forked caudal. No vivid yellow base or prominent black spot as in quinquelineatus. Dorsal fin: 7 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays. Brown tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "9385feb6c5e6652b8beb9a4363dc3bf3bd5136ba2cbe67cfa2d898d9d43151df",
+  "appearanceSHA256": "d88a7581369868a2a2829c56e8a0d19e935509bcd379f19609f7789fcf4efe16",
+  "identitySHA256": "9f3ae6703d594d7aacd19d13ff1421aedec4a474eeed93f206f3122606037321",
+  "promptSHA256": "c6673794926b2c638792c8288302acd79b590a0863bfa2d12eb20f0c183f19d9",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: black and yellow; patches and spots."
+  ],
+  "study": {
+    "speciesId": "31ec28d0-9453-5d3b-ae22-3c43a47ce007",
+    "scientificName": "Cheilodipterus artus",
+    "commonName": "Wolf cardinalfish",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult manylined cardinalfish, elongated silvery bronze body with numerous thin brown-black horizontal lines running from face through eye to tail base, far more than five. Large round eye, slightly projecting lower jaw. Two separate translucent triangular dorsal fins and clear reddish forked caudal. No vivid yellow base or prominent black spot as in quinquelineatus. Dorsal fin: 7 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays. Brown tail",
+    "reviewEvidence": "Export and archived photograph reviewed by AI",
+    "evidence": [
+      "FishBase:SpecCode:5780",
+      "inaturalist:photo:8406644"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/31ec28d0-9453-5d3b-ae22-3c43a47ce007-inat-8406644.jpg",
+  "photoSHA256": "c309635ca7739c510d1f2fdd1737dce3e672203ba945234e80d9056067d205ff",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/002/31ec28d0-9453-5d3b-ae22-3c43a47ce007/native.png",
+    "sha256": "9204e15216c54660f2762d772e5e7af88e2bb664382a3826b4761759a6cc8f9e"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "681ed324-fe2f-559d-a22a-09e3713e1488",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "681ed324-fe2f-559d-a22a-09e3713e1488",
+    "assetID": "illus:681ed324-fe2f-559d-a22a-09e3713e1488:adult:lateral",
+    "scientificName": "Zebrasoma flavescens",
+    "commonName": "Yellow tang",
+    "master": "Reports/IllustrationReview/CX-008/001/681ed324-fe2f-559d-a22a-09e3713e1488/native.png",
+    "nativeSHA256": "755828d07f5e3da1d07cddf89ad31c2ea1fcd15c112f4916f04fcdcaba6eeadb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Deep disc, long snout and pale blade separate it from the yellow juvenile Atlantic blue tang. Dorsal segmentation and pelvic outline need review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/681ed324-fe2f-559d-a22a-09e3713e1488/generation.json",
+    "generationSHA256": "c344838e7f66d06c2c75a9e18fef36959a29fb9d9cf15610f99ad7ef9c09f3c0",
+    "origin": "Reports/IllustrationReview/CX-008/001/681ed324-fe2f-559d-a22a-09e3713e1488/generation.json",
+    "originSHA256": "c344838e7f66d06c2c75a9e18fef36959a29fb9d9cf15610f99ad7ef9c09f3c0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "99bc665887b843dae90a4bf44b0acbae39f22ae7fe045b5be4a45a97f2c8ceed",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/681ed324-fe2f-559d-a22a-09e3713e1488-illus-adult-lateral-r1.webp",
+  "bytes": 118662,
+  "format": "webp",
+  "sha256": "23775541c913b6f662c6b8afaca44f33bf175d3cd1aa4d45608561d1020c0e83",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          672
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          88,
+          70,
+          952,
+          644
+        ],
+        "margins": [
+          88,
+          70,
+          72,
+          74
+        ],
+        "occupancy": [
+          0.84375,
+          0.7994428969359332
+        ],
+        "centerOffset": [
+          8.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          71,
+          951,
+          643
+        ],
+        "margins": [
+          88,
+          71,
+          73,
+          75
+        ],
+        "occupancy": [
+          0.8427734375,
+          0.7966573816155988
+        ],
+        "centerOffset": [
+          7.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 140,
+    "outsideLargest": 414,
+    "enclosedTransparent": 1933,
+    "faint": 8081,
+    "possibleMatte": 381
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1741,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:02.293666+00:00"
+}

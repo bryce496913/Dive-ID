@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b237f66a-ede5-5371-9ed6-9b8f57db6f4c",
+    "assetID": "illus:b237f66a-ede5-5371-9ed6-9b8f57db6f4c:adult:lateral",
+    "scientificName": "Acanthurus reversus",
+    "commonName": "Acanthurus reversus",
+    "master": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/native.png",
+    "nativeSHA256": "e6d4a0b6b10404c681e9cfccb31dfac08a542384d5bb7f36176c439174b73fb5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White crescent and orange mark retained. Violet patch appears too tall and extends above photo position, needs second view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+    "generationSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3",
+    "origin": "Reports/IllustrationReview/CX-008/001/b237f66a-ede5-5371-9ed6-9b8f57db6f4c/generation.json",
+    "originSHA256": "a6c7aadbc16bb4ab61494dbd53dfe9738966941c8ecf0f67723b892608a36ee3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "633ca8610783208ed670e0bb1fbef73d9111d18f0839a3e4e025f7215efb471a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/b237f66a-ede5-5371-9ed6-9b8f57db6f4c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10756,
+  "format": "webp",
+  "sha256": "a08398130f38db31e8e1f7b7f19b46f209266877b8096626d7ec3f6e433ae417",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          245,
+          126
+        ],
+        "margins": [
+          16,
+          11,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          244,
+          121
+        ],
+        "margins": [
+          18,
+          13,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          3.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          240,
+          120
+        ],
+        "margins": [
+          18,
+          15,
+          16,
+          20
+        ],
+        "occupancy": [
+          0.8671875,
+          0.75
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 206,
+    "enclosedTransparent": 464,
+    "faint": 1280,
+    "possibleMatte": 745
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6198,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:33.032213+00:00"
+}

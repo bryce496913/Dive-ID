@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1633b704-fe6e-5393-a90c-28615fbc2e27",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1633b704-fe6e-5393-a90c-28615fbc2e27",
+    "assetID": "illus:1633b704-fe6e-5393-a90c-28615fbc2e27:adult:lateral",
+    "scientificName": "Apogon maculatus",
+    "commonName": "Flamefish",
+    "master": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/native.png",
+    "nativeSHA256": "d15bc52c0607f82185ec168ddaa0c9aa2ad9bd9cfce6578defe10f71faaa55ba",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mask and spots distinguish this from talboti. Check spot size and red saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/generation.json",
+    "generationSHA256": "6036f9c35dbf96c66befd7a2ddd8338df6cc5881241906c6d6c5d3ea145b3b53",
+    "origin": "Reports/IllustrationReview/CX-008/002/1633b704-fe6e-5393-a90c-28615fbc2e27/generation.json",
+    "originSHA256": "6036f9c35dbf96c66befd7a2ddd8338df6cc5881241906c6d6c5d3ea145b3b53"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7f6b1e71fae75238a6b8f311d53050226efdc93a03f11b21548cfe71dbe5050e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/1633b704-fe6e-5393-a90c-28615fbc2e27-illus-adult-lateral-r1.webp",
+  "bytes": 129564,
+  "format": "webp",
+  "sha256": "7c27f3a2d305ba08846e8b44ad29c42b18cdbea86795a7e9b5242ef016f59de1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          56,
+          970,
+          512
+        ],
+        "margins": [
+          46,
+          56,
+          54,
+          46
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8172043010752689
+        ],
+        "centerOffset": [
+          -4.0,
+          5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          61,
+          965,
+          498
+        ],
+        "margins": [
+          68,
+          61,
+          59,
+          60
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7831541218637993
+        ],
+        "centerOffset": [
+          4.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          62,
+          964,
+          497
+        ],
+        "margins": [
+          69,
+          62,
+          60,
+          61
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7795698924731183
+        ],
+        "centerOffset": [
+          4.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 392,
+    "outsideLargest": 3511,
+    "enclosedTransparent": 2132,
+    "faint": 9769,
+    "possibleMatte": 3397
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2164,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:55:15.340535+00:00"
+}

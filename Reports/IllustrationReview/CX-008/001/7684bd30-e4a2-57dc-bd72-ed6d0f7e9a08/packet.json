@@ -1,0 +1,72 @@
+{
+  "speciesId": "7684bd30-e4a2-57dc-bd72-ed6d0f7e9a08",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:23375",
+    "inaturalist:photo:568953424"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAcanthurus japonicus (Japan surgeonfish), 7684bd30-e4a2-57dc-bd72-ed6d0f7e9a08. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 23 cm total length. Recorded at depths of 1–20 m.\n\nG — Biology\nAdult Japan surgeonfish. Deep chocolate brown flank, broad white cheek patch extending from below eye to mouth, yellow rear peduncle. Dark dorsal with conspicuous orange-red band along posterior soft part, thin blue outer piping. Dark anal with yellow basal stripe and thin blue rim. Pale blue-gray nearly truncate tail with yellow subterminal bar. Unlike A. nigricans broad white cheek and orange dorsal. Dorsal fin: 9 spines, 28–31 soft rays. Anal fin: 26–29 soft rays. Yellow base of the pectoral fins. Sharp spine on each side of the tail base\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "8972aea5175971e7c7ce5a237ad75052f55936362fcafdf70986422b3f0cd4ff",
+  "appearanceSHA256": "11efce088bf05d7bda364db0711349f36d80a8dfb7a5a3b970a5c5614d6b4fb8",
+  "identitySHA256": "33cbf196d8def74e710256ff52c8db6021ba6496dae6d900bc0ff2f75d6e6ffa",
+  "promptSHA256": "26fb11d652c587ca535e827af51f152984c117a84f9b3c04ce6f87d7fb40039e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "7684bd30-e4a2-57dc-bd72-ed6d0f7e9a08",
+    "scientificName": "Acanthurus japonicus",
+    "commonName": "Japan surgeonfish",
+    "group": "tang",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult Japan surgeonfish. Deep chocolate brown flank, broad white cheek patch extending from below eye to mouth, yellow rear peduncle. Dark dorsal with conspicuous orange-red band along posterior soft part, thin blue outer piping. Dark anal with yellow basal stripe and thin blue rim. Pale blue-gray nearly truncate tail with yellow subterminal bar. Unlike A. nigricans broad white cheek and orange dorsal. Dorsal fin: 9 spines, 28–31 soft rays. Anal fin: 26–29 soft rays. Yellow base of the pectoral fins. Sharp spine on each side of the tail base",
+    "reviewEvidence": "Catalogue and archived photo comparison, AI assisted",
+    "evidence": [
+      "FishBase:SpecCode:23375",
+      "inaturalist:photo:568953424"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 owner instruction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    }
+  },
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/7684bd30-e4a2-57dc-bd72-ed6d0f7e9a08-inat-568953424.jpg",
+  "photoSHA256": "cf2a158ff3d796ab6b4d5fa9678c26f99127b22e555104d5c2114b513180e322",
+  "limitations": "Photo is a single observation. Sex, location-specific variation and exact meristics unresolved; use ordinary adult, no breeding display. FishBase traits via existing export.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

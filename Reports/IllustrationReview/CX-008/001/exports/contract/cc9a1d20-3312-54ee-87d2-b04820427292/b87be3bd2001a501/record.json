@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "cc9a1d20-3312-54ee-87d2-b04820427292",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cc9a1d20-3312-54ee-87d2-b04820427292",
+    "assetID": "illus:cc9a1d20-3312-54ee-87d2-b04820427292:adult:lateral",
+    "scientificName": "Naso lituratus",
+    "commonName": "Orangespine unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/native.png",
+    "nativeSHA256": "1b8abf3c34bb930d2f40fc6a501cb1ac7d2b76975ddede57011f78ed5ab3f0f9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Revision needed. Orange blades should be arranged fore and aft. Check blue tail intensity and missing dark facial mask versus Pacific adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/generation.json",
+    "generationSHA256": "6798f173a72d62062fa4a27f701079253181b35cb0e4afb28d517822c206f591",
+    "origin": "Reports/IllustrationReview/CX-008/001/cc9a1d20-3312-54ee-87d2-b04820427292/generation.json",
+    "originSHA256": "6798f173a72d62062fa4a27f701079253181b35cb0e4afb28d517822c206f591"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b87be3bd2001a501724f03febf97eacb245296acf1172e103f8ee6c530486bf1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/cc9a1d20-3312-54ee-87d2-b04820427292-illus-adult-lateral-r1.webp",
+  "bytes": 104628,
+  "format": "webp",
+  "sha256": "f7b2795b9003b12dd7f5e04803667ebf87377d219bf46550b48314a52d8e3e6d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          57,
+          972,
+          499
+        ],
+        "margins": [
+          80,
+          57,
+          52,
+          59
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7921146953405018
+        ],
+        "centerOffset": [
+          14.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          58,
+          968,
+          498
+        ],
+        "margins": [
+          80,
+          58,
+          56,
+          60
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7885304659498208
+        ],
+        "centerOffset": [
+          12.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 107,
+    "outsideLargest": 442,
+    "enclosedTransparent": 2012,
+    "faint": 5196,
+    "possibleMatte": 2014
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2219,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:26.988800+00:00"
+}

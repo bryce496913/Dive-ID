@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659",
+    "assetID": "illus:1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659:adult:lateral",
+    "scientificName": "Acanthurus leucosternon",
+    "commonName": "Powderblue surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659/native.png",
+    "nativeSHA256": "6b767e21866d1fcb6c46d140f4c4c369c0d1f38fa042d38318eae66e42f95065",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mask, throat and yellow dorsal read well. Check missing dark vertical band at the tail base against the photograph. Scales appear more prominent than pilot 02."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659/generation.json",
+    "generationSHA256": "883d7942c63da301a2d8c091311ff205e92474653300ad24283d42ae37dd4d5f",
+    "origin": "Reports/IllustrationReview/CX-008/001/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659/generation.json",
+    "originSHA256": "883d7942c63da301a2d8c091311ff205e92474653300ad24283d42ae37dd4d5f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "41dbcf49e18d1c2d64fee6444fc2561f0c0d9b62442761f2a04608481be1e172",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1722,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 565,
+  "path": "display/1bbcc1ed-f5d1-53a0-920d-1fb8c6f43659-illus-adult-lateral-r1.webp",
+  "bytes": 123994,
+  "format": "webp",
+  "sha256": "46da71a69ad225dcfd8f47467b38ced3f22b539b78a205898247d48876a94e5c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          514
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          51
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8300884955752212
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          86,
+          47,
+          973,
+          512
+        ],
+        "margins": [
+          86,
+          47,
+          51,
+          53
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.8230088495575221
+        ],
+        "centerOffset": [
+          17.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          87,
+          48,
+          972,
+          511
+        ],
+        "margins": [
+          87,
+          48,
+          52,
+          54
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.8194690265486726
+        ],
+        "centerOffset": [
+          17.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 64,
+    "outsideLargest": 264,
+    "enclosedTransparent": 1948,
+    "faint": 6161,
+    "possibleMatte": 2834
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3717,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:37:03.288646+00:00"
+}

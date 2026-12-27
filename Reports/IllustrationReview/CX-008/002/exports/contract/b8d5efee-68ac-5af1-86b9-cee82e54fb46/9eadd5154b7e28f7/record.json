@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b8d5efee-68ac-5af1-86b9-cee82e54fb46",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b8d5efee-68ac-5af1-86b9-cee82e54fb46",
+    "assetID": "illus:b8d5efee-68ac-5af1-86b9-cee82e54fb46:adult:lateral",
+    "scientificName": "Cheilodipterus alleni",
+    "commonName": "Allen's cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/b8d5efee-68ac-5af1-86b9-cee82e54fb46/native.png",
+    "nativeSHA256": "7845c80c05719b1b49048efbc70a51ed2a44b214cff4336d7b84c62c1d80dcb9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of dark dorsal patch, stripe count and saturation. Tail lacks the bar seen on lachneri."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/b8d5efee-68ac-5af1-86b9-cee82e54fb46/generation.json",
+    "generationSHA256": "477f09d75c5088545c255b6af87964ce94875f14cafc4f047c27b202c38b3ec7",
+    "origin": "Reports/IllustrationReview/CX-008/002/b8d5efee-68ac-5af1-86b9-cee82e54fb46/generation.json",
+    "originSHA256": "477f09d75c5088545c255b6af87964ce94875f14cafc4f047c27b202c38b3ec7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9eadd5154b7e28f7e17ad1376177343ad8b44c9a921fe662bb7ef41232ba355a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/b8d5efee-68ac-5af1-86b9-cee82e54fb46-illus-adult-lateral-r1.webp",
+  "bytes": 137412,
+  "format": "webp",
+  "sha256": "bce423f2e5e3d212acbd12ba428b6dc3f75cbe8905e655247facfcc1506c2b73",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          507
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.833634719710669
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          63,
+          969,
+          488
+        ],
+        "margins": [
+          63,
+          63,
+          55,
+          65
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7685352622061483
+        ],
+        "centerOffset": [
+          4.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          64,
+          969,
+          487
+        ],
+        "margins": [
+          64,
+          64,
+          55,
+          66
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7649186256781193
+        ],
+        "centerOffset": [
+          4.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 234,
+    "outsideLargest": 1154,
+    "enclosedTransparent": 2476,
+    "faint": 8786,
+    "possibleMatte": 4353
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2588,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T03:07:55.028896+00:00"
+}

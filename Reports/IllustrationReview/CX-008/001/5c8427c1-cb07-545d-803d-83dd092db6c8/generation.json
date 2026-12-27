@@ -1,0 +1,74 @@
+{
+  "speciesId": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4745",
+    "inaturalist:photo:72737022"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAcanthurus fowleri (Fowler's surgeonfish), 5c8427c1-cb07-545d-803d-83dd092db6c8. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 45 cm standard length. Recorded at depths of 2–50 m.\n\nG — Biology\nAdult Fowler's surgeonfish. Oval brown olive flank becoming orange toward tail base with very dark horizontal spine sheath. Blue-purple facial markings and a black curved horseshoe behind gill. Continuous dorsal and anal edged electric blue. Lunate black central tail with broad white outer lobes that project as slim tips. Keep complete tips. Avoid white tail base ring of nigricauda. Dorsal fin: 9 spines, 26–28 soft rays. Anal fin: 25–26 soft rays. Black tail\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "e2042a6d6b3fb1d0e36be3aca28e397589cec1eb2a1e12f5ca71ef05e430592a",
+  "appearanceSHA256": "816b6adf515a9194450618ccf2112821cd33b04940de8ad948567c227e341e5c",
+  "identitySHA256": "288737ec8475d35d7572d240e0da8e0fe858fefaedd998890c6d5e817e511a60",
+  "promptSHA256": "c61386da2c008b7f9110ee0ef340d6f175da04898dc5dad018a699f2ddd1b3d4",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "5c8427c1-cb07-545d-803d-83dd092db6c8",
+    "scientificName": "Acanthurus fowleri",
+    "commonName": "Fowler's surgeonfish",
+    "group": "tang",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult Fowler's surgeonfish. Oval brown olive flank becoming orange toward tail base with very dark horizontal spine sheath. Blue-purple facial markings and a black curved horseshoe behind gill. Continuous dorsal and anal edged electric blue. Lunate black central tail with broad white outer lobes that project as slim tips. Keep complete tips. Avoid white tail base ring of nigricauda. Dorsal fin: 9 spines, 26–28 soft rays. Anal fin: 25–26 soft rays. Black tail",
+    "reviewEvidence": "Catalogue and archived photo comparison, AI assisted",
+    "evidence": [
+      "FishBase:SpecCode:4745",
+      "inaturalist:photo:72737022"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 owner instruction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    }
+  },
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/5c8427c1-cb07-545d-803d-83dd092db6c8-inat-72737022.jpg",
+  "photoSHA256": "865917e79724628fcf3160cb3241ff8257881a72b34daf8860d5591b83a481dd",
+  "limitations": "Photo is a single observation. Sex, location-specific variation and exact meristics unresolved; use ordinary adult, no breeding display. FishBase traits via existing export.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/001/5c8427c1-cb07-545d-803d-83dd092db6c8/native.png",
+    "sha256": "d36f079a2b6390f8d1d3c41aeff21c4e2163a88f865409a11af3e578ae516c14"
+  }
+}

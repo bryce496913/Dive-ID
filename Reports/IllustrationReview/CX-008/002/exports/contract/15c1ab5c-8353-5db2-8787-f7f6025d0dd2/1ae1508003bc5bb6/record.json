@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "15c1ab5c-8353-5db2-8787-f7f6025d0dd2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "15c1ab5c-8353-5db2-8787-f7f6025d0dd2",
+    "assetID": "illus:15c1ab5c-8353-5db2-8787-f7f6025d0dd2:adult:lateral",
+    "scientificName": "Cheilodipterus intermedius",
+    "commonName": "Intermediate cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/15c1ab5c-8353-5db2-8787-f7f6025d0dd2/native.png",
+    "nativeSHA256": "78cdd34ec46f50ebd0b1354625b884c827a47bf9c15a1e9e801ae7266ff11abd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot has no yellow field unlike quinquelineatus. Verify spot prominence, number of stripes and fork depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/15c1ab5c-8353-5db2-8787-f7f6025d0dd2/generation.json",
+    "generationSHA256": "4f90fceac2803a2742fdb5deb35bafb11fd799958cb90893f1626d1aeead936e",
+    "origin": "Reports/IllustrationReview/CX-008/002/15c1ab5c-8353-5db2-8787-f7f6025d0dd2/generation.json",
+    "originSHA256": "4f90fceac2803a2742fdb5deb35bafb11fd799958cb90893f1626d1aeead936e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1ae1508003bc5bb6a3a2e0fb35805da662847ae8db966839b9356d2151863c7b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/15c1ab5c-8353-5db2-8787-f7f6025d0dd2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12122,
+  "format": "webp",
+  "sha256": "127a2d099aecdd3814f361ff0c97c4e20d12fc237b794e43d87803450a192be8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          17,
+          246,
+          123
+        ],
+        "margins": [
+          12,
+          17,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.9140625,
+          0.762589928057554
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          19,
+          244,
+          121
+        ],
+        "margins": [
+          15,
+          19,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7338129496402878
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          20,
+          243,
+          120
+        ],
+        "margins": [
+          15,
+          20,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.890625,
+          0.7194244604316546
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 41,
+    "enclosedTransparent": 433,
+    "faint": 744,
+    "possibleMatte": 242
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7986,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T03:07:56.087825+00:00"
+}

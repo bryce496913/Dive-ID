@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "72c9d5d0-47b8-540d-87cf-b4f31e15f342",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72c9d5d0-47b8-540d-87cf-b4f31e15f342",
+    "assetID": "illus:72c9d5d0-47b8-540d-87cf-b4f31e15f342:adult:lateral",
+    "scientificName": "Acanthurus leucocheilus",
+    "commonName": "Palelipped surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/72c9d5d0-47b8-540d-87cf-b4f31e15f342/native.png",
+    "nativeSHA256": "dbf4668c7be85ad3a0b4c1f8ead0c3113c73ae1a8b62c21f9fea22b7d09e39d3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pale mouth and chin differentiate from nigricauda. Check body shade and extent of white throat patch in other lighting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/72c9d5d0-47b8-540d-87cf-b4f31e15f342/generation.json",
+    "generationSHA256": "b209ea88f5344be1f433d925c199822d6715c51f7f12f272135255ef1f13a933",
+    "origin": "Reports/IllustrationReview/CX-008/001/72c9d5d0-47b8-540d-87cf-b4f31e15f342/generation.json",
+    "originSHA256": "b209ea88f5344be1f433d925c199822d6715c51f7f12f272135255ef1f13a933"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1d01d4eb00e5e73d8c7a9da614596367b232014bbb927acbf8fe6c6a1f8e09c9",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 550,
+  "path": "display/72c9d5d0-47b8-540d-87cf-b4f31e15f342-illus-adult-lateral-r1.webp",
+  "bytes": 105572,
+  "format": "webp",
+  "sha256": "2a3c109f1f87b0b20fd31ccc65d2d71c358e3c127548883063a95652c3473f9d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          504
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8309090909090909
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          64,
+          961,
+          477
+        ],
+        "margins": [
+          77,
+          64,
+          63,
+          73
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7509090909090909
+        ],
+        "centerOffset": [
+          7.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          65,
+          960,
+          477
+        ],
+        "margins": [
+          78,
+          65,
+          64,
+          73
+        ],
+        "occupancy": [
+          0.861328125,
+          0.7490909090909091
+        ],
+        "centerOffset": [
+          7.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 272,
+    "outsideLargest": 4782,
+    "enclosedTransparent": 2426,
+    "faint": 9550,
+    "possibleMatte": 5880
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8775,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:31.604639+00:00"
+}

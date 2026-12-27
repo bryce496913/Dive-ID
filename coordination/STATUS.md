@@ -20,11 +20,10 @@ approved image. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-[CX-005B](handovers/codex/CX-005B.md) in progress. Offline proofs ready.
-Device feedback pending. CC-004A now uses 08 r3 in Debug and proofs. All release holds remain.
+[CX-005B](handovers/codex/CX-005B.md) presentation closed by D-CX-05. [CX-008](handovers/codex/CX-008-002.md) underway, 34 new candidates through batch 002 with 12 research holds in 002. Release holds remain.
 
 [CX-006](handovers/codex/CX-006.md) offline processing complete. All 20
 processed, 188 trial files verified, none approved. CC-004A device results,
-source colour evidence and final framing pending. CX-007 not started.
+source colour evidence pending, framing accepted. CX-007 not started.
 [Owner decisions applied](handovers/codex/CX-006-decisions.md). [CX-006-R1](handovers/codex/CX-006-R1.md)
 implements shared native exception support. No individual exception granted.

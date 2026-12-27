@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 2,
+    "id": "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "assetID": "illus:94ce7845-8d23-5b87-b881-5fcd52364a3a:adult:lateral",
+    "scientificName": "Naso unicornis",
+    "commonName": "Bluespine unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/r2/native.png",
+    "nativeSHA256": "74a14529071853d7aa3717d327cccf96f21b8f3529c841f17732197c38e41a7a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both blue keels now in series. Verify horn length and yellow saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/r2/generation.json",
+    "generationSHA256": "b48e274326466923a90b0eb3c09d5552128a202ca4745fcc4124a8bcd1488087",
+    "origin": "Reports/IllustrationReview/CX-008/001/94ce7845-8d23-5b87-b881-5fcd52364a3a/r2/generation.json",
+    "originSHA256": "b48e274326466923a90b0eb3c09d5552128a202ca4745fcc4124a8bcd1488087"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7ff432423ec103a5081cc36640446519c348e3d9c684ffb1e19598b3678b87a6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      29,
+      29,
+      1742,
+      857
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 543,
+  "path": "display/94ce7845-8d23-5b87-b881-5fcd52364a3a-illus-adult-lateral-r2.webp",
+  "bytes": 95940,
+  "format": "webp",
+  "sha256": "6c595a273c5b537ae2694ba5fd6438f8bae36d1850b571fa503d6fcda300101c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          46,
+          979,
+          487
+        ],
+        "margins": [
+          47,
+          46,
+          45,
+          56
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8121546961325967
+        ],
+        "centerOffset": [
+          1.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          68,
+          977,
+          465
+        ],
+        "margins": [
+          49,
+          68,
+          47,
+          78
+        ],
+        "occupancy": [
+          0.90625,
+          0.7311233885819521
+        ],
+        "centerOffset": [
+          1.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          50,
+          69,
+          976,
+          465
+        ],
+        "margins": [
+          50,
+          69,
+          48,
+          78
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7292817679558011
+        ],
+        "centerOffset": [
+          1.0,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 81,
+    "enclosedTransparent": 2001,
+    "faint": 4606,
+    "possibleMatte": 1696
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7383,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:52:06.675660+00:00"
+}

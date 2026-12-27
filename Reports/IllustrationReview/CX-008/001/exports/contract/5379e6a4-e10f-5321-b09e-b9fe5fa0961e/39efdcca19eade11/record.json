@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5379e6a4-e10f-5321-b09e-b9fe5fa0961e",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5379e6a4-e10f-5321-b09e-b9fe5fa0961e",
+    "assetID": "illus:5379e6a4-e10f-5321-b09e-b9fe5fa0961e:adult:lateral",
+    "scientificName": "Acanthurus nigricans",
+    "commonName": "Whitecheek surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/native.png",
+    "nativeSHA256": "eb4c1c3174ccf768f9756ab29c343354b6c3fc28d06166cdc2228062a93cb7ec",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Small isolated cheek mark contrasts with japonicus. Check yellow tail band placement versus photo. Export yellow-tail text conflicts with pale caudal field."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/generation.json",
+    "generationSHA256": "a09297896047a33bf754295b7e9534f2144067154dee75f30367f749d85985ae",
+    "origin": "Reports/IllustrationReview/CX-008/001/5379e6a4-e10f-5321-b09e-b9fe5fa0961e/generation.json",
+    "originSHA256": "a09297896047a33bf754295b7e9534f2144067154dee75f30367f749d85985ae"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "39efdcca19eade11baac953a912436d0085f3e558807a6c7279d1e1c10e9dc20",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      1,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/5379e6a4-e10f-5321-b09e-b9fe5fa0961e-illus-adult-lateral-r1.webp",
+  "bytes": 105510,
+  "format": "webp",
+  "sha256": "834bcea8e90d400dd827e4703c76c14b294cbdfb2335f5d6e4c27718645f4f7c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          509
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8253119429590018
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          51,
+          959,
+          507
+        ],
+        "margins": [
+          74,
+          51,
+          65,
+          54
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.8128342245989305
+        ],
+        "centerOffset": [
+          4.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          51,
+          959,
+          506
+        ],
+        "margins": [
+          74,
+          51,
+          65,
+          55
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.8110516934046346
+        ],
+        "centerOffset": [
+          4.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 128,
+    "outsideLargest": 1137,
+    "enclosedTransparent": 1888,
+    "faint": 6582,
+    "possibleMatte": 3369
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4117,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T02:45:26.177844+00:00"
+}

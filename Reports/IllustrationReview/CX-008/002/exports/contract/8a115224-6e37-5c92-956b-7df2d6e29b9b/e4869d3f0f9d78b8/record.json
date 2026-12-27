@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8a115224-6e37-5c92-956b-7df2d6e29b9b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8a115224-6e37-5c92-956b-7df2d6e29b9b",
+    "assetID": "illus:8a115224-6e37-5c92-956b-7df2d6e29b9b:adult:lateral",
+    "scientificName": "Cheilodipterus arabicus",
+    "commonName": "Tiger cardinal",
+    "master": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/native.png",
+    "nativeSHA256": "fa4844a4432dd9df8a5eb713917b8f7851dfd83aebfde018f15b73215ed0ddfb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail band visible. Check stripe density, fin tone and separation from lachneri with a live reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/generation.json",
+    "generationSHA256": "42880a3ed65057138c41d9463c087830995bb8b24482b953eb0498f76b901ecc",
+    "origin": "Reports/IllustrationReview/CX-008/002/8a115224-6e37-5c92-956b-7df2d6e29b9b/generation.json",
+    "originSHA256": "42880a3ed65057138c41d9463c087830995bb8b24482b953eb0498f76b901ecc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e4869d3f0f9d78b80d660a8f8ae5f04c14a3530ae5aaee4a22f1d193f9c404b8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      19,
+      1740,
+      873
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/8a115224-6e37-5c92-956b-7df2d6e29b9b-illus-adult-lateral-r1.webp",
+  "bytes": 122498,
+  "format": "webp",
+  "sha256": "a79b7617ceacbd7382490cbdd9d5303a80e352f0485c94ad006e134334c967c0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          48,
+          46,
+          978,
+          501
+        ],
+        "margins": [
+          48,
+          46,
+          46,
+          57
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8154121863799283
+        ],
+        "centerOffset": [
+          1.0,
+          -5.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          53,
+          77,
+          975,
+          485
+        ],
+        "margins": [
+          53,
+          77,
+          49,
+          73
+        ],
+        "occupancy": [
+          0.900390625,
+          0.7311827956989247
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          54,
+          78,
+          974,
+          484
+        ],
+        "margins": [
+          54,
+          78,
+          50,
+          74
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7275985663082437
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 71,
+    "outsideLargest": 190,
+    "enclosedTransparent": 2234,
+    "faint": 6263,
+    "possibleMatte": 3059
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3464,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T03:07:55.515634+00:00"
+}

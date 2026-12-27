@@ -90,3 +90,19 @@ Debug manifest and the measured shape. Keep its anatomical group irregular.
 Require documented source colour evidence. Wait for physical-device results
 before changing margins or 05/15 positioning. CC-004A has now moved Debug
 to 08 r3. [Implementation and review list](../Reports/IllustrationReview/CX-006/decisions.md).
+
+## D-CX-05 · CX-008 owner decision · 2026-12-27
+
+> All 20 pilot illustrations are correct and I am happy
+> with them.
+> Row Size: App default is good.
+> Picture: App default is good.
+> Background: App plate is good.
+
+[Selected assets and exact checksums](../Reports/IllustrationReview/CX-008/D-CX-05.json)
+include 08 r3. Keep the default row, rendition and #5A4870 to #4A3A60 plate.
+Retain 05 and 15 positioning. CX-005B presentation decisions closed.
+This is visual acceptance only. No individual technical, accessibility,
+scientific or release approval, resolution exception or device measurement.
+Preserve D-CX-04. The owner authorized full catalogue candidate generation
+using Hybrid and the accepted pilots as style and group references.
