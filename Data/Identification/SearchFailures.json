@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "reviewed": "2026-12-27",
  "reviewedBy": "Claude Code",
- "note": "Development descriptions the evidence engine did not answer first, with one main cause each. The descriptions are synthetic. The reviewer read each record; what the note says is missing comes from general knowledge of the species and is a question to research, not a fact to enter. Cases in the check split are never listed here.",
+ "note": "Development descriptions the evidence engine did not answer first after CC-006, with one main cause each. The descriptions are synthetic. The reviewer read each record; what the note says is missing comes from general knowledge of the species and is a question to research, not a fact to enter. Cases in the check split are never listed here.",
  "causes": {
   "query_interpretation": "The description was misread",
   "retrieval": "The species was never compared",
@@ -14,35 +14,12 @@
  },
  "failures": [
   {
-   "case": "v05-02-diagnostic",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "00000000-0000-0000-0000-000000000005"
-   ],
-   "note": "The record lists yellow but not the yellow spot by the gill cover.",
-   "wanted": [
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
-  },
-  {
-   "case": "v05-04-diagnostic",
-   "cause": "ambiguity",
-   "speciesIDs": [
-    "eff286cc-2c87-5393-b00d-e158fd48e3aa",
-    "fc213eff-6ba6-53ab-b288-f6e654299e68"
-   ],
-   "note": "Queen Angelfish also has yellow-edged scales on record; only black separates them."
-  },
-  {
    "case": "v05-05-paraphrase",
    "cause": "missing_data",
    "speciesIDs": [
     "00000000-0000-0000-0000-000000000006"
    ],
-   "note": "Spotted fins, stripes along the body and hovering under ledges are not recorded.",
+   "note": "Stripes and broad fins are now known, but not that they run along the head and body, nor that the fins are spotted. Hovering under ledges is not recorded.",
    "wanted": [
     {
      "trait": "fin_colour",
@@ -56,43 +33,19 @@
   },
   {
    "case": "v05-09-diagnostic",
-   "cause": "missing_data",
+   "cause": "ambiguity",
    "speciesIDs": [
     "5af89b7e-ac74-545c-9a78-cd3b0e91101b"
    ],
-   "note": "No colours, and no mention of its long tubular snout.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    },
-    {
-     "trait": "life_stage_appearance",
-     "wanted": "How the juvenile looks, separately from the adult."
-    }
-   ]
+   "note": "Green and the birdlike snout are now recorded. Its western relative, Green birdmouth wrasse, has both as well."
   },
   {
    "case": "v05-09-paraphrase",
-   "cause": "missing_data",
+   "cause": "ambiguity",
    "speciesIDs": [
     "5af89b7e-ac74-545c-9a78-cd3b0e91101b"
    ],
-   "note": "No colours; its western relative has green on record and wins.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
+   "note": "Green and the long snout are now recorded for both bird wrasses."
   },
   {
    "case": "v05-10-paraphrase",
@@ -100,7 +53,7 @@
    "speciesIDs": [
     "ded990cc-3044-5f31-98d4-d388267b0167"
    ],
-   "note": "The pale blue lines at the fin bases are not recorded: blue is not among its colours.",
+   "note": "The lines at the fin bases are recorded as white, as its sources say; the description calls them pale blue.",
    "wanted": [
     {
      "trait": "fin_colour",
@@ -127,37 +80,12 @@
    ]
   },
   {
-   "case": "v05-15-diagnostic",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "c059528c-f884-5b96-b67b-d912a33846b1",
-    "1a4d2ed5-661e-54ea-babc-90346c70bd83"
-   ],
-   "note": "The number and place of its white bar are not recorded.",
-   "wanted": [
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
-  },
-  {
    "case": "v05-16-paraphrase",
-   "cause": "missing_data",
+   "cause": "ambiguity",
    "speciesIDs": [
     "87727436-cafc-58b3-8818-f77fcbf554b7"
    ],
-   "note": "No colours recorded.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
+   "note": "Red, brown, its bars and the cheek spine are recorded. A seahorse with spines on its cheeks, also met near anemones, fits the words equally."
   },
   {
    "case": "realistic-008",
@@ -165,27 +93,7 @@
    "speciesIDs": [
     "00000000-0000-0000-0000-000000000003"
    ],
-   "note": "Several plain blue fish with a crescent tail fit; its tail shape is not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
-  },
-  {
-   "case": "realistic-015",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "00000000-0000-0000-0000-000000000005"
-   ],
-   "note": "No colours for the initial phase, which is brown and red with pale spots.",
-   "wanted": [
-    {
-     "trait": "life_stage_appearance",
-     "wanted": "How the juvenile looks, separately from the adult."
-    }
-   ]
+   "note": "Several plain blue fish with a crescent tail fit."
   },
   {
    "case": "realistic-016",
@@ -210,96 +118,29 @@
    "note": "Every parrotfish has fused teeth."
   },
   {
-   "case": "realistic-034",
-   "cause": "incorrect_data",
-   "speciesIDs": [
-    "00000000-0000-0000-0000-000000000008"
-   ],
-   "note": "Its dark bars are recorded as spots.",
-   "wanted": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    }
-   ]
-  },
-  {
    "case": "realistic-039",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "00000000-0000-0000-0000-000000000008"
-   ],
-   "note": "Tail shape, open-water habitat and grey are not recorded; many silver open-water fish have a forked tail.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
-  },
-  {
-   "case": "realistic-049",
    "cause": "ambiguity",
    "speciesIDs": [
-    "00000000-0000-0000-0000-000000000009"
+    "00000000-0000-0000-0000-000000000008"
    ],
-   "note": "A mottled brown shell fits Hawksbill turtle as well."
+   "note": "Silver with a blue-grey back and open water are now recorded; many silver open-water fish have a forked tail."
   },
   {
    "case": "diver-003",
-   "cause": "missing_data",
+   "cause": "ranking",
    "speciesIDs": [
     "5b2544e3-c848-56a6-8add-c80374803fe8"
    ],
-   "note": "Green is listed after brown, with nothing to say it is green all over.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    }
-   ]
-  },
-  {
-   "case": "diver-009",
-   "cause": "ambiguity",
-   "speciesIDs": [
-    "c0054f78-e7a1-52b2-9643-835008ea5438"
-   ],
-   "note": "Several blue fish with yellow tails and black markings fit."
+   "note": "Green is now recorded as a body colour, together with brown. Undulated moray, also green on record, ranks just ahead."
   },
   {
    "case": "diver-011",
-   "cause": "missing_data",
+   "cause": "ranking",
    "speciesIDs": [
     "0ad1c673-dcc7-5c73-8f8a-5b066fcf2412",
     "c0054f78-e7a1-52b2-9643-835008ea5438"
    ],
-   "note": "Yellowtail tang has neither colours nor a feature recorded.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    }
-   ]
-  },
-  {
-   "case": "diver-017",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "94ce7845-8d23-5b87-b881-5fcd52364a3a",
-    "3f4b6e4d-fb62-5ce4-baf0-adf27743cad2"
-   ],
-   "note": "The horn on the forehead is recorded for few unicornfishes; it is taken from the group.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
+   "note": "Colours and yellow tail are now recorded for both answers. Yellowback anthias has its colours in the same words and ranks first."
   },
   {
    "case": "diver-019",
@@ -324,21 +165,11 @@
   },
   {
    "case": "diver-030",
-   "cause": "incorrect_data",
+   "cause": "ranking",
    "speciesIDs": [
     "845f1e00-595a-522d-a802-329d78aa438c"
    ],
-   "note": "Its shape is recorded as compressed, the opposite of a box.",
-   "wanted": [
-    {
-     "trait": "body_shape",
-     "wanted": "Overall shape from the side."
-    },
-    {
-     "trait": "life_stage_appearance",
-     "wanted": "How the juvenile looks, separately from the adult."
-    }
-   ]
+   "note": "Yellow, black spots and a box shape are now recorded. A small yellow butterflyfish edges ahead because \"square\" is a weak shape word."
   },
   {
    "case": "diver-032",
@@ -346,7 +177,7 @@
    "speciesIDs": [
     "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0"
    ],
-   "note": "Yellow is not recorded, and both cowfishes have horns.",
+   "note": "Horns are recorded for both cowfishes, yellow still for neither as a body colour.",
    "wanted": [
     {
      "trait": "primary_colour",
@@ -356,75 +187,11 @@
   },
   {
    "case": "diver-034",
-   "cause": "missing_data",
+   "cause": "ranking",
    "speciesIDs": [
     "1d261790-6fa0-5a02-bcec-4e1596eabd4c"
    ],
-   "note": "White spots over the whole back are recorded only as spots; six colours are listed.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
-  },
-  {
-   "case": "diver-036",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "2f9b6a7f-1d44-58f4-adf6-d458cdf3966a"
-   ],
-   "note": "Only white is recorded: neither its grey body nor its white fin tips.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "fin_colour",
-     "wanted": "Colour of each fin, and whether only its edge is coloured."
-    }
-   ]
-  },
-  {
-   "case": "diver-042",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "6a1df41f-c607-5cb9-a483-a59e7ed13c4c"
-   ],
-   "note": "Its very long tail and the size of its spots are not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
-  },
-  {
-   "case": "diver-047",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "842682ee-77ad-545b-8160-2457c28b74be"
-   ],
-   "note": "The long snout and the false eye spot are not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
+   "note": "A grey body and white spots are now recorded. Two other grey sharks with white spots on record fit equally, and how many spots carries little weight."
   },
   {
    "case": "diver-049",
@@ -433,61 +200,13 @@
    "note": "Many round yellow fish, butterflyfishes among them, have a line through the eye."
   },
   {
-   "case": "diver-053",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "5a9d2557-1ac8-5a27-a207-a10cd805a8ed",
-    "8d50cac8-798a-5abd-9bc3-1dcd62554265"
-   ],
-   "note": "The stripe down the back is not placed, and pink is stored as orange.",
-   "wanted": [
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    }
-   ]
-  },
-  {
    "case": "diver-060",
-   "cause": "incorrect_data",
+   "cause": "ranking",
    "speciesIDs": [
     "5f7f428a-5382-5056-af3c-c86af81e06d1",
     "b7276d15-ed82-5838-86e3-bc11b039a529"
    ],
-   "note": "Moorish idol lacks white and Pennant coralfish lacks every colour; neither mentions its long fin streamer.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
-  },
-  {
-   "case": "diver-061",
-   "cause": "incorrect_data",
-   "speciesIDs": [
-    "5f7f428a-5382-5056-af3c-c86af81e06d1",
-    "b7276d15-ed82-5838-86e3-bc11b039a529"
-   ],
-   "note": "As diver-060: white and the long fin are missing.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
+   "note": "White, black and the long fin are now recorded for both. \"Streamer\" does not say which fin, so gobies and blennies with long fins or tails fit equally."
   },
   {
    "case": "diver-073",
@@ -508,26 +227,7 @@
     "23ea1ba0-8770-5942-afac-4656fd60440c",
     "3994805f-494f-5c71-9f2f-7105615c6a27"
    ],
-   "note": "The yellow form of either puffer is not recorded.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "life_stage_appearance",
-     "wanted": "How the juvenile looks, separately from the adult."
-    }
-   ]
-  },
-  {
-   "case": "diver-127",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "a7146cdf-1e1d-5ebe-bd02-0dd22c765dd5",
-    "42ee1491-db15-5490-913f-37a215bc3266"
-   ],
-   "note": "No juvenile form and no colours recorded.",
+   "note": "Yellow is recorded for Guineafowl puffer but not that some are yellow all over.",
    "wanted": [
     {
      "trait": "primary_colour",
@@ -541,55 +241,12 @@
   },
   {
    "case": "diver-128",
-   "cause": "missing_data",
+   "cause": "query_interpretation",
    "speciesIDs": [
     "90968fc5-1e85-5e26-a844-69f7d1bfdc5d",
     "c7b6a066-f9e2-5f02-a0ab-59cf84c9083a"
    ],
-   "note": "No juvenile form recorded, so no white rings.",
-   "wanted": [
-    {
-     "trait": "life_stage_appearance",
-     "wanted": "How the juvenile looks, separately from the adult."
-    }
-   ]
-  },
-  {
-   "case": "diver-129",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "90968fc5-1e85-5e26-a844-69f7d1bfdc5d"
-   ],
-   "note": "Its dark mask is not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
-  },
-  {
-   "case": "diver-131",
-   "cause": "ambiguity",
-   "speciesIDs": [
-    "eff286cc-2c87-5393-b00d-e158fd48e3aa",
-    "fc213eff-6ba6-53ab-b288-f6e654299e68"
-   ],
-   "note": "Queen Angelfish also has yellow-edged scales on record."
-  },
-  {
-   "case": "diver-139",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "5c2bfdc7-5501-569b-9fc9-1ad139983c51"
-   ],
-   "note": "Its white spots are not placed on the sides.",
-   "wanted": [
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
+   "note": "The juveniles are now recorded as dark blue with white lines and rings. \"White circles\" is read as spots, not rings."
   },
   {
    "case": "diver-141",
@@ -617,36 +274,20 @@
   },
   {
    "case": "diver-165",
-   "cause": "missing_data",
+   "cause": "ranking",
    "speciesIDs": [
     "9163f2d4-bdf0-5560-8cb6-f4f3959c096a",
     "3c616b3e-e04e-5823-9ee8-acd81c687473"
    ],
-   "note": "The huge, blue-edged side fins of flying gurnards are not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    },
-    {
-     "trait": "fin_colour",
-     "wanted": "Colour of each fin, and whether only its edge is coloured."
-    }
-   ]
+   "note": "The wide blue-edged fins are now recorded. \"Wings\" fits rays first; the blue edge of the fins does not outweigh it."
   },
   {
    "case": "diver-167",
-   "cause": "missing_data",
+   "cause": "ambiguity",
    "speciesIDs": [
     "56069573-984b-50fb-8863-0b1388447b30"
    ],
-   "note": "Its long snout is not recorded.",
-   "wanted": [
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "The visible feature divers name first."
-    }
-   ]
+   "note": "The long snout and red pattern are recorded for Splendid hawkfish as well."
   },
   {
    "case": "diver-181",
@@ -667,31 +308,12 @@
    "note": "Size and a sponge only; the engine asks for more."
   },
   {
-   "case": "diver-194",
-   "cause": "missing_data",
-   "speciesIDs": [
-    "a5ecd027-4e14-5c22-bb8d-486d40024262",
-    "9eecc1d7-2886-5ab2-b021-a1430608c04f"
-   ],
-   "note": "No colours, and the yellow side bar is not recorded.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
-  },
-  {
    "case": "diver-195",
    "cause": "missing_data",
    "speciesIDs": [
     "bdeabdab-4846-5944-881c-f2cca04d175b"
    ],
-   "note": "No colours or markings recorded.",
+   "note": "Yellow is now recorded; the blue-grey patch by the eye is not.",
    "wanted": [
     {
      "trait": "primary_colour",
@@ -709,7 +331,7 @@
    "speciesIDs": [
     "ceb58b3e-d199-5f1d-b538-a37d9603d16f"
    ],
-   "note": "Its black bars are not placed on the head.",
+   "note": "Two black bars and yellow stripes are now recorded, but not that the bars are on the head.",
    "wanted": [
     {
      "trait": "pattern_location",
@@ -719,21 +341,11 @@
   },
   {
    "case": "diver-214",
-   "cause": "missing_data",
+   "cause": "ranking",
    "speciesIDs": [
     "3204dc75-c73b-5f39-af4c-78541c42e63a"
    ],
-   "note": "Its lines are recorded as yellow on brown; the white-lined form is not.",
-   "wanted": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ]
+   "note": "Its white or yellow lines are now recorded. Two other lined fish fit as well."
   },
   {
    "case": "diver-215",
@@ -742,7 +354,7 @@
     "03c6c932-4ad2-5848-a410-0872b8c83d65",
     "3041edc4-3a72-5ade-8f8a-7bc58b966f68"
    ],
-   "note": "Freckles on the face are not placed.",
+   "note": "Several hawkfishes now have spots recorded on the face; the expected two still do not.",
    "wanted": [
     {
      "trait": "pattern_location",
@@ -757,7 +369,7 @@
     "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
     "59e8568d-d79d-5206-92a6-89458dd0c5c2"
    ],
-   "note": "Grey blotches are not recorded; several groupers grow that large.",
+   "note": "Blotches are now recorded for Giant grouper; grey is not.",
    "wanted": [
     {
      "trait": "primary_colour",
@@ -775,7 +387,7 @@
    "speciesIDs": [
     "32b0d5bf-0d95-57ae-943e-0dbe3294675f"
    ],
-   "note": "Trumpetfishes (Aulostomus), the likeliest answer, are not in the catalogue. Cornetfishes have no yellow form recorded.",
+   "note": "Trumpetfishes (Aulostomus), the likeliest answer, are not in the catalogue. Cornetfishes have no yellow form in the sources read.",
    "wanted": [
     {
      "trait": "primary_colour",
@@ -789,13 +401,89 @@
    "speciesIDs": [
     "4f15d2ed-a9fb-596b-affb-7ae45d241d2a"
    ],
-   "note": "Its juvenile, with antler-like fins, is not recorded.",
+   "note": "Its adult is now described; its juvenile, with antler-like fins, is still not.",
    "wanted": [
     {
      "trait": "life_stage_appearance",
      "wanted": "How the juvenile looks, separately from the adult."
     }
    ]
+  },
+  {
+   "case": "v05-15-paraphrase",
+   "cause": "ambiguity",
+   "speciesIDs": [
+    "1a4d2ed5-661e-54ea-babc-90346c70bd83"
+   ],
+   "note": "Fire clownfish now has orange, black and a white head bar on record, as its sources describe it, so it fits the words as well."
+  },
+  {
+   "case": "realistic-044",
+   "cause": "ambiguity",
+   "speciesIDs": [],
+   "note": "Its colours are now recorded for Hawksbill and Loggerhead turtles too; nothing else in the description separates the three."
+  },
+  {
+   "case": "diver-050",
+   "cause": "ambiguity",
+   "speciesIDs": [],
+   "note": "Spots are now placed for many butterflyfishes, so several fit one black spot near the tail as well as the expected species."
+  },
+  {
+   "case": "diver-075",
+   "cause": "ambiguity",
+   "speciesIDs": [],
+   "note": "Silver and schooling are now recorded for many big fish with forked tails."
+  },
+  {
+   "case": "diver-115",
+   "cause": "ambiguity",
+   "speciesIDs": [
+    "20d7d30e-adce-57c6-8896-145b80e9d70e"
+   ],
+   "note": "Bluestriped fangblenny, a cleaner mimic, now has blue and black stripes on record. It fits the words as written."
+  },
+  {
+   "case": "diver-160",
+   "cause": "ambiguity",
+   "speciesIDs": [],
+   "note": "Jawfishes are recorded as burrowing and carrying eggs. A cardinalfish with a recorded blunt head ranks just ahead."
+  },
+  {
+   "case": "diver-200",
+   "cause": "query_interpretation",
+   "speciesIDs": [
+    "5f7f428a-5382-5056-af3c-c86af81e06d1"
+   ],
+   "note": "Black, white, yellow and the long fin are now recorded. \"Trailing\" is misread as a slender body, which counts against a tall fish."
+  },
+  {
+   "case": "diver-017",
+   "cause": "ambiguity",
+   "speciesIDs": [
+    "94ce7845-8d23-5b87-b881-5fcd52364a3a",
+    "3f4b6e4d-fb62-5ce4-baf0-adf27743cad2"
+   ],
+   "note": "The horn is now recorded for several unicornfishes and for Horn-nosed boxfish, which is also grey."
   }
+ ],
+ "answeredSinceCC005": [
+  "diver-009",
+  "diver-036",
+  "diver-042",
+  "diver-047",
+  "diver-053",
+  "diver-061",
+  "diver-127",
+  "diver-129",
+  "diver-131",
+  "diver-139",
+  "diver-194",
+  "realistic-015",
+  "realistic-034",
+  "realistic-049",
+  "v05-02-diagnostic",
+  "v05-04-diagnostic",
+  "v05-15-diagnostic"
  ]
 }

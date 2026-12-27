@@ -76,7 +76,7 @@ class AuditTests(unittest.TestCase):
 
     def test_committed_reports_are_current(self):
         catalogue, failures = json.loads(audit.CATALOGUE.read_text()), json.loads(audit.FAILURES.read_text())
-        report, queue = audit.audit(catalogue, failures, f"global:{json.loads(audit.MANIFEST.read_text())['packVersion']}")
+        report, queue = audit.audit(catalogue, failures, f"global:{json.loads(audit.MANIFEST.read_text())['packVersion']}", json.loads(audit.ENRICHMENT.read_text())["species"])
         self.assertEqual(audit.OUT_JSON.read_text(), audit.dump(report))
         self.assertEqual(audit.QUEUE.read_text(), audit.dump(queue))
         self.assertEqual(audit.OUT_MD.read_text(), audit.markdown(report, queue, failures))

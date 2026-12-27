@@ -4,15 +4,15 @@
     python3 Tools/Identification/audit_traits.py            # write the three reports
     python3 Tools/Identification/audit_traits.py --check    # compare them with the catalogue; write nothing
 
-It reads the catalogue, the reviewed list of search failures and the development evaluation,
-and never changes them. It writes:
+It reads the catalogue, the evidence file the search reads beside it (made by enrich.py) and the
+reviewed list of search failures, and never changes them. It writes:
 
     Reports/Identification/TraitCoverage.json   every measure, with species IDs
     Reports/Identification/TraitCoverage.md     the same for people
     Data/Identification/EnrichmentQueue.json    species to research, most useful first
 
 A gap means "not recorded", never "the species lacks it". Nothing here fills a gap in: see
-Docs/IDENTIFICATION_ENGINE.md#adding-what-is-missing.
+Docs/SPECIES_ENRICHMENT.md.
 """
 import argparse
 import json
@@ -23,6 +23,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 CATALOGUE = REPO / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
+ENRICHMENT = REPO / "DiveID/Resources/IdentificationPacks/Global/Enrichment.json"
 MANIFEST = REPO / "DiveID/Resources/IdentificationPacks/Global/PackManifest.json"
 FAILURES = REPO / "Data/Identification/SearchFailures.json"
 OUT_JSON = REPO / "Reports/Identification/TraitCoverage.json"
@@ -103,6 +104,29 @@ def coverage(record):
     }
 
 
+def with_evidence(has, forms):
+    """The same measures with what the search reads beside the record."""
+    has = dict(has)
+    for form in forms:
+        colours, patterns = [c.split(":") for c in form.get("c", [])], [p.split(":") for p in form.get("p", [])]
+        if form["form"] != "main":
+            has["life_stages"] = True
+        if form["form"] == "juvenile":
+            continue
+        has["any_colour"] |= bool(colours) or any(len(p) > 1 and p[1] for p in patterns)
+        has["primary_colour"] |= any(place in ("body", "back", "side") for place, _ in colours)
+        has["pattern"] |= bool(patterns)
+        has["pattern_located"] |= any(any(p[1:3]) for p in patterns)
+        has["tail_colour"] |= any(place in ("tail", "tail!") for place, _ in colours)
+        has["fin_characteristics"] |= any(place.rstrip("!").endswith(("Fin", "fins", "tail")) for place, _ in colours)
+        has["diagnostic_anatomy"] |= bool(form.get("f"))
+        has["distinguishing"] |= bool(form.get("f"))
+        has["body_shape"] |= bool(form.get("s"))
+    has["behaviour"] |= any(form.get("b") for form in forms)
+    has["habitat"] |= any(form.get("h") for form in forms)
+    return has
+
+
 def completeness(has):
     """complete: enough to tell it from most others. generic: nothing seen on the animal itself."""
     if not (has["any_colour"] or has["pattern"] or has["distinguishing"] or has["diagnostic_anatomy"]):
@@ -157,14 +181,18 @@ def familiarity(record):
     return round(value, 3)
 
 
-def audit(catalogue, failures, pack):
-    has = {r["id"]: coverage(r) for r in catalogue}
+def audit(catalogue, failures, pack, evidence=None):
+    """Counts of the records alone, and of what the search knows: the records and the evidence."""
+    evidence = evidence or {}
+    alone = {r["id"]: coverage(r) for r in catalogue}
+    has = {i: with_evidence(h, evidence.get(i, [])) for i, h in alone.items()}
+    levels_alone = Counter(completeness(h) for h in alone.values())
     names = {r["id"]: r for r in catalogue}
     levels = {i: completeness(h) for i, h in has.items()}
     by_look = defaultdict(list)
     for record in catalogue:
         if levels[record["id"]] != "generic_only":
-            by_look[(group_name(record), appearance_key(record))].append(record["id"])
+            by_look[(group_name(record), appearance_key(record), json.dumps(evidence.get(record["id"], []), sort_keys=True))].append(record["id"])
     same_look = sorted((ids for ids in by_look.values() if len(ids) > 1), key=lambda ids: (-len(ids), ids))
     by_summary = defaultdict(list)
     for record in catalogue:
@@ -229,8 +257,10 @@ def audit(catalogue, failures, pack):
     report = {
         "schemaVersion": 1, "pack": pack, "species": len(catalogue),
         "note": "A gap means the catalogue doesn't record it, never that the species lacks it.",
-        "coverage": {f: {"label": label, "species": (n := sum(h[f] for h in has.values())), "share": round(n / len(catalogue), 4)} for f, label in FIELDS.items()},
+        "coverage": {f: {"label": label, "species": (n := sum(h[f] for h in has.values())), "share": round(n / len(catalogue), 4), "recordsAlone": sum(h[f] for h in alone.values())} for f, label in FIELDS.items()},
+        "speciesWithEvidence": len(evidence),
         "completeness": {level: sum(v == level for v in levels.values()) for level in ("complete", "partially_useful", "generic_only")},
+        "completenessRecordsAlone": {level: levels_alone[level] for level in ("complete", "partially_useful", "generic_only")},
         "missingHighValue": {f: sum(not h[f] for h in has.values()) for f in HIGH_VALUE},
         "byCategory": {c: {"species": sum(v.values()), **{k: v[k] for k in ("complete", "partially_useful", "generic_only")}} for c, v in sorted(categories.items(), key=lambda x: -sum(x[1].values()))},
         "underrepresentedFamilies": weak,
@@ -244,7 +274,7 @@ def audit(catalogue, failures, pack):
     }
     queue_file = {
         "schemaVersion": 1, "pack": pack,
-        "note": "Species whose records limit identification, most useful first. Input for research, not progress. Research comes back in the format of "
+        "note": "Species the search knows too little about, most useful first. Input for research, not progress. Research comes back in the format of "
                 "Tools/Identification/trait-evidence.schema.json, and only a named human accepts it.",
         "priority": "60 when a development search failed on this record's data; up to 40 for missing visible traits times familiarity; up to 8 when it looks identical "
                     "to a relative on record; up to 6 for a contradiction; 10 for damaged text.",
@@ -255,19 +285,21 @@ def audit(catalogue, failures, pack):
 
 def markdown(report, queue, failures):
     total = report["species"]
-    out = ["# Trait coverage", "", f"What the Global catalogue ({report['pack']}, {total:,} species) records for identification. Generated by",
+    out = ["# Trait coverage", "", f"What the Global catalogue ({report['pack']}, {total:,} species) records for identification, and what the search knows",
+           f"with the evidence kept beside it for {report['speciesWithEvidence']:,} of them ([how](../../Docs/SPECIES_ENRICHMENT.md)). Generated by",
            "`python3 Tools/Identification/audit_traits.py`; don't edit it by hand.", "", "**A gap means \"not recorded\", never \"the species lacks it\".** The search never counts a gap against a species.",
-           "", "## Coverage", "", "| Trait | Species | Share |", "|---|---:|---:|"]
-    out += [f"| {c['label']} | {c['species']:,} | {c['share']:.0%} |" for c in report["coverage"].values()]
-    out += ["", "\"Main colour told from the others\" counts records with one colour: the catalogue lists colours alphabetically and never says which is main.",
-            "", "## How useful the records are", "", "| | Species | |", "|---|---:|---|"]
+           "", "## Coverage", "", "| Trait | Records alone | With evidence | Share |", "|---|---:|---:|---:|"]
+    out += [f"| {c['label']} | {c['recordsAlone']:,} | {c['species']:,} | {c['share']:.0%} |" for c in report["coverage"].values()]
+    out += ["", "\"Main colour told from the others\" counts records with one colour, and evidence that gives the body's own colour: the catalogue lists colours",
+            "alphabetically and never says which is main.",
+            "", "## How much the search knows", "", "| | Records alone | With evidence | |", "|---|---:|---:|---|"]
     meaning = {"complete": "Colour, pattern, shape and size, and a feature or placed pattern", "partially_useful": "Something seen on the animal, but not all of that",
                "generic_only": "Nothing seen on the animal: at most its shape, tail, size, depth, habitat and range"}
-    out += [f"| {k.replace('_', ' ').capitalize()} | {v:,} | {meaning[k]} |" for k, v in report["completeness"].items()]
+    out += [f"| {k.replace('_', ' ').capitalize()} | {report['completenessRecordsAlone'][k]:,} | {v:,} | {meaning[k]} |" for k, v in report["completeness"].items()]
     out += ["", "| Group | Species | Complete | Partly useful | Generic only |", "|---|---:|---:|---:|---:|"]
     out += [f"| {c} | {v['species']:,} | {v['complete']:,} | {v['partially_useful']:,} | {v['generic_only']:,} |" for c, v in report["byCategory"].items()]
     families = report["underrepresentedFamilies"]
-    out += ["", "## Families the search knows least about", "", f"{len(families)} families of five or more species have under a quarter of their records complete. The largest gaps:", "",
+    out += ["", "## Families the search knows least about", "", f"{len(families)} families of five or more species have under a quarter of their species complete. The largest gaps:", "",
             "| Family | Species | Complete | Generic only |", "|---|---:|---:|---:|"]
     out += [f"| {f['family']} | {f['species']} | {f['complete']} | {f['generic_only']} |" for f in families[:15]]
     same = report["sameRecordedAppearance"]
@@ -296,7 +328,8 @@ def main():
     parser.add_argument("--check", action="store_true", help="compare the files with the catalogue; write nothing")
     options = parser.parse_args()
     catalogue, failures = json.loads(CATALOGUE.read_text()), json.loads(FAILURES.read_text())
-    report, queue = audit(catalogue, failures, f"global:{json.loads(MANIFEST.read_text())['packVersion']}")
+    report, queue = audit(catalogue, failures, f"global:{json.loads(MANIFEST.read_text())['packVersion']}",
+                          json.loads(ENRICHMENT.read_text())["species"] if ENRICHMENT.exists() else None)
     files = {OUT_JSON: dump(report), OUT_MD: markdown(report, queue, failures), QUEUE: dump(queue)}
     if options.check:
         stale = [p.relative_to(REPO).as_posix() for p, text in files.items() if not p.exists() or p.read_text() != text]
