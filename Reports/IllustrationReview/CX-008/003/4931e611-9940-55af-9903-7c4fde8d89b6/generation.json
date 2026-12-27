@@ -1,0 +1,77 @@
+{
+  "speciesId": "4931e611-9940-55af-9903-7c4fde8d89b6",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:58153",
+    "inaturalist:photo:15611553"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nOstorhinchus chrysopomus (Spotted-gill cardinalfish), 4931e611-9940-55af-9903-7c4fde8d89b6. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Apogonidae (cardinalfishes), recorded from the Indian and Pacific Oceans. Reaches about 10 cm total length. Recorded at depths of 2–25 m.\n\nG — Biology\nAdult in ordinary coloration. Large eye, two distinct separated dorsal fins, first spiny and second soft. Pale lemon yellow elongated body with silvery reflections and a very small dark spot at caudal base. Narrow dusky stripe behind eye fading toward tail. Black eye mask finely edged above and below with brilliant pale blue. Fine yellow fins, small dark tip on first dorsal, shallow notch in broad pale yellow tail. No large black blotch like fleurieu. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "6f584eee1fa1bd4e6731406cb8274bf5d2355dba3ec029c3588b4fb43f5a355b",
+  "appearanceSHA256": "2536d5ac04667b4e587991d3fdfe8b8ae1e0ce547b36a47ab8233c7789a43c40",
+  "identitySHA256": "b8a63eee8c5953d0e97d72775502e8fe78c7ef15bbcf2936e71b8d6cf77dc622",
+  "promptSHA256": "c3eae713d3b7543ca639ab547db355b7b0c9da5d6e816df862695244c71ee35c",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "updated_scientific_name: First listed as Apogon chrysopomus.",
+    "recorded_variation: Recorded forms: Juvenile: black and yellow; spots and stripes; black stripes."
+  ],
+  "study": {
+    "speciesId": "4931e611-9940-55af-9903-7c4fde8d89b6",
+    "scientificName": "Ostorhinchus chrysopomus",
+    "commonName": "Spotted-gill cardinalfish",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult in ordinary coloration. Large eye, two distinct separated dorsal fins, first spiny and second soft. Pale lemon yellow elongated body with silvery reflections and a very small dark spot at caudal base. Narrow dusky stripe behind eye fading toward tail. Black eye mask finely edged above and below with brilliant pale blue. Fine yellow fins, small dark tip on first dorsal, shallow notch in broad pale yellow tail. No large black blotch like fleurieu. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:58153",
+      "inaturalist:photo:15611553"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/4931e611-9940-55af-9903-7c4fde8d89b6-inat-15611553.jpg",
+  "photoSHA256": "0ef51da06321d6ba95d97de79b1506813c83507f39e57b715baed4997fdfb329",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, stripe and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/003/4931e611-9940-55af-9903-7c4fde8d89b6/native.png",
+    "sha256": "c670209e92df1ee138c5c39d9d70541547679ef38547c259e282836f321e59ea"
+  }
+}

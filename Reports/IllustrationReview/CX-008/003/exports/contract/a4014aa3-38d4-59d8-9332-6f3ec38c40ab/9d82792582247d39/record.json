@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a4014aa3-38d4-59d8-9332-6f3ec38c40ab",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a4014aa3-38d4-59d8-9332-6f3ec38c40ab",
+    "assetID": "illus:a4014aa3-38d4-59d8-9332-6f3ec38c40ab:adult:lateral",
+    "scientificName": "Ostorhinchus cyanosoma",
+    "commonName": "Yellowstriped cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/a4014aa3-38d4-59d8-9332-6f3ec38c40ab/native.png",
+    "nativeSHA256": "6b4c10f7d805627ad784c26ea87050bbe0a2ccef6c361ed90cf8e17ff764f429",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Four broad orange bands visible. Check count and thickness against finer stripes in the photograph."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/a4014aa3-38d4-59d8-9332-6f3ec38c40ab/generation.json",
+    "generationSHA256": "af3a9d106f8a103969bbcb8bf64cadac34caa905c5a5198ad678dcf4aaa67cca",
+    "origin": "Reports/IllustrationReview/CX-008/003/a4014aa3-38d4-59d8-9332-6f3ec38c40ab/generation.json",
+    "originSHA256": "af3a9d106f8a103969bbcb8bf64cadac34caa905c5a5198ad678dcf4aaa67cca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9d82792582247d3987c491f49b0e0dfbe427b90f689e4bd6f73e8288eb5a17cb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/a4014aa3-38d4-59d8-9332-6f3ec38c40ab-illus-adult-lateral-r1.webp",
+  "bytes": 144158,
+  "format": "webp",
+  "sha256": "ebf04c1528d328038bd516cf4354aa6ddb0ae346b285aad76ad3e0534dd906c9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          51,
+          974,
+          508
+        ],
+        "margins": [
+          59,
+          51,
+          50,
+          55
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.8117229129662522
+        ],
+        "centerOffset": [
+          4.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          60,
+          52,
+          973,
+          507
+        ],
+        "margins": [
+          60,
+          52,
+          51,
+          56
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.8081705150976909
+        ],
+        "centerOffset": [
+          4.5,
+          -2.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 162,
+    "outsideLargest": 632,
+    "enclosedTransparent": 2460,
+    "faint": 7966,
+    "possibleMatte": 2817
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.38,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:49.981722+00:00"
+}

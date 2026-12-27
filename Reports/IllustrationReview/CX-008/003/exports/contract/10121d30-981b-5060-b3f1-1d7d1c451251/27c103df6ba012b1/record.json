@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "10121d30-981b-5060-b3f1-1d7d1c451251",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "10121d30-981b-5060-b3f1-1d7d1c451251",
+    "assetID": "illus:10121d30-981b-5060-b3f1-1d7d1c451251:adult:lateral",
+    "scientificName": "Cheilodipterus zonatus",
+    "commonName": "Yellowbelly cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/native.png",
+    "nativeSHA256": "0e66aab497d6b3e5698768b5762e86d590c8527c5e6e85949eba472c7d73776d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Belly and unbroken stripe distinguish from cladophilos. Verify spine count and body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/generation.json",
+    "generationSHA256": "7b066179947a78e886ec4cc2e294f16b857b9c51d1594af5d4b83ea1f9f47c25",
+    "origin": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/generation.json",
+    "originSHA256": "7b066179947a78e886ec4cc2e294f16b857b9c51d1594af5d4b83ea1f9f47c25"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27c103df6ba012b188812b385ec2d36e6dcedb9d86670d786baf205c5b9bb2d5",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      16,
+      1738,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/10121d30-981b-5060-b3f1-1d7d1c451251-illus-adult-lateral-r1.webp",
+  "bytes": 112020,
+  "format": "webp",
+  "sha256": "b936509ad4a57c13f21bff751a8ff32f57937049cb68dc0da8bf2fdc7661782d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          976,
+          513
+        ],
+        "margins": [
+          46,
+          46,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8354203935599285
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          91,
+          87,
+          972,
+          466
+        ],
+        "margins": [
+          91,
+          87,
+          52,
+          93
+        ],
+        "occupancy": [
+          0.8603515625,
+          0.6779964221824687
+        ],
+        "centerOffset": [
+          19.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          92,
+          88,
+          972,
+          465
+        ],
+        "margins": [
+          92,
+          88,
+          52,
+          94
+        ],
+        "occupancy": [
+          0.859375,
+          0.6744186046511628
+        ],
+        "centerOffset": [
+          20.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 183,
+    "outsideLargest": 757,
+    "enclosedTransparent": 2150,
+    "faint": 6940,
+    "possibleMatte": 2684
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5249,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:36:54.817946+00:00"
+}

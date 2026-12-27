@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "84984731-0af8-5e9a-97dc-335317046a0b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "84984731-0af8-5e9a-97dc-335317046a0b",
+    "assetID": "illus:84984731-0af8-5e9a-97dc-335317046a0b:adult:lateral",
+    "scientificName": "Ostorhinchus griffini",
+    "commonName": "Hookfin cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/84984731-0af8-5e9a-97dc-335317046a0b/native.png",
+    "nativeSHA256": "fbb8fb408dae723aceac9e15d36588cb7634d2e1f3fb28c1d545e52d16e83d25",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Hook and flank shading visible. Verify filament length, flank extent and tail spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/84984731-0af8-5e9a-97dc-335317046a0b/generation.json",
+    "generationSHA256": "64f8b59b033bde9e634adb38170918d21fb04280fda41bdc804d2bfa50daf6e0",
+    "origin": "Reports/IllustrationReview/CX-008/003/84984731-0af8-5e9a-97dc-335317046a0b/generation.json",
+    "originSHA256": "64f8b59b033bde9e634adb38170918d21fb04280fda41bdc804d2bfa50daf6e0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "37e214e73f41fe793a99ccfac9c20bef790f81c05558128c3ef87997c19e4563",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      15,
+      1764,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/84984731-0af8-5e9a-97dc-335317046a0b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13786,
+  "format": "webp",
+  "sha256": "799f5bb284e4bb24e6e22797d2339e6ff0f64341551890c89f7feb099934809e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          245,
+          128
+        ],
+        "margins": [
+          12,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          13,
+          243,
+          126
+        ],
+        "margins": [
+          14,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          243,
+          125
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.8
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 16,
+    "enclosedTransparent": 562,
+    "faint": 855,
+    "possibleMatte": 173
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4979,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:51.652969+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fe89378e-a014-50d0-8f89-8e687822fcfb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fe89378e-a014-50d0-8f89-8e687822fcfb",
+    "assetID": "illus:fe89378e-a014-50d0-8f89-8e687822fcfb:adult:lateral",
+    "scientificName": "Ostorhinchus fleurieu",
+    "commonName": "Flower cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/native.png",
+    "nativeSHA256": "5a108217fbad11486b2c0b76293306938355e435907b75c425e91e83b43e0c8f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check oversized blotch approaching a full ring against aureus and confirm intensity of orange."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/generation.json",
+    "generationSHA256": "67e8fe896aff5503a8f345baa26b4ab00575aa435ccf1c5e558e547654f045dd",
+    "origin": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/generation.json",
+    "originSHA256": "67e8fe896aff5503a8f345baa26b4ab00575aa435ccf1c5e558e547654f045dd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "46ddba52081d36871fb9067470818a44c4e2a4b0b711fc5090e80e1a26b39486",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/fe89378e-a014-50d0-8f89-8e687822fcfb-illus-adult-lateral-r1.webp",
+  "bytes": 136264,
+  "format": "webp",
+  "sha256": "f445f6e9838c78c99a7087a2ff6dfb6c547284ca1809fe8c14aec4c56d35f749",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          55,
+          46,
+          978,
+          510
+        ],
+        "margins": [
+          55,
+          46,
+          46,
+          51
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.8270944741532977
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          56,
+          951,
+          502
+        ],
+        "margins": [
+          78,
+          56,
+          73,
+          59
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.7950089126559715
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          57,
+          950,
+          501
+        ],
+        "margins": [
+          79,
+          57,
+          74,
+          60
+        ],
+        "occupancy": [
+          0.8505859375,
+          0.7914438502673797
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 268,
+    "outsideLargest": 1176,
+    "enclosedTransparent": 2278,
+    "faint": 11080,
+    "possibleMatte": 4300
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2472,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:51.053452+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a13969e5-6aa5-599a-8110-73fca8272939",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a13969e5-6aa5-599a-8110-73fca8272939",
+    "assetID": "illus:a13969e5-6aa5-599a-8110-73fca8272939:adult:lateral",
+    "scientificName": "Ostorhinchus compressus",
+    "commonName": "Ochre-striped cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/a13969e5-6aa5-599a-8110-73fca8272939/native.png",
+    "nativeSHA256": "1d6b707c79f8d645faa7aee45e8e6e7b6fa14bab4abeaf4129c5f0449f3b82ac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm vertical cheek mark, colour saturation and stripe count against additional live references."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/a13969e5-6aa5-599a-8110-73fca8272939/generation.json",
+    "generationSHA256": "3cca421aa6928ff6f11e73601c79f9d695d979793975d70cba94381b211b9998",
+    "origin": "Reports/IllustrationReview/CX-008/003/a13969e5-6aa5-599a-8110-73fca8272939/generation.json",
+    "originSHA256": "3cca421aa6928ff6f11e73601c79f9d695d979793975d70cba94381b211b9998"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f72b44939d17a762b9d0db4c95a622f245fb87ec910a87bd47d46377e22490f6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/a13969e5-6aa5-599a-8110-73fca8272939-illus-adult-lateral-r1.webp",
+  "bytes": 134700,
+  "format": "webp",
+  "sha256": "b3759079d82f53bcc01187c8c06f5553d1058c5bff83a9c9ec83be24644c4408",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          62,
+          51,
+          974,
+          504
+        ],
+        "margins": [
+          62,
+          51,
+          50,
+          51
+        ],
+        "occupancy": [
+          0.890625,
+          0.8162162162162162
+        ],
+        "centerOffset": [
+          6.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          66,
+          54,
+          958,
+          496
+        ],
+        "margins": [
+          66,
+          54,
+          66,
+          59
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7963963963963964
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          55,
+          957,
+          496
+        ],
+        "margins": [
+          67,
+          55,
+          67,
+          59
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7945945945945946
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 152,
+    "outsideLargest": 554,
+    "enclosedTransparent": 2201,
+    "faint": 6438,
+    "possibleMatte": 2741
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0832,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:49.360720+00:00"
+}
