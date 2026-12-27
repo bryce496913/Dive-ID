@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "679c645e-8ac3-511f-96bd-37d887584af9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "679c645e-8ac3-511f-96bd-37d887584af9",
+    "assetID": "illus:679c645e-8ac3-511f-96bd-37d887584af9:adult:lateral",
+    "scientificName": "Pomacentrus nigromarginatus",
+    "commonName": "Blackmargined damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/679c645e-8ac3-511f-96bd-37d887584af9/native.png",
+    "nativeSHA256": "6a6b7ca65b37d39601581516da850257f0bd888c5b679f5bea1a3436eafd4c02",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Colour transition and axil mark visible. Check posterior yellow extent and pelvic colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/679c645e-8ac3-511f-96bd-37d887584af9/generation.json",
+    "generationSHA256": "e0f4c1fb543e09080905c1be0c2e8776838ccd24078514ef44e044dc795ab224",
+    "origin": "Reports/IllustrationReview/CX-008/018/679c645e-8ac3-511f-96bd-37d887584af9/generation.json",
+    "originSHA256": "e0f4c1fb543e09080905c1be0c2e8776838ccd24078514ef44e044dc795ab224"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9b3d8abc546513d77f5d2d561565acda64cff5cfdc335f4083619b97ec1ce1ef",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/679c645e-8ac3-511f-96bd-37d887584af9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13098,
+  "format": "webp",
+  "sha256": "d2e55b1b0974fd2da40547c0b4ced727413e87a91138ea45aebe282e68ef4260",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8273381294964028
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          14,
+          241,
+          125
+        ],
+        "margins": [
+          17,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          241,
+          124
+        ],
+        "margins": [
+          18,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 24,
+    "outsideLargest": 52,
+    "enclosedTransparent": 412,
+    "faint": 723,
+    "possibleMatte": 197
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1768,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:41:36.558886+00:00"
+}

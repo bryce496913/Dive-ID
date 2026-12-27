@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+    "assetID": "illus:e191ff72-3e76-531d-aa73-5e1369f04d41:adult:lateral",
+    "scientificName": "Pomacentrus colini",
+    "commonName": "Colin's damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/native.png",
+    "nativeSHA256": "e8535c2f6f6cb1e647c2eaac613b703945125f8cb6ef5bc766889bad7b9459eb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Posterior ocellus and blue trim visible. Check tail opacity and phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/generation.json",
+    "generationSHA256": "c05b6aba5ea9fa439986c983e730ec5e4259cc3f67605510fdd66f818a25d837",
+    "origin": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/generation.json",
+    "originSHA256": "c05b6aba5ea9fa439986c983e730ec5e4259cc3f67605510fdd66f818a25d837"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e8874e0f98ab9b8af06fee47868b0d2bb0c20668143090ec7f950f3e6e351275",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/e191ff72-3e76-531d-aa73-5e1369f04d41-illus-adult-lateral-r1.webp",
+  "bytes": 148474,
+  "format": "webp",
+  "sha256": "34c10f80f4e9647e5c160ea6f719c41e8e1622003b4a996804219d1be609ccd8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          62,
+          67,
+          963,
+          495
+        ],
+        "margins": [
+          62,
+          67,
+          61,
+          63
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7670250896057348
+        ],
+        "centerOffset": [
+          0.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          67,
+          962,
+          494
+        ],
+        "margins": [
+          63,
+          67,
+          62,
+          64
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7652329749103942
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 510,
+    "outsideLargest": 8228,
+    "enclosedTransparent": 2998,
+    "faint": 24607,
+    "possibleMatte": 15049
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8427,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:41:34.210976+00:00"
+}

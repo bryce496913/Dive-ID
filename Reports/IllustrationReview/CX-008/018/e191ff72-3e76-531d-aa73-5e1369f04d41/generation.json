@@ -1,0 +1,76 @@
+{
+  "speciesId": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12487",
+    "inaturalist:photo:275295573"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPomacentrus colini (Colin's damsel), e191ff72-3e76-531d-aa73-5e1369f04d41. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 7 cm standard length. Recorded at depths of 10–18 m.\n\nG — Biology\nadult. Slender grey olive damselfish with fine dark edged scales and large dark eye. Short electric blue lines around snout and eye. Blue edging along continuous dorsal leading to distinct dark ocellus ringed blue near rear of dorsal over lighter patch. Translucent pale grey tail with shallow fork. Faint blue lower margins. Dorsal fin: 13 spines, 14–15 soft rays. Anal fin: 2 spines, 15–16 soft rays. Blue margins on the dorsal fin\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "3b281328fca349dad2f0368b1ee9888a28ba3db3dd0caeb305524dae36f2f945",
+  "appearanceSHA256": "4b713237c786f9ad991afa3cb3d43f3c5931db2ef8a143adbaece35cc3de2542",
+  "identitySHA256": "7ce333aa3da1ea28f752d84ea269f7ca7c8488ee052c34eeebc6ee034a393ec8",
+  "promptSHA256": "461d93487d65a49395d6dcd19003bc2d60d6d60933ee11d93eec55c972f991a0",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "study": {
+    "speciesId": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+    "scientificName": "Pomacentrus colini",
+    "commonName": "Colin's damsel",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender grey olive damselfish with fine dark edged scales and large dark eye. Short electric blue lines around snout and eye. Blue edging along continuous dorsal leading to distinct dark ocellus ringed blue near rear of dorsal over lighter patch. Translucent pale grey tail with shallow fork. Faint blue lower margins. Dorsal fin: 13 spines, 14–15 soft rays. Anal fin: 2 spines, 15–16 soft rays. Blue margins on the dorsal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:12487",
+      "inaturalist:photo:275295573"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/e191ff72-3e76-531d-aa73-5e1369f04d41-inat-275295573.jpg",
+  "photoSHA256": "5ff19061d87eb71ae9e90c384f9d9d38c852be3bab14bc3ac6e2b781f2540b9c",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/native.png",
+    "sha256": "e8535c2f6f6cb1e647c2eaac613b703945125f8cb6ef5bc766889bad7b9459eb"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+    "assetID": "illus:5f6ab60c-f588-5974-ae05-e7f152a99746:adult:lateral",
+    "scientificName": "Pomacentrus pavo",
+    "commonName": "Sapphire damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/native.png",
+    "nativeSHA256": "0bf3d77e9d2c3a45618b3373dcc912971ed12372c299dcbf3e57ede75d886b57",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Blue flank and yellow lobes retained. Verify yellow coverage and fin edging."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/generation.json",
+    "generationSHA256": "5894e186a5a2d85e6310429edccfb3c2e3e81fc5132cdabd1839a04f2a0ddbf7",
+    "origin": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/generation.json",
+    "originSHA256": "5894e186a5a2d85e6310429edccfb3c2e3e81fc5132cdabd1839a04f2a0ddbf7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d70cf765dd1da37f0350d7e389d43ba0c9f11ab5ec52dccc62bd0ced0cc094a8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5f6ab60c-f588-5974-ae05-e7f152a99746-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13240,
+  "format": "webp",
+  "sha256": "31d9b475680f5fa52e771f367190053319ef89ff4c4b848688ab50afe89a3985",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          16,
+          242,
+          125
+        ],
+        "margins": [
+          19,
+          16,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          17,
+          240,
+          124
+        ],
+        "margins": [
+          19,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 62,
+    "outsideLargest": 407,
+    "enclosedTransparent": 452,
+    "faint": 1136,
+    "possibleMatte": 513
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.9229,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:41:37.121345+00:00"
+}

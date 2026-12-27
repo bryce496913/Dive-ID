@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4f5be507-02c1-57d2-b0f8-956900b10632",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4f5be507-02c1-57d2-b0f8-956900b10632",
+    "assetID": "illus:4f5be507-02c1-57d2-b0f8-956900b10632:adult:lateral",
+    "scientificName": "Pomacentrus imitator",
+    "commonName": "Imitator damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/4f5be507-02c1-57d2-b0f8-956900b10632/native.png",
+    "nativeSHA256": "f4cdc0e4e23a0f33464d8883b1c1c034463a4b094ae1ee5fa018acaba24fb45b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail contrast is clear. Verify blue edging and dark scale detail on device."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/4f5be507-02c1-57d2-b0f8-956900b10632/generation.json",
+    "generationSHA256": "5ee05e27bd2118e07634a3d1e223eba0fa3022babbf3fa634c1894b02ab2b54f",
+    "origin": "Reports/IllustrationReview/CX-008/018/4f5be507-02c1-57d2-b0f8-956900b10632/generation.json",
+    "originSHA256": "5ee05e27bd2118e07634a3d1e223eba0fa3022babbf3fa634c1894b02ab2b54f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6a42353f2e942ddca7195a4e6f4e5f782ad0bb70fba5a021c1795c24fa1c2d8e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4f5be507-02c1-57d2-b0f8-956900b10632-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11696,
+  "format": "webp",
+  "sha256": "519aa75bc647edcfabd43995e10cde3c9a22e3cf251127581bc6e65418f8fd68",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          10,
+          241,
+          130
+        ],
+        "margins": [
+          17,
+          10,
+          15,
+          10
+        ],
+        "occupancy": [
+          0.875,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          12,
+          239,
+          128
+        ],
+        "margins": [
+          19,
+          12,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.859375,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          238,
+          127
+        ],
+        "margins": [
+          19,
+          13,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 7,
+    "enclosedTransparent": 459,
+    "faint": 681,
+    "possibleMatte": 147
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3937,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:41:35.468188+00:00"
+}
