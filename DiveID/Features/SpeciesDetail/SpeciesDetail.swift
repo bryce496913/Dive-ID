@@ -195,7 +195,12 @@ struct SpeciesDetailView: View {
         }
         if let match = viewModel.match, !match.explanation.isEmpty || !match.cautions.isEmpty || !match.observationDescription.isEmpty {
             DetailCard {
-                if !match.explanation.isEmpty { DetailSection(title: "Why it matched", text: match.explanation) }
+                if let evidence = match.evidence, !evidence.matched.isEmpty {
+                    DetailSection(title: "What matched", text: evidence.matched.map(\.sentenceCased).joined(separator: " • "))
+                    if !evidence.conflicts.isEmpty { DetailSection(title: "What didn’t fit", text: evidence.conflicts.map(\.sentenceCased).joined(separator: " • ")) }
+                    if !evidence.unrecorded.isEmpty { DetailSection(title: "Not in this species’ record", text: evidence.unrecorded.map(\.sentenceCased).joined(separator: " • ")) }
+                    if let uncertainty = evidence.uncertainty { DetailSection(title: "Possible uncertainty", text: uncertainty) }
+                } else if !match.explanation.isEmpty { DetailSection(title: "Why it matched", text: match.explanation) }
                 if !match.cautions.isEmpty { DetailSection(title: "Cautions and missing evidence", text: match.cautions.joined(separator: " • ")) }
                 if !match.observationDescription.isEmpty { DetailSection(title: "Original observation", text: match.observationDescription) }
                 if let refinement = match.refinement, !refinement.isEmpty {

@@ -8,6 +8,8 @@ final class IdentificationResultsViewModel {
     private(set) var packMetadata: OfflineIdentificationPackMetadata?
     /// Set for a photo search once it has run.
     private(set) var photoSummary: PhotoMatchSummary?
+    /// How far the description got, once a description search has run.
+    private(set) var assessment: IdentificationAssessment?
     /// The search as asked: its unchanged description and any clues added to it.
     private(set) var request: IdentificationRequest?
     /// What the added clues did, for a refined search once it has run.
@@ -86,6 +88,7 @@ final class IdentificationResultsViewModel {
                 if let cached = try await sessionStore.result(for: sessionID) {
                     try checkOwnership(id)
                     photoSummary = cached.photoSummary
+                    assessment = cached.assessment
                     apply(cached.matches)
                     return
                 }
@@ -107,9 +110,10 @@ final class IdentificationResultsViewModel {
                     }
                     return value
                 }
-                try await sessionStore.saveResult(.init(matches: displayed, completedAt: Date(), photoSummary: outcome.photoSummary), for: sessionID)
+                try await sessionStore.saveResult(.init(matches: displayed, completedAt: Date(), photoSummary: outcome.photoSummary, assessment: outcome.assessment), for: sessionID)
                 try checkOwnership(id)
                 photoSummary = outcome.photoSummary
+                assessment = outcome.assessment
                 apply(displayed)
             } catch is CancellationError {
                 if loadID == id { state = .idle }
@@ -152,6 +156,37 @@ final class IdentificationResultsViewModel {
             "Your description mentions \(mentioned), but the selected dive region covers the \(selected.rawValue.capitalized). Choose another dive region and try again."
         }
     }
+
+    /// Why there are no results, as far as the search knows.
+    var emptyTitle: String {
+        switch assessment?.level {
+        case .insufficientInformation: AppCopy.nothingToCompareTitle
+        case .noSupportedMatch: AppCopy.notInCatalogueTitle
+        default: "No useful matches"
+        }
+    }
+    var emptyMessage: String {
+        switch assessment?.level {
+        case .insufficientInformation: AppCopy.nothingToCompareMessage
+        case .noSupportedMatch: AppCopy.notInCatalogueMessage
+        default: "No useful match was found in the offline catalogue. Add more detail about color, shape, markings, size, habitat, behavior, depth, or location and try again."
+        }
+    }
+
+#if DEBUG || DIVEID_INTERNAL || SWIFT_PACKAGE
+    /// The text a description search ran on; nil for photo searches and before a search has run.
+    var diagnosedDescription: String? {
+        guard assessment != nil, case .description(let description)? = request?.source else { return nil }
+        return refinedText?.searchText ?? description
+    }
+
+    /// How the results came about, worked out again when asked for. Kept only in memory while shown.
+    func diagnosticsReport() async -> String {
+        guard let text = diagnosedDescription, let id = request?.context.region ?? packMetadata?.id,
+              let pack = try? await catalog.loadPack(id: id), let report = try? await IdentificationDiagnostics.explain(text, pack: pack) else { return "Not available" }
+        return report
+    }
+#endif
 
     // MARK: Refining a description search
 

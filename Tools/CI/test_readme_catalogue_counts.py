@@ -13,7 +13,7 @@ REGIONS = ROOT / 'DiveID/Core/Catalog/Regions'
 SECTION = '## Current catalogue and availability'
 V05_REPORT = ROOT / 'Reports/V05DevelopmentEvaluation.json'
 GLOBAL_REPORT = ROOT / 'Reports/GlobalPackEvaluation.json'
-PRODUCTION_ENGINE = 'production-bm25-50-biological'
+PRODUCTION_ENGINE = 'evidence-all-species'
 REGION_ROWS = {'caribbean': 'Caribbean', 'tropical-pacific': 'Tropical Pacific (Experimental)'}
 
 # README column -> manifest field.

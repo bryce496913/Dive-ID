@@ -81,7 +81,8 @@ with a real bundle-only repository, alternating experimental-development and
 publication access. An observing wrapper captures the engine's retrieval pool and
 analysis; it does not change candidates or matches. Production uses
 `ConfiguredDescriptionSearchEngine(.productionDefault)` and asserts that the
-current default is BM25. The structured comparator also runs through the service.
+current default. Since CC-005 that is the [evidence engine](IDENTIFICATION_ENGINE.md), reported as
+`evidence-all-species`; it was BM25 when the rest of this page was written. The structured comparator also runs through the service.
 There is no semantic/CoreML engine or fallback in these results.
 
 All eight Caribbean and 384 Pacific profiles participate in development search.

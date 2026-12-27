@@ -37,11 +37,14 @@ struct IdentificationResultsView: View {
             case .empty:
                 ScrollView {
                     VStack(spacing: AppTheme.Spacing.l) {
-                        EmptyStateView(title: "No useful matches", message: "No useful match was found in the offline catalogue. Add more detail about color, shape, markings, size, habitat, behavior, depth, or location and try again.", systemImage: "magnifyingglass")
+                        EmptyStateView(title: viewModel.emptyTitle, message: viewModel.emptyMessage, systemImage: "magnifyingglass")
                         if let refinement = viewModel.request?.context.refinement {
                             RefinementSummary(refinement: refinement, text: viewModel.refinedText).padding().appCard()
                         }
                         if viewModel.canRefine { refineButton(prominent: true) }
+#if DEBUG || DIVEID_INTERNAL
+                        diagnosticsPanel
+#endif
                     }
                     .padding()
                 }
@@ -82,6 +85,9 @@ struct IdentificationResultsView: View {
                                 Text(AppCopy.photoMatchStrengthDisclaimer)
                                     .font(.footnote).foregroundStyle(Color.appTextSecondary)
                             } else {
+                                if let summary = viewModel.assessment?.summary {
+                                    Text(summary).font(.footnote.bold()).accessibilityIdentifier("resultsOutcome")
+                                }
                                 Text(AppCopy.matchStrengthDisclaimer)
                                     .font(.footnote).foregroundStyle(Color.appTextSecondary)
                             }
@@ -117,6 +123,9 @@ struct IdentificationResultsView: View {
                         if let feedback, feedback.isAvailable {
                             FeedbackPrompt(model: feedback, matches: matches)
                         }
+#if DEBUG || DIVEID_INTERNAL
+                        diagnosticsPanel
+#endif
                     }
                     .padding()
                 }
@@ -146,6 +155,12 @@ struct IdentificationResultsView: View {
             await viewModel.loadIfNeeded()
         }
     }
+
+#if DEBUG || DIVEID_INTERNAL
+    @ViewBuilder private var diagnosticsPanel: some View {
+        if viewModel.diagnosedDescription != nil { IdentificationDiagnosticsPanel { await viewModel.diagnosticsReport() } }
+    }
+#endif
 
     /// Opens "Add details", with the clues this search (or the latest refinement of it) used.
     private func refineButton(prominent: Bool) -> some View {

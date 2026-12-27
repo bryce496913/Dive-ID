@@ -17,7 +17,7 @@ submitted or published by this repository workflow.
 | --- | ---: | ---: | ---: | ---: | --- |
 | Caribbean | 3 | 8 | 2 | 2 | pass (16/16); retired region, development fixture only |
 | Tropical Pacific (Experimental) | 3 | 1000 | 0 | 0 | pass (18/18); retired region, development fixture only |
-| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (31/34; three positive cases miss the top ten) |
+| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (32/34; two positive cases miss the top ten) |
 | Tropical Atlantic Regions | 1 | 1039 | 1039 | 1039 | drawn from Global |
 | Indo-Pacific Regions | 1 | 3592 | 3592 | 3592 | drawn from Global |
 | Pacific Coast Regions | 1 | 566 | 566 | 566 | drawn from Global |
@@ -43,25 +43,23 @@ opening from their own snapshots.
 
 **Global is the default for new installs and is available in Release** (owner decision,
 2026-10-23), after every Global record was approved in batch review. Every Global record
-is approved, so Release shows all 4,798. Its search quality
-evidence is unchanged: its latest opt-in evaluation runs the 34 positive V05 cases against all 4,798 records
+is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the evidence engine (2026-12-27), runs the 34 positive V05 cases against all 4,798 records
 ([report](Docs/GlobalPackEvaluation.md#caribbean-species-in-global-2026-10-23),
 [raw results](Reports/GlobalPackEvaluation.json)):
 
 | Global, 4,798 records | Candidate recall | First | Top three | Top ten | No-match | Confidence compliance |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| As written | 33/34 | 24/34 | 28/34 | 31/34 | 6/6 | 46/46 |
+| As written | 34/34 | 25/34 | 30/34 | 32/34 | 6/6 | 46/46 |
 
 All applicable aggregate gates pass (region conflict does not apply to a single
-worldwide pack). Three positive descriptions still miss the top ten, each because the
+worldwide pack). Two positive descriptions still miss the top ten, each because the
 record lacks the described trait (listed for review in
 [GlobalRankingImprovement.md](Docs/GlobalRankingImprovement.md#catalogue-records-to-review)):
-`v05-05-paraphrase` (Red Lionfish, Caribbean), `v05-09-paraphrase` (Bird Wrasse,
-Tropical Pacific) and `v05-10-paraphrase` (Black Triggerfish, Tropical Pacific).
+`v05-05-paraphrase` (Red Lionfish, Caribbean) and `v05-10-paraphrase` (Black Triggerfish, Tropical Pacific).
 
 On all 116 development cases (the V05 cases plus the benchmark's development split),
-production ranking on Global puts the expected species first in 69 of 90 identification
-cases, up from 52 before the 2026-10-27 changes
+the previous engine puts the expected species first in 69 of 90 identification
+cases on Global (the evidence engine: 74), up from 52 before the 2026-10-27 changes
 ([GlobalRankingImprovement.md](Docs/GlobalRankingImprovement.md),
 [raw results](Reports/GlobalProductionRankingDevelopment.json)). Those changes were made
 while looking at these cases, so the independent diver pilot remains the real test.
@@ -110,9 +108,13 @@ to its source page.
 Do not add `DEBUG` to Release, promote synthetic fixtures, or treat search quality
 as human publication approval.
 
-The production engine is **BM25 retrieval plus biological ranking**, with at most
-50 retrieved candidates and ten displayed matches. Scores describe relative clue
-similarity, not calibrated probabilities or confirmed identifications. Catalogue
+The production engine is the **evidence engine** (since 2026-12-27): it reads the
+description into separate observations, compares them with every species' recorded traits, and
+shows at most ten matches, or says when there isn't enough to go on. The engine before it (BM25
+retrieval of 50 candidates plus biological ranking) stays in the app as the fallback.
+[How it works, how it compares and how to switch back](Docs/IDENTIFICATION_ENGINE.md);
+[what the catalogue lacks](Reports/Identification/TraitCoverage.md). Scores describe relative
+clue similarity, not calibrated probabilities or confirmed identifications. Catalogue
 coverage is incomplete; source transcriptions and some biological fields still
 need review. See [source review](Docs/CataloguePublicationReview.md).
 
@@ -236,7 +238,7 @@ worksheet. No actual iPhone latency or memory measurement is currently available
 python3 -m pip install -r Tools/TropicalPacificWorkbook/requirements.txt \
   -r Tools/CatalogImport/requirements.txt
 suite_failures=0
-for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract SpeciesExport PilotIllustrations; do
+for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract SpeciesExport PilotIllustrations Identification; do
   python3 -m unittest discover -s "Tools/$suite" -p 'test_*.py' -v || suite_failures=1
 done
 test "$suite_failures" = 0
@@ -248,25 +250,25 @@ python3 Tools/Evaluation/run_v05.py --configuration debug
 GitHub CI runs only the Python suites (including a project-file check that Release never
 defines `DEBUG` or `DIVEID_INTERNAL`) and requires them to succeed. Since 2026-11-04 it
 runs no Swift: run `swift test` here and `Tools/CI/local_xcode_checks.sh` on a Mac with
-Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all twelve suites and aggregates
+Xcode before merging, since nothing on GitHub will catch a Swift failure. The shell loop runs all thirteen suites and aggregates
 their status; every command keeps a nonzero exit status on failure, and
 `run_v05.py` returns the evaluation test's status.
 
 The 46-case v0.5 development evaluation (fixture v2) passes every gate on the
 regional packs ([report](Reports/V05DevelopmentEvaluation.json), refreshed
-2026-10-26 for the Global regions; development results are unchanged since 2026-10-22).
+2026-12-27 for the evidence engine).
 With the production engine:
 
 - **Development (the 8 Caribbean + 1,000 Tropical Pacific fixture records):** candidate recall
-  34/34, top1 28/34, top3 33/34, top10 34/34, no-match 6/6, region conflicts 4/4,
+  34/34, top1 30/34, top3 33/34, top10 34/34, no-match 6/6, region conflicts 4/4,
   confidence 46/46.
 - **Release (each case in its retired region's replacement: Caribbean cases in Tropical
   Atlantic Regions, 1,039 approved records; Tropical Pacific cases in Indo-Pacific Regions,
-  3,592):** all 46 cases are eligible, giving candidate recall 33/34, top1 22/34,
-  top3 29/34, top10 31/34, no-match 6/6, region conflicts 4/4, confidence 46/46. Release
-  asserts the production engine's gates, not each case: four positive cases miss their rank
-  limit (`v05-05-paraphrase`, `v05-09-paraphrase` and `v05-10-paraphrase` miss the top
-  ten, as in Global; `v05-09-diagnostic` ranks 9 against a limit of 3). The structured full-pack
+  3,592):** all 46 cases are eligible, giving candidate recall 34/34, top1 26/34,
+  top3 30/34, top10 33/34, no-match 6/6, region conflicts 4/4, confidence 46/46. Release
+  asserts the production engine's gates, not each case: two positive cases miss their rank
+  limit (`v05-10-paraphrase` misses the top ten, as in Global; `v05-09-diagnostic` ranks 4
+  against a limit of 3). The structured full-pack
   comparison engine is reported only.
 
 Its descriptions are synthetic and v2 was written after v1 results were seen, so

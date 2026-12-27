@@ -39,7 +39,7 @@ the owner chooses the order. All belong to Claude Code unless marked.
 | Photo identification: select and freeze the evaluation photos, calibrate, run the held-out test, choose a model | The photo fetch it waited for has finished; both splits still have no species photos | [Model selection](PhotoModelSelection.md) |
 | Photo identification: Release decision | Stays off until the gates pass and the owner agrees | [Plan](PhotoIdentificationPlan.md) |
 | Record corrections: 8 carried Caribbean records and several missing traits | Listed for the owner's review | [Records to review](GlobalRankingImprovement.md#catalogue-records-to-review) |
-| Three search cases that miss the top ten | Each lacks a trait in its record | [Global evaluation](GlobalPackEvaluation.md) |
+| Two search cases that miss the top ten | Each lacks a trait in its record | [Global evaluation](GlobalPackEvaluation.md) |
 | Core ML text search | Experimental, Debug only | [Ranking contract](HybridRankingContract.md) |
 
 ## Image direction
@@ -62,12 +62,15 @@ identification data. The two never share a record field or a folder. See the
 | CC-003 | Illustration loading and fallback support | Merged 2026-12-26. The Mac and iPhone checks, including WebP, are still to run, with CC-004's | – |
 | CC-004 | Pilot collection in Debug builds, for the owner's device test. Unapproved: the art keeps its holds | Merged 2026-12-26. Mac and iPhone checks are still to run, with CC-004A's | – |
 | CC-004A | Lionfish r3 in the pilot, and presentation trials, notes and export in the gallery | Merged 2026-12-27. Awaiting the owner's [iPhone review](assets/PILOT_REVIEW.md) | – |
-| CC-004B | Stability review before the owner's device test: fixes, [testing guide](DEVICE_TESTING.md), [export format](assets/PILOT_REVIEW_EXPORT.md) | Tested on Linux. Not yet built in Xcode | – |
-| CC-005 | Manifest generation and integration of **approved** art | Not started | The [device test](DEVICE_TESTING.md). The validator exists; the tool that builds the manifest and copies files does not |
+| CC-004B | Stability review before the owner's device test: fixes, [testing guide](DEVICE_TESTING.md), [export format](assets/PILOT_REVIEW_EXPORT.md) | Merged 2026-12-27. The owner accepted the 20 pilots and the app's presentation (D-CC-37) | – |
+| CC-005 | [Identification engine](IDENTIFICATION_ENGINE.md) rebuilt; what the catalogue lacks measured and ranked | Tested on Linux. Not yet built in Xcode or timed on an iPhone | – |
 | CC-006 | Offline storage and image performance review | Not started | CC-004 for real measurements |
+| CC-007 | Follow-up questions on screen, using CC-005's refinement service | Not started | The owner's try-out of CC-005 |
+| CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
+| CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |
 
 The owner brought CC-004 forward as a development-only pilot, so it has its own importer. Approved
-art will enter through CC-005's tool.
+art will enter through CC-008's tool.
 
 ## Visual asset workstream (Codex)
 
@@ -88,7 +91,7 @@ art will enter through CC-005's tool.
 
 - **Now:** Codex's work, starting from `exports/species/`. It needs nothing else from the application. Any outstanding
   application work above can run beside them.
-- **After CC-002 merges:** CC-003 and CC-005 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
+- **After CC-002 merges:** CC-003 and CC-008 (with fixtures) beside CX-003, CX-004, CX-006 and CX-007.
 - **Meeting points:** CC-002 (contract agreed), CC-004 (pilot art in the owner's app) and
   CX-008 (mass production starts only after the test collection works in the app).
 

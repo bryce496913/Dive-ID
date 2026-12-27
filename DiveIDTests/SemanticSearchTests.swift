@@ -8,8 +8,11 @@ final class SemanticSearchTests: XCTestCase {
     func testSHA256Implementation() {
         XCTAssertEqual(SHA256Digest.hex(Data("abc".utf8)), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
     }
-    func testProductionDefaultRemainsBM25PendingFingerprintBoundApproval() {
-        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .productionBM25)
+    /// CC-005 made evidence matching the default. The semantic engine still needs its
+    /// fingerprint-bound approval, so it must never be the default.
+    func testProductionDefaultIsNeverTheUnapprovedSemanticEngine() {
+        XCTAssertNotEqual(DescriptionRetrievalEngine.productionDefault, .experimentalCoreML)
+        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .evidence)
     }
 
     private struct TokenizerFixture: Decodable {

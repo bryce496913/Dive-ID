@@ -31,6 +31,7 @@ struct DebugSemanticSearchStatusView: View {
         switch engine {
         case .experimentalCoreML: "BM25, semantic fallback"
         case .productionBM25: "BM25"
+        case .evidence: "Evidence matching (no semantic search)"
         }
     }
 

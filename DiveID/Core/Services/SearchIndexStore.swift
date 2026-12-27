@@ -262,6 +262,7 @@ enum SearchIndexPreparation {
         Task.detached(priority: .utility) {
             guard let pack = try? await catalog.loadPack(id: packID) else { return }
             _ = await store.prepare(pack: pack, builder: builder)
+            if DescriptionRetrievalEngine.productionDefault == .evidence { await SpeciesProfileIndexStore.shared.prepare(pack) }
         }
     }
 }

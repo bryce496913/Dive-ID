@@ -37,12 +37,16 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-28 | 2026-12-26 | A species page never enlarges a thumbnail when the display image is missing; it shows no picture. Rows that need up to 512 px may use the thumbnail. | In effect; wording in CC-003-R1 |
 | D-CC-29 | 2026-12-26 | The 20 CX-005 candidates may be shown in Debug builds for device testing. This approves none of them and lifts no hold. | Owner decided (CC-004 brief) |
 | D-CC-30 | 2026-12-26 | Pilots are selected by species ID and revision, prepared in `Data/SpeciesIllustrations/Integration/`, and excluded from Release and Internal by an Xcode setting, by compilation and by checks on the built app. Internal is excluded because it can be given to testers. | In effect |
-| D-CC-31 | 2026-12-26 | The plate is darker, `#5A4870` to `#4A3A60`, judged on the pilot art: brown and grey animals were washed out on the old one. Black fins are a little weaker. Replaces the colour in D-CC-27. | In effect; the owner judges it on the iPhone |
-| D-CC-32 | 2026-12-26 | List pictures are 4:3, not square, and a species page's panel follows the animal's shape. | In effect; the owner judges it on the iPhone |
+| D-CC-31 | 2026-12-26 | The plate is darker, `#5A4870` to `#4A3A60`, judged on the pilot art: brown and grey animals were washed out on the old one. Black fins are a little weaker. Replaces the colour in D-CC-27. | Accepted by the owner, D-CC-37 |
+| D-CC-32 | 2026-12-26 | List pictures are 4:3, not square, and a species page's panel follows the animal's shape. | Accepted by the owner, D-CC-37 |
 | D-CC-33 | 2026-12-27 | Debug shows lionfish r3 in place of r2, following D-CX-03. A pilot revision newer than its collection must name its record and the owner's decision. This approves nothing and lifts no hold. | Owner decided (CC-004A brief) |
-| D-CC-34 | 2026-12-27 | Row sizes, renditions and backgrounds can be tried in the Debug gallery only. The app's own presentation (D-CC-31, D-CC-32) stays until the owner has judged it on an iPhone. | Owner decided (CC-004A brief) |
+| D-CC-34 | 2026-12-27 | Row sizes, renditions and backgrounds can be tried in the Debug gallery only. The app's own presentation (D-CC-31, D-CC-32) stays until the owner has judged it on an iPhone. | Settled by D-CC-37: the app's own presentation stays |
 | D-CC-35 | 2026-12-27 | A pilot review note belongs to one revision and its checksums, and is never carried to another. It is evidence for a decision, not an approval. | Owner decided (CC-004A brief) |
 | D-CC-36 | 2026-12-27 | The pilot review export stays at schema version 1, documented in [PILOT_REVIEW_EXPORT.md](../Docs/assets/PILOT_REVIEW_EXPORT.md) for CX-007. New optional fields keep the version; renaming or removing one makes version 2. | In effect |
+| D-CC-37 | 2026-12-27 | All 20 pilot illustrations are correct and visually accepted. Row pictures stay at the app's own size (64 pt high at standard text size, 4:3, growing with text to 108 pt), on the app's own picture setting and its own plate (`#5A4870` to `#4A3A60`), with each picture positioned as it is now. No trial row size or background becomes a default. **This is acceptance of how they look in the app.** It isn't the per-revision approval record the [contract](../Docs/assets/ASSET_CONTRACT.md) needs before an illustration may enter Release, so the pilots stay in Debug. | Owner decided (CC-005 brief) |
+| D-CC-38 | 2026-12-27 | Descriptions are identified by the [evidence engine](../Docs/IDENTIFICATION_ENGINE.md). It compares structured observations with every species, not 50 word matches. The previous engine stays in the app unchanged, one constant away. | In effect (CC-005); the owner judges it on an iPhone |
+| D-CC-39 | 2026-12-27 | A trait that isn't recorded counts for nothing. A recorded difference counts against a species but never excludes it. No probability is shown. | In effect |
+| D-CC-40 | 2026-12-27 | Researched traits come back in one format, with sources, and enter the catalogue only after a named human accepts each one. The search reads nothing but the catalogue, and never an illustration. | In effect |
 
 ## Waiting for the owner
 
@@ -54,6 +58,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-11 | How large may the app grow? | At most 250 MB of packs, against about 132 MB when this was written (about 28 MB since CC-002A). That fits about 1,000 species at the expected 114 KB each. All 4,798 would add about 547 MB. | CX-008 |
 | D-CC-12 | Where do masters and candidates live? | Outside Git, in storage the owner controls. Git LFS is the alternative and may cost money. | CX-003 |
 | D-CC-13 | Which species come first? | A test set of about 12 covering different body plans, then the most-seen dive species in each region. Codex proposes the test set in CX-002. | CX-005 |
+| D-CC-41 | Which engine should the independent diver pilot measure? Its protocol was frozen with the previous engine's name. | Both, on the same frozen cases, decided before the first record arrives. Until then the runner uses the previous engine, as the protocol says, and names the engine in every row. | The first evaluation |
 | D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. Since CC-002A no species has a photo in the app; 1,803 lack both colours and markings. | CX-008 |
 
 ## D-CX-01 · 2026-12-26 · Owner decided

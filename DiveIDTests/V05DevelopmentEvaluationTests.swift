@@ -87,7 +87,7 @@ final class V05DevelopmentEvaluationTests: XCTestCase {
         XCTAssertEqual(fixture.suiteID, contract.suiteID)
         XCTAssertEqual(fixture.cases.count, 46)
         XCTAssertEqual(Set(fixture.cases.map(\.id)).count, fixture.cases.count)
-        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .productionBM25)
+        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .evidence)
         let evidenceIDs = Set(fixture.evidence.map(\.id))
         for item in fixture.cases {
             XCTAssertTrue(item.provenance.hasPrefix("synthetic-"))
@@ -125,7 +125,7 @@ final class V05DevelopmentEvaluationTests: XCTestCase {
             })
             let sizes = Dictionary(uniqueKeysWithValues: packs.map { ($0.key.rawValue, $0.value.profiles.count) })
             for structured in [false, true] {
-                let engineName = structured ? "structured-full-pack" : "production-bm25-50-biological"
+                let engineName = structured ? "structured-full-pack" : DescriptionRetrievalEngine.productionDefault.evaluationName
                 let access = publication ? "publication" : "experimentalDevelopment"
                 // Development asserts every case and gate on the fixture packs. In Release the
                 // regions hold hundreds to thousands of Global records, so, as in the Global
@@ -325,7 +325,7 @@ extension V05DevelopmentEvaluationTests {
                         "rankBeforePresentationLimit": all.firstIndex { $0.profile.id == id }.map { $0 + 1 } as Any? ?? NSNull(),
                         "displayedRank": displayed.firstIndex { $0.species.id == id }.map { $0 + 1 } as Any? ?? NSNull()]
                 }
-                rows.append(["id": item.id, "description": item.description, "engine": structured ? "structured-full-pack" : "production-bm25-50-biological",
+                rows.append(["id": item.id, "description": item.description, "engine": structured ? "structured-full-pack" : DescriptionRetrievalEngine.productionDefault.evaluationName,
                     "normalizedText": observation.normalizedText, "tokens": observation.tokens.sorted(),
                     "categories": observation.categories.sorted(), "colors": observation.colors.sorted(), "markings": observation.markings.sorted(),
                     "bodyShapes": observation.bodyShapes.sorted(), "habitats": observation.habitats.sorted(), "behaviors": observation.behaviors.sorted(),
@@ -353,7 +353,11 @@ extension V05DevelopmentEvaluationTests {
               let output = ProcessInfo.processInfo.environment["DIVEID_INDEPENDENT_OUTPUT"] else {
             throw XCTSkip("Independent observations have not been supplied")
         }
-        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .productionBM25)
+        // The frozen protocol names the engine before the evidence engine, so that is what runs
+        // unless DIVEID_INDEPENDENT_ENGINE names another. Each row says which one it was.
+        let named = ProcessInfo.processInfo.environment["DIVEID_INDEPENDENT_ENGINE"] ?? DescriptionRetrievalEngine.productionBM25.evaluationName
+        let engine = try XCTUnwrap(DescriptionRetrievalEngine.allCases.first { $0.evaluationName == named }, "unknown engine \(named)")
+        XCTAssertEqual(DescriptionRetrievalEngine.productionDefault, .evidence)
         let fixture = try JSONDecoder().decode(V05Fixture.self, from: Data(contentsOf: URL(fileURLWithPath: input)))
         var rows: [[String: Any]] = []
         for publication in [false, true] {
@@ -367,7 +371,7 @@ extension V05DevelopmentEvaluationTests {
             })
             let capture = V05Capture()
             let service = LocalMarineLifeIdentificationService(catalogRepository: repository,
-                searchEngine: V05Engine(base: ConfiguredDescriptionSearchEngine(selection: .productionDefault,
+                searchEngine: V05Engine(base: ConfiguredDescriptionSearchEngine(selection: engine,
                     bundle: TestResources.productionBundle), capture: capture))
             for item in fixture.cases {
                 let accepted = Set(item.expectedSpeciesIDs + item.acceptableSpeciesIDs)
@@ -402,7 +406,7 @@ extension V05DevelopmentEvaluationTests {
                 rows.append(["id":item.id, "split":item.split ?? "development", "kind":item.kind,
                     "access":publication ? "publication" : "experimentalDevelopment", "blocked":blocked,
                     "packSizes":sizes, "engineInvoked":captured.started,
-                    "actualEngine":captured.started ? "production-bm25-50-biological" : "not-executed",
+                    "actualEngine":captured.started ? engine.evaluationName : "not-executed",
                     "recalled":!accepted.isDisjoint(with: captured.result?.retrievedSpeciesIDs ?? []),
                     "rank":rank as Any? ?? NSNull(), "outcomeCorrect":!blocked && correct, "confidenceOK":confidenceOK,
                     "serviceError":errorKind as Any? ?? NSNull(), "returnedCount":matches.count,
@@ -417,5 +421,16 @@ extension V05DevelopmentEvaluationTests {
         let url = URL(fileURLWithPath: output)
         try data.write(to: url, options: .withoutOverwriting)
         try FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: output)
+    }
+}
+
+extension DescriptionRetrievalEngine {
+    /// What evaluation reports call each engine. An engine keeps its name for good.
+    var evaluationName: String {
+        switch self {
+        case .evidence: "evidence-all-species"
+        case .productionBM25: "production-bm25-50-biological"
+        case .experimentalCoreML: "experimental-core-ml"
+        }
     }
 }

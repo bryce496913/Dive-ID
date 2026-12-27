@@ -1,7 +1,10 @@
 # Test Dive ID on your iPhone
 
 Written in CC-004B (2026-12-27). This is the one list to follow for the current Debug app, with the 20 pilot
-illustrations. It needs no source code. **Nobody has run it yet, so every result is still blank.**
+illustrations. It needs no source code. **No results are recorded here yet.**
+
+Updated in CC-005: you have accepted the 20 pictures and how the app shows them, so C and D only need a look if something
+seems wrong. **F10 to F15 are new**: descriptions are now identified by a new engine that no phone has run.
 
 | | Tests | Time |
 |---|---|---|
@@ -119,15 +122,21 @@ Pilots must never change which species are found. Use the region **Global**.
 
 | ID | Do this | Expected |
 |---|---|---|
-| **F1 E** | Describe What You Saw > "red and white striped fish with long venomous spines" > Find Matches 📷 | Ten possible matches. **Red Lionfish is first, with its picture**. Samurai squirrelfish is second, with a wave symbol |
+| **F1 E** | Describe What You Saw > "red and white striped fish with long venomous spines" > Find Matches 📷 | Ten possible matches. **Red Lionfish is first, with its picture**. Smallmouth squirrelfish is second, with a wave symbol |
 | **F2 E** | Search "Amphiprion ocellaris" | One match: Clown anemonefish, with its picture |
-| **F3** | Search "a green frog sitting on a leaf" | "No useful matches" |
+| **F3** | Search "a green frog sitting on a leaf" | "No match in this catalogue" |
 | **F4 E** | Field Guide > Sharks. Search "whale shark" | Whale shark with its picture. Other sharks show a wave symbol and stay in the list |
 | **F5** | Browse All Species. Filter by "Pterois volitans" and then "lionfish" | Red Lionfish both times |
 | **F6** | Browse All Species. Filter by "Longnose butterflyfish" and open it | No picture of its own. Under **Similar species**, the Forcepsfish has one |
 | **F7** | Open Red Lionfish 📷 | The picture, "AI-generated illustration · Pilot 08, not approved", then the name, the scientific name and all the text |
 | **F8** | In the gallery, turn off **Show pilots in the app**. Close the app from the app switcher, reopen, repeat F1 | The same species in the same order, with no pictures. Turn it on again and reopen |
 | **F9** | Identify From Photo > choose a photo of a fish | Your photo is unchanged. You see possible matches or a clear reason for none. It is experimental and off in Release |
+| **F10 E** | Search "Long brown snake thing sticking out of the rocks" 📷 | Eels and other snake-shaped fish, each saying what matched |
+| **F11 E** | Search "blue fish" | "Not enough to go on yet", with ideas for what to add. No list of blue fish |
+| **F12 E** | Search "blue fish with yellow tail", then "yellow fish with blue tail" | Two different lists |
+| **F13 E** | Open the first result of F12 | **What matched**, and where they apply **What didn't fit**, **Not in this species' record** and **Possible uncertainty**. No percentage |
+| **F14 E** | Close the app from the app switcher, reopen, and search F10 at once. Then search it again. Time both with a stopwatch | Say both times. The second should feel immediate |
+| **F15** | At the bottom of a results page (Debug only), open **Identification diagnostics** | What was read from your words, and why each species is where it is |
 
 ## G. Sightings and dive logs
 

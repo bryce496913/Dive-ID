@@ -159,7 +159,9 @@ final class SearchRefinementTests: XCTestCase {
     func testAClueThatDoesNotSeparateCandidatesLeavesTheUncertainty() async throws {
         let before = try await search("octopus")
         let after = try await search("octopus", refinement([.markings: .values(["spots"])]))
-        XCTAssertEqual(after.first?.score, before.first?.score, "no stronger match is invented")
+        // Spots fit an octopus, so the evidence engine's score moves a little; the strength shown doesn't.
+        XCTAssertEqual(after.first?.matchStrength, before.first?.matchStrength, "no stronger match is invented")
+        XCTAssertLessThanOrEqual(after.first?.score ?? 1, LocalRankingWeights.limitedConfidenceCap)
         XCTAssertEqual(after.first?.informationLevel, .limited)
     }
 

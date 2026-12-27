@@ -135,6 +135,8 @@ struct IdentificationMatch: Identifiable, Hashable, Codable, Sendable {
     var photoRecognizer: PhotoRecognizerInfo? = nil
     /// Clues the diver added to the description for this search (`observationDescription` stays as written).
     var refinement: SearchRefinement? = nil
+    /// The described traits that did and didn't fit; nil from the previous engine and photo-only matches.
+    var evidence: MatchEvidence? = nil
 
     var matchStrength: MatchStrength { strength ?? .band(for: score) }
 }
@@ -272,6 +274,8 @@ struct IdentificationSessionResult: Sendable {
     let completedAt: Date
     /// Set for photo searches: which recognizer ran, its coverage, and whether it abstained.
     var photoSummary: PhotoMatchSummary? = nil
+    /// What the search made of a description; nil for photo searches and the previous engine.
+    var assessment: IdentificationAssessment? = nil
 }
 
 enum LoadState<Value> {

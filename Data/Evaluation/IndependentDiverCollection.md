@@ -116,8 +116,11 @@ python3 Tools/Evaluation/independent_divers.py evaluate \
 
 Freeze validates provenance and labels, assigns stable cases and group-level splits,
 and locks protocol, source provenance, case bytes, application commit and catalogue
-hashes before invoking the engine. Evaluation runs production BM25/biological ranking
-through LocalMarineLifeIdentificationService against both catalogue access modes.
+hashes before invoking the engine. Evaluation runs the engine the frozen protocol names,
+BM25/biological ranking (`production-bm25-50-biological`), which since CC-005 is no longer the
+app's default. Set `DIVEID_INDEPENDENT_ENGINE=evidence-all-species` to run the current one; every
+row names its engine. The owner decides which the pilot measures before the first record arrives
+(D-CC-41). It runs through LocalMarineLifeIdentificationService against both catalogue access modes.
 Raw case ranks, errors and logs stay private. Only aggregate counts/rates leave the
 custodian directory; no case IDs, wording, expected identities or failure lists go
 into development output. Empty/missing publication coverage is not a no-match pass.

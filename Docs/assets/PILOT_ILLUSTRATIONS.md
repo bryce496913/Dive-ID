@@ -119,4 +119,4 @@ Same log as [the loader](ILLUSTRATION_LOADER.md#diagnostics).
 
 - One adult picture per species; no juveniles or females.
 - Alternative text is generated from the species name and view. The contract wants reviewed text.
-- The pilot is not a model for release: approved art comes through CC-005's tool.
+- The pilot is not a model for release: approved art comes through CC-008's tool.

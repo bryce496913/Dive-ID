@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [TropicalPacificWorkbook, CatalogImport, CatalogReview, GlobalMarineImport, FishBaseIntake, SpeciesPhotos, SemanticSearch/tests, CI, Evaluation, AssetContract, SpeciesExport, PilotIllustrations]
+        suite: [TropicalPacificWorkbook, CatalogImport, CatalogReview, GlobalMarineImport, FishBaseIntake, SpeciesPhotos, SemanticSearch/tests, CI, Evaluation, AssetContract, SpeciesExport, PilotIllustrations, Identification]
     steps:
       - uses: actions/checkout@v4
       - name: Install Python test dependencies

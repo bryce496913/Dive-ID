@@ -4,7 +4,8 @@ Written in CC-004A (2026-12-27). Debug builds only. You try sizes, pictures and 
 app, note what you see and share the result. **A good note is not an approval**, and no setting
 here changes the rest of the app.
 
-**Not yet run by anyone on an iPhone.** To test the whole app, with numbered steps to tick off, use
+**The owner has accepted all 20 pictures and the app's own size, picture, background and positioning
+(2026-12-27, D-CC-37),** so this review is optional now. The trial settings below stay for later art. To test the whole app, with numbered steps to tick off, use
 [the iPhone testing guide](../DEVICE_TESTING.md).
 
 ## Steps
