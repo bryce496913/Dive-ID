@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "assetID": "illus:fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3:adult:lateral",
+    "scientificName": "Centrophorus moluccensis",
+    "commonName": "Smallfin gulper shark",
+    "master": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/native.png",
+    "nativeSHA256": "7631b84533d9bd7bfe3737be78297d316a3ab87083682549d09961898a0360b7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Anal removed, two dorsal spines and five slits retained. Verify pectoral shape and relative dorsal heights."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/generation.json",
+    "generationSHA256": "fa5e335b207b2fb446b83030c7416159d41adf80c5efa60c61d175c8522ed443",
+    "origin": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/generation.json",
+    "originSHA256": "fa5e335b207b2fb446b83030c7416159d41adf80c5efa60c61d175c8522ed443"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c6858f260dde30451d896da1a5b88e5e9d1d52bc2558e67a30e1a7921540bcd1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      36,
+      54,
+      2148,
+      707
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 95,
+  "path": "thumbnails/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 5906,
+  "format": "webp",
+  "sha256": "3e03e50f16bde3e8f6573ce8ce8f15b8d5cf8789a0dec2450f5f136796bdac6b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          14,
+          247,
+          80
+        ],
+        "margins": [
+          10,
+          14,
+          9,
+          15
+        ],
+        "occupancy": [
+          0.92578125,
+          0.6947368421052632
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          16,
+          245,
+          78
+        ],
+        "margins": [
+          12,
+          16,
+          11,
+          17
+        ],
+        "occupancy": [
+          0.91015625,
+          0.6526315789473685
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          16,
+          244,
+          77
+        ],
+        "margins": [
+          12,
+          16,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.90625,
+          0.6421052631578947
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 24,
+    "enclosedTransparent": 309,
+    "faint": 565,
+    "possibleMatte": 139
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3805,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:29:40.313663+00:00"
+}

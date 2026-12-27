@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "assetID": "illus:fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3:adult:lateral",
+    "scientificName": "Centrophorus moluccensis",
+    "commonName": "Smallfin gulper shark",
+    "master": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/native.png",
+    "nativeSHA256": "a7039b9da9a51491812b14b48d25d20c35cb4cf6f2d788677adc6645c0abb8c0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Extra ventral fin. Gulper sharks lack anal fin. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/generation.json",
+    "generationSHA256": "c93276241c048dfc279799c005424196292508d147f8ced26fbc755e3f12c52e",
+    "origin": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/generation.json",
+    "originSHA256": "c93276241c048dfc279799c005424196292508d147f8ced26fbc755e3f12c52e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6085c50311ad3ef969d64ae32edd86818c126ec59f21e7ed968588e58949a321",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3-illus-adult-lateral-r1.webp",
+  "bytes": 49876,
+  "format": "webp",
+  "sha256": "436c03b97481699627f4550b61a788561993fbcb8a683a5ad23fd585d249a300",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          970,
+          350
+        ],
+        "margins": [
+          46,
+          46,
+          54,
+          53
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7543424317617866
+        ],
+        "centerOffset": [
+          -4.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          87,
+          967,
+          324
+        ],
+        "margins": [
+          64,
+          87,
+          57,
+          79
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.5880893300248139
+        ],
+        "centerOffset": [
+          3.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          87,
+          967,
+          323
+        ],
+        "margins": [
+          64,
+          87,
+          57,
+          80
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.5856079404466501
+        ],
+        "centerOffset": [
+          3.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 738,
+    "outsideLargest": 6330,
+    "enclosedTransparent": 2029,
+    "faint": 10529,
+    "possibleMatte": 8122
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.222,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:28:11.571598+00:00"
+}

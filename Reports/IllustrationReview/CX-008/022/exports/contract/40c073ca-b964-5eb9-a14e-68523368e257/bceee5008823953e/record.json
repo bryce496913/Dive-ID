@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "40c073ca-b964-5eb9-a14e-68523368e257",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "40c073ca-b964-5eb9-a14e-68523368e257",
+    "assetID": "illus:40c073ca-b964-5eb9-a14e-68523368e257:adult:lateral",
+    "scientificName": "Lamna ditropis",
+    "commonName": "Salmon shark",
+    "master": "Reports/IllustrationReview/CX-008/022/40c073ca-b964-5eb9-a14e-68523368e257/native.png",
+    "nativeSHA256": "2219850a83fb301a06eabab1c04bf57e95ef5cd1bfebb05db8434681b92df124",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White patch on rear first dorsal risks porbeagle confusion. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/40c073ca-b964-5eb9-a14e-68523368e257/generation.json",
+    "generationSHA256": "31f1a099c09f3a06ab3fc3bcca546fb17acf67da81b02153db2076df201d9cc0",
+    "origin": "Reports/IllustrationReview/CX-008/022/40c073ca-b964-5eb9-a14e-68523368e257/generation.json",
+    "originSHA256": "31f1a099c09f3a06ab3fc3bcca546fb17acf67da81b02153db2076df201d9cc0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bceee5008823953e13c0f74b1e7c3d962b803c5faaa75f4b2b9fe6f84205bcc7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/40c073ca-b964-5eb9-a14e-68523368e257-illus-adult-lateral-r1.webp",
+  "bytes": 46504,
+  "format": "webp",
+  "sha256": "7a9c62ac2dc10c6b970a53649b7be2cfdb4cfe5a5b518456e060fc465dd0782f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          357
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.771712158808933
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          48,
+          976,
+          355
+        ],
+        "margins": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "occupancy": [
+          0.90625,
+          0.7617866004962779
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          49,
+          49,
+          975,
+          354
+        ],
+        "margins": [
+          49,
+          49,
+          49,
+          49
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7568238213399504
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 23,
+    "enclosedTransparent": 1805,
+    "faint": 2853,
+    "possibleMatte": 990
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.248,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:28:12.213089+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+    "assetID": "illus:297d5e66-3334-5094-bfb9-f8e02f9038e9:adult:lateral",
+    "scientificName": "Heptranchias perlo",
+    "commonName": "Sharpnose sevengill shark",
+    "master": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/r2/native.png",
+    "nativeSHA256": "c9c389ddc877825598d12296fdc6dc4d7fc75dcb893f0fbc29345308462282e1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Seven slits and one dorsal retained. Separate pelvic visible. Check pelvic size, dorsal origin and terminal tail outline."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/r2/generation.json",
+    "generationSHA256": "02d083b38fb915605f7bfa2da05e4a3867d49c80f127363fa3d914f8ebd410d7",
+    "origin": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/r2/generation.json",
+    "originSHA256": "02d083b38fb915605f7bfa2da05e4a3867d49c80f127363fa3d914f8ebd410d7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "effb7797847c5517fb99cb4b008002307224771601d5c1d30c3995e8ade8a1f3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      46,
+      15,
+      2126,
+      666
+    ],
+    "pad": 103
+  },
+  "width": 256,
+  "height": 96,
+  "path": "thumbnails/297d5e66-3334-5094-bfb9-f8e02f9038e9-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 5590,
+  "format": "webp",
+  "sha256": "5fea898eb6a29fb4456b32fe044c6b8fca84d9b5cbc438aeb1c708d20a273fdf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          19,
+          247,
+          83
+        ],
+        "margins": [
+          9,
+          19,
+          9,
+          13
+        ],
+        "occupancy": [
+          0.9296875,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          0.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          27,
+          245,
+          81
+        ],
+        "margins": [
+          11,
+          27,
+          11,
+          15
+        ],
+        "occupancy": [
+          0.9140625,
+          0.5625
+        ],
+        "centerOffset": [
+          0.0,
+          6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          27,
+          244,
+          81
+        ],
+        "margins": [
+          12,
+          27,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90625,
+          0.5625
+        ],
+        "centerOffset": [
+          0.0,
+          6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 90,
+    "enclosedTransparent": 277,
+    "faint": 523,
+    "possibleMatte": 134
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1968,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:29:40.637868+00:00"
+}
