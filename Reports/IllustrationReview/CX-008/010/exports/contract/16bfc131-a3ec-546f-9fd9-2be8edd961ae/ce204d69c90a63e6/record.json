@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "16bfc131-a3ec-546f-9fd9-2be8edd961ae",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "16bfc131-a3ec-546f-9fd9-2be8edd961ae",
+    "assetID": "illus:16bfc131-a3ec-546f-9fd9-2be8edd961ae:adult:lateral",
+    "scientificName": "Abudefduf lorenzi",
+    "commonName": "Black-tail sergeant",
+    "master": "Reports/IllustrationReview/CX-008/010/16bfc131-a3ec-546f-9fd9-2be8edd961ae/native.png",
+    "nativeSHA256": "47aeba586d0facb02d2f0f3190cb72d52873e870a9b7508f6640c3a2fcf039bd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Compare round blotch size and contrast against less distinct bars in archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/16bfc131-a3ec-546f-9fd9-2be8edd961ae/generation.json",
+    "generationSHA256": "301a5b568793d84f315b5c769d60674ffea82defc287d2b0d4a7fb94d8c8a0fa",
+    "origin": "Reports/IllustrationReview/CX-008/010/16bfc131-a3ec-546f-9fd9-2be8edd961ae/generation.json",
+    "originSHA256": "301a5b568793d84f315b5c769d60674ffea82defc287d2b0d4a7fb94d8c8a0fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ce204d69c90a63e6b9a4b08530ae395605d2a0a06dffa1e3a2075d6f7702957d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/16bfc131-a3ec-546f-9fd9-2be8edd961ae-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11444,
+  "format": "webp",
+  "sha256": "eb55e3b57b1e162bda42d5927aa8c73909d2f3efe3a93f7c1c1511c6afb248c8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          242,
+          128
+        ],
+        "margins": [
+          20,
+          11,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          15,
+          236,
+          126
+        ],
+        "margins": [
+          22,
+          15,
+          20,
+          14
+        ],
+        "occupancy": [
+          0.8359375,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          16,
+          235,
+          125
+        ],
+        "margins": [
+          23,
+          16,
+          21,
+          15
+        ],
+        "occupancy": [
+          0.828125,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 41,
+    "enclosedTransparent": 439,
+    "faint": 702,
+    "possibleMatte": 235
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0716,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:15.644856+00:00"
+}

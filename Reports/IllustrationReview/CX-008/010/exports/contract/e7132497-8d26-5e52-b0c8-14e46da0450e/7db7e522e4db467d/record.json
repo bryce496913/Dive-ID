@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e7132497-8d26-5e52-b0c8-14e46da0450e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e7132497-8d26-5e52-b0c8-14e46da0450e",
+    "assetID": "illus:e7132497-8d26-5e52-b0c8-14e46da0450e:adult:lateral",
+    "scientificName": "Abudefduf sparoides",
+    "commonName": "False-eye sergeant",
+    "master": "Reports/IllustrationReview/CX-008/010/e7132497-8d26-5e52-b0c8-14e46da0450e/native.png",
+    "nativeSHA256": "6b98fcbcd8b0397220cadd4863fe018259e773b3da6bc2a5e8614a479242770f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Unbarred and spotted. Verify tail translucency, spot shape and lower fin length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/e7132497-8d26-5e52-b0c8-14e46da0450e/generation.json",
+    "generationSHA256": "e3ac005dbc254bfd06e195580c6168d9b7accc64d358a963b355ba87917e2d7a",
+    "origin": "Reports/IllustrationReview/CX-008/010/e7132497-8d26-5e52-b0c8-14e46da0450e/generation.json",
+    "originSHA256": "e3ac005dbc254bfd06e195580c6168d9b7accc64d358a963b355ba87917e2d7a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7db7e522e4db467d793416ce5bd3abf47bcaeb03ac662425ae83d984feee2f60",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/e7132497-8d26-5e52-b0c8-14e46da0450e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11720,
+  "format": "webp",
+  "sha256": "b60ae9a17ba6dd0adb1d9b6a0a93895bd8e318b8178b80c25a264f3ac6c3668a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          131
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.8828125,
+          0.851063829787234
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          240,
+          129
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          238,
+          128
+        ],
+        "margins": [
+          19,
+          15,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 15,
+    "enclosedTransparent": 509,
+    "faint": 755,
+    "possibleMatte": 292
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.17,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:17.436403+00:00"
+}

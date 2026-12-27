@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "80770b88-64ff-5c99-8170-44b896dae9e5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "80770b88-64ff-5c99-8170-44b896dae9e5",
+    "assetID": "illus:80770b88-64ff-5c99-8170-44b896dae9e5:adult:lateral",
+    "scientificName": "Acanthochromis polyacanthus",
+    "commonName": "Spiny chromis",
+    "master": "Reports/IllustrationReview/CX-008/010/80770b88-64ff-5c99-8170-44b896dae9e5/native.png",
+    "nativeSHA256": "af6944d67b8421895950068b8bf947ef222088ca51cb90888bdec3a00950f46e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Silhouette consistent. Verify dorsal spine count and green cast against adult phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/80770b88-64ff-5c99-8170-44b896dae9e5/generation.json",
+    "generationSHA256": "d9468a24460bcb80492935b5c45146d9dde23c1423dfdfcb48f5d7a4608d3b6f",
+    "origin": "Reports/IllustrationReview/CX-008/010/80770b88-64ff-5c99-8170-44b896dae9e5/generation.json",
+    "originSHA256": "d9468a24460bcb80492935b5c45146d9dde23c1423dfdfcb48f5d7a4608d3b6f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27cf65423f99c7ce1e84d72c44538e41ff08b844752505732635352148be9d4a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      13,
+      1756,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 564,
+  "path": "display/80770b88-64ff-5c99-8170-44b896dae9e5-illus-adult-lateral-r1.webp",
+  "bytes": 130794,
+  "format": "webp",
+  "sha256": "c773c3f453cc4a1dfa47b41508c02c8539f991d208b0906987b2ca91038bb4c3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          45,
+          976,
+          510
+        ],
+        "margins": [
+          47,
+          45,
+          48,
+          54
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.824468085106383
+        ],
+        "centerOffset": [
+          -0.5,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          47,
+          968,
+          508
+        ],
+        "margins": [
+          78,
+          47,
+          56,
+          56
+        ],
+        "occupancy": [
+          0.869140625,
+          0.8173758865248227
+        ],
+        "centerOffset": [
+          11.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          49,
+          966,
+          507
+        ],
+        "margins": [
+          78,
+          49,
+          58,
+          57
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8120567375886525
+        ],
+        "centerOffset": [
+          10.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 99,
+    "outsideLargest": 292,
+    "enclosedTransparent": 2576,
+    "faint": 8848,
+    "possibleMatte": 5475
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1174,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:18.696433+00:00"
+}

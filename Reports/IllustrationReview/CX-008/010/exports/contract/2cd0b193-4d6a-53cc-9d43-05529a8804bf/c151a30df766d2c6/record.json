@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2cd0b193-4d6a-53cc-9d43-05529a8804bf",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2cd0b193-4d6a-53cc-9d43-05529a8804bf",
+    "assetID": "illus:2cd0b193-4d6a-53cc-9d43-05529a8804bf:adult:lateral",
+    "scientificName": "Abudefduf sordidus",
+    "commonName": "Blackspot sergeant",
+    "master": "Reports/IllustrationReview/CX-008/010/2cd0b193-4d6a-53cc-9d43-05529a8804bf/native.png",
+    "nativeSHA256": "24a1325c9a8bdb6114702349385addd65f71de29458e4b8adf467eb918095d96",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "High saddle distinct from lorentzi. Check bar contrast and anal tip."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/2cd0b193-4d6a-53cc-9d43-05529a8804bf/generation.json",
+    "generationSHA256": "46e64ddc63e5c2d51bdcb52d216098aa99d3e19f28042ce7ab12cb0c67b585e1",
+    "origin": "Reports/IllustrationReview/CX-008/010/2cd0b193-4d6a-53cc-9d43-05529a8804bf/generation.json",
+    "originSHA256": "46e64ddc63e5c2d51bdcb52d216098aa99d3e19f28042ce7ab12cb0c67b585e1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c151a30df766d2c642252f4630670046ab05f8aa37246c5dfbec37a2267cd24d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/2cd0b193-4d6a-53cc-9d43-05529a8804bf-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11834,
+  "format": "webp",
+  "sha256": "d8828f19c4125b0f11fa92564089a37d3ad24ddb82daf8ee1243f600b3d5e550",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          10,
+          242,
+          129
+        ],
+        "margins": [
+          21,
+          10,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8561151079136691
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          11,
+          240,
+          127
+        ],
+        "margins": [
+          24,
+          11,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.84375,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          13,
+          239,
+          126
+        ],
+        "margins": [
+          24,
+          13,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 18,
+    "enclosedTransparent": 448,
+    "faint": 692,
+    "possibleMatte": 197
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9955,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:16.827066+00:00"
+}
