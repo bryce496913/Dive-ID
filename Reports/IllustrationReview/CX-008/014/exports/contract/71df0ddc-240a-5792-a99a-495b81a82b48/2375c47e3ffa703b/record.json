@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "71df0ddc-240a-5792-a99a-495b81a82b48",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "71df0ddc-240a-5792-a99a-495b81a82b48",
+    "assetID": "illus:71df0ddc-240a-5792-a99a-495b81a82b48:adult:lateral",
+    "scientificName": "Chrysiptera hemicyanea",
+    "commonName": "Azure demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/71df0ddc-240a-5792-a99a-495b81a82b48/native.png",
+    "nativeSHA256": "ef899cd2fbf47bf9487a7b6cb5a1f28ad2f1afe642020f9cc12a2d1b766e0469",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check forward limit of yellow belly and blue margin near upper tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/71df0ddc-240a-5792-a99a-495b81a82b48/generation.json",
+    "generationSHA256": "77a25dd871d3a5c0e96188f24655b9d9cc05663e370a89a2decd8ebe8a699d71",
+    "origin": "Reports/IllustrationReview/CX-008/014/71df0ddc-240a-5792-a99a-495b81a82b48/generation.json",
+    "originSHA256": "77a25dd871d3a5c0e96188f24655b9d9cc05663e370a89a2decd8ebe8a699d71"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2375c47e3ffa703bfd15354aefc8a0bfbc8a341fcf288cc323a2fdfc0af586f5",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/71df0ddc-240a-5792-a99a-495b81a82b48-illus-adult-lateral-r1.webp",
+  "bytes": 142304,
+  "format": "webp",
+  "sha256": "951821ba073347f3b784be95d70b250563e78c7eb620f0f4f219634ec362bb4e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          68,
+          47,
+          978,
+          509
+        ],
+        "margins": [
+          68,
+          47,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          11.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          85,
+          53,
+          976,
+          505
+        ],
+        "margins": [
+          85,
+          53,
+          48,
+          56
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.8057040998217468
+        ],
+        "centerOffset": [
+          18.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          54,
+          975,
+          504
+        ],
+        "margins": [
+          85,
+          54,
+          49,
+          57
+        ],
+        "occupancy": [
+          0.869140625,
+          0.8021390374331551
+        ],
+        "centerOffset": [
+          18.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 100,
+    "outsideLargest": 337,
+    "enclosedTransparent": 2162,
+    "faint": 7599,
+    "possibleMatte": 595
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5311,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:14.661767+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2cc92e8b-bd75-5417-bbff-59e56e1993cf",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2cc92e8b-bd75-5417-bbff-59e56e1993cf",
+    "assetID": "illus:2cc92e8b-bd75-5417-bbff-59e56e1993cf:adult:lateral",
+    "scientificName": "Chrysiptera springeri",
+    "commonName": "Springer's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/2cc92e8b-bd75-5417-bbff-59e56e1993cf/native.png",
+    "nativeSHA256": "03ae5a49512690c88af4f818d0df334a8152324dbce5bfa982c4d6b19d320033",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Streaks more linear and sparse than source. Verify regional form and contrast on device."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/2cc92e8b-bd75-5417-bbff-59e56e1993cf/generation.json",
+    "generationSHA256": "e2b9929cee0149b032851e63138573f7cffb54c66f52dd8acce5f6dc00e9af53",
+    "origin": "Reports/IllustrationReview/CX-008/014/2cc92e8b-bd75-5417-bbff-59e56e1993cf/generation.json",
+    "originSHA256": "e2b9929cee0149b032851e63138573f7cffb54c66f52dd8acce5f6dc00e9af53"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7c160226309ea063203c97b0b2e4801d98503eb6e136221bdd423e0ae729161e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      12,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 554,
+  "path": "display/2cc92e8b-bd75-5417-bbff-59e56e1993cf-illus-adult-lateral-r1.webp",
+  "bytes": 114028,
+  "format": "webp",
+  "sha256": "4e1e9e3d5e2999a7020897f825021bff14f2da4d2f77fbe4228dea09c36c91a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          74,
+          45,
+          972,
+          502
+        ],
+        "margins": [
+          74,
+          45,
+          52,
+          52
+        ],
+        "occupancy": [
+          0.876953125,
+          0.8249097472924187
+        ],
+        "centerOffset": [
+          11.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          94,
+          47,
+          940,
+          499
+        ],
+        "margins": [
+          94,
+          47,
+          84,
+          55
+        ],
+        "occupancy": [
+          0.826171875,
+          0.8158844765342961
+        ],
+        "centerOffset": [
+          5.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          48,
+          939,
+          498
+        ],
+        "margins": [
+          95,
+          48,
+          85,
+          56
+        ],
+        "occupancy": [
+          0.82421875,
+          0.8122743682310469
+        ],
+        "centerOffset": [
+          5.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 306,
+    "outsideLargest": 1542,
+    "enclosedTransparent": 2057,
+    "faint": 8365,
+    "possibleMatte": 3732
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2811,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:15.652537+00:00"
+}

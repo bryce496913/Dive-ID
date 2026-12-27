@@ -1,0 +1,185 @@
+{
+  "id": "1aba09ac-cfb2-5c6b-b797-9ea99f96561d",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "16420219855d4b5b74d8ed6c14f43f3aff97e3c14146dd94a3685b6ca03c3a38",
+      "usage": "standard candidate",
+      "processingID": "c260e7c3789046996a3eddd72d75667512e7a3148d5802f1c78cb46b2daedcf8",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/014/exports/contract/1aba09ac-cfb2-5c6b-b797-9ea99f96561d/c260e7c378904699/display/1aba09ac-cfb2-5c6b-b797-9ea99f96561d-illus-adult-lateral-r1.webp",
+      "bytes": 123182,
+      "size": [
+        1024,
+        563
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "bcc6e867f9b84f4b56d71f1ea2118745cef93fd1143391308a886b9e9f438220",
+      "usage": "standard candidate",
+      "processingID": "67011ee3c6b4fa02a00b85186e6936a9468a6f21abbee6454ca29e169c15fba0",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/014/exports/contract/1aba09ac-cfb2-5c6b-b797-9ea99f96561d/67011ee3c6b4fa02/thumbnails/1aba09ac-cfb2-5c6b-b797-9ea99f96561d-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12026,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "1aba09ac-cfb2-5c6b-b797-9ea99f96561d",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "1aba09ac-cfb2-5c6b-b797-9ea99f96561d",
+      "assetID": "illus:1aba09ac-cfb2-5c6b-b797-9ea99f96561d:adult:lateral",
+      "scientificName": "Chromis xouthos",
+      "commonName": "Yellow-brown chromis",
+      "master": "Reports/IllustrationReview/CX-008/014/1aba09ac-cfb2-5c6b-b797-9ea99f96561d/native.png",
+      "nativeSHA256": "fdcb24e2d8ac90bace22d38b4d06bab40dd4d6dcc98751efc3fa5dceb55ca82c",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Verify deeper amber body and extent of grey on rear dorsal."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/014/1aba09ac-cfb2-5c6b-b797-9ea99f96561d/generation.json",
+      "generationSHA256": "e0b4bfc6fb35443f7bc3a24ee8ff797e7ddf4321580c815a4b1cbbce0aa4edbb",
+      "origin": "Reports/IllustrationReview/CX-008/014/1aba09ac-cfb2-5c6b-b797-9ea99f96561d/generation.json",
+      "originSHA256": "e0b4bfc6fb35443f7bc3a24ee8ff797e7ddf4321580c815a4b1cbbce0aa4edbb"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1987069,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            4,
+            1746,
+            887
+          ],
+          "margins": [
+            0,
+            4,
+            28,
+            0
+          ],
+          "occupancy": [
+            0.9842164599774521,
+            0.9954904171364148
+          ],
+          "centerOffset": [
+            -14.0,
+            2.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            65,
+            12,
+            1743,
+            877
+          ],
+          "margins": [
+            65,
+            12,
+            31,
+            10
+          ],
+          "occupancy": [
+            0.9458850056369785,
+            0.9751972942502819
+          ],
+          "centerOffset": [
+            17.0,
+            1.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            66,
+            13,
+            1741,
+            876
+          ],
+          "margins": [
+            66,
+            13,
+            33,
+            11
+          ],
+          "occupancy": [
+            0.9441939120631342,
+            0.9729425028184893
+          ],
+          "centerOffset": [
+            16.5,
+            1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 81,
+      "opaqueEdge": 0,
+      "components": 849,
+      "outsideLargest": 2352,
+      "enclosedTransparent": 3029,
+      "faint": 27423,
+      "possibleMatte": 5212
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "014",
+  "processed": "2026-12-27",
+  "scientificReview": "Verify deeper amber body and extent of grey on rear dorsal.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "1aba09ac-cfb2-5c6b-b797-9ea99f96561d",
+    "revision": 1,
+    "text": "Golden-brown fish with a yellow forked tail, pale chin and grey pelvic fin.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "fdcb24e2d8ac90bace22d38b4d06bab40dd4d6dcc98751efc3fa5dceb55ca82c",
+    "hashes": [
+      "16420219855d4b5b74d8ed6c14f43f3aff97e3c14146dd94a3685b6ca03c3a38",
+      "bcc6e867f9b84f4b56d71f1ea2118745cef93fd1143391308a886b9e9f438220"
+    ]
+  }
+}
