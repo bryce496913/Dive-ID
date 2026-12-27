@@ -40,6 +40,8 @@ struct EvidenceWeights: Sendable {
     var wording = 1.0
     /// How much whole-body traits count for a juvenile without a juvenile record.
     var unknownJuvenile = 0.45
+    /// Whether a known body colour counts for more than one listed somewhere on the animal.
+    var usesBodyColors = true
     static let standard = EvidenceWeights()
 }
 
@@ -127,6 +129,9 @@ struct SpeciesEvidenceRanker: Sendable {
         for item in prepared.query.observations { structural(item, prepared, profile, index, &result) }
         // One real form is compared, the best of those the stated life stage allows.
         let stages = prepared.query.lifeStages
+        // Another form than the usual one needs a little more to be preferred. Where only the forms
+        // are described (a parrotfish's phases), they are what a diver usually sees.
+        let hasUsualLook = profile.appearances[0].hasColors || !profile.appearances[0].patterns.isEmpty || !profile.appearances[0].regional.isEmpty || !weights.usesBodyColors
         var best: (index: Int, items: [EvidenceContribution], unrecorded: [String], total: Double)? = nil
         for (offset, appearance) in profile.appearances.enumerated() {
             if let stage = appearance.lifeStage, !stages.isEmpty, !stages.contains(stage) { continue }
@@ -136,7 +141,7 @@ struct SpeciesEvidenceRanker: Sendable {
                 // The main record describes adults; a juvenile may look different.
                 items = items.map { EvidenceContribution(kind: $0.kind, summary: $0.summary, value: $0.value * weights.unknownJuvenile, source: $0.source) }
             }
-            let total = items.reduce(0) { $0 + $1.value } - (offset > 0 && stages.isEmpty ? 0.35 : 0) + (offset > 0 && !stages.isEmpty ? 0.3 : 0)
+            let total = items.reduce(0) { $0 + $1.value } - (offset > 0 && stages.isEmpty && hasUsualLook ? 0.35 : 0) + (offset > 0 && !stages.isEmpty ? 0.3 : 0)
             if best == nil || total > best!.total { best = (offset, items, unrecorded, total) }
         }
         if let best {
@@ -269,13 +274,18 @@ struct SpeciesEvidenceRanker: Sendable {
         case .color(let color, let region, let isEdge):
             // Records list one to seven colours without saying which stand out: the more
             // listed, the less each one says.
-            let colorCount = Double(max(1, look.colors.colors.count)), hit = max(0.5, 1.08 / colorCount.squareRoot().squareRoot() / (1 + 0.07 * (colorCount - 1)))
+            func certainty(_ colors: ColorSet) -> Double { let count = Double(max(1, colors.colors.count)); return max(0.5, 1.08 / count.squareRoot().squareRoot() / (1 + 0.07 * (count - 1))) }
+            let colorCount = Double(max(1, look.colors.colors.count)), hit = certainty(look.colors)
             let listed = color.fit(look.colors)
             if region == .body, !isEdge {
                 let named = color.fit(look.nameColors)
                 guard item.isPresent else { if listed >= 0.9 { add(.color, color.words, -1.1, .recordField) }; return }
                 if named >= 0.75, named >= listed || colorCount > 2 {
                     add(.color, color.words, max(ratio(fit: named, share: share, hit: 0.9), listed > 0 ? ratio(fit: listed, share: share, hit: hit) : 0) , look.hasColors && listed >= 0.75 ? .recordField : .nameDerived)
+                } else if weights.usesBodyColors, !look.bodyColors.isEmpty, case let own = color.fit(look.bodyColors), own >= listed || listed >= 0.75 {
+                    // A source gives the body's own colour: that is what "a yellow fish" means.
+                    let isBody = own >= listed * 0.6
+                    add(.color, isBody && own > 0 && own < 0.6 ? Self.nearSummary(color, look.bodyColors, nil) : color.words, ratio(fit: isBody ? own : listed * 0.6, share: share, hit: isBody ? certainty(look.bodyColors) : hit), isBody ? .supplement : .recordField)
                 } else if look.hasColors {
                     // The record puts this colour only on the tail, a fin or the markings.
                     let isElsewhere = listed >= 0.75 && !color.main.isDisjoint(with: elsewhere(look)) && colorCount > 1

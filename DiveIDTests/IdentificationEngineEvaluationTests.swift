@@ -42,6 +42,11 @@ final class IdentificationEngineEvaluationTests: XCTestCase {
         case "evidence-text-50": EvidenceIdentificationEngine(policy: .textMatches(limit: 50))
         case "evidence-text-200": EvidenceIdentificationEngine(policy: .textMatches(limit: 200))
         case "evidence-text-traits-200": EvidenceIdentificationEngine(policy: .textAndTraits(limit: 200))
+        // The enrichment, without the rule that a known body colour counts for more.
+        case "evidence-listed-colours":
+            { var weights = EvidenceWeights.standard; weights.usesBodyColors = false; return EvidenceIdentificationEngine(ranker: SpeciesEvidenceRanker(weights: weights)) }()
+        // The same engine on the species records alone, as before CC-006.
+        case "evidence-records-only": RecordsOnlyEngine()
         // "evidence-wording-1.5": the same engine with another weight on the record's wording.
         case let name where name.hasPrefix("evidence-wording-"):
             Double(name.dropFirst("evidence-wording-".count)).map { value in
@@ -49,6 +54,16 @@ final class IdentificationEngineEvaluationTests: XCTestCase {
                 return EvidenceIdentificationEngine(ranker: SpeciesEvidenceRanker(weights: weights))
             }
         default: nil
+        }
+    }
+
+    /// Leaves the enrichment out. The stripped pack is kept, so its preparation is timed once.
+    private actor RecordsOnlyEngine: DescriptionSearching {
+        private var stripped: OfflineIdentificationPack?
+        func search(description: String, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
+            let own = stripped ?? OfflineIdentificationPack(metadata: pack.metadata, profiles: pack.profiles, persistentContentKey: pack.persistentContentKey)
+            stripped = own
+            return try await EvidenceIdentificationEngine().search(description: description, pack: own)
         }
     }
 

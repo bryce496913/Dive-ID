@@ -103,15 +103,19 @@ struct OfflineIdentificationPack: Sendable, Hashable {
     /// of its bytes>": the same for a pack, its regions and its Release subset. A photo
     /// reference index records the value it was built from (Tools/PhotoIndex).
     let photoReferenceVersion: String?
+    /// What sources add to the records for the description search; `.none` when there is nothing.
+    let enrichment: SpeciesEnrichment
 
     init(metadata: OfflineIdentificationPackMetadata, profiles: [LocalSpeciesProfile], persistentContentKey: String? = nil,
-         photoReferenceVersion: String? = nil) {
+         photoReferenceVersion: String? = nil, enrichment: SpeciesEnrichment = .none) {
         self.metadata = metadata
         self.profiles = profiles
         self.persistentContentKey = persistentContentKey
         self.photoReferenceVersion = photoReferenceVersion
+        self.enrichment = enrichment
         var hasher = Hasher()
         hasher.combine(profiles)
+        hasher.combine(enrichment.version)
         contentFingerprint = hasher.finalize()
         groupNames = Self.groupNames(in: profiles)
     }

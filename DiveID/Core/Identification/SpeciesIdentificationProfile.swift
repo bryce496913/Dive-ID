@@ -7,13 +7,15 @@ enum TraitSource: String, Codable, Sendable, Comparable {
     case recordField
     /// A phrase of the record ("Yellow tail."), read by the observation parser.
     case recordText
+    /// A located statement of a source, added beside the record (`SpeciesEnrichment`).
+    case supplement
     /// A colour or marking in the species' own name ("Yellowtail …").
     case nameDerived
     /// General knowledge of the family or genus (`MarineGroups`), not reviewed per species.
     case groupKnowledge
 
     var trust: Double {
-        switch self { case .recordField, .recordText: 1; case .nameDerived: 0.9; case .groupKnowledge: 0.6 }
+        switch self { case .recordField, .recordText: 1; case .supplement: 0.95; case .nameDerived: 0.9; case .groupKnowledge: 0.6 }
     }
     static func < (a: TraitSource, b: TraitSource) -> Bool { a.trust < b.trust }
 }
@@ -21,7 +23,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 1
+    static let version = 2
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -42,6 +44,9 @@ struct SpeciesIdentificationProfile: Sendable {
         var colors: ColorSet = []
         /// Whole-animal colours only its name gives.
         var nameColors: ColorSet = []
+        /// The colours of the body itself, where a source tells them from those of the parts and
+        /// markings; empty is unknown. The rest of `colors` is then somewhere else on the animal.
+        var bodyColors: ColorSet = []
         var regional: [RegionalColor] = []
         var patterns: [Pattern] = []
         var hasColors: Bool { !colors.isEmpty }
@@ -99,7 +104,7 @@ struct SpeciesProfileIndex: Sendable {
     let logSizes: [Double]
 
     init(pack: OfflineIdentificationPack) {
-        let builder = SpeciesProfileBuilder(records: pack.profiles)
+        let builder = SpeciesProfileBuilder(records: pack.profiles, enrichment: pack.enrichment)
         let built = pack.profiles.map { builder.profile($0) }
         profiles = built
         positions = Dictionary(built.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
@@ -163,7 +168,10 @@ final class SpeciesProfileBuilder {
     /// Families of genera that some records leave out, from the records that give them.
     private let familyOfGenus: [String: String]
 
-    init(records: [LocalSpeciesProfile]) {
+    private let enrichment: SpeciesEnrichment
+
+    init(records: [LocalSpeciesProfile], enrichment: SpeciesEnrichment = .none) {
+        self.enrichment = enrichment
         familyOfGenus = records.reduce(into: [:]) { families, record in
             if let family = record.taxonomy?.family { families[Self.genus(record)] = family }
         }
@@ -228,6 +236,7 @@ final class SpeciesProfileBuilder {
             // A variant that only records where it lives has no look to compare.
             if appearance.hasColors || !appearance.regional.isEmpty || !appearance.patterns.isEmpty { result.appearances.append(appearance) }
         }
+        for form in enrichment.forms[record.id] ?? [] { add(form, to: &result) }
 
         for group in groups {
             result.groupShapes.formUnion(group.shapes); result.groupFeatures.formUnion(FeatureSet(group.features + group.defining)); result.definingFeatures.formUnion(FeatureSet(group.defining))
@@ -251,6 +260,32 @@ final class SpeciesProfileBuilder {
         result.regions = Set(record.regions); result.subregions = Set(record.subregions)
         result.familiarity = Self.familiarity(record)
         return result
+    }
+
+    /// Adds what a source says beside the record. The search takes the best of the statements
+    /// about a trait, never their sum, so a trait in both the record and here counts once.
+    private func add(_ form: SpeciesEnrichment.Form, to profile: inout SpeciesIdentificationProfile) {
+        // Where any form lives, and how, is where the species can be met.
+        profile.habitats.formUnion(form.habitats); profile.behaviors.formUnion(form.behaviors)
+        let stage: SpeciesLifeStage?
+        if form.form == "main" { stage = nil } else if let known = SpeciesLifeStage(rawValue: form.form) { stage = known } else { return }
+        let colors = form.colors.compactMap(SpeciesEnrichment.color), patterns = form.patterns.compactMap(SpeciesEnrichment.pattern)
+        if stage == nil {
+            for feature in form.features { if let known = SpeciesEnrichment.features[feature] { profile.features.insert(FeatureSet(known)) } }
+            profile.shapes.formUnion(form.shapes.compactMap { SpeciesEnrichment.shapes[$0] })
+        }
+        guard !(colors.isEmpty && patterns.isEmpty) else { return }
+        let index: Int
+        if let known = profile.appearances.firstIndex(where: { $0.lifeStage == stage }) { index = known } else {
+            index = profile.appearances.count
+            profile.appearances.append(.init(lifeStage: stage))
+        }
+        profile.appearances[index].add(colors: colors, patterns: patterns, superseded: form.superseded.compactMap(SpeciesEnrichment.color))
+        if let stage, profile.appearances[index].variant == nil {
+            let look = profile.appearances[index]
+            profile.appearances[index].variant = SpeciesAppearanceVariant(id: form.form, lifeStage: stage, colors: look.colors.colors.map(\.name), markings: [], bodyShapes: [],
+                minimumSizeCentimeters: nil, maximumSizeCentimeters: nil, description: "", distinguishingFeatures: [])
+        }
     }
 
     private static let featureOfMarking: [String: AnatomyFeature] = ["spines": .longSpines, "barbels": .barbels, "teeth": .bigTeeth, "beak": .beak, "shell": .shell]
@@ -302,5 +337,27 @@ final class SpeciesProfileBuilder {
         if let shallowest = record.minimumDepthMeters, shallowest > 60 { value -= 0.8 }
         if record.regionalOccurrence == .rare { value -= 0.5 }
         return value
+    }
+}
+
+private extension SpeciesIdentificationProfile.Appearance {
+    mutating func add(colors facts: [SpeciesEnrichment.ColorFact], patterns added: [SpeciesIdentificationProfile.Pattern], superseded: [SpeciesEnrichment.ColorFact]) {
+        regional.removeAll { fact in fact.source == .recordText && !fact.isEdge && superseded.contains { $0.region == fact.region && $0.colors == fact.colors } }
+        let isUnknown = !hasColors
+        var body = ColorSet(), upper = ColorSet(), all = ColorSet()
+        for fact in facts {
+            switch fact.region {
+            case nil: all.formUnion(fact.colors)
+            case .body? where !fact.isEdge: body.formUnion(fact.colors)
+            case let region?:
+                regional.append(.init(region: region, colors: fact.colors, isEdge: fact.isEdge, source: .supplement))
+                if [.back, .side].contains(region) { upper.formUnion(fact.colors) }
+                if isUnknown, ![.eye, .mouth].contains(region) { all.formUnion(fact.colors) }
+            }
+        }
+        patterns += added
+        if isUnknown { all.formUnion(added.reduce(into: ColorSet()) { $0.formUnion($1.colors) }) }
+        bodyColors = body.isEmpty ? upper : body
+        colors.formUnion(all.union(bodyColors))
     }
 }
