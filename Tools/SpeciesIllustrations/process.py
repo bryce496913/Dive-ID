@@ -23,6 +23,41 @@ from AssetContract.contract import file_errors
 REPORT = PACK.parent/'CX-006'
 CONFIG = Path(__file__).with_name('processing.json')
 ENGINE = 'cx006.1'
+# Review decisions do not alter the pixel recipe or historical file identities.
+POLICY = load(CONFIG.with_name('review_policy.json'))
+
+
+def native_review(edge):
+    if edge >= POLICY['preferredNative']:
+        return 'meets preference'
+    if edge >= POLICY['firstReviewMinimum']:
+        return 'individual exception review'
+    return 'separate native detail review'
+
+
+def profile_review(profile):
+    if profile == POLICY['standard']:
+        return 'standard candidate'
+    if profile == POLICY['reducedAfterVisualReview']:
+        return 'reduced storage pending visual review'
+    if profile == POLICY['experimentalIntermediate']:
+        return 'experimental only, exclude from app'
+    return 'comparison only'
+
+
+def review_output(entry):
+    """Reassess the presentation rule without changing the frozen measurement."""
+    r = entry['source']
+    rules = load(DEFAULT/'composition-rules.json')
+    original = rules['groups'][r['group']]['presentationGroup']
+    group = POLICY['presentationByAsset'].get(r['assetID'],original)
+    findings = list(entry['issues'])
+    if group != original:
+        ratio = rules['ratios'][group]
+        findings = [issue for issue in findings if issue!='group aspect ratio']
+        if ratio and not ratio[0]<=entry['width']/entry['height']<=ratio[1]:
+            findings.append('group aspect ratio')
+    return dict(presentationGroup=group,issues=findings)
 
 
 def pilot_records():
@@ -252,6 +287,8 @@ def run(rows,profiles,keys,out,mode='process',dry=False,cfg=None):
                 if counts[str(r.get(field))]>1:
                     raise ValueError('Duplicate or conflicting '+field)
             im,result['inspection'] = ingest(r,cfg,None if dry or mode=='inspect' else out,mode=='validate')
+            result['decision'] = POLICY['decision']
+            result['nativeReview'] = native_review(max(im.size))
             for profile in profiles:
                 spec = cfg['profiles'][profile]
                 if profile=='current':
@@ -266,7 +303,9 @@ def run(rows,profiles,keys,out,mode='process',dry=False,cfg=None):
                     else:
                         entry = render(im,r,cfg,profile,key,out,mode=='validate')
                         result['outputs'].append(dict(profile=profile,key=key,sha256=entry['sha256'],
-                                                      processingID=entry['processingID'],issues=entry['issues']))
+                                                      usage=profile_review(profile),
+                                                      processingID=entry['processingID'],
+                                                      historicalIssues=entry['issues'],**review_output(entry)))
         except Exception as exc:
             result['errors'].append(f'{type(exc).__name__}: {exc}')
         result['seconds'] = round(time.monotonic()-start,4)
@@ -278,7 +317,7 @@ if __name__=='__main__':
     parser.add_argument('mode',choices=['inspect','process','validate'])
     parser.add_argument('--records',type=Path)
     parser.add_argument('--ids',nargs='+')
-    parser.add_argument('--profiles',nargs='+',choices=list(load(CONFIG)['profiles']),default=['contract'])
+    parser.add_argument('--profiles',nargs='+',choices=list(load(CONFIG)['profiles']),default=[POLICY['standard']])
     parser.add_argument('--only',choices=['display','thumbnail','medium'])
     parser.add_argument('--dry-run',action='store_true')
     parser.add_argument('--out',type=Path,default=REPORT/'candidates')
