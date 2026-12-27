@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "37d27ff0-d026-5d15-ac64-6a6178325368",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "37d27ff0-d026-5d15-ac64-6a6178325368",
+    "assetID": "illus:37d27ff0-d026-5d15-ac64-6a6178325368:adult:lateral",
+    "scientificName": "Sphyrna mokarran",
+    "commonName": "Great hammerhead",
+    "master": "Reports/IllustrationReview/CX-008/023/37d27ff0-d026-5d15-ac64-6a6178325368/native.png",
+    "nativeSHA256": "0c18644f70017e6f05a84ec69661ef4ef96ece1f18b31eddfda5ba4a5744ba35",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five gill slits and swept dorsal visible. Verify head width, median indentation and pelvic overlap in perspective."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/37d27ff0-d026-5d15-ac64-6a6178325368/generation.json",
+    "generationSHA256": "53e2282f440e2303a2997024cda734db9623a3d20d4ba9c8d70e8aa28d5655ed",
+    "origin": "Reports/IllustrationReview/CX-008/023/37d27ff0-d026-5d15-ac64-6a6178325368/generation.json",
+    "originSHA256": "53e2282f440e2303a2997024cda734db9623a3d20d4ba9c8d70e8aa28d5655ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f542eb655d7f54805f544953a0288b22bc18e47302378846158a0470a5b12940",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2160,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/37d27ff0-d026-5d15-ac64-6a6178325368-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6174,
+  "format": "webp",
+  "sha256": "3709c004512b6160dcb4b9e7dcb181627c47367bba53a915d0df43e8eda4eeb3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          10,
+          247,
+          91
+        ],
+        "margins": [
+          11,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.801980198019802
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          12,
+          245,
+          89
+        ],
+        "margins": [
+          13,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          13,
+          13,
+          244,
+          88
+        ],
+        "margins": [
+          13,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 10,
+    "enclosedTransparent": 442,
+    "faint": 650,
+    "possibleMatte": 161
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2689,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:33:18.623164+00:00"
+}

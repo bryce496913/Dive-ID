@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "10c186b3-0d15-527d-a65b-e2c5d43ba438",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "10c186b3-0d15-527d-a65b-e2c5d43ba438",
+    "assetID": "illus:10c186b3-0d15-527d-a65b-e2c5d43ba438:adult:dorsal",
+    "scientificName": "Glaucostegus cemiculus",
+    "commonName": "Blackchin guitarfish",
+    "master": "Reports/IllustrationReview/CX-008/023/10c186b3-0d15-527d-a65b-e2c5d43ba438/native.png",
+    "nativeSHA256": "e262d09427a05a73fe46f55daef06f60cd7f30baf7207ed3ca08b3def4dd5fe4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Two dorsals present. Check sideways projection in dorsal view and snout to disc ratio."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/10c186b3-0d15-527d-a65b-e2c5d43ba438/generation.json",
+    "generationSHA256": "0383ab943c90bdd0427840898248e7ea415d25d0952d685fd7cd8bf160e50eb2",
+    "origin": "Reports/IllustrationReview/CX-008/023/10c186b3-0d15-527d-a65b-e2c5d43ba438/generation.json",
+    "originSHA256": "0383ab943c90bdd0427840898248e7ea415d25d0952d685fd7cd8bf160e50eb2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8f8cec4594b2658e6a1a6fde4bd372955517d03b231efc1a725c26255e3a0a84",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      724,
+      2139
+    ],
+    "pad": 106
+  },
+  "width": 408,
+  "height": 1024,
+  "path": "display/10c186b3-0d15-527d-a65b-e2c5d43ba438-illus-adult-dorsal-r1.webp",
+  "bytes": 51740,
+  "format": "webp",
+  "sha256": "858fa8584534213f4cd96a6dcf82d180431accbc5cba2faa3061a908c3d4c991",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          362,
+          978
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.7745098039215687,
+          0.91015625
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          46,
+          359,
+          976
+        ],
+        "margins": [
+          49,
+          46,
+          49,
+          48
+        ],
+        "occupancy": [
+          0.7598039215686274,
+          0.908203125
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          50,
+          49,
+          358,
+          975
+        ],
+        "margins": [
+          50,
+          49,
+          50,
+          49
+        ],
+        "occupancy": [
+          0.7549019607843137,
+          0.904296875
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 7,
+    "enclosedTransparent": 1619,
+    "faint": 2580,
+    "possibleMatte": 687
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4229,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:33:19.634113+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "speciesId": "00000000-0000-0000-0000-000000000010",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d"
+    }
+  ],
+  "evidence": [
+    "00000000-0000-0000-0000-000000000010:source:1",
+    "inaturalist:photo:186469999"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAetobatus narinari (Spotted Eagle Ray), 00000000-0000-0000-0000-000000000010. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A broad ray with pale spots and a long whip-like tail.\n\nG — Biology\nadult. Broad blackish spotted eagle ray with dense irregular small white spots and rings across back and both pointed triangular wings. Projecting flattened duckbill snout clearly separate from wing leading edges, lateral eyes, spiracles, tiny dorsal near pelvic fins, extremely long slender plain dark whip tail. No blue or yellow. Tropical Atlantic archive. \nCompare against trace disc edge and spot map. Prevent short tail and added stings. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ndorsal, dorsal, head up, disc relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "b762e516475c8013117b3a38b159c1b106641a127da63def81f271146d02e328",
+  "appearanceSHA256": "4b21111145c29c48f41284a9046e1c5d01768094ea0222615fbe5fcf79a276aa",
+  "identitySHA256": "eb5bc47b90ada89997cf22bb54401de5261c314d0061d9b71ec15e6a6ff66093",
+  "promptSHA256": "b8346a4deb34b594fb23f2c74369f2d9703332cda8523ae98791b8340aad60ea",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "incomplete_taxonomy: Not recorded: family, order, taxonomicClass."
+  ],
+  "study": {
+    "speciesId": "00000000-0000-0000-0000-000000000010",
+    "scientificName": "Aetobatus narinari",
+    "commonName": "Spotted Eagle Ray",
+    "group": "ray",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Broad blackish spotted eagle ray with dense irregular small white spots and rings across back and both pointed triangular wings. Projecting flattened duckbill snout clearly separate from wing leading edges, lateral eyes, spiracles, tiny dorsal near pelvic fins, extremely long slender plain dark whip tail. No blue or yellow. Tropical Atlantic archive. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "00000000-0000-0000-0000-000000000010:source:1",
+      "inaturalist:photo:186469999"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ray"
+    }
+  },
+  "group": "ray",
+  "variant": "adult",
+  "view": "dorsal",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/00000000-0000-0000-0000-000000000010-inat-186469999.jpg",
+  "photoSHA256": "c6706c15a2599af4f3a8cf7339fce60ff4eb9150b81f7172d5683633cc210a22",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

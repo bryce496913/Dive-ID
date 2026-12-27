@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "00000000-0000-0000-0000-000000000010",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "00000000-0000-0000-0000-000000000010",
+    "assetID": "illus:00000000-0000-0000-0000-000000000010:adult:dorsal",
+    "scientificName": "Aetobatus narinari",
+    "commonName": "Spotted Eagle Ray",
+    "master": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/native.png",
+    "nativeSHA256": "884b173f178dae9c66176afe78cd35b78d0a22a714a42a8fd7b43bbbbd1de5e6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Whip shorter than disc length. Extend for intact adult presentation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/generation.json",
+    "generationSHA256": "94c84e0959a71a323b29f6cb4dc05f27480502b824ccb4475e1dfed7966119bf",
+    "origin": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/generation.json",
+    "originSHA256": "94c84e0959a71a323b29f6cb4dc05f27480502b824ccb4475e1dfed7966119bf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f7964067a8e5a3e87bf498cd4901dd79aefe145030e61ce7ac9a1019d5fd3861",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1496,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 183,
+  "path": "thumbnails/00000000-0000-0000-0000-000000000010-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 9310,
+  "format": "webp",
+  "sha256": "abfc7dffa3a48af5f9cf496fd19bf1965fd5290721cb7b72efd203e0134d55bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          35,
+          10,
+          225,
+          173
+        ],
+        "margins": [
+          35,
+          10,
+          31,
+          10
+        ],
+        "occupancy": [
+          0.7421875,
+          0.8907103825136612
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          37,
+          12,
+          223,
+          171
+        ],
+        "margins": [
+          37,
+          12,
+          33,
+          12
+        ],
+        "occupancy": [
+          0.7265625,
+          0.8688524590163934
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          38,
+          13,
+          223,
+          167
+        ],
+        "margins": [
+          38,
+          13,
+          33,
+          16
+        ],
+        "occupancy": [
+          0.72265625,
+          0.8415300546448088
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 15,
+    "enclosedTransparent": 366,
+    "faint": 613,
+    "possibleMatte": 212
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2245,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:33:19.363436+00:00"
+}
