@@ -4,6 +4,16 @@ import Foundation
 /// catalogue candidates and evidence; application presentation remains the caller's job.
 protocol DescriptionSearching: Sendable {
     func search(description: String, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult
+    /// The same search with what the diver added afterwards: "Add Details" and follow-up answers.
+    func search(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult
+}
+
+extension DescriptionSearching {
+    /// Engines that only read text get the added details as words after the description, and
+    /// don't take follow-up answers.
+    func search(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
+        try await search(description: RefinedSearchText.compose(original: description, refinement: refinement).searchText, pack: pack)
+    }
 }
 
 enum DescriptionSearchDisposition: String, Sendable, Equatable {
@@ -29,6 +39,8 @@ struct DescriptionSearchResult: Sendable {
     let retrievalLimit: Int
     /// What the evidence engine made of the description; nil from the previous engine.
     var assessment: IdentificationAssessment? = nil
+    /// What is worth asking next; nil from the previous engine and for a plain search.
+    var guidance: RefinementGuidance? = nil
     var diagnostics: DescriptionSearchDiagnostics {
         .init(
             disposition: retrievedSpeciesIDs.isEmpty ? .noRetrievedCandidates : (candidates.isEmpty ? .allCandidatesRejectedByRanker : .rankedCandidates),
@@ -254,6 +266,11 @@ struct ConfiguredDescriptionSearchEngine: DescriptionSearching {
          locateArtifacts: (@Sendable (OfflineIdentificationPackID) throws -> SemanticArtifactLocations)? = nil) {
         self.selection = selection; self.bundle = bundle; self.runtime = runtime; self.diagnostics = diagnostics
         self.weights = weights; self.locateArtifacts = locateArtifacts
+    }
+
+    func search(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
+        if selection == .evidence { return try await EvidenceIdentificationEngine().search(description: description, refinement: refinement, pack: pack) }
+        return try await search(description: RefinedSearchText.compose(original: description, refinement: refinement).searchText, pack: pack)
     }
 
     func search(description: String, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {

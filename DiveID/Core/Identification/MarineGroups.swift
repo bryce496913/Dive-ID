@@ -36,9 +36,15 @@ enum MarineGroups {
     static let parrotfishGenera: Set<String> = ["Scarus", "Sparisoma", "Chlorurus", "Cetoscarus", "Bolbometopon", "Hipposcarus", "Calotomus", "Cryptotomus", "Leptoscarus", "Nicholsina"]
     static let lionfishGenera: Set<String> = ["Pterois", "Dendrochirus", "Parapterois", "Brachypterois", "Ebosia"]
 
+    static let sharkOrRay = "shark or ray", notFish = "not a fish"
+    private static let finlessCategories: Set<String> = ["turtle", "octopus", "squid", "crustacean", "mollusk", "sea cucumber", "sea urchin", "jellyfish", "worm", "sea squirt", "horseshoe crab"]
+
     static let all: [MarineGroup] = [
         // Whole categories.
         .init(id: "fish", plural: "fishes", words: ["fish"], categories: ["fish", "seahorse", "eel"], isBroad: true),
+        // Answers to "Which was it most like?". No description is read as one of these.
+        .init(id: sharkOrRay, plural: "sharks and rays", words: [], categories: ["shark", "ray"], isBroad: true),
+        .init(id: notFish, plural: "animals that aren't fish", words: [], categories: finlessCategories, isBroad: true),
         .init(id: "shark", plural: "sharks", words: ["shark"], categories: ["shark"], features: [.bigTeeth]),
         .init(id: "ray", plural: "rays", words: ["ray", "stingray", "sting ray", "skate"], categories: ["ray"], shapes: [.flat], features: [.wings, .longTail, .whipTail], defining: [.wings], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
         .init(id: "eel", plural: "eels", words: ["eel"], categories: ["eel"], shapes: [.serpentine]),
@@ -183,6 +189,10 @@ enum MarineGroups {
         .init(id: "bird", plural: "birds", words: ["bird", "seagull", "gull", "pelican", "cormorant", "penguin", "tern", "heron"], families: ["Laridae"]),
         .init(id: "land animal", plural: "land animals", words: ["dog", "cat", "crocodile", "alligator", "frog", "toad", "monkey", "horse", "cow", "pig", "lizard", "iguana", "human", "diver", "spider"], families: ["Crocodylidae"]),
     ]
+
+    /// Animals without the fins and tail of a fish, which are never asked about them.
+    static func isFinless(_ id: String) -> Bool { finless.contains(id) }
+    private static let finless: Set<String> = finlessCategories.union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "bivalve", "abalone", "sea slug", "starfish", "feather star", "coral", "sponge", "mantis shrimp"])
 
     static let byID: [String: MarineGroup] = Dictionary(uniqueKeysWithValues: all.map { ($0.id, $0) })
 }

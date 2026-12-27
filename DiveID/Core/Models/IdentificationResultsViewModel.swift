@@ -15,11 +15,20 @@ final class IdentificationResultsViewModel {
     /// What the added clues did, for a refined search once it has run.
     private(set) var refinedText: RefinedSearchText?
     private(set) var isStartingRefinedSearch = false
+    /// Follow-up questions and answers; nil for photo searches and engines that ask none.
+    private(set) var guided: GuidedIdentificationSession?
+    /// The last answer couldn't be used; the results shown are the ones from before it.
+    private(set) var guidedError: String?
     private let service: any MarineLifeIdentificationService
     private let sessionStore: any IdentificationSessionStore
     private let catalog: any MarineSpeciesCatalogRepository
     private var loadTask: Task<Void, Never>?
     private var loadID: UUID?
+    private var updateTask: Task<Void, Never>?
+    private var updateID: UUID?
+    /// The session as it was before the answer being worked on.
+    private var beforeUpdate: GuidedIdentificationSession?
+    private var keepTask: Task<Void, Never>?
 
     init(sessionID: UUID, service: any MarineLifeIdentificationService, sessionStore: any IdentificationSessionStore, catalog: any MarineSpeciesCatalogRepository = BundleMarineSpeciesCatalogRepository()) {
         self.sessionID = sessionID
@@ -89,6 +98,7 @@ final class IdentificationResultsViewModel {
                     try checkOwnership(id)
                     photoSummary = cached.photoSummary
                     assessment = cached.assessment
+                    guided = cached.guided
                     apply(cached.matches)
                     return
                 }
@@ -110,10 +120,14 @@ final class IdentificationResultsViewModel {
                     }
                     return value
                 }
-                try await sessionStore.saveResult(.init(matches: displayed, completedAt: Date(), photoSummary: outcome.photoSummary, assessment: outcome.assessment), for: sessionID)
+                let guided = outcome.guidance.map {
+                    GuidedIdentificationSession(refinement: request.context.refinement, results: .init(matches: displayed, assessment: outcome.assessment, guidance: $0))
+                }
+                try await sessionStore.saveResult(.init(matches: displayed, completedAt: Date(), photoSummary: outcome.photoSummary, assessment: outcome.assessment, guided: guided), for: sessionID)
                 try checkOwnership(id)
                 photoSummary = outcome.photoSummary
                 assessment = outcome.assessment
+                self.guided = guided
                 apply(displayed)
             } catch is CancellationError {
                 if loadID == id { state = .idle }
@@ -174,16 +188,16 @@ final class IdentificationResultsViewModel {
     }
 
 #if DEBUG || DIVEID_INTERNAL || SWIFT_PACKAGE
-    /// The text a description search ran on; nil for photo searches and before a search has run.
+    /// The description a search ran on; nil for photo searches and before a search has run.
     var diagnosedDescription: String? {
         guard assessment != nil, case .description(let description)? = request?.source else { return nil }
-        return refinedText?.searchText ?? description
+        return description
     }
 
     /// How the results came about, worked out again when asked for. Kept only in memory while shown.
     func diagnosticsReport() async -> String {
         guard let text = diagnosedDescription, let id = request?.context.region ?? packMetadata?.id,
-              let pack = try? await catalog.loadPack(id: id), let report = try? await IdentificationDiagnostics.explain(text, pack: pack) else { return "Not available" }
+              let pack = try? await catalog.loadPack(id: id), let report = try? await IdentificationDiagnostics.explain(text, refinement: guided?.refinement ?? request?.context.refinement, session: guided, pack: pack) else { return "Not available" }
         return report
     }
 #endif
@@ -196,8 +210,8 @@ final class IdentificationResultsViewModel {
         switch state { case .loaded, .empty: return true; default: return false }
     }
 
-    /// The clues this search already used (empty for the first search).
-    var currentRefinement: SearchRefinement { request?.context.refinement ?? SearchRefinement() }
+    /// The clues this search already uses (empty for the first search), follow-up answers included.
+    var currentRefinement: SearchRefinement { (guided.map(\.refinement) ?? request?.context.refinement) ?? SearchRefinement() }
     var isRefined: Bool { request?.context.refinement != nil }
     /// The first, unrefined search in this chain.
     var rootSessionID: UUID { request?.context.refinesSessionID ?? sessionID }
@@ -221,14 +235,27 @@ final class IdentificationResultsViewModel {
         guard let request, case .description(let description) = request.source else { return SearchRefinement.Dimension.allCases }
         let candidates: [Species]
         if case .loaded(let matches) = state { candidates = matches.map(\.species) } else { candidates = [] }
-        return RefinementQuestions.order(observation: await parser.parse(description), candidates: candidates)
+        return RefinementQuestions.order(observation: await parser.parse(description), candidates: candidates, answered: Set(currentRefinement.guided.compactMap(\.refinementTopic)))
     }
 
     /// A new search: the same description, region and context, with these clues. Returns its
     /// session; nil when nothing would change or a refined search is already starting.
     func startRefinedSearch(_ refinement: SearchRefinement) async -> UUID? {
-        let wanted = refinement.isEmpty ? nil : refinement
-        guard !isStartingRefinedSearch, let request, case .description = request.source, wanted != request.context.refinement else { return nil }
+        guard !isStartingRefinedSearch, guided?.isUpdating != true, let request, case .description = request.source else { return nil }
+        let current = currentRefinement
+        guard refinement.answers != current.answers else {
+            // Only the follow-up answers were cleared: that needs no new search.
+            if refinement.guided.isEmpty, !current.guided.isEmpty { clearAnswers() }
+            return nil
+        }
+        // A detail given now is newer than a follow-up answer about the same thing.
+        var changed = refinement
+        for dimension in SearchRefinement.Dimension.allCases {
+            guard let answer = refinement.answers[dimension], answer != current.answers[dimension] else { continue }
+            let topics = RefinementReader.topics(of: dimension, answer)
+            changed.guided.removeAll { $0.refinementTopic.map(topics.contains) ?? false }
+        }
+        let wanted = changed.isEmpty ? nil : changed
         isStartingRefinedSearch = true
         defer { isStartingRefinedSearch = false }
         var context = request.context
@@ -236,6 +263,83 @@ final class IdentificationResultsViewModel {
         context.refinesSessionID = rootSessionID
         let refined = IdentificationRequest(source: request.source, context: context)
         return try? await sessionStore.createSession(for: refined, photo: nil)
+    }
+
+    /// The clues a started search really uses, which can be fewer than were on the sheet.
+    func refinement(of sessionID: UUID) async -> SearchRefinement? { try? await sessionStore.request(for: sessionID).context.refinement }
+
+    // MARK: Follow-up questions
+
+    /// Answers the question on screen. The results update in place.
+    func answer(_ response: RefinementAnswer, to topic: RefinementTopic) { update { $0.answer(response, to: topic) } }
+    func removeAnswer(_ topic: RefinementTopic) { update { $0.remove(topic) } }
+    /// Back to the results the search started with.
+    func clearAnswers() { update { $0.clear() } }
+    func changeAnswer(_ topic: RefinementTopic) { guidedError = nil; guided?.change(topic) }
+    func correctDescription(_ topic: RefinementTopic) { guidedError = nil; guided?.correct(topic) }
+    func stopChangingAnswer() { guided?.stopEditing() }
+    func dismissQuestions() { guided?.dismiss(); keepSession() }
+    func resumeQuestions() { guided?.resume(); keepSession() }
+
+    /// Finishes when the update under way does, for tests.
+    func waitForUpdate() async { await updateTask?.value }
+
+    private func update(_ change: (inout GuidedIdentificationSession) -> Bool) {
+        guard var next = guided, let request, case .description(let description) = request.source else { return }
+        let before = next, needsSearch = change(&next)
+        guidedError = nil
+        guided = next
+        // A tap while the results update changes nothing.
+        guard needsSearch else { if !next.isUpdating { showCurrent() }; return }
+        let id = UUID(), wanted = next.refinement
+        updateID = id; beforeUpdate = before
+        updateTask?.cancel()
+        var context = request.context
+        context.refinement = wanted
+        let search = IdentificationRequest(id: request.id, source: request.source, context: context, createdAt: request.createdAt)
+        updateTask = Task { [service, sessionID] in
+            do {
+                let outcome = try await service.identifyOutcome(request: search, processedPhoto: nil)
+                try Task.checkCancellation()
+                guard updateID == id, let guidance = outcome.guidance, var session = guided else { return }
+                let matches = normalized(outcome.matches).map { value in
+                    var value = value
+                    value.sourceSessionID = sessionID; value.observationDescription = description
+                    return value
+                }
+                guard session.update(.init(matches: matches, assessment: outcome.assessment, guidance: guidance), for: wanted) else { return }
+                updateID = nil; beforeUpdate = nil
+                guided = session
+                showCurrent()
+            } catch {
+                // The answer is taken back, so what is shown always matches the answers listed.
+                guard updateID == id else { return }
+                updateID = nil; beforeUpdate = nil
+                guided = before
+                if !(error is CancellationError) { guidedError = AppCopy.guidedFailed }
+            }
+        }
+    }
+
+    /// Shows the session's results, each carrying the answers in force for a save.
+    private func showCurrent() {
+        guard let guided else { return }
+        assessment = guided.current.assessment
+        let refinement = guided.recordedRefinement
+        apply(guided.current.matches.map { var match = $0; match.refinement = refinement; return match })
+        keepSession()
+    }
+
+    /// Kept with the search, so a rebuilt screen shows the same answers and results.
+    private func keepSession() {
+        guard let guided, !guided.isUpdating else { return }
+        let matches: [IdentificationMatch] = if case .loaded(let matches) = state { matches } else { [] }
+        let result = IdentificationSessionResult(matches: matches, completedAt: Date(), assessment: assessment, guided: guided)
+        let previous = keepTask
+        keepTask = Task { [sessionStore, sessionID] in
+            await previous?.value
+            try? await sessionStore.saveResult(result, for: sessionID)
+        }
     }
 
     private func apply(_ matches: [IdentificationMatch]) {
@@ -261,6 +365,10 @@ final class IdentificationResultsViewModel {
         loadID = nil
         loadTask?.cancel()
         loadTask = nil
+        updateID = nil
+        updateTask?.cancel()
+        updateTask = nil
+        if let beforeUpdate { guided = beforeUpdate; self.beforeUpdate = nil }
         if case .loading = state { state = .idle }
     }
 }

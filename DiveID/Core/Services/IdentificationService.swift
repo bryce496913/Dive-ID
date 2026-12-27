@@ -16,6 +16,8 @@ struct IdentificationOutcome: Sendable {
     var matches: [IdentificationMatch]
     var photoSummary: PhotoMatchSummary? = nil
     var assessment: IdentificationAssessment? = nil
+    /// The follow-up question for a description search; nil when none are offered at all.
+    var guidance: RefinementGuidance? = nil
 }
 
 /// What a photo search's recognizer did, shown with the results and kept for feedback.

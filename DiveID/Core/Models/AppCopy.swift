@@ -39,6 +39,22 @@ enum AppCopy {
     static let notInCatalogueMessage = "Nothing in the offline catalogue fits what you described. It may be an animal the catalogue doesn't cover yet. You can change or add details and try again."
     static let severalPlausibleSummary = "Several species fit your description about as well as each other."
     static func groupOnlySummary(_ group: String) -> String { "This fits many \(group). There isn't enough to say which one." }
+    // Follow-up questions.
+    static let notSure = "Not sure"
+    static let somethingElse = "Something else"
+    static let guidedTitle = "Help narrow it down"
+    static func guidedStop(_ stop: RefinementStop) -> String? {
+        switch stop {
+        case .named, .outsideCatalogue: nil
+        case .distinctive: "One match is well ahead. Compare it with the photos and details you remember."
+        case .noUsefulQuestion: "No more questions would help tell these apart. Compare their details."
+        case .notRecorded: "The catalogue doesn’t record enough to tell these apart with another question. Compare their details."
+        case .limitReached: "That’s enough questions for now. You can answer more if you like."
+        case .repeatedNotSure: "No problem. The matches still use everything you described."
+        case .dismissed: nil
+        }
+    }
+    static let guidedFailed = "The matches couldn’t be updated, so your last answer wasn’t used. Please try again."
     /// Photo results: the same disclaimers apply; this says what the strength means for a photo.
     static let photoMatchStrengthDisclaimer = "Match strength reflects how similar your photo looks to the reference photos, and any clues you added. It is not a probability or a confirmed identification. A photo alone never shows more than a possible match."
     static func photoCoverage(covered: Int, total: Int) -> String {

@@ -26,6 +26,9 @@ struct IdentificationAssessment: Sendable {
     let group: String?
     let parsed: ParsedDescription
 
+    /// Where an answer differs from the description, and which was used.
+    var conflicts: [ObservationConflict] { parsed.conflicts }
+
     /// One line above the results, when they are less than a clear answer.
     var summary: String? {
         switch level {
@@ -114,7 +117,7 @@ struct IdentificationConfidenceEvaluator: Sendable {
     private static let distinctive: Set<EvidenceContribution.Kind> = [.regionalColor, .pattern, .feature, .group, .shape, .color]
 
     /// 0...1 for one candidate. `rivals` are the evidence totals of the other candidates.
-    static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int) -> Double {
+    static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int, isDisputed: Bool = false) -> Double {
         if item.namesSpecies { return decisiveNames == 1 ? 0.95 : 0.7 }
         let support = item.contributions.filter { $0.value > 0.15 }, against = -item.contributions.filter { $0.value < -0.15 }.reduce(0) { $0 + $1.value }
         let evidence = max(0, item.evidence)
@@ -130,6 +133,8 @@ struct IdentificationConfidenceEvaluator: Sendable {
         // Family knowledge alone can't single out a species.
         let own = support.filter { $0.source != .groupKnowledge && $0.kind != .group }.reduce(0) { $0 + $1.value }
         if own < 2 { value = min(value, 0.6) }
+        // The description and a later answer disagree: one of them is wrong, so nothing is sure.
+        if isDisputed { value = min(value, 0.6) }
         if level == .limited { value = min(value, LocalRankingWeights.limitedConfidenceCap) }
         return max(0.05, value)
     }

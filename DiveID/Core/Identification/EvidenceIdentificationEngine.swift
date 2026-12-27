@@ -58,6 +58,27 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         try await trace(description: description, pack: pack).result
     }
 
+    /// A search with the diver's later answers, and what is worth asking next. Without answers
+    /// the results are exactly those of the description alone.
+    func search(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
+        let found = try await guidedTrace(description: description, refinement: refinement, pack: pack)
+        var result = found.trace.result
+        result.guidance = found.guidance
+        return result
+    }
+
+    func guidedTrace(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack, service: IdentificationRefinementService = .init()) async throws -> (trace: Trace, guidance: RefinementGuidance) {
+        let index = try await store.index(for: pack)
+        try Task.checkCancellation()
+        let parser = MarineObservationParser(index: index)
+        let reading = RefinementReader.read(parser.parse(description), refinement, parser: parser)
+        let trace = try await trace(description: description, reading: reading.parsed, pack: pack, comparesAnyway: true)
+        try Task.checkCancellation()
+        var guidance = service.guidance(for: trace, index: index, settled: reading.settled, setAside: reading.setAside)
+        guidance.described = reading.described
+        return (trace, guidance)
+    }
+
     /// A search with everything it worked from, for tests and developer diagnostics.
     struct Trace: Sendable {
         let result: DescriptionSearchResult
@@ -65,13 +86,20 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let information: Double
         let ranked: [SpeciesEvidence]
         let candidateCount: Int
+        /// Every species in order of evidence, for choosing questions: also when too little was
+        /// described to show any of them. Empty when no species was compared.
+        var compared: [SpeciesEvidence] = []
+        /// The description names one species.
+        var isNamed = false
     }
 
-    func trace(description: String, pack: OfflineIdentificationPack) async throws -> Trace {
+    /// `reading` replaces what is read from the description, when later answers add to it.
+    /// `comparesAnyway` ranks the species for a follow-up question even when none can be shown.
+    func trace(description: String, reading: ParsedDescription? = nil, pack: OfflineIdentificationPack, comparesAnyway: Bool = false) async throws -> Trace {
         try Task.checkCancellation()
         let index = try await store.index(for: pack)
         try Task.checkCancellation()
-        let parsed = MarineObservationParser(index: index).parse(description)
+        let parsed = reading ?? MarineObservationParser(index: index).parse(description)
         let regions = RegionCompatibilityResolver.locations(in: description)
         let analysis = DescriptionQueryAnalysis(observedRegions: regions, packRegionCompatibility: RegionCompatibilityResolver().compatibility(
             observedRegions: regions, supportedRegions: Set(pack.metadata.regionAliases)))
@@ -92,10 +120,11 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         if isOutside, decisive == 0 { return Trace(result: answer(.noSupportedMatch), parsed: parsed, information: information, ranked: [], candidateCount: 0) }
         let level = IdentificationConfidenceEvaluator.informationLevel(parsed, namesSpecies: decisive > 0)
         guard level != .insufficient || !names.isEmpty else {
-            return Trace(result: answer(.insufficientInformation), parsed: parsed, information: information, ranked: [], candidateCount: 0)
+            return Trace(result: answer(.insufficientInformation), parsed: parsed, information: information, ranked: [], candidateCount: 0,
+                         compared: comparesAnyway ? try ranker.rank(parsed, index: index) : [])
         }
 
-        let wording = ranker.weights.wording > 0 ? try await self.wording(parsed.normalized, index, pack) : [:]
+        let wording = ranker.weights.wording > 0 ? try await self.wording(parsed.wordingQuery, index, pack) : [:]
         let candidates = try await self.candidates(description, parsed, index, pack)
         let ranked = try ranker.rank(parsed, index: index, among: candidates, wording: wording)
         try Task.checkCancellation()
@@ -104,14 +133,15 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let isLookup = decisive > 0 && parsed.observations.allSatisfy { if case .group = $0.kind { return true }; return false }
         let supported = ranked.filter { $0.namesSpecies || !isLookup && $0.evidence >= 0.75 }
         guard let first = supported.first else {
-            return Trace(result: answer(.noSupportedMatch, [], ranked.map { index.profiles[$0.index].id }), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count)
+            return Trace(result: answer(.noSupportedMatch, [], ranked.map { index.profiles[$0.index].id }), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count, compared: ranked, isNamed: decisive == 1)
         }
         let shown = Array(supported.prefix(Self.resultLimit))
+        let isDisputed = parsed.conflicts.contains { !$0.isSettled }
         var previous = 1.0
         let totals = shown.map(\.total), group = Self.sharedGroup(shown, index)
         let results = shown.enumerated().map { position, item -> DescriptionSearchCandidate in
             let record = pack.profiles[item.index]
-            let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive)
+            let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive, isDisputed: isDisputed)
             // Never more confident than the result above it.
             previous = min(previous, own)
             var evidence = IdentificationExplanationBuilder.evidence(item)
@@ -124,7 +154,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
                 matchedAppearanceVariant: index.profiles[item.index].appearances[item.appearance].variant, evidence: evidence)
         }
         let outcome = Self.outcome(results, shown, group)
-        return Trace(result: answer(outcome, results, ranked.map { index.profiles[$0.index].id }, group: group?.plural), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count)
+        return Trace(result: answer(outcome, results, ranked.map { index.profiles[$0.index].id }, group: group?.plural), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count, compared: ranked, isNamed: decisive == 1)
     }
 
     /// The narrowest group the leading results share.
