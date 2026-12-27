@@ -168,7 +168,7 @@ struct SpeciesEvidenceRanker: Sendable {
             guard item.isPresent else { return denied(.group, id, has: isMember, strength: group.isBroad ? 1.5 : 4) }
             if group.isBroad {
                 // Divers call sharks and rays fish too.
-                let isNearly = !profile.groups.isDisjoint(with: ["shark", "ray"])
+                let isNearly = id == "fish" && !profile.groups.isDisjoint(with: ["shark", "ray"])
                 add(.group, id, isMember ? 0.05 : isNearly ? -0.8 : -4)
                 return
             }

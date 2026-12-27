@@ -276,6 +276,8 @@ struct IdentificationSessionResult: Sendable {
     var photoSummary: PhotoMatchSummary? = nil
     /// What the search made of a description; nil for photo searches and the previous engine.
     var assessment: IdentificationAssessment? = nil
+    /// The follow-up questions, answers and starting results of a description search.
+    var guided: GuidedIdentificationSession? = nil
 }
 
 enum LoadState<Value> {

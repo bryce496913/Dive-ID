@@ -48,7 +48,7 @@ struct RootView: View {
             )
         case .speciesDetail(let species, let match):
             SpeciesDetailView(viewModel: .init(species: species, match: match, repository: savedRepository),
-                              feedback: match?.sourceSessionID.map { FeedbackPromptViewModel(sessionID: $0, service: feedback) })
+                              feedback: (match?.refinement?.guided.isEmpty ?? true) ? match?.sourceSessionID.map { FeedbackPromptViewModel(sessionID: $0, service: feedback) } : nil)
         case .savedIdentification(let saved):
             SpeciesDetailView(viewModel: .init(saved: saved, repository: savedRepository), onSightingChanged: {
                 await router.diveLogModel(repository: savedRepository, catalog: catalogRepository).load()

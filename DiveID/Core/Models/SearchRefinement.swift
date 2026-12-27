@@ -36,17 +36,65 @@ struct SearchRefinement: Hashable, Codable, Sendable {
     enum SizeBand: String, Codable, CaseIterable, Sendable { case small, medium, large }
 
     var answers: [Dimension: Answer] = [:]
+    /// Follow-up answers from the results screen, in the order given. They are kept apart
+    /// from `answers`, and both feed the same search.
+    var guided: [GuidedAnswer] = []
 
-    var isEmpty: Bool { answers.isEmpty }
-    /// Answers that can add evidence (not "Not sure" or "None of these").
+    var isEmpty: Bool { answers.isEmpty && guided.isEmpty }
+    /// "Add Details" answers that can add evidence (not "Not sure" or "None of these").
     var hasEvidence: Bool {
         answers.values.contains { if case .notSure = $0 { return false }; if case .noneObserved = $0 { return false }; return true }
     }
 
     /// One line per answered question, in the diver's terms: "Body shape: Flat".
-    var summaryLines: [String] {
+    var summaryLines: [String] { detailLines + guided.map(\.summaryLine) }
+    /// The "Add Details" answers alone.
+    var detailLines: [String] {
         Dimension.allCases.compactMap { dimension in
             answers[dimension].map { "\(RefinementQuestions.title(dimension)): \(RefinementQuestions.describe($0, in: dimension))" }
+        }
+    }
+}
+
+extension SearchRefinement {
+    private enum CodingKeys: String, CodingKey { case answers, guided }
+    /// Saved before follow-up questions: no `guided` key. Files without follow-up answers are
+    /// written exactly as before.
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(answers: try container.decode([Dimension: Answer].self, forKey: .answers), guided: try container.decodeIfPresent([GuidedAnswer].self, forKey: .guided) ?? [])
+    }
+    func encode(to encoder: Encoder) throws {
+        var container = encoder.container(keyedBy: CodingKeys.self)
+        try container.encode(answers, forKey: .answers)
+        if !guided.isEmpty { try container.encode(guided, forKey: .guided) }
+    }
+}
+
+/// One answered follow-up question. Only what the diver chose is stored; what it means to the
+/// engine is worked out from the topic and the choice each time.
+struct GuidedAnswer: Hashable, Codable, Sendable, Identifiable {
+    /// A `RefinementTopic`. Text, so a record from a newer app still opens.
+    let topic: String
+    let response: RefinementAnswer
+    /// The choices shown, which is what "Something else" rules out.
+    var offered: [String] = []
+    /// The diver chose to correct what the description says about this.
+    var isCorrection = false
+    /// The answer as read, kept so it can still be shown if the choices change.
+    let text: String
+
+    var id: String { topic }
+    var refinementTopic: RefinementTopic? { RefinementTopic(rawValue: topic) }
+    /// "Tail colour: Yellow".
+    var summaryLine: String { "\(refinementTopic?.title ?? "Detail"): \(text)" }
+
+    init(_ topic: RefinementTopic, _ response: RefinementAnswer, offered: [String] = [], isCorrection: Bool = false) {
+        self.topic = topic.rawValue; self.response = response; self.offered = offered; self.isCorrection = isCorrection
+        text = switch response {
+        case .option(let key): topic.choice(key)?.label ?? key
+        case .somethingElse: AppCopy.somethingElse
+        case .notSure: AppCopy.notSure
         }
     }
 }
@@ -151,10 +199,12 @@ enum RefinementQuestions {
     /// last. Among the rest, one whose answer would split the current candidates comes first
     /// (more distinct catalogue values among them, more useful); ties keep the fixed order.
     /// Only the order uses the candidates: every question and option stays the same.
-    static func order(observation: ParsedObservation, candidates: [Species]) -> [SearchRefinement.Dimension] {
+    /// `answered` follow-up questions count as already told.
+    static func order(observation: ParsedObservation, candidates: [Species], answered: Set<RefinementTopic> = []) -> [SearchRefinement.Dimension] {
         let top = Array(candidates.prefix(5))
         func covered(_ dimension: SearchRefinement.Dimension) -> Bool {
-            switch dimension {
+            if !answered.isDisjoint(with: RefinementReader.topics(of: dimension, .values([]))) { return true }
+            return switch dimension {
             case .bodyShape: !observation.bodyShapes.isEmpty
             case .markings: !observation.markings.isEmpty
             case .size: observation.approximateSizeCentimeters != nil

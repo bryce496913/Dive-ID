@@ -37,6 +37,17 @@ struct RefineSearchSheet: View {
                     Text("It stays exactly as you wrote it. Answer any questions below, or skip them; answers are added alongside it.")
                 }
                 .listRowBackground(Color.appSurface)
+                if !draft.guided.isEmpty {
+                    Section {
+                        ForEach(draft.guided) { Text($0.summaryLine) }
+                    } header: {
+                        Text("Your answers so far")
+                    } footer: {
+                        Text("They are used as well. A detail you add below replaces an answer about the same thing.")
+                    }
+                    .listRowBackground(Color.appSurface)
+                    .accessibilityIdentifier("refineGuidedAnswers")
+                }
                 ForEach(visibleQuestions, id: \.self) { dimension in
                     question(dimension)
                 }
@@ -189,18 +200,27 @@ struct RefineSearchSheet: View {
 
 /// What a refined search used, at the top of its results.
 struct RefinementSummary: View {
-    let refinement: SearchRefinement
+    let lines: [String]
     let text: RefinedSearchText?
+    /// Differences the search found between the description and later answers; nil from the
+    /// previous engine, which searches both.
+    let conflicts: [ObservationConflict]?
 
     var body: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
-            Text("Details you added").font(.subheadline.weight(.semibold))
-            ForEach(refinement.summaryLines, id: \.self) { Text($0).font(.footnote) }
+            if !lines.isEmpty { Text("Details you added").font(.subheadline.weight(.semibold)) }
+            ForEach(lines, id: \.self) { Text($0).font(.footnote) }
             if let text, !text.alreadyInDescription.isEmpty {
                 Text("Already in your description, so not counted again: \(text.alreadyInDescription.map(RefinementQuestions.title).joined(separator: ", ")).")
                     .font(.footnote).foregroundStyle(Color.appTextSecondary)
             }
-            if let text, !text.disagreements.isEmpty {
+            ForEach(conflicts ?? [], id: \.self) { conflict in
+                Label("You described “\(conflict.described)” and later said “\(conflict.answered)”. The later answer is used, and no match is shown as more than possible.", systemImage: "exclamationmark.triangle")
+                    .labelStyle(CompactLabelStyle())
+                    .font(.footnote).foregroundStyle(Color.appWarning)
+                    .accessibilityIdentifier("refinementDisagreement")
+            }
+            if conflicts == nil, let text, !text.disagreements.isEmpty {
                 Label("Your description and your answer differ for \(text.disagreements.map { RefinementQuestions.title($0).lowercased() }.joined(separator: ", ")). Both were searched; check the matches carefully.",
                       systemImage: "exclamationmark.triangle")
                     .labelStyle(CompactLabelStyle())

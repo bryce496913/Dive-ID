@@ -43,6 +43,7 @@ let package = Package(
                 "Core/Models/DiveLogScreens.swift",
                 "Core/Models/DiveLogImport.swift",
                 "Core/Models/SearchRefinement.swift",
+                "Core/Models/GuidedIdentificationSession.swift",
                 "Core/Models/DiverFeedback.swift",
                 "Core/Services/DiverFeedbackRepository.swift",
                 "Core/Services/DiverFeedbackService.swift",
@@ -58,6 +59,8 @@ let package = Package(
                 "Core/Identification/MarineGroups.swift",
                 "Core/Identification/MarineObservationParser.swift",
                 "Core/Identification/MarineVocabulary.swift",
+                "Core/Identification/ObservationSupplement.swift",
+                "Core/Identification/RefinementTopic.swift",
                 "Core/Identification/SpeciesEnrichment.swift",
                 "Core/Identification/SpeciesEvidenceRanker.swift",
                 "Core/Identification/SpeciesIdentificationProfile.swift",
@@ -94,7 +97,7 @@ let package = Package(
             exclude: [
                 "CanonicalSpeciesSchemaTests.swift", "DiveIDTests.swift", "OfflineIdentificationPackTests.swift"
             ],
-            sources: ["V05DevelopmentEvaluationTests.swift", "IdentificationLifecycleTests.swift", "SavedIdentificationPersistenceTests.swift", "SavedIdentificationCompatibilityTests.swift", "IdentificationBenchmarkTests.swift", "ProductionDescriptionSearchTests.swift", "DescriptionSearchArchitectureTests.swift", "SemanticSearchTests.swift", "SemanticEndToEndTests.swift", "TropicalPacificCatalogueTests.swift", "LocalObservationParserTests.swift", "TestResources.swift", "CatalogTestDoubles.swift", "SelectedPackStateTests.swift", "AppCopyTests.swift", "GlobalCatalogueSchemaTests.swift", "GlobalDraftCatalogueTests.swift", "GlobalPackTests.swift", "GlobalSubregionTests.swift", "GlobalPackEvaluationTests.swift", "GlobalPackPerformanceTests.swift", "RecordReviewMethodTests.swift", "CatalogueAttributionTests.swift", "SpeciesCatalogueTests.swift", "DiverFeedbackTests.swift", "FieldGuideTests.swift", "DiveLogTests.swift", "DiveLogScreenTests.swift", "DefaultDiveRegionTests.swift", "GlobalEvidenceTests.swift", "SizeEvidenceTests.swift", "SearchGoldenOrderingTests.swift", "PackListingTests.swift", "RankingNameAndVariantTests.swift", "SearchIndexStoreTests.swift", "BuildChannelTests.swift", "FirstUsePerformanceTests.swift", "InternalInstrumentationTests.swift", "PhotoIdentificationTests.swift", "PhotoIndexTests.swift", "PhotoEvaluationTests.swift", "PhotoImageToolsTests.swift", "PhotoModelCandidates.swift", "SightingProvenanceTests.swift", "RetiredPackTests.swift", "SightingEditTests.swift", "DiveLogImportTests.swift", "SearchRefinementTests.swift", "SpeciesIllustrationTests.swift", "PilotIllustrationTests.swift", "PilotReviewTests.swift", "IdentificationEngineEvaluationTests.swift", "MarineObservationParserTests.swift", "EvidenceIdentificationEngineTests.swift", "SpeciesEnrichmentTests.swift"],
+            sources: ["V05DevelopmentEvaluationTests.swift", "IdentificationLifecycleTests.swift", "SavedIdentificationPersistenceTests.swift", "SavedIdentificationCompatibilityTests.swift", "IdentificationBenchmarkTests.swift", "ProductionDescriptionSearchTests.swift", "DescriptionSearchArchitectureTests.swift", "SemanticSearchTests.swift", "SemanticEndToEndTests.swift", "TropicalPacificCatalogueTests.swift", "LocalObservationParserTests.swift", "TestResources.swift", "CatalogTestDoubles.swift", "SelectedPackStateTests.swift", "AppCopyTests.swift", "GlobalCatalogueSchemaTests.swift", "GlobalDraftCatalogueTests.swift", "GlobalPackTests.swift", "GlobalSubregionTests.swift", "GlobalPackEvaluationTests.swift", "GlobalPackPerformanceTests.swift", "RecordReviewMethodTests.swift", "CatalogueAttributionTests.swift", "SpeciesCatalogueTests.swift", "DiverFeedbackTests.swift", "FieldGuideTests.swift", "DiveLogTests.swift", "DiveLogScreenTests.swift", "DefaultDiveRegionTests.swift", "GlobalEvidenceTests.swift", "SizeEvidenceTests.swift", "SearchGoldenOrderingTests.swift", "PackListingTests.swift", "RankingNameAndVariantTests.swift", "SearchIndexStoreTests.swift", "BuildChannelTests.swift", "FirstUsePerformanceTests.swift", "InternalInstrumentationTests.swift", "PhotoIdentificationTests.swift", "PhotoIndexTests.swift", "PhotoEvaluationTests.swift", "PhotoImageToolsTests.swift", "PhotoModelCandidates.swift", "SightingProvenanceTests.swift", "RetiredPackTests.swift", "SightingEditTests.swift", "DiveLogImportTests.swift", "SearchRefinementTests.swift", "SpeciesIllustrationTests.swift", "PilotIllustrationTests.swift", "PilotReviewTests.swift", "IdentificationEngineEvaluationTests.swift", "GuidedIdentificationEvaluationTests.swift", "GuidedIdentificationTests.swift", "MarineObservationParserTests.swift", "EvidenceIdentificationEngineTests.swift", "SpeciesEnrichmentTests.swift"],
             resources: [.copy("Fixtures")]
         ),
         // Builds the photo reference index on a Mac (Tools/PhotoIndex/README.md).

@@ -261,34 +261,32 @@ final class EvidenceIdentificationEngineTests: XCTestCase {
                               Self.record(3, "Gamma", colors: ["red"], shapes: ["serpentine"], features: ["Green tail."])])
         let store = SpeciesProfileIndexStore(), engine = EvidenceIdentificationEngine(store: store), service = IdentificationRefinementService()
         let description = "round blue fish on the reef", trace = try await engine.trace(description: description, pack: pack), index = try await store.index(for: pack)
-        let question = try XCTUnwrap(service.questions(for: trace, index: index).first)
-        XCTAssertEqual(question.topic, .tailColor); XCTAssertEqual(Set(question.options.map(\.key)), ["yellow", "white"])
-        XCTAssertFalse(service.questions(for: trace, index: index, asked: [.tailColor]).contains { $0.topic == .tailColor })
-        // "Not sure" adds nothing; an answer is read back as the observation it stands for.
-        XCTAssertEqual(IdentificationRefinementService.description(description, adding: [(question, .notSure)]), description)
-        let refined = IdentificationRefinementService.description(description, adding: [(question, .option("white"))])
-        let after = try await engine.trace(description: refined, pack: pack)
-        XCTAssertEqual(pack.profiles[after.ranked[0].index].commonName, "Beta")
-        XCTAssertFalse(service.questions(for: after, index: index).contains { $0.topic == .tailColor }, "already answered")
+        let question = try XCTUnwrap(service.guidance(for: trace, index: index).question)
+        XCTAssertEqual(question.topic, .tailColor); XCTAssertEqual(Set(question.offered), ["yellow", "white"])
+        XCTAssertFalse(service.guidance(for: trace, index: index, settled: [.tailColor]).ranked.contains { $0.topic == .tailColor })
+        // "Not sure" adds nothing; an answer is the observation it stands for.
+        func answered(_ response: RefinementAnswer) async throws -> (trace: EvidenceIdentificationEngine.Trace, guidance: RefinementGuidance) {
+            var refinement = SearchRefinement(); refinement.guided = [GuidedAnswer(.tailColor, response, offered: question.offered)]
+            return try await engine.guidedTrace(description: description, refinement: refinement, pack: pack)
+        }
+        let unsure = try await answered(.notSure)
+        XCTAssertEqual(unsure.trace.parsed.observations, trace.parsed.observations); XCTAssertEqual(unsure.trace.ranked.map(\.total), trace.ranked.map(\.total))
+        let after = try await answered(.option("white"))
+        XCTAssertEqual(pack.profiles[after.trace.ranked[0].index].commonName, "Beta")
+        XCTAssertFalse(after.guidance.ranked.contains { $0.topic == .tailColor }, "already answered")
         let unseen = try await engine.trace(description: description + ". I couldn't see the tail", pack: pack)
-        XCTAssertFalse(service.questions(for: unseen, index: index).contains { $0.topic == .tailColor || $0.topic == .tailShape })
+        XCTAssertFalse(service.guidance(for: unseen, index: index).ranked.contains { $0.topic == .tailColor || $0.topic == .tailShape })
     }
 
-    func testEveryQuestionPhraseIsReadAsAnAnswer() async throws {
-        let pack = try await Self.global(), index = try await SpeciesProfileIndexStore.shared.index(for: pack), service = IdentificationRefinementService(considered: 10, minimumUsefulness: 0)
-        var topics = Set<RefinementQuestion.Topic>()
-        for text in ["angelfish with stripes", "brown eel", "small red fish hiding on the reef", "ray with a long tail", "spotted grouper", "puffer with spots", "yellow butterflyfish", "silver fish with a forked tail", "blue surgeonfish", "goatfish", "triggerfish", "shark"] {
-            let trace = try await EvidenceIdentificationEngine().trace(description: text, pack: pack)
-            for question in service.questions(for: trace, index: index, limit: 20) {
-                topics.insert(question.topic)
-                XCTAssertGreaterThan(question.options.count, 1)
-                for option in question.options {
-                    let parsed = MarineObservationParser().parse(option.phrase)
-                    XCTAssertTrue(IdentificationRefinementService.answered(parsed).contains(question.topic), "\(question.topic): “\(option.phrase)”")
-                }
+    /// What an answer says is about the topic asked, so it is never asked again.
+    func testEveryAnswerSettlesItsQuestion() {
+        for topic in RefinementTopic.allCases where topic != .bodyPlan {
+            for choice in topic.choices {
+                var parsed = ParsedDescription(); parsed.observations = topic.observations(for: .option(choice.key), offered: [])
+                guard !parsed.observations.isEmpty else { continue }
+                XCTAssertTrue(RefinementTopic.described(in: parsed).contains(topic), "\(topic): \(choice.label)")
             }
         }
-        XCTAssertGreaterThan(topics.count, 8, "\(topics)")
     }
 
     // MARK: Fallback and independence

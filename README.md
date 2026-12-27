@@ -134,13 +134,17 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   for every search, and each one is a word the parser reads as that trait. Questions the
   current candidates differ on come first; ones the description already answers come
   last. The description is never edited: answers are stored separately
-  (`IdentificationContext.refinement`) and appended for the same engine, ranking,
+  (`IdentificationContext.refinement`) and weighed beside it by the same engine, ranking,
   confidence cap, region and abstention rules. An answer the description already gives
-  isn't added again. One that disagrees is kept and flagged, and the description's own
-  measurement stays the one used. A refined search is a new session. Refining again
+  isn't added again. One that disagrees is used instead of the described clue, flagged, and
+  keeps every match at possible. A refined search is a new session. Refining again
   replaces it (the older request is cancelled), and Back returns to the first results.
   Saved sightings keep the refinement, and so do exports (CSV column
   `observation_details_added`) and backups.
+- **Guided questions** (on description results, above the matches) ask one short question at
+  a time, chosen for the species still in the running, and update the list in place. Always
+  optional, with Not sure and Skip; every answer can be changed or removed.
+  [How it chooses, and how well it works](Docs/GUIDED_IDENTIFICATION.md).
 - **Dive Log** (Home → Dive Log, formerly Saved Identifications): dives newest first
   (date, site, region, maximum depth, sighting count, first illustration), then unassigned
   sightings. Add or edit a dive; only the date is required, and depth, temperature and

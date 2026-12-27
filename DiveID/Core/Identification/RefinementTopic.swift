@@ -1,0 +1,410 @@
+import Foundation
+
+/// What a follow-up question can ask about. Raw values are stored with saved
+/// identifications, so they never change meaning; a new topic gets a new name.
+enum RefinementTopic: String, CaseIterable, Codable, Sendable {
+    case animal, bodyPlan, shape
+    case bodyColor, tailColor, finColor, headColor
+    case markings, stripeDirection, stripeCount, stripeColor, spotCount, spotColor, spotPlace
+    case tailShape, snout, whiskers, spines, head, antennae, claws
+    case size, place, activity, company, depth
+}
+
+/// One possible answer. The observation is what the engine compares; the label is what the
+/// diver reads. Both are fixed here, and never written from a species.
+struct RefinementChoice: Sendable {
+    let key: String
+    let label: String
+    /// A measurement beside the label, in the units the app is set to.
+    var metric: String? = nil
+    var imperial: String? = nil
+    let observations: [DiverObservation]
+
+    func detail(in unit: DepthUnit) -> String? { unit == .feet ? imperial : metric }
+}
+
+extension RefinementTopic {
+    /// A guided answer is a choice from a short list, so it is trusted a little less than
+    /// something the diver thought to mention.
+    static let answerCertainty = 0.9
+    /// "Something else" rules out the answers offered, gently: a record can be wrong or partial.
+    static let somethingElseCertainty = 0.6
+    /// "No clear markings": records list faint and juvenile markings that a diver wouldn't.
+    private static let plainCertainty = 0.5
+
+    var question: String {
+        switch self {
+        case .animal: "Which was it most like?"
+        case .bodyPlan: "What did you notice about its body?"
+        case .shape: "What shape was its body?"
+        case .bodyColor: "What was the main colour of its body?"
+        case .tailColor: "What colour was its tail?"
+        case .finColor: "What colour were its fins?"
+        case .headColor: "What colour was its head?"
+        case .markings: "What markings did it have?"
+        case .stripeDirection: "Which way did the stripes run?"
+        case .stripeCount: "About how many stripes were there?"
+        case .stripeColor: "What colour were the stripes?"
+        case .spotCount: "About how many spots were there?"
+        case .spotColor: "What colour were the spots?"
+        case .spotPlace: "Where were the spots?"
+        case .tailShape: "What shape was the end of its tail?"
+        case .snout: "What was its nose like?"
+        case .whiskers: "Did it have whiskers under its mouth?"
+        case .spines: "Did it have long spines?"
+        case .head: "Was there anything on its head?"
+        case .antennae: "Did it have long feelers?"
+        case .claws: "Did it have claws?"
+        case .size: "About how long was it?"
+        case .place: "Where was it?"
+        case .activity: "What was it doing?"
+        case .company: "Was it alone?"
+        case .depth: "About how deep were you?"
+        }
+    }
+
+    /// Before the answer in a list: "Tail colour: Yellow".
+    var title: String {
+        switch self {
+        case .animal: "Kind of animal"
+        case .bodyPlan: "Body"
+        case .shape: "Body shape"
+        case .bodyColor: "Body colour"
+        case .tailColor: "Tail colour"
+        case .finColor: "Fin colour"
+        case .headColor: "Head colour"
+        case .markings: "Markings"
+        case .stripeDirection: "Stripe direction"
+        case .stripeCount: "Number of stripes"
+        case .stripeColor: "Stripe colour"
+        case .spotCount: "Number of spots"
+        case .spotColor: "Spot colour"
+        case .spotPlace: "Where the spots were"
+        case .tailShape: "Tail shape"
+        case .snout: "Nose"
+        case .whiskers: "Whiskers"
+        case .spines: "Long spines"
+        case .head: "Head"
+        case .antennae: "Long feelers"
+        case .claws: "Claws"
+        case .size: "Size"
+        case .place: "Where it was"
+        case .activity: "What it was doing"
+        case .company: "Company"
+        case .depth: "Depth"
+        }
+    }
+
+    /// Whether the choices cover every animal, so "Something else" would mean nothing.
+    var isExhaustive: Bool {
+        switch self {
+        case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth: true
+        case .shape, .bodyColor, .tailColor, .finColor, .headColor, .stripeDirection, .stripeColor, .spotColor, .spotPlace, .tailShape, .place, .activity: false
+        }
+    }
+
+    /// Every choice is always shown, not only those the leading species have.
+    var showsEveryChoice: Bool { isExhaustive }
+
+    /// How likely a diver is to have noticed it and to remember it, 0...1.
+    var memorability: Double {
+        switch self {
+        case .animal: 1
+        case .bodyColor, .shape, .bodyPlan: 0.95
+        case .tailColor, .markings, .stripeDirection: 0.9
+        case .size, .claws, .snout, .company, .place: 0.85
+        case .stripeColor, .spines, .head: 0.8
+        case .headColor, .spotColor, .spotPlace, .antennae, .activity: 0.75
+        case .spotCount, .stripeCount: 0.7
+        case .finColor, .whiskers, .depth: 0.65
+        // Few divers look, and a tail is forked or not depending on how it was held.
+        case .tailShape: 0.45
+        }
+    }
+
+    /// How much an answer says about the species rather than about the moment, usually 0...1: where a
+    /// fish was and what it was doing change from one minute to the next, its tail does not.
+    var diagnosticValue: Double {
+        switch self {
+        // Also decides which other questions make sense, so it comes before most of them.
+        case .animal: 1.5
+        case .bodyPlan, .shape, .markings, .stripeDirection, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailShape: 1
+        case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace: 0.95
+        case .bodyColor, .stripeCount, .spotCount: 0.9
+        case .finColor: 0.85
+        case .size: 0.7
+        case .place, .activity: 0.5
+        case .company: 0.45
+        case .depth: 0.3
+        }
+    }
+
+    var choices: [RefinementChoice] { Self.allChoices[self]! }
+    func choice(_ key: String) -> RefinementChoice? { choices.first { $0.key == key } }
+
+    /// What an answer tells the engine. "Not sure" says nothing.
+    func observations(for response: RefinementAnswer, offered: [String]) -> [DiverObservation] {
+        switch response {
+        case .notSure: return []
+        case .option(let key): return choice(key)?.observations ?? []
+        case .somethingElse:
+            guard !isExhaustive else { return [] }
+            return offered.compactMap(choice).flatMap(\.observations).filter(\.isPresent).map { item in
+                var item = item
+                item.isPresent = false; item.certainty = Self.somethingElseCertainty
+                return item
+            }
+        }
+    }
+
+    // MARK: The choices
+
+    /// The colours a diver picks from. Records store pink as red and purple as blue, and swap
+    /// silver with grey and olive with brown, so each pair is one choice.
+    static let palette: [(key: String, label: String, colors: [MarineColor])] = [
+        ("black", "Black", [.black]), ("white", "White", [.white]), ("gray", "Grey or silver", [.gray, .silver]), ("brown", "Brown", [.brown]),
+        ("red", "Red or pink", [.red, .pink]), ("orange", "Orange", [.orange]), ("yellow", "Yellow", [.yellow]), ("green", "Green", [.green]), ("blue", "Blue or purple", [.blue, .purple]),
+    ]
+
+    static func description(of entry: (key: String, label: String, colors: [MarineColor])) -> ColorDescription {
+        let merged = entry.colors.dropFirst().reduce(ColorDescription(entry.colors[0])) { $0.merged(ColorDescription($1)) }
+        return ColorDescription(words: entry.label.lowercased(), weightsOf: merged)
+    }
+
+    private static func seen(_ kind: DiverObservation.Kind, _ phrase: String, present: Bool = true, certainty: Double = answerCertainty) -> DiverObservation {
+        DiverObservation(kind: kind, isPresent: present, certainty: certainty, phrase: phrase)
+    }
+    private static func feature(_ feature: AnatomyFeature, present: Bool = true, certainty: Double = answerCertainty) -> DiverObservation { seen(.feature(feature), feature.name, present: present, certainty: certainty) }
+    private static func pattern(_ kind: PatternKind, _ phrase: String, colors: [ColorDescription] = [], region: BodyRegion? = nil, orientation: PatternOrientation? = nil, count: ClosedRange<Int>? = nil, present: Bool = true, certainty: Double = answerCertainty) -> DiverObservation {
+        seen(.pattern(kind, colors: colors, region: region, orientation: orientation, count: count), phrase, present: present, certainty: certainty)
+    }
+    private static func colors(_ part: String, _ make: (ColorDescription) -> DiverObservation.Kind) -> [RefinementChoice] {
+        palette.map { entry in
+            let color = description(of: entry)
+            return RefinementChoice(key: entry.key, label: entry.label, observations: [seen(make(color), part.isEmpty ? color.words : "\(color.words) \(part)")])
+        }
+    }
+    private static func yesNo(_ feature: AnatomyFeature) -> [RefinementChoice] {
+        [.init(key: "yes", label: "Yes", observations: [Self.feature(feature)]), .init(key: "no", label: "No", observations: [Self.feature(feature, present: false)])]
+    }
+
+    private static let allChoices: [RefinementTopic: [RefinementChoice]] = Dictionary(uniqueKeysWithValues: allCases.map { ($0, makeChoices($0)) })
+
+    private static func makeChoices(_ topic: RefinementTopic) -> [RefinementChoice] {
+        switch topic {
+        case .animal: [
+            .init(key: "fish", label: "A fish", observations: [seen(.group("fish"), "fish", certainty: 1)]),
+            .init(key: "sharkRay", label: "A shark or ray", observations: [seen(.group(MarineGroups.sharkOrRay), "shark or ray", certainty: 1)]),
+            .init(key: "eel", label: "An eel or snake", observations: [seen(.shape(.serpentine), "like an eel or snake")]),
+            .init(key: "other", label: "Something with a shell, legs or arms, or a soft body", observations: [seen(.group(MarineGroups.notFish), "not a fish", certainty: 1)]),
+        ]
+        case .bodyPlan: [
+            .init(key: "legs", label: "Legs or claws", observations: [feature(.legs)]),
+            .init(key: "shell", label: "A shell", observations: [feature(.shell)]),
+            .init(key: "arms", label: "Arms or tentacles", observations: [feature(.arms)]),
+            .init(key: "none", label: "None of these", observations: [feature(.legs, present: false), feature(.shell, present: false), feature(.arms, present: false)]),
+        ]
+        case .shape: [
+            .init(key: "snake", label: "Like a snake", observations: [seen(.shape(.serpentine), "snake-like body")]),
+            .init(key: "long", label: "Long and slender", observations: [seen(.shape(.elongated), "long, slender body")]),
+            .init(key: "tall", label: "Tall or round from the side", observations: [seen(.shape(.compressed), "tall, thin body")]),
+            .init(key: "flat", label: "Flat, like a pancake", observations: [seen(.shape(.flat), "flat body")]),
+            .init(key: "box", label: "Like a box", observations: [seen(.shape(.boxy), "box-shaped body")]),
+            .init(key: "leaf", label: "Like a leaf", observations: [seen(.shape(.leaflike), "leaf-like body")]),
+            .init(key: "lumpy", label: "Lumpy, like a rock", observations: [seen(.shape(.lumpy), "lumpy body")]),
+        ]
+        case .bodyColor: colors("") { .color($0, region: .body, edge: false) }
+        case .tailColor: colors("tail") { .color($0, region: .tail, edge: false) }
+        case .finColor: colors("fins") { .color($0, region: .fins, edge: false) }
+        case .headColor: colors("head") { .color($0, region: .head, edge: false) }
+        case .markings: [
+            .init(key: "stripes", label: "Stripes or bars", observations: [pattern(.stripes, "stripes")]),
+            .init(key: "spots", label: "Spots", observations: [pattern(.spots, "spots")]),
+            .init(key: "patches", label: "Patches or blotches", observations: [pattern(.patches, "patches")]),
+            .init(key: "plain", label: "No clear markings", observations: [pattern(.stripes, "stripes", present: false, certainty: plainCertainty), pattern(.spots, "spots", present: false, certainty: plainCertainty)]),
+        ]
+        case .stripeDirection: [
+            .init(key: "vertical", label: "Up and down", observations: [pattern(.stripes, "vertical stripes", orientation: .vertical)]),
+            .init(key: "horizontal", label: "Along the body", observations: [pattern(.stripes, "horizontal stripes", orientation: .horizontal)]),
+            .init(key: "diagonal", label: "Slanted", observations: [pattern(.stripes, "diagonal stripes", orientation: .diagonal)]),
+        ]
+        case .stripeCount: [
+            .init(key: "one", label: "One", observations: [pattern(.stripes, "one stripe", count: 1...1)]),
+            .init(key: "few", label: "Two or three", observations: [pattern(.stripes, "two or three stripes", count: 2...3)]),
+            .init(key: "several", label: "Four to six", observations: [pattern(.stripes, "four to six stripes", count: 4...6)]),
+            .init(key: "many", label: "More than six", observations: [pattern(.stripes, "many stripes", count: 7...30)]),
+        ]
+        case .stripeColor: colors("stripes") { .pattern(.stripes, colors: [$0], region: nil, orientation: nil, count: nil) }
+        case .spotCount: [
+            .init(key: "one", label: "One", observations: [pattern(.spots, "one spot", count: 1...1)]),
+            .init(key: "few", label: "A few", observations: [pattern(.spots, "a few spots", count: 2...6)]),
+            .init(key: "many", label: "Lots, all over", observations: [pattern(.spots, "many spots", count: 7...100)]),
+        ]
+        case .spotColor: colors("spots") { .pattern(.spots, colors: [$0], region: nil, orientation: nil, count: nil) }
+        case .spotPlace: [
+            .init(key: "tail", label: "On or near the tail", observations: [pattern(.spots, "spots near the tail", region: .tailBase)]),
+            .init(key: "head", label: "On the head", observations: [pattern(.spots, "spots on the head", region: .head)]),
+            .init(key: "back", label: "On the back or back fin", observations: [pattern(.spots, "spots on the back", region: .back)]),
+            .init(key: "side", label: "On its side", observations: [pattern(.spots, "spots on the side", region: .side)]),
+        ]
+        case .tailShape: [
+            .init(key: "forked", label: "Forked", observations: [feature(.forkedTail, certainty: 0.7)]),
+            .init(key: "rounded", label: "Rounded", observations: [feature(.roundedTail, certainty: 0.7)]),
+            .init(key: "straight", label: "Straight across", observations: [feature(.squareTail, certainty: 0.7)]),
+            .init(key: "pointed", label: "Pointed", observations: [feature(.pointedTail, certainty: 0.7)]),
+        ]
+        case .snout: [
+            .init(key: "long", label: "Long and pointed", observations: [feature(.longSnout)]),
+            .init(key: "tube", label: "Like a tube", observations: [feature(.tubeMouth)]),
+            .init(key: "short", label: "Short or blunt", observations: [feature(.longSnout, present: false), feature(.tubeMouth, present: false)]),
+        ]
+        case .whiskers: yesNo(.barbels)
+        case .spines: yesNo(.longSpines)
+        case .head: [
+            .init(key: "bump", label: "A bump on the forehead", observations: [feature(.humpHead)]),
+            .init(key: "horns", label: "Horns", observations: [feature(.horns)]),
+            .init(key: "tufts", label: "Small tufts or tentacles", observations: [feature(.headTufts)]),
+            .init(key: "none", label: "None of these", observations: [feature(.humpHead, present: false), feature(.horns, present: false), feature(.headTufts, present: false)]),
+        ]
+        case .antennae: yesNo(.antennae)
+        case .claws: yesNo(.claws)
+        case .size: [
+            size("tiny", "Shorter than my hand", 2, 15, "under 15 cm", "under 6 in"),
+            size("small", "Hand to forearm length", 15, 45, "15–45 cm", "6–18 in"),
+            size("medium", "Up to the length of my arm", 45, 90, "45–90 cm", "1½–3 ft"),
+            size("large", "Longer than my arm", 90, 400, "over 90 cm", "over 3 ft"),
+        ]
+        case .place: [
+            .init(key: "reef", label: "On the reef", observations: [seen(.habitat("reef"), "on the reef")]),
+            .init(key: "sand", label: "On sand", observations: [seen(.habitat("sand"), "on sand")]),
+            .init(key: "water", label: "In open water", observations: [seen(.habitat("open water"), "in open water")]),
+            .init(key: "seagrass", label: "In seagrass", observations: [seen(.habitat("seagrass"), "in seagrass")]),
+            .init(key: "mangrove", label: "Among mangroves", observations: [seen(.habitat("mangrove"), "among mangroves")]),
+            .init(key: "anemone", label: "In an anemone", observations: [seen(.habitat("anemone"), "in an anemone")]),
+        ]
+        case .activity: [
+            .init(key: "resting", label: "Resting on the bottom", observations: [seen(.behavior("resting"), "resting on the bottom")]),
+            .init(key: "hiding", label: "Hiding in a hole or crack", observations: [seen(.behavior("hiding"), "hiding in a hole")]),
+            .init(key: "buried", label: "Buried in the sand", observations: [seen(.behavior("burrowing"), "buried in the sand")]),
+            .init(key: "hovering", label: "Hovering in one place", observations: [seen(.behavior("hovering"), "hovering")]),
+            .init(key: "grazing", label: "Nibbling at the reef", observations: [seen(.behavior("grazing"), "nibbling at the reef")]),
+            .init(key: "crawling", label: "Crawling or walking", observations: [seen(.behavior("crawling"), "crawling")]),
+        ]
+        case .company: [
+            .init(key: "alone", label: "Alone", observations: [seen(.behavior("solitary"), "alone")]),
+            .init(key: "pair", label: "With one other", observations: [seen(.behavior("pairs"), "in a pair")]),
+            .init(key: "group", label: "In a group", observations: [seen(.behavior("schooling"), "in a group")]),
+        ]
+        case .depth: [
+            .init(key: "shallow", label: "Shallow", metric: "under 10 m", imperial: "under 30 ft", observations: [seen(.depth(.init(lower: 0, upper: 10, basis: .word)), "shallow")]),
+            .init(key: "middle", label: "Medium", metric: "10–25 m", imperial: "30–80 ft", observations: [seen(.depth(.init(lower: 10, upper: 25, basis: .word)), "at medium depth")]),
+            .init(key: "deep", label: "Deep", metric: "over 25 m", imperial: "over 80 ft", observations: [seen(.depth(.init(lower: 25, upper: 45, basis: .word)), "deep")]),
+        ]
+        }
+    }
+
+    private static func size(_ key: String, _ label: String, _ lower: Double, _ upper: Double, _ metric: String, _ imperial: String) -> RefinementChoice {
+        .init(key: key, label: label, metric: metric, imperial: imperial, observations: [seen(.size(.init(lower: lower, upper: upper, basis: .comparison)), label.lowercased())])
+    }
+
+    // MARK: What the diver has already said
+
+    static let tailShapes: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
+
+    /// Whether the question makes sense after what is known: the direction of stripes needs
+    /// stripes, and an animal with no fins is not asked about them.
+    func applies(to parsed: ParsedDescription) -> Bool {
+        func has(_ test: (DiverObservation.Kind) -> Bool) -> Bool { parsed.observations.contains { $0.isPresent && test($0.kind) } }
+        let isNotFish = has { if case .group(let id) = $0 { return MarineGroups.isFinless(id) }; return false }
+        let isFish = has { if case .group(let id) = $0 { return !MarineGroups.isFinless(id) }; return false }
+        switch self {
+        case .stripeDirection, .stripeCount, .stripeColor: return has { if case .pattern(.stripes, _, _, _, _) = $0 { return true }; return false }
+        case .spotCount, .spotColor, .spotPlace:
+            return has { if case .pattern(let kind, _, _, _, _) = $0 { return kind == .spots || kind == .eyespot }; return false }
+        case .finColor, .tailColor, .tailShape, .whiskers, .snout: return !isNotFish
+        case .bodyPlan: return isNotFish
+        case .antennae, .claws: return !isFish
+        default: return true
+        }
+    }
+
+    /// Whether an observation is an answer to this question.
+    func covers(_ kind: DiverObservation.Kind) -> Bool {
+        var probe = ParsedDescription()
+        probe.observations = [DiverObservation(kind: kind)]
+        switch (self, kind) {
+        // "Black and white stripes" is about the markings first; its other parts are questions of their own.
+        case (.markings, .pattern): return true
+        case (_, .pattern), (.animal, .shape), (.bodyPlan, .group): return false
+        default: return Self.described(in: probe).contains(self)
+        }
+    }
+
+    /// What the description says that a diver could have misremembered, by question.
+    static func correctable(in described: ParsedDescription) -> [(topic: RefinementTopic, phrase: String)] {
+        allCases.compactMap { topic in
+            guard topic != .animal, topic != .bodyPlan else { return nil }
+            let words = described.observations.filter { !$0.phrase.isEmpty && topic.covers($0.kind) }.map { ($0.isPresent ? "" : "no ") + $0.phrase }
+            var seen = Set<String>()
+            return words.isEmpty ? nil : (topic, words.filter { seen.insert($0).inserted }.joined(separator: ", "))
+        }
+    }
+
+    /// Topics the description covers, denies, or says the diver didn't see.
+    static func described(in parsed: ParsedDescription) -> Set<RefinementTopic> {
+        var topics = Set<RefinementTopic>()
+        for item in parsed.observations {
+            switch item.kind {
+            case .group(let id): topics.insert(.animal); if MarineGroups.byID[id]?.isBroad == false { topics.formUnion([.bodyPlan]) }
+            case .shape(let shape): topics.insert(.shape); if shape == .serpentine { topics.insert(.animal) }
+            case .color(_, let region, let isEdge):
+                switch region {
+                case .body where !isEdge: topics.insert(.bodyColor)
+                case .tail, .tailBase, .rear: topics.insert(.tailColor)
+                case .fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin: topics.insert(.finColor)
+                case .head, .face, .front, .snout, .cheek: topics.insert(.headColor)
+                default: break
+                }
+            case .pattern(let kind, let colors, let region, let orientation, let count):
+                if item.isPresent { topics.insert(.markings) }
+                if kind == .stripes {
+                    if orientation != nil || !item.isPresent { topics.insert(.stripeDirection) }
+                    if count != nil || !item.isPresent { topics.insert(.stripeCount) }
+                    if !colors.isEmpty || !item.isPresent { topics.insert(.stripeColor) }
+                }
+                if kind == .spots || kind == .eyespot {
+                    if count != nil || !item.isPresent { topics.insert(.spotCount) }
+                    if !colors.isEmpty || !item.isPresent { topics.insert(.spotColor) }
+                    if region != nil || !item.isPresent { topics.insert(.spotPlace) }
+                }
+            case .feature(let feature):
+                if tailShapes.contains(feature) { topics.insert(.tailShape) }
+                switch feature {
+                case .longSnout, .tubeMouth, .pointedHead, .bluntHead, .beak: topics.insert(.snout)
+                case .barbels: topics.insert(.whiskers)
+                case .longSpines: topics.insert(.spines)
+                case .horns, .humpHead, .headTufts, .hammerHead: topics.insert(.head)
+                case .antennae: topics.formUnion([.antennae, .whiskers])
+                case .claws: topics.formUnion([.claws, .bodyPlan])
+                case .shell, .legs, .arms, .flippers, .stinger: topics.insert(.bodyPlan)
+                default: break
+                }
+            case .size: topics.insert(.size)
+            case .depth: topics.insert(.depth)
+            case .habitat(let place): if !["shallow", "deep", "lagoon"].contains(place) { topics.insert(.place) }
+            case .behavior(let behavior): topics.insert(["schooling", "solitary", "pairs"].contains(behavior) ? .company : .activity)
+            case .location: break
+            }
+        }
+        // Both "no stripes" and "no spots" were said.
+        if [PatternKind.stripes, .spots].allSatisfy({ wanted in parsed.observations.contains { if case .pattern(wanted, _, _, _, _) = $0.kind { return !$0.isPresent }; return false } }) { topics.insert(.markings) }
+        for words in parsed.unobserved {
+            if words.contains("tail") { topics.formUnion([.tailColor, .tailShape]) }
+            if words.contains("fin") { topics.insert(.finColor) }
+            if words.contains("head") || words.contains("face") { topics.formUnion([.headColor, .snout, .head, .whiskers]) }
+            if words.contains("size") { topics.insert(.size) }
+            if words.contains("colour") || words.contains("color") { topics.insert(.bodyColor) }
+        }
+        return topics
+    }
+}

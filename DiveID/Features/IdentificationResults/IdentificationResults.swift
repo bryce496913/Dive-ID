@@ -15,6 +15,22 @@ struct IdentificationResultsView: View {
         let draft: SearchRefinement
     }
 
+    /// A follow-up question is on screen; "Add Details" then moves below the matches.
+    private var isAsking: Bool { viewModel.guided?.displayedQuestion != nil }
+
+    @ViewBuilder private var guidedCard: some View {
+        if viewModel.canRefine, let guided = viewModel.guided, guided.hasSomethingToShow {
+            GuidedQuestionCard(viewModel: viewModel, session: guided)
+        }
+    }
+
+    @ViewBuilder private var addedDetails: some View {
+        let details = viewModel.currentRefinement.detailLines, conflicts = viewModel.assessment?.conflicts.filter { !$0.isSettled } ?? []
+        if !details.isEmpty || !conflicts.isEmpty {
+            RefinementSummary(lines: details, text: viewModel.refinedText, conflicts: viewModel.assessment == nil ? nil : conflicts).padding().appCard()
+        }
+    }
+
     private var hasResults: Bool {
         if case .loaded(_) = viewModel.state { return true }
         return false
@@ -37,10 +53,17 @@ struct IdentificationResultsView: View {
             case .empty:
                 ScrollView {
                     VStack(spacing: AppTheme.Spacing.l) {
-                        EmptyStateView(title: viewModel.emptyTitle, message: viewModel.emptyMessage, systemImage: "magnifyingglass")
-                        if let refinement = viewModel.request?.context.refinement {
-                            RefinementSummary(refinement: refinement, text: viewModel.refinedText).padding().appCard()
+                        if let guided = viewModel.guided, guided.displayedQuestion != nil {
+                            VStack(alignment: .leading, spacing: AppTheme.Spacing.xs) {
+                                Text(viewModel.emptyTitle).font(.headline)
+                                Text("Answer a question or two about what you saw, or add details yourself.").font(.footnote).foregroundStyle(Color.appTextSecondary)
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        } else {
+                            EmptyStateView(title: viewModel.emptyTitle, message: viewModel.emptyMessage, systemImage: "magnifyingglass")
                         }
+                        guidedCard
+                        addedDetails
                         if viewModel.canRefine { refineButton(prominent: true) }
 #if DEBUG || DIVEID_INTERNAL
                         diagnosticsPanel
@@ -95,10 +118,9 @@ struct IdentificationResultsView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding()
                         .appCard()
-                        if let refinement = viewModel.request?.context.refinement {
-                            RefinementSummary(refinement: refinement, text: viewModel.refinedText).padding().appCard()
-                        }
-                        if viewModel.canRefine && viewModel.isAmbiguous {
+                        addedDetails
+                        guidedCard
+                        if viewModel.canRefine && viewModel.isAmbiguous && !isAsking {
                             VStack(alignment: .leading, spacing: AppTheme.Spacing.s) {
                                 Text("These matches are close or uncertain. A few more details may narrow them down.")
                                     .font(.footnote)
@@ -115,12 +137,13 @@ struct IdentificationResultsView: View {
                             .buttonStyle(AppCardButtonStyle())
                             .accessibilityIdentifier("result_\(match.species.id)")
                         }
-                        if viewModel.canRefine && !viewModel.isAmbiguous { refineButton(prominent: false) }
+                        if viewModel.canRefine && (!viewModel.isAmbiguous || isAsking) { refineButton(prominent: false) }
                         Text(AppCopy.accuracyDisclaimer)
                             .font(.footnote).foregroundStyle(Color.appTextSecondary).padding(.top)
                         if viewModel.isPhotoSearch { photoFooter }
                         // Below the matches, after the diver has seen them all.
-                        if let feedback, feedback.isAvailable {
+                        // Only the description's own results are recorded, as for "Add Details".
+                        if let feedback, feedback.isAvailable, viewModel.guided?.answers.isEmpty ?? true {
                             FeedbackPrompt(model: feedback, matches: matches)
                         }
 #if DEBUG || DIVEID_INTERNAL
@@ -130,7 +153,7 @@ struct IdentificationResultsView: View {
                     .padding()
                 }
                 // Records the results as displayed; it never changes them.
-                .task(id: matches.map(\.id)) { feedback?.recordShown(matches, photo: viewModel.photoSummary) }
+                .task(id: matches.map(\.id)) { if viewModel.guided?.answers.isEmpty ?? true { feedback?.recordShown(matches, photo: viewModel.photoSummary) } }
 #if DEBUG || DIVEID_INTERNAL
                 .onAppear { InternalSearchDiagnostics.shared.queryFinished(.results) }
 #endif
@@ -141,7 +164,7 @@ struct IdentificationResultsView: View {
             RefineSearchSheet(originalDescription: request.original, questions: request.questions, draft: request.draft) { refinement in
                 Task {
                     guard let id = await viewModel.startRefinedSearch(refinement) else { return }
-                    router.showRefinedResults(id, refinement: refinement, root: viewModel.rootSessionID,
+                    router.showRefinedResults(id, refinement: await viewModel.refinement(of: id) ?? refinement, root: viewModel.rootSessionID,
                                               replacingRefined: viewModel.isRefined ? viewModel.sessionID : nil)
                 }
             }
@@ -167,7 +190,8 @@ struct IdentificationResultsView: View {
         Button {
             Task {
                 guard let request = viewModel.request, case .description(let original) = request.source else { return }
-                let draft = viewModel.isRefined ? viewModel.currentRefinement : (router.latestRefinements[viewModel.rootSessionID] ?? SearchRefinement())
+                var draft = viewModel.isRefined ? viewModel.currentRefinement : (router.latestRefinements[viewModel.rootSessionID] ?? SearchRefinement())
+                draft.guided = viewModel.currentRefinement.guided
                 refining = RefineRequest(original: original, questions: await viewModel.refinementQuestions(), draft: draft)
             }
         } label: {

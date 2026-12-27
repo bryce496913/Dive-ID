@@ -15,7 +15,7 @@ TestFlight group; nothing in the repository records an upload.
 
 - Description search over 4,798 approved species (BM25 retrieval, then biological ranking),
   with abstention and capped confidence.
-- Add Details: optional questions that refine a search.
+- Add Details: optional questions that refine a search. Since CC-007, one follow-up question at a time as well.
 - Global and four dive regions; field guide with filters; species pages with sources and credits.
 - Dive Log: dives, sightings, editing, CSV and JSON export, backup import.
 - "Was this right?" feedback, with consent, shared only by the diver.
@@ -63,9 +63,9 @@ identification data. The two never share a record field or a folder. See the
 | CC-004 | Pilot collection in Debug builds, for the owner's device test. Unapproved: the art keeps its holds | Merged 2026-12-26. Mac and iPhone checks are still to run, with CC-004A's | – |
 | CC-004A | Lionfish r3 in the pilot, and presentation trials, notes and export in the gallery | Merged 2026-12-27. Awaiting the owner's [iPhone review](assets/PILOT_REVIEW.md) | – |
 | CC-004B | Stability review before the owner's device test: fixes, [testing guide](DEVICE_TESTING.md), [export format](assets/PILOT_REVIEW_EXPORT.md) | Merged 2026-12-27. The owner accepted the 20 pilots and the app's presentation (D-CC-37) | – |
-| CC-005 | [Identification engine](IDENTIFICATION_ENGINE.md) rebuilt; what the catalogue lacks measured and ranked | Tested on Linux. Not yet built in Xcode or timed on an iPhone | – |
-| CC-006 | [Species evidence](SPECIES_ENRICHMENT.md) from FishBase, Wikipedia and hand research beside the records, for the search | Done and tested on Linux. Nobody has reviewed the evidence | – |
-| CC-007 | Follow-up questions on screen, using CC-005's refinement service | Not started | The owner's try-out of CC-005 |
+| CC-005 | [Identification engine](IDENTIFICATION_ENGINE.md) rebuilt; what the catalogue lacks measured and ranked | Merged 2026-12-27. Tested on Linux. Not yet built in Xcode or timed on an iPhone | – |
+| CC-006 | [Species evidence](SPECIES_ENRICHMENT.md) from FishBase, Wikipedia and hand research beside the records, for the search | Merged 2026-12-27. Tested on Linux. Nobody has reviewed the evidence | – |
+| CC-007 | [Follow-up questions](GUIDED_IDENTIFICATION.md) on the results screen | Done and tested on Linux. Not yet built in Xcode or tried on an iPhone | – |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

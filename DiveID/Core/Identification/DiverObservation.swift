@@ -273,4 +273,16 @@ struct ParsedDescription: Sendable, Codable, Equatable {
     var lifeStages: Set<SpeciesLifeStage> = []
     /// Animals named as the subject that no catalogue record belongs to are found through this.
     var subjectGroups: [String] = []
+    /// Where a later answer differs from the description. Empty for a description alone.
+    var conflicts: [ObservationConflict] = []
+    /// What later answers said, and which described words they took back. The description's
+    /// own text stays as it is; only the comparison with the records' wording uses these.
+    var laterPhrases: [String] = []
+    var withdrawnWords: Set<String> = []
+
+    /// The words to look for in the records' own wording.
+    var wordingQuery: String {
+        guard !laterPhrases.isEmpty || !withdrawnWords.isEmpty else { return normalized }
+        return (normalized.split(separator: " ").map(String.init).filter { !withdrawnWords.contains($0) } + laterPhrases).joined(separator: " ")
+    }
 }

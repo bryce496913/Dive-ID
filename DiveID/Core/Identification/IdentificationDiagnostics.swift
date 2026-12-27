@@ -26,15 +26,32 @@ enum IdentificationDiagnostics {
             lines += item.contributions.sorted { abs($0.value) > abs($1.value) }.map { "     \(number($0.value)) \($0.kind.rawValue): \($0.summary)\($0.source.map { " (\($0.rawValue))" } ?? "")" }
             if !item.unrecorded.isEmpty { lines.append("     unknown: " + item.unrecorded.joined(separator: ", ")) }
         }
-        for question in questions { lines.append("Could ask: \(question.prompt) " + question.options.map(\.label).joined(separator: " / ") + String(format: " (%.2f)", question.usefulness)) }
+        for question in questions {
+            lines.append("Could ask: \(question.prompt) " + question.choices.map(\.label).joined(separator: " / ") + String(format: " (%.2f bits, recorded for %.0f%%)", question.value, question.known * 100))
+        }
+        return lines.joined(separator: "\n")
+    }
+
+    /// The questions, answers and what each did. Nothing here is logged or stored.
+    static func report(_ guidance: RefinementGuidance, refinement: SearchRefinement?, session: GuidedIdentificationSession?, conflicts: [ObservationConflict]) -> String {
+        var lines = ["Follow-up: \(String(format: "%.1f", guidance.plausible)) species still plausible"]
+        if let question = guidance.question { lines.append("Next: \(question.topic.rawValue), the highest expected information") }
+        if let stop = session?.stop ?? guidance.stop { lines.append("Stopped: \(stop.rawValue)") }
+        for answer in refinement?.guided ?? [] {
+            lines.append("Answer: \(answer.summaryLine)\(answer.isCorrection ? " (correction)" : "")\(answer.refinementTopic.map(guidance.setAside.contains) == true ? " (set aside)" : "")")
+        }
+        lines += conflicts.map { "Conflict: described “\($0.described)”, answered “\($0.answered)”\($0.isSettled ? ", corrected" : ", unsettled: confidence held")" }
+        for step in session?.steps ?? [] {
+            lines.append("Step \(step.topic?.rawValue ?? "answers changed"): \(step.leaderBefore ?? "none") \(String(format: "%.2f", step.confidenceBefore)) → \(step.leaderAfter ?? "none") \(String(format: "%.2f", step.confidenceAfter)), \(step.matchCount) shown")
+        }
         return lines.joined(separator: "\n")
     }
 
     /// Runs one description and reports it, with the questions that would separate the leading species.
-    static func explain(_ description: String, pack: OfflineIdentificationPack) async throws -> String {
-        let trace = try await EvidenceIdentificationEngine().trace(description: description, pack: pack)
-        let index = try await SpeciesProfileIndexStore.shared.index(for: pack)
-        return report(trace, pack: pack, questions: IdentificationRefinementService().questions(for: trace, index: index))
+    static func explain(_ description: String, refinement: SearchRefinement? = nil, session: GuidedIdentificationSession? = nil, pack: OfflineIdentificationPack) async throws -> String {
+        let found = try await EvidenceIdentificationEngine().guidedTrace(description: description, refinement: refinement, pack: pack)
+        return report(found.trace, pack: pack, questions: found.guidance.ranked) + "\n"
+            + report(found.guidance, refinement: refinement, session: session, conflicts: found.trace.parsed.conflicts)
     }
 
     static func describe(_ kind: DiverObservation.Kind) -> String {

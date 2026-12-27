@@ -47,11 +47,9 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
             let packID = request.context.region ?? DefaultDiveRegion.forNewInstalls
             let pack = try await loadPack(packID)
             try Task.checkCancellation()
-            // Added clues go after the unchanged description, through the same engine, ranking,
+            // Added clues go beside the unchanged description, through the same engine, ranking,
             // confidence and region rules as any description.
-            let query = await RefinedSearchText.compose(original: trimmed, refinement: request.context.refinement).searchText
-            try Task.checkCancellation()
-            let result = try await searchEngine.search(description: query, pack: pack)
+            let result = try await searchEngine.search(description: trimmed, refinement: request.context.refinement, pack: pack)
             try Task.checkCancellation()
             if result.queryAnalysis.packRegionCompatibility == .conflicting,
                let outside = result.queryAnalysis.observedRegions.sorted().first {
@@ -62,7 +60,7 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
                 match.rank = index + 1
                 return match
             }
-            return IdentificationOutcome(matches: matches, assessment: result.assessment)
+            return IdentificationOutcome(matches: matches, assessment: result.assessment, guidance: result.guidance)
         }
     }
 
