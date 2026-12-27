@@ -1,0 +1,35 @@
+# CX-008 / 008 · Review candidates
+
+[Plate](plate.jpg) · [White](light.jpg) · [Thumbnail](thumb.jpg) · [Style comparison](style.jpg) · [Review CSV](review.csv)
+
+Every revision awaits human review. Scientific notes are AI-assisted. The candidate folders contain the source packets, native PNGs and checkpoint records with alpha measurements, processing hashes and draft accessibility text.
+
+Species | Revision | Files | Review
+---|---|---|---
+Mullus surmuletus | — | — | Strong mottling and possible feeding colour change. Check resting adult stripe and first dorsal pattern. inaturalist:photo:326147277
+Parupeneus barberinoides | — | — | Distant foreshortened fish. Confirm boundary between colour fields. inaturalist:photo:329425200
+[Parupeneus barberinus](7ba1ab8f-018a-5939-b120-23aba29a40ba/) | 1 | [master](7ba1ab8f-018a-5939-b120-23aba29a40ba/native.png) · [display](exports/contract/7ba1ab8f-018a-5939-b120-23aba29a40ba/13ae96d14e52d1ad/display/7ba1ab8f-018a-5939-b120-23aba29a40ba-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7ba1ab8f-018a-5939-b120-23aba29a40ba/8b1e4b18652db234/thumbnails/7ba1ab8f-018a-5939-b120-23aba29a40ba-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Stripe appears to fade too early. Verify rear extent and spot size against forskali.
+[Parupeneus biaculeatus](a281e1c1-5acc-5a3f-9783-95aa9a669945/) | 1 | [master](a281e1c1-5acc-5a3f-9783-95aa9a669945/native.png) · [display](exports/contract/a281e1c1-5acc-5a3f-9783-95aa9a669945/2b063244d69e7e1a/display/a281e1c1-5acc-5a3f-9783-95aa9a669945-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/a281e1c1-5acc-5a3f-9783-95aa9a669945/6610f69d944c043c/thumbnails/a281e1c1-5acc-5a3f-9783-95aa9a669945-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Pointed snout and raised dorsal read clearly. Verify tail darkness and stripe convergence.
+Parupeneus chrysopleuron | — | — | Hazy angled view obscures gold band limits and fins. inaturalist:photo:597898040
+Parupeneus ciliatus | — | — | Sediment obscures caudal saddle and tail margins. inaturalist:photo:414517684
+Parupeneus crassilabris | — | — | Head only. Need full flank bars and fin colours. inaturalist:photo:144034144
+Parupeneus cyclostomus | — | — | Distant dark phase, cannot establish saddle or yellow variant. inaturalist:photo:178987352
+[Parupeneus forsskali](28ea222a-f9ef-5010-b34a-41f0fdab1135/) | 1 | [master](28ea222a-f9ef-5010-b34a-41f0fdab1135/native.png) · [display](exports/contract/28ea222a-f9ef-5010-b34a-41f0fdab1135/d4f3cd68018f12df/display/28ea222a-f9ef-5010-b34a-41f0fdab1135-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/28ea222a-f9ef-5010-b34a-41f0fdab1135/a03e8025610d11ce/thumbnails/28ea222a-f9ef-5010-b34a-41f0fdab1135-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Stripe and dot separated. Check tail saturation and spot height relative to barberinus.
+Parupeneus fraserorum | — | — | Cropped at shoulder, tail and fin markings missing. inaturalist:photo:627968617
+[Parupeneus heptacantha](16da2aee-4491-55b7-a8e2-85e44c0b0dbc/) | 1 | [master](16da2aee-4491-55b7-a8e2-85e44c0b0dbc/native.png) · [display](exports/contract/16da2aee-4491-55b7-a8e2-85e44c0b0dbc/1c1d238b852dd10f/display/16da2aee-4491-55b7-a8e2-85e44c0b0dbc-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/16da2aee-4491-55b7-a8e2-85e44c0b0dbc/bb1ffb6c77eccd15/thumbnails/16da2aee-4491-55b7-a8e2-85e44c0b0dbc-illus-adult-lateral-r1-thumb.webp) | Pair passes · Dots deepen towards tail. Verify spacing and short barbel length against feeding photo.
+Parupeneus indicus | — | — | Dim oblique subject. Need better view of yellow patch shape and tail. inaturalist:photo:131260694
+Parupeneus jansenii | — | — | Damaged fin membranes on preserved specimen, live phase uncertain. inaturalist:photo:260507079
+Parupeneus macronemus | — | — | Contrasting phases and ambiguous dorsal colours. Confirm phase of adult before choosing. inaturalist:photo:209764452
+Parupeneus margaritatus | — | — | First dorsal folded and tail indistinct. Check high fin and pearl markings. inaturalist:photo:596886061
+Parupeneus multifasciatus | — | — | Tail appears dark in catch. Resolve yellow tail trait and bar pattern. inaturalist:photo:470601927
+[Parupeneus pleurostigma](c8d75845-81ac-5794-80ca-75975fd369c7/) | 1 | [master](c8d75845-81ac-5794-80ca-75975fd369c7/native.png) · [display](exports/contract/c8d75845-81ac-5794-80ca-75975fd369c7/14e0ed5a60c57584/display/c8d75845-81ac-5794-80ca-75975fd369c7-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/c8d75845-81ac-5794-80ca-75975fd369c7/9ca2ec9e6889dd2e/thumbnails/c8d75845-81ac-5794-80ca-75975fd369c7-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check size of smaller mark and height of flank blotch against an adult at rest.
+Parupeneus porphyreus | — | — | Foreshortened in school with sediment, cannot see white saddle. inaturalist:photo:412879345
+[Parupeneus spilurus](9a597814-34e8-55df-a00c-12e9e9b1fdd0/) | 1 | [master](9a597814-34e8-55df-a00c-12e9e9b1fdd0/native.png) · [display](exports/contract/9a597814-34e8-55df-a00c-12e9e9b1fdd0/f12e226ca4ca8b4d/display/9a597814-34e8-55df-a00c-12e9e9b1fdd0-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/9a597814-34e8-55df-a00c-12e9e9b1fdd0/edb512386503a017/thumbnails/9a597814-34e8-55df-a00c-12e9e9b1fdd0-illus-adult-lateral-r1-thumb.webp) | Pair passes · Tail spot clear. Check pale stripe width and continuation through face as cheek looks plain.
+[Parupeneus trifasciatus](7181f85a-6455-550e-9783-6c0be3f62587/) | 1 | [master](7181f85a-6455-550e-9783-6c0be3f62587/native.png) · [display](exports/contract/7181f85a-6455-550e-9783-6c0be3f62587/b3e0ae5586fe6384/display/7181f85a-6455-550e-9783-6c0be3f62587-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7181f85a-6455-550e-9783-6c0be3f62587/84423c9e6c84d503/thumbnails/7181f85a-6455-550e-9783-6c0be3f62587-illus-adult-lateral-r1-thumb.webp) | Pair passes · Two bars distinct. Check rear bar width and extent of red before white tail stock.
+[Pseudupeneus maculatus](7305f209-0b5e-5e9c-a30f-c2bda6d59839/) | 1 | [master](7305f209-0b5e-5e9c-a30f-c2bda6d59839/native.png) · [display](exports/contract/7305f209-0b5e-5e9c-a30f-c2bda6d59839/59cb1080442ef1cd/display/7305f209-0b5e-5e9c-a30f-c2bda6d59839-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7305f209-0b5e-5e9c-a30f-c2bda6d59839/2777effb05e36184/thumbnails/7305f209-0b5e-5e9c-a30f-c2bda6d59839-illus-adult-lateral-r1-thumb.webp) | Pair passes · Four spots visible but very evenly spaced. Verify posterior placement and pale tail colour.
+Upeneus australiae | — | — | Substrate hides fin edges and caudal pattern. Confirm tail bars. inaturalist:photo:43118525
+Upeneus japonicus | — | — | Check lower tail lobe markings and colour on live adult. inaturalist:photo:586564724
+Upeneus moluccensis | — | — | Tiny fish lacks detail of stripe and caudal lobes. inaturalist:photo:581040192
+Upeneus parvus | — | — | Oblique catch with fingers covering lower fins. Confirm stripe and tail markings. inaturalist:photo:944643
+
+[Margin and encoding flags](issues.jpg)

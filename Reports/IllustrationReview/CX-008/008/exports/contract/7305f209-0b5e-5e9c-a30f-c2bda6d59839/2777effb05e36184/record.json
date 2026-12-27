@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7305f209-0b5e-5e9c-a30f-c2bda6d59839",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7305f209-0b5e-5e9c-a30f-c2bda6d59839",
+    "assetID": "illus:7305f209-0b5e-5e9c-a30f-c2bda6d59839:adult:lateral",
+    "scientificName": "Pseudupeneus maculatus",
+    "commonName": "Spotted goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/7305f209-0b5e-5e9c-a30f-c2bda6d59839/native.png",
+    "nativeSHA256": "b6ea889799e1ad1f148bd0e78640d9ef35c85fbf57a01283a8aca3521f781764",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Four spots visible but very evenly spaced. Verify posterior placement and pale tail colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/7305f209-0b5e-5e9c-a30f-c2bda6d59839/generation.json",
+    "generationSHA256": "b6e134dd15160564b23658dee97aebaf4d1ca4b0c9fb3a64ce0a52bee1cc3df2",
+    "origin": "Reports/IllustrationReview/CX-008/008/7305f209-0b5e-5e9c-a30f-c2bda6d59839/generation.json",
+    "originSHA256": "b6e134dd15160564b23658dee97aebaf4d1ca4b0c9fb3a64ce0a52bee1cc3df2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2777effb05e36184461ea38440553692512695eaae6054f2d96fa7ed5a0224de",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      6,
+      2147,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/7305f209-0b5e-5e9c-a30f-c2bda6d59839-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9894,
+  "format": "webp",
+  "sha256": "2aed3d579611b426af26bfc036fe79799b106dda52a6e1fde130473f9c56ff56",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          9,
+          246,
+          91
+        ],
+        "margins": [
+          12,
+          9,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8118811881188119
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          11,
+          243,
+          89
+        ],
+        "margins": [
+          14,
+          11,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          243,
+          88
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 18,
+    "enclosedTransparent": 384,
+    "faint": 724,
+    "possibleMatte": 157
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4062,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:35:56.118147+00:00"
+}
