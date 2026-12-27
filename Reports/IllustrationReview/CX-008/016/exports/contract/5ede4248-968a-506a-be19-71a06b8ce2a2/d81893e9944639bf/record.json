@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5ede4248-968a-506a-be19-71a06b8ce2a2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5ede4248-968a-506a-be19-71a06b8ce2a2",
+    "assetID": "illus:5ede4248-968a-506a-be19-71a06b8ce2a2:adult:lateral",
+    "scientificName": "Neopomacentrus nemurus",
+    "commonName": "Coral demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/5ede4248-968a-506a-be19-71a06b8ce2a2/native.png",
+    "nativeSHA256": "1552bc2b0612d12f216d2ddb20027b90c81cf7df93c5e43cc3b7ad934f024ed5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow fin fields broader than photograph. Verify extent and colour gradient."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/5ede4248-968a-506a-be19-71a06b8ce2a2/generation.json",
+    "generationSHA256": "b7b86efbcd1d194248bf5636fd49a9b79736401dee3cf3960d37191660aad82a",
+    "origin": "Reports/IllustrationReview/CX-008/016/5ede4248-968a-506a-be19-71a06b8ce2a2/generation.json",
+    "originSHA256": "b7b86efbcd1d194248bf5636fd49a9b79736401dee3cf3960d37191660aad82a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d81893e9944639bfad647624a55e0d8262c5db2aaf3f88274e9ea880992fc232",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5ede4248-968a-506a-be19-71a06b8ce2a2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12560,
+  "format": "webp",
+  "sha256": "290cb9b3d28c798e7901edb46dc36360dd5c6f9093b478496137f98307046dc6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          245,
+          126
+        ],
+        "margins": [
+          16,
+          12,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          18,
+          243,
+          123
+        ],
+        "margins": [
+          18,
+          18,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.87890625,
+          0.75
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          241,
+          123
+        ],
+        "margins": [
+          19,
+          19,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 39,
+    "outsideLargest": 136,
+    "enclosedTransparent": 484,
+    "faint": 890,
+    "possibleMatte": 216
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9395,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:19.935098+00:00"
+}

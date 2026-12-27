@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "aaa597e8-fcd2-5b29-947b-c1ad3961fe22",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "aaa597e8-fcd2-5b29-947b-c1ad3961fe22",
+    "assetID": "illus:aaa597e8-fcd2-5b29-947b-c1ad3961fe22:adult:lateral",
+    "scientificName": "Neopomacentrus miryae",
+    "commonName": "Miry's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/native.png",
+    "nativeSHA256": "4f330ff590a64f76e75d0fa04f15893ed805317cfdea0380fb2606d6a48289f1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify yellow stripe lengths and upper sheen against adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/generation.json",
+    "generationSHA256": "e321cd660bf8b002a1cdfe3221e47e4f51a811eae1a5d1d07996112c030ce1aa",
+    "origin": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/generation.json",
+    "originSHA256": "e321cd660bf8b002a1cdfe3221e47e4f51a811eae1a5d1d07996112c030ce1aa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c580cc344ceae7080285ff04aa8f6da03e1ed7ce637c2f291f0e4708326aedaf",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/aaa597e8-fcd2-5b29-947b-c1ad3961fe22-illus-adult-lateral-r1.webp",
+  "bytes": 113752,
+  "format": "webp",
+  "sha256": "86e775f4302d6ed086c2056e7ec5a72993f3f1e6f1038632ba40cdb4757217e9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          84,
+          115,
+          954,
+          455
+        ],
+        "margins": [
+          84,
+          115,
+          70,
+          107
+        ],
+        "occupancy": [
+          0.849609375,
+          0.604982206405694
+        ],
+        "centerOffset": [
+          7.0,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          116,
+          953,
+          454
+        ],
+        "margins": [
+          85,
+          116,
+          71,
+          108
+        ],
+        "occupancy": [
+          0.84765625,
+          0.6014234875444839
+        ],
+        "centerOffset": [
+          7.0,
+          4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 801,
+    "outsideLargest": 7214,
+    "enclosedTransparent": 2242,
+    "faint": 14776,
+    "possibleMatte": 10595
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3267,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:19.364318+00:00"
+}

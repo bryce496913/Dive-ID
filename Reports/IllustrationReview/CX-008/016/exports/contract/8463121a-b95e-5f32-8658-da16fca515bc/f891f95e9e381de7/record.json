@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8463121a-b95e-5f32-8658-da16fca515bc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8463121a-b95e-5f32-8658-da16fca515bc",
+    "assetID": "illus:8463121a-b95e-5f32-8658-da16fca515bc:adult:lateral",
+    "scientificName": "Neopomacentrus fuliginosus",
+    "commonName": "African demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/8463121a-b95e-5f32-8658-da16fca515bc/native.png",
+    "nativeSHA256": "0028505d70e00104aeb54ca011dd60ab6a9e9e20bb0059297184d2bb90a9d3ef",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow coverage on tail lobes and lower fin edging. Scale pattern strong."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/8463121a-b95e-5f32-8658-da16fca515bc/generation.json",
+    "generationSHA256": "1358a4750f408e2842d7007d5c225db7f99c97b6a97a78392a1373d9edbf6a22",
+    "origin": "Reports/IllustrationReview/CX-008/016/8463121a-b95e-5f32-8658-da16fca515bc/generation.json",
+    "originSHA256": "1358a4750f408e2842d7007d5c225db7f99c97b6a97a78392a1373d9edbf6a22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f891f95e9e381de751db0d9490ebd4cec82fc81f667aecf41e12c5bd87c00e9c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/8463121a-b95e-5f32-8658-da16fca515bc-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12948,
+  "format": "webp",
+  "sha256": "9ecd8ca8b5edf79ee4faaf86820e16a7cdb9eb8a312160bb3cb54a907e682073",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          243,
+          129
+        ],
+        "margins": [
+          16,
+          11,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          241,
+          127
+        ],
+        "margins": [
+          18,
+          13,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          240,
+          126
+        ],
+        "margins": [
+          18,
+          14,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 515,
+    "enclosedTransparent": 463,
+    "faint": 1231,
+    "possibleMatte": 687
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3587,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:18.928696+00:00"
+}

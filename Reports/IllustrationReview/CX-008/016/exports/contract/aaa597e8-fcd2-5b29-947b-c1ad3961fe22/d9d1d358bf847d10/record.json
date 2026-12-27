@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "aaa597e8-fcd2-5b29-947b-c1ad3961fe22",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "aaa597e8-fcd2-5b29-947b-c1ad3961fe22",
+    "assetID": "illus:aaa597e8-fcd2-5b29-947b-c1ad3961fe22:adult:lateral",
+    "scientificName": "Neopomacentrus miryae",
+    "commonName": "Miry's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/native.png",
+    "nativeSHA256": "4f330ff590a64f76e75d0fa04f15893ed805317cfdea0380fb2606d6a48289f1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify yellow stripe lengths and upper sheen against adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/generation.json",
+    "generationSHA256": "e321cd660bf8b002a1cdfe3221e47e4f51a811eae1a5d1d07996112c030ce1aa",
+    "origin": "Reports/IllustrationReview/CX-008/016/aaa597e8-fcd2-5b29-947b-c1ad3961fe22/generation.json",
+    "originSHA256": "e321cd660bf8b002a1cdfe3221e47e4f51a811eae1a5d1d07996112c030ce1aa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9d1d358bf847d109a0472eb3eb1b3ad6cbe942909b6d3dd00ea8b0b1ccbd93f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/aaa597e8-fcd2-5b29-947b-c1ad3961fe22-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10320,
+  "format": "webp",
+  "sha256": "26fae42b4788b2671f5a08d2e7df10f970358adb426385c3bceb009bd9f533d6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          241,
+          127
+        ],
+        "margins": [
+          15,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          21,
+          28,
+          239,
+          114
+        ],
+        "margins": [
+          21,
+          28,
+          17,
+          26
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6142857142857143
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          29,
+          238,
+          113
+        ],
+        "margins": [
+          21,
+          29,
+          18,
+          27
+        ],
+        "occupancy": [
+          0.84765625,
+          0.6
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 60,
+    "outsideLargest": 319,
+    "enclosedTransparent": 396,
+    "faint": 933,
+    "possibleMatte": 496
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7412,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:19.422853+00:00"
+}
