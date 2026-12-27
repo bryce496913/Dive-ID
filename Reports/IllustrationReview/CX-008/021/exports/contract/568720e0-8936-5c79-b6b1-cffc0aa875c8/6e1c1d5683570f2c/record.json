@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "568720e0-8936-5c79-b6b1-cffc0aa875c8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "568720e0-8936-5c79-b6b1-cffc0aa875c8",
+    "assetID": "illus:568720e0-8936-5c79-b6b1-cffc0aa875c8:adult:lateral",
+    "scientificName": "Stegastes punctatus",
+    "commonName": "Bluntsnout gregory",
+    "master": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/native.png",
+    "nativeSHA256": "2bc55902ba8db57d2de0e7b2084e7372ba6f3cdd9f6db9fe8a1413d3a9caed6e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot density, amber saturation and blotch position against adult series."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/generation.json",
+    "generationSHA256": "83f26495efb072fee139085e8a561199fac36c77060e9613fa2217abe8256c22",
+    "origin": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/generation.json",
+    "originSHA256": "83f26495efb072fee139085e8a561199fac36c77060e9613fa2217abe8256c22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6e1c1d5683570f2cd70a5ef27970e89249b20ecba56867d47262fc61a168eae4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1491,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 183,
+  "path": "thumbnails/568720e0-8936-5c79-b6b1-cffc0aa875c8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15396,
+  "format": "webp",
+  "sha256": "46baa89bcf80115ca92cf485608394531d2c974a6d725390eb22c5ded4e50d2c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          20,
+          246,
+          168
+        ],
+        "margins": [
+          17,
+          20,
+          10,
+          15
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8087431693989071
+        ],
+        "centerOffset": [
+          3.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          22,
+          244,
+          160
+        ],
+        "margins": [
+          19,
+          22,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7540983606557377
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          23,
+          244,
+          159
+        ],
+        "margins": [
+          19,
+          23,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7431693989071039
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 44,
+    "enclosedTransparent": 501,
+    "faint": 806,
+    "possibleMatte": 186
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7602,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:24:29.146115+00:00"
+}

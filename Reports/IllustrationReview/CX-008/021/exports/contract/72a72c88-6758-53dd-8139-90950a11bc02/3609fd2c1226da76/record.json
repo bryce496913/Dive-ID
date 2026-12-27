@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "72a72c88-6758-53dd-8139-90950a11bc02",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72a72c88-6758-53dd-8139-90950a11bc02",
+    "assetID": "illus:72a72c88-6758-53dd-8139-90950a11bc02:adult:lateral",
+    "scientificName": "Carcharhinus albimarginatus",
+    "commonName": "Silvertip shark",
+    "master": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/native.png",
+    "nativeSHA256": "f4de186ad1ae75bc550e40cc3b62fde352ab35a33c16c50028201e400bd8a68e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six apparent gill grooves including short last groove. Revise to five."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/generation.json",
+    "generationSHA256": "a66cb108bc38eeaf2d65940c82f1cd380a82eea0748138f7851d6f0411c89cd5",
+    "origin": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/generation.json",
+    "originSHA256": "a66cb108bc38eeaf2d65940c82f1cd380a82eea0748138f7851d6f0411c89cd5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3609fd2c1226da7680c8b19698bf677c6e4da2baeb69ad535dee07e925558978",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      12,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/72a72c88-6758-53dd-8139-90950a11bc02-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6260,
+  "format": "webp",
+  "sha256": "39ff581670e26331140c10342574650a2253f0449acedeaa4a63b1e12ef655ba",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          246,
+          89
+        ],
+        "margins": [
+          12,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.79
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          12,
+          244,
+          87
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.75
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          12,
+          244,
+          86
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8984375,
+          0.74
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 29,
+    "enclosedTransparent": 378,
+    "faint": 604,
+    "possibleMatte": 178
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1667,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:24:29.495512+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "568720e0-8936-5c79-b6b1-cffc0aa875c8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "568720e0-8936-5c79-b6b1-cffc0aa875c8",
+    "assetID": "illus:568720e0-8936-5c79-b6b1-cffc0aa875c8:adult:lateral",
+    "scientificName": "Stegastes punctatus",
+    "commonName": "Bluntsnout gregory",
+    "master": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/native.png",
+    "nativeSHA256": "2bc55902ba8db57d2de0e7b2084e7372ba6f3cdd9f6db9fe8a1413d3a9caed6e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot density, amber saturation and blotch position against adult series."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/generation.json",
+    "generationSHA256": "83f26495efb072fee139085e8a561199fac36c77060e9613fa2217abe8256c22",
+    "origin": "Reports/IllustrationReview/CX-008/021/568720e0-8936-5c79-b6b1-cffc0aa875c8/generation.json",
+    "originSHA256": "83f26495efb072fee139085e8a561199fac36c77060e9613fa2217abe8256c22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1048508aa8e51dbf84509e355e0fa726cc2e57f11575fc1480022360c306adeb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1491,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 1024,
+  "height": 732,
+  "path": "display/568720e0-8936-5c79-b6b1-cffc0aa875c8-illus-adult-lateral-r1.webp",
+  "bytes": 155286,
+  "format": "webp",
+  "sha256": "49b96f9a87b374179d2e54b969e7b20f7422203def221b05adf26a79ef1ede3c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          686
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8729508196721312
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          76,
+          88,
+          975,
+          637
+        ],
+        "margins": [
+          76,
+          88,
+          49,
+          95
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.75
+        ],
+        "centerOffset": [
+          13.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          89,
+          975,
+          636
+        ],
+        "margins": [
+          77,
+          89,
+          49,
+          96
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7472677595628415
+        ],
+        "centerOffset": [
+          14.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 230,
+    "outsideLargest": 1121,
+    "enclosedTransparent": 2268,
+    "faint": 8796,
+    "possibleMatte": 3449
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7538,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:24:29.085429+00:00"
+}

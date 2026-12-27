@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5c295e85-9d1f-5397-b871-fa080e1f6a51",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5c295e85-9d1f-5397-b871-fa080e1f6a51",
+    "assetID": "illus:5c295e85-9d1f-5397-b871-fa080e1f6a51:adult:lateral",
+    "scientificName": "Carcharhinus brachyurus",
+    "commonName": "Copper shark",
+    "master": "Reports/IllustrationReview/CX-008/021/5c295e85-9d1f-5397-b871-fa080e1f6a51/native.png",
+    "nativeSHA256": "e117c523a2b420d1f036710ad914979248c1f447fa914c0ea5839cc817488d45",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five gills distinct. Upper lobe lacks a clear subterminal notch. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/5c295e85-9d1f-5397-b871-fa080e1f6a51/generation.json",
+    "generationSHA256": "b95015202c0ece2a982a299ef36877c75ed512efeaf2984b85a209a65ec1a6dc",
+    "origin": "Reports/IllustrationReview/CX-008/021/5c295e85-9d1f-5397-b871-fa080e1f6a51/generation.json",
+    "originSHA256": "b95015202c0ece2a982a299ef36877c75ed512efeaf2984b85a209a65ec1a6dc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fe522825571869ef87e15e8d27766b64bb3d9d86381509f78fa9a77317b2eab1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 401,
+  "path": "display/5c295e85-9d1f-5397-b871-fa080e1f6a51-illus-adult-lateral-r1.webp",
+  "bytes": 46872,
+  "format": "webp",
+  "sha256": "d6add79ebe6a93e8d496a6bdd3a417d88ff1184f67c40639bd1fa6364786f958",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          52,
+          47,
+          978,
+          350
+        ],
+        "margins": [
+          52,
+          47,
+          46,
+          51
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7556109725685786
+        ],
+        "centerOffset": [
+          3.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          54,
+          49,
+          976,
+          347
+        ],
+        "margins": [
+          54,
+          49,
+          48,
+          54
+        ],
+        "occupancy": [
+          0.900390625,
+          0.743142144638404
+        ],
+        "centerOffset": [
+          3.0,
+          -2.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          55,
+          50,
+          975,
+          347
+        ],
+        "margins": [
+          55,
+          50,
+          49,
+          54
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7406483790523691
+        ],
+        "centerOffset": [
+          3.0,
+          -2.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 222,
+    "outsideLargest": 1296,
+    "enclosedTransparent": 1866,
+    "faint": 4857,
+    "possibleMatte": 2386
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3508,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:24:29.816162+00:00"
+}
