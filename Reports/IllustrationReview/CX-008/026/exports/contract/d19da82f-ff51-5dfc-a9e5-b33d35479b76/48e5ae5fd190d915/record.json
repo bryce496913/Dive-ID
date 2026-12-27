@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d19da82f-ff51-5dfc-a9e5-b33d35479b76",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d19da82f-ff51-5dfc-a9e5-b33d35479b76",
+    "assetID": "illus:d19da82f-ff51-5dfc-a9e5-b33d35479b76:adult:lateral",
+    "scientificName": "Gymnothorax phasmatodes",
+    "commonName": "Ghost moray",
+    "master": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/native.png",
+    "nativeSHA256": "39cd2f394d020d4a5003f0007f8e71fe9e0580695e297f6ae8557b400f16e90d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Unmarked flank retained. Check pink intensity and contrast on white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/generation.json",
+    "generationSHA256": "8d16179e1a74f7a9d80d86fe474faad929ec7fb43bb4384259167d077cca7fa3",
+    "origin": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/generation.json",
+    "originSHA256": "8d16179e1a74f7a9d80d86fe474faad929ec7fb43bb4384259167d077cca7fa3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "48e5ae5fd190d915b8395ee8d014c80f2d3dce2a54d4f8a93738755a3473795e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      27,
+      8,
+      2136,
+      704
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 400,
+  "path": "display/d19da82f-ff51-5dfc-a9e5-b33d35479b76-illus-adult-lateral-r1.webp",
+  "bytes": 36266,
+  "format": "webp",
+  "sha256": "d712d32fd9090ec46622719f9352bc9f92fa8e8e447b4ffe2056124e7c585c87",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          66,
+          46,
+          961,
+          351
+        ],
+        "margins": [
+          66,
+          46,
+          63,
+          49
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7625
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          68,
+          120,
+          959,
+          282
+        ],
+        "margins": [
+          68,
+          120,
+          65,
+          118
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.405
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          121,
+          959,
+          281
+        ],
+        "margins": [
+          69,
+          121,
+          65,
+          119
+        ],
+        "occupancy": [
+          0.869140625,
+          0.4
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 78,
+    "enclosedTransparent": 1579,
+    "faint": 2571,
+    "possibleMatte": 922
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1315,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:45:58.058740+00:00"
+}

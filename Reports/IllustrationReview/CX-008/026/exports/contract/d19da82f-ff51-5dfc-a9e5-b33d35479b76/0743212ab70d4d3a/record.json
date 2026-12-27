@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d19da82f-ff51-5dfc-a9e5-b33d35479b76",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d19da82f-ff51-5dfc-a9e5-b33d35479b76",
+    "assetID": "illus:d19da82f-ff51-5dfc-a9e5-b33d35479b76:adult:lateral",
+    "scientificName": "Gymnothorax phasmatodes",
+    "commonName": "Ghost moray",
+    "master": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/native.png",
+    "nativeSHA256": "39cd2f394d020d4a5003f0007f8e71fe9e0580695e297f6ae8557b400f16e90d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Unmarked flank retained. Check pink intensity and contrast on white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/generation.json",
+    "generationSHA256": "8d16179e1a74f7a9d80d86fe474faad929ec7fb43bb4384259167d077cca7fa3",
+    "origin": "Reports/IllustrationReview/CX-008/026/d19da82f-ff51-5dfc-a9e5-b33d35479b76/generation.json",
+    "originSHA256": "8d16179e1a74f7a9d80d86fe474faad929ec7fb43bb4384259167d077cca7fa3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0743212ab70d4d3a1f11c6f732de7b2ef1c2597c5cb5eb04db408e0d5c2476b1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      27,
+      8,
+      2136,
+      704
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/d19da82f-ff51-5dfc-a9e5-b33d35479b76-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5598,
+  "format": "webp",
+  "sha256": "da142afeff796ea29f8b59cffb8a8db3cc76b170ee55379393d7983156f66d7e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          242,
+          73
+        ],
+        "margins": [
+          15,
+          12,
+          14,
+          27
+        ],
+        "occupancy": [
+          0.88671875,
+          0.61
+        ],
+        "centerOffset": [
+          0.5,
+          -7.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          30,
+          240,
+          71
+        ],
+        "margins": [
+          17,
+          30,
+          16,
+          29
+        ],
+        "occupancy": [
+          0.87109375,
+          0.41
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          30,
+          240,
+          70
+        ],
+        "margins": [
+          17,
+          30,
+          16,
+          30
+        ],
+        "occupancy": [
+          0.87109375,
+          0.4
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 4,
+    "enclosedTransparent": 366,
+    "faint": 488,
+    "possibleMatte": 107
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2721,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:45:58.116566+00:00"
+}

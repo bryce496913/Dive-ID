@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a1bd1981-342e-52d3-9120-98890454f823",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a1bd1981-342e-52d3-9120-98890454f823",
+    "assetID": "illus:a1bd1981-342e-52d3-9120-98890454f823:adult:lateral",
+    "scientificName": "Gymnothorax elegans",
+    "commonName": "Elegant moray",
+    "master": "Reports/IllustrationReview/CX-008/026/a1bd1981-342e-52d3-9120-98890454f823/native.png",
+    "nativeSHA256": "8cfc6f92d40de0252557074b60bfbae378cd84dc6e3844cd175a1a7e308c4aab",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Transition visible. Compare row regularity and anterior depth with intact specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/a1bd1981-342e-52d3-9120-98890454f823/generation.json",
+    "generationSHA256": "25780453c1bde6c171fd9f3a5d0cc702c614d7846614f7822da43810899c0df5",
+    "origin": "Reports/IllustrationReview/CX-008/026/a1bd1981-342e-52d3-9120-98890454f823/generation.json",
+    "originSHA256": "25780453c1bde6c171fd9f3a5d0cc702c614d7846614f7822da43810899c0df5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1774871cc29e99e22a371b775d4331a0505d341e27d56eddfd45d5f48cab61a8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/a1bd1981-342e-52d3-9120-98890454f823-illus-adult-lateral-r1.webp",
+  "bytes": 66048,
+  "format": "webp",
+  "sha256": "58270572d4549fe86c2d187296fdfad5a40ab3c464df6c066877e0ef281a6acb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          46,
+          967,
+          354
+        ],
+        "margins": [
+          63,
+          46,
+          57,
+          51
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7604938271604939
+        ],
+        "centerOffset": [
+          3.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          70,
+          102,
+          962,
+          293
+        ],
+        "margins": [
+          70,
+          102,
+          62,
+          112
+        ],
+        "occupancy": [
+          0.87109375,
+          0.47160493827160493
+        ],
+        "centerOffset": [
+          4.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          103,
+          961,
+          292
+        ],
+        "margins": [
+          70,
+          103,
+          63,
+          113
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.4666666666666667
+        ],
+        "centerOffset": [
+          3.5,
+          -5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 217,
+    "outsideLargest": 1623,
+    "enclosedTransparent": 1672,
+    "faint": 4308,
+    "possibleMatte": 2508
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1076,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:45:56.989580+00:00"
+}

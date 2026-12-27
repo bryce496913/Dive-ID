@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "74bd8292-820d-5044-9401-db6b75d1886e",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "74bd8292-820d-5044-9401-db6b75d1886e",
+    "assetID": "illus:74bd8292-820d-5044-9401-db6b75d1886e:adult:lateral",
+    "scientificName": "Gymnothorax monochrous",
+    "commonName": "Drab moray",
+    "master": "Reports/IllustrationReview/CX-008/026/74bd8292-820d-5044-9401-db6b75d1886e/native.png",
+    "nativeSHA256": "0a9e920cd1ba45097d0e7a787478b5ca566e01c8af9ca3bd2b4eabdbccfbf19d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pale trim retained. Verify fin height, eye and body proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/74bd8292-820d-5044-9401-db6b75d1886e/generation.json",
+    "generationSHA256": "7f6c7252695079b7aa686c322ec7834c818bb1ba571ade5c69233a97f9fe5f2a",
+    "origin": "Reports/IllustrationReview/CX-008/026/74bd8292-820d-5044-9401-db6b75d1886e/generation.json",
+    "originSHA256": "7f6c7252695079b7aa686c322ec7834c818bb1ba571ade5c69233a97f9fe5f2a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "76f83934dfc5d49c641d49fe535fbe2633645581cb16ca9ac6632f23bc738de0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      47,
+      19,
+      2152,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/74bd8292-820d-5044-9401-db6b75d1886e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5840,
+  "format": "webp",
+  "sha256": "4654289e5af14b4cb4cbe6d789fdb973e0275c269978440f6aca821059779475",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          16,
+          242,
+          72
+        ],
+        "margins": [
+          11,
+          16,
+          14,
+          29
+        ],
+        "occupancy": [
+          0.90234375,
+          0.5544554455445545
+        ],
+        "centerOffset": [
+          -1.5,
+          -6.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          29,
+          240,
+          70
+        ],
+        "margins": [
+          13,
+          29,
+          16,
+          31
+        ],
+        "occupancy": [
+          0.88671875,
+          0.40594059405940597
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          29,
+          240,
+          70
+        ],
+        "margins": [
+          14,
+          29,
+          16,
+          31
+        ],
+        "occupancy": [
+          0.8828125,
+          0.40594059405940597
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 55,
+    "enclosedTransparent": 250,
+    "faint": 472,
+    "possibleMatte": 72
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4387,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:45:57.767308+00:00"
+}
