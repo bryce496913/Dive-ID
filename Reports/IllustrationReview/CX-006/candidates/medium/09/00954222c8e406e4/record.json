@@ -1,0 +1,191 @@
+{
+  "source": {
+    "id": "09",
+    "speciesId": "f7c796ba-9c90-51d6-b1c3-1553c14b0e8e",
+    "scientificName": "Abantennarius nummifer",
+    "commonName": "Spotfin frogfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "irregular",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/09/native.png",
+    "nativeSHA256": "6180ce9efaaf8a2dc82bfd2dd418c4a6e750d06b5804e24936591f12d5a35f22",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:f7c796ba-9c90-51d6-b1c3-1553c14b0e8e:adult:lateral",
+    "review": [
+      "Far support is partly hidden by the body. No separate toes can be traced.",
+      "The photo does not isolate the lure tip or pectoral ray insertions. Obtain a close view before changing either."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/f7c796ba-9c90-51d6-b1c3-1553c14b0e8e-illus-adult-lateral-r1.webp",
+        "sha256": "d350f910311db0285c16d565584caeed6097f169995b5624222fa997308a2048"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/f7c796ba-9c90-51d6-b1c3-1553c14b0e8e-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "b8220c5f504f7183cc5c2af151ced8b2d640f46b5619c7443b69dcd282265e9d"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/09/packet.json",
+    "generationSHA256": "5a078600f401a025a6cd482a932ea925895ebcd36e3b1ea96dd2631752741c09",
+    "origin": "Reports/IllustrationReview/CX-005/09/origin.json",
+    "originSHA256": "bdf9ae2dbad35418e7de5ae1ddabfc7578612ad0579c684b7e2f01b023577b4d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "medium",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90,
+      "only": "medium",
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "00954222c8e406e4af5c4961b92654c3682b2fdf86d67b91066f47d625bf7b68",
+  "rendition": "medium",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1533,
+      1010
+    ],
+    "pad": 76
+  },
+  "width": 512,
+  "height": 350,
+  "path": "experimental/f7c796ba-9c90-51d6-b1c3-1553c14b0e8e-illus-adult-lateral-r1-512.webp",
+  "bytes": 50642,
+  "format": "webp",
+  "sha256": "2d43a3828966b56195414c673918c28ac1b847c3e73959dc0357412073284969",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          32,
+          23,
+          488,
+          328
+        ],
+        "margins": [
+          32,
+          23,
+          24,
+          22
+        ],
+        "occupancy": [
+          0.890625,
+          0.8714285714285714
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          34,
+          25,
+          480,
+          326
+        ],
+        "margins": [
+          34,
+          25,
+          32,
+          24
+        ],
+        "occupancy": [
+          0.87109375,
+          0.86
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          35,
+          26,
+          479,
+          325
+        ],
+        "margins": [
+          35,
+          26,
+          33,
+          25
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8542857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 27,
+    "outsideLargest": 87,
+    "enclosedTransparent": 1276,
+    "faint": 2313,
+    "possibleMatte": 271
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2416,
+  "issues": [
+    "strict margins",
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:37.978488+00:00"
+}

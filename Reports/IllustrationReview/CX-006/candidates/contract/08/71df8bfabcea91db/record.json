@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "08",
+    "speciesId": "00000000-0000-0000-0000-000000000006",
+    "scientificName": "Pterois volitans",
+    "commonName": "Red Lionfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "spiny",
+    "revision": 3,
+    "master": "Reports/IllustrationReview/CX-005A/08/r3/native.png",
+    "nativeSHA256": "631b9e42560d99e0e54226e370d19deb3fa91c86281b123fd023fc48daf85e62",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:00000000-0000-0000-0000-000000000006:adult:lateral",
+    "review": [
+      "P. miles (FB 7797) also has thirteen. Resolve terminal attachment and soft dorsal and anal counts with a specialist. The photos cannot certify these counts.",
+      "13 visible shafts. Red bands brighter, membrane boundaries and spot spacing changed. Specialist to check terminal spine, soft rays and miles differential."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+        "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005A/08/r3/thumbnails/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3-thumb.webp",
+        "sha256": "703c6723115c6720ccdf29722b875a2758d6771e75404dd8088f6a0b35e26398"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005A/08/r3/revision.json",
+    "generationSHA256": "1a0ac90989a3ce16398837fbe65d34d8d4bbe486f852df8d3921dda403ad57db",
+    "origin": "Reports/IllustrationReview/CX-005A/08/r3/revision.json",
+    "originSHA256": "1a0ac90989a3ce16398837fbe65d34d8d4bbe486f852df8d3921dda403ad57db"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "71df8bfabcea91db9a2be149116c7d70dc17adf89e1f5f3cb1d4dd941d8329b2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 713,
+  "path": "display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+  "bytes": 226816,
+  "format": "webp",
+  "sha256": "ab8cea340d8f98cd76ffb063ca235879c3f519a212b049195b5241f080037907",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          667
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8709677419354839
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          55,
+          966,
+          657
+        ],
+        "margins": [
+          74,
+          55,
+          58,
+          56
+        ],
+        "occupancy": [
+          0.87109375,
+          0.844319775596073
+        ],
+        "centerOffset": [
+          8.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          57,
+          964,
+          656
+        ],
+        "margins": [
+          75,
+          57,
+          60,
+          57
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.8401122019635343
+        ],
+        "centerOffset": [
+          7.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 659,
+    "outsideLargest": 2491,
+    "enclosedTransparent": 4567,
+    "faint": 53803,
+    "possibleMatte": 13636
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9798,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:36.341727+00:00"
+}

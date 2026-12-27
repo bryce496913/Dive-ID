@@ -31,3 +31,11 @@ verify diagnostic evidence and assemble the master prompt. Use CC-002
 composition and export checks. Record provenance, visual drift and science
 QA independently. Never copy master biology, replace a signed reference,
 reset progress, infer approval or integrate assets on Claude Code's behalf.
+
+## CX-006 processing
+Follow Docs/assets/IMAGE_PROCESSING.md. Use Tools/SpeciesIllustrations/process.py
+for new candidate derivatives. Preserve legacy scripts for historical reproduction.
+Verify source hashes, run dry first, stage new profiles separately and keep
+immutable records. Never infer sRGB, upscale to pass, erase faint alpha,
+transfer sign-off or publish from review staging. Device framing remains open.
+Claude Code controls Debug selection, application imports and runtime behavior.

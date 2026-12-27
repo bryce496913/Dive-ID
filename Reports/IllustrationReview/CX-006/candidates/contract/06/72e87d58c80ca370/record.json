@@ -1,0 +1,185 @@
+{
+  "source": {
+    "id": "06",
+    "speciesId": "df57dff8-1619-540c-b7d6-3121654cca34",
+    "scientificName": "Cheilinus undulatus",
+    "commonName": "Humphead wrasse",
+    "variant": "adult_male",
+    "view": "lateral",
+    "group": "labroid",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/06/native.png",
+    "nativeSHA256": "131a9f47aab233e5898e8c5768df599776cda7fbd0c8f6c9165a07b060c82fcf",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:df57dff8-1619-540c-b7d6-3121654cca34:adult_male:lateral",
+    "review": [
+      "Hump size alone cannot confirm male phase or exact proportions. Seek a sexed adult lateral image."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+        "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1-thumb.webp",
+        "sha256": "292d4f42edd9bb2a7ad61ccd4f322b1835f55b0ca60bdd39aa498806943f5757"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/06/packet.json",
+    "generationSHA256": "931f6db3f3ba70a4d76893bbae49a31e6323498302f5a30f473d4cbbd7fec41e",
+    "origin": "Reports/IllustrationReview/CX-005/06/origin.json",
+    "originSHA256": "a97ab30987d74b8aa75e710b62680a3c9e0774fd426077608a6abfe92dbb05fb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "72e87d58c80ca37057acc9c59318a799dfc50f5400161461a6381cfd88ce2106",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      874
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1-thumb.webp",
+  "bytes": 15536,
+  "format": "webp",
+  "sha256": "d4459358bad2627feb787736c260bba8cd98c8d50e5de82cbf6ab55955629add",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          12,
+          246,
+          128
+        ],
+        "margins": [
+          11,
+          12,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8405797101449275
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          14,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8115942028985508
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          15,
+          243,
+          125
+        ],
+        "margins": [
+          14,
+          15,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 21,
+    "enclosedTransparent": 495,
+    "faint": 695,
+    "possibleMatte": 123
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.7244,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:33.654142+00:00"
+}

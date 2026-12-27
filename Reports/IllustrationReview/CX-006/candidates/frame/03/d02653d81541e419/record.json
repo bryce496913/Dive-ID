@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "03",
+    "speciesId": "5f7f428a-5382-5056-af3c-c86af81e06d1",
+    "scientificName": "Zanclus cornutus",
+    "commonName": "Moorish idol",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "deep",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/03/native.png",
+    "nativeSHA256": "05644e1d001c62acd9556656ae1fa5c4f3a2ffcf0c086641014f6b87cde25a59",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:5f7f428a-5382-5056-af3c-c86af81e06d1:adult:lateral",
+    "review": [
+      "Yellow runs down the forehead but a separate snout saddle is indistinct. The school photo cannot resolve its boundary or filament origin precisely. Obtain a close lateral voucher."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/5f7f428a-5382-5056-af3c-c86af81e06d1-illus-adult-lateral-r1.webp",
+        "sha256": "fa965d4ccda236ee0506ac829b5cf9c52cab7262854d6e5377aef5ab745770ad"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/5f7f428a-5382-5056-af3c-c86af81e06d1-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "7bcd49f12914bfa7d77faff65b64bc7c3541a2a371a8b61a93885da289c615aa"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/03/packet.json",
+    "generationSHA256": "4ceac6a0263b8b5ed5e5d3e9644b0fe0ff87f48483db9cb6b9782e9519a27a07",
+    "origin": "Reports/IllustrationReview/CX-005/03/origin.json",
+    "originSHA256": "bf3d2e696b51553db60f4d66ee07a4c511fe3e45d0b446faace6a2569bae3ccb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d02653d81541e41951ab4e7718b34112e4c122a8ce773845143785e47251e511",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1518,
+      1024
+    ],
+    "pad": 57
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/5f7f428a-5382-5056-af3c-c86af81e06d1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11500,
+  "format": "webp",
+  "sha256": "b5ea4d82077d37299588c3cddd6e5b1940fdd494acec73f8b2c4d829aa2b35d5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          9,
+          245,
+          168
+        ],
+        "margins": [
+          9,
+          9,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.921875,
+          0.888268156424581
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          21,
+          13,
+          243,
+          166
+        ],
+        "margins": [
+          21,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8547486033519553
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          14,
+          235,
+          165
+        ],
+        "margins": [
+          22,
+          14,
+          21,
+          14
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8435754189944135
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 95,
+    "enclosedTransparent": 577,
+    "faint": 954,
+    "possibleMatte": 392
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.391,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:07.075462+00:00"
+}

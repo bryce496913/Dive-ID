@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "11",
+    "speciesId": "25a26fc7-490a-544c-ac44-eb7aed59a32a",
+    "scientificName": "Gymnothorax javanicus",
+    "commonName": "Giant moray",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "moray",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/11/native.png",
+    "nativeSHA256": "8f8e6c307754b440c669db2b85c7ff8949ebe99dd10ab684dca31ad11c49bdc1",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:25a26fc7-490a-544c-ac44-eb7aed59a32a:adult:lateral",
+    "review": [
+      "Photo shows a feeding head. It cannot validate trunk depth along a curved body or posterior markings. Seek an extended lateral adult."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+        "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "5dc51c50c7dc8f9d3a23ba00afabdc31a2a6befa2f738bd9ec60831d61dc2342"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/11/packet.json",
+    "generationSHA256": "588767eb2708a62f1dfeaa7cea788ab279440a4eefae50975dc56e82a719b430",
+    "origin": "Reports/IllustrationReview/CX-005/11/origin.json",
+    "originSHA256": "6a9bf4bf272b71f52214713ea2c14dcc7eae6534e0ccc7674d65f646019a4f28"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "medium",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90,
+      "only": "medium",
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c038e2464512bd1bd5127a01298c0f525c80b4eb019446d860017ecfb449435c",
+  "rendition": "medium",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2157,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 512,
+  "height": 203,
+  "path": "experimental/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1-512.webp",
+  "bytes": 22746,
+  "format": "webp",
+  "sha256": "050ffc697f04deb8af35f0ba5b949256dea4010b6f55ebbc8b43290559fdbc64",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          29,
+          23,
+          489,
+          180
+        ],
+        "margins": [
+          29,
+          23,
+          23,
+          23
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7733990147783252
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          31,
+          51,
+          487,
+          152
+        ],
+        "margins": [
+          31,
+          51,
+          25,
+          51
+        ],
+        "occupancy": [
+          0.890625,
+          0.4975369458128079
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          32,
+          51,
+          487,
+          152
+        ],
+        "margins": [
+          32,
+          51,
+          25,
+          51
+        ],
+        "occupancy": [
+          0.888671875,
+          0.4975369458128079
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 77,
+    "outsideLargest": 538,
+    "enclosedTransparent": 779,
+    "faint": 1559,
+    "possibleMatte": 726
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2976,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:40.091684+00:00"
+}

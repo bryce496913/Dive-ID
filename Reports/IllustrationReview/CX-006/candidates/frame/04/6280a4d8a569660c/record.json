@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "04",
+    "speciesId": "90968fc5-1e85-5e26-a844-69f7d1bfdc5d",
+    "scientificName": "Pomacanthus imperator",
+    "commonName": "Emperor angelfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "ornate",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/04/native.png",
+    "nativeSHA256": "a17d3799d2f1983c7e4f1def5ca713716fc3013dcd69c69a0c9cc69062663615",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:90968fc5-1e85-5e26-a844-69f7d1bfdc5d:adult:lateral",
+    "review": [
+      "The export says forked but the drawing has a rounded edge. The turned photo offers insufficient tail detail to justify reshaping it. Seek a spread caudal view."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/90968fc5-1e85-5e26-a844-69f7d1bfdc5d-illus-adult-lateral-r1.webp",
+        "sha256": "734247b436cc5a60c31567d7b8d052c8594bb3f021191185689c7d54df5ac62c"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/90968fc5-1e85-5e26-a844-69f7d1bfdc5d-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "39516fc4c60c45f75732989867251dd9a14126c87c0b8784eddb09a509e5c3a6"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/04/packet.json",
+    "generationSHA256": "680731415e7da401bab140220af4239775875050b5cc2a1d88d8323042a37fd0",
+    "origin": "Reports/IllustrationReview/CX-005/04/origin.json",
+    "originSHA256": "90b9e800b698c064ffc0dbc1c6156bac22aaf7759dd78b5fdef56ca13b23add1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6280a4d8a569660cf3574813dce557afd5d84d76ec8feb304ddc415057c59bf2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1508,
+      1000
+    ],
+    "pad": 57
+  },
+  "width": 1024,
+  "height": 698,
+  "path": "display/90968fc5-1e85-5e26-a844-69f7d1bfdc5d-illus-adult-lateral-r1.webp",
+  "bytes": 195618,
+  "format": "webp",
+  "sha256": "dd8ebe6d5060f04498b1418e928099337a328e374cf4f5e3c156a72100db06cf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          36,
+          36,
+          988,
+          662
+        ],
+        "margins": [
+          36,
+          36,
+          36,
+          36
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8968481375358166
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          74,
+          979,
+          652
+        ],
+        "margins": [
+          70,
+          74,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.828080229226361
+        ],
+        "centerOffset": [
+          12.5,
+          14.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          75,
+          978,
+          651
+        ],
+        "margins": [
+          71,
+          75,
+          46,
+          47
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.8252148997134671
+        ],
+        "centerOffset": [
+          12.5,
+          14.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 94,
+    "outsideLargest": 268,
+    "enclosedTransparent": 2182,
+    "faint": 6928,
+    "possibleMatte": 949
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.3034,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:07.672744+00:00"
+}

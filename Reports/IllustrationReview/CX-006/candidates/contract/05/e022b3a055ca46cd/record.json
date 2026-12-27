@@ -1,0 +1,185 @@
+{
+  "source": {
+    "id": "05",
+    "speciesId": "057a4730-aac2-5a14-8aac-5ac8b76e32a3",
+    "scientificName": "Synchiropus splendidus",
+    "commonName": "Mandarinfish",
+    "variant": "adult_male",
+    "view": "lateral",
+    "group": "benthic",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/05/native.png",
+    "nativeSHA256": "694d343d45d78092e3293cc9401ca2642ca488ac9d385080bf3194e8ac0f99b1",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:057a4730-aac2-5a14-8aac-5ac8b76e32a3:adult_male:lateral",
+    "review": [
+      "FB 12644 lists four spines and eight soft rays. Several scalloped points follow the leader but pigment edges do not show independent bases. Check a spread male fin before editing."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+        "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1-thumb.webp",
+        "sha256": "379c59344ccd572e52858b984a90fc21507210a66f3308b1b86907cffaa069cf"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/05/packet.json",
+    "generationSHA256": "00477671e02bbce61f09af3a1167954de5490211fbe9d5e3c6fb79e71f2ce6ba",
+    "origin": "Reports/IllustrationReview/CX-005/05/origin.json",
+    "originSHA256": "2559a356db9c5da6560f4451e0d90dd32ae1456718bc3c60aafbc0dddc654574"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e022b3a055ca46cd61c1abd6cd071c13ecfc10f9b6dbd38388dde5bcdb987813",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+  "bytes": 132042,
+  "format": "webp",
+  "sha256": "7d56fbb5b3edbcc1a888a4c61799cf2cc948ea09db4b182dc09f1f6cc7295b00",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          509
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.836036036036036
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          112,
+          47,
+          953,
+          501
+        ],
+        "margins": [
+          112,
+          47,
+          71,
+          54
+        ],
+        "occupancy": [
+          0.8212890625,
+          0.818018018018018
+        ],
+        "centerOffset": [
+          20.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          113,
+          48,
+          952,
+          500
+        ],
+        "margins": [
+          113,
+          48,
+          72,
+          55
+        ],
+        "occupancy": [
+          0.8193359375,
+          0.8144144144144144
+        ],
+        "centerOffset": [
+          20.5,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 501,
+    "outsideLargest": 4812,
+    "enclosedTransparent": 2274,
+    "faint": 12041,
+    "possibleMatte": 6949
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7186,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:02:32.481661+00:00"
+}

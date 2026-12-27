@@ -1,0 +1,189 @@
+{
+  "source": {
+    "id": "18",
+    "speciesId": "f86aff38-25f2-5e44-a690-0a26e1e55756",
+    "scientificName": "Penaeus semisulcatus",
+    "commonName": "Green tiger prawn",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "shrimp",
+    "revision": 2,
+    "master": "Reports/IllustrationReview/CX-005/18/native.png",
+    "nativeSHA256": "65a3373e30261844976293d1d43cf9d088214123d5b62f45c54b852d283a9c6a",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:f86aff38-25f2-5e44-a690-0a26e1e55756:adult:lateral",
+    "review": [
+      "Paired basal segments overlap below the rostrum. Far walking legs overlap the near set.",
+      "Check separate antenna roots, ventral teeth and walking leg insertions against a cleared lateral view and P. monodon (SLB 25353)."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/f86aff38-25f2-5e44-a690-0a26e1e55756-illus-adult-lateral-r2.webp",
+        "sha256": "8a89810a817781bfe216e576fbd93070dfc8af4d896ded6255a10c15ccaaaf26"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/f86aff38-25f2-5e44-a690-0a26e1e55756-illus-adult-lateral-r2-thumb.webp",
+        "sha256": "1d04af59ed8d3f25c22234e7486ff17bc2b3a10b3cc5c204179eb75a0bf322a7"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/18/packet.json",
+    "generationSHA256": "e8fd326b91ff89a2ad2beee1960eb8bfe0d06a46c6bbba5c041a2aafa323ce35",
+    "origin": "Reports/IllustrationReview/CX-005/18/origin.json",
+    "originSHA256": "43c94da583ca844067f9642f6f1d7d6a2011f2020670a4389716e2e17470efd0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b95a9230ae5b51096754bbc7505ec1e3331d2aa87adf1d8e211db3416ffc14f1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      27,
+      1760,
+      887
+    ],
+    "pad": 65
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/f86aff38-25f2-5e44-a690-0a26e1e55756-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 18358,
+  "format": "webp",
+  "sha256": "8be5b17467c0cf9d5c277056e4d51c1f3e3a7a6f1eb6b4ec9faf54f76ba47e2a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          12,
+          248,
+          125
+        ],
+        "margins": [
+          21,
+          12,
+          8,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8308823529411765
+        ],
+        "centerOffset": [
+          6.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          14,
+          246,
+          123
+        ],
+        "margins": [
+          23,
+          14,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8014705882352942
+        ],
+        "centerOffset": [
+          6.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          15,
+          245,
+          122
+        ],
+        "margins": [
+          24,
+          15,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7867647058823529
+        ],
+        "centerOffset": [
+          6.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 82,
+    "enclosedTransparent": 1496,
+    "faint": 2164,
+    "possibleMatte": 462
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.459,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:17.112292+00:00"
+}
