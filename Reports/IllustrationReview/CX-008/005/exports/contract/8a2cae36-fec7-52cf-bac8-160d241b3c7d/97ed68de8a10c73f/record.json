@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8a2cae36-fec7-52cf-bac8-160d241b3c7d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8a2cae36-fec7-52cf-bac8-160d241b3c7d",
+    "assetID": "illus:8a2cae36-fec7-52cf-bac8-160d241b3c7d:adult:lateral",
+    "scientificName": "Haemulon bonariense",
+    "commonName": "Black grunt",
+    "master": "Reports/IllustrationReview/CX-008/005/8a2cae36-fec7-52cf-bac8-160d241b3c7d/native.png",
+    "nativeSHA256": "7a76656a6fdc292544350fbb402e0c8d22318003c2c50d37cd79d3ff3e393a48",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "More numerous lines than carbonarium. Check exaggerated waviness, direction and neutral colour against clearer lateral reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/8a2cae36-fec7-52cf-bac8-160d241b3c7d/generation.json",
+    "generationSHA256": "d51d232a7488e2bc58ae257eaeaf710cd5fc25f89974c9d5ec939aecb649601b",
+    "origin": "Reports/IllustrationReview/CX-008/005/8a2cae36-fec7-52cf-bac8-160d241b3c7d/generation.json",
+    "originSHA256": "d51d232a7488e2bc58ae257eaeaf710cd5fc25f89974c9d5ec939aecb649601b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "97ed68de8a10c73f46ed2f9d80ccbb4f25867f29097ca988c46b84860e159ff2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      36,
+      11,
+      1760,
+      873
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/8a2cae36-fec7-52cf-bac8-160d241b3c7d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13358,
+  "format": "webp",
+  "sha256": "7ff2c590b3bb3c33f62922fde262c97d986c0cc761e64c029be3545f2a955bc9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          11,
+          246,
+          129
+        ],
+        "margins": [
+          10,
+          11,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.8489208633093526
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          13,
+          244,
+          127
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          14,
+          243,
+          127
+        ],
+        "margins": [
+          12,
+          14,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 2,
+    "enclosedTransparent": 451,
+    "faint": 726,
+    "possibleMatte": 218
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2681,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:02:44.926541+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3a77eb6c-a083-5d33-a651-0ebe6fd984d3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3a77eb6c-a083-5d33-a651-0ebe6fd984d3",
+    "assetID": "illus:3a77eb6c-a083-5d33-a651-0ebe6fd984d3:adult:lateral",
+    "scientificName": "Anisotremus taeniatus",
+    "commonName": "Panama porkfish",
+    "master": "Reports/IllustrationReview/CX-008/005/3a77eb6c-a083-5d33-a651-0ebe6fd984d3/native.png",
+    "nativeSHA256": "4d41ea9185887a239b6b57ee57933406ebf4be083654404b2534c597ae43117c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Darker than virginicus. Confirm shoulder band extent, adult coloration and stripe count with free-swimming specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/3a77eb6c-a083-5d33-a651-0ebe6fd984d3/generation.json",
+    "generationSHA256": "9dee77f0b59be4bdb83a18926da05c4407a7e1877d2e8ae7a835a49973e78edd",
+    "origin": "Reports/IllustrationReview/CX-008/005/3a77eb6c-a083-5d33-a651-0ebe6fd984d3/generation.json",
+    "originSHA256": "9dee77f0b59be4bdb83a18926da05c4407a7e1877d2e8ae7a835a49973e78edd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4fa893f8c67a612f2c1f6c9d1a2cd6998cebcee7dda99a4a6d1b63b4fd099833",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      47,
+      9,
+      1756,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/3a77eb6c-a083-5d33-a651-0ebe6fd984d3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14246,
+  "format": "webp",
+  "sha256": "def558ff8ab0115a070e72d479c197d87209e6c43cdbf817a994fb73c9b6d7e3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          240,
+          133
+        ],
+        "margins": [
+          12,
+          10,
+          16,
+          10
+        ],
+        "occupancy": [
+          0.890625,
+          0.8601398601398601
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          12,
+          238,
+          130
+        ],
+        "margins": [
+          14,
+          12,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8251748251748252
+        ],
+        "centerOffset": [
+          -2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          13,
+          238,
+          130
+        ],
+        "margins": [
+          14,
+          13,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 57,
+    "enclosedTransparent": 479,
+    "faint": 784,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.5601,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:02:42.847603+00:00"
+}

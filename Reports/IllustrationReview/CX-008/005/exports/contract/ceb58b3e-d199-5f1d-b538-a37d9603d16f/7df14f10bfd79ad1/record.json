@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+    "assetID": "illus:ceb58b3e-d199-5f1d-b538-a37d9603d16f:adult:lateral",
+    "scientificName": "Anisotremus virginicus",
+    "commonName": "Porkfish",
+    "master": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/native.png",
+    "nativeSHA256": "09d863b8da9ea6e55bd1241b57dbf0253bf73f1769662e1f2272e3b92ade5826",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Two bands visible. Verify lower end of shoulder band, dorsal count and stripe spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/generation.json",
+    "generationSHA256": "ecad414e1e956fe75b3f1d51c9d3351a40407c254b09421d8dcf8cf0224490c5",
+    "origin": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/generation.json",
+    "originSHA256": "ecad414e1e956fe75b3f1d51c9d3351a40407c254b09421d8dcf8cf0224490c5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7df14f10bfd79ad135be9d8a57cec804ed0281404bf3f2e1fb3aa4c2e9ac3bff",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 566,
+  "path": "display/ceb58b3e-d199-5f1d-b538-a37d9603d16f-illus-adult-lateral-r1.webp",
+  "bytes": 126788,
+  "format": "webp",
+  "sha256": "92d681b6d17aa5770f2627d600972ef7b65a6d4ad3137e8d9c41110c319f7d0b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          974,
+          520
+        ],
+        "margins": [
+          46,
+          46,
+          50,
+          46
+        ],
+        "occupancy": [
+          0.90625,
+          0.8374558303886925
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          104,
+          50,
+          947,
+          515
+        ],
+        "margins": [
+          104,
+          50,
+          77,
+          51
+        ],
+        "occupancy": [
+          0.8232421875,
+          0.8215547703180212
+        ],
+        "centerOffset": [
+          13.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          105,
+          51,
+          945,
+          514
+        ],
+        "margins": [
+          105,
+          51,
+          79,
+          52
+        ],
+        "occupancy": [
+          0.8203125,
+          0.8180212014134276
+        ],
+        "centerOffset": [
+          13.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 224,
+    "enclosedTransparent": 1839,
+    "faint": 6291,
+    "possibleMatte": 418
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7562,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:02:43.312917+00:00"
+}
