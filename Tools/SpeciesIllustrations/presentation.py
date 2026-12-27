@@ -1,4 +1,5 @@
 """Offline CX-005B measurements and proofs. Never writes to the app or source packs."""
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pilot import PACK, ROOT, checksum, load, save
 
@@ -38,8 +39,8 @@ def sources():
         for key in ('native','display','thumbnail'):
             path = ROOT/row['master'] if key=='native' else PACK/row[key]
             digest = row[key+'SHA256']
-            if key!='native' and checksum(DEBUG/row[key]) != digest:
-                raise ValueError(f'Debug mismatch: {path}')
+            if key != 'native' and checksum(path) != digest:
+                raise ValueError(f'Historical mismatch: {path}')
             if row['id']=='08':
                 if lion['speciesId'] != row['speciesId'] or lion['previous'][key]!=digest:
                     raise ValueError('Lionfish lineage mismatch')
@@ -47,6 +48,36 @@ def sources():
                 path, digest = SCIENCE/lion[key]['path'], lion[key]['sha256']
             result[key] = measure(path,digest)
         yield result
+
+
+def validate_debug(selection, assets, root=DEBUG):
+    """Only explicitly selected, known pilot identities and revisions."""
+    history = load(PACK/'pilot-register.json')
+    known = {(r['id'],r['revision']):r for r in history}
+    lion = load(SCIENCE/'08/r3/revision.json')
+    corrected = next(r for r in history if r['id']=='08').copy()
+    if lion['speciesId'] != corrected['speciesId'] or lion['revision'] != 3:
+        raise ValueError('Invalid correction')
+    for key in ('display','thumbnail'):
+        corrected[key+'SHA256'] = lion[key]['sha256']
+        corrected[key] = str(Path(lion[key]['path']).relative_to('08/r3'))
+    known['08',3] = corrected
+    by_species = {a['speciesID']:a for a in assets}
+    if (len(assets)!=len(history) or len(by_species)!=len(history) or
+            sorted(s['id'] for s in selection)!=sorted(r['id'] for r in history)):
+        raise ValueError('Incomplete or duplicate pilot')
+    for item in selection:
+        row = known.get((item['id'],item['revision']))
+        asset = by_species.get(item['speciesID'])
+        if (not row or not asset or row['speciesId']!=item['speciesID'] or
+                asset['revision']!=item['revision'] or asset['scientificName']!=row['scientificName'] or
+                asset['assetID']!=f"illus:{row['speciesId']}:{row['variant']}:{row['view']}"):
+            raise ValueError('Unknown pilot identity or revision')
+        for key in ('display','thumbnail'):
+            file = asset[key]
+            if (file['path']!=row[key] or file['sha256']!=row[key+'SHA256'] or
+                    checksum(root/row[key])!=file['sha256']):
+                raise ValueError('Debug mismatch: '+row[key])
 
 
 def layout(size, height, scale):

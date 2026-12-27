@@ -22,3 +22,7 @@ approved image. Photo identification is off in Release.
 
 [CX-005B](handovers/codex/CX-005B.md) in progress. Offline proofs ready.
 Device feedback pending. 08 r3 in proofs, r2 in Debug. All release holds remain.
+
+[CX-006](handovers/codex/CX-006.md) offline processing complete. All 20
+processed, 188 trial files verified, none approved. CC-004A device results,
+source colour, native size and framing decisions pending. CX-007 not started.

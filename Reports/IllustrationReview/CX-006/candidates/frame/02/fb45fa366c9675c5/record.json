@@ -1,0 +1,188 @@
+{
+  "source": {
+    "id": "02",
+    "speciesId": "c0054f78-e7a1-52b2-9643-835008ea5438",
+    "scientificName": "Paracanthurus hepatus",
+    "commonName": "Palette surgeonfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "tang",
+    "revision": 2,
+    "master": "Reports/IllustrationReview/CX-005/02/native.png",
+    "nativeSHA256": "d30e9198eb0a8be679991785f7eee0faf25b2f9286465f680ad1c97d137c6354",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:c0054f78-e7a1-52b2-9643-835008ea5438:adult:lateral",
+    "review": [
+      "A folded blade can lie flush. The slit cannot establish the blade outline, and the pelvic fin is tucked against the body."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+        "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2-thumb.webp",
+        "sha256": "d78471cb44ba845a609540e0de0abbbd62fb6f0c2eff19924e99cdff1f4681bf"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/02/packet.json",
+    "generationSHA256": "365db7cbf81f681647de1e5b6960bea286412f5b0439e3f7f01a55def89d6042",
+    "origin": "Reports/IllustrationReview/CX-005/02/origin.json",
+    "originSHA256": "16e59d9a1312e4956efe83e324967042eba178c856f22e699c1ba100ab374ddb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fb45fa366c9675c5004a014524c76ee226ae5c8147cae0501ac1777138ccb129",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      28,
+      1740,
+      863
+    ],
+    "pad": 65
+  },
+  "width": 256,
+  "height": 134,
+  "path": "thumbnails/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11188,
+  "format": "webp",
+  "sha256": "902bfe988f1874ce6cf66d23281f64deb44d28ed7561ee0d5eeac5b40490db1d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          7,
+          246,
+          125
+        ],
+        "margins": [
+          13,
+          7,
+          10,
+          9
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8805970149253731
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          9,
+          244,
+          123
+        ],
+        "margins": [
+          15,
+          9,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8507462686567164
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          16,
+          10,
+          243,
+          122
+        ],
+        "margins": [
+          16,
+          10,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.835820895522388
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 10,
+    "enclosedTransparent": 440,
+    "faint": 646,
+    "possibleMatte": 211
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.6763,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:06.300803+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cx006", "version": 1, "contract": "1.0",
+  "source": "PNG", "mode": "RGBA", "output": "WEBP", "minimumNative": 2048,
+  "colour": "sRGB", "alpha": [1,8,128], "margin": [0.03,0.06],
+  "filter": "LANCZOS", "method": 4, "exceptions": [],
+  "renditions": {
+    "display": {"edge":1024,"minShort":256,"target":100000,"limit":300000},
+    "thumbnail": {"edge":256,"minShort":64,"target":14000,"limit":40000},
+    "medium": {"edge":512,"minShort":128,"experimental":true}
+  },
+  "profiles": {
+    "current": {"historical":true},
+    "contract": {"pad":0.045,"quality":90},
+    "frame": {"pad":0.035,"quality":90,"experimental":true},
+    "compact": {"pad":0.045,"quality":80,"experimental":true},
+    "fine": {"pad":0.045,"quality":95,"experimental":true},
+    "lossless": {"pad":0.045,"quality":100,"lossless":true,"experimental":true},
+    "thumb": {"pad":0.045,"quality":85,"only":"thumbnail","experimental":true},
+    "medium": {"pad":0.045,"quality":90,"only":"medium","experimental":true}
+  }
+}

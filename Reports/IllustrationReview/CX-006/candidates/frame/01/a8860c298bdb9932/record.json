@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "01",
+    "speciesId": "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207",
+    "scientificName": "Amphiprion ocellaris",
+    "commonName": "Clown anemonefish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "reef",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-004/reef/native.png",
+    "nativeSHA256": "90ab5730825388f31e02b6c42f7d25a51e29d7cc4c064bc537b37b3139913a58",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207:adult:lateral",
+    "review": [
+      "Near pectoral obscures part of the middle bar, which continues above it.",
+      "Compare an adult side view with A. percula (FB 9209). Dorsal ranges overlap at ten and individual bases are unclear."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+        "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "2f3384e3c74def8ba3c2ff20fff4a2543cf3db7d860f6f9293be29292018f1e8"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/01/packet.json",
+    "generationSHA256": "cf8943c79e9766760fd81558b470fd03983d370377b598456c1b0a58fae06425",
+    "origin": "Reports/IllustrationReview/CX-005/01/origin.json",
+    "originSHA256": "f6ae6e1a94c62bab9bab41f9ba56e5714fde9292d299e373f4b9a638fce5413d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a8860c298bdb9932e5dce62e913ce0548b4e66c9b7ee14d6a9f6cfa0182301c4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1535,
+      1024
+    ],
+    "pad": 58
+  },
+  "width": 256,
+  "height": 175,
+  "path": "thumbnails/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12982,
+  "format": "webp",
+  "sha256": "310c0ba229c2647d43ac33fb6bffbfcb77af52f4c5710409a70b5edbfceb884f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          11,
+          245,
+          161
+        ],
+        "margins": [
+          13,
+          11,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.90625,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          21,
+          243,
+          152
+        ],
+        "margins": [
+          15,
+          21,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.890625,
+          0.7485714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          22,
+          242,
+          151
+        ],
+        "margins": [
+          16,
+          22,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7371428571428571
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 151,
+    "enclosedTransparent": 487,
+    "faint": 854,
+    "possibleMatte": 399
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6016,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:05.724809+00:00"
+}

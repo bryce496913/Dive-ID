@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "16",
+    "speciesId": "00000000-0000-0000-0000-000000000009",
+    "scientificName": "Chelonia mydas",
+    "commonName": "Green Sea Turtle",
+    "variant": "adult",
+    "view": "oblique",
+    "group": "turtle",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/16/native.png",
+    "nativeSHA256": "0bbb245f904cd02ec11233de499e093035a302ad04eda7e48aee01632f83beb4",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:00000000-0000-0000-0000-000000000009:adult:oblique",
+    "review": [
+      "Far costals are foreshortened. Four near-side large panels appear plausible but marginal seams and prefrontal boundaries cannot establish the complete formula.",
+      "Obtain a dorsal shell and head view before altering seams. Compare hawksbill (SLB 67019)."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/00000000-0000-0000-0000-000000000009-illus-adult-oblique-r1.webp",
+        "sha256": "344de3ed50a1d3d280a1ef9a4490d33c12b3fc7ac9c446daa27f27485b24d431"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/00000000-0000-0000-0000-000000000009-illus-adult-oblique-r1-thumb.webp",
+        "sha256": "47e2a198f72b6ee0df48a9c71c3d6d2aca1ab97c2848dfd135febce46078362c"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/16/packet.json",
+    "generationSHA256": "83667cc34b98823afdc27facf31625820e558df84e50988458d7698289faeb6c",
+    "origin": "Reports/IllustrationReview/CX-005/16/origin.json",
+    "originSHA256": "4332d98f5a882fb1ffb09139c7b71a10f11c702fec4f108bfc12392ea9bc20cb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a12f13dc2232786a3fdc03e07d843268c11125b1cf42094627badbb65a1e86fa",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 58
+  },
+  "width": 1024,
+  "height": 707,
+  "path": "display/00000000-0000-0000-0000-000000000009-illus-adult-oblique-r1.webp",
+  "bytes": 201116,
+  "format": "webp",
+  "sha256": "4d8450df9f41bcdaa613ebe020ac896a9d0f27b26d92aa3e9b5c68d430a78d2d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          36,
+          36,
+          988,
+          671
+        ],
+        "margins": [
+          36,
+          36,
+          36,
+          36
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8981612446958982
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          46,
+          52,
+          981,
+          653
+        ],
+        "margins": [
+          46,
+          52,
+          43,
+          54
+        ],
+        "occupancy": [
+          0.9130859375,
+          0.8500707213578501
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          47,
+          55,
+          980,
+          652
+        ],
+        "margins": [
+          47,
+          55,
+          44,
+          55
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8444130127298444
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1653,
+    "outsideLargest": 10719,
+    "enclosedTransparent": 15324,
+    "faint": 131554,
+    "possibleMatte": 82650
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1916,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:15.567915+00:00"
+}

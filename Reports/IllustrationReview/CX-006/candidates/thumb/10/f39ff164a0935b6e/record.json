@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "10",
+    "speciesId": "7158cb74-4a84-551b-a3a5-a8cfef6f0ff3",
+    "scientificName": "Forcipiger flavissimus",
+    "commonName": "Forcepsfish",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "ornate",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-005/10/native.png",
+    "nativeSHA256": "a4863182c3f5bc87c1a6b7fe70ba0161f66d498a8d2370f8e5779698804a879c",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:7158cb74-4a84-551b-a3a5-a8cfef6f0ff3:adult:lateral",
+    "review": [
+      "Mouth to eye is about 455 px of a 1710 px tip-to-tail span. This is not standard length. The photo is angled. Compare with F. longirostris (FB 5585) using matched landmarks and dorsal bases, 12–13 versus 10–11."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+        "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "aa9ac81b347089646be83bb06ba79734b327e7911953d4da6ef7d3ca3929ca49"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/10/packet.json",
+    "generationSHA256": "b480dbecc9485cf807c834882d64b96e560ecad896209088d41d4618c92c5eb4",
+    "origin": "Reports/IllustrationReview/CX-005/10/origin.json",
+    "originSHA256": "0e0339019f7f34b6998bcbc3e725b8409348b59a142fea2fc8e16e5e6edc903b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "thumb",
+    "settings": {
+      "pad": 0.045,
+      "quality": 85,
+      "only": "thumbnail",
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f39ff164a0935b6ecb1c755a358ca489991ac10ea58f8eb67ea107676ca23166",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8710,
+  "format": "webp",
+  "sha256": "9f275d290270b375d41eb288412ad9fe0ff5203dfdec94390c87c1cdaa50404d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          245,
+          129
+        ],
+        "margins": [
+          14,
+          11,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          241,
+          127
+        ],
+        "margins": [
+          16,
+          13,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          14,
+          240,
+          126
+        ],
+        "margins": [
+          17,
+          14,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 83,
+    "enclosedTransparent": 430,
+    "faint": 729,
+    "possibleMatte": 166
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7504,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:11.612573+00:00"
+}

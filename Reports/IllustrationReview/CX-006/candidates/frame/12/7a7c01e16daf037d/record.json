@@ -1,0 +1,188 @@
+{
+  "source": {
+    "id": "12",
+    "speciesId": "21d05aa9-f12e-594a-9da2-f07d8e1e2fa6",
+    "scientificName": "Carcharhinus melanopterus",
+    "commonName": "Blacktip reef shark",
+    "variant": "adult",
+    "view": "lateral",
+    "group": "shark",
+    "revision": 1,
+    "master": "Reports/IllustrationReview/CX-004/shark/native.png",
+    "nativeSHA256": "7c04912e66a787ca444d3e31d2a662eadb2a56c58976b50d425e9d31a8885191",
+    "style": "marine-naturalist-1.0",
+    "assetID": "illus:21d05aa9-f12e-594a-9da2-f07d8e1e2fa6:adult:lateral",
+    "review": [
+      "Perspective precludes matching snout length and pale band width. Compare a true lateral adult before adjusting either."
+    ],
+    "current": {
+      "display": {
+        "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+        "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+      },
+      "thumbnail": {
+        "path": "Reports/IllustrationReview/CX-005/thumbnails/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1-thumb.webp",
+        "sha256": "ef4ca1a2c3abe1e1033ef2ee99d6f339a5d04907c5dfdf545ad753ffde986a51"
+      }
+    },
+    "generation": "Reports/IllustrationReview/CX-005/12/packet.json",
+    "generationSHA256": "67cf33a238b6742104be94ca5c62feb068fb8bd20d18206508cb1114b4a46ce6",
+    "origin": "Reports/IllustrationReview/CX-005/12/origin.json",
+    "originSHA256": "3a5b7b18b9c92ffa2a4e2c8506f2b42d4f02b9173a6d7944fad4ebcc8c79a6d8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "frame",
+    "settings": {
+      "pad": 0.035,
+      "quality": 90,
+      "experimental": true
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7a7c01e16daf037d0e302d4ce16a61782ad6da18bf50aafc2d2900c5e72ea53f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      15,
+      16,
+      2155,
+      724
+    ],
+    "pad": 81
+  },
+  "width": 256,
+  "height": 97,
+  "path": "thumbnails/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7068,
+  "format": "webp",
+  "sha256": "e54a8ac11dd5041a557efa1dd860f0e052f7250f1cd9a15de5a553d05d0afd24",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          7,
+          7,
+          249,
+          89
+        ],
+        "margins": [
+          7,
+          7,
+          7,
+          8
+        ],
+        "occupancy": [
+          0.9453125,
+          0.845360824742268
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          9,
+          9,
+          247,
+          87
+        ],
+        "margins": [
+          9,
+          9,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8041237113402062
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          9,
+          9,
+          247,
+          86
+        ],
+        "margins": [
+          9,
+          9,
+          9,
+          11
+        ],
+        "occupancy": [
+          0.9296875,
+          0.7938144329896907
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 14,
+    "enclosedTransparent": 398,
+    "faint": 626,
+    "possibleMatte": 186
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6198,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T01:03:12.598292+00:00"
+}
