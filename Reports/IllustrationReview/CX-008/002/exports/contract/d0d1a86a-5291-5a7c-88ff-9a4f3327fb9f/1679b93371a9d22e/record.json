@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f",
+    "assetID": "illus:d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f:adult:lateral",
+    "scientificName": "Apogon crassiceps",
+    "commonName": "Transparent cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f/native.png",
+    "nativeSHA256": "ca81401350f51db0ee0e7689ac2ae7620bd106a20635bf59be3afd93089a0e96",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Midline stripe clear. Verify opacity, stripe origin and fork depth against semiornatus."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f/generation.json",
+    "generationSHA256": "190ef4454bd43719bc5d69806b026e85281e838fdb3ed5e3a0445f3e985fe809",
+    "origin": "Reports/IllustrationReview/CX-008/002/d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f/generation.json",
+    "originSHA256": "190ef4454bd43719bc5d69806b026e85281e838fdb3ed5e3a0445f3e985fe809"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1679b93371a9d22e59fdd9160d927859a90be3647253f11b4dae890284cc05c4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/d0d1a86a-5291-5a7c-88ff-9a4f3327fb9f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13382,
+  "format": "webp",
+  "sha256": "deb3714b1768c77d4a82f988dd1a2816fec82688bd969c8ed5a98a4ab22f1218",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          243,
+          127
+        ],
+        "margins": [
+          14,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          21,
+          240,
+          123
+        ],
+        "margins": [
+          17,
+          21,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          0.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          23,
+          240,
+          122
+        ],
+        "margins": [
+          17,
+          23,
+          16,
+          18
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7071428571428572
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 98,
+    "outsideLargest": 534,
+    "enclosedTransparent": 637,
+    "faint": 2329,
+    "possibleMatte": 1396
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1175,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T03:07:53.983551+00:00"
+}
