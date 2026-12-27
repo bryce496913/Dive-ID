@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "cef76ddd-4a80-52cf-b168-7a87876ae243",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cef76ddd-4a80-52cf-b168-7a87876ae243",
+    "assetID": "illus:cef76ddd-4a80-52cf-b168-7a87876ae243:adult:lateral",
+    "scientificName": "Ostorhinchus taeniophorus",
+    "commonName": "Reef-flat cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/native.png",
+    "nativeSHA256": "5e997ec280f35bff3c363439bab39f7469fae2882219bf8d92df2ae67ac72d11",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Compare band widths with nigrofasciatus. Check dorsal edges and stripe endpoints."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/generation.json",
+    "generationSHA256": "01f94ef0e4b71dc744008d1a4dac722950b905d2af8aba1005ed35ac20122583",
+    "origin": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/generation.json",
+    "originSHA256": "01f94ef0e4b71dc744008d1a4dac722950b905d2af8aba1005ed35ac20122583"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ffd50695313819218a022af6d0fa5d3065f5b7cd296b88ee62a07b795cdda698",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      6,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/cef76ddd-4a80-52cf-b168-7a87876ae243-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12600,
+  "format": "webp",
+  "sha256": "ac5359395d62b45d10f7d2d9e1485ef5cdfc033117f784401a9be29af78274fc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          17,
+          244,
+          124
+        ],
+        "margins": [
+          15,
+          17,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          19,
+          242,
+          122
+        ],
+        "margins": [
+          17,
+          19,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7357142857142858
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          20,
+          242,
+          121
+        ],
+        "margins": [
+          18,
+          20,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7214285714285714
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 13,
+    "enclosedTransparent": 483,
+    "faint": 789,
+    "possibleMatte": 245
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.738,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:49:29.738623+00:00"
+}

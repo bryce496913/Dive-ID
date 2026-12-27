@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "439b85d7-e784-5a22-ac4e-85c85b666b0d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "439b85d7-e784-5a22-ac4e-85c85b666b0d",
+    "assetID": "illus:439b85d7-e784-5a22-ac4e-85c85b666b0d:adult:lateral",
+    "scientificName": "Ostorhinchus kiensis",
+    "commonName": "Rifle cardinal",
+    "master": "Reports/IllustrationReview/CX-008/004/439b85d7-e784-5a22-ac4e-85c85b666b0d/native.png",
+    "nativeSHA256": "c966edeaa2226864ac6732d6ac3b05fa962002f326802bff6e8a120318a76bae",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Two dark bands visible without a tail spot. Check body length, fin counts and upper stripe."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/439b85d7-e784-5a22-ac4e-85c85b666b0d/generation.json",
+    "generationSHA256": "f350b88500a9338eb0c913050e9fa4d8f551ff935a790970e5a7a438dadce212",
+    "origin": "Reports/IllustrationReview/CX-008/004/439b85d7-e784-5a22-ac4e-85c85b666b0d/generation.json",
+    "originSHA256": "f350b88500a9338eb0c913050e9fa4d8f551ff935a790970e5a7a438dadce212"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9f4fe59f1338bebb871cc7c40f09a82069fefac7a510b09c5e771eb08e7b1e64",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      39,
+      0,
+      2162,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 410,
+  "path": "display/439b85d7-e784-5a22-ac4e-85c85b666b0d-illus-adult-lateral-r1.webp",
+  "bytes": 105794,
+  "format": "webp",
+  "sha256": "4f050d90a9d7e1b77ff6beb83d10ba9d8cfebdbafafe57547f2bb956d523be68",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          54,
+          46,
+          957,
+          364
+        ],
+        "margins": [
+          54,
+          46,
+          67,
+          46
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.775609756097561
+        ],
+        "centerOffset": [
+          -6.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          61,
+          52,
+          954,
+          357
+        ],
+        "margins": [
+          61,
+          52,
+          70,
+          53
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7439024390243902
+        ],
+        "centerOffset": [
+          -4.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          62,
+          54,
+          953,
+          356
+        ],
+        "margins": [
+          62,
+          54,
+          71,
+          54
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7365853658536585
+        ],
+        "centerOffset": [
+          -4.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 251,
+    "outsideLargest": 1088,
+    "enclosedTransparent": 2505,
+    "faint": 19081,
+    "possibleMatte": 11493
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2469,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:44:55.783221+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+    "assetID": "illus:4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f:adult:lateral",
+    "scientificName": "Ostorhinchus schlegeli",
+    "commonName": "Schlegel's cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/native.png",
+    "nativeSHA256": "ff7527c32e007fa96b2b87f33cf8a138e7c11df0037f39d11c168125ffddde66",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify central stripe contact with spot, fin edges and coloration in free-swimming adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/generation.json",
+    "generationSHA256": "4f7bf37836d258eb637f3c62d0211da0bad33e5c1c13ced588b834bb3b1dc022",
+    "origin": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/generation.json",
+    "originSHA256": "4f7bf37836d258eb637f3c62d0211da0bad33e5c1c13ced588b834bb3b1dc022"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4302c7f854e863225486a021aa39a867b2789b2ee76ba848139cd4442df2dbb2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12558,
+  "format": "webp",
+  "sha256": "2d31cc3eef5a434c5934de3b8199834ab60e4eab40b7ee5b3751d8328ce1b579",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          245,
+          128
+        ],
+        "margins": [
+          17,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          243,
+          126
+        ],
+        "margins": [
+          19,
+          14,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          16,
+          242,
+          125
+        ],
+        "margins": [
+          20,
+          16,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 5,
+    "enclosedTransparent": 507,
+    "faint": 750,
+    "possibleMatte": 186
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3824,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:49:28.720864+00:00"
+}

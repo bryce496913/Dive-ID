@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d5553b11-8b22-5531-accc-cc6de9add6bc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d5553b11-8b22-5531-accc-cc6de9add6bc",
+    "assetID": "illus:d5553b11-8b22-5531-accc-cc6de9add6bc:adult:lateral",
+    "scientificName": "Ostorhinchus neotes",
+    "commonName": "Mini cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/d5553b11-8b22-5531-accc-cc6de9add6bc/native.png",
+    "nativeSHA256": "1bc05814ffb7586bfa7843cd22b32f6726c32ccb65a52190ae442089de6b45b8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check relative opacity and body depth against glassy observation. Spot much smaller than ocellicaudus."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/d5553b11-8b22-5531-accc-cc6de9add6bc/generation.json",
+    "generationSHA256": "a7552fba5a204fbb4b9c7f27138025172f32bb7645d6615e10d40ed0d1a4c6bc",
+    "origin": "Reports/IllustrationReview/CX-008/004/d5553b11-8b22-5531-accc-cc6de9add6bc/generation.json",
+    "originSHA256": "a7552fba5a204fbb4b9c7f27138025172f32bb7645d6615e10d40ed0d1a4c6bc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dd2141c53d50ffa292d34fb27e3e7ff6be5de230c71b285407d2e8de52c86bd1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/d5553b11-8b22-5531-accc-cc6de9add6bc-illus-adult-lateral-r1.webp",
+  "bytes": 139876,
+  "format": "webp",
+  "sha256": "a28109ce1d012ff749113718d2400dffa607b6ab9f8fbe7a895f9a64e0040663",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          70,
+          954,
+          488
+        ],
+        "margins": [
+          66,
+          70,
+          70,
+          70
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7491039426523297
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          71,
+          947,
+          486
+        ],
+        "margins": [
+          67,
+          71,
+          77,
+          72
+        ],
+        "occupancy": [
+          0.859375,
+          0.7437275985663082
+        ],
+        "centerOffset": [
+          -5.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 660,
+    "outsideLargest": 4456,
+    "enclosedTransparent": 2201,
+    "faint": 18401,
+    "possibleMatte": 12836
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3667,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:44:57.638553+00:00"
+}

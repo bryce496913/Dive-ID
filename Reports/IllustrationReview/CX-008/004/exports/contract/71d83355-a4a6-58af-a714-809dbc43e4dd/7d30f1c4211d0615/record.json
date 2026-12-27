@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "71d83355-a4a6-58af-a714-809dbc43e4dd",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "71d83355-a4a6-58af-a714-809dbc43e4dd",
+    "assetID": "illus:71d83355-a4a6-58af-a714-809dbc43e4dd:adult:lateral",
+    "scientificName": "Ostorhinchus rueppellii",
+    "commonName": "Gobbleguts",
+    "master": "Reports/IllustrationReview/CX-008/004/71d83355-a4a6-58af-a714-809dbc43e4dd/native.png",
+    "nativeSHA256": "b004318bd53e819e66d6ce6f44def71e698a9d7ac1087732611559a41570d0da",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dots separated as in reference. Check size gradient, spacing and number with lateral specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/71d83355-a4a6-58af-a714-809dbc43e4dd/generation.json",
+    "generationSHA256": "8e8cd84f6090d566e5dc5e2d90d81de54db732ab28fdc1604e63c3cfd1c26918",
+    "origin": "Reports/IllustrationReview/CX-008/004/71d83355-a4a6-58af-a714-809dbc43e4dd/generation.json",
+    "originSHA256": "8e8cd84f6090d566e5dc5e2d90d81de54db732ab28fdc1604e63c3cfd1c26918"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7d30f1c4211d061581ece864d20657c3bb61751724beb7f83f4ec3723d0218da",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1760,
+      873
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/71d83355-a4a6-58af-a714-809dbc43e4dd-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12592,
+  "format": "webp",
+  "sha256": "1a91086099d867f29ceb0a70f4c6c1c996c6b8a1c0ab462e5b446fac2436d5a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          10,
+          244,
+          126
+        ],
+        "margins": [
+          16,
+          10,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.890625,
+          0.8529411764705882
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          242,
+          124
+        ],
+        "margins": [
+          18,
+          12,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          241,
+          123
+        ],
+        "margins": [
+          19,
+          13,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8088235294117647
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 26,
+    "enclosedTransparent": 458,
+    "faint": 761,
+    "possibleMatte": 214
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4479,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:49:28.187240+00:00"
+}

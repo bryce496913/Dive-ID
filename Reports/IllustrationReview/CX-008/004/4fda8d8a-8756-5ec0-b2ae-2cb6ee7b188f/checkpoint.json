@@ -1,0 +1,185 @@
+{
+  "id": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "1e712bc3b9eadb1d23e0f8ccc16a49a93803279043959c29e1b50b7bcea5018f",
+      "usage": "standard candidate",
+      "processingID": "4a224cad914ef382dcbdf2b74d1cd5889380bb1ef719bcf2dcad1c7bdaf34860",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/4a224cad914ef382/display/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f-illus-adult-lateral-r1.webp",
+      "bytes": 135332,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "2d31cc3eef5a434c5934de3b8199834ab60e4eab40b7ee5b3751d8328ce1b579",
+      "usage": "standard candidate",
+      "processingID": "4302c7f854e863225486a021aa39a867b2789b2ee76ba848139cd4442df2dbb2",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/4302c7f854e86322/thumbnails/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12558,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+      "assetID": "illus:4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f:adult:lateral",
+      "scientificName": "Ostorhinchus schlegeli",
+      "commonName": "Schlegel's cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/native.png",
+      "nativeSHA256": "ff7527c32e007fa96b2b87f33cf8a138e7c11df0037f39d11c168125ffddde66",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Verify central stripe contact with spot, fin edges and coloration in free-swimming adults."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/generation.json",
+      "generationSHA256": "4f7bf37836d258eb637f3c62d0211da0bad33e5c1c13ced588b834bb3b1dc022",
+      "origin": "Reports/IllustrationReview/CX-008/004/4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f/generation.json",
+      "originSHA256": "4f7bf37836d258eb637f3c62d0211da0bad33e5c1c13ced588b834bb3b1dc022"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1935240,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            4,
+            1756,
+            887
+          ],
+          "margins": [
+            0,
+            4,
+            18,
+            0
+          ],
+          "occupancy": [
+            0.9898534385569335,
+            0.9954904171364148
+          ],
+          "centerOffset": [
+            -9.0,
+            2.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            60,
+            27,
+            1740,
+            863
+          ],
+          "margins": [
+            60,
+            27,
+            34,
+            24
+          ],
+          "occupancy": [
+            0.9470124013528749,
+            0.9425028184892897
+          ],
+          "centerOffset": [
+            13.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            61,
+            28,
+            1739,
+            862
+          ],
+          "margins": [
+            61,
+            28,
+            35,
+            25
+          ],
+          "occupancy": [
+            0.9458850056369785,
+            0.9402480270574972
+          ],
+          "centerOffset": [
+            13.0,
+            1.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 8,
+      "opaqueEdge": 0,
+      "components": 400,
+      "outsideLargest": 827,
+      "enclosedTransparent": 3388,
+      "faint": 26472,
+      "possibleMatte": 9924
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "004",
+  "processed": "2026-12-27",
+  "scientificReview": "Verify central stripe contact with spot, fin edges and coloration in free-swimming adults.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4fda8d8a-8756-5ec0-b2ae-2cb6ee7b188f",
+    "revision": 1,
+    "text": "Cream cardinalfish with reddish brown stripes and a round black spot beside a pale peach tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "ff7527c32e007fa96b2b87f33cf8a138e7c11df0037f39d11c168125ffddde66",
+    "hashes": [
+      "1e712bc3b9eadb1d23e0f8ccc16a49a93803279043959c29e1b50b7bcea5018f",
+      "2d31cc3eef5a434c5934de3b8199834ab60e4eab40b7ee5b3751d8328ce1b579"
+    ]
+  }
+}
