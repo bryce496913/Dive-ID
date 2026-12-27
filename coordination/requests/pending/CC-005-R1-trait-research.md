@@ -17,6 +17,10 @@ trait evidence too. The owner decides when, or whether, to research species for 
   ([example](../../../Tools/Identification/trait-evidence.example.json)). Put them in `Data/Identification/Research/<speciesID>.json`.
 - **Check before handing over:** `python3 Tools/Identification/trait_evidence.py Data/Identification/Research`
 
+**Update, CC-006, 2026-12-27.** Still open, and easier: [the intake](../../../Docs/SPECIES_ENRICHMENT.md#handing-in-research-codex-or-anyone)
+now takes these files into the search once checked. The queue counts what CC-006 found, so it is a new list.
+Check with `python3 Tools/Identification/enrich.py validate`. If a species already has a file, add to it.
+
 ## Rules
 
 - A source for every value. "The sources don't say" is a valid answer: value `null`.

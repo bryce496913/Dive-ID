@@ -1,0 +1,952 @@
+{
+ "schemaVersion": 1,
+ "pass": "CC-006",
+ "date": "2026-12-27",
+ "pack": "global:26",
+ "species": 4798,
+ "humanReviewed": 0,
+ "speciesReadIn": {
+  "FishBase and SeaLifeBase": 4798,
+  "Wikipedia": 3164,
+  "by hand": 82
+ },
+ "speciesWithObservationsFrom": {
+  "FishBase and SeaLifeBase": 4049,
+  "Wikipedia": 1812,
+  "by hand": 82
+ },
+ "observationsBySource": {
+  "FishBase and SeaLifeBase": 21548,
+  "Wikipedia": 8665,
+  "by hand": 232
+ },
+ "distinctObservations": 27813,
+ "byBasis": {
+  "stated": 24951,
+  "coded": 2630,
+  "researched": 232
+ },
+ "byKind": {
+  "colour": 6497,
+  "pattern": 10904,
+  "habitat": 5982,
+  "behaviour": 3380,
+  "feature": 730,
+  "shape": 320
+ },
+ "byForm": {
+  "main": 25096,
+  "juvenile": 1521,
+  "male": 617,
+  "female": 369,
+  "initialPhase": 111,
+  "terminalPhase": 99
+ },
+ "saidByBothSources": 2606,
+ "states": {
+  "source_read": 4094,
+  "source_says_nothing": 622,
+  "researched": 82
+ },
+ "level": {
+  "complete": 2530,
+  "partially_useful": 936,
+  "generic_only": 1332
+ },
+ "levelBefore": {
+  "partially_useful": 2028,
+  "complete": 1051,
+  "generic_only": 1719
+ },
+ "integrated": 3975,
+ "speciesThatImprovedLevel": 1679,
+ "speciesFilledAGap": 3390,
+ "disputedSpecies": 84,
+ "disputes": 88,
+ "supersededStatements": [
+  [
+   "Amblyeleotris biguttata",
+   "Yellow dorsal fin.",
+   [
+    "dorsalFin: gray"
+   ]
+  ],
+  [
+   "Archamia bleekeri",
+   "Black tail.",
+   [
+    "black spots on tail"
+   ]
+  ],
+  [
+   "Argyrops filamentosus",
+   "Yellow dorsal fin.",
+   [
+    "dorsalFin: pink"
+   ]
+  ],
+  [
+   "Bathygobius soporator",
+   "Pink dorsal fin.",
+   [
+    "dorsalFin edge: pink",
+    "3 black spots on dorsalFin"
+   ]
+  ],
+  [
+   "Centropyge fisheri",
+   "Blue tail.",
+   [
+    "tail: yellow and orange",
+    "tail: white and yellow"
+   ]
+  ],
+  [
+   "Chaetodon lunulatus",
+   "Gray tail.",
+   [
+    "tail: black"
+   ]
+  ],
+  [
+   "Chaetodon trifasciatus",
+   "Orange tail.",
+   [
+    "tail: black"
+   ]
+  ],
+  [
+   "Choerodon anchorago",
+   "Green dorsal fin.",
+   [
+    "dorsalFin: gray"
+   ]
+  ],
+  [
+   "Choerodon anchorago",
+   "Green tail.",
+   [
+    "tail: orange"
+   ]
+  ],
+  [
+   "Chromis flavapicis",
+   "Blue pectoral fins.",
+   [
+    "pectoralFin: white"
+   ]
+  ],
+  [
+   "Chromis flavaxilla",
+   "Blue pelvic fins.",
+   [
+    "pelvicFin edge: blue"
+   ]
+  ],
+  [
+   "Doboatherina duodecimalis",
+   "Black tail.",
+   [
+    "tail edge: black"
+   ]
+  ],
+  [
+   "Dunckerocampus boylei",
+   "White tail.",
+   [
+    "tail edge: white"
+   ]
+  ],
+  [
+   "Dunckerocampus dactyliophorus",
+   "Red tail.",
+   [
+    "tail edge: red and white",
+    "1 marks on tail"
+   ]
+  ],
+  [
+   "Epinephelus albomarginatus",
+   "White tail.",
+   [
+    "tail: brown"
+   ]
+  ],
+  [
+   "Epinephelus retouti",
+   "Green dorsal fin.",
+   [
+    "dorsalFin: brown"
+   ]
+  ],
+  [
+   "Holocentrus adscensionis",
+   "Red dorsal fin.",
+   [
+    "dorsalFin edge: red"
+   ]
+  ],
+  [
+   "Hoplolatilus fronticinctus",
+   "Blue pectoral fins.",
+   [
+    "pectoralFin: white"
+   ]
+  ],
+  [
+   "Lethrinus atkinsoni",
+   "Yellow tail.",
+   [
+    "tail: red"
+   ]
+  ],
+  [
+   "Lethrinus nebulosus",
+   "Red dorsal fin.",
+   [
+    "dorsalFin edge: red",
+    "dorsalFin edge: yellow"
+   ]
+  ],
+  [
+   "Mycteroperca jordani",
+   "White pectoral fins.",
+   [
+    "pectoralFin edge: white"
+   ]
+  ],
+  [
+   "Ostorhinchus lineomaculatus",
+   "Black dorsal fin.",
+   [
+    "dorsalFin edge: black"
+   ]
+  ],
+  [
+   "Oxycheilinus nigromarginatus",
+   "Black tail.",
+   [
+    "tail edge: black"
+   ]
+  ],
+  [
+   "Parupeneus indicus",
+   "Yellow tail.",
+   [
+    "tail: gray"
+   ]
+  ],
+  [
+   "Parupeneus macronemus",
+   "Black dorsal fin.",
+   [
+    "dorsalFin: gray"
+   ]
+  ],
+  [
+   "Pempheris oualensis",
+   "Black dorsal fin.",
+   [
+    "dorsalFin edge: black",
+    "1 marks on dorsalFin"
+   ]
+  ],
+  [
+   "Pempheris vanicolensis",
+   "Black dorsal fin.",
+   [
+    "dorsalFin edge: black",
+    "1 marks on dorsalFin"
+   ]
+  ],
+  [
+   "Pristipomoides freemani",
+   "Yellow dorsal fin.",
+   [
+    "dorsalFin edge: yellow and orange"
+   ]
+  ],
+  [
+   "Pseudochromis elongatus",
+   "Orange tail.",
+   [
+    "tail: black"
+   ]
+  ],
+  [
+   "Siganus niger",
+   "Orange tail.",
+   [
+    "tail edge: orange"
+   ]
+  ],
+  [
+   "Sparisoma axillare",
+   "Black tail.",
+   [
+    "tail edge: black"
+   ]
+  ],
+  [
+   "Turrum fulvoguttatum",
+   "White pelvic fins.",
+   [
+    "pelvicFin: blue"
+   ]
+  ],
+  [
+   "Upeneus moluccensis",
+   "Red tail.",
+   [
+    "tail: white"
+   ]
+  ],
+  [
+   "Zebrasoma scopas",
+   "White tail.",
+   [
+    "tail: black"
+   ]
+  ]
+ ],
+ "missing": {
+  "colour": 2393,
+  "part_colour": 3453,
+  "feature": 4040,
+  "pattern": 2120,
+  "life": 975,
+  "shape": 384
+ },
+ "leftOut": {
+  "some individuals only": 589,
+  "compares forms": 717,
+  "another species": 65,
+  "preserved specimens": 221,
+  "breeding, night or mood colours": 32,
+  "changes with growth": 64
+ },
+ "researchTraits": 233,
+ "distinctions": 1933,
+ "coverage": {
+  "body_shape": {
+   "label": "Body shape",
+   "species": 4414,
+   "share": 0.92,
+   "recordsAlone": 4414
+  },
+  "any_colour": {
+   "label": "Any colour",
+   "species": 3204,
+   "share": 0.6678,
+   "recordsAlone": 2610
+  },
+  "primary_colour": {
+   "label": "Main colour told from the others",
+   "species": 2405,
+   "share": 0.5013,
+   "recordsAlone": 426
+  },
+  "pattern": {
+   "label": "Any pattern",
+   "species": 3002,
+   "share": 0.6257,
+   "recordsAlone": 2606
+  },
+  "pattern_located": {
+   "label": "A pattern with its colour or place",
+   "species": 2678,
+   "share": 0.5581,
+   "recordsAlone": 583
+  },
+  "tail_colour": {
+   "label": "Tail colour",
+   "species": 560,
+   "share": 0.1167,
+   "recordsAlone": 200
+  },
+  "fin_characteristics": {
+   "label": "Fin characteristics beyond ray counts",
+   "species": 2439,
+   "share": 0.5083,
+   "recordsAlone": 2189
+  },
+  "diagnostic_anatomy": {
+   "label": "Diagnostic anatomy",
+   "species": 758,
+   "share": 0.158,
+   "recordsAlone": 199
+  },
+  "size": {
+   "label": "Maximum size",
+   "species": 4622,
+   "share": 0.9633,
+   "recordsAlone": 4622
+  },
+  "depth": {
+   "label": "Depth range",
+   "species": 3797,
+   "share": 0.7914,
+   "recordsAlone": 3797
+  },
+  "behaviour": {
+   "label": "Behaviour",
+   "species": 2466,
+   "share": 0.514,
+   "recordsAlone": 1555
+  },
+  "habitat": {
+   "label": "Habitat beyond reef, shallow or deep",
+   "species": 3358,
+   "share": 0.6999,
+   "recordsAlone": 2448
+  },
+  "distribution": {
+   "label": "Distribution",
+   "species": 4795,
+   "share": 0.9994,
+   "recordsAlone": 4795
+  },
+  "distinguishing": {
+   "label": "A distinguishing feature in words",
+   "species": 1662,
+   "share": 0.3464,
+   "recordsAlone": 1259
+  },
+  "similar_species": {
+   "label": "Similar species",
+   "species": 349,
+   "share": 0.0727,
+   "recordsAlone": 349
+  },
+  "alternative_names": {
+   "label": "Alternative names",
+   "species": 3202,
+   "share": 0.6674,
+   "recordsAlone": 3202
+  },
+  "life_stages": {
+   "label": "Juvenile, male or female form",
+   "species": 1065,
+   "share": 0.222,
+   "recordsAlone": 711
+  },
+  "taxonomic_family": {
+   "label": "Family",
+   "species": 4790,
+   "share": 0.9983,
+   "recordsAlone": 4790
+  }
+ },
+ "completeness": {
+  "before": {
+   "complete": 1051,
+   "partially_useful": 2028,
+   "generic_only": 1719
+  },
+  "after": {
+   "complete": 2556,
+   "partially_useful": 910,
+   "generic_only": 1332
+  }
+ },
+ "evaluation": {
+  "before": {
+   "development": {
+    "abstained": 20,
+    "cases": 116,
+    "confidenceCompliant": 116,
+    "falseHighConfidence": 0,
+    "highConfidence": 15,
+    "meanReciprocalRank": 0.8683,
+    "mustAbstain": 20,
+    "notCovered": 0,
+    "notCoveredWithoutHighConfidence": 0,
+    "positive": 90,
+    "positiveAbstained": 0,
+    "recall": 90,
+    "recallAt50": 88,
+    "top1": 74,
+    "top3": 82,
+    "top5": 84,
+    "top10": 85
+   },
+   "diver-check": {
+    "abstained": 5,
+    "cases": 78,
+    "confidenceCompliant": 78,
+    "falseHighConfidence": 1,
+    "highConfidence": 5,
+    "meanReciprocalRank": 0.7587,
+    "mustAbstain": 5,
+    "notCovered": 5,
+    "notCoveredWithoutHighConfidence": 5,
+    "positive": 68,
+    "positiveAbstained": 2,
+    "recall": 66,
+    "recallAt50": 63,
+    "top1": 47,
+    "top3": 55,
+    "top5": 59,
+    "top10": 60
+   },
+   "diver-tuning": {
+    "abstained": 10,
+    "cases": 150,
+    "confidenceCompliant": 150,
+    "falseHighConfidence": 0,
+    "highConfidence": 4,
+    "meanReciprocalRank": 0.764,
+    "mustAbstain": 10,
+    "notCovered": 15,
+    "notCoveredWithoutHighConfidence": 15,
+    "positive": 125,
+    "positiveAbstained": 4,
+    "recall": 121,
+    "recallAt50": 120,
+    "top1": 86,
+    "top3": 103,
+    "top5": 107,
+    "top10": 112
+   }
+  },
+  "after": {
+   "development": {
+    "abstained": 20,
+    "cases": 116,
+    "confidenceCompliant": 116,
+    "falseHighConfidence": 0,
+    "highConfidence": 17,
+    "meanReciprocalRank": 0.9087999999999999,
+    "mustAbstain": 20,
+    "notCovered": 0,
+    "notCoveredWithoutHighConfidence": 0,
+    "positive": 90,
+    "positiveAbstained": 0,
+    "recall": 90,
+    "recallAt50": 89,
+    "top1": 78,
+    "top3": 86,
+    "top5": 86,
+    "top10": 87
+   },
+   "diver-check": {
+    "abstained": 5,
+    "cases": 78,
+    "confidenceCompliant": 78,
+    "falseHighConfidence": 1,
+    "highConfidence": 9,
+    "meanReciprocalRank": 0.7797,
+    "mustAbstain": 5,
+    "notCovered": 5,
+    "notCoveredWithoutHighConfidence": 5,
+    "positive": 68,
+    "positiveAbstained": 2,
+    "recall": 66,
+    "recallAt50": 66,
+    "top1": 49,
+    "top3": 54,
+    "top5": 59,
+    "top10": 62
+   },
+   "diver-tuning": {
+    "abstained": 10,
+    "cases": 150,
+    "confidenceCompliant": 150,
+    "falseHighConfidence": 0,
+    "highConfidence": 8,
+    "meanReciprocalRank": 0.8090999999999999,
+    "mustAbstain": 10,
+    "notCovered": 15,
+    "notCoveredWithoutHighConfidence": 15,
+    "positive": 125,
+    "positiveAbstained": 4,
+    "recall": 121,
+    "recallAt50": 120,
+    "top1": 92,
+    "top3": 108,
+    "top5": 112,
+    "top10": 118
+   }
+  },
+  "withoutHandResearch": {
+   "development": {
+    "abstained": 20,
+    "cases": 116,
+    "confidenceCompliant": 116,
+    "falseHighConfidence": 0,
+    "highConfidence": 15,
+    "meanReciprocalRank": 0.892,
+    "mustAbstain": 20,
+    "notCovered": 0,
+    "notCoveredWithoutHighConfidence": 0,
+    "positive": 90,
+    "positiveAbstained": 0,
+    "recall": 90,
+    "recallAt50": 89,
+    "top1": 75,
+    "top3": 86,
+    "top5": 86,
+    "top10": 87
+   },
+   "diver-check": {
+    "abstained": 5,
+    "cases": 78,
+    "confidenceCompliant": 78,
+    "falseHighConfidence": 1,
+    "highConfidence": 8,
+    "meanReciprocalRank": 0.7662,
+    "mustAbstain": 5,
+    "notCovered": 5,
+    "notCoveredWithoutHighConfidence": 5,
+    "positive": 68,
+    "positiveAbstained": 2,
+    "recall": 66,
+    "recallAt50": 66,
+    "top1": 47,
+    "top3": 55,
+    "top5": 59,
+    "top10": 62
+   },
+   "diver-tuning": {
+    "abstained": 10,
+    "cases": 150,
+    "confidenceCompliant": 150,
+    "falseHighConfidence": 0,
+    "highConfidence": 7,
+    "meanReciprocalRank": 0.7878000000000001,
+    "mustAbstain": 10,
+    "notCovered": 15,
+    "notCoveredWithoutHighConfidence": 15,
+    "positive": 125,
+    "positiveAbstained": 4,
+    "recall": 121,
+    "recallAt50": 120,
+    "top1": 90,
+    "top3": 105,
+    "top5": 109,
+    "top10": 115
+   }
+  },
+  "withoutBodyColourRule": {
+   "development": {
+    "abstained": 20,
+    "cases": 116,
+    "confidenceCompliant": 116,
+    "falseHighConfidence": 0,
+    "highConfidence": 17,
+    "meanReciprocalRank": 0.8926000000000001,
+    "mustAbstain": 20,
+    "notCovered": 0,
+    "notCoveredWithoutHighConfidence": 0,
+    "positive": 90,
+    "positiveAbstained": 0,
+    "recall": 90,
+    "recallAt50": 89,
+    "top1": 76,
+    "top3": 86,
+    "top5": 86,
+    "top10": 86
+   },
+   "diver-check": {
+    "abstained": 5,
+    "cases": 78,
+    "confidenceCompliant": 78,
+    "falseHighConfidence": 1,
+    "highConfidence": 9,
+    "meanReciprocalRank": 0.7903,
+    "mustAbstain": 5,
+    "notCovered": 5,
+    "notCoveredWithoutHighConfidence": 5,
+    "positive": 68,
+    "positiveAbstained": 2,
+    "recall": 66,
+    "recallAt50": 65,
+    "top1": 50,
+    "top3": 55,
+    "top5": 60,
+    "top10": 62
+   },
+   "diver-tuning": {
+    "abstained": 10,
+    "cases": 150,
+    "confidenceCompliant": 150,
+    "falseHighConfidence": 0,
+    "highConfidence": 8,
+    "meanReciprocalRank": 0.7938,
+    "mustAbstain": 10,
+    "notCovered": 15,
+    "notCoveredWithoutHighConfidence": 15,
+    "positive": 125,
+    "positiveAbstained": 4,
+    "recall": 121,
+    "recallAt50": 120,
+    "top1": 90,
+    "top3": 106,
+    "top5": 110,
+    "top10": 116
+   }
+  }
+ },
+ "performance": {
+  "before": {
+   "firstQueryIncludingIndexMs": 7140,
+   "maximumMs": 169.03,
+   "medianMs": 45.77,
+   "p95Ms": 127.29,
+   "residentGrowthMB": 50
+  },
+  "after": {
+   "firstQueryIncludingIndexMs": 6495,
+   "maximumMs": 164.5,
+   "medianMs": 45.15,
+   "p95Ms": 124.48,
+   "residentGrowthMB": 60
+  },
+  "stages": {
+   "profileIndexBuildMs": 1012,
+   "rankEverySpecies": {
+    "medianMs": 32.47,
+    "p95Ms": 102.44
+   },
+   "read": {
+    "medianMs": 2.82,
+    "p95Ms": 3.81
+   },
+   "textIndexBuildMs": 4700,
+   "textMatch": {
+    "medianMs": 15.15,
+    "p95Ms": 27.41
+   }
+  },
+  "environment": "Release, Ubuntu 24.04.5 LTS, 4 cores; not an iPhone",
+  "physicalDevice": null
+ },
+ "changedCases": {
+  "better": [
+   {
+    "id": "v05-02-diagnostic",
+    "before": 3,
+    "after": 1
+   },
+   {
+    "id": "v05-04-diagnostic",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "v05-09-diagnostic",
+    "before": 4,
+    "after": 2
+   },
+   {
+    "id": "v05-14-paraphrase",
+    "before": 4,
+    "after": 2
+   },
+   {
+    "id": "v05-15-diagnostic",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "realistic-008",
+    "before": 3,
+    "after": 2
+   },
+   {
+    "id": "realistic-015",
+    "before": 7,
+    "after": 1
+   },
+   {
+    "id": "realistic-016",
+    "before": null,
+    "after": 8
+   },
+   {
+    "id": "realistic-034",
+    "before": null,
+    "after": 1
+   },
+   {
+    "id": "realistic-049",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-003",
+    "before": 3,
+    "after": 2
+   },
+   {
+    "id": "diver-009",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-017",
+    "before": 4,
+    "after": 2
+   },
+   {
+    "id": "diver-030",
+    "before": 7,
+    "after": 2
+   },
+   {
+    "id": "diver-034",
+    "before": null,
+    "after": 10
+   },
+   {
+    "id": "diver-036",
+    "before": 3,
+    "after": 1
+   },
+   {
+    "id": "diver-042",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-047",
+    "before": 3,
+    "after": 1
+   },
+   {
+    "id": "diver-049",
+    "before": 9,
+    "after": 2
+   },
+   {
+    "id": "diver-053",
+    "before": 8,
+    "after": 1
+   },
+   {
+    "id": "diver-061",
+    "before": 5,
+    "after": 1
+   },
+   {
+    "id": "diver-106",
+    "before": null,
+    "after": 10
+   },
+   {
+    "id": "diver-127",
+    "before": null,
+    "after": 1
+   },
+   {
+    "id": "diver-129",
+    "before": 4,
+    "after": 1
+   },
+   {
+    "id": "diver-131",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-139",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-165",
+    "before": 6,
+    "after": 3
+   },
+   {
+    "id": "diver-194",
+    "before": 2,
+    "after": 1
+   },
+   {
+    "id": "diver-209",
+    "before": null,
+    "after": 6
+   },
+   {
+    "id": "diver-214",
+    "before": null,
+    "after": 3
+   },
+   {
+    "id": "diver-216",
+    "before": null,
+    "after": 3
+   }
+  ],
+  "worse": [
+   {
+    "id": "v05-15-paraphrase",
+    "before": 1,
+    "after": 2
+   },
+   {
+    "id": "realistic-044",
+    "before": 1,
+    "after": 3
+   },
+   {
+    "id": "diver-050",
+    "before": 1,
+    "after": 10
+   },
+   {
+    "id": "diver-060",
+    "before": 3,
+    "after": 4
+   },
+   {
+    "id": "diver-075",
+    "before": 1,
+    "after": 4
+   },
+   {
+    "id": "diver-115",
+    "before": 1,
+    "after": 5
+   },
+   {
+    "id": "diver-128",
+    "before": 2,
+    "after": 4
+   },
+   {
+    "id": "diver-160",
+    "before": 1,
+    "after": 2
+   },
+   {
+    "id": "diver-200",
+    "before": 1,
+    "after": 2
+   },
+   {
+    "id": "diver-215",
+    "before": 4,
+    "after": 9
+   },
+   {
+    "id": "diver-217",
+    "before": 6,
+    "after": 9
+   }
+  ],
+  "same": 173
+ },
+ "readerSample": {
+  "FishBase": {
+   "checked": 60,
+   "right": 58
+  },
+  "Wikipedia": {
+   "checked": 60,
+   "right": 60
+  },
+  "checkedBy": "Claude Code"
+ }
+}

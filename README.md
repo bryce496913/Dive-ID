@@ -49,7 +49,7 @@ is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the 
 
 | Global, 4,798 records | Candidate recall | First | Top three | Top ten | No-match | Confidence compliance |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| As written | 34/34 | 25/34 | 30/34 | 32/34 | 6/6 | 46/46 |
+| As written | 34/34 | 27/34 | 32/34 | 32/34 | 6/6 | 46/46 |
 
 All applicable aggregate gates pass (region conflict does not apply to a single
 worldwide pack). Two positive descriptions still miss the top ten, each because the
@@ -59,7 +59,7 @@ record lacks the described trait (listed for review in
 
 On all 116 development cases (the V05 cases plus the benchmark's development split),
 the previous engine puts the expected species first in 69 of 90 identification
-cases on Global (the evidence engine: 74), up from 52 before the 2026-10-27 changes
+cases on Global (the evidence engine: 74 in CC-005, 78 since CC-006), up from 52 before the 2026-10-27 changes
 ([GlobalRankingImprovement.md](Docs/GlobalRankingImprovement.md),
 [raw results](Reports/GlobalProductionRankingDevelopment.json)). Those changes were made
 while looking at these cases, so the independent diver pilot remains the real test.
@@ -104,7 +104,8 @@ To test the app on an iPhone, follow [the testing guide](Docs/DEVICE_TESTING.md)
 Saved identifications remain accessible independently of search access.
 Global species text comes from FishBase and SeaLifeBase (release v26.06, CC BY-NC 4.0).
 The app credits both on its Data Sources and Credits screen and links each species
-to its source page.
+to its source page. The description search also uses facts from English Wikipedia (CC BY-SA 3.0),
+credited there too.
 Do not add `DEBUG` to Release, promote synthetic fixtures, or treat search quality
 as human publication approval.
 
@@ -113,7 +114,10 @@ description into separate observations, compares them with every species' record
 shows at most ten matches, or says when there isn't enough to go on. The engine before it (BM25
 retrieval of 50 candidates plus biological ranking) stays in the app as the fallback.
 [How it works, how it compares and how to switch back](Docs/IDENTIFICATION_ENGINE.md);
-[what the catalogue lacks](Reports/Identification/TraitCoverage.md). Scores describe relative
+[what the catalogue lacks](Reports/Identification/TraitCoverage.md). Since CC-006 the search also
+reads evidence from FishBase, SeaLifeBase and Wikipedia kept beside the records
+([how](Docs/SPECIES_ENRICHMENT.md)); it changes no record and nobody has reviewed it species by species.
+Scores describe relative
 clue similarity, not calibrated probabilities or confirmed identifications. Catalogue
 coverage is incomplete; source transcriptions and some biological fields still
 need review. See [source review](Docs/CataloguePublicationReview.md).
@@ -256,7 +260,7 @@ their status; every command keeps a nonzero exit status on failure, and
 
 The 46-case v0.5 development evaluation (fixture v2) passes every gate on the
 regional packs ([report](Reports/V05DevelopmentEvaluation.json), refreshed
-2026-12-27 for the evidence engine).
+2026-12-27 for the evidence engine and CC-006's evidence).
 With the production engine:
 
 - **Development (the 8 Caribbean + 1,000 Tropical Pacific fixture records):** candidate recall
@@ -264,11 +268,10 @@ With the production engine:
   confidence 46/46.
 - **Release (each case in its retired region's replacement: Caribbean cases in Tropical
   Atlantic Regions, 1,039 approved records; Tropical Pacific cases in Indo-Pacific Regions,
-  3,592):** all 46 cases are eligible, giving candidate recall 34/34, top1 26/34,
-  top3 30/34, top10 33/34, no-match 6/6, region conflicts 4/4, confidence 46/46. Release
-  asserts the production engine's gates, not each case: two positive cases miss their rank
-  limit (`v05-10-paraphrase` misses the top ten, as in Global; `v05-09-diagnostic` ranks 4
-  against a limit of 3). The structured full-pack
+  3,592):** all 46 cases are eligible, giving candidate recall 34/34, top1 27/34,
+  top3 32/34, top10 33/34, no-match 6/6, region conflicts 4/4, confidence 46/46. Release
+  asserts the production engine's gates, not each case: one positive case misses its rank
+  limit (`v05-10-paraphrase` misses the top ten, as in Global). The structured full-pack
   comparison engine is reported only.
 
 Its descriptions are synthetic and v2 was written after v1 results were seen, so
@@ -289,6 +292,8 @@ python3 Tools/FishBaseIntake/publish_global.py   # Global: drafts plus recorded 
 python3 Tools/FishBaseIntake/derive_regions.py   # the four regions drawn from Global
 python3 Tools/PhotoIndex/restamp.py              # name the new species file in the photo index
 python3 Tools/SpeciesExport/export_species.py    # exports/species, for illustration
+python3 Tools/Identification/enrich.py build     # the search evidence, for the new records
+python3 Tools/Identification/audit_traits.py     # coverage and the research queue
 swift run -c release photo-index                 # only if a reference photo changed (Mac only)
 ```
 

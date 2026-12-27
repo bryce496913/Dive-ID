@@ -47,6 +47,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-38 | 2026-12-27 | Descriptions are identified by the [evidence engine](../Docs/IDENTIFICATION_ENGINE.md). It compares structured observations with every species, not 50 word matches. The previous engine stays in the app unchanged, one constant away. | In effect (CC-005); the owner judges it on an iPhone |
 | D-CC-39 | 2026-12-27 | A trait that isn't recorded counts for nothing. A recorded difference counts against a species but never excludes it. No probability is shown. | In effect |
 | D-CC-40 | 2026-12-27 | Researched traits come back in one format, with sources, and enter the catalogue only after a named human accepts each one. The search reads nothing but the catalogue, and never an illustration. | In effect |
+| D-CC-42 | 2026-12-27 | The search also reads evidence kept beside the records: facts from FishBase, SeaLifeBase and Wikipedia, and hand research that was checked and listed. **No person reviewed them one by one.** They change no record and no species page shows them; the credits say so. Replaces the last sentence of D-CC-40; the catalogue itself still needs a named human. | In effect (the CC-006 brief asked for it); the owner confirms before release, D-CC-43 |
 
 ## Waiting for the owner
 
@@ -59,6 +60,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-12 | Where do masters and candidates live? | Outside Git, in storage the owner controls. Git LFS is the alternative and may cost money. | CX-003 |
 | D-CC-13 | Which species come first? | A test set of about 12 covering different body plans, then the most-seen dive species in each region. Codex proposes the test set in CX-002. | CX-005 |
 | D-CC-41 | Which engine should the independent diver pilot measure? Its protocol was frozen with the previous engine's name. | Both, on the same frozen cases, decided before the first record arrives. Until then the runner uses the previous engine, as the protocol says, and names the engine in every row. | The first evaluation |
+| D-CC-43 | May Release use search evidence no person has reviewed? In a random sample of 120 statements an agent found 2 misread, both faults since fixed. | Yes, with the credit as written: a wrong one can move a species in a list, never change its page. To say no, remove `Enrichment.json`; the search then works as in CC-005. | The next release |
 | D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. Since CC-002A no species has a photo in the app; 1,803 lack both colours and markings. | CX-008 |
 
 ## D-CX-01 · 2026-12-26 · Owner decided

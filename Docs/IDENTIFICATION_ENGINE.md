@@ -5,7 +5,9 @@ to measure or explain a search. Everything runs on the phone. No description lea
 
 - **In use since CC-005 (2026-12-27):** the evidence engine, below.
 - **Kept as a fallback:** the engine before it, [unchanged](#switching-back).
-- **What limits it now:** the catalogue. See [what is missing](#what-limits-it-now) and
+- **Since CC-006 it also reads evidence kept beside the records:** located colours, markings and
+  forms from FishBase, Wikipedia and hand research ([guide](SPECIES_ENRICHMENT.md)).
+- **What limits it now:** still mostly data. See [what is missing](#what-limits-it-now) and
   [how to add it](#adding-what-is-missing).
 
 All figures here come from development and synthetic descriptions. **They are not evidence of
@@ -51,16 +53,22 @@ certain; a fish.
 
 Profiles are built from the catalogue in memory when the app opens (about 0.7 s on the Linux
 test machine) and rebuilt when the catalogue changes. Nothing is stored, so nothing can go
-stale or be damaged. They change no record.
+stale or be damaged. They change no record. A missing or unreadable evidence file leaves the records alone.
 
 | Where a fact comes from | Weight | Example |
 |---|---:|---|
 | The record's fields, or its own words | 1.0 | `colors`; "Yellow tail." |
+| Evidence beside the record (`SpeciesEnrichment.swift`) | 0.95 | "Two black bars on the side", from the source's description |
 | The species' names | 0.9 | Yellowtail tang, for a record with no colours |
 | What is true of its whole group | 0.6 | Every boxfish is box-shaped |
 | Not recorded | 0 | – |
 
 - **Not recorded is kept as not recorded.** It never counts for or against a species.
+- **Said twice, counted once.** The search takes the best statement about a trait, never the sum,
+  so a trait in both the record and the evidence is worth no more, and a fuller profile gains
+  nothing for what the diver didn't mention.
+- **Body colour.** Records list colours without saying where. When a source gives the body's own colour,
+  "a yellow fish" is compared with that, and the other colours count as being elsewhere.
 - **Forms stay apart.** Juvenile, male and female looks are compared one at a time. A species
   never matches on its juvenile's colour plus its adult's stripes.
 - **Outline and cross-section.** FishBase gives both and the records list them together. Beside
@@ -161,6 +169,80 @@ keeps its fixed questions, by design; the owner's planned pass for this is CC-00
 
 ## Results
 
+### CC-006: the same engine with evidence beside the records
+
+Release build, Linux, Global version 26, the same descriptions. No expected answer changed.
+
+<!-- cc006 -->
+|  | Development, before | now | Tuning, before | now | Check, before | now |
+|---|---:|---:|---:|---:|---:|---:|
+| Descriptions of a species or group | | 90 | | 125 | | 68 |
+| Species first | 74 (82%) | 78 (87%) | 86 (69%) | 92 (74%) | 47 (69%) | 49 (72%) |
+| In the first three | 82 (91%) | 86 (96%) | 103 (82%) | 108 (86%) | 55 (81%) | 54 (79%) |
+| In the first five | 84 (93%) | 86 (96%) | 107 (86%) | 112 (90%) | 59 (87%) | 59 (87%) |
+| In the first ten | 85 (94%) | 87 (97%) | 112 (90%) | 118 (94%) | 60 (88%) | 62 (91%) |
+| Compared at all | 90 (100%) | 90 (100%) | 121 (97%) | 121 (97%) | 66 (97%) | 66 (97%) |
+| Mean reciprocal rank | 0.87 | 0.91 | 0.76 | 0.81 | 0.76 | 0.78 |
+| No answer, though there is one | 0 | 0 | 4 | 4 | 2 | 2 |
+| No answer when there should be none | 20/20 | 20/20 | 10/10 | 10/10 | 5/5 | 5/5 |
+| Shown as a good or strong match, and wrong | 0 of 15 | 0 of 17 | 0 of 4 | 0 of 8 | 1 of 5 | 1 of 9 |
+
+- **Check is the fairest column.** Its descriptions were not read in this pass, and the gain there is small: first place in 49 instead of 47, first three in 54 instead of 55.
+- Development and tuning failures were read, and some species in them were researched by hand, so those gains are partly made to measure.
+- The brief's targets are 85% first, 95% in three and 98% in ten. Development reaches the first two, tuning and check none.
+
+**Where the gain comes from**
+
+| | Development /90: first, first 3, first 10 | Tuning /125 | Check /68 |
+|---|---:|---:|---:|
+| Records alone (CC-005) | 74, 82, 85 | 86, 103, 112 | 47, 55, 60 |
+| With the source evidence, no hand research | 75, 86, 87 | 90, 105, 115 | 47, 55, 62 |
+| Plus hand research | 78, 86, 87 | 92, 108, 118 | 49, 54, 62 |
+| The last row without the one engine change (body colour) | 76, 86, 86 | 90, 106, 116 | 50, 55, 62 |
+
+On the check descriptions, the evidence read by machine for thousands of species adds no first places; the
+hand research adds two. The body-colour rule helps on descriptions that were read (+4) and not on the check (-1), so
+it is unproven. It stays because its reason holds without the benchmark, and is one constant to turn off.
+
+The one engine change: when a source gives the body's own colour, "a yellow fish" is compared with that. A
+second small one stops holding back species described only by their phases, such as parrotfishes.
+
+**Speed**
+
+|  | Records alone | With evidence |
+|---|---:|---:|
+| Search, median | 46 ms | 45 ms |
+| Search, 95th of 100 | 127 ms | 124 ms |
+| Slowest search | 169 ms | 164 ms |
+| First search, everything built from nothing | 7.1 s | 6.5 s |
+| Memory added | 50 MB | 60 MB |
+| Building the profiles | – | 1.0 s |
+| Evidence file | none | 0.68 MB (0.17 MB compressed) |
+
+Both columns come from one run on a shared Linux machine; differences this small are noise. **Nothing was measured on an iPhone.**
+
+### Cases that rank lower since CC-006
+
+31 development and tuning descriptions rank better, 173 the same and 11 worse:
+
+| Description | Before | Now | Why |
+|---|---:|---:|---|
+| Orange fish with black flanks and a pale band on its head, tucked into an anemone. `v05-15-paraphrase` | 1 | 2 | Fire clownfish now has orange, black and a white head bar on record, as its sources describe it, so it fits the words as well. |
+| gray-brown marine turtle resting under a reef ledge `realistic-044` | 1 | 3 | Its colours are now recorded for Hawksbill and Loggerhead turtles too; nothing else in the description separates the three. |
+| butterflyfish with one big black spot near the tail `diver-050` | 1 | 10 | Spots are now placed for many butterflyfishes, so several fit one black spot near the tail as well as the expected species. |
+| Black and white fish with a really long streamer. `diver-060` | 3 | 4 | White, black and the long fin are now recorded for both. "Streamer" does not say which fin, so gobies and blennies with long fins or tails fit equally. |
+| massive school of big silver fish going round in a tornado, forked tails `diver-075` | 1 | 4 | Silver and schooling are now recorded for many big fish with forked tails. |
+| small thin blue fish with a black stripe cleaning a bigger fish `diver-115` | 1 | 5 | Bluestriped fangblenny, a cleaner mimic, now has blue and black stripes on record. It fits the words as written. |
+| juvenile angelfish, dark blue with white circles `diver-128` | 2 | 4 | The juveniles are now recorded as dark blue with white lines and rings. "White circles" is read as spots, not rings. |
+| big headed little fish popping up and down out of its burrow, had eggs in its mouth `diver-160` | 1 | 2 | Jawfishes are recorded as burrowing and carrying eggs. A cardinalfish with a recorded blunt head ranks just ahead. |
+| At the end of the dive two fish came past, about hand sized, tall and thin, black white and yellow bands, and each one had a really long white thread trailing from the top fin. Pointy mouth too. `diver-200` | 1 | 2 | Black, white, yellow and the long fin are now recorded. "Trailing" is misread as a slender body, which counts against a tall fish. |
+| hawkfish with freckles on its face `diver-215` | 4 | 9 | Several hawkfishes now have spots recorded on the face; the expected two still do not. |
+| long yellow stick fish hanging vertically next to the coral `diver-217` | 6 | 9 | Trumpetfishes (Aulostomus), the likeliest answer, are not in the catalogue. Cornetfishes have no yellow form in the sources read. |
+
+<!-- end -->
+
+### CC-005: this engine and the one before it, on the records alone
+
 Release build, Linux, Global version 26. "Before" is the previous engine, unchanged.
 
 <!-- results -->
@@ -235,51 +317,35 @@ Of the 215 development and tuning descriptions, 75 rank better, 123 the same and
 
 ## What limits it now
 
-Of the 55 development and tuning descriptions not answered first, 37 fail because the record
-lacks what was described or is misleading, and 12 fit several species equally
-([each case](../Data/Identification/SearchFailures.json)). Only
-54% of species have any colour recorded, 12% have a pattern with its colour or place, and 1,719 have
-nothing recorded that a diver could see on the animal
+Of the 45 development and tuning descriptions still not answered first, 20 fit several species
+equally, 10 lack data, 8 are ranked too low, 4 are too vague to answer and 3 are misread
+([each case](../Data/Identification/SearchFailures.json)). With the evidence, 1,332 species still have
+nothing recorded that a diver could see on the animal, and half have no main body colour
 ([coverage](../Reports/Identification/TraitCoverage.md)).
+
+Known engine limits, left for a pass of their own: "streamer" doesn't say which fin; "a black ball with
+long spines" isn't read as an urchin; "trailing" is misread as a slender body; "white circles" are
+read as spots, not rings.
 
 ## Adding what is missing
 
-1. The [enrichment queue](../Data/Identification/EnrichmentQueue.json) lists species and the
-   traits wanted, most useful first. It is input, not progress.
-2. Research comes back as one file per species, in the
-   [trait evidence format](../Tools/Identification/trait-evidence.schema.json)
-   ([example](../Tools/Identification/trait-evidence.example.json)): the trait, its value, where
-   on the body, which form, sources, confidence, conflicts and review status. "Not found" is a
-   valid result.
-3. Check it:
-
-   ```sh
-   python3 Tools/Identification/trait_evidence.py FILE_OR_FOLDER
-   ```
-
-4. **A named human accepts or rejects each trait.** An agent never does.
-5. Claude Code adds accepted traits to the catalogue in a pass of their own, renews
-   `exports/species/`, and measures again.
-
-Nothing in the app reads research files, and no illustration is ever a source for a trait.
-
-After the catalogue or the failure list changes, renew the reports:
-
-```sh
-python3 Tools/Identification/audit_traits.py
-```
+Follow [SPECIES_ENRICHMENT.md](SPECIES_ENRICHMENT.md). In short: research goes into one file per species,
+with sources, and is used only after it is checked and listed. A trait enters the **catalogue** only after a
+named human accepts it. An illustration is never a source.
 
 ## Measure it
 
 ```sh
-DIVEID_ENGINE_EVAL_REPORT="$PWD/Reports/Identification/EngineEvaluation.json" \
+DIVEID_ENGINE_EVAL_REPORT="$PWD/Reports/Identification/EnrichmentEvaluation.json" \
   DIVEID_ENGINE_EVAL_ENGINES=evidence DIVEID_ENGINE_EVAL_STAGES=1 \
   swift test -c release -Xswiftc -enable-testing --filter testCompareEnginesOnDevelopmentDescriptions
 ```
 
 `DIVEID_ENGINE_EVAL_ENGINES` takes several names, separated by commas: `previous`,
 `previous-pool-200`, `previous-all-species`, `evidence`, `evidence-text-50`, `evidence-text-200`,
-`evidence-text-traits-200`, `evidence-wording-0.5`. Keep `BaselineEvaluation.json` as it is.
+`evidence-text-traits-200`, `evidence-wording-0.5`, `evidence-records-only` (without the evidence file) and
+`evidence-listed-colours` (without the body-colour rule). Keep `BaselineEvaluation.json` and
+`EngineEvaluation.json` as they are: the engine before CC-005, and CC-005.
 
 ## Explain a search
 

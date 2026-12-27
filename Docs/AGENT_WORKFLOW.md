@@ -52,7 +52,7 @@ record: correct it with a dated note, don't rewrite it later.
 | `README.md`, `CLAUDE.md` | Claude Code | |
 | `AGENTS.md` | Claude Code, after the owner agrees | Codex proposes changes with a request; it may edit "Codex notes" itself |
 | `Tools/AssetContract/` | Claude Code | Schemas, validator, examples, fixtures. Codex runs it and asks for changes with a request |
-| `Data/Identification/Research/` | Codex writes, Claude Code checks and integrates | Trait evidence, one file per species. The rest of `Data/Identification/` is Claude Code's |
+| `Data/Identification/Research/` | Codex writes, Claude Code checks and integrates | Trait evidence, one file per species ([intake](SPECIES_ENRICHMENT.md#handing-in-research-codex-or-anyone)). CC-006 wrote the first 82. The rest of `Data/Identification/` is Claude Code's |
 | `Tools/SpeciesExport/`, `exports/species/` | Claude Code | Generated; never edited by hand. Codex reads them and sends data corrections as requests |
 | `archive/` | Claude Code | Retired species photos and their credits. Not in the app; don't delete |
 | `art-pipeline/` | Codex | CX-001's audit, pilot list and templates |
