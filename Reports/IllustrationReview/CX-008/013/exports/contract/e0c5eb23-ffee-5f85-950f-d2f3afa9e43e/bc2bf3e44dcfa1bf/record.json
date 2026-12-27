@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e0c5eb23-ffee-5f85-950f-d2f3afa9e43e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e0c5eb23-ffee-5f85-950f-d2f3afa9e43e",
+    "assetID": "illus:e0c5eb23-ffee-5f85-950f-d2f3afa9e43e:adult:lateral",
+    "scientificName": "Chromis weberi",
+    "commonName": "Weber's chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/native.png",
+    "nativeSHA256": "c6ac3bec7508540b7c11054f774568f0c9c3929a023ab7ef57241c61c7bbcaea",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek marks against eye position and relative length of tail tips."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/generation.json",
+    "generationSHA256": "6123df4c99a1b58b52fcf066c63214555a131574c35d106d6979281922fe91a1",
+    "origin": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/generation.json",
+    "originSHA256": "6123df4c99a1b58b52fcf066c63214555a131574c35d106d6979281922fe91a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bc2bf3e44dcfa1bf53cd32be6150e25ba5e6068f61807c698ae70d43a2186373",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e-illus-adult-lateral-r1.webp",
+  "bytes": 134770,
+  "format": "webp",
+  "sha256": "61e0f7188a6379ab30ef6036eb8221f9743b7653ffdbbbd74fbfddcf6cb9bbf5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          59,
+          959,
+          502
+        ],
+        "margins": [
+          77,
+          59,
+          65,
+          60
+        ],
+        "occupancy": [
+          0.861328125,
+          0.7882562277580071
+        ],
+        "centerOffset": [
+          6.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          61,
+          957,
+          502
+        ],
+        "margins": [
+          78,
+          61,
+          67,
+          60
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7846975088967971
+        ],
+        "centerOffset": [
+          5.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 800,
+    "outsideLargest": 17769,
+    "enclosedTransparent": 3160,
+    "faint": 28388,
+    "possibleMatte": 24336
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2956,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:28.693040+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5e138afe-c018-5920-a928-99bd13128002",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e138afe-c018-5920-a928-99bd13128002",
+    "assetID": "illus:5e138afe-c018-5920-a928-99bd13128002:adult:lateral",
+    "scientificName": "Chromis nitida",
+    "commonName": "Barrier reef chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/5e138afe-c018-5920-a928-99bd13128002/native.png",
+    "nativeSHA256": "ec6a6674fd222758be88cedbe03e5ff27fb3c0168a5fbb52cfbe3565298df6e4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal lines and yellow coverage on head and dorsal."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/5e138afe-c018-5920-a928-99bd13128002/generation.json",
+    "generationSHA256": "3620a4d425c018aaed375c57e3f0db4a720dfbd47b4662c8fcdff2a29d2d9099",
+    "origin": "Reports/IllustrationReview/CX-008/013/5e138afe-c018-5920-a928-99bd13128002/generation.json",
+    "originSHA256": "3620a4d425c018aaed375c57e3f0db4a720dfbd47b4662c8fcdff2a29d2d9099"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4482cc81690a1eacf1743adb656e81e0c1000c0e0edbb721d8aeb791f97efaef",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      47,
+      3,
+      1737,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 145,
+  "path": "thumbnails/5e138afe-c018-5920-a928-99bd13128002-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12178,
+  "format": "webp",
+  "sha256": "312fd580c0b67f530c699410827eb81f1ca0d53061bb346fc65c888213e2070a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          17,
+          246,
+          131
+        ],
+        "margins": [
+          10,
+          17,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.921875,
+          0.7862068965517242
+        ],
+        "centerOffset": [
+          0.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          19,
+          244,
+          128
+        ],
+        "margins": [
+          12,
+          19,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.90625,
+          0.7517241379310344
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          20,
+          242,
+          127
+        ],
+        "margins": [
+          12,
+          20,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7379310344827587
+        ],
+        "centerOffset": [
+          -1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 11,
+    "enclosedTransparent": 489,
+    "faint": 711,
+    "possibleMatte": 226
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0182,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:27.006956+00:00"
+}

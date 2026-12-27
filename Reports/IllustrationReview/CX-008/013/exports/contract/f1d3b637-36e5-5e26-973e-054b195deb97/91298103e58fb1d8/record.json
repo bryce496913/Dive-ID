@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f1d3b637-36e5-5e26-973e-054b195deb97",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f1d3b637-36e5-5e26-973e-054b195deb97",
+    "assetID": "illus:f1d3b637-36e5-5e26-973e-054b195deb97:adult:lateral",
+    "scientificName": "Chromis opercularis",
+    "commonName": "Doublebar chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/f1d3b637-36e5-5e26-973e-054b195deb97/native.png",
+    "nativeSHA256": "3470051a76605d9d20d3da7189ccaa5822de076ccdd1ec0550e7f56950d44e24",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bars and faint rear shadows against independent reference. Tips hard to see on dark plate."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/f1d3b637-36e5-5e26-973e-054b195deb97/generation.json",
+    "generationSHA256": "969a60249cee69f1713670f880a43f26b59e5bc30253588d504b70a7026abe88",
+    "origin": "Reports/IllustrationReview/CX-008/013/f1d3b637-36e5-5e26-973e-054b195deb97/generation.json",
+    "originSHA256": "969a60249cee69f1713670f880a43f26b59e5bc30253588d504b70a7026abe88"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "91298103e58fb1d864a9549425af68d5f2501a80e65cd32438b688b46b507b0d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/f1d3b637-36e5-5e26-973e-054b195deb97-illus-adult-lateral-r1.webp",
+  "bytes": 110970,
+  "format": "webp",
+  "sha256": "75052c7c21259275b8675f31bb87e25d9505a122c76d578a4f3faccdefdb3c8d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          513
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8282647584973166
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          56,
+          975,
+          481
+        ],
+        "margins": [
+          66,
+          56,
+          49,
+          78
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.7602862254025045
+        ],
+        "centerOffset": [
+          8.5,
+          -11.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          57,
+          973,
+          479
+        ],
+        "margins": [
+          67,
+          57,
+          51,
+          80
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7549194991055456
+        ],
+        "centerOffset": [
+          8.0,
+          -11.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 200,
+    "outsideLargest": 470,
+    "enclosedTransparent": 2335,
+    "faint": 8259,
+    "possibleMatte": 5382
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6781,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:27.496727+00:00"
+}

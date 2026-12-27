@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "dd7642b4-0c14-5d7c-a555-b44a89b10dd8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "dd7642b4-0c14-5d7c-a555-b44a89b10dd8",
+    "assetID": "illus:dd7642b4-0c14-5d7c-a555-b44a89b10dd8:adult:lateral",
+    "scientificName": "Chromis limbata",
+    "commonName": "Azores chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/dd7642b4-0c14-5d7c-a555-b44a89b10dd8/native.png",
+    "nativeSHA256": "ae8ca73f574492ba65ad6ef1a4c8b16d6821269a4bd7a127d93e10f1f83f3fcb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check warmth and pale rim placement on each lobe in natural light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/dd7642b4-0c14-5d7c-a555-b44a89b10dd8/generation.json",
+    "generationSHA256": "c6885d1df4c900f5f087eef93492a14de9ddf0355f5d00d10def246c14cc583b",
+    "origin": "Reports/IllustrationReview/CX-008/013/dd7642b4-0c14-5d7c-a555-b44a89b10dd8/generation.json",
+    "originSHA256": "c6885d1df4c900f5f087eef93492a14de9ddf0355f5d00d10def246c14cc583b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "62d3e50e86d22d0c796f7690eaf514228f6c984749f8110509a94eb1fd405cd8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      0,
+      1750,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/dd7642b4-0c14-5d7c-a555-b44a89b10dd8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12502,
+  "format": "webp",
+  "sha256": "d43eca6c8dd683135f9f8998569914320934062aa6067904eaa8482385903d19",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          242,
+          130
+        ],
+        "margins": [
+          18,
+          11,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8321678321678322
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          15,
+          240,
+          128
+        ],
+        "margins": [
+          20,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7902097902097902
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          16,
+          239,
+          127
+        ],
+        "margins": [
+          21,
+          16,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7762237762237763
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 101,
+    "enclosedTransparent": 472,
+    "faint": 777,
+    "possibleMatte": 258
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4185,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:25.866945+00:00"
+}
