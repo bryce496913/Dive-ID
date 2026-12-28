@@ -99,6 +99,8 @@ struct IdentificationRefinementService: Sendable {
     var comparesAllWording = true
     /// See `RefinementTopic.noSaysNothing`.
     var ignoresEmptyNo = true
+    /// Whether visual choices are also looked up in the records' own wording, as follow-up answers are.
+    var visualAddsWording = false
     /// How much a question loses where its answer repeats what is known: fins the colour of the body.
     var repetitionCost = 0.6
     /// Doesn't ask for a shape the animal's name gives: "stingray", "eel".

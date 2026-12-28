@@ -30,6 +30,50 @@ extension ParsedDescription {
         return result
     }
 
+    static let choicesSource = "your choices"
+    /// The description with what was chosen in the visual builder. The choices belong together, so
+    /// "blue" and "yellow" chosen for one body never contradict each other. Beside a written note,
+    /// a choice that says the same counts once, one that says more adds to it, and one that
+    /// contradicts it is used instead, and the difference is reported.
+    func adding(chosen: [DiverObservation], addsWording: Bool = false) -> ParsedDescription {
+        var result = self, kept: [DiverObservation?] = observations, added: [DiverObservation] = [], removed: [DiverObservation] = []
+        for item in chosen where !observations.contains(where: { $0.kind == item.kind && $0.isPresent == item.isPresent }) {
+            if case .group(let id) = item.kind, item.isPresent {
+                // "Crab" written and "crustacean" chosen: the narrower one says both.
+                let written = observations.indices.filter { position in if case .group(let own) = observations[position].kind { return observations[position].isPresent && MarineGroups.relation(id, own) != .other }; return false }
+                if written.contains(where: { if case .group(let own) = observations[$0].kind { return MarineGroups.relation(id, own) == .covers }; return false }) { continue }
+                let against = written.filter { if case .group(let own) = observations[$0].kind { return MarineGroups.relation(id, own) == .excludes }; return false }.compactMap { kept[$0] }
+                if !against.isEmpty {
+                    result.conflicts.append(ObservationConflict(described: against.map(Self.words).joined(separator: " and "), answered: Self.words(item), source: Self.choicesSource, isSettled: false))
+                    kept = kept.map { value in value.flatMap { against.contains($0) ? nil : $0 } }
+                    removed += against; result.subjectGroups = []
+                }
+                let broader = written.filter { if case .group(let own) = observations[$0].kind { return MarineGroups.relation(id, own) == .refines }; return false }
+                for index in broader { kept[index] = nil }
+                added.append(item); continue
+            }
+            let same = observations.indices.filter { (observations[$0].isPresent || item.isPresent) && Self.isSameSubject(observations[$0].kind, item.kind) }
+            func agrees(_ item: DiverObservation) -> (Int, DiverObservation)? {
+                for index in same { if let old = kept[index], case .agrees(let combined) = Self.relation(old, item) { return (index, combined) } }
+                return nil
+            }
+            if let (index, combined) = agrees(item) { kept[index] = combined; continue }
+            let partners = chosen.filter { Self.isSameSubject($0.kind, item.kind) }, against = same.compactMap { kept[$0] }
+            if !against.isEmpty, !partners.contains(where: { agrees($0) != nil }) {
+                result.conflicts.append(ObservationConflict(described: against.map(Self.words).joined(separator: " and "), answered: partners.map(Self.words).joined(separator: " and "), source: Self.choicesSource, isSettled: false))
+                for index in same { kept[index] = nil }
+                removed += against
+            }
+            added.append(item)
+        }
+        result.observations = kept.compactMap { $0 } + added
+        let remaining = result.observations
+        func words(_ items: [DiverObservation]) -> Set<String> { Set(items.filter(\.isPresent).flatMap { $0.phrase.lowercased().split(separator: " ").map(String.init) }) }
+        result.withdrawnWords.formUnion(words(removed).subtracting(words(remaining)))
+        if addsWording { added.forEach { result.say($0) } }
+        return result
+    }
+
     private mutating func add(_ item: SupplementaryObservation) {
         let new = item.observation
         if observations.contains(where: { $0.kind == new.kind && $0.isPresent == new.isPresent }) { return }
@@ -165,7 +209,7 @@ enum RefinementReader {
         }
     }
 
-    static func read(_ described: ParsedDescription, _ refinement: SearchRefinement?, parser: MarineObservationParser, ignoresEmptyNo: Bool = false) -> Reading {
+    static func read(_ described: ParsedDescription, _ refinement: SearchRefinement?, parser: MarineObservationParser, ignoresEmptyNo: Bool = false, visualAddsWording: Bool = false) -> Reading {
         guard let refinement, !refinement.isEmpty else { return Reading(parsed: described, settled: [], described: described, setAside: [], before: described) }
         var settled = Set<RefinementTopic>(), items: [SupplementaryObservation] = []
         for dimension in SearchRefinement.Dimension.allCases {
@@ -181,7 +225,10 @@ enum RefinementReader {
                 items += found.map { SupplementaryObservation(observation: $0, source: RefinementQuestions.title(dimension).lowercased()) }
             }
         }
-        var parsed = described.adding(items), setAside = Set<RefinementTopic>(), waiting = refinement.guided
+        // What was chosen first, then the details and answers given after seeing the matches.
+        let chosen = refinement.visual.map { described.adding(chosen: $0.observations, addsWording: visualAddsWording) } ?? described
+        settled.formUnion(refinement.visual?.settled ?? [])
+        var parsed = chosen.adding(items), setAside = Set<RefinementTopic>(), waiting = refinement.guided
         let before = parsed
         var steps: [Reading.Step] = []
         // An answer can depend on another given after it (its question changed place), so go

@@ -16,6 +16,7 @@ TestFlight group; nothing in the repository records an upload.
 - Description search over 4,798 approved species (BM25 retrieval, then biological ranking),
   with abstention and capped confidence.
 - Add Details: optional questions that refine a search. Since CC-007, one follow-up question at a time as well.
+- Visual description, since CC-007C: choices of animal, shape, colours, markings and more, without typing.
 - Global and four dive regions; field guide with filters; species pages with sources and credits.
 - Dive Log: dives, sightings, editing, CSV and JSON export, backup import.
 - "Was this right?" feedback, with consent, shared only by the diver.
@@ -67,8 +68,8 @@ identification data. The two never share a record field or a folder. See the
 | CC-006 | [Species evidence](SPECIES_ENRICHMENT.md) from FishBase, Wikipedia and hand research beside the records, for the search | Merged 2026-12-27. Tested on Linux. Nobody has reviewed the evidence | – |
 | CC-007 | [Follow-up questions](GUIDED_IDENTIFICATION.md) on the results screen | Merged 2026-12-27. Not yet built in Xcode or tried on an iPhone | – |
 | CC-007A | [More evidence](../Reports/Identification/CC-007A.md) for the search and the questions | Merged 2026-12-28. Accuracy targets not met | – |
-| CC-007B | [Better questions, better use of the answers](../Reports/Identification/CC-007B.md) | Done on Linux, in review. In use in the app. One of the targets met | – |
-| CC-007C | Visual identification filters | Not started | The owner's brief |
+| CC-007B | [Better questions, better use of the answers](../Reports/Identification/CC-007B.md) | Merged 2026-12-28. In use in the app. Two of the four targets met | – |
+| CC-007C | [Visual description](VISUAL_IDENTIFICATION.md): identify by tapping colours, shapes and markings | Done on Linux, in review. Not yet built in Xcode or tried on an iPhone | – |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

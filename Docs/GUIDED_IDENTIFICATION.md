@@ -114,6 +114,11 @@ come back. Every update starts from the description, so the order of changes doe
 
 Answers never raise confidence by themselves. The [same rules](IDENTIFICATION_ENGINE.md#confidence) apply as for a description.
 
+### With a visual description
+
+[Choices](VISUAL_IDENTIFICATION.md) count as described, so their questions aren't asked: any choice settles its own section's question,
+and **Not sure** there settles it too. Changing a choice in the builder drops an answer about the same thing and keeps the others.
+
 ## When it stops
 
 | Reason | The diver can go on |

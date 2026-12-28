@@ -39,14 +39,17 @@ struct SearchRefinement: Hashable, Codable, Sendable {
     /// Follow-up answers from the results screen, in the order given. They are kept apart
     /// from `answers`, and both feed the same search.
     var guided: [GuidedAnswer] = []
+    /// What was chosen in the visual builder. Like the rest, it is never part of the description's text.
+    var visual: VisualDescription? = nil
 
-    var isEmpty: Bool { answers.isEmpty && guided.isEmpty }
+    var isEmpty: Bool { answers.isEmpty && guided.isEmpty && (visual?.isEmpty ?? true) }
     /// "Add Details" answers that can add evidence (not "Not sure" or "None of these").
     var hasEvidence: Bool {
-        answers.values.contains { if case .notSure = $0 { return false }; if case .noneObserved = $0 { return false }; return true }
+        visual?.hasEvidence ?? false || answers.values.contains { if case .notSure = $0 { return false }; if case .noneObserved = $0 { return false }; return true }
     }
 
-    /// One line per answered question, in the diver's terms: "Body shape: Flat".
+    /// One line per answered question, in the diver's terms: "Body shape: Flat". What was chosen in
+    /// the visual builder has its own lines (`visual?.summaryLines`): it came first, not after the search.
     var summaryLines: [String] { detailLines + guided.map(\.summaryLine) }
     /// The "Add Details" answers alone.
     var detailLines: [String] {
@@ -57,17 +60,19 @@ struct SearchRefinement: Hashable, Codable, Sendable {
 }
 
 extension SearchRefinement {
-    private enum CodingKeys: String, CodingKey { case answers, guided }
-    /// Saved before follow-up questions: no `guided` key. Files without follow-up answers are
-    /// written exactly as before.
+    private enum CodingKeys: String, CodingKey { case answers, guided, visual }
+    /// Saved before follow-up questions: no `guided` key; before the visual builder: no `visual` key.
+    /// Files without them are written exactly as before.
     init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
-        self.init(answers: try container.decode([Dimension: Answer].self, forKey: .answers), guided: try container.decodeIfPresent([GuidedAnswer].self, forKey: .guided) ?? [])
+        self.init(answers: try container.decode([Dimension: Answer].self, forKey: .answers), guided: try container.decodeIfPresent([GuidedAnswer].self, forKey: .guided) ?? [],
+                  visual: try container.decodeIfPresent(VisualDescription.self, forKey: .visual))
     }
     func encode(to encoder: Encoder) throws {
         var container = encoder.container(keyedBy: CodingKeys.self)
         try container.encode(answers, forKey: .answers)
         if !guided.isEmpty { try container.encode(guided, forKey: .guided) }
+        if let visual, !visual.isEmpty { try container.encode(visual, forKey: .visual) }
     }
 }
 

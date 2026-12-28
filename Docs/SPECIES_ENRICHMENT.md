@@ -124,6 +124,20 @@ to `describe.py`, raise `READER` in `enrich.py` and read everything again.
 
 `Tools/SpeciesExport` doesn't touch any of these files, and they don't change it.
 
+### What the visual builder would gain from
+
+In the order that would help most. The first three use traits the format already has. The last three need a new trait first, so
+don't collect them yet.
+
+| Characteristic | Now |
+|---|---|
+| Colours of the tail, fins and head | Offered. Few records have them ([coverage](../Reports/Identification/TopicCoverage.md)) |
+| Whole-animal colour of common reef fishes | Offered. The yellow tang's record says white and yellow, so "yellow" alone barely finds it |
+| Tail shape, from texts | Forked, rounded and pointed are offered. Straight isn't, because of the records' "truncate" (D-CC-46) |
+| Width of bands and lines, size of spots | Not offered. No trait for it |
+| Colour of a shell; transparent bodies | Not offered. No place or colour for it |
+| Following other animals | Not offered. No behaviour for it |
+
 ## Handing in research (Codex or anyone)
 
 1. Pick species from the [queue](../Data/Identification/EnrichmentQueue.json), or hand back what you

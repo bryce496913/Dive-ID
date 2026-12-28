@@ -43,7 +43,8 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
         case .processedPhoto: return try await identifyPhoto(request: request, processedPhoto: processedPhoto)
         case .description(let description):
             let trimmed = description.trimmingCharacters(in: .whitespacesAndNewlines)
-            guard trimmed.count >= 3 else { throw LocalIdentificationError.invalidDescription }
+            // Visual choices need no words; the text is what was written, empty or not, and never made up.
+            guard trimmed.count >= 3 || request.context.refinement?.visual != nil else { throw LocalIdentificationError.invalidDescription }
             let packID = request.context.region ?? DefaultDiveRegion.forNewInstalls
             let pack = try await loadPack(packID)
             try Task.checkCancellation()

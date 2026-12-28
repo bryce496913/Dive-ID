@@ -28,15 +28,28 @@ struct RefineSearchSheet: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section {
-                    Text(originalDescription)
-                        .accessibilityIdentifier("refineOriginalDescription")
-                } header: {
-                    Text("Your description")
-                } footer: {
-                    Text("It stays exactly as you wrote it. Answer any questions below, or skip them; answers are added alongside it.")
+                if !originalDescription.isEmpty {
+                    Section {
+                        Text(originalDescription)
+                            .accessibilityIdentifier("refineOriginalDescription")
+                    } header: {
+                        Text("Your description")
+                    } footer: {
+                        Text("It stays exactly as you wrote it. Answer any questions below, or skip them; answers are added alongside it.")
+                    }
+                    .listRowBackground(Color.appSurface)
                 }
-                .listRowBackground(Color.appSurface)
+                if let chosen = draft.visual?.summaryLines, !chosen.isEmpty {
+                    Section {
+                        ForEach(chosen, id: \.self) { Text($0) }
+                    } header: {
+                        Text(AppCopy.visualChosen)
+                    } footer: {
+                        Text("A detail you add below replaces a choice about the same thing.")
+                    }
+                    .listRowBackground(Color.appSurface)
+                    .accessibilityIdentifier("refineVisualChoices")
+                }
                 if !draft.guided.isEmpty {
                     Section {
                         ForEach(draft.guided) { Text($0.summaryLine) }
@@ -56,9 +69,9 @@ struct RefineSearchSheet: View {
                         .accessibilityIdentifier("refineMoreQuestions")
                         .listRowBackground(Color.appSurface)
                 }
-                if !draft.isEmpty {
+                if !draft.answers.isEmpty || !draft.guided.isEmpty {
                     Section {
-                        Button("Clear all answers", role: .destructive) { draft = SearchRefinement(); lengthText = [:] }
+                        Button("Clear all answers", role: .destructive) { draft = SearchRefinement(visual: draft.visual); lengthText = [:] }
                             .accessibilityIdentifier("refineClearAll")
                     }
                     .listRowBackground(Color.appSurface)
@@ -215,7 +228,7 @@ struct RefinementSummary: View {
                     .font(.footnote).foregroundStyle(Color.appTextSecondary)
             }
             ForEach(conflicts ?? [], id: \.self) { conflict in
-                Label("You described “\(conflict.described)” and later said “\(conflict.answered)”. The later answer is used, and no match is shown as more than possible.", systemImage: "exclamationmark.triangle")
+                Label(AppCopy.disagreement(conflict), systemImage: "exclamationmark.triangle")
                     .labelStyle(CompactLabelStyle())
                     .font(.footnote).foregroundStyle(Color.appWarning)
                     .accessibilityIdentifier("refinementDisagreement")

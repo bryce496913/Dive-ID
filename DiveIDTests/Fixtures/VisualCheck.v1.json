@@ -1,0 +1,2191 @@
+{
+ "schemaVersion": 1,
+ "suiteID": "visual-check.v1",
+ "provenance": "Written by an agent for CC-007C on 2026-12-28, before the builder was run. No diver chose these. Expected animals and answers come from general field-guide knowledge, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+ "cases": [
+  {
+   "id": "c01",
+   "tags": [
+    "reef",
+    "colour-parts"
+   ],
+   "species": [
+    "Dascyllus trimaculatus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ],
+      "count": "few"
+     }
+    ],
+    "size": "finger"
+   },
+   "truth": {
+    "shape": [
+     "tall"
+    ],
+    "company": [
+     "group"
+    ],
+    "spotCount": [
+     "few"
+    ],
+    "place": [
+     "reef",
+     "anemone"
+    ]
+   }
+  },
+  {
+   "id": "c02",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Dascyllus aruanus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ],
+      "count": "few"
+     }
+    ],
+    "size": "finger"
+   },
+   "truth": {
+    "company": [
+     "group"
+    ],
+    "shape": [
+     "tall"
+    ],
+    "stripeCount": [
+     "few"
+    ],
+    "place": [
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "c03",
+   "tags": [
+    "reef",
+    "colour"
+   ],
+   "species": [
+    "Acanthurus coeruleus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tailSpine"
+    ]
+   },
+   "truth": {
+    "tailColor": [
+     "blue"
+    ],
+    "markings": [
+     "plain",
+     "stripes"
+    ],
+    "size": [
+     "small"
+    ],
+    "company": [
+     "group"
+    ],
+    "activity": [
+     "grazing"
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "tags": [
+    "reef",
+    "colour-parts"
+   ],
+   "species": [
+    "Zebrasoma xanthurum"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "purple"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "markings": [
+     "plain"
+    ],
+    "size": [
+     "small"
+    ],
+    "company": [
+     "alone",
+     "group"
+    ],
+    "activity": [
+     "grazing"
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Chaetodon auriga"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "diagonal",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "pair"
+    ],
+    "spotPlace": [
+     "back"
+    ],
+    "tailColor": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "c06",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Chaetodon lunula"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "mask",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "pair"
+    ],
+    "headColor": [
+     "black",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "tags": [
+    "reef",
+    "colour"
+   ],
+   "species": [
+    "Holacanthus ciliaris"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "forearm"
+   },
+   "truth": {
+    "tailColor": [
+     "yellow"
+    ],
+    "markings": [
+     "plain",
+     "spots"
+    ],
+    "company": [
+     "pair",
+     "alone"
+    ],
+    "headColor": [
+     "blue",
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "c08",
+   "tags": [
+    "reef",
+    "colour-parts"
+   ],
+   "species": [
+    "Holacanthus tricolor"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "markings": [
+     "plain"
+    ],
+    "company": [
+     "alone",
+     "pair"
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "tags": [
+    "reef",
+    "colour-parts"
+   ],
+   "species": [
+    "Centropyge bicolor"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow",
+       "orange"
+      ],
+      "isEither": true
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "blue"
+      ]
+     }
+    ],
+    "size": "finger"
+   },
+   "truth": {
+    "shape": [
+     "tall"
+    ],
+    "company": [
+     "pair",
+     "alone"
+    ],
+    "headColor": [
+     "yellow"
+    ],
+    "place": [
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "tags": [
+    "reef",
+    "snout"
+   ],
+   "species": [
+    "Chelmon rostratus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "orange"
+      ]
+     }
+    ],
+    "features": [
+     "longSnout"
+    ]
+   },
+   "truth": {
+    "shape": [
+     "tall"
+    ],
+    "company": [
+     "alone",
+     "pair"
+    ],
+    "size": [
+     "small"
+    ],
+    "snout": [
+     "long"
+    ],
+    "spotPlace": [
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Synchiropus splendidus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "orange"
+      ]
+     }
+    ],
+    "size": "finger"
+   },
+   "truth": {
+    "company": [
+     "pair",
+     "alone"
+    ],
+    "activity": [
+     "hiding"
+    ],
+    "place": [
+     "reef"
+    ],
+    "shape": [
+     "long"
+    ]
+   }
+  },
+  {
+   "id": "c12",
+   "tags": [
+    "reef",
+    "snout"
+   ],
+   "species": [
+    "Gomphosus varius"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSnout"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "alone"
+    ],
+    "snout": [
+     "long"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "tags": [
+    "reef",
+    "colour"
+   ],
+   "species": [
+    "Thalassoma lunare"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "green",
+       "blue"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "pink"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "tailColor": [
+     "yellow",
+     "blue"
+    ],
+    "size": [
+     "small"
+    ],
+    "company": [
+     "group",
+     "alone"
+    ],
+    "tailShape": [
+     "forked"
+    ]
+   }
+  },
+  {
+   "id": "c14",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Epinephelus striatus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": []
+     }
+    ],
+    "size": "arm"
+   },
+   "truth": {
+    "company": [
+     "alone"
+    ],
+    "activity": [
+     "resting",
+     "hiding"
+    ],
+    "spotPlace": [
+     "tail"
+    ],
+    "place": [
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "c15",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Plectorhinchus chaetodonoides"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "thickLips"
+    ]
+   },
+   "truth": {
+    "spotCount": [
+     "many"
+    ],
+    "size": [
+     "medium",
+     "small"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Haemulon flavolineatum"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "blue",
+       "silver"
+      ]
+     }
+    ],
+    "behaviors": [
+     "group"
+    ],
+    "habitats": [
+     "reef"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small",
+     "tiny"
+    ],
+    "tailColor": [
+     "yellow"
+    ],
+    "stripeCount": [
+     "many"
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "tags": [
+    "open-water"
+   ],
+   "species": [
+    "Caranx sexfasciatus",
+    "Caranx ignobilis"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "silver"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ],
+    "behaviors": [
+     "group"
+    ],
+    "size": "arm",
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "truth": {
+    "shape": [
+     "tall",
+     "long"
+    ],
+    "markings": [
+     "plain"
+    ],
+    "bodyColor": [
+     "gray"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Arothron nigropunctatus",
+    "Arothron meleagris",
+    "Arothron hispidus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "round",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "inflates"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "alone"
+    ],
+    "snout": [
+     "short"
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "tags": [
+    "reef",
+    "camouflage"
+   ],
+   "species": [
+    "Taenianotus triacanthus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "leaf",
+    "behaviors": [
+     "swaying"
+    ],
+    "size": "finger"
+   },
+   "truth": {
+    "bodyColor": [
+     "yellow",
+     "brown",
+     "red"
+    ],
+    "company": [
+     "alone"
+    ],
+    "activity": [
+     "resting"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Myripristis murdjan",
+    "Sargocentron spiniferum",
+    "Holocentrus rufus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "bigEyes"
+    ],
+    "habitats": [
+     "hole"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "group"
+    ],
+    "markings": [
+     "plain",
+     "stripes"
+    ],
+    "activity": [
+     "hiding"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Pseudanthias squamipinnis"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    },
+    "behaviors": [
+     "group"
+    ],
+    "size": "finger",
+    "habitats": [
+     "reef"
+    ]
+   },
+   "truth": {
+    "shape": [
+     "long"
+    ],
+    "tailShape": [
+     "forked"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Coryphaena hippurus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "metre",
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "truth": {
+    "shape": [
+     "long"
+    ],
+    "tailShape": [
+     "forked"
+    ],
+    "company": [
+     "group"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "tags": [
+    "reef",
+    "feature"
+   ],
+   "species": [
+    "Dactyloptena orientalis",
+    "Dactylopterus volitans"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "features": [
+     "wings"
+    ],
+    "habitats": [
+     "sand"
+    ],
+    "size": "forearm"
+   },
+   "truth": {
+    "bodyColor": [
+     "brown"
+    ],
+    "markings": [
+     "spots"
+    ],
+    "activity": [
+     "crawling",
+     "resting"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Remora remora",
+    "Echeneis naucrates"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "size": "arm"
+   },
+   "truth": {
+    "place": [
+     "water"
+    ],
+    "company": [
+     "alone",
+     "group"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "tags": [
+    "reef",
+    "pattern"
+   ],
+   "species": [
+    "Oxycirrhites typus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "net",
+      "colors": [
+       "red"
+      ]
+     }
+    ],
+    "features": [
+     "longSnout"
+    ]
+   },
+   "truth": {
+    "size": [
+     "tiny"
+    ],
+    "shape": [
+     "long"
+    ],
+    "activity": [
+     "resting"
+    ],
+    "company": [
+     "alone"
+    ],
+    "snout": [
+     "long"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "tags": [
+    "reef",
+    "group"
+   ],
+   "species": [
+    "Plotosus lineatus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "features": [
+     "barbels"
+    ],
+    "behaviors": [
+     "group"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small",
+     "tiny"
+    ],
+    "whiskers": [
+     "yes"
+    ],
+    "shape": [
+     "long",
+     "snake"
+    ],
+    "place": [
+     "sand",
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "tags": [
+    "reef",
+    "colour-parts"
+   ],
+   "species": [
+    "Ocyurus chrysurus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "yellow"
+      ],
+      "count": "one"
+     }
+    ],
+    "colors": {
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "blue",
+     "gray"
+    ],
+    "size": [
+     "small"
+    ],
+    "company": [
+     "group"
+    ],
+    "shape": [
+     "long",
+     "tall"
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "tags": [
+    "reef"
+   ],
+   "species": [
+    "Melichthys niger",
+    "Odonus niger"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "shape": "tall",
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "group"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Carcharhinus melanopterus"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "size": "metre",
+    "habitats": [
+     "reef"
+    ]
+   },
+   "truth": {
+    "company": [
+     "alone",
+     "group"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "tags": [
+    "shark",
+    "pattern"
+   ],
+   "species": [
+    "Stegostoma tigrinum"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [],
+      "count": "many"
+     }
+    ],
+    "features": [
+     "longTail"
+    ],
+    "behaviors": [
+     "resting"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "yellow",
+     "brown"
+    ],
+    "size": [
+     "large"
+    ],
+    "whiskers": [
+     "yes"
+    ],
+    "place": [
+     "sand"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Alopias pelagicus"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "features": [
+     "longTail"
+    ],
+    "size": "person",
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "blue",
+     "gray"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "tags": [
+    "ray"
+   ],
+   "species": [
+    "Hypanus americanus",
+    "Taeniurops meyeni"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "flat",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "metre",
+    "habitats": [
+     "sand"
+    ]
+   },
+   "truth": {
+    "markings": [
+     "plain"
+    ],
+    "activity": [
+     "buried",
+     "resting"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "tags": [
+    "ray",
+    "pattern"
+   ],
+   "species": [
+    "Torpedo marmorata"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "shape": "flat",
+    "size": "forearm"
+   },
+   "truth": {
+    "activity": [
+     "buried",
+     "resting"
+    ],
+    "place": [
+     "sand"
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "tags": [
+    "eel"
+   ],
+   "species": [
+    "Gymnothorax moringa",
+    "Gymnothorax meleagris",
+    "Gymnothorax miliaris"
+   ],
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [],
+      "count": "many"
+     }
+    ],
+    "habitats": [
+     "hole"
+    ],
+    "size": "arm"
+   },
+   "truth": {
+    "bodyColor": [
+     "brown",
+     "yellow",
+     "white"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "tags": [
+    "eel"
+   ],
+   "species": [
+    "Myrichthys colubrinus"
+   ],
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "rings",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "habitats": [
+     "sand"
+    ]
+   },
+   "truth": {
+    "size": [
+     "medium"
+    ],
+    "company": [
+     "alone"
+    ],
+    "stripeCount": [
+     "many"
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "tags": [
+    "eel"
+   ],
+   "species": [
+    "Myrichthys maculosus",
+    "Myrichthys breviceps"
+   ],
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": []
+     }
+    ],
+    "behaviors": [
+     "crawling"
+    ],
+    "habitats": [
+     "sand"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "yellow",
+     "white",
+     "brown"
+    ],
+    "size": [
+     "medium"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "tags": [
+    "seahorse"
+   ],
+   "species": [
+    "Hippocampus abdominalis"
+   ],
+   "visual": {
+    "animals": [
+     "seahorse"
+    ],
+    "size": "hand"
+   },
+   "truth": {
+    "bodyColor": [
+     "yellow",
+     "brown"
+    ],
+    "markings": [
+     "spots"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "tags": [
+    "seahorse",
+    "pipefish"
+   ],
+   "species": [
+    "Dunckerocampus dactyliophorus",
+    "Doryrhamphus excisus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "features": [
+     "tubeMouth"
+    ],
+    "markings": [
+     {
+      "pattern": "rings",
+      "colors": []
+     }
+    ],
+    "size": "hand"
+   },
+   "truth": {
+    "tailColor": [
+     "red",
+     "white"
+    ],
+    "bodyColor": [
+     "yellow"
+    ],
+    "snout": [
+     "tube"
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "tags": [
+    "turtle"
+   ],
+   "species": [
+    "Chelonia mydas"
+   ],
+   "visual": {
+    "animals": [
+     "turtle"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "habitats": [
+     "seagrass"
+    ],
+    "size": "metre"
+   },
+   "truth": {
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "tags": [
+    "turtle"
+   ],
+   "species": [
+    "Caretta caretta"
+   ],
+   "visual": {
+    "animals": [
+     "turtle"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "metre",
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "truth": {
+    "company": [
+     "alone"
+    ],
+    "headColor": [
+     "brown"
+    ]
+   }
+  },
+  {
+   "id": "c41",
+   "tags": [
+    "crustacean"
+   ],
+   "species": [],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "features": [
+     "claws"
+    ],
+    "habitats": [
+     "sand"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "green",
+     "blue"
+    ],
+    "size": [
+     "tiny",
+     "small"
+    ],
+    "claws": [
+     "yes"
+    ]
+   },
+   "group": "crab"
+  },
+  {
+   "id": "c42",
+   "tags": [
+    "crustacean"
+   ],
+   "species": [
+    "Callinectes sapidus"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "legs": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "bodyColor": [
+     "green",
+     "brown"
+    ],
+    "size": [
+     "small"
+    ],
+    "claws": [
+     "yes"
+    ],
+    "place": [
+     "sand"
+    ]
+   }
+  },
+  {
+   "id": "c43",
+   "tags": [
+    "crustacean"
+   ],
+   "species": [],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "shrimp",
+    "features": [
+     "antennae"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "red",
+     "brown"
+    ],
+    "size": [
+     "tiny"
+    ]
+   },
+   "group": "shrimp"
+  },
+  {
+   "id": "c44",
+   "tags": [
+    "cephalopod"
+   ],
+   "species": [
+    "Sepia officinalis",
+    "Sepia bertheloti",
+    "Sepia aculeata"
+   ],
+   "visual": {
+    "animals": [
+     "cuttlefish"
+    ],
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": []
+     }
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "behaviors": [
+     "hovering"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "place": [
+     "sand"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "c45",
+   "tags": [
+    "mollusk"
+   ],
+   "species": [],
+   "visual": {
+    "animals": [
+     "mollusk"
+    ],
+    "shape": "clam"
+   },
+   "truth": {
+    "bodyColor": [
+     "brown",
+     "white"
+    ],
+    "size": [
+     "tiny"
+    ],
+    "place": [
+     "sand"
+    ]
+   },
+   "group": "bivalve"
+  },
+  {
+   "id": "c46",
+   "tags": [
+    "cucumber"
+   ],
+   "species": [
+    "Holothuria edulis"
+   ],
+   "visual": {
+    "animals": [
+     "cucumber"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "pink"
+      ],
+      "isEither": false
+     }
+    },
+    "habitats": [
+     "sand"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ]
+   }
+  },
+  {
+   "id": "c47",
+   "tags": [
+    "urchin"
+   ],
+   "species": [
+    "Strongylocentrotus purpuratus"
+   ],
+   "visual": {
+    "animals": [
+     "urchin"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "purple"
+      ],
+      "isEither": false
+     }
+    },
+    "habitats": [
+     "rock"
+    ]
+   },
+   "truth": {
+    "size": [
+     "tiny"
+    ]
+   }
+  },
+  {
+   "id": "c48",
+   "tags": [
+    "vague"
+   ],
+   "species": [],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "hand",
+    "habitats": [
+     "reef"
+    ]
+   },
+   "truth": {}
+  },
+  {
+   "id": "c49",
+   "tags": [
+    "vague"
+   ],
+   "species": [],
+   "visual": {
+    "behaviors": [
+     "alone"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {}
+  },
+  {
+   "id": "c50",
+   "tags": [
+    "unsupported"
+   ],
+   "species": [],
+   "visual": {
+    "animals": [
+     "other"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "red"
+      ]
+     }
+    ],
+    "habitats": [
+     "reef"
+    ],
+    "behaviors": [
+     "resting"
+    ]
+   },
+   "truth": {}
+  },
+  {
+   "id": "c51",
+   "tags": [
+    "mistake"
+   ],
+   "species": [
+    "Zanclus cornutus",
+    "Heniochus acuminatus"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black",
+       "white",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": []
+     }
+    ],
+    "features": [
+     "streamer"
+    ]
+   },
+   "truth": {
+    "shape": [
+     "tall"
+    ],
+    "stripeDirection": [
+     "vertical"
+    ],
+    "size": [
+     "small"
+    ],
+    "snout": [
+     "long"
+    ]
+   }
+  },
+  {
+   "id": "c52",
+   "tags": [
+    "mistake"
+   ],
+   "species": [
+    "Amphiprion clarkii",
+    "Amphiprion bicinctus",
+    "Amphiprion frenatus",
+    "Amphiprion ephippium"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "count": "one"
+     }
+    ],
+    "habitats": [
+     "reef"
+    ],
+    "size": "hand"
+   },
+   "truth": {
+    "place": [
+     "anemone"
+    ],
+    "size": [
+     "tiny"
+    ],
+    "company": [
+     "pair",
+     "group"
+    ]
+   }
+  },
+  {
+   "id": "c53",
+   "tags": [
+    "ambiguous"
+   ],
+   "species": [
+    "Chaetodon ornatissimus",
+    "Chaetodon meyeri"
+   ],
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "diagonal",
+      "colors": [
+       "orange",
+       "black"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "company": [
+     "pair"
+    ],
+    "tailColor": [
+     "white",
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "c54",
+   "tags": [
+    "multi-animal"
+   ],
+   "species": [
+    "Octopus vulgaris",
+    "Octopus cyanea",
+    "Sepia officinalis",
+    "Sepioteuthis lessoniana"
+   ],
+   "visual": {
+    "animals": [
+     "octopus",
+     "squid"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "forearm"
+   },
+   "truth": {
+    "bodyPlan": [
+     "arms"
+    ]
+   }
+  }
+ ]
+}

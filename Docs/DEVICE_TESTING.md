@@ -8,10 +8,12 @@ seems wrong. **F10 to F15 are new**: descriptions are now identified by a new en
 
 Updated in CC-007: **[K](#k-guided-questions) is new**. After a description, the app can ask short questions about what you saw.
 
+Updated in CC-007C: **[L](#l-visual-description) is new**. You can identify an animal by tapping what you saw, without typing.
+
 | | Tests | Time |
 |---|---|---|
-| **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About 45 minutes |
-| **Extended** | The rest | About an hour more |
+| **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About an hour |
+| **Extended** | The rest | About an hour and a half more |
 
 You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and a few MB free.
 
@@ -235,6 +237,60 @@ ones you could answer, and did the list get better or worse?
 | 14 | Big fish with a bump on its head | Humphead wrasse | Green; tall or round; rounded; reef | First throughout | In the first three | |
 | 15 | Creature like a snake in the reef | Ribbon moray | Blue; up to my arm; no clear markings; hole | 91st to first | Eels lead | |
 
+## L. Visual description
+
+Use the region **Global**. [How it works](VISUAL_IDENTIFICATION.md). Everything here is new and has never run on a phone.
+
+| ID | Do this | Expected |
+|---|---|---|
+| **L1 E** | Home 📷. Tap **Build a Visual Description** | A builder with nine headings. Animal and Colours are open. The other ways to identify are still on Home |
+| **L2 E** | Look at every section, open. Tap **Show More** where it appears 📷 | You can tell the drawings apart without reading the names. Say which you can't |
+| **L3 E** | Tap Fish, then yellow under Colours | A tick and a border on each. **What you chose** lists both. The bar below names a few species within a second |
+| **L4 E** | Tap several choices quickly | No stutter, and the names settle on your last choice |
+| **L5 E** | Remove one from **What you chose**. Tap **Clear All**, then **Undo** | One goes, all go, all come back |
+| **L6** | Choose Fish and a body shape. Untap Fish and choose Crab, lobster or shrimp. Then change back | The shape is listed as not used. It comes back with Fish |
+| **L7** | Choose two body colours, then **One, not sure which** | The line below changes from "and" to "or" |
+| **L8** | Choose Spots, then a colour, a place and a number | The summary reads as one marking, such as "White spots (lots), side" |
+| **L9** | Choose **No obvious markings** | It is kept as a note, and the names below don't change |
+| **L10** | Type a length of 30 cm, then change the unit. Type 0 | The length is kept in the unit you typed. 0 gives a message |
+| **L11 E** | **View Possible Matches**. Answer a question, open a match, go back | Your choices are at the top. No question repeats a choice. Everything is as you left it |
+| **L12 E** | Tap **Change** | The builder, with every choice, and your answer under it |
+| **L13 E** | Save a match to a dive. Restart the app and open it from the Dive Log | "What you chose" lists your choices. There is no description you didn't write |
+| **L14** | Export that dive as CSV and JSON. Import the JSON | `visual_description` holds the choices, and they survive the import |
+| **L15** | Search "yellow fish" in words. On the results tap **Choose Colours and Markings**, add a shape and search | Your words are under Note, unchanged, and both count |
+| **L16 E** | Airplane Mode on. Repeat L3 and L11 | No difference |
+| **L17** | Larger Text, at the largest. Go through L3 to L5 📷 | Nothing cut off or overlapping, fewer tiles per row, **View Possible Matches** in reach |
+| **L18** | VoiceOver on. Go through L3, L5 and L6 | Every tile says its name and whether it is selected. Clearing and "not used" are announced |
+| **L19** | Settings > Accessibility > Display & Text Size > Increase Contrast, then Color Filters > Grayscale | You can still tell what is selected, and every colour has its name |
+| **L20** | Smallest iPhone you have, or the iPhone SE simulator. Hold it in one hand | The tiles and the bar can be reached and none is clipped |
+
+### Eighteen descriptions to build
+
+"Measured" is where the right species came with these choices alone, and then after a scripted run's answers, on Linux
+([report](../Reports/Identification/CC-007C.md)). It is **not** a target. Answer the questions from memory of the real animal.
+Say for each: could you find what you wanted to say, how long did it take, and were the names reasonable?
+
+| | Choose | Think of | Measured | Look for |
+|---|---|---|---|---|
+| 1 | Fish; Body: Blue; Tail: Yellow; Black blotches | Palette surgeonfish | 2nd, then 1st | The blotches and the tail colour are two things |
+| 2 | Fish; Body: Orange; White vertical bars (two or three); Coral reef | Clown anemonefish | 1st, then 1st |  |
+| 3 | Fish; Body: Red and white; Stripes; Long spines | Red Lionfish | 1st, then 1st |  |
+| 4 | Fish; Body: Yellow; Long, pointed nose | Forcepsfish | 1st, then 1st |  |
+| 5 | Fish; Blue and yellow horizontal stripes (more than six) | Lined surgeonfish | 8th, then 1st | Slow to say "blue and yellow lines"? |
+| 6 | Fish; Body: Red; Blue spots (lots, all over) | Coral hind | 7th, then 1st |  |
+| 7 | Fish; Tall and thin, like a plate; Body: Yellow | Yellow tang | not in ten, then not in ten | Known to be weak: too many yellow fishes |
+| 8 | Fish; Diagonal stripes | White-banded triggerfish | not in ten, then 3rd | Nothing at first, then a question |
+| 9 | Fish; Flat, like a pancake; Blue rings; Both eyes on one side; Sand | Plate fish | 7th, then 3rd |  |
+| 10 | Eel or snake-like; Body: Brown; Cave, hole or ledge | Giant moray | 8th, then 1st | "Where was it?" must not be asked |
+| 11 | Eel or snake-like; Body: Blue; Head: Yellow | Ribbon moray | 2nd, then 1st |  |
+| 12 | Shark; Body: Grey; White spots; Longer than a person | Whale shark | 3rd, then 2nd | Nothing above possible |
+| 13 | Ray; White spots; Tail like a whip; Open water | Spotted Eagle Ray | 1st, then 1st |  |
+| 14 | Fish; Like a leaf; Mouth like a tube; Upright or head down | Harlequin ghost pipefish | 1st, then 1st |  |
+| 15 | Turtle; Body: Brown; Beak-like mouth; Coral reef | Hawksbill turtle | 3rd, then 1st |  |
+| 16 | Crab, lobster or shrimp; Long, like a lobster; Claws; Long antennae | European lobster | 2nd, then 1st |  |
+| 17 | Octopus; Body: Brown; Arm length; Cave, hole or ledge | Common octopus | 1st, then 1st |  |
+| 18 | Jellyfish; Body: White | Moon jelly | 1st, then 1st | Few sections suit it |
+
 ## Not faults
 
 - Every pilot says it is not approved. All 20 still have open science and technical checks.
@@ -249,6 +305,7 @@ ones you could answer, and did the list get better or worse?
 
 ## Not yet known
 
+- Whether the visual builder looks and scrolls as intended. No screenshot of it exists. L answers it.
 - Whether the app compiles in Xcode since 2026-12-26. That is why A1 comes first.
 - Whether WebP pictures decode on an iPhone. B2 answers it.
 - Whether the Release and Internal builds really leave the pilots out. A5 answers it.

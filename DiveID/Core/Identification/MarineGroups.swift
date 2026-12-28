@@ -194,5 +194,32 @@ enum MarineGroups {
     static func isFinless(_ id: String) -> Bool { finless.contains(id) }
     private static let finless: Set<String> = finlessCategories.union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "bivalve", "abalone", "sea slug", "starfish", "feather star", "coral", "sponge", "mantis shrimp"])
 
+    enum Relation { case covers, refines, excludes, other }
+    /// Whether a chosen kind of animal covers a written one ("crustacean" and "crab"), is a narrower
+    /// one of it (the reverse), or rules it out ("shark" and "octopus"). `.other` when none can be said.
+    static func relation(_ chosen: String, _ written: String) -> Relation {
+        guard chosen != written else { return .covers }
+        guard byID[written]?.isBroad == false else {
+            // "Fish" written, "crab" chosen.
+            if written == "fish" { return isFinless(chosen) ? .excludes : .other }
+            return .other
+        }
+        if chosen == "fish" { return isFinless(written) || outside.contains(written) ? .excludes : .covers }
+        if chosen == notFish { return isFinless(written) || outside.contains(written) ? .covers : .excludes }
+        if chosen == sharkOrRay { return ["shark", "ray"].contains(kind(of: written)) ? .covers : .excludes }
+        let own = kind(of: chosen), other = kind(of: written)
+        if own != other { return .excludes }
+        return own == chosen ? .covers : own == written ? .refines : .excludes
+    }
+    private static let outside: Set<String> = ["dolphin", "whale", "seal", "manatee", "bird", "land animal", "turtle"]
+    private static let kinds: [String: Set<String>] = [
+        "shark": ["whale shark", "hammerhead", "thresher", "nurse shark", "zebra shark", "bamboo shark", "angel shark"],
+        "ray": ["sawfish", "guitarfish", "manta", "eagle ray", "electric ray"],
+        "crustacean": ["crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "mantis shrimp"],
+        "mollusk": ["conch", "bivalve", "abalone", "sea slug"],
+    ]
+    /// The main group a narrower one belongs to; itself when it is a main group.
+    private static func kind(of id: String) -> String { kinds.first { $0.value.contains(id) }?.key ?? (byID[id]?.categories.isEmpty == false || isFinless(id) || outside.contains(id) ? id : "fish") }
+
     static let byID: [String: MarineGroup] = Dictionary(uniqueKeysWithValues: all.map { ($0.id, $0) })
 }

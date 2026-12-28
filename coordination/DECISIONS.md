@@ -51,6 +51,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-44 | 2026-12-27 | Follow-up answers are kept beside the description and weighed by the same engine. A later answer that contradicts the description replaces that clue, and nothing shows as more than possible until the diver corrects one of them. At most five questions before asking whether to go on. | In effect (the CC-007 brief) |
 | D-CC-45 | 2026-12-28 | FishBase's identification keys and Wikipedia in German, French, Spanish and Italian count as second-line evidence: they fill a gap or confirm, and never overrule a plain description or a record. | In effect (the CC-007A brief) |
 | D-CC-47 | 2026-12-28 | A follow-up answer counts only as far as it sets a species apart from the other likely ones. A record that is silent, or gives that very answer, never loses by it. "No clear markings" and "No long spines" are kept and count for nothing. The rules of CC-007A stay in the code for comparison (`IdentificationRefinementService.cc007A`). | In effect (the CC-007B brief) |
+| D-CC-48 | 2026-12-28 | Visual choices are observations for the one engine and never become text. Several animals count only as what they share. Two colours on a part mean both, unless the diver says it was one of them. A choice that doesn't suit the animal is set aside, not deleted. The builder never says how many species fit. | In effect (the CC-007C brief) |
 
 ## Waiting for the owner
 

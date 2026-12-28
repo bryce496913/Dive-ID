@@ -193,7 +193,7 @@ struct SpeciesDetailView: View {
                 Text(AppCopy.savedPhotoSource(recognizer)).font(.footnote).foregroundStyle(Color.appTextSecondary)
             }
         }
-        if let match = viewModel.match, !match.explanation.isEmpty || !match.cautions.isEmpty || !match.observationDescription.isEmpty {
+        if let match = viewModel.match, !match.explanation.isEmpty || !match.cautions.isEmpty || !match.observationDescription.isEmpty || match.refinement != nil {
             DetailCard {
                 if let evidence = match.evidence, !evidence.matched.isEmpty {
                     DetailSection(title: "What matched", text: evidence.matched.map(\.sentenceCased).joined(separator: " • "))
@@ -203,8 +203,9 @@ struct SpeciesDetailView: View {
                 } else if !match.explanation.isEmpty { DetailSection(title: "Why it matched", text: match.explanation) }
                 if !match.cautions.isEmpty { DetailSection(title: "Cautions and missing evidence", text: match.cautions.joined(separator: " • ")) }
                 if !match.observationDescription.isEmpty { DetailSection(title: "Original observation", text: match.observationDescription) }
-                if let refinement = match.refinement, !refinement.isEmpty {
-                    DetailSection(title: "Details added after the search", text: refinement.summaryLines.joined(separator: " • "))
+                if let chosen = match.refinement?.visual?.summaryLines, !chosen.isEmpty { DetailSection(title: AppCopy.visualChosen, text: chosen.joined(separator: " • ")) }
+                if let added = match.refinement?.summaryLines, !added.isEmpty {
+                    DetailSection(title: "Details added after the search", text: added.joined(separator: " • "))
                 }
             }
         }

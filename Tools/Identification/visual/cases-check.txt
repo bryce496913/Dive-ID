@@ -1,0 +1,55 @@
+# The check set: written with the development set, before any run. Totals only; no case is read or traced.
+c01 | reef colour-parts | =Dascyllus trimaculatus | animal:fish body:black mark:spots(white;;few) size:finger | shape=round,tall company=group spotCount=few place=reef,anemone
+c02 | reef pattern | =Dascyllus aruanus | animal:fish body:white mark:bars(black;;few) size:finger | company=group shape=tall stripeCount=few place=reef
+c03 | reef colour | =Acanthurus coeruleus | animal:fish shape:tall body:blue feat:tailSpine | tailColor=blue markings=plain,stripes size=small company=group activity=grazing
+c04 | reef colour-parts | =Zebrasoma xanthurum | animal:fish shape:tall body:purple tail:yellow | markings=plain size=small company=alone,group activity=grazing
+c05 | reef pattern | =Chaetodon auriga | animal:fish shape:tall body:white+yellow mark:diagonal(black) | size=small company=pair spotPlace=back tailColor=yellow
+c06 | reef pattern | =Chaetodon lunula | animal:fish shape:tall body:yellow mark:mask(black) | size=small company=pair headColor=black,white
+c07 | reef colour | =Holacanthus ciliaris | animal:fish shape:tall body:blue+yellow size:forearm | tailColor=yellow markings=plain,spots company=pair,alone headColor=blue,yellow
+c08 | reef colour-parts | =Holacanthus tricolor | animal:fish shape:tall body:black head:yellow tail:yellow | size=small markings=plain company=alone,pair
+c09 | reef colour-parts | =Centropyge bicolor | animal:fish body:yellow/orange mark:blotches(blue) tail:yellow size:finger | shape=tall company=pair,alone headColor=yellow place=reef
+c10 | reef snout | =Chelmon rostratus | animal:fish body:white mark:bars(orange) feat:longSnout | shape=tall company=alone,pair size=small snout=long spotPlace=back
+c11 | reef pattern | =Synchiropus splendidus | animal:fish body:blue mark:lines(orange) size:finger | company=pair,alone activity=hiding place=reef shape=long
+c12 | reef snout | =Gomphosus varius | animal:fish shape:long body:green feat:longSnout | size=small company=alone snout=long markings=plain
+c13 | reef colour | =Thalassoma lunare | animal:fish shape:long body:green+blue head:pink | tailColor=yellow,blue size=small company=group,alone tailShape=forked
+c14 | reef pattern | =Epinephelus striatus | animal:fish body:brown mark:bars size:arm | company=alone activity=resting,hiding spotPlace=tail place=reef
+c15 | reef pattern | =Plectorhinchus chaetodonoides | animal:fish body:white mark:spots(black) feat:thickLips | spotCount=many size=medium,small company=alone
+c16 | reef pattern | =Haemulon flavolineatum | animal:fish body:yellow mark:lines(blue+silver) do:group place:reef | size=small,tiny tailColor=yellow stripeCount=many
+c17 | open-water | =Caranx sexfasciatus, Caranx ignobilis | animal:fish body:silver feat:tail-forked do:group size:arm place:openWater | shape=tall,long markings=plain bodyColor=gray
+c18 | reef | =Arothron nigropunctatus, Arothron meleagris, Arothron hispidus | animal:fish shape:round body:gray mark:spots(black) feat:inflates | size=small company=alone snout=short
+c19 | reef camouflage | =Taenianotus triacanthus | animal:fish shape:leaf do:swaying size:finger | bodyColor=yellow,brown,red company=alone activity=resting
+c20 | reef | =Myripristis murdjan, Sargocentron spiniferum, Holocentrus rufus | animal:fish body:red feat:bigEyes place:hole | size=small company=group markings=plain,stripes activity=hiding
+c21 | reef | =Pseudanthias squamipinnis | animal:fish body:orange do:group size:finger place:reef | shape=long tailShape=forked markings=plain
+c22 | reef | =Coryphaena hippurus | animal:fish body:green+yellow size:metre place:openWater | shape=long tailShape=forked company=group
+c23 | reef feature | =Dactyloptena orientalis, Dactylopterus volitans | animal:fish feat:wings place:sand size:forearm | bodyColor=brown markings=spots activity=crawling,resting
+c24 | reef | =Remora remora, Echeneis naucrates | animal:fish shape:long body:gray mark:lines(black) size:arm | place=water company=alone,group
+c25 | reef pattern | =Oxycirrhites typus | animal:fish body:white mark:net(red) feat:longSnout | size=tiny shape=long activity=resting company=alone snout=long
+c26 | reef group | =Plotosus lineatus | animal:fish body:black mark:lines(white) feat:barbels do:group | size=small,tiny whiskers=yes shape=long,snake place=sand,reef
+c27 | reef colour-parts | =Ocyurus chrysurus | animal:fish mark:lines(yellow;;one) tail:yellow feat:tail-forked | bodyColor=blue,gray size=small company=group shape=long,tall
+c28 | reef | =Melichthys niger, Odonus niger | animal:fish body:black shape:tall mark:finEdge(white) | size=small company=group markings=plain
+c29 | shark | =Carcharhinus melanopterus | animal:shark body:gray mark:finEdge(black) size:metre place:reef | company=alone,group markings=plain
+c30 | shark pattern | =Stegostoma tigrinum | animal:shark mark:spots(;;many) feat:longTail do:resting | bodyColor=yellow,brown size=large whiskers=yes place=sand
+c31 | shark | =Alopias pelagicus | animal:shark feat:longTail size:person place:openWater | bodyColor=blue,gray company=alone
+c32 | ray | =Hypanus americanus, Taeniurops meyeni | animal:ray shape:flat body:gray size:metre place:sand | markings=plain activity=buried,resting company=alone
+c33 | ray pattern | =Torpedo marmorata | animal:ray body:brown mark:blotches(black) shape:flat size:forearm | activity=buried,resting place=sand
+c34 | eel | =Gymnothorax moringa, Gymnothorax meleagris, Gymnothorax miliaris | animal:eel mark:spots(;;many) place:hole size:arm | bodyColor=brown,yellow,white company=alone
+c35 | eel | =Myrichthys colubrinus | animal:eel body:white mark:rings(black) place:sand | size=medium company=alone stripeCount=many
+c36 | eel | =Myrichthys maculosus, Myrichthys breviceps | animal:eel mark:spots do:crawling place:sand | bodyColor=yellow,white,brown size=medium
+c37 | seahorse | =Hippocampus abdominalis | animal:seahorse size:hand | bodyColor=yellow,brown markings=spots
+c38 | seahorse pipefish | =Dunckerocampus dactyliophorus, Doryrhamphus excisus | animal:fish shape:long feat:tubeMouth mark:rings size:hand | tailColor=red,white bodyColor=yellow snout=tube
+c39 | turtle | =Chelonia mydas | animal:turtle body:green place:seagrass size:metre | company=alone
+c40 | turtle | =Caretta caretta | animal:turtle body:brown size:metre place:openWater | company=alone headColor=brown
+c41 | crustacean | ~crab | animal:crustacean shape:crab feat:claws place:sand | bodyColor=green,blue size=tiny,small claws=yes
+c42 | crustacean | =Callinectes sapidus | animal:crustacean shape:crab legs:blue | bodyColor=green,brown size=small claws=yes place=sand
+c43 | crustacean | ~shrimp | animal:crustacean shape:shrimp feat:antennae | bodyColor=red,brown size=tiny
+c44 | cephalopod | =Sepia officinalis, Sepia bertheloti, Sepia aculeata | animal:cuttlefish mark:bars body:brown do:hovering | size=small place=sand company=alone
+c45 | mollusk | ~bivalve | animal:mollusk shape:clam | bodyColor=brown,white size=tiny place=sand
+c46 | cucumber | =Holothuria edulis | animal:cucumber body:pink place:sand | size=small
+c47 | urchin | =Strongylocentrotus purpuratus | animal:urchin body:purple place:rock | size=tiny
+c48 | vague | ? | animal:fish size:hand place:reef |
+c49 | vague | ? | do:alone body:gray |
+c50 | unsupported | ? | animal:other mark:spots(red) place:reef do:resting |
+c51 | mistake | =Zanclus cornutus, Heniochus acuminatus | animal:fish body:black+white+yellow mark:lines feat:streamer | shape=tall stripeDirection=vertical size=small snout=long
+c52 | mistake | =Amphiprion clarkii, Amphiprion bicinctus, Amphiprion frenatus, Amphiprion ephippium | animal:fish body:red mark:bars(white;;one) place:reef size:hand | place=anemone size=tiny company=pair,group
+c53 | ambiguous | =Chaetodon ornatissimus, Chaetodon meyeri | animal:fish shape:tall body:white mark:diagonal(orange+black) | size=small company=pair tailColor=white,yellow
+c54 | multi-animal | =Octopus vulgaris, Octopus cyanea, Sepia officinalis, Sepioteuthis lessoniana | animal:octopus+squid body:brown size:forearm | bodyPlan=arms

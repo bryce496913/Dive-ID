@@ -39,6 +39,31 @@ enum AppCopy {
     static let notInCatalogueMessage = "Nothing in the offline catalogue fits what you described. It may be an animal the catalogue doesn't cover yet. You can change or add details and try again."
     static let severalPlausibleSummary = "Several species fit your description about as well as each other."
     static func groupOnlySummary(_ group: String) -> String { "This fits many \(group). There isn't enough to say which one." }
+    // The visual builder.
+    static let visualTitle = "Build a Visual Description"
+    static let visualSubtitle = "Choose colours, shapes and markings to identify what you saw."
+    static let visualIntro = "Choose anything you remember, in any order. Leave out what you didn’t notice."
+    static func disagreement(_ conflict: ObservationConflict) -> String {
+        conflict.source == ParsedDescription.choicesSource
+            ? "You wrote “\(conflict.described)” and chose “\(conflict.answered)”. The choice is used, and no match is shown as more than possible."
+            : "You described “\(conflict.described)” and later said “\(conflict.answered)”. The later answer is used, and no match is shown as more than possible."
+    }
+    static let visualSearch = "View Possible Matches"
+    static let visualChosen = "What you chose"
+    static let visualFromResults = "Choose Colours and Markings"
+    static let visualNothing = "Nothing chosen yet. One or two choices are enough to start."
+    static let visualSetAside = "Not used, because it doesn’t suit the animal you chose. It comes back if you change the animal."
+    static let visualPlain = "Kept as a note. Markings are easy to miss, so it rules nothing out."
+    static let visualNeedsColor = "Add its colour to use this."
+    static func visualPreview(_ preview: VisualIdentificationSession.Preview) -> String {
+        switch preview {
+        case .nothing: "Choose something you saw to see the closest species."
+        case .working(let list) where list.isEmpty: "Looking…"
+        case .working(let list), .closest(let list): "Closest so far: " + list.map(\.name).joined(separator: ", ")
+        case .none(let needsMore): needsMore ? "Not enough to compare yet. Add a colour, a marking or a shape." : "Nothing in the catalogue fits all of this. You can still look, or change a choice."
+        case .failed: "The closest species couldn’t be worked out. You can still view the matches."
+        }
+    }
     // Follow-up questions.
     static let notSure = "Not sure"
     static let somethingElse = "Something else"

@@ -24,6 +24,29 @@ struct IdentificationResultsView: View {
         }
     }
 
+    /// What was chosen in the builder, and the way back to it.
+    @ViewBuilder private var visualChoices: some View {
+        if let visual = viewModel.visualChoices {
+            VisualChoicesCard(visual: visual, note: viewModel.writtenDescription) { editVisually() }
+        }
+    }
+
+    private func editVisually() { router.editVisualDescription(note: viewModel.writtenDescription, refinement: viewModel.currentRefinement) }
+
+    /// A written search can go on in the builder, and an empty result always leads somewhere.
+    @ViewBuilder private var otherWays: some View {
+        if viewModel.canRefine {
+            if viewModel.visualChoices == nil {
+                Button(AppCopy.visualFromResults, systemImage: "swatchpalette") { editVisually() }
+                    .buttonStyle(.bordered).accessibilityIdentifier("buildVisually")
+            }
+            if case .empty = viewModel.state {
+                Button("Browse the Field Guide", systemImage: "book.closed") { router.navigate(to: .fieldGuide) }
+                    .buttonStyle(.bordered).accessibilityIdentifier("resultsFieldGuide")
+            }
+        }
+    }
+
     @ViewBuilder private var addedDetails: some View {
         let details = viewModel.currentRefinement.detailLines, conflicts = viewModel.assessment?.conflicts.filter { !$0.isSettled } ?? []
         if !details.isEmpty || !conflicts.isEmpty {
@@ -62,9 +85,11 @@ struct IdentificationResultsView: View {
                         } else {
                             EmptyStateView(title: viewModel.emptyTitle, message: viewModel.emptyMessage, systemImage: "magnifyingglass")
                         }
+                        visualChoices
                         guidedCard
                         addedDetails
                         if viewModel.canRefine { refineButton(prominent: true) }
+                        otherWays
 #if DEBUG || DIVEID_INTERNAL
                         diagnosticsPanel
 #endif
@@ -118,6 +143,7 @@ struct IdentificationResultsView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding()
                         .appCard()
+                        visualChoices
                         addedDetails
                         guidedCard
                         if viewModel.canRefine && viewModel.isAmbiguous && !isAsking {
@@ -138,6 +164,7 @@ struct IdentificationResultsView: View {
                             .accessibilityIdentifier("result_\(match.species.id)")
                         }
                         if viewModel.canRefine && (!viewModel.isAmbiguous || isAsking) { refineButton(prominent: false) }
+                        otherWays
                         Text(AppCopy.accuracyDisclaimer)
                             .font(.footnote).foregroundStyle(Color.appTextSecondary).padding(.top)
                         if viewModel.isPhotoSearch { photoFooter }
@@ -192,6 +219,7 @@ struct IdentificationResultsView: View {
                 guard let request = viewModel.request, case .description(let original) = request.source else { return }
                 var draft = viewModel.isRefined ? viewModel.currentRefinement : (router.latestRefinements[viewModel.rootSessionID] ?? SearchRefinement())
                 draft.guided = viewModel.currentRefinement.guided
+                draft.visual = viewModel.visualChoices
                 refining = RefineRequest(original: original, questions: await viewModel.refinementQuestions(), draft: draft)
             }
         } label: {

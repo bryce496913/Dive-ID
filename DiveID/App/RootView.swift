@@ -26,6 +26,8 @@ struct RootView: View {
         switch route {
         case .descriptionSearch:
             DescriptionSearchView(viewModel: .init(sessionStore: sessionStore, catalog: catalogRepository, regionRepository: regionRepository, feedback: feedback), router: router)
+        case .visualIdentification:
+            VisualIdentificationView(session: router.visualSession(service: identificationService, catalog: catalogRepository, regionRepository: regionRepository), router: router)
         case .photoIdentification:
             // Guard the route itself so a programmatic push cannot open a disabled feature.
             if features.photoIdentificationEnabled {
