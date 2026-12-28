@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1",
+    "assetID": "illus:ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1:adult:lateral",
+    "scientificName": "Thalassoma quinquevittatum",
+    "commonName": "Fivestripe wrasse",
+    "master": "Reports/IllustrationReview/CX-008/045/ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1/native.png",
+    "nativeSHA256": "9f70fdde195d153c11a3c3711c191f62a79e466c76d050229210109ad8c4e27f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review regularity of upper zigzag and how far stripes run into tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1/generation.json",
+    "generationSHA256": "e3b8f5df5eb2d0775eb7f8d9d2f6d0c8465d73189fbaef42c574fefd3cfac7c4",
+    "origin": "Reports/IllustrationReview/CX-008/045/ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1/generation.json",
+    "originSHA256": "e3b8f5df5eb2d0775eb7f8d9d2f6d0c8465d73189fbaef42c574fefd3cfac7c4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "980d70167ee1b0865d0158c81f9c505319fb24eac4c8b57e45287af7c4d435a2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1900,
+      819
+    ],
+    "pad": 94
+  },
+  "width": 256,
+  "height": 122,
+  "path": "thumbnails/ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12450,
+  "format": "webp",
+  "sha256": "712b64842f321e95eb3647584e0585fe0f8c5a4957ec4a997df801172ca42c2b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          13,
+          246,
+          108
+        ],
+        "margins": [
+          13,
+          13,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7786885245901639
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          15,
+          244,
+          106
+        ],
+        "margins": [
+          15,
+          15,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7459016393442623
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          16,
+          243,
+          105
+        ],
+        "margins": [
+          15,
+          16,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.890625,
+          0.7295081967213115
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 404,
+    "faint": 581,
+    "possibleMatte": 106
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.7531,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:39.160577+00:00"
+}

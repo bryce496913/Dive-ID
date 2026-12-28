@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2621f460-1314-524a-8fa8-b0626b2447f6",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2621f460-1314-524a-8fa8-b0626b2447f6",
+    "assetID": "illus:2621f460-1314-524a-8fa8-b0626b2447f6:adult:lateral",
+    "scientificName": "Wetmorella tanakai",
+    "commonName": "Tanaka's wrasse",
+    "master": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/native.png",
+    "nativeSHA256": "bc0dcbcfbaf144547ef6a2c785335f15b793feb07452fa8681d63bedfaee9408",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White pelvic fins follow catalogue but photograph suggests dark centre. Resolve before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/generation.json",
+    "generationSHA256": "a20ccdf11863951c7bc68822b787c7a3f9ab67a2eb0423e877c40baac88ca9a1",
+    "origin": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/generation.json",
+    "originSHA256": "a20ccdf11863951c7bc68822b787c7a3f9ab67a2eb0423e877c40baac88ca9a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ef687375c628a552be28f6dd3634080b19dd0ed7631b68e2903acfa507f393d1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1742,
+      869
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/2621f460-1314-524a-8fa8-b0626b2447f6-illus-adult-lateral-r1.webp",
+  "bytes": 125148,
+  "format": "webp",
+  "sha256": "e976bc8d006a968b9d684d00addf945d4605141d263bef16dd9018d7717b9ed2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          49,
+          978,
+          499
+        ],
+        "margins": [
+          59,
+          49,
+          46,
+          53
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.8152173913043478
+        ],
+        "centerOffset": [
+          6.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          59,
+          976,
+          495
+        ],
+        "margins": [
+          74,
+          59,
+          48,
+          57
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          13.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          60,
+          976,
+          494
+        ],
+        "margins": [
+          75,
+          60,
+          48,
+          58
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7862318840579711
+        ],
+        "centerOffset": [
+          13.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 48,
+    "outsideLargest": 124,
+    "enclosedTransparent": 2124,
+    "faint": 5111,
+    "possibleMatte": 1702
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.458,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:40.027496+00:00"
+}
