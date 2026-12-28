@@ -23,7 +23,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 3
+    static let version = 4
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -76,6 +76,8 @@ struct SpeciesIdentificationProfile: Sendable {
     var groupBehaviors: Set<String> = []
     var maximumSize: Double? = nil
     var sizeIsWidth = false
+    /// The recorded length is of a part, so the whole animal is longer: an octopus's mantle, a lobster's carapace.
+    var sizeIsPart = false
     var depth: ClosedRange<Double>? = nil
     var regions: Set<String> = []
     var subregions: Set<String> = []
@@ -283,6 +285,7 @@ final class SpeciesProfileBuilder {
         let measured = record.measurements
         result.maximumSize = [measured?.maximumRecordedCentimeters, measured?.typicalObservedMaximumCentimeters, record.maximumSizeCentimeters].compactMap { $0 }.first { $0 > 0 }
         result.sizeIsWidth = measured?.type.isWidth ?? false
+        result.sizeIsPart = measured?.type == .mantleLength || measured?.type == .carapaceLength && !result.groups.contains("turtle")
         if let low = record.minimumDepthMeters, let high = record.maximumDepthMeters, low <= high { result.depth = low...high }
         else if let high = record.maximumDepthMeters { result.depth = 0...max(0, high) }
         result.regions = Set(record.regions); result.subregions = Set(record.subregions)

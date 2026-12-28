@@ -290,11 +290,11 @@ extension VisualDescription {
         for section in unsure {
             switch section {
             case .animal: topics.formUnion([.animal, .bodyPlan])
-            case .shape: topics.insert(.shape)
-            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .finTips, .headColor, .limbColor])
-            case .markings: topics.insert(.markings)
-            case .features: topics.formUnion([.tailShape, .snout, .whiskers, .spines, .head, .antennae, .claws])
-            case .size: topics.insert(.size)
+            case .shape: topics.formUnion([.shape, .discShape])
+            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .finTips, .backFinTip, .tailEdge, .headColor, .limbColor])
+            case .markings: topics.formUnion([.markings, .tailMarks, .limbBands])
+            case .features: topics.formUnion([.tailShape, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailLength, .rough, .backFins, .seeThrough, .shellKind, .skin])
+            case .size: topics.formUnion([.size, .width])
             case .habitat: topics.insert(.place)
             case .behavior: topics.formUnion([.activity, .company])
             case .depth: topics.insert(.depth)
@@ -315,6 +315,8 @@ extension VisualDescription {
         let own = Set(observations), old = Set(other.observations)
         var parsed = ParsedDescription()
         parsed.observations = Array(own.subtracting(old))
-        return RefinementTopic.described(in: parsed).union(settled.subtracting(other.settled))
+        var whole = ParsedDescription()
+        whole.observations = observations
+        return RefinementTopic.suiting(whole, RefinementTopic.described(in: parsed)).union(settled.subtracting(other.settled))
     }
 }

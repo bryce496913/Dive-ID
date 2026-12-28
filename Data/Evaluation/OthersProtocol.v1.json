@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "suiteID": "others.v1",
+  "frozen": "2026-12-28, before any run of these cases and before any record, ranking, vocabulary or question was changed in CC-007E",
+  "suites": {
+    "GuidedOthers.v1": "110 sessions about 58 sharks, rays and invertebrates, 7 of them about animals the catalogue has none of. For engineering: every session may be read and traced.",
+    "GuidedOthersCheck.v1": "83 sessions about 59 other species, 6 about absent animals. No species is in both sets; families are, because the catalogue has few. Totals only; no session's result is read.",
+    "VisualOthers.v1": "32 cases for the visual builder. For engineering.",
+    "VisualOthersCheck.v1": "30 cases. Totals only."
+  },
+  "notCovered": "The catalogue has no nudibranchs or other sea slugs, sea stars, brittle stars, feather stars, sea anemones, mantis shrimps, hermit crabs or chimaeras, so no case can expect one. Those sessions check that the app says so.",
+  "decision": [
+    "A change stays only if it helps development, by first ten or mean reciprocal rank, and lowers no older suite's first ten by more than two sessions.",
+    "A wrong first match shown as good or strong must not become more frequent.",
+    "The check sets are run for the baseline and for the finished version, and reported whatever they show."
+  ],
+  "kinds": {
+    "synthetic": "All: descriptions, choices and answers written by an agent from general field-guide knowledge",
+    "independentDivers": "none, and the protected diver records were not opened"
+  },
+  "amendments": [],
+  "limits": "One agent wrote the cases, the research records and the ranking. The check sets are unseen as results, not as text. None of it measures real divers.",
+  "fixtureSHA256": {
+    "GuidedOthers.v1.json": "a10bfb6cf5e8ff98e96e36b012ff14d907e96455be78415eb764a5468db8f746",
+    "GuidedOthersCheck.v1.json": "33d56e0d4136b19685ebdbbd910c9e2e88a9f1d9f3947d93a94630d33360fe0a",
+    "VisualOthers.v1.json": "78c88d6a91d579fc17c268fbcd6c3f4f512a920455e716db18ffb563395e12e0",
+    "VisualOthersCheck.v1.json": "2d55d1699115e2946d6dbf65a6fe1bea929fa36a555e833edf7f9c638fd56896"
+  }
+}

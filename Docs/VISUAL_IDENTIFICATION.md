@@ -52,6 +52,10 @@ takes them as they are. Tests check that a choice and the word for it give equal
 **Changing the animal.** Options that make no sense for the animal are hidden. A choice made before is set aside, not deleted: the summary
 lists it as not used, VoiceOver announces it, and it returns when the animal changes back.
 
+**For rays, sharks and invertebrates** (CC-007E) there are more shapes and features, offered only for the animal they belong to: round, diamond and very wide discs, a short tail,
+a flap on the tail, a head that sticks out, thorns; two equal back fins or a small second one; see-through, covered in weed, long legs or claws, paddle legs, eyes on stalks,
+bumpy skin and an ear-shaped shell. Markings can be on the legs. They mean exactly what the same words mean. No new screen.
+
 ## With a description, answers and details
 
 - **A note or description** is read as before and kept exactly as written. The app never writes one for the diver, so a saved
@@ -69,15 +73,19 @@ and `saved_from` says `visual`. Older files open unchanged, and searches without
 
 ## How well it works
 
-Synthetic cases only: [the newest figures](../Reports/Identification/CC-007D.md), and [the first report](../Reports/Identification/CC-007C.md) with fourteen worked examples.
-In brackets: CC-007C.
+Synthetic cases only: [the newest figures](../Reports/Identification/CC-007E.md), and [the first report](../Reports/Identification/CC-007C.md) with fourteen worked examples.
+In brackets: CC-007D.
 
-| Right species, 48 check cases | Choices only | After up to five questions |
+| Right species, check cases | Choices only | After up to five questions |
 |---|---:|---:|
-| First | 21 (17) | 23 (22) |
-| In the first three | 32 (30) | 37 (30) |
-| In the first ten | 43 (40) | 42 (41) |
-| Wrong, shown as good or strong | 0 | 0 |
+| **All kinds (48):** first | 22 (21) | 24 (23) |
+| In the first three | 32 (32) | 38 (37) |
+| In the first ten | 43 (43) | 42 (42) |
+| Wrong, shown as good or strong | 0 (0) | 0 (0) |
+| **Sharks, rays, invertebrates (30):** first | 14 (10) | 16 (14) |
+| In the first three | 25 (24) | 25 (24) |
+| In the first ten | 28 (27) | 28 (28) |
+| Wrong, shown as good or strong | 2 (1) | **2 (0)** |
 
 ## Accessibility
 

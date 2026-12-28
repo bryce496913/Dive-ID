@@ -64,7 +64,7 @@ REGISTER = FOLDER / "Register.jsonl"
 DISTINCTIONS = FOLDER / "Distinctions.jsonl"
 CONFUSED = REPO / "Data/Identification/ConfusedPairs.txt"
 RESEARCH = REPO / "Data/Identification/Research"
-READER = 2  # raise when describe.py reads the same text differently
+READER = 3  # raise when describe.py reads the same text differently
 RUNTIME_SCHEMA = 1
 
 COLOURS = {"black", "blue", "brown", "gray", "green", "olive", "orange", "red", "silver", "white", "yellow", "pink", "purple", "dark"}
@@ -89,7 +89,7 @@ FIRST_RECORDS = {
 }
 SHAPES = {"serpentine", "elongated", "torpedo", "compressed", "round", "flat", "boxy", "leaflike", "lumpy"}
 FEATURES = {name for name, _ in describe.FEATURES} | {"beak", "longSpines", "bigTeeth", "shell", "flippers", "wings", "claws", "antennae", "arms", "ridges", "sucker", "legs", "smallMouth", "bigMouth",
-            "forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail", "tallDorsal", "hammerHead", "saw", "pointedHead", "stinger", "frill", "cheekSpine", "inflates", "upturnedMouth", "eyesOneSide"}
+            "forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail", "tallDorsal", "smallSecondDorsal", "hammerHead", "saw", "pointedHead", "stinger", "frill", "cheekSpine", "inflates", "upturnedMouth", "eyesOneSide"}
 HABITATS = {value for kind, value, _ in describe.LIVES if kind == "habitat"} | {"reef", "deep", "shallow"}
 BEHAVIOURS = {value for kind, value, _ in describe.LIVES if kind == "behaviour"} | {"swaying", "attacking", "flying", "hunting", "clinging", "swimming", "feeding"}
 FAMILIES = [{"red", "orange", "pink"}, {"brown", "olive", "dark", "black"}, {"gray", "silver", "white"}, {"blue", "green", "purple"}, {"yellow", "orange", "brown"}, {"gray", "dark", "brown", "olive"},
@@ -241,6 +241,15 @@ def wording(record, text):
     return text
 
 
+def can_have(feature, record):
+    """Whether the word that gave this feature means it in this kind of animal."""
+    return feature not in describe.FEATURES_OF or bool(describe.FEATURES_OF[feature] & set(record["categories"]))
+
+
+def fitting(rows, record):
+    return [r for r in rows if r["kind"] != "feature" or can_have(r["value"], record)]
+
+
 def damaged(text):
     return bool(re.search("\ufffd|Ã.|â€", text or ""))
 
@@ -251,6 +260,7 @@ def mine_species(species_row, morph, ecology, record=None):
     broken = sorted(name for name, text in fields.items() if damaged(text))
     fields = {name: wording(record, text) if record else text for name, text in fields.items() if text and name not in broken}
     rows, skipped = stated(fields)
+    if record: rows = fitting(rows, record)
     return merged(joined_direction(merged(rows + coded(morph)))), skipped, sorted(fields), broken
 
 
@@ -294,7 +304,7 @@ def read_articles(options):
             article = max(texts[record["id"]], key=lambda a: (a["name"] == record["scientificName"], len(a["text"])))  # the accepted name first
             names = [article["title"], record["commonName"], record["scientificName"], *record["aliases"]]
             found, skipped = describe.read_article(wording(record, article["text"]), names)
-            rows = observation_rows(found)
+            rows = fitting(observation_rows(found), record)
             for row in rows:
                 for evidence in row["evidence"]:
                     evidence["article"] = article["title"]
@@ -329,7 +339,7 @@ def read_keys(options):
         for record in batch:
             own = steps[source_key(record)[1]]
             found, skipped = idkeys.read(own, {code: keys[code]["RefNo"] for code, *_ in own})
-            rows = merged(observation_rows(found))
+            rows = merged(fitting(observation_rows(found), record))
             total += len(rows)
             done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": f"FishBase:Keys:{','.join(str(c) for c in sorted({code for code, *_ in own}))}", "release": manifest["servers"]["fb"]["release"],
                                   "reader": READER, "batch": done.get(record["id"], {}).get("batch", name), "read": options.date, **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
@@ -543,6 +553,16 @@ def place(words):
     return None, edge
 
 
+# How a researcher writes a feature, where describe.py's patterns for scientific prose don't fit.
+RESEARCHED_FEATURES = {
+    "diamond-shaped disc": "diamondDisc", "round disc": "roundDisc", "very wide disc": "wideDisc", "short tail": "shortTail", "flap of skin on the tail": "tailFlap", "rows of thorns": "thorny",
+    "very long whip-like tail": "whipTail longTail", "very long tail": "longTail", "horns on the head": "horns", "tall back fin": "tallDorsal", "second back fin smaller": "smallSecondDorsal", "back fins the same size": "equalDorsals",
+    "ridge along the back": "ridges", "ridges along the body": "ridges", "long pectoral fins": "fanFins", "blunt snout": "bluntHead", "broad blunt head": "bluntHead", "pointed snout": "longSnout", "long snout": "longSnout", "long pointed snout": "longSnout",
+    "huge mouth": "bigMouth", "barbels": "barbels", "covers itself with seaweed": "decorated", "eyes on long stalks": "stalkedEyes", "paddle-shaped back legs": "paddleLegs", "very long legs": "longLegs", "long slender claws": "longClaws", "one claw larger than the other": "claws",
+    "see-through body": "transparent", "bumpy skin": "bumpySkin", "fin running around the whole body": "frill", "very long arms": "arms", "long antennae": "antennae", "very long spiny antennae": "antennae", "long spike-like tail": "whipTail",
+}
+
+
 def researched_rows(trait):
     """What the search can use of one researched trait; [] when its words fit none of its terms."""
     form = VARIANTS.get(trait["variant"])
@@ -572,6 +592,8 @@ def researched_rows(trait):
                 rows.append({k: v for k, v in {**base, "kind": "pattern", "pattern": item["pattern"], "colours": item["colours"], "region": region if region and region != "body" else item["place"], "direction": item["direction"], "count": item["count"]}.items() if v is not None})
         return rows
     if kind in ("diagnostic_anatomy", "distinguishing_feature"):
+        if names := RESEARCHED_FEATURES.get(re.sub(r"^an? ", "", trait["value"].lower())):
+            return [{**base, "kind": "feature", "value": name} for name in names.split()]
         return [{**base, "kind": "feature", "value": name} for name, pattern in describe.FEATURES if describe.matches(pattern, [w for w in words if w != ","])]
     if kind == "body_shape":
         shape = next((s for s in SHAPES if s in words), None) or ("boxy" if "box" in words else "serpentine" if "eel" in words or "snake" in words else "round" if "globular" in words or "ball" in words else None)
@@ -1006,6 +1028,7 @@ def row_errors(row, record):
     elif kind in ("feature", "shape", "habitat", "behaviour"):
         allowed = {"feature": FEATURES, "shape": SHAPES, "habitat": HABITATS, "behaviour": BEHAVIOURS}[kind]
         check(row.get("value") in allowed, f"{kind} {row.get('value')!r} is unknown")
+        check(kind != "feature" or can_have(row.get("value"), record), f"a {record['categories'][0] if record['categories'] else 'animal'} with {row.get('value')}")
     else:
         found.append(f"kind {kind!r} is unknown")
     for evidence in row.get("evidence", []):

@@ -72,6 +72,18 @@ the owner checked one by one. In CC-007D an agent looked at 941 of them, chosen 
 
 To add more, write lines in `PhotoReadings.txt` in the format at its top, then `enrich.py photos --date YYYY-MM-DD` and `enrich.py build`.
 
+### Sharks, rays and invertebrates (CC-007E)
+
+A word can mean another thing in another animal: a ray's "short tail", a sea cucumber's "tubercles". `FEATURES_OF` in `describe.py` lists the animals each of these
+belongs to, and a reading outside them is dropped. A white belly is kept as the belly's colour and never as the back's.
+
+A research file names **one source per trait**: the page or excerpt it was seen in. Traits from the stored Wikipedia articles also give the characters they were read from.
+A page that could only be seen as a search excerpt gives a *low* confidence fact, which stays in the research file and out of the app until someone reads the page. Of 28 such facts
+checked against their page, 8 weren't there as written. 114 of CC-007E's wait like this. **510 older ones, in 138 files, are still in use** and need the same check.
+
+[`group_audit.py`](../Tools/Identification/group_audit.py) counts what each animal group has on record and which similar species it tells apart:
+[the audit](../Reports/Identification/CC-007E/GroupAudit.md), [rays pair by pair](../Reports/Identification/CC-007E/RayDifferences.md).
+
 ### How the parts of a colour are kept
 
 One statement holds the colour, the part, whether it is only an edge, the marking it belongs to, the form and the source. What the colour *is* to the

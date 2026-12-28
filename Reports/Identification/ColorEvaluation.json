@@ -24,7 +24,7 @@
         },
         "back" : {
           "cases" : 1,
-          "first" : 0,
+          "first" : 1,
           "firstFive" : 1,
           "firstTen" : 1,
           "firstThree" : 1,
@@ -34,7 +34,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 1,
           "ordered" : 1,
-          "reciprocal" : 0.5,
+          "reciprocal" : 1,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -104,7 +104,7 @@
         },
         "claws" : {
           "cases" : 2,
-          "first" : 1,
+          "first" : 2,
           "firstFive" : 2,
           "firstTen" : 2,
           "firstThree" : 2,
@@ -114,7 +114,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 2,
           "ordered" : 2,
-          "reciprocal" : 1.5,
+          "reciprocal" : 2,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -170,7 +170,7 @@
           "cases" : 21,
           "first" : 15,
           "firstFive" : 18,
-          "firstTen" : 20,
+          "firstTen" : 19,
           "firstThree" : 16,
           "inPool" : 21,
           "nothingShown" : 0,
@@ -178,7 +178,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 21,
           "ordered" : 18,
-          "reciprocal" : 16.193,
+          "reciprocal" : 16.05,
           "wrongShownAsGood" : 1,
           "wrongShownAsStrong" : 0
         },
@@ -216,7 +216,7 @@
         },
         "crustacean" : {
           "cases" : 8,
-          "first" : 4,
+          "first" : 5,
           "firstFive" : 8,
           "firstTen" : 8,
           "firstThree" : 8,
@@ -226,7 +226,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 8,
           "ordered" : 7,
-          "reciprocal" : 5.833,
+          "reciprocal" : 6.333,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -552,17 +552,17 @@
         },
         "shark" : {
           "cases" : 14,
-          "first" : 9,
-          "firstFive" : 12,
+          "first" : 10,
+          "firstFive" : 13,
           "firstTen" : 14,
-          "firstThree" : 11,
+          "firstThree" : 12,
           "inPool" : 14,
           "nothingShown" : 0,
           "openCases" : 0,
           "openShownAsGood" : 0,
           "orderCases" : 14,
-          "ordered" : 13,
-          "reciprocal" : 10.517,
+          "ordered" : 14,
+          "reciprocal" : 11.417,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -634,7 +634,7 @@
           "cases" : 12,
           "first" : 4,
           "firstFive" : 10,
-          "firstTen" : 12,
+          "firstTen" : 11,
           "firstThree" : 10,
           "inPool" : 12,
           "nothingShown" : 0,
@@ -642,7 +642,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 12,
           "ordered" : 7,
-          "reciprocal" : 7.143,
+          "reciprocal" : 7,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -712,7 +712,7 @@
         },
         "uniform" : {
           "cases" : 18,
-          "first" : 6,
+          "first" : 5,
           "firstFive" : 11,
           "firstTen" : 12,
           "firstThree" : 10,
@@ -722,7 +722,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 18,
           "ordered" : 16,
-          "reciprocal" : 8.01,
+          "reciprocal" : 7.51,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -2303,13 +2303,13 @@
               },
               {
                 "confidence" : 0.24,
-                "name" : "Titan triggerfish",
-                "scientificName" : "Balistoides viridescens"
+                "name" : "Blacktip shark",
+                "scientificName" : "Carcharhinus limbatus"
               },
               {
                 "confidence" : 0.24,
-                "name" : "Milkfish",
-                "scientificName" : "Chanos chanos"
+                "name" : "Titan triggerfish",
+                "scientificName" : "Balistoides viridescens"
               }
             ],
             "choices" : [
@@ -2322,12 +2322,12 @@
                 "scientificName" : "Carcharhinus melanopterus"
               },
               {
-                "confidence" : 0.35,
+                "confidence" : 0.37,
                 "name" : "Blacktip shark",
                 "scientificName" : "Carcharhinus limbatus"
               },
               {
-                "confidence" : 0.35,
+                "confidence" : 0.37,
                 "name" : "Spot-tail shark",
                 "scientificName" : "Carcharhinus sorrah"
               }
@@ -3211,12 +3211,12 @@
                 "scientificName" : "Acanthurus leucosternon"
               },
               {
-                "confidence" : 0.27,
+                "confidence" : 0.28,
                 "name" : "Queen Angelfish",
                 "scientificName" : "Holacanthus ciliaris"
               },
               {
-                "confidence" : 0.27,
+                "confidence" : 0.28,
                 "name" : "Indian triggerfish",
                 "scientificName" : "Melichthys indicus"
               }
@@ -3386,7 +3386,7 @@
             ],
             "choices" : [
               {
-                "confidence" : 0.4,
+                "confidence" : 0.41,
                 "name" : "Twospined angelfish",
                 "scientificName" : "Centropyge bispinosa"
               },
@@ -3568,7 +3568,7 @@
             ],
             "words" : [
               {
-                "confidence" : 0.61,
+                "confidence" : 0.62,
                 "name" : "Queen Angelfish",
                 "scientificName" : "Holacanthus ciliaris"
               },
@@ -5848,12 +5848,12 @@
                 "scientificName" : "Pomacanthus imperator"
               },
               {
-                "confidence" : 0.53,
+                "confidence" : 0.54,
                 "name" : "Queen Angelfish",
                 "scientificName" : "Holacanthus ciliaris"
               },
               {
-                "confidence" : 0.53,
+                "confidence" : 0.54,
                 "name" : "Regal angelfish",
                 "scientificName" : "Pygoplites diacanthus"
               }
@@ -6196,19 +6196,19 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.3,
+                "confidence" : 0.14,
+                "name" : "Blackspot surgeonfish",
+                "scientificName" : "Acanthurus bariene"
+              },
+              {
+                "confidence" : 0.14,
                 "name" : "Black surgeonfish",
                 "scientificName" : "Acanthurus gahhm"
               },
               {
-                "confidence" : 0.25,
+                "confidence" : 0.1,
                 "name" : "Japan surgeonfish",
                 "scientificName" : "Acanthurus japonicus"
-              },
-              {
-                "confidence" : 0.2,
-                "name" : "Powderblue surgeonfish",
-                "scientificName" : "Acanthurus leucosternon"
               }
             ],
             "choices" : [
@@ -6230,19 +6230,19 @@
             ],
             "words" : [
               {
-                "confidence" : 0.3,
+                "confidence" : 0.14,
+                "name" : "Blackspot surgeonfish",
+                "scientificName" : "Acanthurus bariene"
+              },
+              {
+                "confidence" : 0.14,
                 "name" : "Black surgeonfish",
                 "scientificName" : "Acanthurus gahhm"
               },
               {
-                "confidence" : 0.25,
+                "confidence" : 0.1,
                 "name" : "Japan surgeonfish",
                 "scientificName" : "Acanthurus japonicus"
-              },
-              {
-                "confidence" : 0.2,
-                "name" : "Powderblue surgeonfish",
-                "scientificName" : "Acanthurus leucosternon"
               }
             ]
           },
@@ -6263,13 +6263,12 @@
             "words" : false
           },
           "places" : {
-            "both" : 7,
+            "both" : 13,
             "choices" : 34,
-            "words" : 7
+            "words" : 13
           },
           "ranks" : {
-            "both" : 7,
-            "words" : 7
+
           },
           "tags" : [
             "contrast-b",
@@ -9695,7 +9694,7 @@
           },
           "places" : {
             "both" : 1,
-            "choices" : 15,
+            "choices" : 16,
             "words" : 1
           },
           "ranks" : {
@@ -11154,7 +11153,7 @@
             "words" : false
           },
           "places" : {
-            "both" : 116,
+            "both" : 119,
             "choices" : 1,
             "words" : 380
           },
@@ -12384,7 +12383,7 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.73,
+                "confidence" : 0.79,
                 "name" : "Whitetip reef shark",
                 "scientificName" : "Triaenodon obesus"
               },
@@ -12401,24 +12400,24 @@
             ],
             "choices" : [
               {
+                "confidence" : 0.63,
+                "name" : "Whitetip reef shark",
+                "scientificName" : "Triaenodon obesus"
+              },
+              {
                 "confidence" : 0.58,
                 "name" : "Bluntnose sixgill shark",
                 "scientificName" : "Hexanchus griseus"
               },
               {
-                "confidence" : 0.57,
-                "name" : "Whitetip reef shark",
-                "scientificName" : "Triaenodon obesus"
-              },
-              {
-                "confidence" : 0.57,
+                "confidence" : 0.58,
                 "name" : "Shortnose spurdog",
                 "scientificName" : "Squalus megalops"
               }
             ],
             "words" : [
               {
-                "confidence" : 0.67,
+                "confidence" : 0.73,
                 "name" : "Whitetip reef shark",
                 "scientificName" : "Triaenodon obesus"
               },
@@ -12448,12 +12447,12 @@
           },
           "places" : {
             "both" : 1,
-            "choices" : 2,
+            "choices" : 1,
             "words" : 1
           },
           "ranks" : {
             "both" : 1,
-            "choices" : 2,
+            "choices" : 1,
             "words" : 1
           },
           "tags" : [
@@ -12568,14 +12567,14 @@
                 "scientificName" : "Carcharhinus longimanus"
               },
               {
-                "confidence" : 0.57,
-                "name" : "Sandbar shark",
-                "scientificName" : "Carcharhinus plumbeus"
+                "confidence" : 0.58,
+                "name" : "Blue shark",
+                "scientificName" : "Prionace glauca"
               },
               {
                 "confidence" : 0.57,
-                "name" : "Whitetip reef shark",
-                "scientificName" : "Triaenodon obesus"
+                "name" : "Sandbar shark",
+                "scientificName" : "Carcharhinus plumbeus"
               }
             ],
             "choices" : [
@@ -12602,14 +12601,14 @@
                 "scientificName" : "Carcharhinus longimanus"
               },
               {
+                "confidence" : 0.58,
+                "name" : "Blue shark",
+                "scientificName" : "Prionace glauca"
+              },
+              {
                 "confidence" : 0.54,
                 "name" : "Blacktip reef shark",
                 "scientificName" : "Carcharhinus melanopterus"
-              },
-              {
-                "confidence" : 0.53,
-                "name" : "Sandbar shark",
-                "scientificName" : "Carcharhinus plumbeus"
               }
             ]
           },
@@ -12916,19 +12915,19 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.58,
+                "confidence" : 0.62,
                 "name" : "Bull shark",
                 "scientificName" : "Carcharhinus leucas"
               },
               {
-                "confidence" : 0.58,
+                "confidence" : 0.55,
                 "name" : "Grey reef shark",
                 "scientificName" : "Carcharhinus amblyrhynchos"
               },
               {
-                "confidence" : 0.5,
-                "name" : "Whitetip reef shark",
-                "scientificName" : "Triaenodon obesus"
+                "confidence" : 0.55,
+                "name" : "Kitefin shark",
+                "scientificName" : "Dalatias licha"
               }
             ],
             "choices" : [
@@ -12950,19 +12949,19 @@
             ],
             "words" : [
               {
-                "confidence" : 0.58,
+                "confidence" : 0.62,
                 "name" : "Bull shark",
                 "scientificName" : "Carcharhinus leucas"
               },
               {
-                "confidence" : 0.58,
+                "confidence" : 0.55,
                 "name" : "Grey reef shark",
                 "scientificName" : "Carcharhinus amblyrhynchos"
               },
               {
-                "confidence" : 0.5,
-                "name" : "Whitetip reef shark",
-                "scientificName" : "Triaenodon obesus"
+                "confidence" : 0.55,
+                "name" : "Kitefin shark",
+                "scientificName" : "Dalatias licha"
               }
             ]
           },
@@ -13010,7 +13009,12 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.64,
+                "confidence" : 0.58,
+                "name" : "Brownbanded bambooshark",
+                "scientificName" : "Chiloscyllium punctatum"
+              },
+              {
+                "confidence" : 0.58,
                 "name" : "Tawny nurse shark",
                 "scientificName" : "Nebrius ferrugineus"
               },
@@ -13018,11 +13022,6 @@
                 "confidence" : 0.58,
                 "name" : "Sawback angelshark",
                 "scientificName" : "Squatina aculeata"
-              },
-              {
-                "confidence" : 0.58,
-                "name" : "Brownbanded bambooshark",
-                "scientificName" : "Chiloscyllium punctatum"
               }
             ],
             "choices" : [
@@ -13033,18 +13032,23 @@
               },
               {
                 "confidence" : 0.58,
-                "name" : "Nurse shark",
-                "scientificName" : "Ginglymostoma cirratum"
+                "name" : "Brownbanded bambooshark",
+                "scientificName" : "Chiloscyllium punctatum"
               },
               {
                 "confidence" : 0.58,
-                "name" : "Sawback angelshark",
-                "scientificName" : "Squatina aculeata"
+                "name" : "Nurse shark",
+                "scientificName" : "Ginglymostoma cirratum"
               }
             ],
             "words" : [
               {
-                "confidence" : 0.64,
+                "confidence" : 0.58,
+                "name" : "Brownbanded bambooshark",
+                "scientificName" : "Chiloscyllium punctatum"
+              },
+              {
+                "confidence" : 0.58,
                 "name" : "Tawny nurse shark",
                 "scientificName" : "Nebrius ferrugineus"
               },
@@ -13052,11 +13056,6 @@
                 "confidence" : 0.58,
                 "name" : "Sawback angelshark",
                 "scientificName" : "Squatina aculeata"
-              },
-              {
-                "confidence" : 0.58,
-                "name" : "Brownbanded bambooshark",
-                "scientificName" : "Chiloscyllium punctatum"
               }
             ]
           },
@@ -13074,14 +13073,14 @@
             "words" : true
           },
           "places" : {
-            "both" : 1,
+            "both" : 2,
             "choices" : 1,
-            "words" : 1
+            "words" : 2
           },
           "ranks" : {
-            "both" : 1,
+            "both" : 2,
             "choices" : 1,
-            "words" : 1
+            "words" : 2
           },
           "tags" : [
             "shark",
@@ -13097,19 +13096,19 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.43,
-                "name" : "Sandbar shark",
-                "scientificName" : "Carcharhinus plumbeus"
+                "confidence" : 0.58,
+                "name" : "Lemon shark",
+                "scientificName" : "Negaprion brevirostris"
               },
               {
-                "confidence" : 0.43,
-                "name" : "Bluntnose sixgill shark",
-                "scientificName" : "Hexanchus griseus"
+                "confidence" : 0.58,
+                "name" : "Kitefin shark",
+                "scientificName" : "Dalatias licha"
               },
               {
-                "confidence" : 0.43,
-                "name" : "Oceanic whitetip shark",
-                "scientificName" : "Carcharhinus longimanus"
+                "confidence" : 0.58,
+                "name" : "Sicklefin lemon shark",
+                "scientificName" : "Negaprion acutidens"
               }
             ],
             "choices" : [
@@ -13131,19 +13130,19 @@
             ],
             "words" : [
               {
-                "confidence" : 0.43,
-                "name" : "Sandbar shark",
-                "scientificName" : "Carcharhinus plumbeus"
+                "confidence" : 0.58,
+                "name" : "Lemon shark",
+                "scientificName" : "Negaprion brevirostris"
               },
               {
-                "confidence" : 0.43,
-                "name" : "Bluntnose sixgill shark",
-                "scientificName" : "Hexanchus griseus"
+                "confidence" : 0.58,
+                "name" : "Kitefin shark",
+                "scientificName" : "Dalatias licha"
               },
               {
-                "confidence" : 0.43,
-                "name" : "Oceanic whitetip shark",
-                "scientificName" : "Carcharhinus longimanus"
+                "confidence" : 0.58,
+                "name" : "Sicklefin lemon shark",
+                "scientificName" : "Negaprion acutidens"
               }
             ]
           },
@@ -13156,18 +13155,18 @@
 
           ],
           "ordered" : {
-            "both" : false,
+            "both" : true,
             "choices" : true,
-            "words" : false
+            "words" : true
           },
           "places" : {
-            "both" : 10,
+            "both" : 1,
             "choices" : 11,
-            "words" : 10
+            "words" : 1
           },
           "ranks" : {
-            "both" : 10,
-            "words" : 10
+            "both" : 1,
+            "words" : 1
           },
           "tags" : [
             "shark"
@@ -13184,14 +13183,14 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.58,
-                "name" : "Whale shark",
-                "scientificName" : "Rhincodon typus"
+                "confidence" : 0.64,
+                "name" : "Blue shark",
+                "scientificName" : "Prionace glauca"
               },
               {
                 "confidence" : 0.58,
-                "name" : "Blue shark",
-                "scientificName" : "Prionace glauca"
+                "name" : "Whale shark",
+                "scientificName" : "Rhincodon typus"
               },
               {
                 "confidence" : 0.58,
@@ -13202,6 +13201,11 @@
             "choices" : [
               {
                 "confidence" : 0.57,
+                "name" : "Blue shark",
+                "scientificName" : "Prionace glauca"
+              },
+              {
+                "confidence" : 0.57,
                 "name" : "Whale shark",
                 "scientificName" : "Rhincodon typus"
               },
@@ -13209,23 +13213,18 @@
                 "confidence" : 0.53,
                 "name" : "Piked dogfish",
                 "scientificName" : "Squalus acanthias"
-              },
-              {
-                "confidence" : 0.53,
-                "name" : "Basking shark",
-                "scientificName" : "Cetorhinus maximus"
               }
             ],
             "words" : [
               {
-                "confidence" : 0.58,
-                "name" : "Whale shark",
-                "scientificName" : "Rhincodon typus"
+                "confidence" : 0.64,
+                "name" : "Blue shark",
+                "scientificName" : "Prionace glauca"
               },
               {
                 "confidence" : 0.58,
-                "name" : "Blue shark",
-                "scientificName" : "Prionace glauca"
+                "name" : "Whale shark",
+                "scientificName" : "Rhincodon typus"
               },
               {
                 "confidence" : 0.58,
@@ -13247,14 +13246,14 @@
             "words" : true
           },
           "places" : {
-            "both" : 2,
-            "choices" : 4,
-            "words" : 2
+            "both" : 1,
+            "choices" : 1,
+            "words" : 1
           },
           "ranks" : {
-            "both" : 2,
-            "choices" : 4,
-            "words" : 2
+            "both" : 1,
+            "choices" : 1,
+            "words" : 1
           },
           "tags" : [
             "shark",
@@ -13272,51 +13271,51 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.72,
+                "confidence" : 0.6,
                 "name" : "Zebra shark",
                 "scientificName" : "Stegostoma tigrinum"
               },
               {
-                "confidence" : 0.43,
+                "confidence" : 0.44,
                 "name" : "Bigeye thresher",
                 "scientificName" : "Alopias superciliosus"
               },
               {
-                "confidence" : 0.43,
+                "confidence" : 0.44,
                 "name" : "Thresher",
                 "scientificName" : "Alopias vulpinus"
               }
             ],
             "choices" : [
               {
-                "confidence" : 0.72,
+                "confidence" : 0.6,
                 "name" : "Zebra shark",
                 "scientificName" : "Stegostoma tigrinum"
               },
               {
-                "confidence" : 0.49,
+                "confidence" : 0.5,
                 "name" : "Thresher",
                 "scientificName" : "Alopias vulpinus"
               },
               {
-                "confidence" : 0.49,
-                "name" : "Nurse shark",
-                "scientificName" : "Ginglymostoma cirratum"
+                "confidence" : 0.46,
+                "name" : "Pelagic thresher",
+                "scientificName" : "Alopias pelagicus"
               }
             ],
             "words" : [
               {
-                "confidence" : 0.72,
+                "confidence" : 0.6,
                 "name" : "Zebra shark",
                 "scientificName" : "Stegostoma tigrinum"
               },
               {
-                "confidence" : 0.43,
+                "confidence" : 0.44,
                 "name" : "Bigeye thresher",
                 "scientificName" : "Alopias superciliosus"
               },
               {
-                "confidence" : 0.43,
+                "confidence" : 0.44,
                 "name" : "Thresher",
                 "scientificName" : "Alopias vulpinus"
               }
@@ -13811,9 +13810,9 @@
                 "scientificName" : "Carcinus maenas"
               },
               {
-                "confidence" : 0.5,
-                "name" : "Blue crab",
-                "scientificName" : "Callinectes sapidus"
+                "confidence" : 0.52,
+                "name" : "Clown crab",
+                "scientificName" : "Carpilius maculatus"
               }
             ],
             "choices" : [
@@ -13828,9 +13827,9 @@
                 "scientificName" : "Carcinus maenas"
               },
               {
-                "confidence" : 0.5,
-                "name" : "Blue crab",
-                "scientificName" : "Callinectes sapidus"
+                "confidence" : 0.52,
+                "name" : "Mediterranean shore crab",
+                "scientificName" : "Carcinus aestuarii"
               }
             ],
             "words" : [
@@ -13845,9 +13844,9 @@
                 "scientificName" : "Carcinus maenas"
               },
               {
-                "confidence" : 0.5,
-                "name" : "Blue crab",
-                "scientificName" : "Callinectes sapidus"
+                "confidence" : 0.52,
+                "name" : "Clown crab",
+                "scientificName" : "Carpilius maculatus"
               }
             ]
           },
@@ -14146,12 +14145,12 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.54,
+                "confidence" : 0.48,
                 "name" : "Blue crab",
                 "scientificName" : "Callinectes sapidus"
               },
               {
-                "confidence" : 0.54,
+                "confidence" : 0.48,
                 "name" : "Blunttooth swimcrab",
                 "scientificName" : "Callinectes bocourti"
               },
@@ -14174,18 +14173,18 @@
               },
               {
                 "confidence" : 0.5,
-                "name" : "Blue crab",
-                "scientificName" : "Callinectes sapidus"
+                "name" : "Shamefaced crab",
+                "scientificName" : "Calappa granulata"
               }
             ],
             "words" : [
               {
-                "confidence" : 0.54,
+                "confidence" : 0.48,
                 "name" : "Blue crab",
                 "scientificName" : "Callinectes sapidus"
               },
               {
-                "confidence" : 0.54,
+                "confidence" : 0.48,
                 "name" : "Blunttooth swimcrab",
                 "scientificName" : "Callinectes bocourti"
               },
@@ -14250,17 +14249,17 @@
             ],
             "choices" : [
               {
-                "confidence" : 0.6,
+                "confidence" : 0.47,
                 "name" : "European lobster",
                 "scientificName" : "Homarus gammarus"
               },
               {
-                "confidence" : 0.53,
+                "confidence" : 0.47,
                 "name" : "American lobster",
                 "scientificName" : "Homarus americanus"
               },
               {
-                "confidence" : 0.53,
+                "confidence" : 0.47,
                 "name" : "Painted spiny lobster",
                 "scientificName" : "Panulirus versicolor"
               }
@@ -14338,17 +14337,17 @@
             ],
             "choices" : [
               {
+                "confidence" : 0.64,
+                "name" : "Caribbean spiny lobster",
+                "scientificName" : "Panulirus argus"
+              },
+              {
                 "confidence" : 0.58,
                 "name" : "Scalloped spiny lobster",
                 "scientificName" : "Panulirus homarus"
               },
               {
-                "confidence" : 0.55,
-                "name" : "Caribbean spiny lobster",
-                "scientificName" : "Panulirus argus"
-              },
-              {
-                "confidence" : 0.55,
+                "confidence" : 0.58,
                 "name" : "Pronghorn spiny lobster",
                 "scientificName" : "Panulirus penicillatus"
               }
@@ -14385,12 +14384,12 @@
           },
           "places" : {
             "both" : 2,
-            "choices" : 2,
+            "choices" : 1,
             "words" : 2
           },
           "ranks" : {
             "both" : 2,
-            "choices" : 2,
+            "choices" : 1,
             "words" : 2
           },
           "tags" : [
@@ -14581,14 +14580,14 @@
           "first" : {
             "both" : [
               {
-                "confidence" : 0.6,
-                "name" : "Mangrove crab",
-                "scientificName" : "Ucides cordatus"
+                "confidence" : 0.75,
+                "name" : "Edible crab",
+                "scientificName" : "Cancer pagurus"
               },
               {
                 "confidence" : 0.58,
-                "name" : "Edible crab",
-                "scientificName" : "Cancer pagurus"
+                "name" : "Mangrove crab",
+                "scientificName" : "Ucides cordatus"
               },
               {
                 "confidence" : 0.58,
@@ -14615,14 +14614,14 @@
             ],
             "words" : [
               {
-                "confidence" : 0.6,
-                "name" : "Mangrove crab",
-                "scientificName" : "Ucides cordatus"
+                "confidence" : 0.75,
+                "name" : "Edible crab",
+                "scientificName" : "Cancer pagurus"
               },
               {
                 "confidence" : 0.58,
-                "name" : "Edible crab",
-                "scientificName" : "Cancer pagurus"
+                "name" : "Mangrove crab",
+                "scientificName" : "Ucides cordatus"
               },
               {
                 "confidence" : 0.58,
@@ -14644,14 +14643,14 @@
             "words" : true
           },
           "places" : {
-            "both" : 2,
+            "both" : 1,
             "choices" : 7,
-            "words" : 2
+            "words" : 1
           },
           "ranks" : {
-            "both" : 2,
+            "both" : 1,
             "choices" : 7,
-            "words" : 2
+            "words" : 1
           },
           "tags" : [
             "crustacean",
@@ -15060,8 +15059,8 @@
               },
               {
                 "confidence" : 0.5,
-                "name" : "Blue crab",
-                "scientificName" : "Callinectes sapidus"
+                "name" : "Shamefaced crab",
+                "scientificName" : "Calappa granulata"
               }
             ],
             "words" : [
@@ -15178,49 +15177,49 @@
       "totals" : {
         "both" : {
           "cases" : 143,
-          "first" : 88,
-          "firstFive" : 119,
-          "firstTen" : 129,
-          "firstThree" : 114,
+          "first" : 90,
+          "firstFive" : 120,
+          "firstTen" : 128,
+          "firstThree" : 115,
           "inPool" : 139,
           "nothingShown" : 20,
           "openCases" : 34,
           "openShownAsGood" : 1,
           "orderCases" : 143,
-          "ordered" : 130,
-          "reciprocal" : 102.036,
+          "ordered" : 131,
+          "reciprocal" : 103.293,
           "wrongShownAsGood" : 1,
           "wrongShownAsStrong" : 0
         },
         "choices" : {
           "cases" : 143,
-          "first" : 48,
+          "first" : 51,
           "firstFive" : 91,
           "firstTen" : 104,
-          "firstThree" : 82,
+          "firstThree" : 83,
           "inPool" : 134,
           "nothingShown" : 33,
           "openCases" : 34,
           "openShownAsGood" : 0,
           "orderCases" : 143,
           "ordered" : 129,
-          "reciprocal" : 67.705,
+          "reciprocal" : 69.455,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
         "words" : {
           "cases" : 143,
-          "first" : 88,
-          "firstFive" : 117,
-          "firstTen" : 127,
-          "firstThree" : 112,
+          "first" : 90,
+          "firstFive" : 118,
+          "firstTen" : 126,
+          "firstThree" : 113,
           "inPool" : 139,
           "nothingShown" : 21,
           "openCases" : 34,
           "openShownAsGood" : 1,
           "orderCases" : 143,
-          "ordered" : 127,
-          "reciprocal" : 101.386,
+          "ordered" : 128,
+          "reciprocal" : 102.643,
           "wrongShownAsGood" : 1,
           "wrongShownAsStrong" : 0
         }
@@ -15244,23 +15243,23 @@
           "openShownAsGood" : 0,
           "orderCases" : 70,
           "ordered" : 63,
-          "reciprocal" : 45.594,
+          "reciprocal" : 45.427,
           "wrongShownAsGood" : 1,
           "wrongShownAsStrong" : 0
         },
         "choices" : {
           "cases" : 70,
-          "first" : 15,
-          "firstFive" : 31,
+          "first" : 16,
+          "firstFive" : 32,
           "firstTen" : 38,
-          "firstThree" : 25,
+          "firstThree" : 26,
           "inPool" : 57,
           "nothingShown" : 7,
           "openCases" : 3,
           "openShownAsGood" : 0,
           "orderCases" : 70,
-          "ordered" : 56,
-          "reciprocal" : 22.047,
+          "ordered" : 57,
+          "reciprocal" : 22.88,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         },
@@ -15276,7 +15275,7 @@
           "openShownAsGood" : 0,
           "orderCases" : 70,
           "ordered" : 65,
-          "reciprocal" : 42.443,
+          "reciprocal" : 42.276,
           "wrongShownAsGood" : 0,
           "wrongShownAsStrong" : 0
         }

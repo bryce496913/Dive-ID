@@ -150,7 +150,19 @@ to have met, **never evidence**: it orders equals, isn't shown, and can't make a
 **Except** a lesser name that only says a colour and a kind of animal. "Grey shark" is listed as a name of the spot-tail shark and "brown stingray" of
 Jenkins whipray, but who writes them is describing. Since CC-007D they count as a description.
 
+**Outlines** (CC-007E). A ray's disc is round, like a diamond or much wider than long; its tail is long or short; a shell is a spiral, two halves or an ear. One excludes
+the others, so a described outline counts against a species recorded with another, and never against a silent record. Round and diamond shade into each other and count half.
+What the family mostly has fills a silent record, and gives way to the species' own.
+
+**No markings** counts 0.8 against a species with markings on its back or sides, 0.3 for markings only on its fins, tail or head, and nothing for the belly.
+
+**Lengths of a part.** Octopuses, squids and cuttlefishes are measured without their arms and lobsters often by the carapace. "About 60 cm" doesn't count against a mantle of 20 cm.
+
+**A "squid looking thing"** may not be a squid: the kind of animal then counts 0.6.
+
 ## Confidence
+
+An outline that whole families share, and "flat", never count as telling, so they can't make a match good or strong by themselves.
 
 | Outcome | When | What the diver sees |
 |---|---|---|
@@ -190,11 +202,11 @@ An answer is read like the observations above, and then counts only as far as it
 
 Since CC-007C a diver can tap what they saw instead of writing it. A choice holds the same observations the reader makes from words, and is
 weighed the same way. [Visual identification](VISUAL_IDENTIFICATION.md) lists what each choice means. **Ranking and written searches are unchanged.**
-The engine before this one, kept as the fallback, doesn't read choices, and nothing about it changed in CC-007D.
+The engine before this one, kept as the fallback, doesn't read choices, and nothing about it changed in CC-007D or CC-007E.
 
 ## Results
 
-**Newest figures: [CC-007D](../Reports/Identification/CC-007D.md)**, with colours by body part. Right species first in 77 of 90
+**Newest figures: [CC-007E](../Reports/Identification/CC-007E.md)**, with sharks, rays and invertebrates; [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
 development, 96 of 125 tuning and 53 of 68 check descriptions, and in the first ten in 88, 116 and 65. The sections below are the earlier passes.
 
 ### CC-006: the same engine with evidence beside the records

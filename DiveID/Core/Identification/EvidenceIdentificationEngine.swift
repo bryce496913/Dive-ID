@@ -81,7 +81,8 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let trace = try await trace(description: description, reading: reading.parsed, pack: pack, comparesAnyway: true, balance: balance,
                                     wordingLimit: refining.comparesAllWording && reading.hasAnswers ? .max : Self.wordingLimit)
         try Task.checkCancellation()
-        var guidance = refining.guidance(for: trace, index: index, settled: reading.settled, setAside: reading.setAside)
+        var guidance = refining.guidance(for: trace, index: index, settled: reading.settled, setAside: reading.setAside,
+                                         unsure: Set((refinement?.guided ?? []).filter { $0.response == .notSure }.compactMap { RefinementTopic(rawValue: $0.topic) }))
         guidance.described = reading.described
         return (trace, guidance)
     }

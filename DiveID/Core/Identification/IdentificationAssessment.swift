@@ -125,13 +125,13 @@ struct IdentificationConfidenceEvaluator: Sendable {
         value *= exp(-against / 5)
         let isBest = item.total >= best
         let margin = isBest ? item.total - (runnerUp ?? item.total - 3) : item.total - best
-        let kinds = Set(support.map(\.kind)), telling = support.filter { distinctive.contains($0.kind) && $0.value >= 0.9 }.count
+        let kinds = Set(support.map(\.kind)), telling = support.filter { distinctive.contains($0.kind) && $0.value >= 0.9 && !SpeciesEvidenceRanker.outlines.contains($0.summary) }.count
         // A close second means the description fits more than one species.
         if margin < 0.35 { value = min(value, 0.58) } else if margin < 0.9 { value = min(value, 0.64) } else if margin < 1.8 { value = min(value, 0.8) }
         if kinds.count < 3 || telling < 2 { value = min(value, 0.64) }
         if kinds.count < 4 || telling < 3 || against > 1.2 { value = min(value, 0.84) }
         // Family knowledge alone can't single out a species.
-        let own = support.filter { $0.source != .groupKnowledge && $0.kind != .group }.reduce(0) { $0 + $1.value }
+        let own = support.filter { $0.source != .groupKnowledge && $0.kind != .group && !SpeciesEvidenceRanker.outlines.contains($0.summary) }.reduce(0) { $0 + $1.value }
         if own < 2 { value = min(value, 0.6) }
         // The description and a later answer disagree: one of them is wrong, so nothing is sure.
         if isDisputed { value = min(value, 0.6) }

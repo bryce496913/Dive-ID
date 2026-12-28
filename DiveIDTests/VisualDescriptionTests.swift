@@ -199,7 +199,7 @@ final class VisualDescriptionTests: XCTestCase {
     func testOffersFollowTheAnimal() {
         func labels(_ section: VisualDescription.Section, _ animals: [String]) -> Set<String> { Set(VisualTraits.offered(section, for: animals).map(\.key)) }
         XCTAssertEqual(labels(.shape, ["crustacean"]), ["crab", "lobster", "shrimp"])
-        XCTAssertEqual(labels(.shape, ["ray"]), ["flat", "guitar"])
+        XCTAssertEqual(labels(.shape, ["ray"]), ["flat", "guitar", "roundDisc", "diamondDisc", "wideDisc"])
         XCTAssertEqual(labels(.shape, ["turtle"]), [], "a turtle has no choice of shapes")
         XCTAssertTrue(labels(.features, ["crustacean"]).isSuperset(of: ["claws", "antennae"]))
         XCTAssertTrue(labels(.features, ["crustacean"]).isDisjoint(with: VisualTraits.tailKeys))

@@ -1,0 +1,31 @@
+# CC-007E, frozen: totals only, no case's result is read. See cases-others.txt.
+p01 | shark tips | =Carcharhinus albimarginatus | animal:shark body:gray mark:finEdge(white) place:wall | size=large backFinTip=white tailEdge=white company=alone,group snout=long,short
+p02 | shark tips | =Carcharhinus limbatus, Carcharhinus brevipinna | animal:shark body:gray mark:finEdge(black) feat:longSnout do:group | size=large place=water backFinTip=dark markings=plain
+p03 | shark | =Carcharhinus leucas | animal:shark body:gray feat:bigMouth | snout=short size=large finTips=none place=sand,water company=alone
+p04 | shark | =Prionace glauca, Isurus oxyrinchus | animal:shark body:blue feat:longSnout place:openWater | size=large company=alone markings=plain
+p05 | shark | =Chiloscyllium plagiosum | animal:shark body:brown mark:spots(white) mark:bars feat:barbels | size=medium activity=resting,hiding place=reef,sand backFins=same
+p06 | shark | =Sphyrna mokarran, Sphyrna lewini, Sphyrna zygaena | animal:shark feat:hammerHead size:person | bodyColor=gray place=water,sand company=alone,group
+p07 | shark | =Mustelus asterias | animal:shark body:gray mark:spots(white) size:metre | place=sand spotCount=many finTips=none backFins=same
+p08 | ray disc | =Neotrygon kuhlii | animal:ray shape:diamondDisc mark:spots(blue) mark:mask(black) | tailMarks=bands activity=resting,buried place=sand size=medium
+p09 | ray disc | =Pateobatis fai, Pateobatis jenkinsii | animal:ray shape:diamondDisc body:brown feat:longTail size:metre | markings=plain place=sand,reef tailMarks=plain activity=resting
+p10 | ray head | =Myliobatis aquila, Aetomylaeus bovinus | animal:ray body:brown feat:projectingHead+longTail | markings=plain place=sand,water discShape=diamond,wide
+p11 | ray manta | =Mobula alfredi, Mobula birostris | animal:ray shape:wideDisc feat:horns do:group | bodyColor=black place=reef,water size=large
+p12 | ray saw | =Pristis zijsron, Pristis pristis | animal:ray feat:saw body:brown | size=large place=sand activity=resting
+p13 | ray thorns | =Rhina ancylostomus | animal:ray shape:guitar feat:thorny mark:spots(white) | bodyColor=gray,blue size=large snout=short place=sand
+p14 | ray spots | =Raja brachyura, Raja montagui | animal:ray shape:diamondDisc body:brown mark:spots(black) feat:shortTail | spotCount=many place=sand activity=resting,buried
+p15 | ray eyespot | =Leucoraja naevus, Beringraja binoculata, Dipturus batis | animal:ray shape:diamondDisc body:brown mark:eyespot(;fins) | place=sand activity=resting tailLength=short spotCount=few
+p16 | ray disc | =Gymnura poecilura, Gymnura micrura | animal:ray shape:wideDisc mark:rings(black+white;tail) | bodyColor=brown,gray tailLength=short place=sand activity=buried,resting
+p17 | crustacean lobster | =Panulirus ornatus | animal:crustacean shape:lobster feat:antennae body:blue+green mark:bars(white+black;legs) | claws=no size=small,medium place=reef
+p18 | crustacean lobster | =Parribacus antarcticus, Scyllarides squammosus, Scyllarides latus | animal:crustacean shape:lobster body:brown size:hand place:hole | bodyColor=brown,yellow claws=no antennae=no place=reef size=small
+p19 | crustacean lobster | =Homarus americanus, Homarus gammarus | animal:crustacean shape:lobster feat:claws body:brown+green | size=small,medium place=reef antennae=yes
+p20 | crustacean see-through | =Palaemon serratus, Palaemon elegans | animal:crustacean feat:transparent+antennae mark:lines(red) | size=tiny place=reef,seagrass limbBands=yes
+p21 | crustacean | =Carcinus maenas | animal:crustacean shape:crab body:green size:finger place:rock | claws=yes limbColor=green,orange markings=plain
+p22 | crustacean | =Scylla serrata, Scylla paramamosain, Scylla tranquebarica | animal:crustacean shape:crab body:green place:mangrove feat:claws | size=small limbColor=green,blue markings=plain
+p23 | cephalopod | =Callistoctopus ornatus | animal:octopus body:red mark:lines(white) | size=medium place=reef,sand skin=smooth
+p24 | cephalopod | =Eledone cirrhosa | animal:octopus body:orange | size=small,medium place=sand,reef markings=plain skin=smooth,bumps
+p25 | mollusc | =Haliotis tuberculata, Haliotis rufescens, Haliotis corrugata, Haliotis fulgens | animal:mollusk shape:ear | bodyColor=green,red,brown size=tiny place=reef
+p26 | mollusc | =Hexaplex trunculus, Bolinus brandaris | animal:mollusk shape:snail feat:longSpines | bodyColor=brown,white size=tiny place=reef,sand
+p27 | cucumber | =Holothuria edulis | animal:cucumber body:black+red | size=small place=reef,sand markings=plain skin=smooth,bumps
+p28 | cucumber | =Stichopus herrmanni | animal:cucumber body:yellow feat:bumpy size:forearm | place=sand,seagrass markings=plain
+p29 | urchin | =Mesocentrotus franciscanus | animal:urchin body:red feat:longSpines | size=small,tiny place=reef company=group
+p30 | jellyfish | =Pelagia noctiluca | animal:jellyfish body:purple mark:spots | size=tiny place=water company=group

@@ -161,6 +161,22 @@ enum MarineVocabulary {
         (.feature(.legs), "leg|little leg|little feet|feet|foot like fin|walking on its fins|sitting on its fins"),
         (.feature(.stinger), "stinging|sting|stinging tentacle"),
         (.feature(.frill), "frilly|skirt|frill"),
+        (.feature(.shortTail), "short tail|stubby tail|stumpy tail|tiny tail|hardly any tail|barely any tail|almost no tail"),
+        (.feature(.wideDisc), "wider than it was long|wider than it is long|much wider than long|wider than long|twice as wide as long|butterfly shaped"),
+        (.feature(.tailFlap), "flap on its tail|flap of skin on its tail|flap under its tail|flap of skin under its tail|fold of skin on its tail|fold under its tail|skin flap on its tail|tail like a flag|tail like a feather|flag on its tail"),
+        (.feature(.projectingHead), "head sticking out in front|head stuck out in front|head stuck out|head that stuck out|head sticks out|head that sticks out"),
+        (.feature(.thorny), "thorn|thorny|row of thorns"),
+        (.feature(.equalDorsals), "two back fins the same size|two dorsal fins the same size|two fins on its back the same size|two equal back fins|two equal dorsal fins|back fins the same size|dorsal fins the same size|two big back fins|two big dorsal fins|two large dorsal fins"),
+        (.feature(.smallSecondDorsal), "tiny second dorsal fin|small second dorsal fin|smaller second dorsal fin|tiny second back fin|small second back fin|smaller second back fin"),
+        (.feature(.transparent), "see through|see through body|transparent|translucent|glass like|glasslike|made of glass|could see through it|clear body|colorless"),
+        (.feature(.decorated), "decorated|covered in seaweed|covered with seaweed|covered in bits of seaweed|covered with bits of seaweed|covered in weed|covered in algae|covered with algae|covered in sponge|covered with sponge|bits of seaweed on it|seaweed on its back|seaweed stuck to it|wearing seaweed|wearing a sponge|carrying a sponge|covered in bits of shell|covered in shell"),
+        (.feature(.paddleLegs), "paddle leg|paddle like leg|paddle like back leg|paddle shaped leg|paddle shaped back leg|back legs like paddles|swimming leg|flat back leg|flattened back leg|paddles for back legs"),
+        (.feature(.longLegs), "long leg|really long leg|very long leg|long thin leg|long skinny leg|long spindly leg|spindly leg|spidery leg|leggy"),
+        (.feature(.longClaws), "long claw|really long claw|very long claw|long thin claw|long skinny claw|long slender claw"),
+        (.feature(.stalkedEyes), "eyes on stalks|eyes on long stalks|stalked eye|stalk eye|eyes on sticks|eyes on top of stalks"),
+        (.feature(.spiralShell), "spiral shell|coiled shell|curly shell|twisted shell|twirly shell|spiraling shell|cone shaped shell|snail shell"),
+        (.feature(.hingedShell), "two shells|shell in two halves|two part shell|two halves|hinged shell|two half shell|clam shell|shell opened and closed|shell opening and closing"),
+        (.feature(.earShell), "ear shaped shell|ear shaped|shell like an ear|row of holes in its shell|row of holes along its shell|row of holes along the shell|holes in a row on its shell"),
         (.feature(.bigMouth), "big mouth|wide mouth|huge mouth|largemouth|gaping mouth"),
 
         // Places.
@@ -220,7 +236,7 @@ enum MarineVocabulary {
         (.extent(.whole), "completely|totally|entirely|wholly|uniformly|uniform|fully|all|entire|whole|all over|overall|throughout|everywhere|all over with"),
         (.extent(.most), "mostly|mainly|predominantly|primarily|largely|for the most part|almost entirely|almost completely|almost totally|almost all|nearly all|nearly entirely|mostly all|plain|solid"),
         (.including, "including|includes|even|right down to"),
-        (.skip, "see through|transparent|translucent|no wait|not only|a|an|the|its|it|it's|his|her|their|i|we|you|they|them|he|she|there|that|this|these|those|which|who|whose|with|had|has|have|having|of|to|some|any|as|so|too|also|when|where|what|saw|seen|see|spotted one|me|my|our|us|for|did|do|does|got|went|came|going|swimming|swim|swam|moving|more|than|each|every|other|another|nice|cool|beautiful|gorgeous|lovely|pretty|amazing|funny|weird|strange|colourful|colorful|multicoloured|thick bodied|heavy|plain|entirely|wholly|uniformly|uniform|fully|entire|whole|solid|all over|overall|throughout|everywhere|including|patterned|pattern|colour|color|coloured|colored|look|kind|sort|pretty|super|extra|ridiculously|about|approximately|top|end|part|way|time|really"),
+        (.skip, "no wait|not only|a|an|the|its|it|it's|his|her|their|i|we|you|they|them|he|she|there|that|this|these|those|which|who|whose|with|had|has|have|having|of|to|some|any|as|so|too|also|when|where|what|saw|seen|see|spotted one|me|my|our|us|for|did|do|does|got|went|came|going|swimming|swim|swam|moving|more|than|each|every|other|another|nice|cool|beautiful|gorgeous|lovely|pretty|amazing|funny|weird|strange|colourful|colorful|multicoloured|thick bodied|heavy|plain|entirely|wholly|uniformly|uniform|fully|entire|whole|solid|all over|overall|throughout|everywhere|including|patterned|pattern|colour|color|coloured|colored|look|kind|sort|pretty|super|extra|ridiculously|about|approximately|top|end|part|way|time|really"),
     ]
 
     /// Longest phrase, in words.

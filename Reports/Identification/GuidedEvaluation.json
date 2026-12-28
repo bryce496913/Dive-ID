@@ -93,7 +93,7 @@
     {
       "description" : "blue fish",
       "final" : {
-        "confidence" : 0.388,
+        "confidence" : 0.387,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Palette surgeonfish"
@@ -157,7 +157,7 @@
         },
         {
           "answer" : "In a group",
-          "confidence" : 0.388,
+          "confidence" : 0.387,
           "expectedBits" : 0.163,
           "positionAmongAll" : 1,
           "question" : "Was it alone?",
@@ -280,7 +280,7 @@
         {
           "answer" : "A fish",
           "confidence" : 0,
-          "expectedBits" : 0.549,
+          "expectedBits" : 0.547,
           "positionAmongAll" : 2,
           "question" : "Which was it most like?",
           "rank" : null,
@@ -516,7 +516,7 @@
     {
       "description" : "A weird creature.",
       "final" : {
-        "confidence" : 0.392,
+        "confidence" : 0.373,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Big blue octopus"
@@ -545,7 +545,7 @@
         {
           "answer" : "Arms or tentacles",
           "confidence" : 0.331,
-          "expectedBits" : 0.598,
+          "expectedBits" : 0.614,
           "positionAmongAll" : 2,
           "question" : "What did you notice about its body?",
           "rank" : 2,
@@ -557,7 +557,7 @@
         {
           "answer" : "Brown",
           "confidence" : 0.361,
-          "expectedBits" : 0.802,
+          "expectedBits" : 0.843,
           "positionAmongAll" : 1,
           "question" : "What was the main colour of its body?",
           "rank" : 1,
@@ -567,27 +567,27 @@
           "wrong" : false
         },
         {
-          "answer" : "Hand to forearm length",
-          "confidence" : 0.392,
-          "expectedBits" : 0.277,
-          "positionAmongAll" : 1,
-          "question" : "About how long was it?",
-          "rank" : 1,
-          "shown" : 10,
-          "top" : "Big blue octopus",
-          "topic" : "size",
-          "wrong" : false
-        },
-        {
           "answer" : "Not sure",
-          "confidence" : 0.392,
-          "expectedBits" : 0.201,
+          "confidence" : 0.361,
+          "expectedBits" : 0.19,
           "positionAmongAll" : 1,
           "question" : "What markings did it have?",
           "rank" : 1,
           "shown" : 10,
           "top" : "Big blue octopus",
           "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.373,
+          "expectedBits" : 0.157,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Big blue octopus",
+          "topic" : "place",
           "wrong" : false
         }
       ],
@@ -601,10 +601,10 @@
     {
       "description" : "A weird creature.",
       "final" : {
-        "confidence" : 0.296,
-        "positionAmongAll" : 6,
-        "rank" : 6,
-        "top" : "Brown spiny lobster"
+        "confidence" : 0.276,
+        "positionAmongAll" : 7,
+        "rank" : 7,
+        "top" : "Amber fish"
       },
       "id" : "guided-008",
       "initial" : {
@@ -630,7 +630,7 @@
         {
           "answer" : "Legs or claws",
           "confidence" : 0,
-          "expectedBits" : 0.598,
+          "expectedBits" : 0.614,
           "positionAmongAll" : 13,
           "question" : "What did you notice about its body?",
           "rank" : null,
@@ -641,38 +641,38 @@
         },
         {
           "answer" : "Brown",
-          "confidence" : 0.269,
-          "expectedBits" : 0.572,
-          "positionAmongAll" : 24,
+          "confidence" : 0.245,
+          "expectedBits" : 0.585,
+          "positionAmongAll" : 23,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
-          "top" : "Brown spiny lobster",
+          "top" : "Amber fish",
           "topic" : "bodyColor",
           "wrong" : false
         },
         {
           "answer" : "Hand to forearm length",
-          "confidence" : 0.34,
+          "confidence" : 0.288,
           "expectedBits" : 0.207,
-          "positionAmongAll" : 9,
+          "positionAmongAll" : 8,
           "question" : "About how long was it?",
-          "rank" : 9,
+          "rank" : 8,
           "shown" : 10,
           "top" : "Brown spiny lobster",
           "topic" : "size",
           "wrong" : false
         },
         {
-          "answer" : "On the reef",
-          "confidence" : 0.296,
-          "expectedBits" : 0.147,
-          "positionAmongAll" : 6,
-          "question" : "Where was it?",
-          "rank" : 6,
+          "answer" : "Spots",
+          "confidence" : 0.276,
+          "expectedBits" : 0.164,
+          "positionAmongAll" : 7,
+          "question" : "What markings did it have?",
+          "rank" : 7,
           "shown" : 10,
-          "top" : "Brown spiny lobster",
-          "topic" : "place",
+          "top" : "Amber fish",
+          "topic" : "markings",
           "wrong" : false
         }
       ],
@@ -694,7 +694,7 @@
       "id" : "guided-009",
       "initial" : {
         "confidence" : 0,
-        "positionAmongAll" : 795,
+        "positionAmongAll" : 801,
         "rank" : null,
         "shown" : 0,
         "top" : "none"
@@ -703,7 +703,7 @@
         {
           "answer" : "A shark or ray",
           "confidence" : 0,
-          "expectedBits" : 0.808,
+          "expectedBits" : 0.815,
           "positionAmongAll" : 124,
           "question" : "Which was it most like?",
           "rank" : null,
@@ -726,32 +726,32 @@
         },
         {
           "answer" : "Long and slender",
-          "confidence" : 0.255,
-          "expectedBits" : 0.255,
-          "positionAmongAll" : 84,
+          "confidence" : 0.243,
+          "expectedBits" : 0.256,
+          "positionAmongAll" : 85,
           "question" : "What shape was its body?",
           "rank" : null,
           "shown" : 10,
-          "top" : "Brownbanded bambooshark",
+          "top" : "Spinner shark",
           "topic" : "shape",
           "wrong" : false
         },
         {
           "answer" : "In open water",
-          "confidence" : 0.318,
-          "expectedBits" : 0.221,
+          "confidence" : 0.307,
+          "expectedBits" : 0.207,
           "positionAmongAll" : 58,
           "question" : "Where was it?",
           "rank" : null,
           "shown" : 10,
-          "top" : "Scalloped hammerhead",
+          "top" : "Spinner shark",
           "topic" : "place",
           "wrong" : false
         },
         {
           "answer" : "Spots",
           "confidence" : 0.355,
-          "expectedBits" : 0.238,
+          "expectedBits" : 0.242,
           "positionAmongAll" : 40,
           "question" : "What markings did it have?",
           "rank" : null,
@@ -771,7 +771,7 @@
     {
       "description" : "A big animal.",
       "final" : {
-        "confidence" : 0.479,
+        "confidence" : 0.481,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Green Sea Turtle"
@@ -788,7 +788,7 @@
         {
           "answer" : "Something with a shell, legs or arms, or a soft body",
           "confidence" : 0,
-          "expectedBits" : 0.808,
+          "expectedBits" : 0.815,
           "positionAmongAll" : 1,
           "question" : "Which was it most like?",
           "rank" : null,
@@ -799,8 +799,8 @@
         },
         {
           "answer" : "A shell",
-          "confidence" : 0.412,
-          "expectedBits" : 0.723,
+          "confidence" : 0.414,
+          "expectedBits" : 0.718,
           "positionAmongAll" : 1,
           "question" : "What did you notice about its body?",
           "rank" : 1,
@@ -811,8 +811,8 @@
         },
         {
           "answer" : "Brown",
-          "confidence" : 0.437,
-          "expectedBits" : 0.743,
+          "confidence" : 0.439,
+          "expectedBits" : 0.793,
           "positionAmongAll" : 1,
           "question" : "What was the main colour of its body?",
           "rank" : 1,
@@ -823,8 +823,8 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.437,
-          "expectedBits" : 0.143,
+          "confidence" : 0.439,
+          "expectedBits" : 0.131,
           "positionAmongAll" : 1,
           "question" : "What markings did it have?",
           "rank" : 1,
@@ -835,8 +835,8 @@
         },
         {
           "answer" : "In seagrass",
-          "confidence" : 0.479,
-          "expectedBits" : 0.127,
+          "confidence" : 0.481,
+          "expectedBits" : 0.123,
           "positionAmongAll" : 1,
           "question" : "Where was it?",
           "rank" : 1,
@@ -856,15 +856,15 @@
     {
       "description" : "A big animal.",
       "final" : {
-        "confidence" : 0.448,
+        "confidence" : 0.409,
         "positionAmongAll" : 5,
         "rank" : 5,
-        "top" : "Thornback ray"
+        "top" : "Spotted Eagle Ray"
       },
       "id" : "guided-011",
       "initial" : {
         "confidence" : 0,
-        "positionAmongAll" : 304,
+        "positionAmongAll" : 302,
         "rank" : null,
         "shown" : 0,
         "top" : "none"
@@ -873,7 +873,7 @@
         {
           "answer" : "A shark or ray",
           "confidence" : 0,
-          "expectedBits" : 0.808,
+          "expectedBits" : 0.815,
           "positionAmongAll" : 83,
           "question" : "Which was it most like?",
           "rank" : null,
@@ -898,36 +898,36 @@
           "answer" : "Flat, like a pancake",
           "confidence" : 0.418,
           "expectedBits" : 0.315,
-          "positionAmongAll" : 7,
+          "positionAmongAll" : 14,
           "question" : "What shape was its body?",
-          "rank" : 7,
+          "rank" : null,
           "shown" : 10,
           "top" : "Thornback ray",
           "topic" : "shape",
           "wrong" : false
         },
         {
-          "answer" : "In open water",
-          "confidence" : 0.409,
-          "expectedBits" : 0.172,
-          "positionAmongAll" : 3,
-          "question" : "Where was it?",
-          "rank" : 3,
+          "answer" : "Not sure",
+          "confidence" : 0.418,
+          "expectedBits" : 0.539,
+          "positionAmongAll" : 14,
+          "question" : "What shape was its body from above?",
+          "rank" : null,
           "shown" : 10,
-          "top" : "Spotted Eagle Ray",
-          "topic" : "place",
+          "top" : "Thornback ray",
+          "topic" : "discShape",
           "wrong" : false
         },
         {
-          "answer" : "Patches or blotches",
-          "confidence" : 0.448,
-          "expectedBits" : 0.187,
+          "answer" : "In open water",
+          "confidence" : 0.409,
+          "expectedBits" : 0.186,
           "positionAmongAll" : 5,
-          "question" : "What markings did it have?",
+          "question" : "Where was it?",
           "rank" : 5,
           "shown" : 10,
-          "top" : "Thornback ray",
-          "topic" : "markings",
+          "top" : "Spotted Eagle Ray",
+          "topic" : "place",
           "wrong" : false
         }
       ],
@@ -1026,15 +1026,15 @@
     {
       "description" : "long brown thing hiding in a hole",
       "final" : {
-        "confidence" : 0.378,
-        "positionAmongAll" : 4,
-        "rank" : 4,
-        "top" : "Smooth-hound"
+        "confidence" : 0.408,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Nursehound"
       },
       "id" : "guided-013",
       "initial" : {
-        "confidence" : 0.175,
-        "positionAmongAll" : 18,
+        "confidence" : 0.178,
+        "positionAmongAll" : 13,
         "rank" : null,
         "shown" : 10,
         "top" : "Red Lionfish"
@@ -1042,9 +1042,9 @@
       "questions" : [
         {
           "answer" : "An eel or snake",
-          "confidence" : 0.175,
-          "expectedBits" : 1.418,
-          "positionAmongAll" : 18,
+          "confidence" : 0.178,
+          "expectedBits" : 1.467,
+          "positionAmongAll" : 13,
           "question" : "Which was it most like?",
           "rank" : null,
           "shown" : 10,
@@ -1054,35 +1054,23 @@
         },
         {
           "answer" : "Longer than my arm",
-          "confidence" : 0.315,
-          "expectedBits" : 0.307,
-          "positionAmongAll" : 14,
+          "confidence" : 0.316,
+          "expectedBits" : 0.296,
+          "positionAmongAll" : 10,
           "question" : "About how long was it?",
-          "rank" : null,
+          "rank" : 10,
           "shown" : 10,
           "top" : "Brownbanded bambooshark",
           "topic" : "size",
           "wrong" : false
         },
         {
-          "answer" : "On the reef",
-          "confidence" : 0.327,
-          "expectedBits" : 0.211,
-          "positionAmongAll" : 10,
-          "question" : "Where was it?",
-          "rank" : 10,
-          "shown" : 10,
-          "top" : "Brownbanded bambooshark",
-          "topic" : "place",
-          "wrong" : false
-        },
-        {
           "answer" : "Spots",
-          "confidence" : 0.361,
-          "expectedBits" : 0.2,
-          "positionAmongAll" : 5,
+          "confidence" : 0.35,
+          "expectedBits" : 0.198,
+          "positionAmongAll" : 7,
           "question" : "What markings did it have?",
-          "rank" : 5,
+          "rank" : 7,
           "shown" : 10,
           "top" : "Brownbanded bambooshark",
           "topic" : "markings",
@@ -1090,14 +1078,26 @@
         },
         {
           "answer" : "Black",
-          "confidence" : 0.378,
-          "expectedBits" : 0.455,
+          "confidence" : 0.399,
+          "expectedBits" : 0.51,
           "positionAmongAll" : 4,
           "question" : "What colour were the spots?",
           "rank" : 4,
           "shown" : 10,
-          "top" : "Smooth-hound",
+          "top" : "Lesser spotted dogfish",
           "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.408,
+          "expectedBits" : 0.172,
+          "positionAmongAll" : 3,
+          "question" : "Where was it?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Nursehound",
+          "topic" : "place",
           "wrong" : false
         }
       ],
@@ -1110,7 +1110,7 @@
     {
       "description" : "creature like a snake in the reef",
       "final" : {
-        "confidence" : 0.451,
+        "confidence" : 0.452,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Ribbon moray"
@@ -1139,7 +1139,7 @@
         {
           "answer" : "Up to the length of my arm",
           "confidence" : 0.423,
-          "expectedBits" : 0.341,
+          "expectedBits" : 0.351,
           "positionAmongAll" : 1,
           "question" : "About how long was it?",
           "rank" : 1,
@@ -1162,7 +1162,7 @@
         },
         {
           "answer" : "Hiding in a hole or crack",
-          "confidence" : 0.451,
+          "confidence" : 0.452,
           "expectedBits" : 0.113,
           "positionAmongAll" : 1,
           "question" : "What was it doing?",
@@ -1174,7 +1174,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.451,
+          "confidence" : 0.452,
           "expectedBits" : 0.105,
           "positionAmongAll" : 1,
           "question" : "Was there anything on its head?",
@@ -1291,15 +1291,15 @@
     {
       "description" : "flat animal on the sand",
       "final" : {
-        "confidence" : 0.326,
-        "positionAmongAll" : 3,
-        "rank" : 3,
-        "top" : "Spotted Eagle Ray"
+        "confidence" : 0.484,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Ribbontail stingray"
       },
       "id" : "guided-017",
       "initial" : {
         "confidence" : 0,
-        "positionAmongAll" : 18,
+        "positionAmongAll" : 5,
         "rank" : null,
         "shown" : 0,
         "top" : "none"
@@ -1308,8 +1308,8 @@
         {
           "answer" : "A shark or ray",
           "confidence" : 0,
-          "expectedBits" : 0.56,
-          "positionAmongAll" : 14,
+          "expectedBits" : 0.597,
+          "positionAmongAll" : 4,
           "question" : "Which was it most like?",
           "rank" : null,
           "shown" : 0,
@@ -1321,21 +1321,33 @@
           "answer" : "Brown",
           "confidence" : 0.378,
           "expectedBits" : 0.59,
-          "positionAmongAll" : 17,
+          "positionAmongAll" : 8,
           "question" : "What was the main colour of its body?",
-          "rank" : null,
+          "rank" : 8,
           "shown" : 10,
           "top" : "Thornback ray",
           "topic" : "bodyColor",
           "wrong" : false
         },
         {
+          "answer" : "Not sure",
+          "confidence" : 0.378,
+          "expectedBits" : 0.554,
+          "positionAmongAll" : 8,
+          "question" : "What shape was its body from above?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Thornback ray",
+          "topic" : "discShape",
+          "wrong" : false
+        },
+        {
           "answer" : "Spots",
           "confidence" : 0.412,
-          "expectedBits" : 0.208,
-          "positionAmongAll" : 14,
+          "expectedBits" : 0.179,
+          "positionAmongAll" : 6,
           "question" : "What markings did it have?",
-          "rank" : null,
+          "rank" : 6,
           "shown" : 10,
           "top" : "Thornback ray",
           "topic" : "markings",
@@ -1343,26 +1355,14 @@
         },
         {
           "answer" : "Blue or purple",
-          "confidence" : 0.326,
-          "expectedBits" : 0.428,
-          "positionAmongAll" : 3,
+          "confidence" : 0.484,
+          "expectedBits" : 0.415,
+          "positionAmongAll" : 1,
           "question" : "What colour were the spots?",
-          "rank" : 3,
+          "rank" : 1,
           "shown" : 10,
-          "top" : "Spotted Eagle Ray",
+          "top" : "Ribbontail stingray",
           "topic" : "spotColor",
-          "wrong" : false
-        },
-        {
-          "answer" : "Not sure",
-          "confidence" : 0.326,
-          "expectedBits" : 0.145,
-          "positionAmongAll" : 3,
-          "question" : "What was its nose like?",
-          "rank" : 3,
-          "shown" : 10,
-          "top" : "Spotted Eagle Ray",
-          "topic" : "snout",
           "wrong" : false
         }
       ],
@@ -1377,24 +1377,36 @@
       "description" : "flat animal lying on the sand",
       "final" : {
         "confidence" : 0.476,
-        "positionAmongAll" : 3,
-        "rank" : 3,
+        "positionAmongAll" : 4,
+        "rank" : 4,
         "top" : "Wide-eyed flounder"
       },
       "id" : "guided-018",
       "initial" : {
         "confidence" : 0.393,
-        "positionAmongAll" : 52,
+        "positionAmongAll" : 83,
         "rank" : null,
         "shown" : 10,
         "top" : "Spotted Eagle Ray"
       },
       "questions" : [
         {
+          "answer" : "Brown",
+          "confidence" : 0.415,
+          "expectedBits" : 0.851,
+          "positionAmongAll" : 64,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Thornback ray",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
           "answer" : "A fish",
-          "confidence" : 0.393,
-          "expectedBits" : 0.979,
-          "positionAmongAll" : 36,
+          "confidence" : 0.42,
+          "expectedBits" : 0.692,
+          "positionAmongAll" : 37,
           "question" : "Which was it most like?",
           "rank" : null,
           "shown" : 10,
@@ -1403,22 +1415,10 @@
           "wrong" : false
         },
         {
-          "answer" : "Brown",
-          "confidence" : 0.421,
-          "expectedBits" : 0.896,
-          "positionAmongAll" : 26,
-          "question" : "What was the main colour of its body?",
-          "rank" : null,
-          "shown" : 10,
-          "top" : "Wide-eyed flounder",
-          "topic" : "bodyColor",
-          "wrong" : false
-        },
-        {
           "answer" : "Hand to forearm length",
           "confidence" : 0.476,
-          "expectedBits" : 0.228,
-          "positionAmongAll" : 13,
+          "expectedBits" : 0.207,
+          "positionAmongAll" : 15,
           "question" : "About how long was it?",
           "rank" : null,
           "shown" : 10,
@@ -1428,9 +1428,9 @@
         },
         {
           "answer" : "Spots",
-          "confidence" : 0.504,
-          "expectedBits" : 0.171,
-          "positionAmongAll" : 12,
+          "confidence" : 0.505,
+          "expectedBits" : 0.172,
+          "positionAmongAll" : 13,
           "question" : "What markings did it have?",
           "rank" : null,
           "shown" : 10,
@@ -1441,10 +1441,10 @@
         {
           "answer" : "Blue or purple",
           "confidence" : 0.476,
-          "expectedBits" : 0.561,
-          "positionAmongAll" : 3,
+          "expectedBits" : 0.554,
+          "positionAmongAll" : 4,
           "question" : "What colour were the spots?",
-          "rank" : 3,
+          "rank" : 4,
           "shown" : 10,
           "top" : "Wide-eyed flounder",
           "topic" : "spotColor",
@@ -1462,7 +1462,7 @@
       "description" : "big shark with spots",
       "final" : {
         "confidence" : 0.572,
-        "positionAmongAll" : 15,
+        "positionAmongAll" : 16,
         "rank" : null,
         "top" : "Lesser spotted dogfish"
       },
@@ -1477,9 +1477,9 @@
       "questions" : [
         {
           "answer" : "Brown",
-          "confidence" : 0.535,
-          "expectedBits" : 0.571,
-          "positionAmongAll" : 29,
+          "confidence" : 0.536,
+          "expectedBits" : 0.562,
+          "positionAmongAll" : 30,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
@@ -1490,8 +1490,8 @@
         {
           "answer" : "Black",
           "confidence" : 0.556,
-          "expectedBits" : 0.278,
-          "positionAmongAll" : 20,
+          "expectedBits" : 0.267,
+          "positionAmongAll" : 21,
           "question" : "What colour were the spots?",
           "rank" : null,
           "shown" : 10,
@@ -1502,8 +1502,8 @@
         {
           "answer" : "On sand",
           "confidence" : 0.572,
-          "expectedBits" : 0.187,
-          "positionAmongAll" : 15,
+          "expectedBits" : 0.195,
+          "positionAmongAll" : 16,
           "question" : "Where was it?",
           "rank" : null,
           "shown" : 10,
@@ -1514,8 +1514,8 @@
         {
           "answer" : "Not sure",
           "confidence" : 0.572,
-          "expectedBits" : 0.121,
-          "positionAmongAll" : 15,
+          "expectedBits" : 0.119,
+          "positionAmongAll" : 16,
           "question" : "What was its nose like?",
           "rank" : null,
           "shown" : 10,
@@ -1526,8 +1526,8 @@
         {
           "answer" : "Not sure",
           "confidence" : 0.572,
-          "expectedBits" : 0.112,
-          "positionAmongAll" : 15,
+          "expectedBits" : 0.109,
+          "positionAmongAll" : 16,
           "question" : "Did its fins have tips or edges in another colour?",
           "rank" : null,
           "shown" : 10,
@@ -1554,7 +1554,7 @@
       "id" : "guided-020",
       "initial" : {
         "confidence" : 0.525,
-        "positionAmongAll" : 53,
+        "positionAmongAll" : 54,
         "rank" : null,
         "shown" : 10,
         "top" : "Oceanic whitetip shark"
@@ -1562,9 +1562,9 @@
       "questions" : [
         {
           "answer" : "Grey or silver",
-          "confidence" : 0.532,
-          "expectedBits" : 0.571,
-          "positionAmongAll" : 55,
+          "confidence" : 0.533,
+          "expectedBits" : 0.562,
+          "positionAmongAll" : 56,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
@@ -1574,9 +1574,9 @@
         },
         {
           "answer" : "White",
-          "confidence" : 0.577,
-          "expectedBits" : 0.313,
-          "positionAmongAll" : 29,
+          "confidence" : 0.574,
+          "expectedBits" : 0.297,
+          "positionAmongAll" : 31,
           "question" : "What colour were the spots?",
           "rank" : null,
           "shown" : 10,
@@ -1587,7 +1587,7 @@
         {
           "answer" : "In open water",
           "confidence" : 0.58,
-          "expectedBits" : 0.226,
+          "expectedBits" : 0.227,
           "positionAmongAll" : 19,
           "question" : "Where was it?",
           "rank" : null,
@@ -1599,7 +1599,7 @@
         {
           "answer" : "Not sure",
           "confidence" : 0.58,
-          "expectedBits" : 0.134,
+          "expectedBits" : 0.132,
           "positionAmongAll" : 19,
           "question" : "What was its nose like?",
           "rank" : null,
@@ -1631,9 +1631,9 @@
     {
       "description" : "a shark sleeping on the bottom",
       "final" : {
-        "confidence" : 0.542,
-        "positionAmongAll" : 4,
-        "rank" : 4,
+        "confidence" : 0.54,
+        "positionAmongAll" : 5,
+        "rank" : 5,
         "top" : "Tawny nurse shark"
       },
       "id" : "guided-021",
@@ -1648,7 +1648,7 @@
         {
           "answer" : "Brown",
           "confidence" : 0.49,
-          "expectedBits" : 0.603,
+          "expectedBits" : 0.597,
           "positionAmongAll" : 7,
           "question" : "What was the main colour of its body?",
           "rank" : 7,
@@ -1671,11 +1671,11 @@
         },
         {
           "answer" : "Long and slender",
-          "confidence" : 0.531,
+          "confidence" : 0.53,
           "expectedBits" : 0.189,
-          "positionAmongAll" : 4,
+          "positionAmongAll" : 5,
           "question" : "What shape was its body?",
-          "rank" : 4,
+          "rank" : 5,
           "shown" : 10,
           "top" : "Tawny nurse shark",
           "topic" : "shape",
@@ -1683,11 +1683,11 @@
         },
         {
           "answer" : "No clear markings",
-          "confidence" : 0.531,
-          "expectedBits" : 0.153,
-          "positionAmongAll" : 4,
+          "confidence" : 0.53,
+          "expectedBits" : 0.167,
+          "positionAmongAll" : 5,
           "question" : "What markings did it have?",
-          "rank" : 4,
+          "rank" : 5,
           "shown" : 10,
           "top" : "Tawny nurse shark",
           "topic" : "markings",
@@ -1695,11 +1695,11 @@
         },
         {
           "answer" : "Longer than my arm",
-          "confidence" : 0.542,
-          "expectedBits" : 0.116,
-          "positionAmongAll" : 4,
+          "confidence" : 0.54,
+          "expectedBits" : 0.115,
+          "positionAmongAll" : 5,
           "question" : "About how long was it?",
-          "rank" : 4,
+          "rank" : 5,
           "shown" : 10,
           "top" : "Tawny nurse shark",
           "topic" : "size",
@@ -1769,7 +1769,7 @@
         {
           "answer" : "Alone",
           "confidence" : 0.503,
-          "expectedBits" : 0.109,
+          "expectedBits" : 0.1,
           "positionAmongAll" : 10,
           "question" : "Was it alone?",
           "rank" : 10,
@@ -1804,8 +1804,8 @@
       "questions" : [
         {
           "answer" : "Grey or silver",
-          "confidence" : 0.473,
-          "expectedBits" : 0.618,
+          "confidence" : 0.472,
+          "expectedBits" : 0.616,
           "positionAmongAll" : 15,
           "question" : "What was the main colour of its body?",
           "rank" : null,
@@ -1816,8 +1816,8 @@
         },
         {
           "answer" : "No clear markings",
-          "confidence" : 0.473,
-          "expectedBits" : 0.256,
+          "confidence" : 0.472,
+          "expectedBits" : 0.262,
           "positionAmongAll" : 15,
           "question" : "What markings did it have?",
           "rank" : null,
@@ -1829,7 +1829,7 @@
         {
           "answer" : "In open water",
           "confidence" : 0.499,
-          "expectedBits" : 0.197,
+          "expectedBits" : 0.196,
           "positionAmongAll" : 10,
           "question" : "Where was it?",
           "rank" : 10,
@@ -1873,7 +1873,7 @@
     {
       "description" : "a ray with spots flying through the water",
       "final" : {
-        "confidence" : 0.595,
+        "confidence" : 0.593,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Spotted Eagle Ray"
@@ -1890,7 +1890,7 @@
         {
           "answer" : "Black",
           "confidence" : 0.555,
-          "expectedBits" : 0.762,
+          "expectedBits" : 0.75,
           "positionAmongAll" : 1,
           "question" : "What was the main colour of its body?",
           "rank" : 1,
@@ -1901,8 +1901,8 @@
         },
         {
           "answer" : "White",
-          "confidence" : 0.578,
-          "expectedBits" : 0.395,
+          "confidence" : 0.577,
+          "expectedBits" : 0.388,
           "positionAmongAll" : 1,
           "question" : "What colour were the spots?",
           "rank" : 1,
@@ -1912,8 +1912,20 @@
           "wrong" : false
         },
         {
+          "answer" : "Not sure",
+          "confidence" : 0.577,
+          "expectedBits" : 0.327,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body from above?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "discShape",
+          "wrong" : false
+        },
+        {
           "answer" : "In open water",
-          "confidence" : 0.595,
+          "confidence" : 0.593,
           "expectedBits" : 0.161,
           "positionAmongAll" : 1,
           "question" : "Where was it?",
@@ -1925,8 +1937,8 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.595,
-          "expectedBits" : 0.152,
+          "confidence" : 0.593,
+          "expectedBits" : 0.149,
           "positionAmongAll" : 1,
           "question" : "Was there anything on its head?",
           "rank" : 1,
@@ -1934,22 +1946,10 @@
           "top" : "Spotted Eagle Ray",
           "topic" : "head",
           "wrong" : false
-        },
-        {
-          "answer" : "Not sure",
-          "confidence" : 0.595,
-          "expectedBits" : 0.1,
-          "positionAmongAll" : 1,
-          "question" : "What was its nose like?",
-          "rank" : 1,
-          "shown" : 10,
-          "top" : "Spotted Eagle Ray",
-          "topic" : "snout",
-          "wrong" : false
         }
       ],
       "species" : "Aetobatus narinari",
-      "stop" : "notRecorded",
+      "stop" : "limitReached",
       "tags" : [
         "ray",
         "pattern"
@@ -1958,7 +1958,7 @@
     {
       "description" : "yellow fish with a long nose",
       "final" : {
-        "confidence" : 0.497,
+        "confidence" : 0.496,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Forcepsfish"
@@ -2010,26 +2010,14 @@
         },
         {
           "answer" : "With one other",
-          "confidence" : 0.494,
-          "expectedBits" : 0.127,
+          "confidence" : 0.496,
+          "expectedBits" : 0.118,
           "positionAmongAll" : 1,
           "question" : "Was it alone?",
           "rank" : 1,
           "shown" : 10,
           "top" : "Forcepsfish",
           "topic" : "company",
-          "wrong" : false
-        },
-        {
-          "answer" : "On the reef",
-          "confidence" : 0.497,
-          "expectedBits" : 0.091,
-          "positionAmongAll" : 1,
-          "question" : "Where was it?",
-          "rank" : 1,
-          "shown" : 10,
-          "top" : "Forcepsfish",
-          "topic" : "place",
           "wrong" : false
         }
       ],
@@ -2042,7 +2030,7 @@
     {
       "description" : "bright yellow fish with black markings",
       "final" : {
-        "confidence" : 0.294,
+        "confidence" : 0.295,
         "positionAmongAll" : 65,
         "rank" : null,
         "top" : "Queen Angelfish"
@@ -2082,7 +2070,7 @@
         },
         {
           "answer" : "Hand to forearm length",
-          "confidence" : 0.294,
+          "confidence" : 0.295,
           "expectedBits" : 0.268,
           "positionAmongAll" : 65,
           "question" : "About how long was it?",
@@ -2094,7 +2082,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.294,
+          "confidence" : 0.295,
           "expectedBits" : 0.24,
           "positionAmongAll" : 65,
           "question" : "What colour were its fins?",
@@ -2106,7 +2094,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.294,
+          "confidence" : 0.295,
           "expectedBits" : 0.14,
           "positionAmongAll" : 65,
           "question" : "What shape was the end of its tail?",
@@ -2722,7 +2710,7 @@
     {
       "description" : "long silver fish with big teeth",
       "final" : {
-        "confidence" : 0.598,
+        "confidence" : 0.597,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Great Barracuda"
@@ -2750,8 +2738,8 @@
         },
         {
           "answer" : "Spots",
-          "confidence" : 0.536,
-          "expectedBits" : 0.144,
+          "confidence" : 0.535,
+          "expectedBits" : 0.146,
           "positionAmongAll" : 1,
           "question" : "What markings did it have?",
           "rank" : 1,
@@ -2763,7 +2751,7 @@
         {
           "answer" : "Black",
           "confidence" : 0.559,
-          "expectedBits" : 0.397,
+          "expectedBits" : 0.387,
           "positionAmongAll" : 1,
           "question" : "What colour were the spots?",
           "rank" : 1,
@@ -2774,8 +2762,8 @@
         },
         {
           "answer" : "In open water",
-          "confidence" : 0.598,
-          "expectedBits" : 0.128,
+          "confidence" : 0.597,
+          "expectedBits" : 0.127,
           "positionAmongAll" : 1,
           "question" : "Where was it?",
           "rank" : 1,
@@ -2786,8 +2774,8 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.598,
-          "expectedBits" : 0.2,
+          "confidence" : 0.597,
+          "expectedBits" : 0.198,
           "positionAmongAll" : 1,
           "question" : "What colour was its tail?",
           "rank" : 1,
@@ -2891,7 +2879,7 @@
     {
       "description" : "black fish with white dots",
       "final" : {
-        "confidence" : 0.455,
+        "confidence" : 0.456,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Clown triggerfish"
@@ -2931,7 +2919,7 @@
         },
         {
           "answer" : "Hand to forearm length",
-          "confidence" : 0.368,
+          "confidence" : 0.369,
           "expectedBits" : 0.283,
           "positionAmongAll" : 1,
           "question" : "About how long was it?",
@@ -2943,7 +2931,7 @@
         },
         {
           "answer" : "On its side",
-          "confidence" : 0.455,
+          "confidence" : 0.456,
           "expectedBits" : 0.308,
           "positionAmongAll" : 1,
           "question" : "Where were the spots?",
@@ -2955,7 +2943,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.455,
+          "confidence" : 0.456,
           "expectedBits" : 0.169,
           "positionAmongAll" : 1,
           "question" : "What shape was the end of its tail?",
@@ -3259,7 +3247,7 @@
         },
         {
           "answer" : "Black",
-          "confidence" : 0.439,
+          "confidence" : 0.44,
           "expectedBits" : 0.547,
           "positionAmongAll" : 19,
           "question" : "What colour were the stripes?",
@@ -3757,7 +3745,7 @@
         },
         {
           "answer" : "Patches or blotches",
-          "confidence" : 0.49,
+          "confidence" : 0.491,
           "expectedBits" : 0.183,
           "positionAmongAll" : 2,
           "question" : "What markings did it have?",
@@ -4158,7 +4146,7 @@
         },
         {
           "answer" : "Yellow",
-          "confidence" : 0.564,
+          "confidence" : 0.563,
           "expectedBits" : 0.47,
           "positionAmongAll" : 3,
           "question" : "What colour was its tail?",
@@ -4300,7 +4288,7 @@
     {
       "description" : "tiny fish hovering over the sand, half white half red",
       "final" : {
-        "confidence" : 0.397,
+        "confidence" : 0.4,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Fire goby"
@@ -4340,7 +4328,7 @@
         },
         {
           "answer" : "With one other",
-          "confidence" : 0.397,
+          "confidence" : 0.4,
           "expectedBits" : 0.108,
           "positionAmongAll" : 1,
           "question" : "Was it alone?",
@@ -4361,14 +4349,14 @@
     {
       "description" : "thin blue fish hovering in a pair",
       "final" : {
-        "confidence" : 0.451,
+        "confidence" : 0.453,
         "positionAmongAll" : 2,
         "rank" : 2,
         "top" : "Blacktail goby"
       },
       "id" : "guided-054",
       "initial" : {
-        "confidence" : 0.346,
+        "confidence" : 0.348,
         "positionAmongAll" : 6,
         "rank" : 6,
         "shown" : 10,
@@ -4377,8 +4365,8 @@
       "questions" : [
         {
           "answer" : "Black",
-          "confidence" : 0.4,
-          "expectedBits" : 0.443,
+          "confidence" : 0.402,
+          "expectedBits" : 0.442,
           "positionAmongAll" : 3,
           "question" : "What colour was its tail?",
           "rank" : 3,
@@ -4389,7 +4377,7 @@
         },
         {
           "answer" : "Shorter than my hand",
-          "confidence" : 0.447,
+          "confidence" : 0.449,
           "expectedBits" : 0.242,
           "positionAmongAll" : 2,
           "question" : "About how long was it?",
@@ -4401,7 +4389,7 @@
         },
         {
           "answer" : "No clear markings",
-          "confidence" : 0.447,
+          "confidence" : 0.449,
           "expectedBits" : 0.138,
           "positionAmongAll" : 2,
           "question" : "What markings did it have?",
@@ -4413,7 +4401,7 @@
         },
         {
           "answer" : "On the reef",
-          "confidence" : 0.451,
+          "confidence" : 0.453,
           "expectedBits" : 0.11,
           "positionAmongAll" : 2,
           "question" : "Where was it?",
@@ -4425,7 +4413,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.451,
+          "confidence" : 0.453,
           "expectedBits" : 0.102,
           "positionAmongAll" : 2,
           "question" : "What shape was the end of its tail?",
@@ -4583,7 +4571,7 @@
         {
           "answer" : "Long and pointed",
           "confidence" : 0.582,
-          "expectedBits" : 0.123,
+          "expectedBits" : 0.122,
           "positionAmongAll" : 3,
           "question" : "What was its nose like?",
           "rank" : 3,
@@ -4595,7 +4583,7 @@
         {
           "answer" : "Stripes or bars",
           "confidence" : 0.58,
-          "expectedBits" : 0.097,
+          "expectedBits" : 0.095,
           "positionAmongAll" : 2,
           "question" : "What markings did it have?",
           "rank" : 2,
@@ -4762,14 +4750,14 @@
       "description" : "small creature with long antennae",
       "final" : {
         "confidence" : 0.458,
-        "positionAmongAll" : 8,
-        "rank" : 8,
+        "positionAmongAll" : 7,
+        "rank" : 7,
         "top" : "Small European locust lobster"
       },
       "id" : "guided-059",
       "initial" : {
         "confidence" : 0,
-        "positionAmongAll" : 12,
+        "positionAmongAll" : 7,
         "rank" : null,
         "shown" : 0,
         "top" : "none"
@@ -4778,8 +4766,8 @@
         {
           "answer" : "Something with a shell, legs or arms, or a soft body",
           "confidence" : 0,
-          "expectedBits" : 0.556,
-          "positionAmongAll" : 12,
+          "expectedBits" : 0.557,
+          "positionAmongAll" : 7,
           "question" : "Which was it most like?",
           "rank" : null,
           "shown" : 0,
@@ -4790,8 +4778,8 @@
         {
           "answer" : "Brown",
           "confidence" : 0.391,
-          "expectedBits" : 0.608,
-          "positionAmongAll" : 24,
+          "expectedBits" : 0.616,
+          "positionAmongAll" : 19,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
@@ -4802,10 +4790,10 @@
         {
           "answer" : "On the reef",
           "confidence" : 0.346,
-          "expectedBits" : 0.167,
-          "positionAmongAll" : 13,
+          "expectedBits" : 0.163,
+          "positionAmongAll" : 9,
           "question" : "Where was it?",
-          "rank" : null,
+          "rank" : 9,
           "shown" : 10,
           "top" : "Small European locust lobster",
           "topic" : "place",
@@ -4814,10 +4802,10 @@
         {
           "answer" : "Legs or claws",
           "confidence" : 0.43,
-          "expectedBits" : 0.154,
-          "positionAmongAll" : 14,
+          "expectedBits" : 0.155,
+          "positionAmongAll" : 10,
           "question" : "What did you notice about its body?",
-          "rank" : null,
+          "rank" : 10,
           "shown" : 10,
           "top" : "Small European locust lobster",
           "topic" : "bodyPlan",
@@ -4826,10 +4814,10 @@
         {
           "answer" : "Spots",
           "confidence" : 0.458,
-          "expectedBits" : 0.14,
-          "positionAmongAll" : 8,
+          "expectedBits" : 0.149,
+          "positionAmongAll" : 7,
           "question" : "What markings did it have?",
-          "rank" : 8,
+          "rank" : 7,
           "shown" : 10,
           "top" : "Small European locust lobster",
           "topic" : "markings",
@@ -4887,7 +4875,7 @@
         {
           "answer" : "Up to the length of my arm",
           "confidence" : 0.572,
-          "expectedBits" : 0.125,
+          "expectedBits" : 0.124,
           "positionAmongAll" : 1,
           "question" : "About how long was it?",
           "rank" : 1,
@@ -4907,7 +4895,7 @@
     {
       "description" : "a turtle eating seagrass",
       "final" : {
-        "confidence" : 0.579,
+        "confidence" : 0.578,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Green Sea Turtle"
@@ -4923,7 +4911,7 @@
       "questions" : [
         {
           "answer" : "Brown",
-          "confidence" : 0.539,
+          "confidence" : 0.54,
           "expectedBits" : 0.561,
           "positionAmongAll" : 1,
           "question" : "What was the main colour of its body?",
@@ -4935,7 +4923,7 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.539,
+          "confidence" : 0.54,
           "expectedBits" : 0.165,
           "positionAmongAll" : 1,
           "question" : "What markings did it have?",
@@ -4947,7 +4935,7 @@
         },
         {
           "answer" : "Longer than my arm",
-          "confidence" : 0.579,
+          "confidence" : 0.578,
           "expectedBits" : 0.127,
           "positionAmongAll" : 1,
           "question" : "About how long was it?",
@@ -4968,7 +4956,7 @@
     {
       "description" : "octopus",
       "final" : {
-        "confidence" : 0.547,
+        "confidence" : 0.532,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Big blue octopus"
@@ -4985,7 +4973,7 @@
         {
           "answer" : "Brown",
           "confidence" : 0.499,
-          "expectedBits" : 0.55,
+          "expectedBits" : 0.617,
           "positionAmongAll" : 1,
           "question" : "What was the main colour of its body?",
           "rank" : 1,
@@ -4995,21 +4983,9 @@
           "wrong" : false
         },
         {
-          "answer" : "Hand to forearm length",
-          "confidence" : 0.523,
-          "expectedBits" : 0.383,
-          "positionAmongAll" : 1,
-          "question" : "About how long was it?",
-          "rank" : 1,
-          "shown" : 10,
-          "top" : "Big blue octopus",
-          "topic" : "size",
-          "wrong" : false
-        },
-        {
           "answer" : "Not sure",
-          "confidence" : 0.523,
-          "expectedBits" : 0.213,
+          "confidence" : 0.499,
+          "expectedBits" : 0.29,
           "positionAmongAll" : 1,
           "question" : "What markings did it have?",
           "rank" : 1,
@@ -5019,21 +4995,21 @@
           "wrong" : false
         },
         {
-          "answer" : "Alone",
-          "confidence" : 0.544,
-          "expectedBits" : 0.147,
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.523,
+          "expectedBits" : 0.154,
           "positionAmongAll" : 1,
-          "question" : "Was it alone?",
+          "question" : "About how long was it?",
           "rank" : 1,
           "shown" : 10,
           "top" : "Big blue octopus",
-          "topic" : "company",
+          "topic" : "size",
           "wrong" : false
         },
         {
           "answer" : "On the reef",
-          "confidence" : 0.547,
-          "expectedBits" : 0.103,
+          "confidence" : 0.532,
+          "expectedBits" : 0.124,
           "positionAmongAll" : 1,
           "question" : "Where was it?",
           "rank" : 1,
@@ -5107,7 +5083,7 @@
         {
           "answer" : "Something with a shell, legs or arms, or a soft body",
           "confidence" : 0.323,
-          "expectedBits" : 1.281,
+          "expectedBits" : 1.275,
           "positionAmongAll" : 2,
           "question" : "Which was it most like?",
           "rank" : 2,
@@ -5119,7 +5095,7 @@
         {
           "answer" : "None of these",
           "confidence" : 0.323,
-          "expectedBits" : 0.3,
+          "expectedBits" : 0.345,
           "positionAmongAll" : 2,
           "question" : "What did you notice about its body?",
           "rank" : 2,
@@ -5131,7 +5107,7 @@
         {
           "answer" : "No clear markings",
           "confidence" : 0.323,
-          "expectedBits" : 0.177,
+          "expectedBits" : 0.185,
           "positionAmongAll" : 2,
           "question" : "What markings did it have?",
           "rank" : 2,
@@ -5143,7 +5119,7 @@
         {
           "answer" : "Hand to forearm length",
           "confidence" : 0.381,
-          "expectedBits" : 0.119,
+          "expectedBits" : 0.121,
           "positionAmongAll" : 2,
           "question" : "About how long was it?",
           "rank" : 2,
@@ -5163,15 +5139,15 @@
     {
       "description" : "big shell on the sand",
       "final" : {
-        "confidence" : 0.496,
+        "confidence" : 0.498,
         "positionAmongAll" : 2,
         "rank" : 2,
         "top" : "Trumpet shell"
       },
       "id" : "guided-065",
       "initial" : {
-        "confidence" : 0.372,
-        "positionAmongAll" : 33,
+        "confidence" : 0.375,
+        "positionAmongAll" : 35,
         "rank" : null,
         "shown" : 10,
         "top" : "Green Sea Turtle"
@@ -5179,9 +5155,9 @@
       "questions" : [
         {
           "answer" : "Brown",
-          "confidence" : 0.399,
-          "expectedBits" : 1.001,
-          "positionAmongAll" : 20,
+          "confidence" : 0.402,
+          "expectedBits" : 0.985,
+          "positionAmongAll" : 22,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
@@ -5191,8 +5167,8 @@
         },
         {
           "answer" : "Hand to forearm length",
-          "confidence" : 0.434,
-          "expectedBits" : 0.301,
+          "confidence" : 0.437,
+          "expectedBits" : 0.295,
           "positionAmongAll" : 5,
           "question" : "About how long was it?",
           "rank" : 5,
@@ -5203,8 +5179,8 @@
         },
         {
           "answer" : "Something with a shell, legs or arms, or a soft body",
-          "confidence" : 0.439,
-          "expectedBits" : 0.287,
+          "confidence" : 0.441,
+          "expectedBits" : 0.279,
           "positionAmongAll" : 4,
           "question" : "Which was it most like?",
           "rank" : 4,
@@ -5215,8 +5191,8 @@
         },
         {
           "answer" : "Crawling or walking",
-          "confidence" : 0.496,
-          "expectedBits" : 0.133,
+          "confidence" : 0.498,
+          "expectedBits" : 0.148,
           "positionAmongAll" : 2,
           "question" : "What was it doing?",
           "rank" : 2,
@@ -5227,8 +5203,8 @@
         },
         {
           "answer" : "Not sure",
-          "confidence" : 0.496,
-          "expectedBits" : 0.102,
+          "confidence" : 0.498,
+          "expectedBits" : 0.097,
           "positionAmongAll" : 2,
           "question" : "What markings did it have?",
           "rank" : 2,
@@ -5789,15 +5765,15 @@
     {
       "description" : "big shark with spots",
       "final" : {
-        "confidence" : 0.543,
-        "positionAmongAll" : 28,
+        "confidence" : 0.607,
+        "positionAmongAll" : 38,
         "rank" : null,
-        "top" : "Smooth-hound"
+        "top" : "Piked dogfish"
       },
       "id" : "guided-073",
       "initial" : {
         "confidence" : 0.525,
-        "positionAmongAll" : 53,
+        "positionAmongAll" : 54,
         "rank" : null,
         "shown" : 10,
         "top" : "Oceanic whitetip shark"
@@ -5805,9 +5781,9 @@
       "questions" : [
         {
           "answer" : "Grey or silver",
-          "confidence" : 0.532,
-          "expectedBits" : 0.571,
-          "positionAmongAll" : 55,
+          "confidence" : 0.533,
+          "expectedBits" : 0.562,
+          "positionAmongAll" : 56,
           "question" : "What was the main colour of its body?",
           "rank" : null,
           "shown" : 10,
@@ -5817,9 +5793,9 @@
         },
         {
           "answer" : "White",
-          "confidence" : 0.577,
-          "expectedBits" : 0.313,
-          "positionAmongAll" : 29,
+          "confidence" : 0.574,
+          "expectedBits" : 0.297,
+          "positionAmongAll" : 31,
           "question" : "What colour were the spots?",
           "rank" : null,
           "shown" : 10,
@@ -5829,9 +5805,9 @@
         },
         {
           "answer" : "On sand",
-          "confidence" : 0.595,
-          "expectedBits" : 0.226,
-          "positionAmongAll" : 39,
+          "confidence" : 0.593,
+          "expectedBits" : 0.227,
+          "positionAmongAll" : 42,
           "question" : "Where was it?",
           "rank" : null,
           "shown" : 10,
@@ -5840,32 +5816,32 @@
           "wrong" : true
         },
         {
+          "answer" : "Long and slender",
+          "confidence" : 0.607,
+          "expectedBits" : 0.149,
+          "positionAmongAll" : 38,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Piked dogfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
           "answer" : "Not sure",
-          "confidence" : 0.595,
-          "expectedBits" : 0.122,
-          "positionAmongAll" : 39,
+          "confidence" : 0.607,
+          "expectedBits" : 0.117,
+          "positionAmongAll" : 38,
           "question" : "What was its nose like?",
           "rank" : null,
           "shown" : 10,
           "top" : "Piked dogfish",
           "topic" : "snout",
           "wrong" : false
-        },
-        {
-          "answer" : "Alone",
-          "confidence" : 0.543,
-          "expectedBits" : 0.094,
-          "positionAmongAll" : 28,
-          "question" : "Was it alone?",
-          "rank" : null,
-          "shown" : 10,
-          "top" : "Smooth-hound",
-          "topic" : "company",
-          "wrong" : false
         }
       ],
       "species" : "Rhincodon typus",
-      "stop" : "limitReached",
+      "stop" : "notRecorded",
       "tags" : [
         "wrong"
       ]
@@ -5873,7 +5849,7 @@
     {
       "description" : "yellow fish with a long nose",
       "final" : {
-        "confidence" : 0.497,
+        "confidence" : 0.496,
         "positionAmongAll" : 1,
         "rank" : 1,
         "top" : "Forcepsfish"
@@ -5925,26 +5901,14 @@
         },
         {
           "answer" : "With one other",
-          "confidence" : 0.494,
-          "expectedBits" : 0.127,
+          "confidence" : 0.496,
+          "expectedBits" : 0.118,
           "positionAmongAll" : 1,
           "question" : "Was it alone?",
           "rank" : 1,
           "shown" : 10,
           "top" : "Forcepsfish",
           "topic" : "company",
-          "wrong" : false
-        },
-        {
-          "answer" : "On the reef",
-          "confidence" : 0.497,
-          "expectedBits" : 0.091,
-          "positionAmongAll" : 1,
-          "question" : "Where was it?",
-          "rank" : 1,
-          "shown" : 10,
-          "top" : "Forcepsfish",
-          "topic" : "place",
           "wrong" : false
         }
       ],
@@ -6226,8 +6190,8 @@
   "schemaVersion" : 1,
   "suiteID" : "guided-scenarios.v1",
   "summary" : {
-    "averageQuestions" : 4.64,
-    "averageTaps" : 4.76,
+    "averageQuestions" : 4.61,
+    "averageTaps" : 4.72,
     "improved" : [
       "guided-002",
       "guided-003",
@@ -6284,16 +6248,16 @@
       "top10" : 34
     },
     "refined" : {
-      "top1" : 33,
+      "top1" : 34,
       "top3" : 51,
       "top5" : 59,
       "top10" : 65
     },
     "scenarios" : 80,
     "searchAndQuestionMs" : {
-      "maximum" : 188.23,
-      "median" : 69.69,
-      "p95" : 121
+      "maximum" : 221.36,
+      "median" : 74.37,
+      "p95" : 121.5
     },
     "stops" : {
       "limitReached" : 53,

@@ -107,6 +107,10 @@ struct VisualPictogram: Sendable, Equatable {
         "shrimp": .init(line: "M 8 13 C 15 6 28 6 35 13 C 41 20 38 28 32 31 L 28 27 C 32 24 31 20 28 18 C 22 14 15 18 8 13 Z M 8 13 C 4 9 6 3 14 2 M 8 13 C 2 13 0 8 4 4 M 16 15.5 L 14 22 M 20 15.5 L 18.5 23 M 24 16 L 23 24 M 32 31 L 34 35 M 32 31 L 27 34 M 27 8 L 25 15.5 M 33 11.5 L 29 17.5", fill: "O 12.5 11.5 1.1"),
         "snail": .init(line: snail),
         "clam": .init(line: "M 5 20 C 8 5 40 5 43 20 Z M 5 20 C 10 33 38 33 43 20 M 24 20 L 24 9 M 24 20 L 16 10.5 M 24 20 L 32 10.5 M 24 20 L 10 14 M 24 20 L 38 14"),
+        "roundDisc": .init(line: "E 24 14 15 11.5 M 22.5 25.5 L 24 35 L 25.5 25.5", fill: "O 20 9.5 1.2 O 28 9.5 1.2"),
+        "diamondDisc": .init(line: "M 24 2 L 42 15 L 27 27 L 21 27 L 6 15 Z M 23 27 L 24 35 L 25 27", fill: "O 21 11 1.2 O 27 11 1.2"),
+        "wideDisc": .init(line: "M 24 9 C 32 10 40 13 47 19 C 39 20 32 22 26 25 L 22 25 C 16 22 9 20 1 19 C 8 13 16 10 24 9 Z M 24 25 L 24 30", fill: "O 21 13.5 1.1 O 27 13.5 1.1"),
+        "ear": .init(line: "M 7 20 C 7 7 34 3 42 14 C 46 24 32 32 20 31 C 12 30 7 26 7 20 Z M 13 22 C 13 27 20 26 19 22 C 18 19 14 19 13 22", fill: "O 40 18 1.3 O 37 22.5 1.4 O 33 26 1.4 O 28.5 28 1.3"),
     ]
 
     // MARK: Markings
@@ -166,6 +170,19 @@ struct VisualPictogram: Sendable, Equatable {
         "shell": .init(line: "M 5 26 C 7 5 41 5 43 26 Z M 13 26 L 17 13 L 31 13 L 35 26 M 17 13 L 14 9.5 M 31 13 L 34 9.5 M 24 13 L 24 7"),
         "flippers": .init(base: "E 24 18 9 11", line: "M 31 11 C 36 4 42 4 46 9 C 42 13 37 15 33 15.5 M 17 11 C 12 4 6 4 2 9 C 6 13 11 15 15 15.5 M 30 26 C 34 28 36 31 35 34 C 31 34 28 31 27 28.5 M 18 26 C 14 28 12 31 13 34 C 17 34 20 31 21 28.5"),
         "frill": .init(base: "E 23 18 12 5.5 M 35 16 L 45 14 M 35 20 L 45 22", line: "M 36 11 C 33 6 31 11 28 8 C 25 4 23 9 20 6.5 C 17 4 15 10 12 9 C 8 9 9 14 6 15 C 4 17 4 19 6 21 C 9 22 8 27 12 27 C 15 26 17 32 20 29.5 C 23 27 25 32 28 28 C 31 25 33 30 36 25"),
+        "shortTail": .init(base: "E 24 14 15 11.5 O 20 9.5 1 O 28 9.5 1", bold: "M 24 25.5 L 24 31"),
+        "tailFlap": .init(base: "M 2 6 C 10 7 15 11 17 16 C 15 21 10 25 2 26", line: "M 17 16 L 46 16 M 23 16 C 26 25 34 27 41 16"),
+        "projectingHead": .init(base: "M 18 14 C 10 16 5 20 2 25 C 12 24 18 27 22 32 L 26 32 C 30 27 36 24 46 25 C 43 20 38 16 30 14", line: "M 18 14 C 17 5 20 2 24 2 C 28 2 31 5 30 14", fill: "O 18.5 9 1.2 O 29.5 9 1.2"),
+        "thorny": .init(base: "M 24 2 L 42 15 L 27 27 L 21 27 L 6 15 Z M 24 27 L 24 35", fill: "M 22 12 L 24 7 L 26 12 Z M 22 18 L 24 13 L 26 18 Z M 22 24 L 24 19 L 26 24 Z M 22.5 30 L 24 25 L 25.5 30 Z"),
+        "equalDorsals": .init(base: "M 2 22 C 11 13 26 13 37 20 L 45 9 L 42 21.5 L 45 28 L 37 23.5 C 26 28 11 28 2 22 Z", fill: "M 14 15.7 L 19 6 L 21 14.8 Z M 26 16 L 31 6.5 L 33 18 Z"),
+        "smallSecondDorsal": .init(base: "M 2 22 C 11 13 26 13 37 20 L 45 9 L 42 21.5 L 45 28 L 37 23.5 C 26 28 11 28 2 22 Z M 14 15.7 L 19 5 L 22 14.8", fill: "M 29.5 16.8 L 33 12.5 L 33.5 18 Z"),
+        "transparent": .init(base: "M 2 10 L 46 10 M 2 18 L 46 18 M 2 26 L 46 26", line: fish, fill: fishEye),
+        "decorated": .init(base: crab, line: "M 18 15.5 C 15 10 20 8 17 3 M 24 14.5 C 21 9 27 7 24 1 M 30 15.5 C 28 10 33 8 30 3 M 21 15 C 20 12 22 11 20 8 M 27 15 C 26 12 29 11 27 8"),
+        "longLegs": .init(base: "E 24 15 10 6.5", line: "M 15 12 L 7 4 L 2 14 M 14 15 L 5 11 L 2 24 M 15 18 L 8 18 L 5 33 M 17 20 L 13 25 L 14 34 M 33 12 L 41 4 L 46 14 M 34 15 L 43 11 L 46 24 M 33 18 L 40 18 L 43 33 M 31 20 L 35 25 L 34 34"),
+        "paddleLegs": .init(base: "E 24 15 10 6.5 M 15 12 L 7 8 L 3 13 M 33 12 L 41 8 L 45 13", line: "M 16 19 L 10 23 M 32 19 L 38 23", fill: "E 7 27 4 5.5 E 41 27 4 5.5"),
+        "longClaws": .init(base: "E 24 24 10 6.5 M 15 27 L 7 31 M 33 27 L 41 31", line: "M 17 19 L 8 16 L 5 3 M 8 16 L 10 4 M 31 19 L 40 16 L 43 3 M 40 16 L 38 4"),
+        "stalkedEyes": .init(base: "M 8 22 L 40 22 L 36 33 L 12 33 Z", line: "M 18 22 L 16 10 M 30 22 L 32 10", fill: "E 16 7 2.6 4 E 32 7 2.6 4"),
+        "bumpy": .init(line: "M 4 28 C 4 22 8 21 9 23 C 9 14 16 13 16 20 C 17 9 25 9 25 19 C 27 11 34 13 33 21 C 36 17 42 20 43 28", fill: "O 12 27 1.4 O 20 25 1.4 O 28 26 1.4 O 36 27 1.4"),
     ]
 
     // MARK: Size, place, behaviour and depth

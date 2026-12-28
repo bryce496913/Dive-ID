@@ -5,7 +5,7 @@ import XCTest
 /// Runs the same sessions with several ways of choosing questions and weighing answers.
 ///
 /// Nothing here runs unless DIVEID_GUIDED_COMPARE names a report. DIVEID_GUIDED_SUITES picks from
-/// `known` (the 80 sessions of CC-007), `development`, `fins`, `check`, `catalogue-development` and
+/// `known` (the 80 sessions of CC-007), `development`, `fins`, `others`, `check`, `others-check`, `catalogue-development` and
 /// `catalogue-check`; DIVEID_GUIDED_POLICIES picks from `policies`.
 /// Check suites report totals only, so nobody can tune on a single case of theirs.
 /// Data/Evaluation/GuidedProtocol.v2.json says what each suite is for.
@@ -17,6 +17,8 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static let policies: [String: @Sendable () -> EvidenceIdentificationEngine] = [
         "CC-007A": { EvidenceIdentificationEngine(refining: .cc007A) },
         "CC-007B": { EvidenceIdentificationEngine() },
+        // The current engine without the questions CC-007E added for sharks, rays and invertebrates.
+        "old-questions": { var service = IdentificationRefinementService(); service.omitted = [.discShape, .tailLength, .tailMarks, .width, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .shellKind, .skin]; return EvidenceIdentificationEngine(refining: service) },
         // One part at a time, each added to CC-007A.
         "coverage": { engine { $0.weighing.comparesWithLikely = true; $0.weighing.ignoresSilence = true } },
         "utility": { engine { $0.usesAgreement = true; $0.looksAhead = 0.5; $0.repetitionCost = 0.6; $0.knowsGroupShape = true } },
@@ -34,7 +36,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static func engine(_ text: String) -> (@Sendable () -> EvidenceIdentificationEngine)? {
         if let known = policies[text] { return known }
         guard let colon = text.firstIndex(of: ":") else { return nil }
-        var service = IdentificationRefinementService()
+        var service = IdentificationRefinementService(), weights = EvidenceWeights.standard
         for pair in text[text.index(after: colon)...].split(separator: ";") {
             let parts = pair.split(separator: "=")
             guard parts.count == 2, let value = Double(parts[1]) else { return nil }
@@ -56,14 +58,18 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             case "known": service.minimumKnown = value
             case "noFinColour": if value > 0 { service.omitted.insert(.finColor) }
             case "noFinTips": if value > 0 { service.omitted.insert(.finTips) }
+            case "unsure": service.afterUnsure = value
             case "finKnown": service.minimumKnownFins = value
             case "n": service.considered = Int(value)
             case "t": service.temperature = value
+            // One of these per run: kept totals don't know the weights they were made with.
+            case "renown": weights.renown = value
+            case "familiarity": weights.familiarity = value
             default: return nil
             }
         }
-        let chosen = service
-        return { EvidenceIdentificationEngine(refining: chosen) }
+        let chosen = service, ranker = SpeciesEvidenceRanker(weights: weights)
+        return { EvidenceIdentificationEngine(ranker: ranker, refining: chosen) }
     }
 
     func testComparePolicies() async throws {
@@ -79,7 +85,10 @@ final class GuidedPolicyComparisonTests: XCTestCase {
                     let outcomes = try await Self.outcomes(suite, engine)
                     let summary = Self.summary(outcomes)
                     FileHandle.standardError.write(Data("GUIDED \(suite.name) \(policy) \(Self.line(summary))\n".utf8))
+                    // By kind of animal too, still as totals.
+                    let groups = Dictionary(grouping: outcomes) { $0.scenario.tags.dropFirst().first ?? "" }.mapValues(Self.summary)
                     var result: [String: Any] = ["suite": suite.name, "policy": policy, "summary": summary]
+                    if suite.name.hasPrefix("others") { result["groups"] = groups; for (name, value) in groups.sorted(by: { $0.key < $1.key }) { FileHandle.standardError.write(Data("  \(name) \(Self.line(value))\n".utf8)) } }
                     if !suite.isFrozen { result["sessions"] = outcomes.map(Self.json) }
                     results.append(result)
                 }
@@ -114,7 +123,9 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         case "known": return try written("GuidedScenarios.v1", isFrozen: false)
         case "development": return try written("GuidedDevelopment.v2", isFrozen: false)
         case "fins": return try written("GuidedFins.v1", isFrozen: false)
+        case "others": return try written("GuidedOthers.v1", isFrozen: false)
         case "check": return try written("GuidedCheck.v2", isFrozen: true)
+        case "others-check": return try written("GuidedOthersCheck.v1", isFrozen: true)
         case "catalogue-development", "catalogue-check", "catalogue-check-2": return catalogue(name, pack: pack)
         default: XCTFail("no suite \(name)"); return []
         }
