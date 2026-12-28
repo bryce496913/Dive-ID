@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "daf20d11-46d1-56f0-927d-b6da5af009fa",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "daf20d11-46d1-56f0-927d-b6da5af009fa",
+    "assetID": "illus:daf20d11-46d1-56f0-927d-b6da5af009fa:adult:lateral",
+    "scientificName": "Centropyge loriculus",
+    "commonName": "Flame angel",
+    "master": "Reports/IllustrationReview/CX-008/034/daf20d11-46d1-56f0-927d-b6da5af009fa/native.png",
+    "nativeSHA256": "c31e91601eecf94d44a762b593a9bc74f0b1de9eaa318217696457668c04c9e4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spacing of bars, translucent tail and blue fin streaks for geographic form."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/034/daf20d11-46d1-56f0-927d-b6da5af009fa/generation.json",
+    "generationSHA256": "28a19285b49c8a117966ceaad093469336a4a75f7fa89879ada3e0c0ad3796c6",
+    "origin": "Reports/IllustrationReview/CX-008/034/daf20d11-46d1-56f0-927d-b6da5af009fa/generation.json",
+    "originSHA256": "28a19285b49c8a117966ceaad093469336a4a75f7fa89879ada3e0c0ad3796c6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "76c5ba1e505db7098317bbdb1183e578a16e32ef6d269208dfa81504487093f4",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1510,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 719,
+  "path": "display/daf20d11-46d1-56f0-927d-b6da5af009fa-illus-adult-lateral-r1.webp",
+  "bytes": 165686,
+  "format": "webp",
+  "sha256": "78ad74288ee9c315d1affe35cc0e257c319300f48ce7ceab47f4cc7e95d50d2b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          673
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8720445062586927
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          76,
+          80,
+          973,
+          640
+        ],
+        "margins": [
+          76,
+          80,
+          51,
+          79
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7788595271210014
+        ],
+        "centerOffset": [
+          12.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          81,
+          973,
+          639
+        ],
+        "margins": [
+          77,
+          81,
+          51,
+          80
+        ],
+        "occupancy": [
+          0.875,
+          0.7760778859527121
+        ],
+        "centerOffset": [
+          13.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 208,
+    "outsideLargest": 824,
+    "enclosedTransparent": 2455,
+    "faint": 8666,
+    "possibleMatte": 2497
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3159,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:10:03.219778+00:00"
+}
