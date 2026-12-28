@@ -167,6 +167,12 @@ Since CC-007 the results screen can ask one question at a time, chosen for the s
 An answer is read like the observations above, and then counts only as far as it sets a species apart from the other likely ones
 ([how](GUIDED_IDENTIFICATION.md#how-an-answer-is-weighed)). It is never added to the text. "Add Details" feeds the same reading. **Without answers, results are exactly what they were.**
 
+## Visual descriptions
+
+Since CC-007C a diver can tap what they saw instead of writing it. A choice holds the same observations the reader makes from words, and is
+weighed the same way. [Visual identification](VISUAL_IDENTIFICATION.md) lists what each choice means. **Ranking and written searches are unchanged.**
+The engine before this one, kept as the fallback, doesn't read choices.
+
 ## Results
 
 **Newest figures: [CC-007A](../Reports/Identification/CC-007A.md#description-search)**, the same engine with more evidence. Right species first in 77 of 90

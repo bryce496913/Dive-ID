@@ -145,6 +145,10 @@ need review. See [source review](Docs/CataloguePublicationReview.md).
   a time, chosen for the species still in the running, and update the list in place. Always
   optional, with Not sure and Skip; every answer can be changed or removed.
   [How it chooses, and how well it works](Docs/GUIDED_IDENTIFICATION.md).
+- **Build a Visual Description** (Home) identifies by tapping: animal, shape, colours, markings, features, size,
+  place, behaviour and depth. The choices are evidence for the same engine, never turned into text, and can be
+  combined with a written note and follow-up questions. Saved sightings, exports (CSV column `visual_description`)
+  and backups keep them. [What each choice means, and its limits](Docs/VISUAL_IDENTIFICATION.md).
 - **Dive Log** (Home → Dive Log, formerly Saved Identifications): dives newest first
   (date, site, region, maximum depth, sighting count, first illustration), then unassigned
   sightings. Add or edit a dive; only the date is required, and depth, temperature and
