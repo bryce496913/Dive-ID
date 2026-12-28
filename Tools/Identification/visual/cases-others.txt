@@ -1,0 +1,35 @@
+# CC-007E development: sharks, rays and invertebrates chosen from pictures. Same columns as cases-development.txt.
+# Written before the choices below existed in the builder (roundDisc, diamondDisc, wideDisc, ear, shortTail, tailFlap, thorny,
+# equalDorsals, projectingHead, transparent, decorated, longLegs, paddleLegs, bumpy) and before any run.
+o01 | shark tips | =Carcharhinus melanopterus | animal:shark body:gray mark:finEdge(black) place:reef | size=large company=alone,group snout=short backFinTip=dark tailEdge=dark place=reef,sand
+o02 | shark tips | =Triaenodon obesus | animal:shark body:gray mark:finEdge(white) place:hole | activity=resting size=large snout=short backFinTip=white company=group,alone
+o03 | shark | =Negaprion acutidens, Negaprion brevirostris | animal:shark body:yellow+brown feat:equalDorsals | snout=short size=large place=sand,reef finTips=none company=alone markings=plain
+o04 | shark pattern | =Stegostoma tigrinum | animal:shark body:yellow mark:spots(black) feat:longTail+ridges | place=sand activity=resting size=large whiskers=yes
+o05 | shark | =Nebrius ferrugineus, Ginglymostoma cirratum | animal:shark body:brown feat:barbels place:hole | size=large snout=short activity=resting,hiding company=group,alone markings=plain
+o06 | shark | =Scyliorhinus canicula, Scyliorhinus stellaris | animal:shark body:brown mark:spots(black) size:arm | activity=resting place=sand,seagrass snout=short spotCount=many
+o07 | shark | =Atelomycterus marmoratus | animal:shark body:black+white mark:blotches size:arm place:reef | activity=hiding,resting snout=short company=alone backFins=same
+o08 | shark | =Squalus acanthias | animal:shark body:gray mark:spots(white) feat:longSpines | size=medium,large place=water,sand snout=long company=group
+o09 | shark | =Alopias vulpinus, Alopias pelagicus, Alopias superciliosus | animal:shark feat:longTail place:openWater | bodyColor=blue,gray size=large snout=short markings=plain
+o10 | ray disc | =Hypanus americanus, Dasyatis pastinaca, Hypanus say | animal:ray shape:diamondDisc body:gray feat:longTail place:sand | activity=resting,buried markings=plain company=alone,group tailMarks=plain rough=no
+o11 | ray disc | =Taeniura lymma | animal:ray shape:roundDisc mark:spots(blue) | tailLength=short tailMarks=bands activity=resting,hiding place=reef,sand bodyColor=yellow,brown
+o12 | ray disc | =Taeniurops meyeni, Taeniurops grabatus | animal:ray shape:roundDisc body:gray+black mark:blotches feat:shortTail | tailMarks=dark size=large place=sand,reef activity=resting
+o13 | ray tail | =Pastinachus sephen | animal:ray body:gray feat:tailFlap | discShape=diamond,round size=large tailMarks=dark activity=resting markings=plain place=sand
+o14 | ray disc | =Gymnura altavela, Gymnura micrura, Gymnura poecilura | animal:ray shape:wideDisc body:brown feat:shortTail | place=sand activity=resting,buried tailMarks=bands
+o15 | ray head | =Aetobatus narinari, Aetobatus ocellatus | animal:ray mark:spots(white) feat:projectingHead+longTail | bodyColor=black,blue spotCount=many place=water company=alone,group
+o16 | ray thorns | =Raja clavata | animal:ray body:brown feat:thorny place:sand | discShape=diamond tailLength=short tailMarks=bands markings=spots,patches activity=resting
+o17 | ray pattern | =Raja undulata | animal:ray shape:diamondDisc body:brown mark:lines | spotColor=white tailLength=short place=sand activity=resting,buried
+o18 | ray disc | =Torpedo marmorata | animal:ray shape:roundDisc body:brown mark:blotches feat:shortTail size:forearm | activity=resting,buried place=sand,seagrass tailMarks=plain
+o19 | ray | =Rhynchobatus djiddensis | animal:ray shape:guitar mark:spots(white) | bodyColor=gray,brown size=large snout=long place=sand activity=resting
+o20 | ray manta | =Mobula birostris, Mobula alfredi | animal:ray shape:wideDisc body:black feat:horns size:person | place=water company=alone,group
+o21 | crustacean lobster | =Panulirus versicolor | animal:crustacean shape:lobster body:green+blue feat:antennae mark:bars(white) | claws=no size=small limbColor=blue,black,white limbBands=yes
+o22 | crustacean see-through | =Palaemon elegans, Palaemon serratus | animal:crustacean shape:shrimp feat:transparent mark:stripes | size=tiny limbColor=blue,yellow antennae=yes place=reef,seagrass
+o23 | crustacean decorated | =Maja squinado | animal:crustacean shape:crab feat:decorated+longLegs | bodyColor=red,orange,brown claws=yes size=small spines=yes place=reef,sand
+o24 | crustacean swimming | =Callinectes sapidus, Portunus pelagicus | animal:crustacean shape:crab feat:paddleLegs legs:blue | bodyColor=green,brown claws=yes size=small,tiny place=sand,seagrass
+o25 | crustacean spots | =Carpilius maculatus | animal:crustacean shape:crab mark:spots(red) | bodyColor=brown,orange claws=yes size=tiny,small place=reef
+o26 | cephalopod | =Callistoctopus macropus | animal:octopus body:red mark:spots(white) | size=medium place=reef,sand skin=smooth company=alone
+o27 | cephalopod | =Sepia officinalis, Acanthosepion pharaonis | animal:cuttlefish body:brown mark:bars(white) feat:frill | size=small place=sand,reef activity=hovering
+o28 | cephalopod see-through | =Loligo vulgaris, Loligo forbesii, Sepioteuthis lessoniana, Doryteuthis pealeii | animal:squid feat:transparent do:group | bodyColor=red,white size=small place=water
+o29 | mollusc shell | =Haliotis rufescens, Haliotis tuberculata, Haliotis corrugata, Haliotis fulgens | animal:mollusk shape:ear place:rock | bodyColor=red,brown size=small
+o30 | mollusc shell | =Pecten maximus, Pecten jacobaeus | animal:mollusk shape:clam body:brown place:sand size:hand | shellKind=halves
+o31 | cucumber | =Thelenota ananas | animal:cucumber body:orange feat:bumpy size:arm | place=sand,reef activity=resting markings=plain
+o32 | cucumber pattern | =Bohadschia argus | animal:cucumber body:brown mark:eyespot place:sand | size=small skin=smooth spotCount=many

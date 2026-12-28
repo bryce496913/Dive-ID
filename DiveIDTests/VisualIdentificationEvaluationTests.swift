@@ -168,6 +168,27 @@ final class VisualIdentificationEvaluationTests: XCTestCase {
         try (encoder.encode(report) + Data("\n".utf8)).write(to: URL(fileURLWithPath: path))
     }
 
+    /// CC-007E's sharks, rays and invertebrates. The check cases give totals only, whatever is printed.
+    func testSharksRaysAndInvertebratesFromChoicesToFinalMatches() async throws {
+        let pack = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global), fixture = try Self.fixture("VisualOthers.v1"), environment = ProcessInfo.processInfo.environment
+        for item in fixture.cases + (try Self.fixture("VisualOthersCheck.v1").cases) { XCTAssertFalse(item.visual.observations.isEmpty, item.id) }
+        let results = try await outcomes(fixture, pack), totals = Self.totals(results, groups: [:])
+        let encoder = JSONEncoder(); encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+        if environment["DIVEID_VISUAL_PRINT"] != nil {
+            for outcome in results {
+                print("OTHERS \(outcome.item.id) \(outcome.initialRank.map(String.init) ?? "-")→\(outcome.finalRank.map(String.init) ?? "-") [\(outcome.item.species.first ?? "?")] \(Self.shown(outcome.initial).map(\.name))\n      " + outcome.answers.map { "\($0.question) \($0.answer) (\($0.rank.map(String.init) ?? "-"))" }.joined(separator: " | ") + "\n      \(Self.shown(outcome.final).map(\.name))")
+            }
+        }
+        print("OTHERS development \(totals)")
+        guard let path = environment["DIVEID_VISUAL_OTHERS_REPORT"] else { return }
+        let check = try Self.fixture("VisualOthersCheck.v1"), checked = Self.totals(try await outcomes(check, pack), groups: [:])
+        print("OTHERS check \(checked)")
+        let report = Report(provenance: fixture.provenance, suites: [
+            .init(suiteID: fixture.suiteID, cases: results.count, totals: totals, typeTotals: nil, results: nil),
+            .init(suiteID: check.suiteID, cases: check.cases.count, totals: checked, typeTotals: nil, results: nil)])
+        try (encoder.encode(report) + Data("\n".utf8)).write(to: URL(fileURLWithPath: path))
+    }
+
     /// Prints how long a visit's steps take when DIVEID_VISUAL_PERF is set. Times depend on the
     /// machine, so none is asserted.
     func testHowLongAnUpdateTakes() async throws {

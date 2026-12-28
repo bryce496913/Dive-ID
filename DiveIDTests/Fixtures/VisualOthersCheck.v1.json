@@ -1,0 +1,1264 @@
+{
+ "schemaVersion": 1,
+ "suiteID": "visual-others-check.v1",
+ "provenance": "Written by an agent for CC-007E on 2026-12-28, before the choices it needs were added and before any run. No diver chose these. Expected animals and answers come from general field-guide knowledge, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+ "cases": [
+  {
+   "id": "p01",
+   "tags": [
+    "shark",
+    "tips"
+   ],
+   "species": [
+    "Carcharhinus albimarginatus"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "habitats": [
+     "wall"
+    ]
+   },
+   "truth": {
+    "size": [
+     "large"
+    ],
+    "backFinTip": [
+     "white"
+    ],
+    "tailEdge": [
+     "white"
+    ],
+    "company": [
+     "alone",
+     "group"
+    ],
+    "snout": [
+     "long",
+     "short"
+    ]
+   }
+  },
+  {
+   "id": "p02",
+   "tags": [
+    "shark",
+    "tips"
+   ],
+   "species": [
+    "Carcharhinus limbatus",
+    "Carcharhinus brevipinna"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "longSnout"
+    ],
+    "behaviors": [
+     "group"
+    ]
+   },
+   "truth": {
+    "size": [
+     "large"
+    ],
+    "place": [
+     "water"
+    ],
+    "backFinTip": [
+     "dark"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "p03",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Carcharhinus leucas"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "bigMouth"
+    ]
+   },
+   "truth": {
+    "snout": [
+     "short"
+    ],
+    "size": [
+     "large"
+    ],
+    "finTips": [
+     "none"
+    ],
+    "place": [
+     "sand",
+     "water"
+    ],
+    "company": [
+     "alone"
+    ]
+   }
+  },
+  {
+   "id": "p04",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Prionace glauca",
+    "Isurus oxyrinchus"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSnout"
+    ],
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "truth": {
+    "size": [
+     "large"
+    ],
+    "company": [
+     "alone"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "p05",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Chiloscyllium plagiosum"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     },
+     {
+      "pattern": "bars",
+      "colors": []
+     }
+    ],
+    "features": [
+     "barbels"
+    ]
+   },
+   "truth": {
+    "size": [
+     "medium"
+    ],
+    "activity": [
+     "resting",
+     "hiding"
+    ],
+    "place": [
+     "reef",
+     "sand"
+    ],
+    "backFins": [
+     "same"
+    ]
+   }
+  },
+  {
+   "id": "p06",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Sphyrna mokarran",
+    "Sphyrna lewini",
+    "Sphyrna zygaena"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "features": [
+     "hammerHead"
+    ],
+    "size": "person"
+   },
+   "truth": {
+    "bodyColor": [
+     "gray"
+    ],
+    "place": [
+     "water",
+     "sand"
+    ],
+    "company": [
+     "alone",
+     "group"
+    ]
+   }
+  },
+  {
+   "id": "p07",
+   "tags": [
+    "shark"
+   ],
+   "species": [
+    "Mustelus asterias"
+   ],
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "size": "metre"
+   },
+   "truth": {
+    "place": [
+     "sand"
+    ],
+    "spotCount": [
+     "many"
+    ],
+    "finTips": [
+     "none"
+    ],
+    "backFins": [
+     "same"
+    ]
+   }
+  },
+  {
+   "id": "p08",
+   "tags": [
+    "ray",
+    "disc"
+   ],
+   "species": [
+    "Neotrygon kuhlii"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "diamondDisc",
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "blue"
+      ]
+     },
+     {
+      "pattern": "mask",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "tailMarks": [
+     "bands"
+    ],
+    "activity": [
+     "resting",
+     "buried"
+    ],
+    "place": [
+     "sand"
+    ],
+    "size": [
+     "medium"
+    ]
+   }
+  },
+  {
+   "id": "p09",
+   "tags": [
+    "ray",
+    "disc"
+   ],
+   "species": [
+    "Pateobatis fai",
+    "Pateobatis jenkinsii"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "diamondDisc",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longTail"
+    ],
+    "size": "metre"
+   },
+   "truth": {
+    "markings": [
+     "plain"
+    ],
+    "place": [
+     "sand",
+     "reef"
+    ],
+    "tailMarks": [
+     "plain"
+    ],
+    "activity": [
+     "resting"
+    ]
+   }
+  },
+  {
+   "id": "p10",
+   "tags": [
+    "ray",
+    "head"
+   ],
+   "species": [
+    "Myliobatis aquila",
+    "Aetomylaeus bovinus"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "projectingHead",
+     "longTail"
+    ]
+   },
+   "truth": {
+    "markings": [
+     "plain"
+    ],
+    "place": [
+     "sand",
+     "water"
+    ],
+    "discShape": [
+     "diamond",
+     "wide"
+    ]
+   }
+  },
+  {
+   "id": "p11",
+   "tags": [
+    "ray",
+    "manta"
+   ],
+   "species": [
+    "Mobula alfredi",
+    "Mobula birostris"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "wideDisc",
+    "features": [
+     "horns"
+    ],
+    "behaviors": [
+     "group"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "black"
+    ],
+    "place": [
+     "reef",
+     "water"
+    ],
+    "size": [
+     "large"
+    ]
+   }
+  },
+  {
+   "id": "p12",
+   "tags": [
+    "ray",
+    "saw"
+   ],
+   "species": [
+    "Pristis zijsron",
+    "Pristis pristis"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "features": [
+     "saw"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "size": [
+     "large"
+    ],
+    "place": [
+     "sand"
+    ],
+    "activity": [
+     "resting"
+    ]
+   }
+  },
+  {
+   "id": "p13",
+   "tags": [
+    "ray",
+    "thorns"
+   ],
+   "species": [
+    "Rhina ancylostomus"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "guitar",
+    "features": [
+     "thorny"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "gray",
+     "blue"
+    ],
+    "size": [
+     "large"
+    ],
+    "snout": [
+     "short"
+    ],
+    "place": [
+     "sand"
+    ]
+   }
+  },
+  {
+   "id": "p14",
+   "tags": [
+    "ray",
+    "spots"
+   ],
+   "species": [
+    "Raja brachyura",
+    "Raja montagui"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "diamondDisc",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "shortTail"
+    ]
+   },
+   "truth": {
+    "spotCount": [
+     "many"
+    ],
+    "place": [
+     "sand"
+    ],
+    "activity": [
+     "resting",
+     "buried"
+    ]
+   }
+  },
+  {
+   "id": "p15",
+   "tags": [
+    "ray",
+    "eyespot"
+   ],
+   "species": [
+    "Leucoraja naevus",
+    "Beringraja binoculata",
+    "Dipturus batis"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "diamondDisc",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "eyespot",
+      "colors": [],
+      "place": "fins"
+     }
+    ]
+   },
+   "truth": {
+    "place": [
+     "sand"
+    ],
+    "activity": [
+     "resting"
+    ],
+    "tailLength": [
+     "short"
+    ],
+    "spotCount": [
+     "few"
+    ]
+   }
+  },
+  {
+   "id": "p16",
+   "tags": [
+    "ray",
+    "disc"
+   ],
+   "species": [
+    "Gymnura poecilura",
+    "Gymnura micrura"
+   ],
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "shape": "wideDisc",
+    "markings": [
+     {
+      "pattern": "rings",
+      "colors": [
+       "black",
+       "white"
+      ],
+      "place": "tail"
+     }
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "brown",
+     "gray"
+    ],
+    "tailLength": [
+     "short"
+    ],
+    "place": [
+     "sand"
+    ],
+    "activity": [
+     "buried",
+     "resting"
+    ]
+   }
+  },
+  {
+   "id": "p17",
+   "tags": [
+    "crustacean",
+    "lobster"
+   ],
+   "species": [
+    "Panulirus ornatus"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "features": [
+     "antennae"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue",
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white",
+       "black"
+      ],
+      "place": "legs"
+     }
+    ]
+   },
+   "truth": {
+    "claws": [
+     "no"
+    ],
+    "size": [
+     "small",
+     "medium"
+    ],
+    "place": [
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "p18",
+   "tags": [
+    "crustacean",
+    "lobster"
+   ],
+   "species": [
+    "Parribacus antarcticus",
+    "Scyllarides squammosus",
+    "Scyllarides latus"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "hand",
+    "habitats": [
+     "hole"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "brown",
+     "yellow"
+    ],
+    "claws": [
+     "no"
+    ],
+    "antennae": [
+     "no"
+    ],
+    "place": [
+     "reef"
+    ],
+    "size": [
+     "small"
+    ]
+   }
+  },
+  {
+   "id": "p19",
+   "tags": [
+    "crustacean",
+    "lobster"
+   ],
+   "species": [
+    "Homarus americanus",
+    "Homarus gammarus"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "features": [
+     "claws"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown",
+       "green"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "size": [
+     "small",
+     "medium"
+    ],
+    "place": [
+     "reef"
+    ],
+    "antennae": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "p20",
+   "tags": [
+    "crustacean",
+    "see-through"
+   ],
+   "species": [
+    "Palaemon serratus",
+    "Palaemon elegans"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "features": [
+     "transparent",
+     "antennae"
+    ],
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "red"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "tiny"
+    ],
+    "place": [
+     "reef",
+     "seagrass"
+    ],
+    "limbBands": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "id": "p21",
+   "tags": [
+    "crustacean"
+   ],
+   "species": [
+    "Carcinus maenas"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "finger",
+    "habitats": [
+     "rock"
+    ]
+   },
+   "truth": {
+    "claws": [
+     "yes"
+    ],
+    "limbColor": [
+     "green",
+     "orange"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "p22",
+   "tags": [
+    "crustacean"
+   ],
+   "species": [
+    "Scylla serrata",
+    "Scylla paramamosain",
+    "Scylla tranquebarica"
+   ],
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "habitats": [
+     "mangrove"
+    ],
+    "features": [
+     "claws"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "limbColor": [
+     "green",
+     "blue"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "p23",
+   "tags": [
+    "cephalopod"
+   ],
+   "species": [
+    "Callistoctopus ornatus"
+   ],
+   "visual": {
+    "animals": [
+     "octopus"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "medium"
+    ],
+    "place": [
+     "reef",
+     "sand"
+    ],
+    "skin": [
+     "smooth"
+    ]
+   }
+  },
+  {
+   "id": "p24",
+   "tags": [
+    "cephalopod"
+   ],
+   "species": [
+    "Eledone cirrhosa"
+   ],
+   "visual": {
+    "animals": [
+     "octopus"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "size": [
+     "small",
+     "medium"
+    ],
+    "place": [
+     "sand",
+     "reef"
+    ],
+    "markings": [
+     "plain"
+    ],
+    "skin": [
+     "smooth",
+     "bumps"
+    ]
+   }
+  },
+  {
+   "id": "p25",
+   "tags": [
+    "mollusc"
+   ],
+   "species": [
+    "Haliotis tuberculata",
+    "Haliotis rufescens",
+    "Haliotis corrugata",
+    "Haliotis fulgens"
+   ],
+   "visual": {
+    "animals": [
+     "mollusk"
+    ],
+    "shape": "ear"
+   },
+   "truth": {
+    "bodyColor": [
+     "green",
+     "red",
+     "brown"
+    ],
+    "size": [
+     "tiny"
+    ],
+    "place": [
+     "reef"
+    ]
+   }
+  },
+  {
+   "id": "p26",
+   "tags": [
+    "mollusc"
+   ],
+   "species": [
+    "Hexaplex trunculus",
+    "Bolinus brandaris"
+   ],
+   "visual": {
+    "animals": [
+     "mollusk"
+    ],
+    "shape": "snail",
+    "features": [
+     "longSpines"
+    ]
+   },
+   "truth": {
+    "bodyColor": [
+     "brown",
+     "white"
+    ],
+    "size": [
+     "tiny"
+    ],
+    "place": [
+     "reef",
+     "sand"
+    ]
+   }
+  },
+  {
+   "id": "p27",
+   "tags": [
+    "cucumber"
+   ],
+   "species": [
+    "Holothuria edulis"
+   ],
+   "visual": {
+    "animals": [
+     "cucumber"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black",
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "truth": {
+    "size": [
+     "small"
+    ],
+    "place": [
+     "reef",
+     "sand"
+    ],
+    "markings": [
+     "plain"
+    ],
+    "skin": [
+     "smooth",
+     "bumps"
+    ]
+   }
+  },
+  {
+   "id": "p28",
+   "tags": [
+    "cucumber"
+   ],
+   "species": [
+    "Stichopus herrmanni"
+   ],
+   "visual": {
+    "animals": [
+     "cucumber"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "bumpy"
+    ],
+    "size": "forearm"
+   },
+   "truth": {
+    "place": [
+     "sand",
+     "seagrass"
+    ],
+    "markings": [
+     "plain"
+    ]
+   }
+  },
+  {
+   "id": "p29",
+   "tags": [
+    "urchin"
+   ],
+   "species": [
+    "Mesocentrotus franciscanus"
+   ],
+   "visual": {
+    "animals": [
+     "urchin"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSpines"
+    ]
+   },
+   "truth": {
+    "size": [
+     "small",
+     "tiny"
+    ],
+    "place": [
+     "reef"
+    ],
+    "company": [
+     "group"
+    ]
+   }
+  },
+  {
+   "id": "p30",
+   "tags": [
+    "jellyfish"
+   ],
+   "species": [
+    "Pelagia noctiluca"
+   ],
+   "visual": {
+    "animals": [
+     "jellyfish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "purple"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": []
+     }
+    ]
+   },
+   "truth": {
+    "size": [
+     "tiny"
+    ],
+    "place": [
+     "water"
+    ],
+    "company": [
+     "group"
+    ]
+   }
+  }
+ ]
+}

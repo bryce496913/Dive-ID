@@ -2,7 +2,8 @@
 """Builds the guided-identification session fixtures from the text files beside this script.
 
   make_sessions.py           writes DiveIDTests/Fixtures/GuidedDevelopment.v2.json and GuidedCheck.v2.json
-                             and, for comparing questions about fins (CC-007D), GuidedFins.v1.json
+                             and, for comparing questions about fins (CC-007D), GuidedFins.v1.json,
+                             and, for sharks, rays and invertebrates (CC-007E), GuidedOthers.v1.json and GuidedOthersCheck.v1.json
   make_sessions.py --check   fails when a fixture is not what the text files say, or a frozen file changed
 
 The text files are easier to read and correct than the JSON. Docs/GUIDED_IDENTIFICATION.md#measure-it
@@ -13,7 +14,7 @@ import csv, hashlib, json, pathlib, re, sys
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 FIXTURES = ROOT / "DiveIDTests" / "Fixtures"
-PROTOCOL = ROOT / "Data" / "Evaluation" / "GuidedProtocol.v2.json"
+PROTOCOLS = [ROOT / "Data" / "Evaluation" / name for name in ("GuidedProtocol.v2.json", "OthersProtocol.v1.json")]
 COLORS = "black white gray brown red orange yellow green blue".split()
 CHOICES = {
     "animal": "fish sharkRay eel other".split(), "bodyPlan": "legs shell arms none".split(),
@@ -26,6 +27,10 @@ CHOICES = {
     "size": "tiny small medium large".split(), "place": "reef sand water seagrass mangrove anemone".split(),
     "activity": "resting hiding buried hovering grazing crawling".split(), "company": "alone pair group".split(),
     "depth": "shallow middle deep".split(), "finTips": "dark white yellow blue none".split(),
+    # CC-007E: what is told apart on sharks, rays and invertebrates. Not every one is a question in the app.
+    "discShape": "round diamond wide shark".split(), "tailLength": "long short".split(), "tailMarks": "bands white dark plain".split(),
+    "width": "small medium large huge".split(), "backFins": "same smaller".split(), "skin": "smooth bumps".split(), "shellKind": "spiral halves ear".split(),
+    **{t: ["dark", "white", "none"] for t in ("backFinTip", "tailEdge")}, **{t: ["yes", "no"] for t in ("rough", "limbBands", "seeThrough")},
 }
 KINDS = "vague short informal broad partial uncertain wrongcolour wronganswer conflict habitat behaviour notsure outside".split()
 # "Round" is how a pufferfish or a crab looks; the question offers "tall or round from the side".
@@ -42,7 +47,7 @@ def rows(path, columns):
 def values(topic, text, where):
     if text in ("", "-"):
         return []
-    found = [SAME.get(value.strip(), value.strip()) for value in re.split(r"[,+]", text)]
+    found = [(value.strip() if value.strip() in CHOICES[topic] else SAME.get(value.strip(), value.strip())) for value in re.split(r"[,+]", text)]
     bad = [value for value in found if value not in CHOICES[topic]]
     if bad:
         raise SystemExit(f"{where}: {topic} has no choice {bad}")
@@ -86,6 +91,9 @@ PROVENANCE = {
     "fins": "Written by an agent for CC-007D on 2026-12-28, before any question about fins was changed, to compare ways of asking about them. The descriptions are synthetic and no diver wrote them. The answers come "
             "from general field-guide knowledge of the living animals, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
 }
+PROVENANCE["others"] = PROVENANCE["otherscheck"] = PROVENANCE["fins"].replace("CC-007D", "CC-007E").replace("question about fins was changed, to compare ways of asking about them", "record, ranking or question was changed, to measure sharks, rays and invertebrates")
+FIXTURE = {"development": "GuidedDevelopment.v2", "check": "GuidedCheck.v2", "fins": "GuidedFins.v1", "others": "GuidedOthers.v1", "otherscheck": "GuidedOthersCheck.v1"}
+PREFIX = {"others": "oth", "otherscheck": "otc"}
 
 
 def build(which):
@@ -96,7 +104,7 @@ def build(which):
         # "| |" before what the diver remembers: nothing is answered wrongly.
         if kind not in KINDS:
             raise SystemExit(f"{where}: no kind “{kind}”")
-        session = {"id": f"{which[:3]}-{len(sessions) + 1:03d}", "description": description, "tags": [kind] + tags.split(",")}
+        session = {"id": f"{PREFIX.get(which, which[:3])}-{len(sessions) + 1:03d}", "description": description, "tags": [kind] + tags.split(",")}
         if species != "-":
             if species not in sheet:
                 raise SystemExit(f"{where}: {species} is not in the animal sheet")
@@ -120,7 +128,7 @@ def build(which):
     if missing:
         raise SystemExit(f"{which}: no session for {sorted(missing)}")
     return {
-        "schemaVersion": 1, "suiteID": f"guided-{which}.{'v1' if which == 'fins' else 'v2'}",
+        "schemaVersion": 1, "suiteID": f"guided-{which}.{FIXTURE[which][-2:]}",
         "provenance": PROVENANCE.get(which) or "Written by an agent for CC-007B on 2026-12-28, before the ranking was changed. The descriptions are synthetic and no diver wrote them. The answers come "
                       "from general field-guide knowledge of the living animals, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
         "species": sheet, "scenarios": sessions}
@@ -132,7 +140,7 @@ def text(value):
 
 def main():
     names = {row["scientificName"]: row["family"] for row in csv.DictReader(open(ROOT / "exports/species/species_master_export.csv"))}
-    built = {which: build(which) for which in ("development", "check", "fins")}
+    built = {which: build(which) for which in FIXTURE}
     families = {}
     for which, fixture in built.items():
         absent = [name for name in fixture["species"] if name not in names]
@@ -142,7 +150,7 @@ def main():
     shared = families["development"] & families["check"]
     problems = []
     for which, fixture in built.items():
-        path = FIXTURES / f"Guided{which.capitalize()}.{'v1' if which == 'fins' else 'v2'}.json"
+        path = FIXTURES / f"{FIXTURE[which]}.json"
         if "--check" in sys.argv:
             if not path.exists() or path.read_text() != text(fixture):
                 problems.append(f"{path.name} is out of date")
@@ -150,8 +158,11 @@ def main():
             path.write_text(text(fixture))
         print(f"{which}: {len(fixture['species'])} species, {len(fixture['scenarios'])} sessions")
     print("families in both sets:", ", ".join(sorted(shared)) or "none")
-    if PROTOCOL.exists():
-        for name, digest in json.loads(PROTOCOL.read_text())["fixtureSHA256"].items():
+    both = set(built["others"]["species"]) & set(built["otherscheck"]["species"])
+    if both:
+        problems.append(f"in both CC-007E sets: {sorted(both)}")
+    for protocol in filter(pathlib.Path.exists, PROTOCOLS):
+        for name, digest in json.loads(protocol.read_text())["fixtureSHA256"].items():
             if hashlib.sha256((FIXTURES / name).read_bytes()).hexdigest() != digest:
                 problems.append(f"{name} changed after it was frozen")
     if problems:
