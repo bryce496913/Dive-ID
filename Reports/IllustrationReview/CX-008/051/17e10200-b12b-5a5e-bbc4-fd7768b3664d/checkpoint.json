@@ -1,0 +1,185 @@
+{
+  "id": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "bebc209737b2b59193669f6890ec478a963c9b8bb87412fe711f8847d71b4c19",
+      "usage": "standard candidate",
+      "processingID": "9da26eb6146936e2a8553de46150adf36862e5a6fb410f12feced2664c9364bb",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/051/exports/contract/17e10200-b12b-5a5e-bbc4-fd7768b3664d/9da26eb6146936e2/display/17e10200-b12b-5a5e-bbc4-fd7768b3664d-illus-adult-lateral-r1.webp",
+      "bytes": 123908,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "d60e4b6c9d1031c0fa27faec9778013e1945f72476f1f348dd51d14e1f4e6b48",
+      "usage": "standard candidate",
+      "processingID": "d5243691bb759896bfaf3fe6e0b16f9e6ff79833b345a6474724bfe5a69256c2",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/051/exports/contract/17e10200-b12b-5a5e-bbc4-fd7768b3664d/d5243691bb759896/thumbnails/17e10200-b12b-5a5e-bbc4-fd7768b3664d-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11478,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 1,
+      "id": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+      "assetID": "illus:17e10200-b12b-5a5e-bbc4-fd7768b3664d:adult:lateral",
+      "scientificName": "Gracila albomarginata",
+      "commonName": "Masked grouper",
+      "master": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/native.png",
+      "nativeSHA256": "f0955388a7dd38cfae7e9b69a7aee59d1ac63e6c74582eb51573d66d5380e4c4",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Lower bars appear fewer and broader than in reference. Check tail extension and facial line saturation."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/generation.json",
+      "generationSHA256": "6e52a54fee00da7fc81e83aad243ea9a6f38b93350508168b2076a5504180d5d",
+      "origin": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/generation.json",
+      "originSHA256": "6e52a54fee00da7fc81e83aad243ea9a6f38b93350508168b2076a5504180d5d"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1926728,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            8,
+            1758,
+            887
+          ],
+          "margins": [
+            0,
+            8,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9909808342728298,
+            0.9909808342728298
+          ],
+          "centerOffset": [
+            -8.0,
+            4.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            46,
+            82,
+            1750,
+            817
+          ],
+          "margins": [
+            46,
+            82,
+            24,
+            70
+          ],
+          "occupancy": [
+            0.9605411499436303,
+            0.8286358511837655
+          ],
+          "centerOffset": [
+            11.0,
+            6.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            47,
+            83,
+            1747,
+            816
+          ],
+          "margins": [
+            47,
+            83,
+            27,
+            71
+          ],
+          "occupancy": [
+            0.9582863585118376,
+            0.826381059751973
+          ],
+          "centerOffset": [
+            10.0,
+            6.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 162,
+      "opaqueEdge": 0,
+      "components": 1239,
+      "outsideLargest": 4833,
+      "enclosedTransparent": 3561,
+      "faint": 38811,
+      "possibleMatte": 17553
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "051",
+  "processed": "2026-12-28",
+  "scientificReview": "Lower bars appear fewer and broader than in reference. Check tail extension and facial line saturation.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+    "revision": 1,
+    "text": "Masked grouper with blue cheek lines, a broad white saddle and a black spot below the pointed upper tail tip.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "f0955388a7dd38cfae7e9b69a7aee59d1ac63e6c74582eb51573d66d5380e4c4",
+    "hashes": [
+      "bebc209737b2b59193669f6890ec478a963c9b8bb87412fe711f8847d71b4c19",
+      "d60e4b6c9d1031c0fa27faec9778013e1945f72476f1f348dd51d14e1f4e6b48"
+    ]
+  }
+}

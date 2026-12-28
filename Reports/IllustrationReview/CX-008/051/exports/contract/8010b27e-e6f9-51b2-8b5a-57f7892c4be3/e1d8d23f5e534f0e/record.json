@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8010b27e-e6f9-51b2-8b5a-57f7892c4be3",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8010b27e-e6f9-51b2-8b5a-57f7892c4be3",
+    "assetID": "illus:8010b27e-e6f9-51b2-8b5a-57f7892c4be3:adult:lateral",
+    "scientificName": "Mycteroperca jordani",
+    "commonName": "Gulf grouper",
+    "master": "Reports/IllustrationReview/CX-008/051/8010b27e-e6f9-51b2-8b5a-57f7892c4be3/native.png",
+    "nativeSHA256": "813109c992a6823877f03d8e0d287de22c3639e2e7d4ca087a80f1365c062206",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pale trim extent and head depth against foreshortened reference. Verify dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/051/8010b27e-e6f9-51b2-8b5a-57f7892c4be3/generation.json",
+    "generationSHA256": "1ba729392b2dc3c0616c9386d9614640c15a8c78c4d4e19a8edef8abe071bee3",
+    "origin": "Reports/IllustrationReview/CX-008/051/8010b27e-e6f9-51b2-8b5a-57f7892c4be3/generation.json",
+    "originSHA256": "1ba729392b2dc3c0616c9386d9614640c15a8c78c4d4e19a8edef8abe071bee3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e1d8d23f5e534f0ec59e86525b289f08eefc9b55cfccfff70c98b84a9ffb8d04",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      25,
+      9,
+      1773,
+      863
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 547,
+  "path": "display/8010b27e-e6f9-51b2-8b5a-57f7892c4be3-illus-adult-lateral-r1.webp",
+  "bytes": 123064,
+  "format": "webp",
+  "sha256": "98a684236a2a53de5c682fc73fc76512779f9c90c0e19e6c725ba7c9ecfeedf5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          493
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          54
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8098720292504571
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          71,
+          966,
+          486
+        ],
+        "margins": [
+          49,
+          71,
+          58,
+          61
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.7586837294332724
+        ],
+        "centerOffset": [
+          -4.5,
+          5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          50,
+          72,
+          965,
+          486
+        ],
+        "margins": [
+          50,
+          72,
+          59,
+          61
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.7568555758683729
+        ],
+        "centerOffset": [
+          -4.5,
+          5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 47,
+    "outsideLargest": 158,
+    "enclosedTransparent": 2150,
+    "faint": 6580,
+    "possibleMatte": 3802
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9127,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:45:03.063749+00:00"
+}
