@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "664e3552-03de-5c79-87d0-a64e42635c98",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "664e3552-03de-5c79-87d0-a64e42635c98",
+    "assetID": "illus:664e3552-03de-5c79-87d0-a64e42635c98:adult:lateral",
+    "scientificName": "Blenniella periophthalmus",
+    "commonName": "Blue-dashed rockskipper",
+    "master": "Reports/IllustrationReview/CX-008/057/664e3552-03de-5c79-87d0-a64e42635c98/native.png",
+    "nativeSHA256": "31800590898990f8cd75fcf110e11c75bf83b8819b69b3936ab0dbbc27affda6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Remove conspicuous overlapping scales. Confirm branching of eye cirrus and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/057/664e3552-03de-5c79-87d0-a64e42635c98/generation.json",
+    "generationSHA256": "6493e9ad51d0e8487e8a358d4fdbd55a56fce03f4c5e2ff333fe0a4139c300b8",
+    "origin": "Reports/IllustrationReview/CX-008/057/664e3552-03de-5c79-87d0-a64e42635c98/generation.json",
+    "originSHA256": "6493e9ad51d0e8487e8a358d4fdbd55a56fce03f4c5e2ff333fe0a4139c300b8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9788f6ca4ce9c340af5a4d0d30fc29f4b391d66e665e793c14f2511e3b21c507",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1752,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/664e3552-03de-5c79-87d0-a64e42635c98-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13482,
+  "format": "webp",
+  "sha256": "674c9a758909643a1a6cec831912e0627491cd09c5ae3ef9b9c0c8c5cdb69d49",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          242,
+          124
+        ],
+        "margins": [
+          14,
+          12,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.890625,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          26,
+          240,
+          109
+        ],
+        "margins": [
+          19,
+          26,
+          16,
+          32
+        ],
+        "occupancy": [
+          0.86328125,
+          0.5886524822695035
+        ],
+        "centerOffset": [
+          1.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          28,
+          240,
+          108
+        ],
+        "margins": [
+          20,
+          28,
+          16,
+          33
+        ],
+        "occupancy": [
+          0.859375,
+          0.5673758865248227
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 68,
+    "outsideLargest": 324,
+    "enclosedTransparent": 458,
+    "faint": 958,
+    "possibleMatte": 464
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.5884,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:11:46.684335+00:00"
+}

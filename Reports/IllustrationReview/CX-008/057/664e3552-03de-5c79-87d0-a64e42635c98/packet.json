@@ -1,0 +1,74 @@
+{
+  "speciesId": "664e3552-03de-5c79-87d0-a64e42635c98",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6051",
+    "inaturalist:photo:482415290"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nBlenniella periophthalmus (Blue-dashed rockskipper), 664e3552-03de-5c79-87d0-a64e42635c98. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Blenniidae (combtooth blennies), recorded from the Indian and Pacific Oceans. Reaches about 15 cm standard length. Recorded at depths of 0–3 m.\n\nG — Biology\nadult. Slender cream blenny with high protruding dark eye, short fine upright eye cirrus, blunt face speckled brown, alternating dark brown saddles and broken ochre side bars with blue white dashes. Long distinctly notched dorsal with oblique rust and blue dashes anteriorly. Dusky squared tail, small separate pale pelvic supports. No dorsal filament. Dorsal fin: 12–14 spines, 18–21 soft rays. Anal fin: 2 spines, 19–21 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "ad93a2d1c475331a909b70e5b8a42c0d5472186dff2407657d571e4da2609b52",
+  "appearanceSHA256": "0e7f9c878e0cf6f96e24f021372b538595cc7d725f36eb90e34fa2327136d991",
+  "identitySHA256": "19d160272586993077b9b1a102e97edf0081df741b3df3602c9f5226b96e548f",
+  "promptSHA256": "9927a2f4d9fb6be2a1181915fd95bb0194301dd61a9c50c7b275f1e7c6ce0412",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: markings. Some may be missing here.",
+    "recorded_variation: Recorded forms: Male: spots and stripes. Female: spots."
+  ],
+  "study": {
+    "speciesId": "664e3552-03de-5c79-87d0-a64e42635c98",
+    "scientificName": "Blenniella periophthalmus",
+    "commonName": "Blue-dashed rockskipper",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender cream blenny with high protruding dark eye, short fine upright eye cirrus, blunt face speckled brown, alternating dark brown saddles and broken ochre side bars with blue white dashes. Long distinctly notched dorsal with oblique rust and blue dashes anteriorly. Dusky squared tail, small separate pale pelvic supports. No dorsal filament. Dorsal fin: 12–14 spines, 18–21 soft rays. Anal fin: 2 spines, 19–21 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:6051",
+      "inaturalist:photo:482415290"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/664e3552-03de-5c79-87d0-a64e42635c98-inat-482415290.jpg",
+  "photoSHA256": "e77b9500832691f0a22f1c504fe4e4e59a40e354ab4c27ffc521731c3635bb92",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fd865e7e-a592-5615-8dfe-50e1648776c6",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fd865e7e-a592-5615-8dfe-50e1648776c6",
+    "assetID": "illus:fd865e7e-a592-5615-8dfe-50e1648776c6:adult:lateral",
+    "scientificName": "Blenniella cyanostigma",
+    "commonName": "Striped rockskipper",
+    "master": "Reports/IllustrationReview/CX-008/057/fd865e7e-a592-5615-8dfe-50e1648776c6/native.png",
+    "nativeSHA256": "0a7b4fc2dc6ff413e38b4d3f8ffe972743e1ac2cdd41eb7d09ea5fa95f5b43cc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Scale pattern inconsistent with smooth blenny skin. Check stripe count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/057/fd865e7e-a592-5615-8dfe-50e1648776c6/generation.json",
+    "generationSHA256": "c4deb8e033949c63938acff04fc40dc39bc5276accd353d72ef9f026ec267800",
+    "origin": "Reports/IllustrationReview/CX-008/057/fd865e7e-a592-5615-8dfe-50e1648776c6/generation.json",
+    "originSHA256": "c4deb8e033949c63938acff04fc40dc39bc5276accd353d72ef9f026ec267800"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a0bd99a57951a00ea2c7e6deb6573865bfd1c768b936aa9d65061dcb3304caa9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1971,
+      769
+    ],
+    "pad": 97
+  },
+  "width": 256,
+  "height": 112,
+  "path": "thumbnails/fd865e7e-a592-5615-8dfe-50e1648776c6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11970,
+  "format": "webp",
+  "sha256": "ed187e119bf48ed3dbcabb960a392d295466d13fab7590fc5acf85e9676e8b27",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          10,
+          247,
+          102
+        ],
+        "margins": [
+          11,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          12,
+          245,
+          100
+        ],
+        "margins": [
+          13,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          13,
+          13,
+          244,
+          98
+        ],
+        "margins": [
+          13,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7589285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 1,
+    "enclosedTransparent": 470,
+    "faint": 672,
+    "possibleMatte": 229
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1853,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:11:45.717776+00:00"
+}
