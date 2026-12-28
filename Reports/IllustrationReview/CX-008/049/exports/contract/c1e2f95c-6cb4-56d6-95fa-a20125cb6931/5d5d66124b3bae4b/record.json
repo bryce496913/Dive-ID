@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c1e2f95c-6cb4-56d6-95fa-a20125cb6931",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c1e2f95c-6cb4-56d6-95fa-a20125cb6931",
+    "assetID": "illus:c1e2f95c-6cb4-56d6-95fa-a20125cb6931:adult:lateral",
+    "scientificName": "Epinephelus caninus",
+    "commonName": "Dogtooth grouper",
+    "master": "Reports/IllustrationReview/CX-008/049/c1e2f95c-6cb4-56d6-95fa-a20125cb6931/native.png",
+    "nativeSHA256": "e677afd41d4c7838aeac5e92cb2772e95b8b8994b95e1af442fb38596628f415",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Upper cheek line rises more than in photo. Verify angle and bar contrast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/049/c1e2f95c-6cb4-56d6-95fa-a20125cb6931/generation.json",
+    "generationSHA256": "866c6a6a56753b211762f75a9af95a0e0bff42f4fa521a2a468900054b43ab0d",
+    "origin": "Reports/IllustrationReview/CX-008/049/c1e2f95c-6cb4-56d6-95fa-a20125cb6931/generation.json",
+    "originSHA256": "866c6a6a56753b211762f75a9af95a0e0bff42f4fa521a2a468900054b43ab0d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5d5d66124b3bae4bf19a7c080c64ebb965755c47920d8e2df9f21bed6ee32fd2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/c1e2f95c-6cb4-56d6-95fa-a20125cb6931-illus-adult-lateral-r1.webp",
+  "bytes": 123254,
+  "format": "webp",
+  "sha256": "ff328ffbd78541172470807b5d105b6d1f85bfe55684ad2bad76832448f76ad4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          56,
+          46,
+          978,
+          495
+        ],
+        "margins": [
+          56,
+          46,
+          46,
+          56
+        ],
+        "occupancy": [
+          0.900390625,
+          0.8148820326678766
+        ],
+        "centerOffset": [
+          5.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          58,
+          63,
+          974,
+          481
+        ],
+        "margins": [
+          58,
+          63,
+          50,
+          70
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7586206896551724
+        ],
+        "centerOffset": [
+          4.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          59,
+          63,
+          973,
+          480
+        ],
+        "margins": [
+          59,
+          63,
+          51,
+          71
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7568058076225045
+        ],
+        "centerOffset": [
+          4.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 50,
+    "enclosedTransparent": 2040,
+    "faint": 4342,
+    "possibleMatte": 1100
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3371,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:33:20.222217+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8",
+    "assetID": "illus:0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8:adult:lateral",
+    "scientificName": "Epinephelus coioides",
+    "commonName": "Orange-spotted grouper",
+    "master": "Reports/IllustrationReview/CX-008/049/0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8/native.png",
+    "nativeSHA256": "e001dedc5bcb9a56ca71b816a28c6fa8795433a550a35ff44f157e59ccbd9976",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bars stronger than tank reference. Confirm mature colour and dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/049/0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8/generation.json",
+    "generationSHA256": "f829b1b48220d361c1ae4f98739928c708263dee3abf1c8a715c09cff0ac013c",
+    "origin": "Reports/IllustrationReview/CX-008/049/0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8/generation.json",
+    "originSHA256": "f829b1b48220d361c1ae4f98739928c708263dee3abf1c8a715c09cff0ac013c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "552cc0518e54d6005064c2805bab73fd5bea16a7b8072417d7ed3ef7a6d1c646",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      14,
+      17,
+      1774,
+      863
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 540,
+  "path": "display/0513da5f-55ad-5bcf-9bd7-5d58c6a79ac8-illus-adult-lateral-r1.webp",
+  "bytes": 143234,
+  "format": "webp",
+  "sha256": "393285b3dbe3808294847a59634a069210341e0a6a073ebc2f479ab87ee0cd29",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          47,
+          978,
+          492
+        ],
+        "margins": [
+          45,
+          47,
+          46,
+          48
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8240740740740741
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          55,
+          972,
+          490
+        ],
+        "margins": [
+          47,
+          55,
+          52,
+          50
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8055555555555556
+        ],
+        "centerOffset": [
+          -2.5,
+          2.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          56,
+          971,
+          489
+        ],
+        "margins": [
+          48,
+          56,
+          53,
+          51
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.8018518518518518
+        ],
+        "centerOffset": [
+          -2.5,
+          2.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 29,
+    "enclosedTransparent": 2168,
+    "faint": 4787,
+    "possibleMatte": 973
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.916,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:33:20.785861+00:00"
+}

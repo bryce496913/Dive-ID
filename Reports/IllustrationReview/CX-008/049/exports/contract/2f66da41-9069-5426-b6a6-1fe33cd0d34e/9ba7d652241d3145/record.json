@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2f66da41-9069-5426-b6a6-1fe33cd0d34e",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2f66da41-9069-5426-b6a6-1fe33cd0d34e",
+    "assetID": "illus:2f66da41-9069-5426-b6a6-1fe33cd0d34e:adult:lateral",
+    "scientificName": "Epinephelus bilobatus",
+    "commonName": "Frostback rockcod",
+    "master": "Reports/IllustrationReview/CX-008/049/2f66da41-9069-5426-b6a6-1fe33cd0d34e/native.png",
+    "nativeSHA256": "ac9cf7587cb17239f3ab5272ad31e4df46740fcb2d99fc5ca88d54f5b5944a51",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check prominent pale streak width and nearly straight tail against angled observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/049/2f66da41-9069-5426-b6a6-1fe33cd0d34e/generation.json",
+    "generationSHA256": "1504e4c52e49306f5e7fffcc04721292d77d467ad3d78ace28f0e667edba93f6",
+    "origin": "Reports/IllustrationReview/CX-008/049/2f66da41-9069-5426-b6a6-1fe33cd0d34e/generation.json",
+    "originSHA256": "1504e4c52e49306f5e7fffcc04721292d77d467ad3d78ace28f0e667edba93f6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9ba7d652241d31456d3875514c485265bb90ff49ee9f8d0686319ed9b865d8ea",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/2f66da41-9069-5426-b6a6-1fe33cd0d34e-illus-adult-lateral-r1.webp",
+  "bytes": 178370,
+  "format": "webp",
+  "sha256": "e8da33a65637fca400365784e3c5b140f90970d54a4e3b13b02189c1518f603e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          68,
+          962,
+          497
+        ],
+        "margins": [
+          63,
+          68,
+          62,
+          61
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7688172043010753
+        ],
+        "centerOffset": [
+          0.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          66,
+          72,
+          958,
+          495
+        ],
+        "margins": [
+          66,
+          72,
+          66,
+          63
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7580645161290323
+        ],
+        "centerOffset": [
+          0.0,
+          4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 526,
+    "outsideLargest": 3005,
+    "enclosedTransparent": 1413,
+    "faint": 82978,
+    "possibleMatte": 39392
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5675,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:33:19.652486+00:00"
+}
