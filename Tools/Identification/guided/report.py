@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Compare two ways of choosing and weighing follow-up questions, from the measured sessions.
 
-    python3 Tools/Identification/guided/report.py Reports/Identification/CC-007D/GuidedComparison.json \
-        --before CC-007C --after CC-007D --out Reports/Identification/CC-007D
+    python3 Tools/Identification/guided/report.py Reports/Identification/CC-007E/GuidedComparison.json \
+        --before CC-007D --after CC-007E --out Reports/Identification/CC-007E
 
-The files of CC-007B, in Reports/Identification itself, stay as that pass wrote them.
+The files of CC-007B, in Reports/Identification itself, and of CC-007D stay as those passes wrote them.
 
 Reads what `GuidedPolicyComparisonTests` wrote and writes `GuidedComparison.md` (every policy on every
 suite), `QuestionEffectiveness.md` (each question topic) and `GuidedRegressions.md` (each session that
@@ -20,10 +20,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-READ = ("known", "development")
+READ = ("known", "development", "fins", "others")
 EXAMPLES = ("guided-038", "guided-050", "guided-048", "guided-006", "guided-021", "guided-023", "guided-029",
             "guided-036", "dev-046", "dev-061", "dev-032", "dev-060", "dev-005", "guided-001", "guided-071",
-            "dev-055", "dev-133", "dev-092")
+            "dev-055", "dev-133", "dev-092", "fin-004", "fin-009", "fin-011", "oth-006", "oth-026", "oth-029", "oth-034",
+            "oth-037", "oth-070", "oth-077", "oth-084")
 
 
 def policies(report):
@@ -122,8 +123,8 @@ def still_open(session):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("report", type=Path)
-    parser.add_argument("--before", default="CC-007C")
-    parser.add_argument("--after", default="CC-007D")
+    parser.add_argument("--before", default="CC-007D")
+    parser.add_argument("--after", default="CC-007E")
     parser.add_argument("--out", type=Path, required=True)
     options = parser.parse_args()
     report = json.loads(options.report.read_text())
@@ -135,10 +136,10 @@ def main():
     note = "Synthetic sessions with a simulated diver: they compare methods, and don't show how real divers will fare."
 
     (options.out / "GuidedComparison.md").write_text("\n".join(["# Guided questions, compared", "", generated, "", note,
-        "[What each one is](../CC-007D.md#what-each-step-did). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
+        "[What each one is](../CC-007E.md#what-each-step-did). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
 
     (options.out / "QuestionEffectiveness.md").write_text("\n".join(["# What each question is worth", "", generated, "", note, "",
-        f"Sessions `known` and `development`, {options.before} against {options.after}. **On record** is the share of the species it applies to; **known among likely species** "
+        f"Sessions `known`, `development`, `fins` and `others`, {options.before} against {options.after}. **On record** is the share of the species it applies to; **known among likely species** "
         "is the share by weight among those that still fit when it was asked. **Places won** is the average of log₂(place before ÷ place after) for the right species over real answers: "
         "+1 halves its place, 0 changes nothing. Few questions of a kind give an unsteady average.", ""] + effectiveness(report, options.before, options.after, topics)) + "\n")
 

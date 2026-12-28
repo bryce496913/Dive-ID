@@ -2,44 +2,44 @@
  "schemaVersion": 1,
  "note": "Made by Tools/Identification/color_coverage.py. Don't edit. Unknown means not recorded, never \"no\". No figure here was reviewed by a person.",
  "species": 4798,
- "withEvidenceBesideTheRecord": 4197,
+ "withEvidenceBesideTheRecord": 4206,
  "traits": {
   "general": {
-   "supported": 3542,
+   "supported": 3568,
    "variant": 59,
-   "unknown": 1197
+   "unknown": 1171
   },
   "primary": {
-   "supported": 2327,
-   "uncertain": 243,
-   "conflicting": 56,
-   "unplaced": 495,
-   "variant": 177,
-   "unknown": 1500
+   "supported": 2361,
+   "uncertain": 241,
+   "conflicting": 55,
+   "unplaced": 493,
+   "variant": 175,
+   "unknown": 1473
   },
   "secondary": {
-   "supported": 1128,
-   "unplaced": 600,
-   "unknown": 1610,
-   "inapplicable": 1460
+   "supported": 1145,
+   "unplaced": 597,
+   "unknown": 1582,
+   "inapplicable": 1474
   },
   "predominant": {
-   "supported": 1657,
-   "uncertain": 1128,
-   "unplaced": 403,
-   "unknown": 1610
+   "supported": 1671,
+   "uncertain": 1145,
+   "unplaced": 400,
+   "unknown": 1582
   },
   "uniform": {
-   "supported": 2039,
-   "unknown": 2442,
+   "supported": 2043,
+   "unknown": 2438,
    "inapplicable": 317
   },
   "head": {
-   "supported": 416,
+   "supported": 417,
    "uncertain": 62,
    "conflicting": 8,
    "variant": 54,
-   "unknown": 4258
+   "unknown": 4257
   },
   "face": {
    "supported": 50,
@@ -49,11 +49,11 @@
    "unknown": 4738
   },
   "mouth": {
-   "supported": 113,
+   "supported": 114,
    "uncertain": 8,
    "conflicting": 2,
    "variant": 4,
-   "unknown": 4671
+   "unknown": 4670
   },
   "snout": {
    "supported": 76,
@@ -70,18 +70,18 @@
    "unknown": 4265
   },
   "back": {
-   "supported": 434,
+   "supported": 437,
    "uncertain": 24,
    "conflicting": 6,
    "variant": 51,
-   "unknown": 4283
+   "unknown": 4280
   },
   "belly": {
-   "supported": 521,
+   "supported": 523,
    "uncertain": 16,
-   "conflicting": 5,
+   "conflicting": 4,
    "variant": 58,
-   "unknown": 4198
+   "unknown": 4197
   },
   "tail": {
    "supported": 540,
@@ -140,16 +140,194 @@
    "inapplicable": 317
   },
   "limbs": {
-   "supported": 11,
-   "uncertain": 4,
+   "supported": 17,
+   "uncertain": 3,
+   "conflicting": 1,
+   "variant": 2,
+   "unknown": 110,
+   "inapplicable": 4665
+  },
+  "margin": {
+   "supported": 362,
+   "uncertain": 59,
+   "unknown": 4060,
+   "inapplicable": 317
+  },
+  "pattern": {
+   "supported": 3271,
+   "variant": 106,
+   "unknown": 1421
+  },
+  "stripes": {
+   "supported": 1759,
+   "unplaced": 344,
+   "unknown": 177,
+   "inapplicable": 2518
+  },
+  "bands": {
+   "supported": 379,
+   "unplaced": 151,
+   "unknown": 65,
+   "inapplicable": 4203
+  },
+  "spots": {
+   "supported": 1658,
+   "unplaced": 321,
+   "unknown": 142,
+   "inapplicable": 2677
+  },
+  "variation": {
+   "supported": 899,
+   "unplaced": 344,
+   "unknown": 3555
+  }
+ },
+ "before": {
+  "general": {
+   "supported": 3542,
+   "variant": 59,
+   "unknown": 1197
+  },
+  "primary": {
+   "supported": 2536,
+   "uncertain": 35,
+   "conflicting": 55,
+   "unplaced": 495,
+   "variant": 177,
+   "unknown": 1500
+  },
+  "secondary": {
+   "supported": 1128,
+   "unplaced": 600,
+   "unknown": 1610,
+   "inapplicable": 1460
+  },
+  "predominant": {
+   "supported": 1657,
+   "uncertain": 1128,
+   "unplaced": 403,
+   "unknown": 1610
+  },
+  "uniform": {
+   "supported": 2039,
+   "unknown": 2442,
+   "inapplicable": 317
+  },
+  "head": {
+   "supported": 461,
+   "uncertain": 17,
+   "conflicting": 8,
+   "variant": 54,
+   "unknown": 4258
+  },
+  "face": {
+   "supported": 50,
+   "uncertain": 2,
+   "conflicting": 1,
+   "variant": 7,
+   "unknown": 4738
+  },
+  "mouth": {
+   "supported": 115,
+   "uncertain": 6,
+   "conflicting": 2,
+   "variant": 4,
+   "unknown": 4671
+  },
+  "snout": {
+   "supported": 76,
+   "uncertain": 10,
+   "conflicting": 1,
+   "variant": 12,
+   "unknown": 4699
+  },
+  "eye": {
+   "supported": 459,
+   "uncertain": 66,
+   "conflicting": 3,
+   "variant": 5,
+   "unknown": 4265
+  },
+  "back": {
+   "supported": 448,
+   "uncertain": 10,
+   "conflicting": 6,
+   "variant": 51,
+   "unknown": 4283
+  },
+  "belly": {
+   "supported": 535,
+   "uncertain": 2,
+   "conflicting": 4,
+   "variant": 58,
+   "unknown": 4199
+  },
+  "tail": {
+   "supported": 765,
+   "uncertain": 37,
+   "conflicting": 10,
+   "variant": 61,
+   "unknown": 3608,
+   "inapplicable": 317
+  },
+  "tailBase": {
+   "supported": 89,
+   "uncertain": 2,
+   "conflicting": 1,
+   "variant": 8,
+   "unknown": 4381,
+   "inapplicable": 317
+  },
+  "dorsalFin": {
+   "supported": 748,
+   "uncertain": 64,
+   "conflicting": 17,
+   "variant": 69,
+   "unknown": 3583,
+   "inapplicable": 317
+  },
+  "pectoralFin": {
+   "supported": 555,
+   "uncertain": 53,
+   "conflicting": 6,
+   "variant": 40,
+   "unknown": 3827,
+   "inapplicable": 317
+  },
+  "pelvicFin": {
+   "supported": 622,
+   "uncertain": 42,
+   "conflicting": 4,
+   "variant": 46,
+   "unknown": 3767,
+   "inapplicable": 317
+  },
+  "analFin": {
+   "supported": 665,
+   "uncertain": 59,
+   "conflicting": 9,
+   "variant": 68,
+   "unknown": 3680,
+   "inapplicable": 317
+  },
+  "fins": {
+   "supported": 973,
+   "uncertain": 72,
+   "conflicting": 21,
+   "variant": 79,
+   "unknown": 3336,
+   "inapplicable": 317
+  },
+  "limbs": {
+   "supported": 15,
    "conflicting": 1,
    "variant": 2,
    "unknown": 115,
    "inapplicable": 4665
   },
   "margin": {
-   "supported": 362,
-   "uncertain": 59,
+   "supported": 376,
+   "uncertain": 45,
    "unknown": 4060,
    "inapplicable": 317
   },
@@ -182,196 +360,18 @@
    "unknown": 3557
   }
  },
- "before": {
-  "general": {
-   "supported": 3474,
-   "variant": 60,
-   "unknown": 1264
-  },
-  "primary": {
-   "supported": 2320,
-   "uncertain": 36,
-   "conflicting": 56,
-   "unplaced": 601,
-   "variant": 183,
-   "unknown": 1602
-  },
-  "secondary": {
-   "supported": 1002,
-   "unplaced": 714,
-   "unknown": 1712,
-   "inapplicable": 1370
-  },
-  "predominant": {
-   "supported": 1592,
-   "uncertain": 1002,
-   "unplaced": 492,
-   "unknown": 1712
-  },
-  "uniform": {
-   "supported": 1857,
-   "unknown": 2624,
-   "inapplicable": 317
-  },
-  "head": {
-   "supported": 416,
-   "uncertain": 17,
-   "conflicting": 8,
-   "variant": 49,
-   "unknown": 4308
-  },
-  "face": {
-   "supported": 50,
-   "uncertain": 2,
-   "conflicting": 1,
-   "variant": 7,
-   "unknown": 4738
-  },
-  "mouth": {
-   "supported": 113,
-   "uncertain": 6,
-   "conflicting": 2,
-   "variant": 3,
-   "unknown": 4674
-  },
-  "snout": {
-   "supported": 76,
-   "uncertain": 10,
-   "conflicting": 1,
-   "variant": 12,
-   "unknown": 4699
-  },
-  "eye": {
-   "supported": 454,
-   "uncertain": 66,
-   "conflicting": 3,
-   "variant": 5,
-   "unknown": 4270
-  },
-  "back": {
-   "supported": 434,
-   "uncertain": 10,
-   "conflicting": 6,
-   "variant": 50,
-   "unknown": 4298
-  },
-  "belly": {
-   "supported": 520,
-   "uncertain": 2,
-   "conflicting": 5,
-   "variant": 59,
-   "unknown": 4212
-  },
-  "tail": {
-   "supported": 539,
-   "uncertain": 37,
-   "conflicting": 10,
-   "variant": 59,
-   "unknown": 3836,
-   "inapplicable": 317
-  },
-  "tailBase": {
-   "supported": 71,
-   "uncertain": 2,
-   "conflicting": 1,
-   "variant": 7,
-   "unknown": 4400,
-   "inapplicable": 317
-  },
-  "dorsalFin": {
-   "supported": 643,
-   "uncertain": 64,
-   "conflicting": 17,
-   "variant": 65,
-   "unknown": 3692,
-   "inapplicable": 317
-  },
-  "pectoralFin": {
-   "supported": 484,
-   "uncertain": 53,
-   "conflicting": 6,
-   "variant": 35,
-   "unknown": 3903,
-   "inapplicable": 317
-  },
-  "pelvicFin": {
-   "supported": 559,
-   "uncertain": 42,
-   "conflicting": 4,
-   "variant": 41,
-   "unknown": 3835,
-   "inapplicable": 317
-  },
-  "analFin": {
-   "supported": 584,
-   "uncertain": 59,
-   "conflicting": 9,
-   "variant": 63,
-   "unknown": 3766,
-   "inapplicable": 317
-  },
-  "fins": {
-   "supported": 855,
-   "uncertain": 72,
-   "conflicting": 21,
-   "variant": 76,
-   "unknown": 3457,
-   "inapplicable": 317
-  },
-  "limbs": {
-   "supported": 11,
-   "conflicting": 1,
-   "variant": 2,
-   "unknown": 119,
-   "inapplicable": 4665
-  },
-  "margin": {
-   "supported": 360,
-   "uncertain": 45,
-   "unknown": 4076,
-   "inapplicable": 317
-  },
-  "pattern": {
-   "supported": 3228,
-   "variant": 110,
-   "unknown": 1460
-  },
-  "stripes": {
-   "supported": 1723,
-   "unplaced": 356,
-   "unknown": 185,
-   "inapplicable": 2534
-  },
-  "bands": {
-   "supported": 366,
-   "unplaced": 152,
-   "unknown": 68,
-   "inapplicable": 4212
-  },
-  "spots": {
-   "supported": 1630,
-   "unplaced": 325,
-   "unknown": 144,
-   "inapplicable": 2699
-  },
-  "variation": {
-   "supported": 889,
-   "unplaced": 346,
-   "unknown": 3563
-  }
- },
  "roles": {
-  "pattern": 8912,
-  "accent": 2039,
+  "pattern": 8947,
+  "accent": 2056,
   "fin": 1931,
-  "dominant": 1723,
-  "secondary": 1684,
-  "transition": 1420,
-  "variant-dependent": 1178,
-  "localized": 1094,
-  "tail": 1036,
-  "margin": 757,
-  "unspecified": 135
+  "dominant": 1738,
+  "secondary": 1700,
+  "transition": 1424,
+  "variant-dependent": 1182,
+  "localized": 1102,
+  "tail": 1038,
+  "margin": 766,
+  "unspecified": 132
  },
  "groups": {
   "fish": {
@@ -536,8 +536,8 @@
     },
     "variation": {
      "supported": 842,
-     "unplaced": 288,
-     "unknown": 2859
+     "unplaced": 287,
+     "unknown": 2860
     }
    }
   },
@@ -685,35 +685,33 @@
    "species": 133,
    "traits": {
     "general": {
-     "supported": 73,
-     "unknown": 60
+     "supported": 81,
+     "unknown": 52
     },
     "primary": {
-     "supported": 48,
-     "uncertain": 9,
-     "conflicting": 1,
-     "unplaced": 2,
-     "variant": 2,
-     "unknown": 71
+     "supported": 62,
+     "uncertain": 8,
+     "unplaced": 1,
+     "unknown": 62
     },
     "secondary": {
-     "supported": 33,
-     "unplaced": 3,
-     "unknown": 72,
-     "inapplicable": 25
+     "supported": 39,
+     "unplaced": 1,
+     "unknown": 62,
+     "inapplicable": 31
     },
     "predominant": {
-     "supported": 25,
-     "uncertain": 33,
-     "unplaced": 3,
-     "unknown": 72
+     "supported": 31,
+     "uncertain": 39,
+     "unplaced": 1,
+     "unknown": 62
     },
     "uniform": {
      "inapplicable": 133
     },
     "head": {
-     "supported": 1,
-     "unknown": 132
+     "supported": 2,
+     "unknown": 131
     },
     "face": {
      "supported": 1,
@@ -759,25 +757,25 @@
      "inapplicable": 133
     },
     "limbs": {
-     "supported": 11,
-     "uncertain": 4,
+     "supported": 17,
+     "uncertain": 3,
      "conflicting": 1,
      "variant": 2,
-     "unknown": 115
+     "unknown": 110
     },
     "margin": {
      "inapplicable": 133
     },
     "pattern": {
-     "supported": 51,
+     "supported": 55,
      "variant": 1,
-     "unknown": 81
+     "unknown": 77
     },
     "stripes": {
-     "supported": 18,
-     "unplaced": 8,
+     "supported": 21,
+     "unplaced": 7,
      "unknown": 6,
-     "inapplicable": 101
+     "inapplicable": 99
     },
     "bands": {
      "supported": 6,
@@ -792,9 +790,9 @@
      "inapplicable": 101
     },
     "variation": {
-     "supported": 10,
+     "supported": 11,
      "unplaced": 20,
-     "unknown": 103
+     "unknown": 102
     }
    }
   },
@@ -802,27 +800,27 @@
    "species": 93,
    "traits": {
     "general": {
-     "supported": 58,
-     "unknown": 35
+     "supported": 68,
+     "unknown": 25
     },
     "primary": {
-     "supported": 41,
+     "supported": 50,
      "uncertain": 3,
      "conflicting": 2,
      "unplaced": 7,
-     "unknown": 40
+     "unknown": 31
     },
     "secondary": {
-     "supported": 20,
+     "supported": 26,
      "unplaced": 7,
-     "unknown": 42,
-     "inapplicable": 24
+     "unknown": 33,
+     "inapplicable": 27
     },
     "predominant": {
-     "supported": 26,
-     "uncertain": 20,
+     "supported": 29,
+     "uncertain": 26,
      "unplaced": 5,
-     "unknown": 42
+     "unknown": 33
     },
     "uniform": {
      "inapplicable": 93
@@ -834,8 +832,8 @@
      "unknown": 93
     },
     "mouth": {
-     "supported": 1,
-     "unknown": 92
+     "supported": 2,
+     "unknown": 91
     },
     "snout": {
      "supported": 1,
@@ -881,28 +879,28 @@
      "inapplicable": 93
     },
     "pattern": {
-     "supported": 25,
+     "supported": 31,
      "variant": 2,
-     "unknown": 66
+     "unknown": 60
     },
     "stripes": {
-     "supported": 6,
+     "supported": 9,
      "unplaced": 3,
-     "unknown": 10,
-     "inapplicable": 74
+     "unknown": 9,
+     "inapplicable": 72
     },
     "bands": {
      "inapplicable": 93
     },
     "spots": {
-     "supported": 6,
+     "supported": 8,
      "unplaced": 1,
      "unknown": 2,
-     "inapplicable": 84
+     "inapplicable": 82
     },
     "variation": {
-     "supported": 4,
-     "unplaced": 6,
+     "supported": 5,
+     "unplaced": 5,
      "unknown": 83
     }
    }
@@ -1021,8 +1019,8 @@
      "unknown": 34
     },
     "stripes": {
-     "supported": 14,
-     "unplaced": 9,
+     "supported": 15,
+     "unplaced": 8,
      "unknown": 3,
      "inapplicable": 62
     },
@@ -1047,31 +1045,31 @@
    "species": 66,
    "traits": {
     "general": {
-     "supported": 55,
-     "unknown": 11
+     "supported": 57,
+     "unknown": 9
     },
     "primary": {
-     "supported": 42,
+     "supported": 45,
      "uncertain": 4,
-     "unplaced": 4,
+     "unplaced": 3,
      "variant": 1,
-     "unknown": 15
+     "unknown": 13
     },
     "secondary": {
-     "supported": 28,
-     "unplaced": 5,
-     "unknown": 15,
+     "supported": 31,
+     "unplaced": 4,
+     "unknown": 13,
      "inapplicable": 18
     },
     "predominant": {
      "supported": 18,
-     "uncertain": 28,
-     "unplaced": 5,
-     "unknown": 15
+     "uncertain": 31,
+     "unplaced": 4,
+     "unknown": 13
     },
     "uniform": {
-     "supported": 31,
-     "unknown": 35
+     "supported": 35,
+     "unknown": 31
     },
     "head": {
      "supported": 1,
@@ -1094,15 +1092,14 @@
      "unknown": 62
     },
     "back": {
-     "supported": 36,
+     "supported": 39,
      "uncertain": 2,
-     "unknown": 28
+     "unknown": 25
     },
     "belly": {
-     "supported": 42,
+     "supported": 44,
      "uncertain": 1,
-     "conflicting": 1,
-     "unknown": 22
+     "unknown": 21
     },
     "tail": {
      "supported": 7,
@@ -1142,29 +1139,29 @@
      "unknown": 62
     },
     "pattern": {
-     "supported": 44,
+     "supported": 45,
      "variant": 1,
-     "unknown": 21
+     "unknown": 20
     },
     "stripes": {
-     "supported": 11,
-     "unplaced": 11,
+     "supported": 13,
+     "unplaced": 10,
      "unknown": 2,
-     "inapplicable": 42
+     "inapplicable": 41
     },
     "bands": {
      "supported": 3,
      "inapplicable": 63
     },
     "spots": {
-     "supported": 28,
+     "supported": 29,
      "unplaced": 2,
-     "inapplicable": 36
+     "inapplicable": 35
     },
     "variation": {
      "supported": 6,
-     "unplaced": 6,
-     "unknown": 54
+     "unplaced": 8,
+     "unknown": 52
     }
    }
   },
@@ -1172,27 +1169,27 @@
    "species": 37,
    "traits": {
     "general": {
-     "supported": 29,
-     "unknown": 8
+     "supported": 31,
+     "unknown": 6
     },
     "primary": {
-     "supported": 20,
+     "supported": 22,
      "uncertain": 5,
      "conflicting": 2,
      "unplaced": 2,
-     "unknown": 8
+     "unknown": 6
     },
     "secondary": {
      "supported": 10,
      "unplaced": 4,
-     "unknown": 8,
-     "inapplicable": 15
+     "unknown": 6,
+     "inapplicable": 17
     },
     "predominant": {
-     "supported": 15,
+     "supported": 17,
      "uncertain": 10,
      "unplaced": 4,
-     "unknown": 8
+     "unknown": 6
     },
     "uniform": {
      "inapplicable": 37
@@ -1251,9 +1248,9 @@
      "inapplicable": 37
     },
     "pattern": {
-     "supported": 18,
+     "supported": 19,
      "variant": 1,
-     "unknown": 18
+     "unknown": 17
     },
     "stripes": {
      "supported": 4,
@@ -1268,7 +1265,8 @@
     "spots": {
      "supported": 12,
      "unplaced": 1,
-     "inapplicable": 24
+     "unknown": 1,
+     "inapplicable": 23
     },
     "variation": {
      "supported": 2,
@@ -1395,17 +1393,18 @@
      "unknown": 9
     },
     "primary": {
-     "supported": 4,
-     "uncertain": 1,
-     "unknown": 12
+     "supported": 6,
+     "unknown": 11
     },
     "secondary": {
-     "unknown": 12,
-     "inapplicable": 5
+     "supported": 2,
+     "unknown": 11,
+     "inapplicable": 4
     },
     "predominant": {
-     "supported": 5,
-     "unknown": 12
+     "supported": 4,
+     "uncertain": 2,
+     "unknown": 11
     },
     "uniform": {
      "inapplicable": 17
@@ -1493,13 +1492,13 @@
      "unknown": 4
     },
     "secondary": {
-     "supported": 4,
+     "supported": 3,
      "unknown": 4,
-     "inapplicable": 2
+     "inapplicable": 3
     },
     "predominant": {
-     "supported": 2,
-     "uncertain": 4,
+     "supported": 3,
+     "uncertain": 3,
      "unknown": 4
     },
     "uniform": {
@@ -1677,22 +1676,22 @@
    "species": 7,
    "traits": {
     "general": {
-     "supported": 4,
-     "unknown": 3
+     "supported": 6,
+     "unknown": 1
     },
     "primary": {
-     "supported": 4,
-     "unknown": 3
+     "supported": 6,
+     "unknown": 1
     },
     "secondary": {
      "supported": 2,
-     "unknown": 3,
-     "inapplicable": 2
+     "unknown": 1,
+     "inapplicable": 4
     },
     "predominant": {
-     "supported": 2,
+     "supported": 4,
      "uncertain": 2,
-     "unknown": 3
+     "unknown": 1
     },
     "uniform": {
      "inapplicable": 7
@@ -1770,17 +1769,20 @@
    "species": 6,
    "traits": {
     "general": {
+     "supported": 2,
+     "unknown": 4
+    },
+    "primary": {
      "supported": 1,
      "unknown": 5
     },
-    "primary": {
-     "unknown": 6
-    },
     "secondary": {
-     "unknown": 6
+     "unknown": 5,
+     "inapplicable": 1
     },
     "predominant": {
-     "unknown": 6
+     "supported": 1,
+     "unknown": 5
     },
     "uniform": {
      "inapplicable": 6
@@ -1858,22 +1860,23 @@
    "species": 5,
    "traits": {
     "general": {
-     "supported": 4,
-     "unknown": 1
+     "supported": 5
     },
     "primary": {
+     "supported": 1,
      "unplaced": 2,
-     "variant": 2,
-     "unknown": 1
+     "variant": 2
     },
     "secondary": {
+     "supported": 1,
      "unplaced": 2,
-     "unknown": 3
+     "unknown": 2
     },
     "predominant": {
      "supported": 1,
+     "uncertain": 1,
      "unplaced": 1,
-     "unknown": 3
+     "unknown": 2
     },
     "uniform": {
      "inapplicable": 5
@@ -2301,11 +2304,11 @@
   },
   "Penaeidae": {
    "species": 47,
-   "primary": "10/47",
+   "primary": "16/47",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/47",
-   "pattern": "10/47"
+   "pattern": "12/47"
   },
   "Pinguipedidae": {
    "species": 39,
@@ -2397,11 +2400,11 @@
   },
   "Holothuriidae": {
    "species": 26,
-   "primary": "19/26",
+   "primary": "21/26",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/26",
-   "pattern": "12/26"
+   "pattern": "13/26"
   },
   "Sciaenidae": {
    "species": 26,
@@ -2453,7 +2456,7 @@
   },
   "Rajidae": {
    "species": 19,
-   "primary": "9/19",
+   "primary": "11/19",
    "tail": "0/19",
    "fins": "2/19",
    "head": "1/19",
@@ -2461,11 +2464,11 @@
   },
   "Palinuridae": {
    "species": 18,
-   "primary": "10/18",
+   "primary": "11/18",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/18",
-   "pattern": "13/18"
+   "pattern": "15/18"
   },
   "Portunidae": {
    "species": 17,
@@ -2541,11 +2544,11 @@
   },
   "Pectinidae": {
    "species": 12,
-   "primary": "5/12",
+   "primary": "7/12",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/12",
-   "pattern": "4/12"
+   "pattern": "5/12"
   },
   "Muricidae": {
    "species": 11,
@@ -2557,7 +2560,7 @@
   },
   "Loliginidae": {
    "species": 10,
-   "primary": "2/10",
+   "primary": "3/10",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/10",
@@ -2629,11 +2632,11 @@
   },
   "Veneridae": {
    "species": 8,
-   "primary": "2/8",
+   "primary": "3/8",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/8",
-   "pattern": "1/8"
+   "pattern": "2/8"
   },
   "not recorded": {
    "species": 8,
@@ -2669,11 +2672,11 @@
   },
   "Sepiidae": {
    "species": 7,
-   "primary": "4/7",
+   "primary": "5/7",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/7",
-   "pattern": "2/7"
+   "pattern": "3/7"
   },
   "Antennariidae": {
    "species": 6,
@@ -2741,19 +2744,19 @@
   },
   "Strombidae": {
    "species": 6,
-   "primary": "3/6",
+   "primary": "4/6",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/6",
-   "pattern": "2/6"
+   "pattern": "3/6"
   },
   "Cardiidae": {
    "species": 5,
-   "primary": "3/5",
+   "primary": "5/5",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/5",
-   "pattern": "2/5"
+   "pattern": "3/5"
   },
   "Cheloniidae": {
    "species": 5,
@@ -2841,7 +2844,7 @@
    "tail": "0/4",
    "fins": "0/4",
    "head": "0/4",
-   "pattern": "0/4"
+   "pattern": "1/4"
   },
   "Sillaginidae": {
    "species": 4,
@@ -2877,10 +2880,10 @@
   },
   "Aristeidae": {
    "species": 3,
-   "primary": "1/3",
+   "primary": "2/3",
    "tail": "0/0",
    "fins": "0/0",
-   "head": "0/3",
+   "head": "1/3",
    "pattern": "1/3"
   },
   "Echeneidae": {
@@ -2973,7 +2976,7 @@
   },
   "Strongylocentrotidae": {
    "species": 3,
-   "primary": "1/3",
+   "primary": "2/3",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/3",
@@ -3013,7 +3016,7 @@
   },
   "Gecarcinidae": {
    "species": 2,
-   "primary": "1/2",
+   "primary": "2/2",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/2",
@@ -3037,7 +3040,7 @@
   },
   "Grapsidae": {
    "species": 2,
-   "primary": "1/2",
+   "primary": "2/2",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/2",
@@ -3085,7 +3088,7 @@
   },
   "Mytilidae": {
    "species": 2,
-   "primary": "0/2",
+   "primary": "1/2",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/2",
@@ -3257,7 +3260,7 @@
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
-   "pattern": "0/1"
+   "pattern": "1/1"
   },
   "Caesioscorpididae": {
    "species": 1,
@@ -3269,7 +3272,7 @@
   },
   "Calappidae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
@@ -3341,7 +3344,7 @@
   },
   "Cyrenidae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
@@ -3429,7 +3432,7 @@
   },
   "Glyceridae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
@@ -3533,7 +3536,7 @@
   },
   "Munididae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
@@ -3605,7 +3608,7 @@
   },
   "Parechinidae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",
@@ -3685,7 +3688,7 @@
   },
   "Rhinopteridae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/1",
    "fins": "0/1",
    "head": "0/1",
@@ -3717,7 +3720,7 @@
   },
   "Stomolophidae": {
    "species": 1,
-   "primary": "0/1",
+   "primary": "1/1",
    "tail": "0/0",
    "fins": "0/0",
    "head": "0/1",

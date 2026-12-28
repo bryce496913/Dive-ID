@@ -214,7 +214,7 @@
           "id" : "d03",
           "initial" : [
             {
-              "confidence" : 0.5,
+              "confidence" : 0.51,
               "name" : "Yellow boxfish",
               "scientificName" : "Ostracion cubicum"
             },
@@ -326,12 +326,22 @@
             },
             {
               "answer" : "Not sure",
-              "question" : "What colour was its tail?",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Up and down",
+              "question" : "Which way did the stripes run?",
               "rank" : 1
             },
             {
               "answer" : "Not sure",
-              "question" : "What shape was its body?",
+              "question" : "About how many stripes were there?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Small tufts or tentacles",
+              "question" : "Was there anything on its head?",
               "rank" : 1
             }
           ],
@@ -347,19 +357,19 @@
           ],
           "final" : [
             {
-              "confidence" : 0.45,
+              "confidence" : 0.57,
               "name" : "Red Lionfish",
               "scientificName" : "Pterois volitans"
             },
             {
-              "confidence" : 0.4,
+              "confidence" : 0.48,
               "name" : "Devil firefish",
               "scientificName" : "Pterois miles"
             },
             {
-              "confidence" : 0.39,
-              "name" : "Longspine squirrelfish",
-              "scientificName" : "Holocentrus rufus"
+              "confidence" : 0.48,
+              "name" : "Plaintail turkeyfish",
+              "scientificName" : "Pterois russelii"
             }
           ],
           "finalRank" : 1,
@@ -506,7 +516,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.49,
+              "confidence" : 0.5,
               "name" : "Forcepsfish",
               "scientificName" : "Forcipiger flavissimus"
             },
@@ -889,17 +899,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Pacific double-saddle butterflyfish",
               "scientificName" : "Chaetodon ulietensis"
             },
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Knife razorfish",
               "scientificName" : "Cymolutes praetextatus"
             },
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Blackspot sergeant",
               "scientificName" : "Abudefduf sordidus"
             }
@@ -908,17 +918,17 @@
           "id" : "d12",
           "initial" : [
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Pacific double-saddle butterflyfish",
               "scientificName" : "Chaetodon ulietensis"
             },
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Knife razorfish",
               "scientificName" : "Cymolutes praetextatus"
             },
             {
-              "confidence" : 0.51,
+              "confidence" : 0.52,
               "name" : "Blackspot sergeant",
               "scientificName" : "Abudefduf sordidus"
             }
@@ -994,12 +1004,12 @@
               "scientificName" : "Acanthurus leucosternon"
             },
             {
-              "confidence" : 0.27,
+              "confidence" : 0.28,
               "name" : "Queen Angelfish",
               "scientificName" : "Holacanthus ciliaris"
             },
             {
-              "confidence" : 0.27,
+              "confidence" : 0.28,
               "name" : "Indian triggerfish",
               "scientificName" : "Melichthys indicus"
             }
@@ -1550,11 +1560,6 @@
         {
           "answers" : [
             {
-              "answer" : "In open water",
-              "question" : "Where was it?",
-              "rank" : 1
-            },
-            {
               "answer" : "Spots",
               "question" : "What markings did it have?",
               "rank" : 1
@@ -1562,6 +1567,11 @@
             {
               "answer" : "Not sure",
               "question" : "What colour were the spots?",
+              "rank" : 1
+            },
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
               "rank" : 1
             }
           ],
@@ -2231,19 +2241,14 @@
               "rank" : 1
             },
             {
-              "answer" : "With one other",
-              "question" : "Was it alone?",
-              "rank" : 2
-            },
-            {
               "answer" : "Not sure",
               "question" : "Was there anything on its head?",
-              "rank" : 2
+              "rank" : 1
             },
             {
               "answer" : "On the reef",
               "question" : "Where was it?",
-              "rank" : 2
+              "rank" : 1
             }
           ],
           "chosen" : [
@@ -2258,22 +2263,22 @@
           ],
           "final" : [
             {
-              "confidence" : 0.59,
-              "name" : "Bluestriped fangblenny",
-              "scientificName" : "Plagiotremus rhinorhynchos"
-            },
-            {
-              "confidence" : 0.54,
+              "confidence" : 0.56,
               "name" : "Bluestreak cleaner wrasse",
               "scientificName" : "Labroides dimidiatus"
             },
             {
-              "confidence" : 0.54,
+              "confidence" : 0.56,
+              "name" : "Bluestriped fangblenny",
+              "scientificName" : "Plagiotremus rhinorhynchos"
+            },
+            {
+              "confidence" : 0.52,
               "name" : "False cleanerfish",
               "scientificName" : "Aspidontus taeniatus"
             }
           ],
-          "finalRank" : 2,
+          "finalRank" : 1,
           "id" : "d30",
           "initial" : [
             {
@@ -2358,7 +2363,7 @@
           "id" : "d31",
           "initial" : [
             {
-              "confidence" : 0.41,
+              "confidence" : 0.4,
               "name" : "Sabre squirrelfish",
               "scientificName" : "Sargocentron spiniferum"
             },
@@ -2620,8 +2625,8 @@
               "rank" : 2
             },
             {
-              "answer" : "Resting on the bottom",
-              "question" : "What was it doing?",
+              "answer" : "Not sure",
+              "question" : "About how many stripes were there?",
               "rank" : 2
             }
           ],
@@ -2638,17 +2643,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.49,
+              "confidence" : 0.47,
               "name" : "Wide-eyed flounder",
               "scientificName" : "Bothus podas"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.47,
               "name" : "Flowery flounder",
               "scientificName" : "Bothus mancus"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.47,
               "name" : "Leopard flounder",
               "scientificName" : "Bothus pantherinus"
             }
@@ -2673,7 +2678,7 @@
             }
           ],
           "initialRank" : 3,
-          "stop" : "nothing left to ask",
+          "stop" : "five questions",
           "tags" : [
             "reef",
             "camouflage"
@@ -2799,13 +2804,13 @@
             },
             {
               "confidence" : 0.58,
-              "name" : "Smooth-hound",
-              "scientificName" : "Mustelus mustelus"
+              "name" : "Thresher",
+              "scientificName" : "Alopias vulpinus"
             },
             {
               "confidence" : 0.58,
-              "name" : "Thresher",
-              "scientificName" : "Alopias vulpinus"
+              "name" : "Smooth-hound",
+              "scientificName" : "Mustelus mustelus"
             }
           ],
           "finalRank" : 1,
@@ -2839,17 +2844,17 @@
             {
               "answer" : "Brown",
               "question" : "What was the main colour of its body?",
-              "rank" : 2
+              "rank" : 5
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body from above?",
+              "rank" : 5
             },
             {
               "answer" : "Not sure",
               "question" : "What was its nose like?",
-              "rank" : 2
-            },
-            {
-              "answer" : "Up to the length of my arm",
-              "question" : "About how long was it?",
-              "rank" : 2
+              "rank" : 5
             }
           ],
           "chosen" : [
@@ -2865,26 +2870,26 @@
           ],
           "final" : [
             {
-              "confidence" : 0.64,
+              "confidence" : 0.58,
               "name" : "Spotted Eagle Ray",
               "scientificName" : "Aetobatus narinari"
             },
             {
               "confidence" : 0.58,
-              "name" : "Blue-spotted stingray",
-              "scientificName" : "Neotrygon kuhlii"
+              "name" : "Common eagle ray",
+              "scientificName" : "Myliobatis aquila"
             },
             {
               "confidence" : 0.58,
-              "name" : "Brown ray",
-              "scientificName" : "Raja miraletus"
+              "name" : "Common stingray",
+              "scientificName" : "Dasyatis pastinaca"
             }
           ],
-          "finalRank" : 2,
+          "finalRank" : 5,
           "id" : "d38",
           "initial" : [
             {
-              "confidence" : 0.64,
+              "confidence" : 0.6,
               "name" : "Spotted Eagle Ray",
               "scientificName" : "Aetobatus narinari"
             },
@@ -2895,8 +2900,8 @@
             },
             {
               "confidence" : 0.58,
-              "name" : "Ribbontail stingray",
-              "scientificName" : "Taeniura lymma"
+              "name" : "Common eagle ray",
+              "scientificName" : "Myliobatis aquila"
             }
           ],
           "initialRank" : 2,
@@ -2990,7 +2995,17 @@
             },
             {
               "answer" : "Not sure",
+              "question" : "Did its tail have a tip or edge in another colour?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
               "question" : "What was its nose like?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
               "rank" : 1
             },
             {
@@ -3055,12 +3070,7 @@
             {
               "answer" : "Not sure",
               "question" : "What shape was its body?",
-              "rank" : 2
-            },
-            {
-              "answer" : "No clear markings",
-              "question" : "What markings did it have?",
-              "rank" : 2
+              "rank" : 3
             },
             {
               "answer" : "On sand",
@@ -3070,6 +3080,16 @@
             {
               "answer" : "Longer than my arm",
               "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was its nose like?",
               "rank" : 2
             }
           ],
@@ -3095,8 +3115,8 @@
             },
             {
               "confidence" : 0.58,
-              "name" : "Sawback angelshark",
-              "scientificName" : "Squatina aculeata"
+              "name" : "Brownbanded bambooshark",
+              "scientificName" : "Chiloscyllium punctatum"
             }
           ],
           "finalRank" : 2,
@@ -3109,16 +3129,16 @@
             },
             {
               "confidence" : 0.58,
-              "name" : "Nurse shark",
-              "scientificName" : "Ginglymostoma cirratum"
+              "name" : "Brownbanded bambooshark",
+              "scientificName" : "Chiloscyllium punctatum"
             },
             {
               "confidence" : 0.58,
-              "name" : "Sawback angelshark",
-              "scientificName" : "Squatina aculeata"
+              "name" : "Nurse shark",
+              "scientificName" : "Ginglymostoma cirratum"
             }
           ],
-          "initialRank" : 2,
+          "initialRank" : 3,
           "stop" : "nothing left to ask",
           "tags" : [
             "shark"
@@ -3132,6 +3152,11 @@
               "rank" : 1
             },
             {
+              "answer" : "Not sure",
+              "question" : "What colour were the stripes?",
+              "rank" : 1
+            },
+            {
               "answer" : "In open water",
               "question" : "Where was it?",
               "rank" : 1
@@ -3139,11 +3164,6 @@
             {
               "answer" : "Not sure",
               "question" : "Did its fins have tips or edges in another colour?",
-              "rank" : 1
-            },
-            {
-              "answer" : "Alone",
-              "question" : "Was it alone?",
               "rank" : 1
             },
             {
@@ -3162,7 +3182,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.63,
+              "confidence" : 0.61,
               "name" : "Tiger shark",
               "scientificName" : "Galeocerdo cuvier"
             },
@@ -3197,7 +3217,7 @@
             }
           ],
           "initialRank" : 1,
-          "stop" : "nothing left to ask",
+          "stop" : "five questions",
           "tags" : [
             "shark",
             "pattern"
@@ -3206,13 +3226,18 @@
         {
           "answers" : [
             {
-              "answer" : "In open water",
-              "question" : "Where was it?",
+              "answer" : "Not sure",
+              "question" : "How long was its tail?",
               "rank" : 2
             },
             {
               "answer" : "No clear markings",
               "question" : "What markings did it have?",
+              "rank" : 2
+            },
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
               "rank" : 2
             }
           ],
@@ -3280,6 +3305,11 @@
             {
               "answer" : "Not sure",
               "question" : "Was there anything on its head?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body from above?",
               "rank" : 1
             },
             {
@@ -3371,7 +3401,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.47,
+              "confidence" : 0.48,
               "name" : "Giant moray",
               "scientificName" : "Gymnothorax javanicus"
             },
@@ -3390,14 +3420,14 @@
           "id" : "d45",
           "initial" : [
             {
-              "confidence" : 0.32,
-              "name" : "Greyface moray",
-              "scientificName" : "Gymnothorax thyrsoideus"
+              "confidence" : 0.33,
+              "name" : "Giant moray",
+              "scientificName" : "Gymnothorax javanicus"
             },
             {
               "confidence" : 0.32,
-              "name" : "Giant moray",
-              "scientificName" : "Gymnothorax javanicus"
+              "name" : "Greyface moray",
+              "scientificName" : "Gymnothorax thyrsoideus"
             },
             {
               "confidence" : 0.32,
@@ -3405,7 +3435,7 @@
               "scientificName" : "Gymnomuraena zebra"
             }
           ],
-          "initialRank" : 2,
+          "initialRank" : 1,
           "stop" : "nothing left to ask",
           "tags" : [
             "brief",
@@ -3568,7 +3598,7 @@
               "scientificName" : "Echidna nebulosa"
             },
             {
-              "confidence" : 0.5,
+              "confidence" : 0.49,
               "name" : "Greyface moray",
               "scientificName" : "Gymnothorax thyrsoideus"
             },
@@ -3655,7 +3685,7 @@
           "id" : "d49",
           "initial" : [
             {
-              "confidence" : 0.41,
+              "confidence" : 0.42,
               "name" : "Bluespotted cornetfish",
               "scientificName" : "Fistularia commersonii"
             },
@@ -3781,14 +3811,14 @@
               "scientificName" : "Solenostomus paradoxus"
             },
             {
-              "confidence" : 0.47,
-              "name" : "Japanese butterflyfish",
-              "scientificName" : "Chaetodon nippon"
-            },
-            {
               "confidence" : 0.4,
               "name" : "Copperband butterflyfish",
               "scientificName" : "Chelmon rostratus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Short-snouted seahorse",
+              "scientificName" : "Hippocampus hippocampus"
             }
           ],
           "finalRank" : 1,
@@ -3806,8 +3836,8 @@
             },
             {
               "confidence" : 0.42,
-              "name" : "Japanese butterflyfish",
-              "scientificName" : "Chaetodon nippon"
+              "name" : "Halimeda ghostpipefish",
+              "scientificName" : "Solenostomus halimeda"
             }
           ],
           "initialRank" : 1,
@@ -3946,6 +3976,11 @@
               "answer" : "Not sure",
               "question" : "What colour were the spots?",
               "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?",
+              "rank" : 2
             }
           ],
           "chosen" : [
@@ -3969,7 +4004,7 @@
               "scientificName" : "Dermochelys coriacea"
             },
             {
-              "confidence" : 0.48,
+              "confidence" : 0.49,
               "name" : "Hawksbill turtle",
               "scientificName" : "Eretmochelys imbricata"
             }
@@ -4029,11 +4064,6 @@
           "final" : [
             {
               "confidence" : 0.58,
-              "name" : "Blue crab",
-              "scientificName" : "Callinectes sapidus"
-            },
-            {
-              "confidence" : 0.58,
               "name" : "Lightfoot crab",
               "scientificName" : "Grapsus grapsus"
             },
@@ -4041,6 +4071,11 @@
               "confidence" : 0.58,
               "name" : "Spinous spider crab",
               "scientificName" : "Maja squinado"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Norway lobster",
+              "scientificName" : "Nephrops norvegicus"
             }
           ],
           "id" : "d55",
@@ -4072,22 +4107,17 @@
             {
               "answer" : "Brown",
               "question" : "What was the main colour of its body?",
-              "rank" : 6
+              "rank" : 5
             },
             {
               "answer" : "Spots",
               "question" : "What markings did it have?",
-              "rank" : 3
+              "rank" : 2
             },
             {
               "answer" : "Not sure",
               "question" : "What colour were the spots?",
-              "rank" : 3
-            },
-            {
-              "answer" : "Not sure",
-              "question" : "Was it alone?",
-              "rank" : 3
+              "rank" : 2
             }
           ],
           "chosen" : [
@@ -4104,22 +4134,22 @@
           ],
           "final" : [
             {
-              "confidence" : 0.6,
+              "confidence" : 0.64,
               "name" : "Common spiny lobster",
               "scientificName" : "Palinurus elephas"
             },
             {
               "confidence" : 0.58,
-              "name" : "Mediterranean slipper lobster",
-              "scientificName" : "Scyllarides latus"
+              "name" : "Caribbean spiny lobster",
+              "scientificName" : "Panulirus argus"
             },
             {
               "confidence" : 0.58,
-              "name" : "Caribbean spiny lobster",
-              "scientificName" : "Panulirus argus"
+              "name" : "Mediterranean slipper lobster",
+              "scientificName" : "Scyllarides latus"
             }
           ],
-          "finalRank" : 3,
+          "finalRank" : 2,
           "id" : "d56",
           "initial" : [
             {
@@ -4154,6 +4184,11 @@
             {
               "answer" : "Up to the length of my arm",
               "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
               "rank" : 1
             }
           ],
@@ -4289,16 +4324,8 @@
               "question" : "Which was it most like?"
             },
             {
-              "answer" : "Up to the length of my arm",
-              "question" : "About how long was it?"
-            },
-            {
               "answer" : "Not sure",
               "question" : "What markings did it have?"
-            },
-            {
-              "answer" : "Not sure",
-              "question" : "Was it alone?"
             }
           ],
           "chosen" : [
@@ -4310,19 +4337,19 @@
           ],
           "final" : [
             {
-              "confidence" : 0.5,
+              "confidence" : 0.43,
+              "name" : "Big blue octopus",
+              "scientificName" : "Octopus cyanea"
+            },
+            {
+              "confidence" : 0.43,
               "name" : "Common octopus",
               "scientificName" : "Octopus vulgaris"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.43,
               "name" : "Horned octopus",
               "scientificName" : "Eledone cirrhosa"
-            },
-            {
-              "confidence" : 0.49,
-              "name" : "Patagonian giant octopus",
-              "scientificName" : "Enteroctopus megalocyathus"
             }
           ],
           "id" : "d59",
@@ -4334,13 +4361,13 @@
             },
             {
               "confidence" : 0.4,
-              "name" : "Big blue octopus",
-              "scientificName" : "Octopus cyanea"
-            },
-            {
-              "confidence" : 0.39,
               "name" : "White-spotted octopus",
               "scientificName" : "Callistoctopus macropus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Big blue octopus",
+              "scientificName" : "Octopus cyanea"
             }
           ],
           "stop" : "nothing left to ask",
@@ -4354,11 +4381,6 @@
             {
               "answer" : "No clear markings",
               "question" : "What markings did it have?",
-              "rank" : 1
-            },
-            {
-              "answer" : "Alone",
-              "question" : "Was it alone?",
               "rank" : 1
             }
           ],
@@ -4374,7 +4396,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.58,
+              "confidence" : 0.59,
               "name" : "Common octopus",
               "scientificName" : "Octopus vulgaris"
             },
@@ -4384,9 +4406,9 @@
               "scientificName" : "Eledone cirrhosa"
             },
             {
-              "confidence" : 0.58,
-              "name" : "Patagonian giant octopus",
-              "scientificName" : "Enteroctopus megalocyathus"
+              "confidence" : 0.54,
+              "name" : "Big blue octopus",
+              "scientificName" : "Octopus cyanea"
             }
           ],
           "finalRank" : 1,
@@ -4403,9 +4425,9 @@
               "scientificName" : "Eledone cirrhosa"
             },
             {
-              "confidence" : 0.58,
-              "name" : "Patagonian giant octopus",
-              "scientificName" : "Enteroctopus megalocyathus"
+              "confidence" : 0.54,
+              "name" : "Big blue octopus",
+              "scientificName" : "Octopus cyanea"
             }
           ],
           "initialRank" : 1,
@@ -4419,12 +4441,12 @@
             {
               "answer" : "Brown",
               "question" : "What was the main colour of its body?",
-              "rank" : 3
+              "rank" : 6
             },
             {
               "answer" : "Not sure",
               "question" : "What markings did it have?",
-              "rank" : 3
+              "rank" : 6
             }
           ],
           "chosen" : [
@@ -4439,36 +4461,36 @@
           ],
           "final" : [
             {
-              "confidence" : 0.48,
+              "confidence" : 0.47,
               "name" : "European squid",
               "scientificName" : "Loligo vulgaris"
             },
             {
-              "confidence" : 0.48,
+              "confidence" : 0.47,
               "name" : "Longfin inshore squid",
               "scientificName" : "Doryteuthis pealeii"
             },
             {
-              "confidence" : 0.38,
-              "name" : "Bigfin reef squid",
-              "scientificName" : "Sepioteuthis lessoniana"
+              "confidence" : 0.47,
+              "name" : "Mitre squid",
+              "scientificName" : "Uroteuthis chinensis"
             }
           ],
-          "finalRank" : 3,
+          "finalRank" : 6,
           "id" : "d61",
           "initial" : [
             {
-              "confidence" : 0.58,
+              "confidence" : 0.6,
               "name" : "Bigfin reef squid",
               "scientificName" : "Sepioteuthis lessoniana"
             },
             {
-              "confidence" : 0.56,
+              "confidence" : 0.53,
               "name" : "European squid",
               "scientificName" : "Loligo vulgaris"
             },
             {
-              "confidence" : 0.56,
+              "confidence" : 0.53,
               "name" : "Longfin inshore squid",
               "scientificName" : "Doryteuthis pealeii"
             }
@@ -4550,11 +4572,11 @@
             },
             {
               "answer" : "Not sure",
-              "question" : "Did it have claws?"
+              "question" : "What markings did it have?"
             },
             {
               "answer" : "Not sure",
-              "question" : "What markings did it have?"
+              "question" : "Did it have claws?"
             }
           ],
           "chosen" : [
@@ -4578,9 +4600,9 @@
               "scientificName" : "Panulirus ornatus"
             },
             {
-              "confidence" : 0.19,
-              "name" : "European lobster",
-              "scientificName" : "Homarus gammarus"
+              "confidence" : 0.18,
+              "name" : "Blue crab",
+              "scientificName" : "Callinectes sapidus"
             }
           ],
           "id" : "d63",
@@ -4596,9 +4618,9 @@
               "scientificName" : "Panulirus ornatus"
             },
             {
-              "confidence" : 0.19,
-              "name" : "European lobster",
-              "scientificName" : "Homarus gammarus"
+              "confidence" : 0.18,
+              "name" : "Blue crab",
+              "scientificName" : "Callinectes sapidus"
             }
           ],
           "stop" : "five questions",
@@ -4630,7 +4652,7 @@
               "scientificName" : "Pelagia noctiluca"
             },
             {
-              "confidence" : 0.48,
+              "confidence" : 0.52,
               "name" : "Cannonball jellyfish",
               "scientificName" : "Stomolophus meleagris"
             }
@@ -4649,7 +4671,7 @@
               "scientificName" : "Pelagia noctiluca"
             },
             {
-              "confidence" : 0.48,
+              "confidence" : 0.52,
               "name" : "Cannonball jellyfish",
               "scientificName" : "Stomolophus meleagris"
             }
@@ -4762,14 +4784,14 @@
               "scientificName" : "Paracentrotus lividus"
             },
             {
-              "confidence" : 0.32,
-              "name" : "Chilean sea urchin",
-              "scientificName" : "Loxechinus albus"
+              "confidence" : 0.27,
+              "name" : "Prickly redfish",
+              "scientificName" : "Thelenota ananas"
             },
             {
-              "confidence" : 0.32,
-              "name" : "Northern sea urchin",
-              "scientificName" : "Strongylocentrotus droebachiensis"
+              "confidence" : 0.27,
+              "name" : "Red Sea urchin",
+              "scientificName" : "Mesocentrotus franciscanus"
             }
           ],
           "id" : "d66",
@@ -5017,7 +5039,7 @@
               "scientificName" : "Caesio varilineata"
             },
             {
-              "confidence" : 0.4,
+              "confidence" : 0.39,
               "name" : "Whitecheek surgeonfish",
               "scientificName" : "Acanthurus nigricans"
             }
@@ -5350,7 +5372,7 @@
               "scientificName" : "Aetobatus narinari"
             }
           ],
-          "initialRank" : 4,
+          "initialRank" : 5,
           "stop" : "five questions",
           "tags" : [
             "multi-animal"
@@ -5361,8 +5383,8 @@
       "totals" : {
         "askedWhatWasChosen" : 0,
         "first" : [
-          24,
-          34
+          25,
+          35
         ],
         "firstTen" : [
           56,
@@ -5370,7 +5392,7 @@
         ],
         "firstThree" : [
           50,
-          53
+          51
         ],
         "groupCases" : 7,
         "nothingShown" : [
@@ -5382,10 +5404,10 @@
           0,
           0
         ],
-        "questions" : 289,
+        "questions" : 293,
         "reciprocal" : [
-          37.096825396825395,
-          43.64444444444445
+          37.38015873015873,
+          43.84444444444445
         ],
         "rightGroupFirst" : [
           4,
@@ -5393,7 +5415,7 @@
         ],
         "rightGroupInTen" : [
           5,
-          5
+          6
         ],
         "speciesCases" : 64,
         "wrongShownAsGood" : [
@@ -5405,7 +5427,7 @@
         "brief" : {
           "askedWhatWasChosen" : 0,
           "first" : [
-            6,
+            7,
             9
           ],
           "firstTen" : [
@@ -5414,7 +5436,7 @@
           ],
           "firstThree" : [
             10,
-            10
+            9
           ],
           "groupCases" : 4,
           "nothingShown" : [
@@ -5428,8 +5450,8 @@
           ],
           "questions" : 57,
           "reciprocal" : [
-            8,
-            9.5
+            8.5,
+            9.2
           ],
           "rightGroupFirst" : [
             2,
@@ -5437,7 +5459,7 @@
           ],
           "rightGroupInTen" : [
             3,
-            3
+            4
           ],
           "speciesCases" : 10,
           "wrongShownAsGood" : [
@@ -5472,7 +5494,7 @@
           "questions" : 14,
           "reciprocal" : [
             0.8333333333333333,
-            1.3333333333333333
+            1.5
           ],
           "rightGroupFirst" : [
             1,
@@ -5491,7 +5513,7 @@
         "eel" : {
           "askedWhatWasChosen" : 0,
           "first" : [
-            2,
+            3,
             3
           ],
           "firstTen" : [
@@ -5514,7 +5536,7 @@
           ],
           "questions" : 9,
           "reciprocal" : [
-            3,
+            3.5,
             3.5
           ],
           "rightGroupFirst" : [
@@ -5535,7 +5557,7 @@
           "askedWhatWasChosen" : 0,
           "first" : [
             2,
-            1
+            2
           ],
           "firstTen" : [
             4,
@@ -5555,10 +5577,10 @@
             0,
             0
           ],
-          "questions" : 22,
+          "questions" : 21,
           "reciprocal" : [
             2.4444444444444446,
-            2.111111111111111
+            2.611111111111111
           ],
           "rightGroupFirst" : [
             0,
@@ -5684,7 +5706,7 @@
             0,
             0
           ],
-          "questions" : 7,
+          "questions" : 4,
           "reciprocal" : [
             1,
             1
@@ -5695,7 +5717,7 @@
           ],
           "rightGroupInTen" : [
             0,
-            0
+            1
           ],
           "speciesCases" : 1,
           "wrongShownAsGood" : [
@@ -5715,7 +5737,7 @@
           ],
           "firstThree" : [
             3,
-            3
+            2
           ],
           "groupCases" : 0,
           "nothingShown" : [
@@ -5727,10 +5749,10 @@
             0,
             0
           ],
-          "questions" : 8,
+          "questions" : 10,
           "reciprocal" : [
             2,
-            2
+            1.7
           ],
           "rightGroupFirst" : [
             0,
@@ -5750,7 +5772,7 @@
           "askedWhatWasChosen" : 0,
           "first" : [
             14,
-            19
+            20
           ],
           "firstTen" : [
             31,
@@ -5770,10 +5792,10 @@
             0,
             0
           ],
-          "questions" : 163,
+          "questions" : 164,
           "reciprocal" : [
             20.346825396825395,
-            23.894444444444446
+            24.394444444444446
           ],
           "rightGroupFirst" : [
             0,
@@ -5856,9 +5878,9 @@
             0,
             0
           ],
-          "questions" : 20,
+          "questions" : 23,
           "reciprocal" : [
-            3.5,
+            3.3333333333333335,
             4
           ],
           "rightGroupFirst" : [
@@ -5899,7 +5921,7 @@
             0,
             0
           ],
-          "questions" : 4,
+          "questions" : 5,
           "reciprocal" : [
             0.8333333333333333,
             1.5
@@ -5969,16 +5991,16 @@
       "totals" : {
         "askedWhatWasChosen" : 0,
         "first" : [
-          21,
-          23
+          22,
+          24
         ],
         "firstTen" : [
           43,
           42
         ],
         "firstThree" : [
-          32,
-          37
+          33,
+          38
         ],
         "groupCases" : 3,
         "nothingShown" : [
@@ -5990,10 +6012,10 @@
           0,
           0
         ],
-        "questions" : 190,
+        "questions" : 194,
         "reciprocal" : [
-          27.441666666666663,
-          29.94285714285714
+          28.191666666666663,
+          30.909523809523805
         ],
         "rightGroupFirst" : [
           3,

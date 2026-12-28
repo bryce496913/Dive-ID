@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-FOLDER = ROOT / "Reports/Identification/CC-007D"
+FOLDER = ROOT / "Reports/Identification/CC-007E"
 MEASURED = FOLDER / "GuidedComparison.json"
 SCRIPT = Path(__file__).parent / "guided/report.py"
 
