@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ba6d45dd-84c1-56c3-9285-b17540da0e7a",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ba6d45dd-84c1-56c3-9285-b17540da0e7a",
+    "assetID": "illus:ba6d45dd-84c1-56c3-9285-b17540da0e7a:adult:lateral",
+    "scientificName": "Chaetodon tinkeri",
+    "commonName": "Hawaiian butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/ba6d45dd-84c1-56c3-9285-b17540da0e7a/native.png",
+    "nativeSHA256": "508ea2129a009cc67b3345b62181e634bc7adc3b4b163bcb9a49340f8c427605",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check black extension across anal fin and spot density against observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/ba6d45dd-84c1-56c3-9285-b17540da0e7a/generation.json",
+    "generationSHA256": "f5a065d3c4aede1b1df9a9ca363d8b1913d7ed9144deeec31e1b4cdd8ac89d0c",
+    "origin": "Reports/IllustrationReview/CX-008/032/ba6d45dd-84c1-56c3-9285-b17540da0e7a/generation.json",
+    "originSHA256": "f5a065d3c4aede1b1df9a9ca363d8b1913d7ed9144deeec31e1b4cdd8ac89d0c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c7b53483503dd73e1a812f7c0f7cc96cebc209f89b0480bf915cf490138ce6a3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1526,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 703,
+  "path": "display/ba6d45dd-84c1-56c3-9285-b17540da0e7a-illus-adult-lateral-r1.webp",
+  "bytes": 144644,
+  "format": "webp",
+  "sha256": "acb1cb3c1f846ac89594ee74d5eb8afc49d263082cd69a354e7fd2650a032323",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          977,
+          656
+        ],
+        "margins": [
+          46,
+          47,
+          47,
+          47
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8662873399715505
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          91,
+          67,
+          951,
+          644
+        ],
+        "margins": [
+          91,
+          67,
+          73,
+          59
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8207681365576103
+        ],
+        "centerOffset": [
+          9.0,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          92,
+          67,
+          950,
+          643
+        ],
+        "margins": [
+          92,
+          67,
+          74,
+          60
+        ],
+        "occupancy": [
+          0.837890625,
+          0.8193456614509246
+        ],
+        "centerOffset": [
+          9.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 246,
+    "outsideLargest": 693,
+    "enclosedTransparent": 2342,
+    "faint": 10695,
+    "possibleMatte": 3339
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3264,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:55:48.337839+00:00"
+}

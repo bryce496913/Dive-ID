@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "423996bc-f90c-576a-a4dc-1ebbf6ec9a35",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "423996bc-f90c-576a-a4dc-1ebbf6ec9a35",
+    "assetID": "illus:423996bc-f90c-576a-a4dc-1ebbf6ec9a35:adult:lateral",
+    "scientificName": "Chaetodon ulietensis",
+    "commonName": "Pacific double-saddle butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/423996bc-f90c-576a-a4dc-1ebbf6ec9a35/native.png",
+    "nativeSHA256": "4d92409076e04622912f1a30de6f2e113aebaf2d62f65bfd150646909d6ab1ef",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Saddles distinct. Snout appears longer than in blurred photo. Check proportions and rear saddle depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/423996bc-f90c-576a-a4dc-1ebbf6ec9a35/generation.json",
+    "generationSHA256": "f78f407d28cad9f1703bba4a9c2ea877271fc40d8b78089aba40eaabea81cf8c",
+    "origin": "Reports/IllustrationReview/CX-008/032/423996bc-f90c-576a-a4dc-1ebbf6ec9a35/generation.json",
+    "originSHA256": "f78f407d28cad9f1703bba4a9c2ea877271fc40d8b78089aba40eaabea81cf8c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9175bd85ca634344331b6212d7512ea27699356c8b5f92f196ee20ac1a7b7e8c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      39,
+      0,
+      1760,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/423996bc-f90c-576a-a4dc-1ebbf6ec9a35-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11546,
+  "format": "webp",
+  "sha256": "5bad9cff88f8eda124c2bb98985f9134ce904b1c7d3ac5ebda945fe4680aa41b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          239,
+          132
+        ],
+        "margins": [
+          20,
+          11,
+          17,
+          11
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8461538461538461
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          232,
+          130
+        ],
+        "margins": [
+          22,
+          13,
+          24,
+          13
+        ],
+        "occupancy": [
+          0.8203125,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          14,
+          232,
+          130
+        ],
+        "margins": [
+          23,
+          14,
+          24,
+          13
+        ],
+        "occupancy": [
+          0.81640625,
+          0.8111888111888111
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 55,
+    "enclosedTransparent": 414,
+    "faint": 693,
+    "possibleMatte": 123
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9263,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:55:51.389004+00:00"
+}

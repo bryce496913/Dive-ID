@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2d760bb8-e91e-5e20-9fb9-1d26ded03fd3",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2d760bb8-e91e-5e20-9fb9-1d26ded03fd3",
+    "assetID": "illus:2d760bb8-e91e-5e20-9fb9-1d26ded03fd3:adult:lateral",
+    "scientificName": "Chaetodon sedentarius",
+    "commonName": "Reef butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/2d760bb8-e91e-5e20-9fb9-1d26ded03fd3/native.png",
+    "nativeSHA256": "8702a4b1d26a42caa6c927058d6a3bbf62cb810964c9e6d81476fd959a500291",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Rear bar and eye stripe visible. Check lower anal extension of bar and snout length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/2d760bb8-e91e-5e20-9fb9-1d26ded03fd3/generation.json",
+    "generationSHA256": "2ce3fa6fd6c307c06e62cd35c62d0668ba981f6e41420a9ec98c9d1bc74ac85e",
+    "origin": "Reports/IllustrationReview/CX-008/031/2d760bb8-e91e-5e20-9fb9-1d26ded03fd3/generation.json",
+    "originSHA256": "2ce3fa6fd6c307c06e62cd35c62d0668ba981f6e41420a9ec98c9d1bc74ac85e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a3ad2abd59a951f612a71432124830577501d1e50b94937f044445ce3efed820",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/2d760bb8-e91e-5e20-9fb9-1d26ded03fd3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13752,
+  "format": "webp",
+  "sha256": "85f2c50c129f09f7d494742e98d917cfa9d73f5a221838ba8d75ddda76d0775a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          12,
+          237,
+          163
+        ],
+        "margins": [
+          20,
+          12,
+          19,
+          15
+        ],
+        "occupancy": [
+          0.84765625,
+          0.848314606741573
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          21,
+          235,
+          158
+        ],
+        "margins": [
+          22,
+          21,
+          21,
+          20
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7696629213483146
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          22,
+          234,
+          157
+        ],
+        "margins": [
+          22,
+          22,
+          22,
+          21
+        ],
+        "occupancy": [
+          0.828125,
+          0.7584269662921348
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 122,
+    "enclosedTransparent": 511,
+    "faint": 892,
+    "possibleMatte": 235
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8968,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:46:37.359206+00:00"
+}

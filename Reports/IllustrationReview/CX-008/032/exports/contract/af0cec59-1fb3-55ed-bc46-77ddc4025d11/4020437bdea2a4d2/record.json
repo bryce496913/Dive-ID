@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "af0cec59-1fb3-55ed-bc46-77ddc4025d11",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "af0cec59-1fb3-55ed-bc46-77ddc4025d11",
+    "assetID": "illus:af0cec59-1fb3-55ed-bc46-77ddc4025d11:adult:lateral",
+    "scientificName": "Coradion chrysozonus",
+    "commonName": "Goldengirdled coralfish",
+    "master": "Reports/IllustrationReview/CX-008/032/af0cec59-1fb3-55ed-bc46-77ddc4025d11/native.png",
+    "nativeSHA256": "f2c3d690d0a8797f3c707b35c345672de7b519225c5a07f6477e66648d59456c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check central band width and height of ocellus relative to dorsal edge."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/af0cec59-1fb3-55ed-bc46-77ddc4025d11/generation.json",
+    "generationSHA256": "67d69caef3652df9a9044eec0d96834ad137311b5cc58ae73a8eef1f7caf6f1c",
+    "origin": "Reports/IllustrationReview/CX-008/032/af0cec59-1fb3-55ed-bc46-77ddc4025d11/generation.json",
+    "originSHA256": "67d69caef3652df9a9044eec0d96834ad137311b5cc58ae73a8eef1f7caf6f1c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4020437bdea2a4d2fea0696a39d80a968cffc568077316e36bfbf4627a76f66d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1008
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 709,
+  "path": "display/af0cec59-1fb3-55ed-bc46-77ddc4025d11-illus-adult-lateral-r1.webp",
+  "bytes": 167130,
+  "format": "webp",
+  "sha256": "fc4e0333340f3cc0daf5a67fbac56404f3a8c9ddecd314adafbbdfbdae186f89",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          663
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8702397743300423
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          89,
+          70,
+          947,
+          652
+        ],
+        "margins": [
+          89,
+          70,
+          77,
+          57
+        ],
+        "occupancy": [
+          0.837890625,
+          0.8208744710860366
+        ],
+        "centerOffset": [
+          6.0,
+          6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          90,
+          71,
+          946,
+          651
+        ],
+        "margins": [
+          90,
+          71,
+          78,
+          58
+        ],
+        "occupancy": [
+          0.8359375,
+          0.8180535966149506
+        ],
+        "centerOffset": [
+          6.0,
+          6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 293,
+    "outsideLargest": 1101,
+    "enclosedTransparent": 2506,
+    "faint": 11255,
+    "possibleMatte": 5528
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6478,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:55:54.944983+00:00"
+}
