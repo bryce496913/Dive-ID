@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+    "assetID": "illus:403488eb-ab56-5c2e-b69e-bd7e4daf3f8f:adult:lateral",
+    "scientificName": "Scarus schlegeli",
+    "commonName": "Yellowband parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/native.png",
+    "nativeSHA256": "9849f5d64c8f134a8905e9a5a2c160c243f3eeccd8e5f82d309fc993b411c2bb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Band and split colour fields visible. Check beak edge and extent of cheek stripes."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+    "generationSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c",
+    "origin": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+    "originSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6a7e6fafa5871a8ee909fd6f8ccf5a4d649a325c196bb43b6652fefbcb1d9491",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12464,
+  "format": "webp",
+  "sha256": "fe1247503e9c9be41e02ebdab1ad0d57f2c812873c57ed22be7804cc282b3b14",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          242,
+          126
+        ],
+        "margins": [
+          17,
+          12,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          18,
+          240,
+          123
+        ],
+        "margins": [
+          20,
+          18,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.75
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          19,
+          240,
+          123
+        ],
+        "margins": [
+          20,
+          19,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 32,
+    "outsideLargest": 123,
+    "enclosedTransparent": 431,
+    "faint": 742,
+    "possibleMatte": 228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.3922,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:02.772716+00:00"
+}

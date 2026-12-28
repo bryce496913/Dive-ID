@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "assetID": "illus:fb26d244-3801-5a8f-8bc9-2da53cddca01:adult:lateral",
+    "scientificName": "Scarus iseri",
+    "commonName": "Striped parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/r2/native.png",
+    "nativeSHA256": "60c995f32158877e1484ae62ceb1a2bedf5527d3832706c20f746dd764690ee4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Individual crescents replace broad bars. Review dental plate segmentation, cheek saturation and dorsal margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/r2/generation.json",
+    "generationSHA256": "5dae90cfd12dd6df6742b952e086220c8454152d821381070e3dbc46167b7da5",
+    "origin": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/r2/generation.json",
+    "originSHA256": "5dae90cfd12dd6df6742b952e086220c8454152d821381070e3dbc46167b7da5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bc4a00541f6adf4c8571b257c4fbebfac04090ff432c4ec9db4c6af4097aba74",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      32,
+      1745,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/fb26d244-3801-5a8f-8bc9-2da53cddca01-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 13382,
+  "format": "webp",
+  "sha256": "d987706ae895615011b98db011bd4c76660223dc215274a3ff1d149a99cdee4a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          247,
+          127
+        ],
+        "margins": [
+          9,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8540145985401459
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          11,
+          245,
+          125
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8321167883211679
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          12,
+          244,
+          124
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.8175182481751825
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 27,
+    "enclosedTransparent": 411,
+    "faint": 603,
+    "possibleMatte": 81
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 12.2744,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:55.790209+00:00"
+}

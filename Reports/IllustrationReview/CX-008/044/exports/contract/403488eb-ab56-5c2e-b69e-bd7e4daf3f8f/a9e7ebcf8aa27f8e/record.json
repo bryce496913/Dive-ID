@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+    "assetID": "illus:403488eb-ab56-5c2e-b69e-bd7e4daf3f8f:adult:lateral",
+    "scientificName": "Scarus schlegeli",
+    "commonName": "Yellowband parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/native.png",
+    "nativeSHA256": "9849f5d64c8f134a8905e9a5a2c160c243f3eeccd8e5f82d309fc993b411c2bb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Band and split colour fields visible. Check beak edge and extent of cheek stripes."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+    "generationSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c",
+    "origin": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+    "originSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a9e7ebcf8aa27f8e77afcf657feacb7c211be29583aacf95270f7ba1b82faa43",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f-illus-adult-lateral-r1.webp",
+  "bytes": 128466,
+  "format": "webp",
+  "sha256": "ca6c504334e4202222490f62ac43be2f11716ca0de1e5c3607fb5c06ae26848b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8345195729537367
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          73,
+          960,
+          493
+        ],
+        "margins": [
+          80,
+          73,
+          64,
+          69
+        ],
+        "occupancy": [
+          0.859375,
+          0.7473309608540926
+        ],
+        "centerOffset": [
+          8.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          74,
+          960,
+          493
+        ],
+        "margins": [
+          80,
+          74,
+          64,
+          69
+        ],
+        "occupancy": [
+          0.859375,
+          0.7455516014234875
+        ],
+        "centerOffset": [
+          8.0,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 387,
+    "outsideLargest": 2742,
+    "enclosedTransparent": 2187,
+    "faint": 8244,
+    "possibleMatte": 3931
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6943,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:02.713362+00:00"
+}

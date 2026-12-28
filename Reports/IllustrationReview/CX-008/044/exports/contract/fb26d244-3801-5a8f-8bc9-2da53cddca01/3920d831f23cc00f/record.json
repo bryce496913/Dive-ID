@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "assetID": "illus:fb26d244-3801-5a8f-8bc9-2da53cddca01:adult:lateral",
+    "scientificName": "Scarus iseri",
+    "commonName": "Striped parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/native.png",
+    "nativeSHA256": "86b489eb72f1f246018ef0c0eda682bcb44e515130131d47d497273cadfc1740",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Broad bars overstate scale pattern. Revise flank."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/generation.json",
+    "generationSHA256": "7fccd66a1d6fca8114466706b4a3a38de33dc9c68fd22e793a28281c14da915c",
+    "origin": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/generation.json",
+    "originSHA256": "7fccd66a1d6fca8114466706b4a3a38de33dc9c68fd22e793a28281c14da915c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3920d831f23cc00fbad263cfdac9c9985951322556d822b688200b3452753b8a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      13,
+      1754,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/fb26d244-3801-5a8f-8bc9-2da53cddca01-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13500,
+  "format": "webp",
+  "sha256": "43891a530c2aaa916ce03b59396bbb90b51011e433505b7fa66d5c8bf8b982d4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          13,
+          246,
+          129
+        ],
+        "margins": [
+          9,
+          13,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.92578125,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          -0.5,
+          1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          15,
+          244,
+          127
+        ],
+        "margins": [
+          11,
+          15,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          -0.5,
+          1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          16,
+          244,
+          126
+        ],
+        "margins": [
+          12,
+          16,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          0.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 6,
+    "enclosedTransparent": 416,
+    "faint": 628,
+    "possibleMatte": 84
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 10.2693,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:02.159926+00:00"
+}
