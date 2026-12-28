@@ -217,6 +217,40 @@ final class VisualDescriptionTests: XCTestCase {
 
     // MARK: Markings
 
+    /// The same colours by words, by choices and by both: the same evidence, order and confidence,
+    /// each part named once in the explanation, and no question about a part that was given.
+    func testColourRelationshipsAreTheSameByEveryMethod() async throws {
+        func fish(_ change: (inout VisualDescription) -> Void) -> VisualDescription { visual { $0.toggle("fish", in: .animal); change(&$0) } }
+        let pairs: [(String, VisualDescription, RefinementTopic)] = [
+            ("Yellow fish", fish { $0.toggleColor("yellow", part: "body") }, .bodyColor),
+            ("Yellow fish with a blue tail", fish { $0.toggleColor("yellow", part: "body"); $0.toggleColor("blue", part: "tail") }, .tailColor),
+            ("Blue fish with a yellow tail", fish { $0.toggleColor("blue", part: "body"); $0.toggleColor("yellow", part: "tail") }, .tailColor),
+            ("Black fish with yellow fins", fish { $0.toggleColor("black", part: "body"); $0.toggleColor("yellow", part: "fins") }, .finColor),
+            ("White fish with a yellow head", fish { $0.toggleColor("white", part: "body"); $0.toggleColor("yellow", part: "head") }, .headColor),
+            ("White fish with yellow vertical bars", fish { $0.toggleColor("white", part: "body"); $0.toggle("bars", in: .markings); $0.toggleMarkingColor("yellow", pattern: "bars") }, .stripeColor),
+            ("Blue fish with yellow spots", fish { $0.toggleColor("blue", part: "body"); $0.toggle("spots", in: .markings); $0.toggleMarkingColor("yellow", pattern: "spots") }, .spotColor),
+            ("Yellow fish with one black spot at the base of its tail", fish { $0.toggleColor("yellow", part: "body"); $0.toggle("spots", in: .markings); $0.toggleMarkingColor("black", pattern: "spots"); $0.update("spots") { $0.place = "tailBase"; $0.count = "one" } }, .spotPlace),
+        ]
+        for (text, value, topic) in pairs {
+            let words = try await written(text), choices = try await search(value), both = try await search(value, note: text)
+            func evidence(_ trace: EvidenceIdentificationEngine.Trace) -> Set<String> { Set(trace.parsed.observations.map { "\($0.kind)|\($0.isPresent)|\($0.certainty)|\($0.extent)" }) }
+            XCTAssertEqual(evidence(both.trace), evidence(words), text)
+            XCTAssertEqual(both.trace.result.candidates.map(\.profile.id), words.result.candidates.map(\.profile.id), text)
+            XCTAssertEqual(both.trace.result.candidates.first?.score, words.result.candidates.first?.score, text)
+            XCTAssertEqual(evidence(choices.trace), evidence(words), text)
+            // Written words can also hint at a name ("yellow tail" is part of several); a tapped colour never does.
+            func seen(_ trace: EvidenceIdentificationEngine.Trace) -> [Int: Double] {
+                Dictionary(uniqueKeysWithValues: trace.compared.map { item in (item.index, (item.contributions.filter { $0.kind != .name }.reduce(0) { $0 + $1.value } * 1000).rounded()) })
+            }
+            XCTAssertEqual(seen(choices.trace), seen(words), text)
+            for match in both.trace.ranked.prefix(5) {
+                let said = match.contributions.map(\.summary)
+                XCTAssertEqual(Set(said).count, said.count, "\(text): something is counted twice: \(said)")
+            }
+            XCTAssertNotEqual(choices.guidance.question?.topic, topic, text); XCTAssertNotEqual(both.guidance.question?.topic, topic, text)
+        }
+    }
+
     func testMarkingDetails() {
         var value = visual { $0.toggle("spots", in: .markings) }
         value.toggleMarkingColor("black", pattern: "spots"); value.update("spots") { $0.place = "tailBase"; $0.count = "one" }

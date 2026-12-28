@@ -2,6 +2,7 @@
 """Builds the guided-identification session fixtures from the text files beside this script.
 
   make_sessions.py           writes DiveIDTests/Fixtures/GuidedDevelopment.v2.json and GuidedCheck.v2.json
+                             and, for comparing questions about fins (CC-007D), GuidedFins.v1.json
   make_sessions.py --check   fails when a fixture is not what the text files say, or a frozen file changed
 
 The text files are easier to read and correct than the JSON. Docs/GUIDED_IDENTIFICATION.md#measure-it
@@ -24,7 +25,7 @@ CHOICES = {
     **{t: ["yes", "no"] for t in ("whiskers", "spines", "antennae", "claws")}, "head": "bump horns tufts none".split(),
     "size": "tiny small medium large".split(), "place": "reef sand water seagrass mangrove anemone".split(),
     "activity": "resting hiding buried hovering grazing crawling".split(), "company": "alone pair group".split(),
-    "depth": "shallow middle deep".split(),
+    "depth": "shallow middle deep".split(), "finTips": "dark white yellow blue none".split(),
 }
 KINDS = "vague short informal broad partial uncertain wrongcolour wronganswer conflict habitat behaviour notsure outside".split()
 # "Round" is how a pufferfish or a crab looks; the question offers "tall or round from the side".
@@ -81,6 +82,12 @@ def animals(path):
     return result
 
 
+PROVENANCE = {
+    "fins": "Written by an agent for CC-007D on 2026-12-28, before any question about fins was changed, to compare ways of asking about them. The descriptions are synthetic and no diver wrote them. The answers come "
+            "from general field-guide knowledge of the living animals, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+}
+
+
 def build(which):
     sheet, sessions, used = animals(HERE / f"animals-{which}.txt"), [], set()
     for number, cells in rows(HERE / f"sessions-{which}.txt", 6):
@@ -113,8 +120,8 @@ def build(which):
     if missing:
         raise SystemExit(f"{which}: no session for {sorted(missing)}")
     return {
-        "schemaVersion": 1, "suiteID": f"guided-{which}.v2",
-        "provenance": "Written by an agent for CC-007B on 2026-12-28, before the ranking was changed. The descriptions are synthetic and no diver wrote them. The answers come "
+        "schemaVersion": 1, "suiteID": f"guided-{which}.{'v1' if which == 'fins' else 'v2'}",
+        "provenance": PROVENANCE.get(which) or "Written by an agent for CC-007B on 2026-12-28, before the ranking was changed. The descriptions are synthetic and no diver wrote them. The answers come "
                       "from general field-guide knowledge of the living animals, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
         "species": sheet, "scenarios": sessions}
 
@@ -125,7 +132,7 @@ def text(value):
 
 def main():
     names = {row["scientificName"]: row["family"] for row in csv.DictReader(open(ROOT / "exports/species/species_master_export.csv"))}
-    built = {which: build(which) for which in ("development", "check")}
+    built = {which: build(which) for which in ("development", "check", "fins")}
     families = {}
     for which, fixture in built.items():
         absent = [name for name in fixture["species"] if name not in names]
@@ -135,7 +142,7 @@ def main():
     shared = families["development"] & families["check"]
     problems = []
     for which, fixture in built.items():
-        path = FIXTURES / f"Guided{which.capitalize()}.v2.json"
+        path = FIXTURES / f"Guided{which.capitalize()}.{'v1' if which == 'fins' else 'v2'}.json"
         if "--check" in sys.argv:
             if not path.exists() or path.read_text() != text(fixture):
                 problems.append(f"{path.name} is out of date")

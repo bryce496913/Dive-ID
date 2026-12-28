@@ -42,7 +42,9 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
     static func reply(_ question: RefinementQuestion, _ scenario: Scenario, _ truth: [String: [String]]) -> (RefinementAnswer, isWrong: Bool) {
         if let wrong = scenario.wrong?[question.topic.rawValue]?.first, question.offered.contains(wrong) { return (.option(wrong), true) }
         if let known = scenario.knowsOnly, !known.contains(question.topic.rawValue) { return (.notSure, false) }
-        guard let seen = truth[question.topic.rawValue] else { return (.notSure, false) }
+        guard var seen = truth[question.topic.rawValue] else { return (.notSure, false) }
+        // The frozen fixture names each colour; the question asks about the bright ones together.
+        if question.topic == .finTips { seen = seen.map { ["yellow", "blue"].contains($0) ? "bright" : $0 } }
         if let key = seen.first(where: question.offered.contains) { return (.option(key), false) }
         return (question.offersSomethingElse ? .somethingElse : .notSure, false)
     }

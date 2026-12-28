@@ -251,13 +251,36 @@ struct DiverObservation: Hashable, Codable, Sendable {
         case depth(MeasuredRange)
         case location(Set<String>)
     }
-    let kind: Kind
+    var kind: Kind
     /// False for "no stripes", "it wasn't a shark".
     var isPresent = true
     /// 1 when stated, lower for "maybe", "sort of", "I think".
     var certainty = 1.0
     /// The diver's own words this came from.
     var phrase = ""
+    /// How much of the part, or of the whole animal, a colour covered, where the diver said.
+    var extent = ColorExtent.unspecified
+}
+
+extension DiverObservation {
+    /// Observations stored before `extent` existed don't have it.
+    init(from decoder: any Decoder) throws {
+        let values = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(kind: try values.decode(Kind.self, forKey: .kind), isPresent: try values.decodeIfPresent(Bool.self, forKey: .isPresent) ?? true,
+                  certainty: try values.decodeIfPresent(Double.self, forKey: .certainty) ?? 1, phrase: try values.decodeIfPresent(String.self, forKey: .phrase) ?? "",
+                  extent: try values.decodeIfPresent(ColorExtent.self, forKey: .extent) ?? .unspecified)
+    }
+}
+
+/// How much of it a colour covers. Never a number: neither divers nor sources measure it.
+enum ColorExtent: String, Codable, Sendable {
+    case unspecified
+    /// "Mostly", "mainly": other colours are there too.
+    case most
+    /// "Completely", "all over", "plain".
+    case whole
+
+    var rank: Int { switch self { case .unspecified: 0; case .most: 1; case .whole: 2 } }
 }
 
 /// Everything read from one description.

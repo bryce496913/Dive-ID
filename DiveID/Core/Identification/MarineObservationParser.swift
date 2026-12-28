@@ -46,6 +46,7 @@ struct MarineObservationParser: Sendable {
         var group: String? { first { if case .group(let value) = $0 { return value }; return nil } }
         var habitat: String? { first { if case .habitat(let value) = $0 { return value }; return nil } }
         var behavior: String? { first { if case .behavior(let value) = $0 { return value }; return nil } }
+        var extent: ColorExtent? { first { if case .extent(let value) = $0 { return value }; return nil } }
         var number: Int? { first { if case .number(let value) = $0 { return value }; return nil } }
         var size: (Double, Double)? { first { if case .size(let a, let b) = $0 { return (a, b) }; return nil } }
         var adjective: MarineVocabulary.Adjective? {
@@ -94,7 +95,7 @@ struct MarineObservationParser: Sendable {
         readLocations(words, &consumed, &result, isRecord: isRecord)
         var units = makeUnits(words, consumed: consumed)
         markScopes(&units)
-        readColorsAndPatterns(&units, &result)
+        readColorsAndPatterns(&units, &result, isRecord: isRecord)
         readModifiers(&units, &result, isRecord: isRecord)
         readGroups(&units, &result)
         readRemaining(&units, &result)
@@ -118,12 +119,33 @@ struct MarineObservationParser: Sendable {
     /// Same observation twice is one observation: repeating "blue" adds nothing.
     static func merged(_ observations: [DiverObservation]) -> [DiverObservation] {
         var result: [DiverObservation] = []
+        let observations = joined(observations)
         for (position, item) in observations.enumerated() {
             // "Black vertical bars, like a convict": the second says nothing the first doesn't.
             if observations.enumerated().contains(where: { $0.offset != position && adds(nothing: item, to: $0.element) && ($0.offset < position || !adds(nothing: $0.element, to: item)) }) { continue }
             if let index = result.firstIndex(where: { $0.kind == item.kind && $0.isPresent == item.isPresent }) {
+                // "A green moray, all green" is one green, and it covers all of it.
+                let extent = [result[index].extent, item.extent].max { $0.rank < $1.rank } ?? .unspecified
                 if item.certainty > result[index].certainty { result[index] = item }
+                result[index].extent = extent
             } else { result.append(item) }
+        }
+        return result
+    }
+
+    /// "Black and white bands, zebra stripes": one pattern, its colours said first and its
+    /// direction after. Read as two it would count twice.
+    private static func joined(_ observations: [DiverObservation]) -> [DiverObservation] {
+        var result = observations
+        for (position, item) in observations.enumerated().reversed() {
+            guard item.isPresent, case .pattern(let kind, let colors, nil, let orientation?, nil) = item.kind, colors.isEmpty,
+                  let other = result.indices.first(where: { index in
+                      guard index != position, result[index].isPresent, case .pattern(kind, _, nil, nil, _) = result[index].kind else { return false }
+                      return true
+                  }), case .pattern(_, let named, _, _, let count) = result[other].kind else { continue }
+            result[other].kind = .pattern(kind, colors: named, region: nil, orientation: orientation, count: count)
+            result[other].certainty = min(result[other].certainty, item.certainty)
+            result.remove(at: position)
         }
         return result
     }
@@ -226,17 +248,29 @@ struct MarineObservationParser: Sendable {
 
     // MARK: Colours, patterns and where they are
 
-    private func readColorsAndPatterns(_ units: inout [Unit], _ result: inout ParsedDescription) {
-        func observe(_ kind: DiverObservation.Kind, _ source: Unit, _ phrase: Range<Int>) {
+    private func readColorsAndPatterns(_ units: inout [Unit], _ result: inout ParsedDescription, isRecord: Bool) {
+        func observe(_ kind: DiverObservation.Kind, _ source: Unit, _ phrase: Range<Int>, _ extent: ColorExtent = .unspecified) {
             guard !source.isUnobserved else { return }
-            result.observations.append(DiverObservation(kind: kind, isPresent: source.isPresent, certainty: source.certainty,
-                                                        phrase: units[phrase].filter { $0.separator != .end }.map(\.words).joined(separator: " ")))
+            // "Not completely black" is mostly black, not a denial of black.
+            let isPartly = !source.isPresent && extent != .unspecified, extent = isPartly ? ColorExtent.unspecified : extent
+            result.observations.append(DiverObservation(kind: kind, isPresent: source.isPresent || isPartly, certainty: isPartly ? min(source.certainty, 0.8) : source.certainty,
+                                                        phrase: units[phrase].filter { $0.separator != .end }.map(\.words).joined(separator: " "), extent: extent))
+        }
+        /// "Back of its tail", "side of the head": the part it belongs to.
+        func partNamed(after index: Int) -> Int? {
+            guard [.back, .side, .front, .rear].contains(units[index].region), index + 1 < units.count, units[index + 1].words == "of" else { return nil }
+            var next = index + 2
+            while next < units.count, units[next].has(.skip), next < index + 4 { next += 1 }
+            guard next < units.count, let region = units[next].region, region != .body, units[next].color == nil else { return nil }
+            return next
         }
         /// Parts listed from `start`: "dorsal and anal fins", "face, belly and tail".
         func regions(from start: Int) -> (regions: [BodyRegion], end: Int) {
             var found: [BodyRegion] = [], index = start, end = start
             while index < units.count {
                 let unit = units[index]
+                // "The back of its tail" is on the tail.
+                if let whole = partNamed(after: index) { index = whole; continue }
                 if let region = unit.region { found.append(region); units[index].isUsed = true; end = index + 1; index += 1; continue }
                 let joins = unit.has(.and) || unit.has(.or) || unit.separator == .comma
                 if joins, !found.isEmpty {
@@ -250,12 +284,34 @@ struct MarineObservationParser: Sendable {
             if found.count > 1, found.last == .fins { found.removeLast() }
             return (found, end)
         }
-        /// A part named shortly after `start`: "spot near the tail", "line through its eye".
-        func placedRegion(after start: Int) -> (BodyRegion, Int)? {
-            var index = start, sawPlace = false
-            while index < units.count, index < start + 6 {
+        /// How much of the animal a colour phrase says it covers: "completely yellow", "the whole
+        /// fish was orange", "blue all over". Words beside a part or a pattern don't come here.
+        func extent(before start: Int, after end: Int) -> ColorExtent {
+            var index = start - 1
+            while index >= 0, index >= start - 6, units[index].separator == nil {
                 let unit = units[index]
+                if let found = unit.extent { return found }
+                guard unit.isFiller || unit.isModifier || unit.has(.animalNoun) || unit.group != nil || unit.region == .body else { break }
+                index -= 1
+            }
+            index = end
+            while index < units.count, index < end + 4, units[index].separator == nil {
+                let unit = units[index]
+                if ["all over", "overall", "throughout", "everywhere", "all over with"].contains(unit.words) { return .whole }
+                guard unit.isFiller || unit.isModifier || unit.has(.animalNoun) || unit.group != nil || unit.region == .body || unit.lifeStage else { break }
+                index += 1
+            }
+            return .unspecified
+        }
+        /// A part named shortly after `start`: "spot near the tail", "line through its eye". With
+        /// `tips`, "on the tips of its fins" is a place too, and `sawEdge` tells.
+        func placedRegion(after start: Int, tips: Bool = false, sawEdge: inout Bool) -> (BodyRegion, Int)? {
+            var index = start, sawPlace = false
+            while index < units.count, index < start + 8 {
+                let unit = units[index]
+                if tips, sawPlace, unit.has(.edge), unit.separator == nil { sawEdge = true; index += 1; continue }
                 if unit.has(.place) || unit.words == "of" || unit.words == "to" || unit.words == "each" { sawPlace = true; index += 1; continue }
+                if let whole = partNamed(after: index) { index = whole; continue }
                 if let region = unit.region ?? unit.limb { return sawPlace ? (region, index) : nil }
                 if unit.has(.skip) || unit.isModifier, unit.separator == nil, unit.color == nil { index += 1; continue }
                 return nil
@@ -298,7 +354,8 @@ struct MarineObservationParser: Sendable {
             for modifier in start..<index where units[modifier].adjective != nil || units[modifier].size != nil { units[modifier].isUsed = true }
             var before = start - 1
             while before >= 0, units[before].isModifier { if units[before].adjective != nil || units[before].size != nil { units[before].isUsed = true }; before -= 1 }
-            let place = given.map { ($0, index) } ?? placedRegion(after: index + 1)
+            var isEdge = false
+            let place = given.map { ($0, index) } ?? placedRegion(after: index + 1, sawEdge: &isEdge)
             if let place, units[place.1].limb == nil { units[place.1].isUsed = true }  // legs are also a feature
             let end = max(index, place?.1 ?? index) + 1
             observe(.pattern(pattern.kind, colors: colors, region: place?.0 == .body ? nil : place?.0,
@@ -340,6 +397,15 @@ struct MarineObservationParser: Sendable {
                 colors.append((part.color, part.unit, part.join == .comma))
             }
 
+            /// "Blue all over, including the tail."
+            func alsoColors(_ colors: [ColorDescription], from start: Int) {
+                guard !isRecord, let also = (start..<max(start, min(units.count, start + 4))).first(where: { units[$0].has(.including) }) else { return }
+                var place = also + 1
+                while place < units.count, units[place].isFiller { place += 1 }
+                let found = regions(from: place)
+                for region in found.regions where region != .body { for color in colors { observe(.color(color, region: region, edge: false), units[index > 0 ? index - 1 : 0], also..<found.end) } }
+                if !found.regions.isEmpty { index = max(index, found.end) }
+            }
             // What the colours describe.
             var noun = next
             while noun < units.count, units[noun].separator == nil, units[noun].color == nil, units[noun].region == nil, units[noun].pattern == nil,
@@ -350,15 +416,29 @@ struct MarineObservationParser: Sendable {
                 guard !hasAnd, let cut = colors.lastIndex(where: \.afterComma) else { return (colors.map(\.color), []) }
                 return (colors[cut...].map(\.color), Array(0..<cut))
             }
-            func body(_ which: [Int]) { for item in which { observe(.color(colors[item].color, region: .body, edge: false), units[colors[item].unit], colors[item].unit..<colors[item].unit + 1) } }
+            func body(_ which: [Int]) {
+                guard !which.isEmpty else { return }
+                let covers = isRecord ? .unspecified : extent(before: index, after: next)
+                for item in which { observe(.color(colors[item].color, region: .body, edge: false), units[colors[item].unit], colors[item].unit..<colors[item].unit + 1, covers) }
+            }
             let target = noun < units.count ? units[noun] : nil
             if let target, target.separator == nil, target.has(.edge) {
                 units[noun].isUsed = true
                 let (own, rest) = attached(); body(rest)
                 var place = noun + 1
                 while place < units.count, units[place].has(.place) || units[place].has(.skip) || units[place].isModifier { place += 1 }
-                let found = regions(from: place)
-                for color in own { for region in found.regions.isEmpty ? [.fins] : found.regions { observe(.color(color, region: region, edge: true), units[index], index..<max(noun + 1, found.end)) } }
+                var found = regions(from: place)
+                if found.regions.isEmpty {  // "a tail that has a yellow edge"
+                    var owner = index - 1
+                    while owner >= 0, units[owner].isFiller || units[owner].isModifier || units[owner].has(.other) { owner -= 1 }
+                    if owner >= 0, let region = units[owner].region ?? units[owner].feature.flatMap({ Self.regionOfFeature[$0] }), region != .body { found.regions = [region] }
+                }
+                // "Borders at the fin bases" are bands along the body, not the fins' rims.
+                let isAtBase = !found.regions.isEmpty && !own.isEmpty && units[noun + 1..<min(units.count, found.end + 1)].contains { $0.words == "base" || $0.words.hasSuffix(" base") }
+                for region in found.regions.isEmpty ? [.fins] : found.regions {
+                    if isAtBase, region != .tailBase { observe(.pattern(.stripes, colors: own, region: region, orientation: nil, count: nil), units[index], index..<max(noun + 1, found.end)); continue }
+                    for color in own { observe(.color(color, region: region, edge: true), units[index], index..<max(noun + 1, found.end)) }
+                }
                 index = max(noun + 1, found.end); continue
             }
             if let target, target.separator == nil, target.region != nil, target.pattern == nil {
@@ -372,8 +452,11 @@ struct MarineObservationParser: Sendable {
                 let found = regions(from: noun)
                 let isEdge = found.end < units.count && units[found.end].has(.edge)  // "pink tail margin"
                 if isEdge { units[found.end].isUsed = true }
-                for color in own { for region in found.regions { observe(.color(color, region: region, edge: isEdge), units[parts.last!.unit], index..<found.end + (isEdge ? 1 : 0)) } }
-                index = found.end + (isEdge ? 1 : 0); continue
+                let covers = isRecord || isEdge || found.regions != [.body] ? .unspecified : extent(before: index, after: noun)
+                for color in own { for region in found.regions { observe(.color(color, region: region, edge: isEdge), units[parts.last!.unit], index..<found.end + (isEdge ? 1 : 0), covers) } }
+                index = found.end + (isEdge ? 1 : 0)
+                if found.regions == [.body] { alsoColors(own, from: index) }
+                continue
             }
             if let target, target.separator == nil, target.pattern != nil {
                 let (own, rest) = attached(); body(rest)
@@ -383,8 +466,10 @@ struct MarineObservationParser: Sendable {
             // "A yellow spine beside its tail", "white whiskers": the colour of that part.
             if let target, target.separator == nil, let feature = target.feature, feature != .shell, !target.has(.scenery) {
                 let (own, rest) = attached(); body(rest)
-                if let region = Self.regionOfFeature[feature] { for color in own { observe(.color(color, region: region, edge: false), units[index], index..<noun + 1) } }
-                index = noun + 1; continue
+                let isTip = noun + 1 < units.count && units[noun + 1].has(.edge) && units[noun + 1].separator == nil  // "black claw tips"
+                if isTip { units[noun + 1].isUsed = true }
+                if let region = Self.regionOfFeature[feature] { for color in own { observe(.color(color, region: region, edge: isTip), units[index], index..<noun + (isTip ? 2 : 1)) } }
+                index = noun + (isTip ? 2 : 1); continue
             }
             // The colour of a rock, a sponge or the water is not the animal's.
             if let target, target.separator == nil, target.has(.scenery) || target.habitat != nil || target.group.map(Self.sceneGroups.contains) == true && isPlaced(before: index) {
@@ -392,25 +477,49 @@ struct MarineObservationParser: Sendable {
                 let isDescribingAnimal = after?.separator == nil && (after?.group != nil || after?.has(.animalNoun) == true || after?.behavior == "grazing")
                 if !isDescribingAnimal { index = noun + 1; continue }
             }
+            // "White front": the word alone is a place ("in front of"), so only after a colour.
+            if let target, target.separator == nil, target.words == "front", !(noun + 1 < units.count && units[noun + 1].words == "of") {
+                let (own, rest) = attached(); body(rest)
+                for color in own { observe(.color(color, region: .front, edge: false), units[index], index..<noun + 1) }
+                index = noun + 1; continue
+            }
+            // "Bands edged in black", "tail edged with white": the border's colour, not the animal's.
+            var border = index - 1
+            while border >= 0, units[border].separator == nil, ["in", "with", "by"].contains(units[border].words) || units[border].isFiller { border -= 1 }
+            if border > 0, border < index - 1, units[border].separator == nil, units[border].has(.edge), !units[border].isUsed {
+                units[border].isUsed = true
+                var owner = border - 1
+                while owner > 0, units[owner].isFiller { owner -= 1 }
+                if let region = units[owner].region ?? units[owner].limb, region != .body { units[owner].isUsed = units[owner].region != nil; for item in colors { observe(.color(item.color, region: region, edge: true), units[item.unit], owner..<next) } }
+                index = next; continue
+            }
             // "A little yellow around the mouth", "orange on its tail".
-            if next < units.count, let place = placedRegion(after: next), place.0 != .body {
+            var isTip = false
+            if next < units.count, let place = placedRegion(after: next, tips: true, sawEdge: &isTip), place.0 != .body {
                 if units[place.1].limb == nil { units[place.1].isUsed = true }
                 let (own, rest) = attached(); body(rest)
-                for color in own { observe(.color(color, region: place.0, edge: false), units[index], index..<place.1 + 1) }
+                for color in own { observe(.color(color, region: place.0, edge: isTip), units[index], index..<place.1 + 1) }
                 index = place.1 + 1; continue
             }
             // "Its tail was bright yellow", "the spots were white".
             var before = index - 1, sawCopula = false
             while before >= 0, units[before].isFiller || units[before].adjective != nil || units[before].has(.negator) { if ["is", "was", "were", "are", "looked", "wasn't", "isn't"].contains(units[before].words) { sawCopula = true }; before -= 1 }
-            let isLastWord = next >= units.count || units[next].separator != nil || units[next].has(.stop) || units[next].has(.and) || units[next].isFiller || units[next].has(.negator)
+            let isLastWord = next >= units.count || units[next].separator != nil || units[next].has(.stop) || units[next].has(.and) || units[next].isFiller || units[next].has(.negator) || units[next].has(.other)
             if before >= 0, units[before].separator == nil, sawCopula || isLastWord, !(units[before].isUsed && units[before].region != nil && !sawCopula) {
-                if let region = units[before].region, region != .body {
-                    units[before].isUsed = true
-                    for item in colors { observe(.color(item.color, region: region, edge: false), units[item.unit], before..<next) }
-                    index = next; continue
-                }
-                if let region = units[before].limb, sawCopula {  // "its claws were bright blue"
-                    for item in colors { observe(.color(item.color, region: region, edge: false), units[item.unit], before..<next) }
+                if units[before].region ?? units[before].limb ?? .body != .body, units[before].region != nil || sawCopula {  // "its claws were bright blue"
+                    // "The tips of the dorsal and tail fins were black."
+                    var found: [BodyRegion] = [], first = before, cursor = before
+                    while cursor >= 0, units[cursor].separator != .end {
+                        if let region = units[cursor].region ?? units[cursor].limb, region != .body, !units[cursor].isUsed || cursor == before { found.append(region); first = cursor; if units[cursor].limb == nil { units[cursor].isUsed = true }; cursor -= 1; continue }
+                        guard units[cursor].has(.and) || units[cursor].separator == .comma || units[cursor].has(.skip), sawCopula else { break }
+                        cursor -= 1
+                    }
+                    var edge = first - 1
+                    while edge >= 0, units[edge].separator == nil, units[edge].has(.skip) || units[edge].has(.many) || units[edge].number != nil { edge -= 1 }
+                    let isEdge = edge >= 0 && units[edge].has(.edge) && !units[edge].isUsed
+                    if isEdge { units[edge].isUsed = true; first = edge }
+                    if found.count > 1, found.first == .fins { found.removeFirst() }
+                    for region in found.reversed() { for item in colors { observe(.color(item.color, region: region, edge: isEdge), units[item.unit], first..<next) } }
                     index = next; continue
                 }
                 if units[before].pattern != nil, sawCopula {
@@ -420,6 +529,7 @@ struct MarineObservationParser: Sendable {
             }
             body(Array(colors.indices))
             index = max(next, index + 1)
+            alsoColors(colors.map(\.color), from: index)
         }
         // Patterns with no colour given.
         for index in units.indices where units[index].pattern != nil && !units[index].isUsed { readPattern(at: index, colors: [], start: index) }

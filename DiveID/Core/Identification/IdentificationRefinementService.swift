@@ -85,6 +85,8 @@ struct IdentificationRefinementService: Sendable {
     var minimumValue = 0.09
     /// Records of at least this share must say something about the topic.
     var minimumKnown = 0.4
+    /// The same for the colour of the fins, which few records give.
+    var minimumKnownFins = 0.8
     /// For traits records mention only when they are there: the least share that must have one,
     /// so nobody is asked about something almost none of them have.
     var minimumKnownPresence = 0.06
@@ -101,6 +103,8 @@ struct IdentificationRefinementService: Sendable {
     var ignoresEmptyNo = true
     /// Whether visual choices are also looked up in the records' own wording, as follow-up answers are.
     var visualAddsWording = false
+    /// Questions never asked, for comparing policies.
+    var omitted: Set<RefinementTopic> = []
     /// How much a question loses where its answer repeats what is known: fins the colour of the body.
     var repetitionCost = 0.6
     /// Doesn't ask for a shape the animal's name gives: "stingray", "eel".
@@ -128,7 +132,7 @@ struct IdentificationRefinementService: Sendable {
         var asked = settled.union(RefinementTopic.described(in: trace.parsed)).subtracting(setAside)
         if knowsGroupShape, trace.parsed.observations.contains(where: { if case .group(let id) = $0.kind { return $0.isPresent && MarineGroups.byID[id].map { !$0.shapes.isEmpty && !$0.isBroad } ?? false }; return false }) { asked.insert(.shape) }
         var isUnrecorded = false
-        for topic in RefinementTopic.allCases where !asked.contains(topic) && !setAside.contains(topic) && topic.applies(to: trace.parsed) {
+        for topic in RefinementTopic.allCases where !omitted.contains(topic) && !asked.contains(topic) && !setAside.contains(topic) && topic.applies(to: trace.parsed) {
             let assessment = assess(topic, candidates, index)
             result.assessments.append(assessment)
             switch assessment.outcome {
@@ -210,7 +214,7 @@ struct IdentificationRefinementService: Sendable {
         // Not about fins when some of the animals have none.
         guard suited >= 0.8 else { return leave(.noDifference, "makes no sense for some of them") }
         let isPresence = topic.isPresence
-        guard known >= minimumKnown, !isPresence || recorded >= minimumKnownPresence else { return leave(.notRecorded, "too few records say") }
+        guard known >= (topic == .finColor ? minimumKnownFins : minimumKnown), !isPresence || recorded >= minimumKnownPresence else { return leave(.notRecorded, "too few records say") }
         marginal /= known
         result.answers = topic.choices.indices.map { (topic.choices[$0].key, marginal[$0]) }
 
@@ -328,6 +332,14 @@ struct TopicReading {
             else if look.hasColors { set(Self.palette(look.colors), 0.75) }
         case .tailColor: isSuited = !finless; set(Self.palette(Self.region([.tail], look)), 0.95)
         case .finColor: isSuited = hasFins; set(Self.palette(Self.region([.fins, .dorsalFin, .pectoralFin], look)), 0.8)
+        case .finTips:
+            // Mentioned only where they are there, so a record without them says nothing.
+            isSuited = hasFins
+            let edges = look.regional.reduce(into: ColorSet()) { if $1.isEdge, [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .tail].contains($1.region) { $0.formUnion($1.colors) } }
+            let found = edges.colors.compactMap { color -> Int? in
+                switch color { case .black, .brown: 0; case .white, .silver, .gray: 1; case .yellow, .orange, .blue, .purple: 2; default: nil }
+            }
+            if found.isEmpty { set([3], 0.3) } else { set(Array(Set(found)), 0.8) }
         case .headColor: isSuited = !finless; set(Self.palette(Self.region([.head, .face], look)), 0.9)
         case .limbColor:
             isSuited = finless && !profile.features.union(profile.groupFeatures).isDisjoint(with: FeatureSet([.legs, .claws]))
@@ -337,7 +349,9 @@ struct TopicReading {
             for pattern in look.patterns {
                 switch pattern.kind { case .stripes: found.append(0); case .spots, .eyespot: found.append(1); case .patches, .saddles, .net: found.append(2); case .marks: break }
             }
-            set(Array(Set(found)), 0.8)
+            // One small spot at the base of the tail: a diver may well see no markings at all.
+            let isSlight = look.patterns.allSatisfy { [.tailBase, .gill, .eye, .mouth, .chin].contains($0.region) && ($0.count?.upperBound ?? 1) <= 2 }
+            set(Array(Set(found)) + (isSlight && !found.isEmpty ? [3] : []), 0.8)
         case .stripeDirection:
             set(look.patterns.filter { $0.kind == .stripes }.compactMap { switch $0.orientation { case .vertical: 0; case .horizontal: 1; case .diagonal: 2; default: nil } }, 0.95)
         case .stripeCount: set(Self.counts(.stripes, look, [1...1, 2...3, 4...6, 7...1000]), 0.85)
@@ -455,6 +469,6 @@ struct TopicReading {
 extension RefinementTopic {
     /// Traits records mention only when they are there.
     var isPresence: Bool {
-        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws: true; default: false }
+        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws, .finTips: true; default: false }
     }
 }

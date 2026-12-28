@@ -5,7 +5,7 @@ import XCTest
 /// Runs the same sessions with several ways of choosing questions and weighing answers.
 ///
 /// Nothing here runs unless DIVEID_GUIDED_COMPARE names a report. DIVEID_GUIDED_SUITES picks from
-/// `known` (the 80 sessions of CC-007), `development`, `check`, `catalogue-development` and
+/// `known` (the 80 sessions of CC-007), `development`, `fins`, `check`, `catalogue-development` and
 /// `catalogue-check`; DIVEID_GUIDED_POLICIES picks from `policies`.
 /// Check suites report totals only, so nobody can tune on a single case of theirs.
 /// Data/Evaluation/GuidedProtocol.v2.json says what each suite is for.
@@ -54,6 +54,9 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             case "ahead": service.looksAhead = value
             case "min": service.minimumValue = value
             case "known": service.minimumKnown = value
+            case "noFinColour": if value > 0 { service.omitted.insert(.finColor) }
+            case "noFinTips": if value > 0 { service.omitted.insert(.finTips) }
+            case "finKnown": service.minimumKnownFins = value
             case "n": service.considered = Int(value)
             case "t": service.temperature = value
             default: return nil
@@ -110,6 +113,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         switch name {
         case "known": return try written("GuidedScenarios.v1", isFrozen: false)
         case "development": return try written("GuidedDevelopment.v2", isFrozen: false)
+        case "fins": return try written("GuidedFins.v1", isFrozen: false)
         case "check": return try written("GuidedCheck.v2", isFrozen: true)
         case "catalogue-development", "catalogue-check", "catalogue-check-2": return catalogue(name, pack: pack)
         default: XCTFail("no suite \(name)"); return []

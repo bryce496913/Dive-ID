@@ -1,0 +1,201 @@
+# text | choices in the visual builder | animals that fit, any of them | animals that must rank lower | what must be read, or "-" for what must not | tags
+# A blank part is not tested. Docs/VISUAL_IDENTIFICATION.md lists the choices.
+
+## Words for colour, read only
+Completely yellow fish | animal:fish body:yellow | Zebrasoma flavescens,Gobiodon okinawae,Centropyge flavissima,Centropyge heraldi,Pomacentrus moluccensis,Pomacentrus sulfureus,Halichoeres chrysus,Chaetodon andamanensis,Parupeneus cyclostomus,Amblyglyphidodon aureus | Acanthurus coeruleus,Holacanthus ciliaris | body*:yellow | words uniform vague
+Bright yellow fish | animal:fish body:yellow |  |  | body:yellow | words vague
+Mostly yellow fish with a black spot | animal:fish body:yellow mark:spots(black;;one) | Chaetodon unimaculatus,Chaetodon andamanensis,Chaetodon speculum,Stegastes planifrons,Centropyge heraldi | Zebrasoma flavescens | body*:yellow spots:black -body:black | words spot
+Blue fish with a yellow tail | animal:fish body:blue tail:yellow | Chrysiptera parasema,Zebrasoma xanthurum,Chrysiptera hemicyanea,Pomacentrus coelestis,Paracanthurus hepatus | Zebrasoma flavescens,Chrysiptera cyanea | body:blue tail:yellow -body:yellow | words tail contrast
+Yellow fish with a blue tail | animal:fish body:yellow tail:blue |  | Zebrasoma xanthurum,Chrysiptera parasema,Paracanthurus hepatus | body:yellow tail:blue -body:blue | words tail contrast
+Black fish with yellow fins | animal:fish body:black fins:yellow |  | Zebrasoma flavescens | body:black fins:yellow -body:yellow | words fins
+White fish with yellow stripes | animal:fish body:white mark:stripes(yellow) |  | Zebrasoma flavescens | body:white stripes:yellow -body:yellow | words stripes
+Yellow and black striped fish | animal:fish mark:stripes(yellow+black) |  | Zebrasoma flavescens | stripes:yellow,black | words stripes
+A fish with yellow around its eyes | animal:fish | Chaetodon kleinii,Acanthurus nigricans,Zebrasoma rostratum,Acanthurus japonicus,Ctenochaetus strigosus | Zebrasoma flavescens | eye:yellow -body:yellow | words head
+Yellow only on the tips of its fins | animal:fish mark:finEdge(yellow) |  | Zebrasoma flavescens | fins!:yellow -body:yellow -fins:yellow | words tips
+Silver fish with a slightly yellow back | animal:fish body:silver |  |  | body:silver back?:yellow -body:yellow | words back
+Blue body with black markings | animal:fish body:blue mark:tailMarks |  |  | body:blue marks:black -body:black | words
+Dark fish with a white tail | animal:fish tail:white |  |  | body:black,brown tail:white -body:white | words tail
+Brown fish with pale spots | animal:fish body:brown mark:spots(white) |  |  | body:brown spots:white -body:white | words spots
+Almost entirely black fish | animal:fish body:black | Zebrasoma rostratum,Zebrasoma scopas,Ctenochaetus hawaiiensis,Melichthys niger,Neoglyphidodon melas,Centropyge vrolikii,Hypoplectrus nigricans,Acanthurus thompsoni,Stegastes partitus | Pomacanthus imperator | body*:black | words uniform
+Yellowish green fish | animal:fish body:green |  |  | body:green,yellow | words
+Blue or maybe green fish | animal:fish body:blue/green |  |  | body:blue,green | words either
+The whole fish was bright orange | animal:fish body:orange |  |  | body*:orange | words uniform
+It was entirely blue apart from a yellow tail | animal:fish body:blue tail:yellow | Chrysiptera parasema,Zebrasoma xanthurum,Chrysiptera hemicyanea,Pomacentrus coelestis | Zebrasoma flavescens | body*:blue tail:yellow -body:yellow | words tail uniform
+All black fish except for a white ring round the tail base | animal:fish body:black mark:rings(white;tailBase) |  |  | body*:black -body:white | words uniform
+Mainly white with a black stripe through the eye | animal:fish body:white mark:eyeStripe(black) |  |  | body*:white -body:black | words
+Fish with a black tail | animal:fish tail:black |  |  | tail:black -body:black | words tail
+Fish with a black head and yellow body | animal:fish body:yellow head:black |  |  | body:yellow head:black -body:black | words head
+The tips of the dorsal and tail fins were black | animal:fish |  |  | dorsalFin!:black tail!:black -body:black | words tips
+Black edge on the tail | animal:fish |  |  | tail!:black -tail:black -body:black | words tips
+White spots on a dark body | animal:fish mark:spots(white) |  |  | spots:white body:black,brown -body:white | words spots
+Fish with an orange belly and blue back | animal:fish |  |  | belly:orange back:blue -body:orange | words back
+Not yellow, more of a pale blue | animal:fish body:blue |  | Zebrasoma flavescens | body:blue | words negative
+Half black and half yellow, front half black | animal:fish |  |  | front:black | words half
+A solid red fish | animal:fish body:red | Priacanthus hamrur,Heteropriacanthus cruentatus,Myripristis murdjan,Sargocentron spiniferum,Myripristis jacobus,Holocentrus rufus,Neocirrhites armatus | Amphiprion clarkii | body*:red | words uniform
+A plain grey fish | animal:fish body:gray mark:plain |  |  | body*:gray | words uniform
+
+## Blue and yellow
+Bright yellow fish, tall and thin like a plate | animal:fish shape:tall body:yellow | Zebrasoma flavescens,Centropyge flavissima,Centropyge heraldi,Chaetodon andamanensis,Chaetodon semilarvatus,Chaetodon speculum | Acanthurus coeruleus,Holacanthus ciliaris,Aluterus scriptus | body:yellow | contrast-a surgeonfish
+Completely yellow tall flat fish with a long snout, yellow tail and yellow fins | animal:fish shape:tall body:yellow tail:yellow fins:yellow feat:longSnout | Zebrasoma flavescens | Acanthurus coeruleus,Holacanthus ciliaris,Zebrasoma xanthurum,Forcipiger flavissimus | body*:yellow tail:yellow | contrast-a surgeonfish uniform
+Purple blue tang with a bright yellow tail | animal:fish shape:tall body:purple+blue tail:yellow | Zebrasoma xanthurum | Zebrasoma flavescens,Acanthurus coeruleus | tail:yellow -body:yellow | contrast-a surgeonfish tail
+Bright blue tall fish with a black palette mark and a yellow tail | animal:fish shape:tall body:blue tail:yellow mark:blotches(black;side) | Paracanthurus hepatus | Zebrasoma xanthurum,Acanthurus coeruleus | body:blue tail:yellow -body:black | contrast-a surgeonfish tail
+Yellow surgeonfish young one with blue around the eye | animal:fish shape:tall body:yellow size:hand | Acanthurus coeruleus,Zebrasoma flavescens | Paracanthurus hepatus | body:yellow -body:blue | contrast-a surgeonfish variant
+Powder blue tang with a black face, yellow dorsal fin and white throat | animal:fish shape:tall body:blue head:black | Acanthurus leucosternon | Acanthurus coeruleus,Paracanthurus hepatus | body:blue face:black dorsalFin:yellow -body:yellow -body:black | contrast-a surgeonfish fins
+Small bright blue damselfish with a yellow tail | animal:fish size:finger body:blue tail:yellow | Chrysiptera parasema,Chrysiptera hemicyanea,Pomacentrus coelestis | Chrysiptera cyanea,Pomacentrus moluccensis | body:blue tail:yellow | contrast-a damselfish tail
+Little blue damselfish, blue all over including the tail | animal:fish size:finger body:blue tail:blue | Chrysiptera cyanea,Pomacentrus coelestis,Pomacentrus caeruleus | Chrysiptera parasema,Pomacentrus moluccensis | body*:blue tail:blue | contrast-a damselfish uniform
+Small completely yellow damselfish | animal:fish size:finger body:yellow | Pomacentrus moluccensis,Pomacentrus sulfureus,Amblyglyphidodon aureus | Chrysiptera parasema,Pomacentrus coelestis,Stegastes partitus | body*:yellow | contrast-a damselfish uniform
+Angelfish, front half yellow and back half dark blue with a yellow tail | animal:fish shape:tall body:yellow+blue tail:yellow | Centropyge bicolor | Centropyge flavissima,Holacanthus passer | front:yellow rear:blue tail:yellow | contrast-a angelfish
+Yellow angelfish with blue edges on the fins and blue ring round the eye | animal:fish shape:tall body:yellow mark:finEdge(blue) | Centropyge flavissima | Centropyge bicolor,Holacanthus ciliaris | body:yellow -body:blue | contrast-a angelfish
+Blue angelfish with yellow tail and a blue crown spot on its forehead | animal:fish shape:tall body:blue tail:yellow | Holacanthus ciliaris | Centropyge flavissima,Zebrasoma xanthurum | body:blue tail:yellow | angelfish tail
+Dark blue angelfish with one white vertical bar and a yellow tail | animal:fish shape:tall body:blue tail:yellow mark:bars(white;;one) | Holacanthus passer | Holacanthus ciliaris,Zebrasoma xanthurum | tail:yellow bars:white | angelfish tail
+Silvery blue fusilier with a yellow back and yellow tail | animal:fish shape:torpedo body:blue tail:yellow | Caesio cuning,Caesio xanthonota | Pterocaesio tile,Zebrasoma flavescens | back:yellow tail:yellow | contrast-a tail
+Yellow snapper with blue stripes along the body | animal:fish body:yellow mark:lines(blue) | Lutjanus kasmira,Lutjanus quinquelineatus,Haemulon sciurus,Haemulon flavolineatum | Lutjanus fulvus,Ocyurus chrysurus | body:yellow stripes:blue -body:blue | contrast-a snapper stripes
+Snapper with a yellow stripe from the eye to a forked yellow tail | animal:fish tail:yellow mark:lines(yellow;side;one) feat:tail-forked | Ocyurus chrysurus,Mulloidichthys martinicus,Mulloidichthys vanicolensis | Lutjanus kasmira | stripes:yellow tail:yellow | snapper tail
+Blue wrasse with a green body and yellow edges on a crescent tail | animal:fish body:green+blue feat:tail-forked | Thalassoma lunare | Halichoeres chrysus |  | wrasse tail
+Pale fish with a yellow back and tail, white belly, long yellow whiskers under the chin | animal:fish feat:barbels tail:yellow | Parupeneus barberinus,Mulloidichthys flavolineatus,Mulloidichthys vanicolensis,Mulloidichthys martinicus,Parupeneus cyclostomus | Zebrasoma flavescens | back:yellow tail:yellow belly:white | goatfish
+
+## Yellow and black
+Yellow butterflyfish with a big black teardrop on its side | animal:fish shape:tall body:yellow mark:blotches(black;side;) | Chaetodon unimaculatus,Chaetodon speculum | Zebrasoma flavescens,Chaetodon lunula | body:yellow -body:black | contrast-b butterflyfish
+Yellow butterflyfish with a black band through the eye and black tail base spot | animal:fish shape:tall body:yellow mark:eyeStripe(black) | Chaetodon andamanensis,Chaetodon lunula,Chaetodon miliaris,Chaetodon speculum,Chaetodon citrinellus | Zebrasoma flavescens,Chaetodon semilarvatus | body:yellow -body:black | contrast-b butterflyfish
+All golden yellow butterflyfish with a blue grey patch behind the eye | animal:fish shape:tall body:yellow mark:blotches(blue;head) | Chaetodon semilarvatus | Chaetodon unimaculatus,Zebrasoma flavescens | body*:yellow -body:blue | contrast-b butterflyfish
+White butterflyfish with yellow at the back and a black spot on the trailing fin | animal:fish shape:tall body:white mark:spots(black;backFin;one) | Chaetodon auriga,Chaetodon ocellatus,Chaetodon ephippium,Chaetodon xanthurus | Chaetodon semilarvatus,Zebrasoma flavescens | body:white spots:black -body:black | contrast-b butterflyfish
+White butterflyfish with thin black bars and a yellow tail | animal:fish shape:tall body:white tail:yellow mark:bars(black) | Chaetodon vagabundus,Chaetodon auriga,Chaetodon mertensii,Chaetodon xanthurus,Chaetodon paucifasciatus | Chaetodon semilarvatus,Chaetodon capistratus | body:white bars:black tail:yellow -body:yellow | butterflyfish tail
+White butterflyfish with a red tail patch and black chevrons | animal:fish shape:tall body:white tail:red | Chaetodon paucifasciatus | Chaetodon vagabundus,Chaetodon semilarvatus | body:white tail:red -body:red | butterflyfish tail
+Butterflyfish with a big black false eye near the tail and thin dark lines | animal:fish shape:tall mark:eyespot(black;tailBase;one) | Chaetodon capistratus | Chaetodon semilarvatus,Chaetodon striatus | eyespot:black -body:black | butterflyfish spot
+Dark butterflyfish with a white band behind the eye and a red tail | animal:fish shape:tall body:brown tail:red mark:bars(white;head) | Chaetodon collare | Chaetodon semilarvatus,Chaetodon auriga | tail:red | butterflyfish tail
+White tall fish with black bars and a very long white streamer, yellow tail | animal:fish shape:tall body:white tail:yellow mark:bars(black) feat:streamer | Heniochus acuminatus,Heniochus diphreutes,Heniochus intermedius | Zanclus cornutus,Chaetodon semilarvatus | body:white tail:yellow bars:black | bannerfish tail
+Black, white and yellow tall fish with a long streamer and a black tail | animal:fish shape:tall body:white+black tail:black feat:streamer | Zanclus cornutus | Heniochus acuminatus,Heniochus diphreutes | tail:black | bannerfish tail
+Brown and white bannerfish with a hump on its forehead | animal:fish shape:tall body:brown+white | Heniochus varius | Heniochus diphreutes,Zebrasoma flavescens | body:brown,white | bannerfish
+Yellow butterflyfish with a very long nose, black top of the head | animal:fish shape:tall body:yellow head:black feat:longSnout | Forcipiger flavissimus,Forcipiger longirostris | Zebrasoma flavescens,Chelmon rostratus | body:yellow -body:black | contrast-b butterflyfish head
+White tall fish with orange bars and a long snout and a black eye spot on the fin | animal:fish shape:tall body:white mark:bars(orange) mark:eyespot(black;backFin;one) feat:longSnout | Chelmon rostratus | Forcipiger flavissimus,Zebrasoma flavescens | bars:orange -body:orange | butterflyfish
+White butterflyfish with a yellow triangle back and brown head | animal:fish shape:tall body:white head:brown | Hemitaurichthys polylepis | Chaetodon semilarvatus,Zebrasoma flavescens | body:white head:brown -body:brown | butterflyfish head
+Black angelfish with bright yellow edges on its scales and a yellow eye ring | animal:fish shape:tall body:black | Pomacanthus paru | Zebrasoma flavescens,Pomacanthus arcuatus | body:black -body:yellow | contrast-b angelfish
+Grey angelfish with a pale face and yellow inside the side fins | animal:fish shape:tall body:gray fins:yellow | Pomacanthus arcuatus | Pomacanthus paru,Zebrasoma flavescens | body:gray -body:yellow | angelfish fins
+Angelfish with a yellow head and yellow tail and a jet black body | animal:fish shape:tall body:black head:yellow tail:yellow | Holacanthus tricolor | Zebrasoma flavescens,Pomacanthus paru,Holacanthus passer | body:black head:yellow tail:yellow -body:yellow | contrast-b angelfish tail
+Angelfish with yellow and blue horizontal stripes and a dark mask over the eyes | animal:fish shape:tall mark:lines(yellow+blue) mark:mask(black) | Pomacanthus imperator | Pygoplites diacanthus,Zebrasoma flavescens | stripes:yellow,blue -body:black | angelfish stripes
+Orange yellow angelfish with blue and white vertical bars and a yellow tail | animal:fish shape:tall body:yellow tail:yellow mark:bars(white+blue) | Pygoplites diacanthus | Pomacanthus imperator,Zebrasoma flavescens | bars:white,blue tail:yellow | angelfish tail
+Dusky angelfish with a yellow blotch on its side, dark blue body | animal:fish shape:tall body:blue mark:blotches(yellow;side;) | Pomacanthus maculosus | Centropyge flavissima,Zebrasoma flavescens | -body:yellow | contrast-b angelfish
+Black surgeonfish with an orange teardrop by the tail | animal:fish shape:tall body:black mark:spots(orange;tailBase;one) | Acanthurus achilles | Zebrasoma flavescens,Paracanthurus hepatus | body:black -body:orange | contrast-b surgeonfish spot
+Black tall fish with a white tail base and no other marks | animal:fish shape:tall body:black | Zebrasoma rostratum,Zebrasoma scopas,Acanthurus nigricans,Acanthurus tennentii,Acanthurus nigrofuscus | Zebrasoma flavescens,Pomacanthus imperator | body:black tailBase:white -body:white | contrast-b surgeonfish
+Pale surgeonfish with narrow black bars like a prison uniform | animal:fish shape:tall body:gray mark:bars(black) | Acanthurus triostegus | Acanthurus lineatus,Zebrasoma flavescens | bars:black -body:black | surgeonfish stripes
+Surgeonfish with yellow and blue lines along its body and a pale blue belly | animal:fish shape:tall mark:lines(yellow+blue) | Acanthurus lineatus | Acanthurus triostegus,Zebrasoma flavescens | stripes:yellow,blue belly:blue | surgeonfish stripes
+Brown surgeonfish with an orange bar behind the eye | animal:fish shape:tall body:brown mark:blotches(orange;gill) | Acanthurus olivaceus | Zebrasoma flavescens,Acanthurus coeruleus | body:brown -body:orange | surgeonfish
+Grey unicornfish with orange spines at the tail base and yellow dorsal fin | animal:fish body:gray feat:tailSpine | Naso lituratus,Naso elegans | Naso unicornis,Zebrasoma flavescens | body:gray dorsalFin:yellow -body:yellow | surgeonfish fins
+Yellow damselfish with black vertical bars, five of them, silvery below | animal:fish body:yellow mark:bars(black;;several) | Abudefduf saxatilis,Abudefduf vaigiensis | Pomacentrus moluccensis,Zebrasoma flavescens | body:yellow bars:black -body:black | contrast-b damselfish stripes
+Small white damselfish with three black bars and a white tail | animal:fish size:finger body:white tail:white mark:bars(black;;few) | Dascyllus aruanus | Dascyllus melanurus,Dascyllus trimaculatus | body:white tail:white bars:black | damselfish tail
+Small white damselfish with black bars and a black tail | animal:fish size:finger body:white tail:black mark:bars(black;;few) | Dascyllus melanurus | Dascyllus trimaculatus,Pomacentrus moluccensis | body:white tail:black | damselfish tail
+Small black fish with a white spot on its side and one on the forehead | animal:fish size:finger body:black mark:spots(white;side;) | Dascyllus trimaculatus | Dascyllus aruanus,Pomacentrus moluccensis | body:black spots:white -body:white | damselfish spots
+Front half black, back half white, small damselfish with yellow patch between | animal:fish size:finger body:black+white | Stegastes partitus | Pomacentrus moluccensis,Chrysiptera cyanea | front:black rear:white | damselfish
+Dark brown damselfish with a bright yellow tail | animal:fish body:brown tail:yellow | Microspathodon chrysurus | Pomacentrus moluccensis,Zebrasoma flavescens | body:brown tail:yellow -body:yellow | contrast-b damselfish tail
+Bright orange fish all over living in cold kelp | animal:fish body:orange | Hypsypops rubicundus | Amphiprion ocellaris | body*:orange | damselfish uniform
+
+## Anemonefishes
+Orange fish with three white bands edged in black | animal:fish size:finger body:orange mark:bars(white;;few) | Amphiprion ocellaris,Amphiprion percula | Amphiprion frenatus,Amphiprion akallopisos | body:orange bars:white -body:white | clownfish stripes
+Black clownfish with yellow belly and tail and two white bars | animal:fish size:finger body:black tail:yellow mark:bars(white;;few) | Amphiprion clarkii,Amphiprion bicinctus,Amphiprion sebae | Amphiprion ocellaris,Amphiprion akallopisos | body:black tail:yellow bars:white | clownfish tail
+Red clownfish with one white bar behind the eye | animal:fish size:finger body:red mark:bars(white;head;one) place:anemone | Amphiprion frenatus,Amphiprion melanopus | Amphiprion ocellaris,Amphiprion akallopisos | body:red bars:white -body:white | clownfish
+Pink anemone fish with a white stripe down its back | animal:fish size:finger body:pink mark:lines(white;back;one) place:anemone | Amphiprion perideraion,Amphiprion akallopisos | Amphiprion ocellaris,Amphiprion clarkii | body:pink stripes:white -body:white | clownfish
+Orange anemone fish with a black blotch on the side and no bars | animal:fish size:finger body:orange mark:blotches(black;side;) place:anemone | Amphiprion ephippium | Amphiprion ocellaris,Amphiprion akallopisos | body:orange -body:black | clownfish
+Dark red anemonefish with three thin gold or white bars and a cheek spine | animal:fish size:finger body:red mark:bars(white;;few) place:anemone | Amphiprion biaculeatus | Amphiprion akallopisos,Amphiprion perideraion | body:red bars:white | clownfish
+
+## Wrasses and parrotfishes
+Small yellow wrasse with a black stripe | animal:fish shape:long size:finger body:yellow mark:lines(black) | Thalassoma bifasciatum,Halichoeres garnoti,Halichoeres chrysus | Bodianus rufus | body:yellow stripes:black -body:black | wrasse
+Wrasse with a blue head, black and white collar and green body | animal:fish shape:long body:green head:blue | Thalassoma bifasciatum | Halichoeres chrysus,Labroides dimidiatus | body:green head:blue -body:blue | wrasse head variant
+Small all yellow wrasse with a black spot on the dorsal fin | animal:fish shape:long size:finger body:yellow mark:spots(black;backFin;) | Halichoeres chrysus | Thalassoma bifasciatum,Zebrasoma flavescens | body*:yellow spots:black -body:black | wrasse uniform
+Small blue cleaner with a black stripe getting wider toward the tail | animal:fish shape:long size:finger body:blue mark:lines(black) do:cleaning | Labroides dimidiatus,Labroides bicolor,Elacatinus oceanops | Halichoeres chrysus | body:blue stripes:black -body:black | wrasse
+Purple front and yellow back half hogfish | animal:fish body:purple+yellow | Bodianus rufus | Halichoeres chrysus,Bodianus pulchellus |  | wrasse
+Dark spotted wrasse with a bright yellow tail and red face | animal:fish body:brown tail:yellow mark:spots(blue) | Coris gaimard | Halichoeres chrysus,Zebrasoma flavescens | tail:yellow spots -body:yellow | wrasse tail
+Green wrasse with a long birdlike snout | animal:fish shape:long body:green feat:longSnout | Gomphosus varius | Thalassoma lunare,Halichoeres chrysus | body:green | wrasse
+Brown parrotfish with a red belly and white spots on the scales | animal:fish body:brown | Sparisoma viride | Scarus coeruleus,Bolbometopon muricatum | body:brown belly:red -body:red | parrotfish variant
+Green parrotfish with a yellow spot near the gill and yellow at the tail base | animal:fish body:green mark:spots(yellow;gill;one) | Sparisoma viride | Scarus coeruleus,Zebrasoma flavescens | body:green spots:yellow -body:yellow | parrotfish variant
+Big all blue parrotfish | animal:fish size:arm body:blue | Scarus coeruleus | Sparisoma viride,Zebrasoma flavescens | body*:blue | parrotfish uniform
+Parrotfish with dark and light stripes along the body and a yellow face | animal:fish mark:lines(brown+white) head:yellow | Scarus vetula,Scarus taeniopterus,Scarus iseri | Scarus coeruleus,Zebrasoma flavescens | stripes | parrotfish variant
+Huge green parrotfish with a big bump on its head | animal:fish size:arm body:green feat:humpHead | Bolbometopon muricatum | Sparisoma viride,Zebrasoma flavescens | body:green | parrotfish
+
+## Triggerfishes, boxfishes and puffers
+Black triggerfish with a white line at the base of the fins | animal:fish shape:tall body:black | Melichthys niger,Melichthys indicus | Balistoides conspicillum,Rhinecanthus aculeatus | body:black -body:white | contrast-b triggerfish fins
+Black triggerfish with big white spots on the belly and yellow lips | animal:fish shape:tall body:black mark:spots(white;belly;) | Balistoides conspicillum | Melichthys niger,Odonus niger | body:black spots:white -body:white | contrast-b triggerfish spots
+Green triggerfish with orange diagonal lines and an orange tail | animal:fish shape:tall body:green tail:orange mark:diagonal(orange) | Balistapus undulatus | Odonus niger,Melichthys niger | body:green stripes:orange tail:orange -body:orange | triggerfish tail
+Dark blue triggerfish with red teeth and a crescent tail | animal:fish shape:tall body:blue feat:tail-forked | Odonus niger | Rhinecanthus aculeatus,Zebrasoma flavescens | body:blue -body:red | triggerfish
+Triggerfish with a pink tail and pale fins, brown body | animal:fish shape:tall body:brown tail:pink | Melichthys vidua | Melichthys niger,Odonus niger | body:brown tail:pink -body:pink | triggerfish tail
+Yellow box shaped fish with small black spots | animal:fish shape:box body:yellow mark:spots(black) | Ostracion cubicum | Zebrasoma flavescens,Ostracion meleagris | body:yellow spots:black -body:black | contrast-b boxfish spots
+Dark boxfish covered in white spots | animal:fish shape:box body:black mark:spots(white) | Ostracion meleagris,Lactophrys triqueter | Zebrasoma flavescens | spots:white -body:white | contrast-b boxfish spots
+Puffer with white spots on grey brown body and white belly | animal:fish shape:round body:gray+brown mark:spots(white) | Arothron hispidus | Arothron meleagris,Zebrasoma flavescens | spots:white belly:white | puffer spots
+Black puffer covered with tiny white dots all over | animal:fish shape:round body:black mark:speckles(white) | Arothron meleagris | Arothron hispidus,Zebrasoma flavescens | body:black spots:white -body:white | puffer spots variant
+Small white puffer with black saddles and a yellow tail | animal:fish shape:round size:finger body:white tail:yellow mark:saddles(black) | Canthigaster valentini | Arothron hispidus,Canthigaster solandri | body:white saddles:black tail:yellow -body:black | puffer tail
+Blue-green filefish with rows of orange spots and a long nose | animal:fish shape:long body:turquoise mark:spots(orange) feat:longSnout | Oxymonacanthus longirostris | Aluterus scriptus,Zebrasoma flavescens | spots:orange -body:orange | filefish spots
+
+## Groupers, snappers and grunts
+Red grouper covered in small blue spots | animal:fish body:red mark:spots(blue) | Cephalopholis miniata,Plectropomus leopardus | Cephalopholis argus,Variola louti | body:red spots:blue -body:blue | grouper spots
+Brown grouper covered in small blue spots | animal:fish body:brown mark:spots(blue) | Cephalopholis argus | Epinephelus striatus,Zebrasoma flavescens | body:brown spots:blue -body:blue | grouper spots
+Red grouper with a crescent tail that has a yellow edge | animal:fish body:red feat:tail-forked mark:finEdge(yellow) | Variola louti | Cephalopholis miniata,Cephalopholis argus | body:red tail!:yellow -body:yellow | grouper tail
+Pale grouper with dark bars and a black saddle on the tail base | animal:fish body:tan mark:bars(brown) | Epinephelus striatus | Cephalopholis argus,Variola louti |  | grouper
+Dark grouper with two white lines on its tail, body dark red to black | animal:fish body:brown tail:white | Cephalopholis urodeta | Cephalopholis argus,Variola louti |  | grouper tail
+White snapper with three dark red bars | animal:fish shape:tall body:white mark:bars(red;;few) | Lutjanus sebae | Lutjanus kasmira,Lutjanus bohar | body:white bars:red -body:red | snapper stripes
+Silver snapper with a yellow tail, yellow fins and dark dorsal fin | animal:fish body:silver tail:yellow fins:yellow | Lutjanus fulvus,Lutjanus apodus | Lutjanus kasmira,Zebrasoma flavescens | body:silver tail:yellow dorsalFin:black,brown -body:yellow | contrast-b snapper tail
+Black and white fish, dark with white blotches when small, midnight snapper black all over | animal:fish body:black | Macolor niger,Macolor macularis | Lutjanus kasmira | body:black | snapper variant
+Yellow and silver striped grunt with two black bars at the head | animal:fish mark:lines(yellow) mark:bars(black;head;few) | Anisotremus virginicus | Haemulon carbonarium,Zebrasoma flavescens | stripes:yellow bars:black | contrast-b grunt stripes
+Yellow grunt with blue lines on the body and a black tail | animal:fish body:yellow tail:black mark:lines(blue) | Haemulon sciurus | Haemulon flavolineatum,Zebrasoma flavescens | body:yellow stripes:blue tail:black -body:black | contrast-b grunt tail
+White sweetlips with black spots all over | animal:fish body:white mark:spots(black) | Plectorhinchus chaetodonoides | Plectorhinchus vittatus,Plectorhinchus lineatus | body:white spots:black -body:black | sweetlips spots
+White sweetlips with black stripes along the body and yellow fins | animal:fish body:white fins:yellow mark:lines(black) | Plectorhinchus vittatus,Plectorhinchus lineatus | Plectorhinchus chaetodonoides,Zebrasoma flavescens | body:white stripes:black fins:yellow -body:yellow | sweetlips fins stripes
+Red fish with big eyes and nothing else, plain red | animal:fish body:red feat:bigEyes | Priacanthus hamrur,Heteropriacanthus cruentatus,Myripristis murdjan,Myripristis jacobus | Amphiprion frenatus,Cephalopholis miniata | body*:red | uniform
+Red squirrelfish with thin white stripes along the body | animal:fish body:red mark:lines(white) | Sargocentron diadema,Holocentrus rufus,Holocentrus adscensionis,Neoniphon sammara,Sargocentron spiniferum | Cephalopholis miniata,Priacanthus hamrur | body:red stripes:white -body:white | stripes
+
+## Gobies, blennies, dragonets and others
+White goby with a yellow head and a blue line under the eye | animal:fish shape:long size:finger body:white head:yellow | Valenciennea strigata | Gobiodon okinawae,Zebrasoma flavescens | body:white head:yellow -body:yellow | goby head
+Tiny all yellow goby on coral | animal:fish size:tiny body:yellow | Gobiodon okinawae,Gobiodon citrinus,Cryptocentrus cinctus | Zebrasoma flavescens,Valenciennea strigata | body*:yellow | goby uniform
+White front, red back half small goby with a tall spike on its back | animal:fish shape:long size:finger body:white+red | Nemateleotris magnifica | Valenciennea strigata,Gobiodon okinawae | front:white rear:red | goby
+Blenny with a blue grey front and yellow back half | animal:fish shape:long size:finger body:blue+yellow | Meiacanthus atrodorsalis,Ecsenius bicolor,Ecsenius gravieri | Gobiodon okinawae | front:blue,gray rear:yellow | blenny
+Small green and orange blue swirly fish, psychedelic patterns | animal:fish size:finger body:green+orange+blue | Synchiropus splendidus | Gobiodon okinawae,Zebrasoma flavescens |  | dragonet
+Black eel with a yellow fin along the back, blue body | animal:eel body:blue | Rhinomuraena quaesita | Gymnothorax funebris |  | eel
+Green moray, all green | animal:eel body:green | Gymnothorax funebris | Rhinomuraena quaesita,Echidna nebulosa | body*:green | moray uniform
+White moray with yellow spots and black snowflake blotches | animal:eel body:white mark:blotches(black) | Echidna nebulosa | Gymnothorax funebris,Gymnothorax javanicus |  | moray
+Black and white banded eel, zebra stripes | animal:eel mark:bars(black+white) | Gymnomuraena zebra,Myrichthys colubrinus | Gymnothorax funebris,Echidna nebulosa | bars:black,white | moray stripes
+Dark brown moray with tiny yellow spots | animal:eel body:brown mark:speckles(yellow) | Gymnothorax miliaris | Gymnothorax funebris,Gymnomuraena zebra | body:brown spots:yellow -body:yellow | moray spots
+Yellow rabbitfish with a black and white face | animal:fish shape:tall body:yellow mark:mask(black) | Siganus vulpinus | Zebrasoma flavescens,Siganus corallinus | body:yellow -body:black | contrast-b rabbitfish head
+Yellow goatfish, all yellow, with whiskers | animal:fish body:yellow feat:barbels | Parupeneus cyclostomus | Zebrasoma flavescens,Parupeneus barberinus | body*:yellow | goatfish uniform
+Silver jack with a bright blue tail and blue fins | animal:fish shape:torpedo body:silver tail:blue fins:blue | Caranx melampygus | Caranx ignobilis,Caranx sexfasciatus | body:silver tail:blue fins:blue -body:blue | jack tail fins
+Golden yellow jack with thin black bars | animal:fish shape:torpedo body:yellow mark:bars(black) | Gnathanodon speciosus | Caranx melampygus,Caranx ignobilis | body:yellow bars:black -body:black | contrast-b jack
+Black jack, all black | animal:fish shape:torpedo body:black | Caranx lugubris | Caranx melampygus,Gnathanodon speciosus | body*:black | jack uniform
+
+## Sharks and rays
+Grey shark with black tips on all its fins | animal:shark body:gray mark:finEdge(black) | Carcharhinus melanopterus,Carcharhinus limbatus,Carcharhinus brevipinna,Carcharhinus sorrah | Triaenodon obesus,Galeocerdo cuvier,Carcharhinus albimarginatus | body:gray fins!:black -body:black -fins:black | contrast-c shark tips
+Small brown reef shark with a black tipped dorsal fin in the shallows | animal:shark body:brown | Carcharhinus melanopterus | Triaenodon obesus,Carcharhinus albimarginatus,Galeocerdo cuvier | body:brown dorsalFin!:black -body:black | contrast-c shark tips
+Slim grey shark with white tips on its dorsal fin and tail resting on the sand | animal:shark shape:long body:gray mark:finEdge(white) do:resting | Triaenodon obesus | Carcharhinus melanopterus,Galeocerdo cuvier | body:gray dorsalFin!:white tail!:white -body:white | contrast-c shark tips
+Grey shark with white edges on all the fins in the blue | animal:shark body:gray mark:finEdge(white) place:openWater | Carcharhinus albimarginatus,Triaenodon obesus,Carcharhinus longimanus | Carcharhinus melanopterus,Carcharhinus limbatus | body:gray fins!:white -body:white | contrast-c shark tips
+Oceanic shark with big rounded fins with white tips | animal:shark mark:finEdge(white) place:openWater | Carcharhinus longimanus,Carcharhinus albimarginatus | Carcharhinus melanopterus | fins!:white | contrast-c shark tips
+Grey shark with a black edge along the back of its tail | animal:shark body:gray | Carcharhinus amblyrhynchos | Triaenodon obesus,Galeocerdo cuvier | body:gray tail!:black -body:black -tail:black | contrast-c shark tips
+Huge grey shark with white spots all over | animal:shark size:person body:gray mark:speckles(white) | Rhincodon typus | Carcharhinus amblyrhynchos,Carcharhinus leucas | body:gray spots:white -body:white | contrast-c shark spots
+Large grey shark with dark vertical stripes | animal:shark size:person body:gray mark:bars(black) | Galeocerdo cuvier | Carcharhinus leucas,Rhincodon typus | body:gray bars:black -body:black | contrast-c shark stripes
+Plain grey shark, no markings, stocky with a blunt snout | animal:shark body:gray mark:plain | Carcharhinus leucas,Carcharhinus perezii,Carcharhinus plumbeus,Carcharhinus galapagensis,Carcharhinus amblyrhynchos,Carcharhinus falciformis | Rhincodon typus,Galeocerdo cuvier | body*:gray | contrast-c shark uniform
+Plain brown shark lying on the bottom with whiskers at the nose | animal:shark body:brown do:resting feat:barbels | Ginglymostoma cirratum,Nebrius ferrugineus | Rhincodon typus,Galeocerdo cuvier | body*:brown | shark uniform
+Yellowish brown shark with two dorsal fins the same size | animal:shark body:brown/yellow | Negaprion brevirostris,Negaprion acutidens | Rhincodon typus,Galeocerdo cuvier |  | shark
+Bright blue slender shark with a white belly in open water | animal:shark shape:long body:blue place:openWater | Prionace glauca | Carcharhinus leucas,Triaenodon obesus | body:blue belly:white -body:white | shark back
+Pale yellow shark with dark spots and a very long tail | animal:shark body:yellow mark:spots(black) feat:longTail | Stegostoma tigrinum | Rhincodon typus,Carcharhinus leucas | body:yellow spots:black -body:black | shark spots
+Black tip on the second dorsal and lower tail, shark is grey with a pointed snout | animal:shark body:gray | Carcharhinus sorrah,Carcharhinus limbatus,Carcharhinus brevipinna,Carcharhinus melanopterus | Triaenodon obesus,Rhincodon typus | -body:black | contrast-c shark tips
+Brown ray with bright blue spots | animal:ray body:brown mark:spots(blue) | Taeniura lymma,Neotrygon kuhlii | Hypanus americanus,Aetobatus narinari | body:brown spots:blue -body:blue | ray spots
+Black ray with white spots | animal:ray body:black mark:spots(white) | Aetobatus narinari,Aetobatus ocellatus | Taeniura lymma,Hypanus americanus | body:black spots:white -body:white | ray spots
+Plain grey brown stingray buried in sand | animal:ray body:gray+brown do:buried | Hypanus americanus,Pateobatis fai,Taeniurops meyeni | Taeniura lymma,Aetobatus narinari |  | ray uniform
+Huge black ray with a white belly | animal:ray size:person body:black | Mobula birostris,Mobula alfredi | Taeniura lymma,Hypanus americanus | body:black belly:white -body:white | ray
+
+## Animals that aren't fish
+Red crab with white spots | animal:crustacean shape:crab body:red mark:spots(white) |  | Homarus americanus,Panulirus argus | body:red spots:white -body:white | contrast-d crustacean spots
+White crab with big red spots | animal:crustacean shape:crab body:white mark:spots(red) | Carpilius maculatus | Callinectes sapidus,Homarus americanus | body:white spots:red -body:red | contrast-d crustacean spots
+Crab with bright blue claws | animal:crustacean shape:crab legs:blue | Callinectes sapidus | Cancer pagurus,Carcinus maenas | claws:blue -body:blue | contrast-d crustacean claws
+Red and white banded shrimp | animal:crustacean shape:shrimp mark:bars(red+white) |  | Homarus americanus,Panulirus argus | bars:red,white -body:red | contrast-d crustacean stripes
+Bright red rock crab with blue belly | animal:crustacean shape:crab body:red | Grapsus grapsus | Callinectes sapidus,Homarus americanus | body:red belly:blue -body:blue | crustacean
+Dark blue black lobster with big claws | animal:crustacean shape:lobster body:blue+black feat:claws | Homarus gammarus,Homarus americanus | Panulirus argus,Carpilius maculatus |  | crustacean
+Brown spiny lobster with two pale spots on the tail | animal:crustacean shape:lobster body:brown mark:spots(white;tail;) | Panulirus argus | Homarus gammarus,Callinectes sapidus | body:brown spots:white -body:white | crustacean spots
+Green and black spiny lobster with white lines and white feelers | animal:crustacean shape:lobster body:green mark:stripes(white) | Panulirus versicolor | Homarus gammarus,Callinectes sapidus | -body:white | crustacean
+Greenish brown crab on the shore | animal:crustacean shape:crab body:green+brown | Carcinus maenas | Carpilius maculatus,Grapsus grapsus | body:green,brown | crustacean
+Orange brown crab with black claw tips | animal:crustacean shape:crab body:orange+brown | Cancer pagurus | Callinectes sapidus,Carpilius maculatus | claws!:black -body:black | crustacean claws
+Reddish brown octopus with white spots | animal:octopus body:red/brown mark:spots(white) | Octopus vulgaris,Octopus cyanea,Callistoctopus macropus | Sepia officinalis | spots:white -body:white | octopus spots
+
+## Little said, nothing certain
+yellow fish | animal:fish body:yellow |  |  | body:yellow | vague
+blue fish | animal:fish body:blue |  |  | body:blue | vague
+grey shark | animal:shark body:gray |  |  | body:gray | vague
+black and white fish | animal:fish body:black+white |  |  | body:black,white | vague
+something with yellow on it |  |  |  |  | vague
+fish with spots | animal:fish mark:spots |  |  | spots | vague
+red crab | animal:crustacean shape:crab body:red |  |  | body:red | vague
+silver fish with a forked tail | animal:fish body:silver feat:tail-forked |  |  | body:silver | vague
