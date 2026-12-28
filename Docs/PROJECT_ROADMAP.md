@@ -69,7 +69,8 @@ identification data. The two never share a record field or a folder. See the
 | CC-007 | [Follow-up questions](GUIDED_IDENTIFICATION.md) on the results screen | Merged 2026-12-27. Not yet built in Xcode or tried on an iPhone | – |
 | CC-007A | [More evidence](../Reports/Identification/CC-007A.md) for the search and the questions | Merged 2026-12-28. Accuracy targets not met | – |
 | CC-007B | [Better questions, better use of the answers](../Reports/Identification/CC-007B.md) | Merged 2026-12-28. In use in the app. Two of the four targets met | – |
-| CC-007C | [Visual description](VISUAL_IDENTIFICATION.md): identify by tapping colours, shapes and markings | Done on Linux, in review. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007C | [Visual description](VISUAL_IDENTIFICATION.md): identify by tapping colours, shapes and markings | Merged 2026-12-28. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007D | [Colour by body part](../Reports/Identification/CC-007D.md): more colour evidence, and better use of it, for all three ways to identify | Done on Linux, in review. Not yet built in Xcode or tried on an iPhone | – |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

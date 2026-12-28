@@ -17,7 +17,7 @@ submitted or published by this repository workflow.
 | --- | ---: | ---: | ---: | ---: | --- |
 | Caribbean | 3 | 8 | 2 | 2 | pass (16/16); retired region, development fixture only |
 | Tropical Pacific (Experimental) | 3 | 1000 | 0 | 0 | pass (18/18); retired region, development fixture only |
-| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (32/34; two positive cases miss the top ten) |
+| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (33/34; one positive case misses the top ten) |
 | Tropical Atlantic Regions | 1 | 1039 | 1039 | 1039 | drawn from Global |
 | Indo-Pacific Regions | 1 | 3592 | 3592 | 3592 | drawn from Global |
 | Pacific Coast Regions | 1 | 566 | 566 | 566 | drawn from Global |
@@ -49,13 +49,13 @@ is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the 
 
 | Global, 4,798 records | Candidate recall | First | Top three | Top ten | No-match | Confidence compliance |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| As written | 34/34 | 26/34 | 32/34 | 32/34 | 6/6 | 46/46 |
+| As written | 34/34 | 27/34 | 31/34 | 33/34 | 6/6 | 46/46 |
 
 All applicable aggregate gates pass (region conflict does not apply to a single
-worldwide pack). Two positive descriptions still miss the top ten, each because the
+worldwide pack). One positive description still misses the top ten, because the
 record lacks the described trait (listed for review in
 [GlobalRankingImprovement.md](Docs/GlobalRankingImprovement.md#catalogue-records-to-review)):
-`v05-05-paraphrase` (Red Lionfish, Caribbean) and `v05-10-paraphrase` (Black Triggerfish, Tropical Pacific).
+`v05-05-paraphrase` (Red Lionfish, Caribbean).
 
 On all 116 development cases (the V05 cases plus the benchmark's development split),
 the previous engine puts the expected species first in 69 of 90 identification

@@ -10,6 +10,8 @@ Updated in CC-007: **[K](#k-guided-questions) is new**. After a description, the
 
 Updated in CC-007C: **[L](#l-visual-description) is new**. You can identify an animal by tapping what you saw, without typing.
 
+Updated in CC-007D: **[M](#m-colours-in-the-right-place) is new**: 28 descriptions that depend on which part had which colour. The figures in K are from CC-007B.
+
 | | Tests | Time |
 |---|---|---|
 | **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About an hour |
@@ -267,29 +269,74 @@ Use the region **Global**. [How it works](VISUAL_IDENTIFICATION.md). Everything 
 ### Eighteen descriptions to build
 
 "Measured" is where the right species came with these choices alone, and then after a scripted run's answers, on Linux
-([report](../Reports/Identification/CC-007C.md)). It is **not** a target. Answer the questions from memory of the real animal.
+([report](../Reports/Identification/CC-007D.md)). It is **not** a target. Answer the questions from memory of the real animal.
 Say for each: could you find what you wanted to say, how long did it take, and were the names reasonable?
 
 | | Choose | Think of | Measured | Look for |
 |---|---|---|---|---|
-| 1 | Fish; Body: Blue; Tail: Yellow; Black blotches | Palette surgeonfish | 2nd, then 1st | The blotches and the tail colour are two things |
+| 1 | Fish; Body: Blue; Tail: Yellow; Black blotches | Palette surgeonfish | 1st, then 1st | The blotches and the tail colour are two things |
 | 2 | Fish; Body: Orange; White vertical bars (two or three); Coral reef | Clown anemonefish | 1st, then 1st |  |
 | 3 | Fish; Body: Red and white; Stripes; Long spines | Red Lionfish | 1st, then 1st |  |
 | 4 | Fish; Body: Yellow; Long, pointed nose | Forcepsfish | 1st, then 1st |  |
-| 5 | Fish; Blue and yellow horizontal stripes (more than six) | Lined surgeonfish | 8th, then 1st | Slow to say "blue and yellow lines"? |
-| 6 | Fish; Body: Red; Blue spots (lots, all over) | Coral hind | 7th, then 1st |  |
-| 7 | Fish; Tall and thin, like a plate; Body: Yellow | Yellow tang | not in ten, then not in ten | Known to be weak: too many yellow fishes |
-| 8 | Fish; Diagonal stripes | White-banded triggerfish | not in ten, then 3rd | Nothing at first, then a question |
-| 9 | Fish; Flat, like a pancake; Blue rings; Both eyes on one side; Sand | Plate fish | 7th, then 3rd |  |
-| 10 | Eel or snake-like; Body: Brown; Cave, hole or ledge | Giant moray | 8th, then 1st | "Where was it?" must not be asked |
-| 11 | Eel or snake-like; Body: Blue; Head: Yellow | Ribbon moray | 2nd, then 1st |  |
-| 12 | Shark; Body: Grey; White spots; Longer than a person | Whale shark | 3rd, then 2nd | Nothing above possible |
+| 5 | Fish; Blue and yellow horizontal stripes (more than six) | Lined surgeonfish | 2nd, then 1st | Slow to say "blue and yellow lines"? |
+| 6 | Fish; Body: Red; Blue spots (lots, all over) | Coral hind | 2nd, then 1st |  |
+| 7 | Fish; Tall and thin, like a plate; Body: Yellow | Yellow tang | 7th, then not in ten | Many fishes are all yellow. Better than before CC-007D, still not certain |
+| 8 | Fish; Diagonal stripes | White-banded triggerfish | not in ten, then 2nd | Nothing at first, then a question |
+| 9 | Fish; Flat, like a pancake; Blue rings; Both eyes on one side; Sand | Plate fish | 3rd, then 2nd |  |
+| 10 | Eel or snake-like; Body: Brown; Cave, hole or ledge | Giant moray | 2nd, then 1st | "Where was it?" must not be asked |
+| 11 | Eel or snake-like; Body: Blue; Head: Yellow | Ribbon moray | 1st, then 1st |  |
+| 12 | Shark; Body: Grey; White spots; Longer than a person | Whale shark | 2nd, then 1st | Nothing above possible |
 | 13 | Ray; White spots; Tail like a whip; Open water | Spotted Eagle Ray | 1st, then 1st |  |
 | 14 | Fish; Like a leaf; Mouth like a tube; Upright or head down | Harlequin ghost pipefish | 1st, then 1st |  |
 | 15 | Turtle; Body: Brown; Beak-like mouth; Coral reef | Hawksbill turtle | 3rd, then 1st |  |
 | 16 | Crab, lobster or shrimp; Long, like a lobster; Claws; Long antennae | European lobster | 2nd, then 1st |  |
 | 17 | Octopus; Body: Brown; Arm length; Cave, hole or ledge | Common octopus | 1st, then 1st |  |
 | 18 | Jellyfish; Body: White | Moon jelly | 1st, then 1st | Few sections suit it |
+
+## M. Colours in the right place
+
+Use the region **Global**. New in CC-007D: the app compares body, tail, fins, head and markings separately. For each row, search the words
+**or** tap the choices; do both for five of them. [Why](../Reports/Identification/CC-007D.md).
+
+"Measured" is where the first fitting species came on Linux, for the words and for the taps, before any question. It is **not** a promise, and first place
+isn't the goal. Say for each:
+
+1. Was one of the animals under "Fits" shown, or were the leaders at least reasonable for what you said?
+2. Did a question ask about something you had already said? It shouldn't.
+3. Was a wrong animal shown as a good or strong match? **Always report that.**
+
+"Did its fins have tips or edges in another colour?" is a new question. **Not sure** must always be there.
+
+| | Say it | Or tap it | Fits | Measured: words, taps | Look for |
+|---|---|---|---|---|---|
+| 1 | Completely yellow tall flat fish with a long snout, yellow tail and yellow fins | Fish; Tall and thin, like a plate; Body: Yellow; Tail: Yellow; Fins: Yellow; Long, pointed nose | Yellow tang | 2nd, 2nd | Yellow tang among other all-yellow fishes. The forcepsfish has the same clues |
+| 2 | Completely yellow fish | Fish; Body: Yellow | Yellow tang or Okinawa goby | 3rd, 4th | Nothing or very little shown at first: many fishes are all yellow. Questions about shape and size should come |
+| 3 | Small completely yellow damselfish | Fish; Body: Yellow; Finger length | Lemon damsel or Sulphur damsel | 3rd, not in ten | Several yellow damselfishes. No good or strong match |
+| 4 | It was entirely blue apart from a yellow tail | Fish; Body: Blue; Tail: Yellow | Goldtail demoiselle or Yellowtail tang | 3rd, 9th | The tail as its own colour, not part of a yellow fish |
+| 5 | Purple blue tang with a bright yellow tail | Fish; Tall and thin, like a plate; Body: Purple and blue; Tail: Yellow | Yellowtail tang | 3rd, 3rd | Asked about shape or markings, not about the tail |
+| 6 | Bright blue tall fish with a black palette mark and a yellow tail | Fish; Tall and thin, like a plate; Body: Blue; Tail: Yellow; Black blotches, side | Palette surgeonfish | 2nd, 1st | The black marking and the tail count separately |
+| 7 | Yellow surgeonfish young one with blue around the eye | Fish; Tall and thin, like a plate; Body: Yellow; Hand length | Atlantic Blue Tang or Yellow tang | 1st, 1st | A young blue tang may lead, and the page says it is a juvenile look |
+| 8 | Yellow angelfish with blue edges on the fins and blue ring round the eye | Fish; Tall and thin, like a plate; Body: Yellow; Blue fin edges | Lemonpeel angelfish | 1st, 3rd | Fin **edges**, not blue fins |
+| 9 | Dark blue angelfish with one white vertical bar and a yellow tail | Fish; Tall and thin, like a plate; Body: Blue; Tail: Yellow; White vertical bars (one) | King angelfish | 8th, 5th | Known to be weak: other blue angelfishes come first |
+| 10 | White butterflyfish with yellow at the back and a black spot on the trailing fin | Fish; Tall and thin, like a plate; Body: White; Black spots (one), back fin | Threadfin butterflyfish or Spotfin butterflyfish | 1st, 1st | Threadfin and its relatives together |
+| 11 | White butterflyfish with thin black bars and a yellow tail | Fish; Tall and thin, like a plate; Body: White; Tail: Yellow; Black vertical bars | Vagabond butterflyfish or Threadfin butterflyfish | 2nd, 2nd | Vagabond and threadfin are both fair |
+| 12 | Black, white and yellow tall fish with a long streamer and a black tail | Fish; Tall and thin, like a plate; Body: White and black; Tail: Black; Long trailing fin | Moorish idol | 1st, 2nd | Moorish idol, with the bannerfishes near |
+| 13 | White tall fish with black bars and a very long white streamer, yellow tail | Fish; Tall and thin, like a plate; Body: White; Tail: Yellow; Black vertical bars; Long trailing fin | Pennant coralfish or False moorish idol | 3rd, 1st | The reverse of the row above |
+| 14 | Black angelfish with bright yellow edges on its scales and a yellow eye ring | Fish; Tall and thin, like a plate; Body: Black | French Angelfish | 1st, 2nd | Edges of the scales |
+| 15 | Pale surgeonfish with narrow black bars like a prison uniform | Fish; Tall and thin, like a plate; Body: Grey; Black vertical bars | Convict surgeonfish | 2nd, 2nd | Its grey or white body and its bars |
+| 16 | Small white damselfish with three black bars and a white tail | Fish; Body: White; Tail: White; Black vertical bars (two or three); Finger length | Whitetail dascyllus | 1st, 1st | The three-bar and the four-bar dascyllus are told apart by the tail |
+| 17 | Orange fish with three white bands edged in black | Fish; Body: Orange; White vertical bars (two or three); Finger length | Clown anemonefish or Orange clownfish | 1st, 1st | Two near-identical clownfishes: both should be there |
+| 18 | Green wrasse with a long birdlike snout | Fish; Long and slender; Body: Green; Long, pointed nose | Bird wrasse | 1st, 4th | The snout decides |
+| 19 | Green parrotfish with a yellow spot near the gill and yellow at the tail base | Fish; Body: Green; Yellow spots (one), behind the head | Stoplight Parrotfish | 1st, not in ten | Stoplight Parrotfish, terminal phase |
+| 20 | Green triggerfish with orange diagonal lines and an orange tail | Fish; Tall and thin, like a plate; Body: Green; Tail: Orange; Orange diagonal stripes | Orange-lined triggerfish | 1st, 1st | Orange lines, orange tail, green body |
+| 21 | Brown grouper covered in small blue spots | Fish; Body: Brown; Blue spots | Peacock hind | 1st, 1st | Not the red one with the same spots |
+| 22 | Green moray, all green | Eel or snake-like; Body: Green | Green moray | 1st, 4th | All green is the clue |
+| 23 | Grey shark with black tips on all its fins | Shark; Body: Grey; Black fin edges | Blacktip reef shark or Blacktip shark | 1st, 1st | Several sharks have black tips. Nothing above possible unless you add more |
+| 24 | Slim grey shark with white tips on its dorsal fin and tail resting on the sand | Shark; Long and slender; Body: Grey; White fin edges; Resting or keeping still | Whitetip reef shark | 1st, 2nd | The tips are used, and not asked about again |
+| 25 | Grey shark with a black edge along the back of its tail | Shark; Body: Grey | Grey reef shark | 4th, not in ten | Known to be weak from choices: grey sharks look alike |
+| 26 | Brown ray with bright blue spots | Ray; Body: Brown; Blue spots | Ribbontail stingray or Blue-spotted stingray | 1st, 1st | Two rays with blue spots |
+| 27 | Reddish brown octopus with white spots | Octopus; Body: Red or brown; White spots | Common octopus or Big blue octopus | 1st, 1st | Several octopuses. Colour changes, so no strong match |
+| 28 | Bright red rock crab with blue belly | Crab, lobster or shrimp; Wide, like a crab; Body: Red | Lightfoot crab | 3rd, 2nd | Few crabs have colours on record |
 
 ## Not faults
 
