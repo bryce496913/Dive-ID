@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-28 by CC-007D._
+_Updated 2026-12-28 by CC-007E._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 to CC-007C are merged. CC-007D [compares colours body part by body part](../Reports/Identification/CC-007D.md) and adds them for 521 species, on branch `claude/vigilant-goodall-ccz4ki`, not merged. No species record changed |
-| Next pass | The owner chooses: an iPhone try-out of the search ([F, K, L and M](../Docs/DEVICE_TESTING.md)), CC-008 (approved art) or more research from the [colour queue](../Data/Identification/ColorResearchQueue.json) |
-| Latest handover | [CC-007D](handovers/claude/CC-007D.md) |
-| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007D have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
+| Current pass | None. CC-005 to CC-007D are merged. CC-007E [tells sharks, rays and invertebrates apart better](../Reports/Identification/CC-007E.md): evidence for 187 species and twelve questions, on branch `claude/vigilant-goodall-ccz4ki`, not merged. No species record changed |
+| Next pass | The owner chooses: an iPhone try-out of the search ([F, K, L, M and N](../Docs/DEVICE_TESTING.md)), CC-008 (approved art), or records for animals the catalogue lacks, such as sea slugs and starfish ([D-CC-60](DECISIONS.md)) |
+| Latest handover | [CC-007E](handovers/claude/CC-007E.md) |
+| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007E have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.

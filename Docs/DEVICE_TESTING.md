@@ -12,6 +12,8 @@ Updated in CC-007C: **[L](#l-visual-description) is new**. You can identify an a
 
 Updated in CC-007D: **[M](#m-colours-in-the-right-place) is new**: 28 descriptions that depend on which part had which colour. The figures in K are from CC-007B.
 
+Updated in CC-007E: **[N](#n-sharks-rays-and-invertebrates) is new**: 28 descriptions of sharks, rays, crabs, shrimps, octopuses, squids, shells and others.
+
 | | Tests | Time |
 |---|---|---|
 | **Essential** | Those marked **E**. If one fails, stop and send it to Claude Code | About an hour |
@@ -337,6 +339,49 @@ isn't the goal. Say for each:
 | 26 | Brown ray with bright blue spots | Ray; Body: Brown; Blue spots | Ribbontail stingray or Blue-spotted stingray | 1st, 1st | Two rays with blue spots |
 | 27 | Reddish brown octopus with white spots | Octopus; Body: Red or brown; White spots | Common octopus or Big blue octopus | 1st, 1st | Several octopuses. Colour changes, so no strong match |
 | 28 | Bright red rock crab with blue belly | Crab, lobster or shrimp; Wide, like a crab; Body: Red | Lightfoot crab | 3rd, 2nd | Few crabs have colours on record |
+
+## N. Sharks, rays and invertebrates
+
+Use the region **Global**. New in CC-007E: the app knows more of what tells these animals apart, and asks about it. For each row, search the words **or** tap the
+choices; do both for five of them, and answer the questions from memory of the real animal. [Why](../Reports/Identification/CC-007E.md).
+
+"Measured" is where the first fitting species came on Linux, for the words and for the taps, before any question. It is **not** a promise. "First question" is what it asked after the words.
+In every row the app showed possible matches at most, never a good or strong one. Say for each:
+
+1. Was one of the animals under "Fits" shown, or were the leaders at least the right kind of animal?
+2. Could you have answered the questions after a dive? **Not sure** must always be there.
+3. Was a wrong animal shown as a good or strong match? **Always report that,** above all for rays.
+
+| | Say it | Or tap it | Fits | Measured: words, taps | First question | What it tests |
+|---|---|---|---|---|---|---|
+| 1 | Grey shark with black tips on its fins in shallow water | Shark; Body: Grey; Coloured edge on the fins: Black | Blacktip reef shark among other black-tipped sharks | 1st, 1st | Markings | Fin tips. Several fit: a list is right |
+| 2 | Sleek grey shark with a white tip on its back fin, resting on the sand under a ledge | Shark; Body: Grey; Long and slender; Coloured edge on the fins: White; Resting or keeping still | Whitetip reef shark | 1st, 1st | Markings | White tip on the first back fin, and resting |
+| 3 | Grey shark with a black edge along the back of its tail | Shark; Body: Grey; Markings on the tail: Black | Grey reef or blacktip reef shark | 4th, 2nd | Markings | The tail's edge, asked on its own |
+| 4 | Big shark with white tips on all its fins, even the chest fins | Shark; Coloured edge on the fins: White | Silvertip or oceanic whitetip shark | 2nd, 2nd | Main colour | Blacktip and whitetip sharks may lead: a white tip is on record for them too |
+| 5 | Yellowish shark with two back fins the same size | Shark; Body: Yellow; Two back fins the same size | A lemon shark | 1st, 1st | Place | Size of the second back fin |
+| 6 | Brown shark with whiskers lying on the bottom | Shark; Body: Brown; Whiskers; Resting or keeping still | A nurse shark | 2nd, 1st | Body shape | Whiskers and resting; two species, two oceans |
+| 7 | Big fat grey shark with a blunt nose, no markings | Shark; Body: Grey; No obvious markings | Bull shark somewhere in the list | 1st, 2nd | Place | A plain grey shark must **not** give a good or strong match |
+| 8 | Shark with a really long tail and spots | Shark; Spots; Very long tail | Zebra shark | 2nd, 1st | Main colour | Tail about as long as the body |
+| 9 | Shark with a head like a hammer | Shark; Hammer-shaped head | A hammerhead | 2nd, 1st | Main colour | The kind is clear, the species isn't |
+| 10 | Flat diamond shaped thing with a long tail | Ray; Like a diamond or kite; Very long tail | Rays with a diamond shape | – | Main colour | Only the kind of animal is known: must stay unsure |
+| 11 | Looked like it was flying through the water, black with white spots and a long tail | Ray; Like a diamond or kite; Body: Black; Spots: White; Very long tail | Spotted or ocellated eagle ray | 1st, 1st | Kind of animal | White spots on dark, and a head that sticks out |
+| 12 | Small brown stingray with bright blue spots | Ray; Body: Brown; Spots: Blue | Ribbontail or blue-spotted stingray | 1st, 1st | Shape from above | Shape from above should tell the two apart: one is round, the other a diamond |
+| 13 | Round stingray with a short tail on the sand | Ray; Round or oval from above; Short tail; Sand | A round stingray | 2nd, 3rd | Main colour | Round, not a diamond |
+| 14 | Ray much wider than it was long with a tiny tail | Ray; Much wider than long; Short tail | A butterfly ray | 1st, 1st | Main colour | They look alike: a list is right |
+| 15 | Enormous black ray with horns on its head | Ray; Body: Black; Horns | A manta or devil ray | 1st, 1st | Shape from above | Width from wing tip to wing tip |
+| 16 | Brown ray with thorns down its back | Ray; Body: Brown; Thorns along the back | Thornback ray or another thorny skate | 1st, 1st | Shape from above | Thorns |
+| 17 | Ray that looked like half a shark | Ray; Flat front, shark-like tail | Guitarfishes and wedgefishes | – | Main colour | The words may find nothing, and then it asks. The taps should show guitarfishes |
+| 18 | Green moray with its mouth open in a hole | Eel or snake-like; Body: Green; Hiding | Green moray | 1st, 2nd | Length | Green all over |
+| 19 | Crab covered in bits of seaweed | Crab, lobster or shrimp; Wide, like a crab; Covered in seaweed or sponge | A spider crab | 1st, 1st | Main colour | It decorates itself |
+| 20 | Transparent shrimp with bands on its legs | Crab, lobster or shrimp; Slim, like a shrimp; See-through body | Common or rockpool prawn | 2nd, 1st | Main colour | See-through, and bands on the legs |
+| 21 | Big lobster with no claws, long spiny feelers and white spots | Crab, lobster or shrimp; Long, like a lobster; Long antennae; Spots: White | A spiny lobster | 1st, 1st | Main colour | Spots, and bands on the legs |
+| 22 | Bright green thing with big eyes that punches | Crab, lobster or shrimp; Body: Green | No mantis shrimp: the catalogue has none | – | Kind of animal | Must **not** name an animal with a good or strong match |
+| 23 | Octopus changing colour on a rock | Octopus; Rocky reef | An octopus of the right ocean | 1st, 1st | Main colour | Colour that changes says little: must stay unsure |
+| 24 | Cuttlefish with zebra stripes | Cuttlefish; Stripes, not sure which way | Common or pharaoh cuttlefish | 1st, 1st | Main colour | A pattern males show for a while |
+| 25 | Big coiled shell with a pink opening on the sand | Snail, clam or shell; One coiled or domed shell; Sand | Pink (queen) conch | not in ten, not in ten | Kind of animal | **Known to be weak:** its record says little about the pink. Do the questions help? |
+| 26 | Purple slug with yellow edges | Snail, clam or shell; Body: Purple | No sea slug: the catalogue has none | – | None | Must **not** name an animal with a good or strong match |
+| 27 | Sea cucumber with eye spots all over it | Sea cucumber; A spot like an eye | Leopard fish, a sea cucumber | 1st, 1st | Main colour | Rings with a dark centre |
+| 28 | Star shaped thing with lots of tiny moving arms | Something else | No starfish or brittle star: the catalogue has none | – | Main colour | Nothing above possible |
 
 ## Not faults
 

@@ -58,6 +58,7 @@ For every topic that applies and isn't settled:
 6. **Trust.** A record is trusted as far as records on that topic agreed with field guides for 135 species: 0.9 for stripe direction, 0.6 for
    the number of stripes, 0.2 for long spines (`RefinementTopic.agreement`). A tail recorded as "truncate" gets 0.1, because
    [those records are doubtful](../coordination/DECISIONS.md).
+   **After "not sure"** about one detail of a shark or ray, its other details are worth half (since CC-007E).
    **The colour of the fins** needs records holding 80% (since CC-007D). Few records have it, half the divers aren't sure, and asked more freely it hurt
    more often than it helped. **Tips or edges in another colour** are asked about on their own: divers do notice black fin tips.
 7. **Repetition** is the share of the likely species whose tail, fins or head have the colour of the body.
@@ -69,7 +70,8 @@ For every topic that applies and isn't settled:
 
 A topic is skipped when the description covers it, denies it or says it wasn't seen; when the diver
 already answered it, in the card or in Add Details; and when it makes no sense for the animal. An
-octopus is never asked about its tail, nor a stingray about its shape: the name gives it.
+octopus is never asked about its tail, nor a stingray whether it was flat: the name gives it.
+Since CC-007E the questions for rays, sharks, crustaceans, shells and soft-bodied animals are asked only once the diver has said it was one of those.
 
 | Kind | Topics |
 |---|---|
@@ -79,6 +81,9 @@ octopus is never asked about its tail, nor a stingray about its shape: the name 
 | Shape and parts | Body shape, tail shape, nose, whiskers, long spines, head, feelers, claws |
 | Size and place | Length, where it was, depth. Units follow the app's setting |
 | Behaviour | What it was doing, whether it was alone |
+| Rays (CC-007E) | Shape from above, tail length, tail markings, width from wing tip to wing tip, thorns |
+| Sharks (CC-007E) | Size of the second back fin, tip of the first back fin, tip or edge of the tail |
+| Crustaceans, shells and soft bodies (CC-007E) | Bands on the legs, see-through or not, kind of shell, smooth or bumpy skin |
 
 ## What an answer means
 
@@ -154,23 +159,27 @@ The screen gives the reason in one line. It never says the animal has been ident
 The first 80 sessions, 76 with a known species, are the ones every pass has been measured on. The other sets are new since CC-007B.
 In the `check` sets only totals were ever read.
 
-| | Description only | CC-007C | Now |
+| | Description only | CC-007D | Now |
 |---|---:|---:|---:|
-| **First 80:** species first | 14 (18%) | 24 (32%) | 33 (43%) |
-| … in the first three | 25 (33%) | 41 (54%) | 51 (67%) |
-| … in the first five | 27 (36%) | 49 (64%) | 59 (78%) |
-| … in the first ten | 34 (45%) | 63 (83%) | 65 (86%) |
+| **First 80:** species first | 14 (18%) | 33 (43%) | 34 (45%) |
+| … in the first three | 25 (33%) | 51 (67%) | 51 (67%) |
+| … in the first five | 27 (36%) | 59 (78%) | 59 (78%) |
+| … in the first ten | 34 (45%) | 65 (86%) | 65 (86%) |
 | … wrong, and shown as a good or strong match | 0 | 0 | 0 |
-| **Development**, 131: first / first three / first ten | 33 / 61 / 90 | 56 / 86 / 103 | 59 / 87 / 108 |
-| **Check**, 118: first / first three / first ten | 36 / 58 / 74 | 40 / 60 / 81 | 45 / 71 / 88 |
-| … wrong, and shown as a good or strong match | – | 4 | 4 |
+| **Development**, 131: first / first three / first ten | 33 / 60 / 90 | 59 / 87 / 108 | 60 / 87 / 109 |
+| **Check**, 118: first / first three / first ten | 37 / 59 / 75 | 45 / 71 / 88 | 46 / 72 / 90 |
+| … wrong, and shown as a good or strong match | 3 | 4 | 3 |
+| **Sharks, rays, invertebrates**, 103 | 49 / 74 / 88 | 47 / 72 / 94 | 57 / 89 / 98 |
+| … wrong, and shown as a good or strong match | 1 | 2 | 1 |
+| **The same animals, check**, 77 | 26 / 41 / 56 | 18 / 41 / 60 | 30 / 50 / 62 |
+| … wrong, and shown as a good or strong match | 3 | 2 | **4** |
 
-- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 38%, 60% and 75%.
+- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 39%, 61% and 76%.
 - **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 3 lower.
-- Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007D/GuidedComparison.md). What each question is worth:
-  [QuestionEffectiveness.md](../Reports/Identification/CC-007D/QuestionEffectiveness.md). Every session that got worse:
-  [GuidedRegressions.md](../Reports/Identification/CC-007D/GuidedRegressions.md). Reasons and what was tried: [CC-007D.md](../Reports/Identification/CC-007D.md).
-  The same reports for [CC-007B](../Reports/Identification/CC-007B.md) are kept.
+- Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007E/GuidedComparison.md). What each question is worth:
+  [QuestionEffectiveness.md](../Reports/Identification/CC-007E/QuestionEffectiveness.md). Every session that got worse:
+  [GuidedRegressions.md](../Reports/Identification/CC-007E/GuidedRegressions.md). Reasons and what was tried: [CC-007E.md](../Reports/Identification/CC-007E.md).
+  The same reports for [CC-007B](../Reports/Identification/CC-007B.md) and [CC-007D](../Reports/Identification/CC-007D.md) are kept.
 
 ### Speed
 
@@ -184,7 +193,7 @@ machine in Release. **Not an iPhone:** the device steps ask for that. No second 
   the best question often can't be asked, and a species whose record matches still passes one whose record is silent.
 - **Records that differ from the animal.** Some list every colour of every life stage, or a shape a diver
   wouldn't choose. A true answer can then count against the right species.
-- **Invertebrates.** Few have colours, shapes or markings recorded. After "not a fish" the questions run out early.
+- **Invertebrates.** 51 of 133 crustaceans have nothing visible on record. For octopuses and squids questions don't help yet.
 - **Fin colour** is on record for a quarter of the fishes, so it is rarely asked.
 - **Memory.** One wrong answer can push the right species out of the first ten. That is why answers are easy to change.
 - The memorability and diagnostic values are judgement. Real divers' answers would show which questions they can answer.
