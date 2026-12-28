@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6c7d9f95-e2c9-54ed-8c31-04016f6e4283",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "6c7d9f95-e2c9-54ed-8c31-04016f6e4283",
+    "assetID": "illus:6c7d9f95-e2c9-54ed-8c31-04016f6e4283:adult:lateral",
+    "scientificName": "Bodianus loxozonus",
+    "commonName": "Blackfin hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/r2/native.png",
+    "nativeSHA256": "8be76f163328127917642e41370d2aece3ce5e241ab6ee94c6bd558e5cf91f2c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Band now continuous. Check excessive black on soft dorsal and shallow tail fork."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/r2/generation.json",
+    "generationSHA256": "ca8c4ba2212ffbe16b131947cb173ef8ee24891177f0662a757e9e80cb0e0883",
+    "origin": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/r2/generation.json",
+    "originSHA256": "ca8c4ba2212ffbe16b131947cb173ef8ee24891177f0662a757e9e80cb0e0883"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "509184c363a9c1b03b188d98d401e43c7469bf43066fb50ffe41515d08ca3caf",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      41,
+      9,
+      1742,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/6c7d9f95-e2c9-54ed-8c31-04016f6e4283-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10856,
+  "format": "webp",
+  "sha256": "13348ecd27f5f53df671c71feafa21bbc8c46de17191d0b5b055fbbe2f2f0375",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          16,
+          242,
+          126
+        ],
+        "margins": [
+          13,
+          16,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7692307692307693
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          21,
+          240,
+          124
+        ],
+        "margins": [
+          15,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7202797202797203
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          22,
+          239,
+          123
+        ],
+        "margins": [
+          16,
+          22,
+          17,
+          20
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7062937062937062
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 19,
+    "enclosedTransparent": 450,
+    "faint": 625,
+    "possibleMatte": 184
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.555,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:27:24.426159+00:00"
+}
