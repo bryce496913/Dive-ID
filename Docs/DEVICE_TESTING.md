@@ -208,30 +208,32 @@ Use the region **Global**. [How it works](GUIDED_IDENTIFICATION.md).
 | **K16 E** | Airplane Mode on. Repeat K1 and K2 | No difference |
 | **K17** | Time K2 with a stopwatch: tap to new list | Say the time. It should feel immediate |
 | **K18** | Answer, and at once press Home. Return | Either the answer counted, or it is asked again. Never a stuck spinner |
+| **K19** | Search "yellow fish with a long nose". Answer the shape question with "Tall or round". When it asks about markings, tap **No clear markings** | The answer is listed. The matches don't move: the records can't be trusted on this |
+| **K20** | Debug build. Open **Identification diagnostics** at the bottom of the results after two answers 📷 | Every question with a reason it was asked or passed over, and what each answer moved. It is absent from Release |
 
 ### Fifteen searches to judge
 
 Answer from the photo or memory of a real animal if you can. The answers here are examples. "Measured" is what a scripted run
-gave on Linux with those answers, in the order the app asked; it is **not** a target to reach. Say for each: were the questions
+gave on Linux in CC-007B with those answers, in the order the app asked; it is **not** a target to reach. Say for each: were the questions
 ones you could answer, and did the list get better or worse?
 
 | | Search | Think of | Answers, in order | Measured | Fine if | Look for |
 |---|---|---|---|---|---|---|
-| 1 | Blue fish with a yellow tail | Palette surgeonfish | Tall or round; hand to forearm; patches; blue fins; in a group | First, then 4th | In the first ten | Falling after "patches": its record has none |
-| 2 | Long brown thing hiding in a hole | Giant moray | Eel or snake; longer than my arm; spots; black; reef | 39th to 6th | Morays lead | The first match staying a shark |
-| 3 | Flat animal on the sand | Ribbontail stingray | Brown; shark or ray; spots; blue | 30th to 11th | Rays lead | A question about fins or tail shape |
-| 4 | Bright yellow fish with black markings | Foxface | Tall or round; hand to forearm; Not sure; with one other; yellow tail | 128th to 61st | Yellow reef fishes | Known to be weak |
+| 1 | Blue fish with a yellow tail | Palette surgeonfish | Tall or round; blue fins; hand to forearm; patches; reef | First, then 5th | In the first ten | Falling after "blue fins": rivals have them too |
+| 2 | Long brown thing hiding in a hole | Giant moray | Eel or snake; longer than my arm; spots; black; Not sure | 54th to 8th | Morays lead | The first match staying a shark |
+| 3 | Flat animal on the sand | Ribbontail stingray | Shark or ray; brown; spots; blue; Not sure | 31st to 6th | Rays lead | A question about fins, tail or body shape |
+| 4 | Bright yellow fish with black markings | Foxface | Tall or round; hand to forearm; Not sure; Not sure; with one other | 164th to 18th | Yellow reef fishes | Known to be weak |
 | 5 | Tiny colourful thing crawling on the reef | A small shrimp or crab | Shell, legs or arms; legs or claws; its colour | Not measured | Crustaceans appear | Questions that only fit fish |
-| 6 | Big shark with spots | Whale shark | Grey; white spots; open water; Not sure | 45th to 7th | Only sharks | Confidence above "possible" |
-| 7 | Yellow fish with a long nose | Forcepsfish | Tall or round; no clear markings; hand to forearm; Not sure; with one other | First throughout | Stays first | |
-| 8 | Striped fish with a lot of spikes | Red Lionfish | Red; white; Not sure; up and down; more than six | First throughout | Stays first | |
-| 9 | Small orange fish | Clown anemonefish | Tall or round; stripes; white; two or three; up and down | 28th to 3rd | Anemonefishes lead | |
-| 10 | Weird fish that looked like a rock | Stonefish | Brown; lumpy; then Not sure | First after "lumpy" | Stonefish near the top | "Patches" pushes it to 55th |
-| 11 | Silver fish in a large school | Bigeye trevally | Tall or round; no clear markings; up to my arm; Not sure; forked | 196th to 25th | Jacks and trevallies | Too many alike to settle |
-| 12 | Small creature with long antennae | Caribbean spiny lobster | Shell, legs or arms; brown; spots; reef; legs or claws | 25th to 44th | Lobsters and shrimps | Records are thin here |
-| 13 | Black and white fish | Whitetail dascyllus | Tall or round; stripes; black; up and down; two or three | 4th to first | In the first three | |
-| 14 | Big fish with a bump on its head | Humphead wrasse | Green; tall or round; rounded; no clear markings; alone | 3rd to 6th | In the first ten | Juvenile markings in its record count against it |
-| 15 | Creature like a snake in the reef | Ribbon moray | Blue; up to my arm; no clear markings | 91st to first | Eels lead | |
+| 6 | Big shark with spots | Whale shark | Grey; white spots; open water; Not sure; alone | 45th to 11th | Only sharks | Confidence above "possible" |
+| 7 | Yellow fish with a long nose | Forcepsfish | Tall or round; no clear markings; with one other; Not sure; Not sure | First throughout | Stays first | |
+| 8 | Striped fish with a lot of spikes | Red Lionfish | Red; white; up and down; Not sure; Not sure | First throughout | Stays first | |
+| 9 | Small orange fish | Clown anemonefish | Tall or round; orange tail; orange fins; stripes; white | 28th to 6th | Anemonefishes lead | Three questions about orange feeling like one |
+| 10 | Weird fish that looked like a rock | Stonefish | Brown; lumpy; patches; reef; Not sure | 17th to 6th, then 23rd | Stonefish near the top | "Patches" pushes it down: its record has none |
+| 11 | Silver fish in a large school | Bigeye trevally | Tall or round; Not sure; up to my arm; Not sure; no clear markings | 234th to 32nd | Jacks and trevallies | Too many alike to settle |
+| 12 | Small creature with long antennae | Caribbean spiny lobster | Shell, legs or arms; brown; reef; spots; white | 25th to 5th | Lobsters and shrimps | Records are thin here |
+| 13 | Black and white fish | Whitetail dascyllus | Tall or round; white; Not sure; shorter than my hand; stripes | 2nd to first | In the first three | |
+| 14 | Big fish with a bump on its head | Humphead wrasse | Green; tall or round; rounded; reef | First throughout | In the first three | |
+| 15 | Creature like a snake in the reef | Ribbon moray | Blue; up to my arm; no clear markings; hole | 91st to first | Eels lead | |
 
 ## Not faults
 

@@ -26,6 +26,7 @@ records yet.
 | Confidence | `IdentificationAssessment.swift` | Decides how much the evidence supports: an answer, a group, or a request for more |
 | Explanation | `IdentificationAssessment.swift` | Says what matched, what didn't, what isn't recorded and what stays uncertain |
 | Follow-up questions | `IdentificationRefinementService.swift` | Which question would separate the leading species best ([more](GUIDED_IDENTIFICATION.md)) |
+| Answers | `AnswerWeighing.swift` | What each answer counts for, compared with the likely species |
 | Engine | `EvidenceIdentificationEngine.swift` | Runs the stages. Stops when a search is cancelled |
 
 Each stage can be tested alone. `LocalMarineLifeIdentificationService` and the screens call the
@@ -163,8 +164,8 @@ well.
 
 Since CC-007 the results screen can ask one question at a time, chosen for the species still in the running.
 [Guided identification](GUIDED_IDENTIFICATION.md) explains how it chooses, what an answer means and how well it works.
-An answer is an observation like those above, weighed by the same rules and beside the description's own. It is never
-added to the text. "Add Details" feeds the same reading. **Without answers, results are exactly what they were.**
+An answer is read like the observations above, and then counts only as far as it sets a species apart from the other likely ones
+([how](GUIDED_IDENTIFICATION.md#how-an-answer-is-weighed)). It is never added to the text. "Add Details" feeds the same reading. **Without answers, results are exactly what they were.**
 
 ## Results
 

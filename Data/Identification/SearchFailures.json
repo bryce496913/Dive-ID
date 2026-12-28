@@ -485,5 +485,272 @@
   "v05-02-diagnostic",
   "v05-04-diagnostic",
   "v05-15-diagnostic"
+ ],
+ "guidedNote": "Guided sessions in which a true answer at least halved the right species' place in CC-007B, because its record is silent or differs. Written like the failures above: what a diver would say comes from general knowledge and is a question to research, not a fact to enter. No check session is listed.",
+ "guided": [
+  {
+   "case": "dev-055",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "5adab4d3-0203-5858-a748-796a215322b7"
+   ],
+   "note": "The shape of its tail is not recorded; answering \"rounded\" put it from 3rd to 26th.",
+   "wanted": [
+    {
+     "trait": "diagnostic_anatomy",
+     "wanted": "The outline of the tail fin."
+    }
+   ]
+  },
+  {
+   "case": "dev-013",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "cc9a1d20-3312-54ee-87d2-b04820427292"
+   ],
+   "note": "Its tail is recorded as blue, and a diver would say yellow or orange; the shape of the tail is not recorded.",
+   "wanted": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "diagnostic_anatomy",
+     "wanted": "The outline of the tail fin."
+    }
+   ]
+  },
+  {
+   "case": "dev-015",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "94ce7845-8d23-5b87-b881-5fcd52364a3a"
+   ],
+   "note": "Recorded as solitary only; it is also met in groups.",
+   "wanted": [
+    {
+     "trait": "behaviour",
+     "wanted": "Whether it is usually alone, in pairs or in groups."
+    }
+   ]
+  },
+  {
+   "case": "dev-049",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "ded990cc-3044-5f31-98d4-d388267b0167"
+   ],
+   "note": "One stripe is recorded; a diver sees a pale line along each of two fins.",
+   "wanted": [
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    }
+   ]
+  },
+  {
+   "case": "dev-092",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "7305f209-0b5e-5e9c-a30f-c2bda6d59839"
+   ],
+   "note": "Recorded as brown and orange; a diver often sees it white or pale.",
+   "wanted": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    }
+   ]
+  },
+  {
+   "case": "dev-133",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "690b118a-38ec-53ff-9890-1e88a85c14cd"
+   ],
+   "note": "Its fins are recorded as blue, which are the spots and edges; a diver would say brown.",
+   "wanted": [
+    {
+     "trait": "fin_colour",
+     "wanted": "Colour of each fin, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-023",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "b11b0acc-c96e-5cac-b0b8-e54415cce292"
+   ],
+   "note": "Its tail is recorded as black, which is a band; a diver would say white.",
+   "wanted": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-033",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "640ccd61-a7b5-5180-8b51-644dfeb26b8a"
+   ],
+   "note": "Its tail is recorded as truncate, and a diver would say rounded (D-CC-46).",
+   "wanted": [
+    {
+     "trait": "diagnostic_anatomy",
+     "wanted": "The outline of the tail fin."
+    }
+   ]
+  },
+  {
+   "case": "dev-086",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "7f2c6af2-7990-55a2-9ae9-995aad503f38"
+   ],
+   "note": "One vertical stripe is recorded; a diver sees many thin lines along the body. Fin colour is not recorded.",
+   "wanted": [
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "fin_colour",
+     "wanted": "Colour of each fin, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-090",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "525bf47e-3fe8-5954-b354-b608a7bad062"
+   ],
+   "note": "The number of bars is not recorded.",
+   "wanted": [
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    }
+   ]
+  },
+  {
+   "case": "dev-008",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "2ac7a63e-58ee-5e5b-a222-40e638be8fc6"
+   ],
+   "note": "Its tail colour is not recorded.",
+   "wanted": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-039",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "40fbdb54-b8c4-595d-9bd2-062b7533d527"
+   ],
+   "note": "Tail and fin colours are not recorded, nor how they differ between male and female.",
+   "wanted": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "fin_colour",
+     "wanted": "Colour of each fin, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-037",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "ba4d6c14-920f-5b5e-9c03-cd0de25aea36"
+   ],
+   "note": "Spots are recorded on the tail and back only; a diver sees them all over.",
+   "wanted": [
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    }
+   ]
+  },
+  {
+   "case": "dev-003",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "c345a1fe-a233-5c79-bfc7-1923b1b43b60"
+   ],
+   "note": "Its tail is recorded as black; a diver would say brown.",
+   "wanted": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    }
+   ]
+  },
+  {
+   "case": "dev-108",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "c48ef9c6-f1c6-538f-94d0-b44c40613e0c"
+   ],
+   "note": "No markings are recorded; its mottling is not described.",
+   "wanted": [
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    }
+   ]
+  },
+  {
+   "case": "guided-012",
+   "cause": "missing_data",
+   "speciesIDs": [
+    "6f29c049-7ebf-5589-946d-a1463da61175"
+   ],
+   "note": "No markings are recorded; its blotches are not described.",
+   "wanted": [
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    }
+   ]
+  },
+  {
+   "case": "guided-066",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "7991ff96-6513-57b9-8edf-a83df0976f04"
+   ],
+   "note": "Recorded as white and brown; yellow and orange animals are common.",
+   "wanted": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    }
+   ]
+  },
+  {
+   "case": "guided-057",
+   "cause": "incorrect_data",
+   "speciesIDs": [
+    "960d211b-31e9-5ec3-9d6e-764f2eca50c1"
+   ],
+   "note": "Its body is recorded as white only; a diver would say grey or pale.",
+   "wanted": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    }
+   ]
+  }
  ]
 }

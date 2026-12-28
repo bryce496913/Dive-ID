@@ -4,10 +4,11 @@ After a description search, the results screen can ask one short question at a t
 **Help narrow it down**. Each answer updates the matches in place. It is optional, works offline
 and changes nothing unless the diver answers.
 
-- **Built in CC-007 (2026-12-27),** with more evidence and one more question since CC-007A. Tested on Linux. Not yet built in Xcode or tried on an iPhone
+- **Built in CC-007 (2026-12-27).** More evidence since CC-007A. Since CC-007B (2026-12-28) questions are chosen, and answers
+  weighed, with what the records *don't* say in mind. Tested on Linux. Not yet built in Xcode or tried on an iPhone
   by an agent: [the device steps](DEVICE_TESTING.md#k-guided-questions) are for the owner.
-- It is part of the [identification engine](IDENTIFICATION_ENGINE.md), not a second one. An answer
-  is weighed exactly like a clue in the description.
+- It is part of the [identification engine](IDENTIFICATION_ENGINE.md), not a second one. An answer is read like a clue in
+  the description, and then [compared with the other likely species](#how-an-answer-is-weighed).
 
 ## What the diver sees
 
@@ -29,6 +30,7 @@ A species found by its name gets no question. Neither do photo searches, the fie
 | Topics | `Core/Identification/RefinementTopic.swift` | The 27 things that can be asked, their wording, answers and the observation each answer stands for |
 | Choosing | `Core/Identification/IdentificationRefinementService.swift` | Scores every topic for the species still in the running and picks one, or says why not |
 | Reading | `Core/Identification/ObservationSupplement.swift` | Merges answers and added details with the description's own observations. Finds conflicts |
+| Weighing | `Core/Identification/AnswerWeighing.swift` | Decides what each answer counts for, compared with the species that still fit |
 | Session | `Core/Models/GuidedIdentificationSession.swift` | One search's answers, limits, results and stopping reason. A plain value, with no clock, task or screen |
 | Screen | `IdentificationResultsViewModel.swift`, `GuidedQuestionCard.swift` | Runs the search for an answer, drops late results, shows the card |
 
@@ -40,26 +42,32 @@ nothing behind.
 
 For every topic that applies and isn't settled:
 
-> **value = information gain × memorability × diagnostic value × (1 − 0.25 × share needing a second tap)**
+> **value = (½ information gain + ½ change among the first three) × (1 − 0.6 × repetition) × memorability × diagnostic value × (1 − 0.25 × share needing a second tap)**
 
 1. **Who counts.** The 40 best-fitting species when there are matches, otherwise every species that
    still fits. After "a shark or ray" or "not a fish", only those: thousands of unlikely fishes would
-   otherwise still choose the question. Each is weighted by its evidence, `exp((total − best) / 1.5)`.
-2. **Information gain** is the expected drop in uncertainty, in bits, from the answers the records
-   lead us to expect. Each answer is assumed right 88% of the time at most, less for weaker facts.
-3. **Silent records are left out** of the sum. They count neither for nor against, and a question
-   needs records covering at least 40% of the weight.
-4. **Presence-only traits** (whiskers, long spines, horns, feelers, claws) are recorded only when an animal has them. Their absence
+   otherwise still choose the question. Each is weighted by its evidence, `exp((total − best) / 1.5)`. The weights compare
+   questions. They are not probabilities, and are never shown.
+2. **Information gain** is the expected drop in uncertainty, in bits, from the answers the records lead us to expect.
+3. **Change among the first three** is how much more weight the first three are expected to hold after the answer, times four.
+   Information gain alone also likes questions that sort out species far behind.
+4. **Coverage is by weight.** Silent records give no answer, so a question few likely species can answer is worth little by itself. It
+   needs records holding at least 40% of the weight. A trait rare in the catalogue is still asked about when the leaders have it on record.
+5. **Presence-only traits** (whiskers, long spines, horns, feelers, claws) are recorded only when an animal has them. Their absence
    is a weak sign, and at least 6% must have one before it is asked.
-5. **Memorability** is how likely a diver is to have noticed: 1 for the kind of animal, 0.95 for
+6. **Trust.** A record is trusted as far as records on that topic agreed with field guides for 135 species: 0.9 for stripe direction, 0.6 for
+   the number of stripes, 0.2 for long spines (`RefinementTopic.agreement`). A tail recorded as "truncate" gets 0.1, because
+   [those records are doubtful](../coordination/DECISIONS.md).
+7. **Repetition** is the share of the likely species whose tail, fins or head have the colour of the body.
+8. **Memorability** is how likely a diver is to have noticed: 1 for the kind of animal, 0.95 for
    colour and shape, 0.45 for the shape of the tail. **Diagnostic value** is how much it says about the
    species and not the moment: 1 for shape and markings, 0.45 for whether it was alone, 0.3 for depth.
    The kind of animal gets 1.5, because it decides which other questions make sense. Both are judgements, set in `RefinementTopic`, not measurements.
-6. The best value wins if it is at least 0.09 bits. Ties go by name, so the same search always asks the same thing.
+9. The best value wins if it is at least 0.09. Ties go by name, so the same search always asks the same thing.
 
 A topic is skipped when the description covers it, denies it or says it wasn't seen; when the diver
 already answered it, in the card or in Add Details; and when it makes no sense for the animal. An
-octopus is never asked about its tail.
+octopus is never asked about its tail, nor a stingray about its shape: the name gives it.
 
 | Kind | Topics |
 |---|---|
@@ -74,10 +82,27 @@ octopus is never asked about its tail.
 
 | Answer | Effect |
 |---|---|
-| A choice | One observation, trusted a little less than something the diver volunteered: 0.9, less for tail shape and "no clear markings" |
+| A choice | One observation, trusted a little less than something the diver volunteered: 0.9, less for tail shape |
+| No clear markings, No long spines | Kept and shown, and count for nothing. Species that field guides call plain have stripes on record as often as any other (55% against 50%), and records call any firm fin "spines" |
 | Something else | First shows the topic's remaining choices. If none fits either, weak evidence (0.6) against everything offered |
 | Not sure | Nothing. The matches and their confidence stay exactly the same, and it isn't asked again |
 | Skip | Nothing. No answer is recorded |
+
+### How an answer is weighed
+
+The [engine's evidence](IDENTIFICATION_ENGINE.md) says what an answer would count for if it stood in the description. Then:
+
+1. **Compared with the likely species.** What the answer does on average for the likely species whose records say something is taken
+   off. If they are all tall, "tall" sets none of them apart, and a species whose shape isn't recorded keeps its place.
+2. **A silent record** neither gains nor loses.
+3. **A record that gives the very answer given** is never put down by it.
+4. **A tail recorded as "truncate"** can gain 0.3 at most, and never loses. The record itself isn't changed.
+5. **One answer** counts for at most +1.6 and −1.2, so later answers can make a mistake good. This rarely bites.
+6. **The text score** of all species is compared once there are answers. With only the best 50, two equal species were
+   half a point apart for being 50th and 51st.
+
+Where this raises a species, it changes the order and never the confidence. Where it lowers one, it lowers both. No species is ever removed: any of them can
+come back. Every update starts from the description, so the order of changes doesn't matter. A **correction** counts as if it had been written that way, without these rules.
 
 **When it disagrees with the description:**
 
@@ -114,206 +139,63 @@ The screen gives the reason in one line. It never says the animal has been ident
 
 ## How well it works
 
-`Reports/Identification/GuidedEvaluation.json` has every step of 80 scripted sessions.
-
 > **Read these numbers with care.** An agent wrote the descriptions, and the answers come from general
 > field-guide knowledge of the animal, given by a simulated diver who only errs where the script says so.
-> The question settings were chosen while looking at these same sessions. This shows what the questions can
-> do with good answers. It doesn't show how real divers will fare.
+> This compares methods. It doesn't show how real divers will fare.
 
-| Sessions with a known species: 76 | From the description | After the questions |
-|---|---:|---:|
-| Species first | 13 (17%) | 23 (30%) |
-| In the first three | 19 (25%) | 34 (45%) |
-| In the first five | 25 (33%) | 47 (62%) |
-| In the first ten | 27 (36%) | 57 (75%) |
-| Shown as a good or strong match, and wrong | 0 | 0 |
+The first 80 sessions, 76 with a known species, are the ones every pass has been measured on. The other sets are new since CC-007B.
+In the `check` sets only totals were ever read.
 
-- **4.59 questions** on average (4.72 taps), of at most five. 43 sessions ended higher in the ten shown, 6 lower.
-- Stopped because: five answered 54, records say too little 20, "Not sure" three times 2,
-  named 2, not in the catalogue 2.
-- **These are the figures with the evidence of CC-007A.** [Its report](../Reports/Identification/CC-007A.md#guided-identification) compares them with
-  CC-007, says why the targets of 40%, 65% and 80% were not met, and goes through the sessions that got worse.
-- What each question can read for the catalogue: [TopicCoverage.md](../Reports/Identification/TopicCoverage.md).
+| | Description only | CC-007A | Now |
+|---|---:|---:|---:|
+| **First 80:** species first | 13 (17%) | 23 (30%) | 24 (32%) |
+| … in the first three | 19 (25%) | 34 (45%) | 41 (54%) |
+| … in the first five | 25 (33%) | 47 (62%) | 49 (64%) |
+| … in the first ten | 27 (36%) | 57 (75%) | 63 (83%) |
+| … wrong, and shown as a good or strong match | 0 | 0 | 0 |
+| **Development**, 131: first / first ten | 33 / 81 | 43 / 97 | 56 / 103 |
+| **Check**, 118: first / first ten | 29 / 69 | 38 / 82 | 40 / 81 |
+| … wrong, and shown as a good or strong match | 3 | 8 | 4 |
 
-### As measured in CC-007
-
-The rest of this section shows how sessions run. It was measured with the evidence of CC-007 and isn't kept up to date.
-
-The 8 that ended lower in the ten shown:
-
-| Description | Species | Place | The answer that cost most |
-|---|---|---|---|
-| Blue fish with a yellow tail | Paracanthurus hepatus | 1 → 4 | What markings did it have? Patches or blotches: 1 → 9 |
-| red fish with blue dots | Cephalopholis miniata | 1 → 82 | What shape was the end of its tail? Rounded: 1 → 57 |
-| little black fish with a white spot | Dascyllus trimaculatus | 4 → 5 | Where were the spots? On its side: 1 → 5 |
-| big fish with a bump on its head | Cheilinus undulatus | 3 → 6 | Was it alone? Alone: 4 → 6 |
-| a black sausage thing lying on the sand | Holothuria atra | 3 → 4 | What markings did it have? No clear markings: 2 → 3 |
-| blue fish with a yellow tail, I couldn't see the head | Paracanthurus hepatus | 7 → 15 | What shape was the end of its tail? Straight across: 6 → 15 |
-| blue fish with a yellow tail | Paracanthurus hepatus | 1 → 16 | About how long was it? Shorter than my hand (a scripted mistake): 1 → 6 |
-| black fish with white dots | Balistoides conspicillum | 8 → 158 | What shape was its body? Long and slender (a scripted mistake): 8 → 324 |
-
-The true answer isn't in the species' record, or another species' record says it more plainly.
-
-### Twelve sessions
-
-Measured, from the same scripted runs: good, middling and bad ones. *Place* is among all species, counted before any limit on what is shown.
-
-**“black and white fish”** (Dascyllus aruanus). Place 4; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What shape was its body? | Tall or round from the side | 20 | Black and white snapper | 0.22 |
-| What markings did it have? | Stripes or bars | 17 | Honeyhead damsel | 0.25 |
-| What colour were the stripes? | Black | 1 | Whitetail dascyllus | 0.35 |
-| Which way did the stripes run? | Up and down | 1 | Whitetail dascyllus | 0.40 |
-| About how many stripes were there? | Two or three | 1 | Whitetail dascyllus | 0.47 |
-
-Stopped: five questions answered.
-
-**“black fish with white dots”** (Balistoides conspicillum). Place 8; first match at the start: Turkey moray.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What shape was its body? | Tall or round from the side | 5 | Turkey moray | 0.31 |
-| About how long was it? | Hand to forearm length | 1 | Clown triggerfish | 0.38 |
-| What colour were its fins? | Not sure | 1 | Clown triggerfish | 0.38 |
-| What shape was the end of its tail? | Not sure | 1 | Clown triggerfish | 0.38 |
-| What was it doing? | Not sure | 1 | Clown triggerfish | 0.38 |
-
-Stopped: the records say too little for another.
-
-**“small red fish with stripes”** (Centropyge loriculus). Place 35; first match at the start: Fivestripe wrasse.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What colour were the stripes? | Black | 1 | Flame angel | 0.30 |
-| What shape was its body? | Tall or round from the side | 1 | Flame angel | 0.36 |
-| Which way did the stripes run? | Up and down | 1 | Flame angel | 0.36 |
-| About how many stripes were there? | Four to six | 1 | Flame angel | 0.41 |
-| What shape was the end of its tail? | Not sure | 1 | Flame angel | 0.41 |
-
-Stopped: five questions answered.
-
-**“small orange fish”** (Amphiprion ocellaris). Place 28; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What shape was its body? | Tall or round from the side | 33 | Sea goldie | 0.23 |
-| What markings did it have? | Stripes or bars | 25 | Sea goldie | 0.26 |
-| What colour were the stripes? | White | 2 | Yellowtail clownfish | 0.35 |
-| About how many stripes were there? | Two or three | 4 | Maroon clownfish | 0.43 |
-| Which way did the stripes run? | Up and down | 3 | Maroon clownfish | 0.47 |
-
-Stopped: five questions answered.
-
-**“flat animal lying on the sand”** (Bothus lunatus). Place 48; first match at the start: Spotted Eagle Ray.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| Which was it most like? | A fish | 32 | Wide-eyed flounder | 0.39 |
-| What was the main colour of its body? | Brown | 26 | Wide-eyed flounder | 0.42 |
-| What markings did it have? | Spots | 26 | Wide-eyed flounder | 0.46 |
-| What colour were the spots? | Blue or purple | 9 | Bluespotted cornetfish | 0.48 |
-| About how long was it? | Hand to forearm length | 3 | Brown ray | 0.39 |
-
-Stopped: five questions answered.
-
-**“A weird creature.”** (Octopus cyanea). Place 1077; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| Which was it most like? | Something with a shell, legs or arms, or a soft body | 92 | none yet | – |
-| What did you notice about its body? | Arms or tentacles | 9 | European squid | 0.33 |
-| What was the main colour of its body? | Brown | 2 | Common octopus | 0.36 |
-| About how long was it? | Hand to forearm length | 4 | Horned octopus | 0.42 |
-| What markings did it have? | Not sure | 4 | Horned octopus | 0.42 |
-
-Stopped: five questions answered.
-
-**“A big animal.”** (Mobula birostris). Place 634; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| Which was it most like? | A shark or ray | 106 | none yet | – |
-| What was the main colour of its body? | Black | 34 | none yet | – |
-| What shape was its body? | Flat, like a pancake | 4 | Spotted Eagle Ray | 0.38 |
-| What markings did it have? | Patches or blotches | 8 | Yellownose skate | 0.49 |
-| What was its nose like? | Not sure | 8 | Yellownose skate | 0.49 |
-
-Stopped: five questions answered.
-
-**“a green eel”** (Gymnothorax funebris). Place 1; first match at the start: Green moray.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| About how long was it? | Longer than my arm | 1 | Green moray | 0.52 |
-| What markings did it have? | No clear markings | 1 | Green moray | 0.52 |
-| Where was it? | On the reef | 1 | Green moray | 0.53 |
-
-Stopped: the records say too little for another.
-
-**“a jellyfish”** (Aurelia aurita). Place 2; first match at the start: Purplestriped jelly.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What was the main colour of its body? | White | 1 | Moon jelly | 0.52 |
-| Where was it? | In open water | 1 | Moon jelly | 0.56 |
-
-Stopped: the records say too little for another.
-
-**“Blue fish with a yellow tail”** (Paracanthurus hepatus). Place 1; first match at the start: Palette surgeonfish.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What shape was its body? | Tall or round from the side | 1 | Palette surgeonfish | 0.39 |
-| About how long was it? | Hand to forearm length | 1 | Palette surgeonfish | 0.44 |
-| What markings did it have? | Patches or blotches | 9 | Bumpnose trevally | 0.52 |
-| What colour were its fins? | Blue or purple | 7 | Bumpnose trevally | 0.54 |
-| Was it alone? | In a group | 4 | Bumpnose trevally | 0.57 |
-
-Stopped: five questions answered.
-
-**“weird fish that looked like a rock”** (Synanceia verrucosa). Place 17; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What was the main colour of its body? | Brown | 5 | none yet | – |
-| What shape was its body? | Lumpy, like a rock | 1 | Stonefish | 0.31 |
-| What markings did it have? | Patches or blotches | 55 | Broadbarred firefish | 0.39 |
-| Where was it? | On the reef | 47 | Broadbarred firefish | 0.41 |
-| Was there anything on its head? | Not sure | 47 | Broadbarred firefish | 0.41 |
-
-Stopped: five questions answered.
-
-**“blue fish”** (Paracanthurus hepatus). Place 43; too little for a match at the start.
-
-| Question | Answer | Place | First match | Confidence |
-|---|---|---:|---|---:|
-| What shape was its body? | Not sure | 43 | none yet | – |
-| About how long was it? | Not sure | 43 | none yet | – |
-| What markings did it have? | Not sure | 43 | none yet | – |
-
-Stopped: “Not sure” three times.
+- **The goal of 40% first and 65% in the first three is not met.** 80% in the first ten is.
+- **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 4 lower.
+- Full comparison: [GuidedComparison.md](../Reports/Identification/GuidedComparison.md). What each question is worth:
+  [QuestionEffectiveness.md](../Reports/Identification/QuestionEffectiveness.md). Eighteen sessions step by step, and every one that got worse:
+  [GuidedRegressions.md](../Reports/Identification/GuidedRegressions.md). Reasons and what was tried: [CC-007B.md](../Reports/Identification/CC-007B.md).
 
 ### Speed
 
-From an answer to the new list and the next question: median 39 ms, 95% within 80 ms, longest 134 ms, on a 4-core Linux
+From an answer to the new list and the next question: median 53 ms (36 ms in CC-007A), 95% within 89 ms, longest 164 ms, on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
 ## What limits it
 
 - **Records.** Tail, fin and head colours, stripe direction and counts are missing for many species, so
-  the best question often can't be asked, and a species whose record is silent falls behind one whose record matches.
+  the best question often can't be asked, and a species whose record matches still passes one whose record is silent.
 - **Records that differ from the animal.** Some list every colour of every life stage, or a shape a diver
   wouldn't choose. A true answer can then count against the right species.
 - **Invertebrates.** Few have colours, shapes or markings recorded. After "not a fish" the questions run out early.
+- **Fin colour** is asked often and answered poorly: half the simulated divers weren't sure, and answers hurt more often than they helped.
 - **Memory.** One wrong answer can push the right species out of the first ten. That is why answers are easy to change.
 - The memorability and diagnostic values are judgement. Real divers' answers would show which questions they can answer.
 
 [The research queue](SPECIES_ENRICHMENT.md) lists the species where better records would help most.
 
 ## Measure it
+
+Compare the current method with an earlier one. Policies: `CC-007A`, `CC-007B`, the steps between, or your own such as `"trial:ahead=0"`.
+Leave the `check` suites for the end of a pass ([protocol](../Data/Evaluation/GuidedProtocol.v2.json)).
+
+```sh
+DIVEID_GUIDED_COMPARE="$PWD/comparison.json" DIVEID_GUIDED_SUITES=known,development DIVEID_GUIDED_POLICIES=CC-007A,CC-007B \
+  swift test -c release -Xswiftc -enable-testing --filter GuidedPolicyComparisonTests
+```
+
+```sh
+python3 Tools/Identification/guided/report.py comparison.json --before CC-007A --after CC-007B --out Reports/Identification
+```
+
+The standing report on the first 80 sessions:
 
 ```sh
 DIVEID_GUIDED_REPORT="$PWD/Reports/Identification/GuidedEvaluation.json" \
@@ -322,4 +204,5 @@ DIVEID_GUIDED_REPORT="$PWD/Reports/Identification/GuidedEvaluation.json" \
 
 Set `DIVEID_GUIDED_PRINT=1` to print each session. The scenarios are in
 `DiveIDTests/Fixtures/GuidedScenarios.v1.json`. In Debug and Internal builds, **Identification diagnostics** at the
-bottom of the results shows every question considered, its value, the answers and what each changed.
+bottom of the results shows every question considered, why it was chosen or passed over, how much of the likely weight has an answer on record,
+and what each answer changed.

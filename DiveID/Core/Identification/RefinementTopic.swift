@@ -143,7 +143,7 @@ extension RefinementTopic {
     }
 
     /// How often a record that says something agrees with what a field guide would, 0...1. Measured
-    /// on 135 species (Reports/Identification/QuestionEffectiveness.md) and rounded; a figure from
+    /// on 135 species (Reports/Identification/CC-007B.md) and rounded; a figure from
     /// few species is set lower.
     var agreement: Double {
         switch self {

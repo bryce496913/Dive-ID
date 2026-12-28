@@ -29,6 +29,8 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
         var taps = 0
         /// Every position, also below the ten shown; 0 before anything is compared.
         var initialPosition = 0, finalPosition = 0
+        /// The first three matches shown.
+        var initialLeaders: [String] = [], finalLeaders: [String] = []
         var finalRank: Int? { turns.last.map(\.rank) ?? initialRank }
         var finalConfidence: Double { turns.last?.confidence ?? initialConfidence }
         var finalTop: String { turns.last?.top ?? initialTop }
@@ -59,11 +61,13 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
             let position = target.flatMap { id in trace.compared.firstIndex { pack.profiles[$0.index].id == id } }.map { $0 + 1 } ?? 0
             return (.init(matches: matches, assessment: trace.result.assessment, guidance: guidance), elapsed, position)
         }
+        func leaders(_ results: GuidedIdentificationSession.Results) -> [String] { results.matches.prefix(3).map(\.species.commonName) }
         func rank(_ matches: [IdentificationMatch]) -> Int? { matches.first { $0.species.id == target }?.rank }
         let (first, firstMs, firstPosition) = try await search(nil)
         var session = GuidedIdentificationSession(refinement: nil, results: first, limit: limit)
         var outcome = Outcome(scenario: scenario, initialRank: rank(first.matches), initialTop: first.matches.first?.species.commonName ?? "none", initialConfidence: first.matches.first?.score ?? 0, initialShown: first.matches.count)
         outcome.questionMs.append(firstMs); outcome.initialPosition = firstPosition; outcome.finalPosition = firstPosition
+        outcome.initialLeaders = leaders(first); outcome.finalLeaders = leaders(first)
         var taps = 0
         while let question = session.question {
             let (answer, isWrong) = reply(question, scenario, truth), plausible = session.current.guidance.plausible
@@ -74,7 +78,7 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
             let wanted = session.refinement
             let (results, ms, position) = try await search(wanted)
             XCTAssertTrue(session.update(results, for: wanted))
-            outcome.questionMs.append(ms); outcome.finalPosition = position
+            outcome.questionMs.append(ms); outcome.finalPosition = position; outcome.finalLeaders = leaders(results)
             outcome.turns.append(Turn(topic: question.topic.rawValue, prompt: question.prompt, answer: session.answers.last!.text, isWrong: isWrong, rank: rank(results.matches), position: position,
                 top: results.matches.first?.species.commonName ?? "none", confidence: results.matches.first?.score ?? 0, shown: results.matches.count, plausible: plausible, value: question.value, known: question.known))
         }

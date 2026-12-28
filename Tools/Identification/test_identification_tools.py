@@ -65,6 +65,14 @@ class AuditTests(unittest.TestCase):
         self.assertIn("fin_colour", [w["trait"] for w in queue["species"][0]["wantedTraits"]])
         self.assertTrue(all(set(w) == {"trait", "wanted"} for q in queue["species"] for w in q["wantedTraits"]))
 
+    def test_guided_sessions_ask_for_research_and_are_counted_apart(self):
+        failure = {"case": "dev-1", "cause": "incorrect_data", "speciesIDs": [record(2)["id"]], "note": "The tail differs.", "wanted": [{"trait": "tail_colour", "wanted": "Its colour."}]}
+        report, queue = audit.audit([record(1), record(2)], {"causes": {}, "failures": [], "guided": [failure]}, "test:1")
+        first = queue["species"][0]
+        self.assertEqual(first["speciesID"], record(2)["id"])
+        self.assertIn("Guided session dev-1 failed on its data: The tail differs.", first["reasons"])
+        self.assertEqual(report["searchFailures"]["cases"], 0)
+
     def test_ambiguous_failures_ask_for_nothing(self):
         failure = {"case": "x", "cause": "ambiguity", "speciesIDs": [record(1)["id"]], "note": "Both fit."}
         _, queue = run([record(1)], [failure])

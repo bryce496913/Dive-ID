@@ -190,6 +190,8 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     private static func json(_ outcome: Evaluation.Outcome) -> [String: Any] {
         var value = Evaluation.json(outcome)
         value["known"] = outcome.turns.map { three($0.known) }
+        value["leadersAtTheStart"] = outcome.initialLeaders
+        value["leadersAtTheEnd"] = outcome.finalLeaders
         value["plausible"] = outcome.turns.map { three($0.plausible) }
         return value
     }
