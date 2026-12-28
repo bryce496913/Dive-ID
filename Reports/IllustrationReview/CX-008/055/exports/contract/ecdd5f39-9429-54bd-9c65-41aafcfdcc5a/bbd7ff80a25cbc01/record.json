@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ecdd5f39-9429-54bd-9c65-41aafcfdcc5a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ecdd5f39-9429-54bd-9c65-41aafcfdcc5a",
+    "assetID": "illus:ecdd5f39-9429-54bd-9c65-41aafcfdcc5a:adult:lateral",
+    "scientificName": "Symphorichthys spilurus",
+    "commonName": "Sailfin snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/native.png",
+    "nativeSHA256": "b58a5656b33e7a9392e74875af84678392aad9b7262ba40b98de267a6735eb8b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal haze needs removal. Check filament lengths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/generation.json",
+    "generationSHA256": "3ff7b0c2dd2d8f1cf7329d5e508de69ce37902568dcaba5e821715cab5541e5e",
+    "origin": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/generation.json",
+    "originSHA256": "3ff7b0c2dd2d8f1cf7329d5e508de69ce37902568dcaba5e821715cab5541e5e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bbd7ff80a25cbc01a464452def9881a4090fd95aa033f8e25eaf9496a5aab744",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 17096,
+  "format": "webp",
+  "sha256": "11a1508371d34cc3b3a6a350bdacd0fa2946578ee9f75e08adb1f49f87dc7f8c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          9,
+          240,
+          127
+        ],
+        "margins": [
+          12,
+          9,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          -2.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          11,
+          235,
+          125
+        ],
+        "margins": [
+          23,
+          11,
+          21,
+          15
+        ],
+        "occupancy": [
+          0.828125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          15,
+          234,
+          124
+        ],
+        "margins": [
+          23,
+          15,
+          22,
+          16
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 27,
+    "outsideLargest": 136,
+    "enclosedTransparent": 629,
+    "faint": 4176,
+    "possibleMatte": 1280
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.6654,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:03.326133+00:00"
+}

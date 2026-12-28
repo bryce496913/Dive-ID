@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c9f15f09-c51e-5c76-b9a1-807cba7c9482",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c9f15f09-c51e-5c76-b9a1-807cba7c9482",
+    "assetID": "illus:c9f15f09-c51e-5c76-b9a1-807cba7c9482:adult:lateral",
+    "scientificName": "Ocyurus chrysurus",
+    "commonName": "Yellowtail snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/native.png",
+    "nativeSHA256": "7810111fb625552eaf4d27e2cc6e3db2325b1d8d97a9808236e56a8af5b81a20",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Haze above dorsal needs removal. Check extent of yellow spotting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/generation.json",
+    "generationSHA256": "6281dfc5a6582b321280797f2cea308e4e66736180744bf708810fc0037c830f",
+    "origin": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/generation.json",
+    "originSHA256": "6281dfc5a6582b321280797f2cea308e4e66736180744bf708810fc0037c830f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "42d3bfbf071c5394e6585ad1c271aa8953aef874b9b3412f0c090bf05e4fb576",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/c9f15f09-c51e-5c76-b9a1-807cba7c9482-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15494,
+  "format": "webp",
+  "sha256": "49bcfae202742aeb2b8132d0045981e89436605fd0cea374a90c20a561c5db59",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          245,
+          127
+        ],
+        "margins": [
+          12,
+          11,
+          11,
+          13
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          11,
+          241,
+          119
+        ],
+        "margins": [
+          17,
+          11,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          1.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          22,
+          239,
+          118
+        ],
+        "margins": [
+          18,
+          22,
+          17,
+          22
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6857142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 31,
+    "outsideLargest": 106,
+    "enclosedTransparent": 398,
+    "faint": 5115,
+    "possibleMatte": 2311
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7369,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:01.392531+00:00"
+}

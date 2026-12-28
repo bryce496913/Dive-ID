@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a3700b3b-09d0-5e16-b896-467788bc9115",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "a3700b3b-09d0-5e16-b896-467788bc9115",
+    "assetID": "illus:a3700b3b-09d0-5e16-b896-467788bc9115:adult:lateral",
+    "scientificName": "Pterocaesio lativittata",
+    "commonName": "Wide-band fusilier",
+    "master": "Reports/IllustrationReview/CX-008/055/a3700b3b-09d0-5e16-b896-467788bc9115/r2/native.png",
+    "nativeSHA256": "8f8fdcb087bd64181f5c76ac4ea1c5094efcea344b1c935cab9c34df3db0b3cb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Grid removed. Verify body depth and yellow stripe width against slender live fish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/a3700b3b-09d0-5e16-b896-467788bc9115/r2/generation.json",
+    "generationSHA256": "6c7656cd42da5bacd6fef93603ba84e7030e13c0e3a79bbfab765eb74c81bea2",
+    "origin": "Reports/IllustrationReview/CX-008/055/a3700b3b-09d0-5e16-b896-467788bc9115/r2/generation.json",
+    "originSHA256": "6c7656cd42da5bacd6fef93603ba84e7030e13c0e3a79bbfab765eb74c81bea2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b194b97479b84641fc554dbb1caa1f16faaab07fceb3cde877d0fad2438341b5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      59,
+      21,
+      1723,
+      870
+    ],
+    "pad": 82
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/a3700b3b-09d0-5e16-b896-467788bc9115-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 9718,
+  "format": "webp",
+  "sha256": "9fc8b05a6753f45fcda57ac6b827986a92a0e567c8ec6b3c39c5e86e8a67ff51",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          24,
+          246,
+          124
+        ],
+        "margins": [
+          9,
+          24,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.92578125,
+          0.704225352112676
+        ],
+        "centerOffset": [
+          -0.5,
+          3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          26,
+          244,
+          116
+        ],
+        "margins": [
+          11,
+          26,
+          12,
+          26
+        ],
+        "occupancy": [
+          0.91015625,
+          0.6338028169014085
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          28,
+          243,
+          115
+        ],
+        "margins": [
+          12,
+          28,
+          13,
+          27
+        ],
+        "occupancy": [
+          0.90234375,
+          0.6126760563380281
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 19,
+    "enclosedTransparent": 443,
+    "faint": 665,
+    "possibleMatte": 203
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6399,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:15:23.967466+00:00"
+}
