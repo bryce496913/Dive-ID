@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d8e05a1e-758d-55ad-b221-136480bea362",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d8e05a1e-758d-55ad-b221-136480bea362",
+    "assetID": "illus:d8e05a1e-758d-55ad-b221-136480bea362:adult:lateral",
+    "scientificName": "Chaetodon interruptus",
+    "commonName": "Yellow teardrop butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/d8e05a1e-758d-55ad-b221-136480bea362/native.png",
+    "nativeSHA256": "f39ac0cc499117677d3228d860a45eee2f7ff6ad9c87e7c3ac8803cbd0ca2b0e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check exaggerated length of tapered mark."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/d8e05a1e-758d-55ad-b221-136480bea362/generation.json",
+    "generationSHA256": "e4e6dc88f28d9866f063bfa049592a156997691c57682b11b0a8b4110862a694",
+    "origin": "Reports/IllustrationReview/CX-008/030/d8e05a1e-758d-55ad-b221-136480bea362/generation.json",
+    "originSHA256": "e4e6dc88f28d9866f063bfa049592a156997691c57682b11b0a8b4110862a694"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7eae017da7a922909480e8f92e9a14acc8ad368ab140a910e24f1b4d523b6195",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      9,
+      1522,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 181,
+  "path": "thumbnails/d8e05a1e-758d-55ad-b221-136480bea362-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13824,
+  "format": "webp",
+  "sha256": "15853ae281ceb3671d01c25c864d8d46fe4107fe9cc5455747161e319c93ed11",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          240,
+          167
+        ],
+        "margins": [
+          15,
+          12,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.856353591160221
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          238,
+          165
+        ],
+        "margins": [
+          17,
+          15,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8287292817679558
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          16,
+          237,
+          165
+        ],
+        "margins": [
+          17,
+          16,
+          19,
+          16
+        ],
+        "occupancy": [
+          0.859375,
+          0.8232044198895028
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 11,
+    "enclosedTransparent": 593,
+    "faint": 792,
+    "possibleMatte": 138
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8898,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:18.592827+00:00"
+}

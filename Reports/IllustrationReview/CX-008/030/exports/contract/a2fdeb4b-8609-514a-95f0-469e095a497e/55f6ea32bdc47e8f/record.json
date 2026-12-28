@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a2fdeb4b-8609-514a-95f0-469e095a497e",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a2fdeb4b-8609-514a-95f0-469e095a497e",
+    "assetID": "illus:a2fdeb4b-8609-514a-95f0-469e095a497e:adult:lateral",
+    "scientificName": "Chaetodon collare",
+    "commonName": "Redtail butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/a2fdeb4b-8609-514a-95f0-469e095a497e/native.png",
+    "nativeSHA256": "53d0db71277f51dc2e3a0f7a4edfbd3153ca8680545086f55be151576d3443a1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify collar width and scale centre colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/a2fdeb4b-8609-514a-95f0-469e095a497e/generation.json",
+    "generationSHA256": "8b0d0900da7cb35e39e2105119fa065f45663ee0910a425e4b3c1a0ccc5a11e7",
+    "origin": "Reports/IllustrationReview/CX-008/030/a2fdeb4b-8609-514a-95f0-469e095a497e/generation.json",
+    "originSHA256": "8b0d0900da7cb35e39e2105119fa065f45663ee0910a425e4b3c1a0ccc5a11e7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "55f6ea32bdc47e8f05c391244c5093c81ebc788c913e84e44dbc3cdfbb21de36",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1526,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/a2fdeb4b-8609-514a-95f0-469e095a497e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16854,
+  "format": "webp",
+  "sha256": "51f3e63e5256faaebb16077c312335b707bc9e3e3a54fb81a9e1095d9ab9ecd6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          243,
+          165
+        ],
+        "margins": [
+          14,
+          11,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8603351955307262
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          21,
+          17,
+          239,
+          163
+        ],
+        "margins": [
+          21,
+          17,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8156424581005587
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          18,
+          238,
+          162
+        ],
+        "margins": [
+          21,
+          18,
+          18,
+          17
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8044692737430168
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 32,
+    "outsideLargest": 219,
+    "enclosedTransparent": 518,
+    "faint": 1009,
+    "possibleMatte": 395
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5053,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:16.879439+00:00"
+}

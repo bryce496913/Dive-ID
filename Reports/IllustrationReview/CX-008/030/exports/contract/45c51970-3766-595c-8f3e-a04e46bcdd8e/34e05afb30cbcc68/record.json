@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "45c51970-3766-595c-8f3e-a04e46bcdd8e",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "45c51970-3766-595c-8f3e-a04e46bcdd8e",
+    "assetID": "illus:45c51970-3766-595c-8f3e-a04e46bcdd8e:adult:lateral",
+    "scientificName": "Chaetodon lunula",
+    "commonName": "Raccoon butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/45c51970-3766-595c-8f3e-a04e46bcdd8e/native.png",
+    "nativeSHA256": "e50087c461579e39f17187224fff47b64f2700c3edaeaf28b91015d373a1d055",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of shoulder patch and lower stripe intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/45c51970-3766-595c-8f3e-a04e46bcdd8e/generation.json",
+    "generationSHA256": "119381b7be6a27cf8ba163b847dd405a0272f3277be4da5385e3a3e2844983cc",
+    "origin": "Reports/IllustrationReview/CX-008/030/45c51970-3766-595c-8f3e-a04e46bcdd8e/generation.json",
+    "originSHA256": "119381b7be6a27cf8ba163b847dd405a0272f3277be4da5385e3a3e2844983cc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "34e05afb30cbcc688ef3f763bee6561036f4cb80a3c929e56775a607f0283e07",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      11,
+      1507,
+      1024
+    ],
+    "pad": 73
+  },
+  "width": 1024,
+  "height": 732,
+  "path": "display/45c51970-3766-595c-8f3e-a04e46bcdd8e-illus-adult-lateral-r1.webp",
+  "bytes": 175740,
+  "format": "webp",
+  "sha256": "1a4f7831f6aea5d3896fd0e561bc0cb43ef6cf1d0741adf0e87894457879711c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          686
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8743169398907104
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          51,
+          48,
+          973,
+          678
+        ],
+        "margins": [
+          51,
+          48,
+          51,
+          54
+        ],
+        "occupancy": [
+          0.900390625,
+          0.860655737704918
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          51,
+          49,
+          972,
+          677
+        ],
+        "margins": [
+          51,
+          49,
+          52,
+          55
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.8579234972677595
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 100,
+    "outsideLargest": 215,
+    "enclosedTransparent": 2335,
+    "faint": 8823,
+    "possibleMatte": 569
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0945,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:19.122594+00:00"
+}

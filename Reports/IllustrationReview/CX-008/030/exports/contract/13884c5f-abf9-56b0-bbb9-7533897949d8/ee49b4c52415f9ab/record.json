@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "13884c5f-abf9-56b0-bbb9-7533897949d8",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "13884c5f-abf9-56b0-bbb9-7533897949d8",
+    "assetID": "illus:13884c5f-abf9-56b0-bbb9-7533897949d8:adult:lateral",
+    "scientificName": "Chaetodon fremblii",
+    "commonName": "Bluestriped butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/native.png",
+    "nativeSHA256": "8ed4f1742a9fde697160f87ef43e796f077fcc3aae710ad9e3ce972ea9142edc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe spacing and tail margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/generation.json",
+    "generationSHA256": "dbdd957358562b34938e96f33ce82e3ae8d51e0218a0d82305373cd5e2314055",
+    "origin": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/generation.json",
+    "originSHA256": "dbdd957358562b34938e96f33ce82e3ae8d51e0218a0d82305373cd5e2314055"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ee49b4c52415f9ab0e2ea9705d953774f7bcf720e42a3b108eb76426c0132277",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1520,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 176,
+  "path": "thumbnails/13884c5f-abf9-56b0-bbb9-7533897949d8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15172,
+  "format": "webp",
+  "sha256": "056d1ebaec0b28e923a5e04b5761e8111cd357dbc3b81ae1a86e4f789083d262",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          15,
+          242,
+          165
+        ],
+        "margins": [
+          17,
+          15,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8522727272727273
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          18,
+          240,
+          164
+        ],
+        "margins": [
+          20,
+          18,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.859375,
+          0.8295454545454546
+        ],
+        "centerOffset": [
+          2.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          19,
+          240,
+          163
+        ],
+        "margins": [
+          20,
+          19,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.859375,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          2.0,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 16,
+    "enclosedTransparent": 545,
+    "faint": 820,
+    "possibleMatte": 84
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 12.6392,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:18.027653+00:00"
+}
