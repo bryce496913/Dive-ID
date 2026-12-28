@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9",
+    "assetID": "illus:b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9:adult:lateral",
+    "scientificName": "Meiacanthus atrodorsalis",
+    "commonName": "Forktail blenny",
+    "master": "Reports/IllustrationReview/CX-008/060/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9/r2/native.png",
+    "nativeSHA256": "f1ef3c0535ca3463fb34cfbbdfcfdb3dca48bcb4b1337a8810940c320ec187cd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White haze removed. Verify relative lobe length, pelvic rays and extent of yellow on anal."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/060/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9/r2/generation.json",
+    "generationSHA256": "2cf9c289d4b716aafee0c65b0cc0be8b56afd0339f1c21761f0171384db79bb7",
+    "origin": "Reports/IllustrationReview/CX-008/060/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9/r2/generation.json",
+    "originSHA256": "2cf9c289d4b716aafee0c65b0cc0be8b56afd0339f1c21761f0171384db79bb7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f65ec8a9d02f8258e678d79aa8ab562cc340e98276be7ace7fec1899e06f8ff0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2169,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 8442,
+  "format": "webp",
+  "sha256": "6a73f7fb29d11a9a489d3b1bbd4d3bb5536e32bbf81a900c70c2c8827d4bac43",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          244,
+          88
+        ],
+        "margins": [
+          12,
+          11,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          15,
+          242,
+          86
+        ],
+        "margins": [
+          14,
+          15,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          16,
+          240,
+          83
+        ],
+        "margins": [
+          14,
+          16,
+          16,
+          18
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6633663366336634
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 306,
+    "enclosedTransparent": 405,
+    "faint": 931,
+    "possibleMatte": 358
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7787,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:33:51.051757+00:00"
+}

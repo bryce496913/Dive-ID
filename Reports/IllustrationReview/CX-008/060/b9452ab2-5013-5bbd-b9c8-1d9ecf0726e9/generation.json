@@ -1,0 +1,76 @@
+{
+  "speciesId": "b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6067",
+    "inaturalist:photo:14722372"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMeiacanthus atrodorsalis (Forktail blenny), b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Blenniidae (combtooth blennies), recorded from the Indian and Pacific Oceans. Reaches about 11 cm total length. Recorded at depths of 0–30 m.\n\nG — Biology\nadult. Streamlined free swimming fangblenny with blunt short face and smooth powder blue body grading to lemon yellow rear, narrow black band along dorsal base curving down across eye with electric blue edging at eye. Single long low fine yellow-edged dorsal. Deep forked tail with long thin yellow upper and lower lobes and transparent central web. Subtle clear pectoral, slim pelvic rays, no cirri. Dorsal fin: 4 spines, 25–28 soft rays. Anal fin: 2 spines, 15–18 soft rays. Yellow dorsal fin\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "0ee8cdc306d30bc18835665f1d334cce8f8812d7bbaaebd8d905ea6f71950d3e",
+  "appearanceSHA256": "dd31e6575fd1d6caec2cb69015a509d53575c3a92ac382ba25030f3425ec2403",
+  "identitySHA256": "801850d979be1985fa69a41c0f04664814ec18d4de6619a6ec0d405e69c1a76f",
+  "promptSHA256": "c3e99e2a1cf3bc505dcd965d81a29e28d6c8bfb25f67078c78f8f7c373517159",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded."
+  ],
+  "study": {
+    "speciesId": "b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9",
+    "scientificName": "Meiacanthus atrodorsalis",
+    "commonName": "Forktail blenny",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Streamlined free swimming fangblenny with blunt short face and smooth powder blue body grading to lemon yellow rear, narrow black band along dorsal base curving down across eye with electric blue edging at eye. Single long low fine yellow-edged dorsal. Deep forked tail with long thin yellow upper and lower lobes and transparent central web. Subtle clear pectoral, slim pelvic rays, no cirri. Dorsal fin: 4 spines, 25–28 soft rays. Anal fin: 2 spines, 15–18 soft rays. Yellow dorsal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:6067",
+      "inaturalist:photo:14722372"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9-inat-14722372.jpg",
+  "photoSHA256": "52cae0070c2f926d6c531e4c704580ada6396829f328f8e7a6aaf280b937cfd0",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/060/b9452ab2-5013-5bbd-b9c8-1d9ecf0726e9/native.png",
+    "sha256": "71c294f6ca5a67eae9d041a7e7aa2d0ad463dbf869056851259bde56e5fc314c"
+  }
+}
