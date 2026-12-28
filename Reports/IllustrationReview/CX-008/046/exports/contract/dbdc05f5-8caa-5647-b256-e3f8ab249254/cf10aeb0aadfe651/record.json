@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "dbdc05f5-8caa-5647-b256-e3f8ab249254",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "dbdc05f5-8caa-5647-b256-e3f8ab249254",
+    "assetID": "illus:dbdc05f5-8caa-5647-b256-e3f8ab249254:adult:lateral",
+    "scientificName": "Acanthurus xanthopterus",
+    "commonName": "Yellowfin surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/046/dbdc05f5-8caa-5647-b256-e3f8ab249254/native.png",
+    "nativeSHA256": "407e350c8e99550331c772866f8af028eee90e3232496afcce63a434c9e667df",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check prominence of yellow eye stripe and yellow to blue fin transition under neutral lighting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/046/dbdc05f5-8caa-5647-b256-e3f8ab249254/generation.json",
+    "generationSHA256": "9eb3f26d776d6deb8a96b2e2b9ef19882b0a3045282057a60a289ec2c2e4f763",
+    "origin": "Reports/IllustrationReview/CX-008/046/dbdc05f5-8caa-5647-b256-e3f8ab249254/generation.json",
+    "originSHA256": "9eb3f26d776d6deb8a96b2e2b9ef19882b0a3045282057a60a289ec2c2e4f763"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cf10aeb0aadfe65187d17f3f83ddeabd393556ad2ea9aa50a6f27395cc4fe7d1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      869
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 547,
+  "path": "display/dbdc05f5-8caa-5647-b256-e3f8ab249254-illus-adult-lateral-r1.webp",
+  "bytes": 114096,
+  "format": "webp",
+  "sha256": "43418284c9646a4ad59560cc737bc546ecc99246440eed15feb33ecb6e714f3c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          56,
+          978,
+          499
+        ],
+        "margins": [
+          46,
+          56,
+          46,
+          48
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8098720292504571
+        ],
+        "centerOffset": [
+          0.0,
+          4.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          62,
+          971,
+          497
+        ],
+        "margins": [
+          67,
+          62,
+          53,
+          50
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7952468007312614
+        ],
+        "centerOffset": [
+          7.0,
+          6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          63,
+          970,
+          496
+        ],
+        "margins": [
+          68,
+          63,
+          54,
+          51
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7915904936014625
+        ],
+        "centerOffset": [
+          7.0,
+          6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 73,
+    "outsideLargest": 411,
+    "enclosedTransparent": 1929,
+    "faint": 4920,
+    "possibleMatte": 1088
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8507,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:10:53.679356+00:00"
+}
