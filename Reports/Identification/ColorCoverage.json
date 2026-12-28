@@ -1,0 +1,3815 @@
+{
+ "schemaVersion": 1,
+ "note": "Made by Tools/Identification/color_coverage.py. Don't edit. Unknown means not recorded, never \"no\". No figure here was reviewed by a person.",
+ "species": 4798,
+ "withEvidenceBesideTheRecord": 4197,
+ "traits": {
+  "general": {
+   "supported": 3542,
+   "variant": 59,
+   "unknown": 1197
+  },
+  "primary": {
+   "supported": 2327,
+   "uncertain": 243,
+   "conflicting": 56,
+   "unplaced": 495,
+   "variant": 177,
+   "unknown": 1500
+  },
+  "secondary": {
+   "supported": 1128,
+   "unplaced": 600,
+   "unknown": 1610,
+   "inapplicable": 1460
+  },
+  "predominant": {
+   "supported": 1657,
+   "uncertain": 1128,
+   "unplaced": 403,
+   "unknown": 1610
+  },
+  "uniform": {
+   "supported": 2039,
+   "unknown": 2442,
+   "inapplicable": 317
+  },
+  "head": {
+   "supported": 416,
+   "uncertain": 62,
+   "conflicting": 8,
+   "variant": 54,
+   "unknown": 4258
+  },
+  "face": {
+   "supported": 50,
+   "uncertain": 2,
+   "conflicting": 1,
+   "variant": 7,
+   "unknown": 4738
+  },
+  "mouth": {
+   "supported": 113,
+   "uncertain": 8,
+   "conflicting": 2,
+   "variant": 4,
+   "unknown": 4671
+  },
+  "snout": {
+   "supported": 76,
+   "uncertain": 10,
+   "conflicting": 1,
+   "variant": 12,
+   "unknown": 4699
+  },
+  "eye": {
+   "supported": 455,
+   "uncertain": 70,
+   "conflicting": 3,
+   "variant": 5,
+   "unknown": 4265
+  },
+  "back": {
+   "supported": 434,
+   "uncertain": 24,
+   "conflicting": 6,
+   "variant": 51,
+   "unknown": 4283
+  },
+  "belly": {
+   "supported": 521,
+   "uncertain": 16,
+   "conflicting": 5,
+   "variant": 58,
+   "unknown": 4198
+  },
+  "tail": {
+   "supported": 540,
+   "uncertain": 262,
+   "conflicting": 10,
+   "variant": 61,
+   "unknown": 3608,
+   "inapplicable": 317
+  },
+  "tailBase": {
+   "supported": 71,
+   "uncertain": 20,
+   "conflicting": 1,
+   "variant": 8,
+   "unknown": 4381,
+   "inapplicable": 317
+  },
+  "dorsalFin": {
+   "supported": 645,
+   "uncertain": 167,
+   "conflicting": 17,
+   "variant": 69,
+   "unknown": 3583,
+   "inapplicable": 317
+  },
+  "pectoralFin": {
+   "supported": 485,
+   "uncertain": 123,
+   "conflicting": 6,
+   "variant": 40,
+   "unknown": 3827,
+   "inapplicable": 317
+  },
+  "pelvicFin": {
+   "supported": 560,
+   "uncertain": 104,
+   "conflicting": 4,
+   "variant": 46,
+   "unknown": 3767,
+   "inapplicable": 317
+  },
+  "analFin": {
+   "supported": 585,
+   "uncertain": 139,
+   "conflicting": 9,
+   "variant": 68,
+   "unknown": 3680,
+   "inapplicable": 317
+  },
+  "fins": {
+   "supported": 857,
+   "uncertain": 188,
+   "conflicting": 21,
+   "variant": 79,
+   "unknown": 3336,
+   "inapplicable": 317
+  },
+  "limbs": {
+   "supported": 11,
+   "uncertain": 4,
+   "conflicting": 1,
+   "variant": 2,
+   "unknown": 115,
+   "inapplicable": 4665
+  },
+  "margin": {
+   "supported": 362,
+   "uncertain": 59,
+   "unknown": 4060,
+   "inapplicable": 317
+  },
+  "pattern": {
+   "supported": 3259,
+   "variant": 106,
+   "unknown": 1433
+  },
+  "stripes": {
+   "supported": 1750,
+   "unplaced": 347,
+   "unknown": 178,
+   "inapplicable": 2523
+  },
+  "bands": {
+   "supported": 379,
+   "unplaced": 151,
+   "unknown": 65,
+   "inapplicable": 4203
+  },
+  "spots": {
+   "supported": 1655,
+   "unplaced": 321,
+   "unknown": 141,
+   "inapplicable": 2681
+  },
+  "variation": {
+   "supported": 897,
+   "unplaced": 344,
+   "unknown": 3557
+  }
+ },
+ "before": {
+  "general": {
+   "supported": 3474,
+   "variant": 60,
+   "unknown": 1264
+  },
+  "primary": {
+   "supported": 2320,
+   "uncertain": 36,
+   "conflicting": 56,
+   "unplaced": 601,
+   "variant": 183,
+   "unknown": 1602
+  },
+  "secondary": {
+   "supported": 1002,
+   "unplaced": 714,
+   "unknown": 1712,
+   "inapplicable": 1370
+  },
+  "predominant": {
+   "supported": 1592,
+   "uncertain": 1002,
+   "unplaced": 492,
+   "unknown": 1712
+  },
+  "uniform": {
+   "supported": 1857,
+   "unknown": 2624,
+   "inapplicable": 317
+  },
+  "head": {
+   "supported": 416,
+   "uncertain": 17,
+   "conflicting": 8,
+   "variant": 49,
+   "unknown": 4308
+  },
+  "face": {
+   "supported": 50,
+   "uncertain": 2,
+   "conflicting": 1,
+   "variant": 7,
+   "unknown": 4738
+  },
+  "mouth": {
+   "supported": 113,
+   "uncertain": 6,
+   "conflicting": 2,
+   "variant": 3,
+   "unknown": 4674
+  },
+  "snout": {
+   "supported": 76,
+   "uncertain": 10,
+   "conflicting": 1,
+   "variant": 12,
+   "unknown": 4699
+  },
+  "eye": {
+   "supported": 454,
+   "uncertain": 66,
+   "conflicting": 3,
+   "variant": 5,
+   "unknown": 4270
+  },
+  "back": {
+   "supported": 434,
+   "uncertain": 10,
+   "conflicting": 6,
+   "variant": 50,
+   "unknown": 4298
+  },
+  "belly": {
+   "supported": 520,
+   "uncertain": 2,
+   "conflicting": 5,
+   "variant": 59,
+   "unknown": 4212
+  },
+  "tail": {
+   "supported": 539,
+   "uncertain": 37,
+   "conflicting": 10,
+   "variant": 59,
+   "unknown": 3836,
+   "inapplicable": 317
+  },
+  "tailBase": {
+   "supported": 71,
+   "uncertain": 2,
+   "conflicting": 1,
+   "variant": 7,
+   "unknown": 4400,
+   "inapplicable": 317
+  },
+  "dorsalFin": {
+   "supported": 643,
+   "uncertain": 64,
+   "conflicting": 17,
+   "variant": 65,
+   "unknown": 3692,
+   "inapplicable": 317
+  },
+  "pectoralFin": {
+   "supported": 484,
+   "uncertain": 53,
+   "conflicting": 6,
+   "variant": 35,
+   "unknown": 3903,
+   "inapplicable": 317
+  },
+  "pelvicFin": {
+   "supported": 559,
+   "uncertain": 42,
+   "conflicting": 4,
+   "variant": 41,
+   "unknown": 3835,
+   "inapplicable": 317
+  },
+  "analFin": {
+   "supported": 584,
+   "uncertain": 59,
+   "conflicting": 9,
+   "variant": 63,
+   "unknown": 3766,
+   "inapplicable": 317
+  },
+  "fins": {
+   "supported": 855,
+   "uncertain": 72,
+   "conflicting": 21,
+   "variant": 76,
+   "unknown": 3457,
+   "inapplicable": 317
+  },
+  "limbs": {
+   "supported": 11,
+   "conflicting": 1,
+   "variant": 2,
+   "unknown": 119,
+   "inapplicable": 4665
+  },
+  "margin": {
+   "supported": 360,
+   "uncertain": 45,
+   "unknown": 4076,
+   "inapplicable": 317
+  },
+  "pattern": {
+   "supported": 3228,
+   "variant": 110,
+   "unknown": 1460
+  },
+  "stripes": {
+   "supported": 1723,
+   "unplaced": 356,
+   "unknown": 185,
+   "inapplicable": 2534
+  },
+  "bands": {
+   "supported": 366,
+   "unplaced": 152,
+   "unknown": 68,
+   "inapplicable": 4212
+  },
+  "spots": {
+   "supported": 1630,
+   "unplaced": 325,
+   "unknown": 144,
+   "inapplicable": 2699
+  },
+  "variation": {
+   "supported": 889,
+   "unplaced": 346,
+   "unknown": 3563
+  }
+ },
+ "roles": {
+  "pattern": 8912,
+  "accent": 2039,
+  "fin": 1931,
+  "dominant": 1723,
+  "secondary": 1684,
+  "transition": 1420,
+  "variant-dependent": 1178,
+  "localized": 1094,
+  "tail": 1036,
+  "margin": 757,
+  "unspecified": 135
+ },
+ "groups": {
+  "fish": {
+   "species": 3989,
+   "traits": {
+    "general": {
+     "supported": 2985,
+     "variant": 57,
+     "unknown": 947
+    },
+    "primary": {
+     "supported": 1921,
+     "uncertain": 192,
+     "conflicting": 47,
+     "unplaced": 450,
+     "variant": 169,
+     "unknown": 1210
+    },
+    "secondary": {
+     "supported": 897,
+     "unplaced": 549,
+     "unknown": 1312,
+     "inapplicable": 1231
+    },
+    "predominant": {
+     "supported": 1414,
+     "uncertain": 897,
+     "unplaced": 366,
+     "unknown": 1312
+    },
+    "uniform": {
+     "supported": 1858,
+     "unknown": 2131
+    },
+    "head": {
+     "supported": 396,
+     "uncertain": 57,
+     "conflicting": 8,
+     "variant": 53,
+     "unknown": 3475
+    },
+    "face": {
+     "supported": 47,
+     "uncertain": 2,
+     "conflicting": 1,
+     "variant": 7,
+     "unknown": 3932
+    },
+    "mouth": {
+     "supported": 106,
+     "uncertain": 5,
+     "conflicting": 2,
+     "variant": 3,
+     "unknown": 3873
+    },
+    "snout": {
+     "supported": 69,
+     "uncertain": 6,
+     "variant": 10,
+     "unknown": 3904
+    },
+    "eye": {
+     "supported": 426,
+     "uncertain": 65,
+     "conflicting": 3,
+     "variant": 5,
+     "unknown": 3490
+    },
+    "back": {
+     "supported": 322,
+     "uncertain": 18,
+     "conflicting": 5,
+     "variant": 50,
+     "unknown": 3594
+    },
+    "belly": {
+     "supported": 402,
+     "uncertain": 13,
+     "conflicting": 4,
+     "variant": 55,
+     "unknown": 3515
+    },
+    "tail": {
+     "supported": 532,
+     "uncertain": 257,
+     "conflicting": 10,
+     "variant": 59,
+     "unknown": 3131
+    },
+    "tailBase": {
+     "supported": 71,
+     "uncertain": 20,
+     "conflicting": 1,
+     "variant": 8,
+     "unknown": 3889
+    },
+    "dorsalFin": {
+     "supported": 632,
+     "uncertain": 160,
+     "conflicting": 17,
+     "variant": 63,
+     "unknown": 3117
+    },
+    "pectoralFin": {
+     "supported": 470,
+     "uncertain": 117,
+     "conflicting": 6,
+     "variant": 36,
+     "unknown": 3360
+    },
+    "pelvicFin": {
+     "supported": 547,
+     "uncertain": 99,
+     "conflicting": 4,
+     "variant": 42,
+     "unknown": 3297
+    },
+    "analFin": {
+     "supported": 572,
+     "uncertain": 134,
+     "conflicting": 9,
+     "variant": 64,
+     "unknown": 3210
+    },
+    "fins": {
+     "supported": 834,
+     "uncertain": 180,
+     "conflicting": 21,
+     "variant": 73,
+     "unknown": 2881
+    },
+    "limbs": {
+     "inapplicable": 3989
+    },
+    "margin": {
+     "supported": 319,
+     "uncertain": 46,
+     "unknown": 3624
+    },
+    "pattern": {
+     "supported": 2871,
+     "variant": 96,
+     "unknown": 1022
+    },
+    "stripes": {
+     "supported": 1643,
+     "unplaced": 290,
+     "unknown": 151,
+     "inapplicable": 1905
+    },
+    "bands": {
+     "supported": 362,
+     "unplaced": 139,
+     "unknown": 61,
+     "inapplicable": 3427
+    },
+    "spots": {
+     "supported": 1450,
+     "unplaced": 298,
+     "unknown": 132,
+     "inapplicable": 2109
+    },
+    "variation": {
+     "supported": 842,
+     "unplaced": 288,
+     "unknown": 2859
+    }
+   }
+  },
+  "eel": {
+   "species": 311,
+   "traits": {
+    "general": {
+     "supported": 204,
+     "variant": 1,
+     "unknown": 106
+    },
+    "primary": {
+     "supported": 148,
+     "uncertain": 22,
+     "conflicting": 2,
+     "unplaced": 21,
+     "variant": 2,
+     "unknown": 116
+    },
+    "secondary": {
+     "supported": 61,
+     "unplaced": 22,
+     "unknown": 118,
+     "inapplicable": 110
+    },
+    "predominant": {
+     "supported": 118,
+     "uncertain": 61,
+     "unplaced": 14,
+     "unknown": 118
+    },
+    "uniform": {
+     "supported": 99,
+     "unknown": 212
+    },
+    "head": {
+     "supported": 15,
+     "uncertain": 5,
+     "variant": 1,
+     "unknown": 290
+    },
+    "face": {
+     "unknown": 311
+    },
+    "mouth": {
+     "supported": 5,
+     "uncertain": 2,
+     "variant": 1,
+     "unknown": 303
+    },
+    "snout": {
+     "supported": 4,
+     "uncertain": 4,
+     "variant": 1,
+     "unknown": 302
+    },
+    "eye": {
+     "supported": 15,
+     "uncertain": 2,
+     "unknown": 294
+    },
+    "back": {
+     "supported": 8,
+     "uncertain": 2,
+     "unknown": 301
+    },
+    "belly": {
+     "supported": 15,
+     "variant": 1,
+     "unknown": 295
+    },
+    "tail": {
+     "supported": 1,
+     "unknown": 310
+    },
+    "tailBase": {
+     "unknown": 311
+    },
+    "dorsalFin": {
+     "supported": 10,
+     "uncertain": 1,
+     "variant": 2,
+     "unknown": 298
+    },
+    "pectoralFin": {
+     "supported": 9,
+     "variant": 2,
+     "unknown": 300
+    },
+    "pelvicFin": {
+     "supported": 8,
+     "variant": 2,
+     "unknown": 301
+    },
+    "analFin": {
+     "supported": 9,
+     "variant": 2,
+     "unknown": 300
+    },
+    "fins": {
+     "supported": 11,
+     "uncertain": 1,
+     "variant": 2,
+     "unknown": 297
+    },
+    "limbs": {
+     "inapplicable": 311
+    },
+    "margin": {
+     "supported": 22,
+     "uncertain": 3,
+     "unknown": 286
+    },
+    "pattern": {
+     "supported": 152,
+     "variant": 3,
+     "unknown": 156
+    },
+    "stripes": {
+     "supported": 34,
+     "unplaced": 13,
+     "unknown": 3,
+     "inapplicable": 261
+    },
+    "bands": {
+     "supported": 3,
+     "unplaced": 6,
+     "unknown": 2,
+     "inapplicable": 300
+    },
+    "spots": {
+     "supported": 89,
+     "unplaced": 13,
+     "unknown": 4,
+     "inapplicable": 205
+    },
+    "variation": {
+     "supported": 12,
+     "unplaced": 3,
+     "unknown": 296
+    }
+   }
+  },
+  "crustacean": {
+   "species": 133,
+   "traits": {
+    "general": {
+     "supported": 73,
+     "unknown": 60
+    },
+    "primary": {
+     "supported": 48,
+     "uncertain": 9,
+     "conflicting": 1,
+     "unplaced": 2,
+     "variant": 2,
+     "unknown": 71
+    },
+    "secondary": {
+     "supported": 33,
+     "unplaced": 3,
+     "unknown": 72,
+     "inapplicable": 25
+    },
+    "predominant": {
+     "supported": 25,
+     "uncertain": 33,
+     "unplaced": 3,
+     "unknown": 72
+    },
+    "uniform": {
+     "inapplicable": 133
+    },
+    "head": {
+     "supported": 1,
+     "unknown": 132
+    },
+    "face": {
+     "supported": 1,
+     "unknown": 132
+    },
+    "mouth": {
+     "unknown": 133
+    },
+    "snout": {
+     "unknown": 133
+    },
+    "eye": {
+     "supported": 4,
+     "unknown": 129
+    },
+    "back": {
+     "supported": 4,
+     "unknown": 129
+    },
+    "belly": {
+     "supported": 4,
+     "unknown": 129
+    },
+    "tail": {
+     "inapplicable": 133
+    },
+    "tailBase": {
+     "inapplicable": 133
+    },
+    "dorsalFin": {
+     "inapplicable": 133
+    },
+    "pectoralFin": {
+     "inapplicable": 133
+    },
+    "pelvicFin": {
+     "inapplicable": 133
+    },
+    "analFin": {
+     "inapplicable": 133
+    },
+    "fins": {
+     "inapplicable": 133
+    },
+    "limbs": {
+     "supported": 11,
+     "uncertain": 4,
+     "conflicting": 1,
+     "variant": 2,
+     "unknown": 115
+    },
+    "margin": {
+     "inapplicable": 133
+    },
+    "pattern": {
+     "supported": 51,
+     "variant": 1,
+     "unknown": 81
+    },
+    "stripes": {
+     "supported": 18,
+     "unplaced": 8,
+     "unknown": 6,
+     "inapplicable": 101
+    },
+    "bands": {
+     "supported": 6,
+     "unplaced": 5,
+     "unknown": 2,
+     "inapplicable": 120
+    },
+    "spots": {
+     "supported": 29,
+     "unplaced": 1,
+     "unknown": 2,
+     "inapplicable": 101
+    },
+    "variation": {
+     "supported": 10,
+     "unplaced": 20,
+     "unknown": 103
+    }
+   }
+  },
+  "mollusk": {
+   "species": 93,
+   "traits": {
+    "general": {
+     "supported": 58,
+     "unknown": 35
+    },
+    "primary": {
+     "supported": 41,
+     "uncertain": 3,
+     "conflicting": 2,
+     "unplaced": 7,
+     "unknown": 40
+    },
+    "secondary": {
+     "supported": 20,
+     "unplaced": 7,
+     "unknown": 42,
+     "inapplicable": 24
+    },
+    "predominant": {
+     "supported": 26,
+     "uncertain": 20,
+     "unplaced": 5,
+     "unknown": 42
+    },
+    "uniform": {
+     "inapplicable": 93
+    },
+    "head": {
+     "unknown": 93
+    },
+    "face": {
+     "unknown": 93
+    },
+    "mouth": {
+     "supported": 1,
+     "unknown": 92
+    },
+    "snout": {
+     "supported": 1,
+     "unknown": 92
+    },
+    "eye": {
+     "supported": 1,
+     "unknown": 92
+    },
+    "back": {
+     "supported": 2,
+     "unknown": 91
+    },
+    "belly": {
+     "supported": 1,
+     "unknown": 92
+    },
+    "tail": {
+     "inapplicable": 93
+    },
+    "tailBase": {
+     "inapplicable": 93
+    },
+    "dorsalFin": {
+     "inapplicable": 93
+    },
+    "pectoralFin": {
+     "inapplicable": 93
+    },
+    "pelvicFin": {
+     "inapplicable": 93
+    },
+    "analFin": {
+     "inapplicable": 93
+    },
+    "fins": {
+     "inapplicable": 93
+    },
+    "limbs": {
+     "inapplicable": 93
+    },
+    "margin": {
+     "inapplicable": 93
+    },
+    "pattern": {
+     "supported": 25,
+     "variant": 2,
+     "unknown": 66
+    },
+    "stripes": {
+     "supported": 6,
+     "unplaced": 3,
+     "unknown": 10,
+     "inapplicable": 74
+    },
+    "bands": {
+     "inapplicable": 93
+    },
+    "spots": {
+     "supported": 6,
+     "unplaced": 1,
+     "unknown": 2,
+     "inapplicable": 84
+    },
+    "variation": {
+     "supported": 4,
+     "unplaced": 6,
+     "unknown": 83
+    }
+   }
+  },
+  "shark": {
+   "species": 88,
+   "traits": {
+    "general": {
+     "supported": 84,
+     "unknown": 4
+    },
+    "primary": {
+     "supported": 77,
+     "uncertain": 2,
+     "unplaced": 1,
+     "unknown": 8
+    },
+    "secondary": {
+     "supported": 57,
+     "unplaced": 1,
+     "unknown": 8,
+     "inapplicable": 22
+    },
+    "predominant": {
+     "supported": 23,
+     "uncertain": 57,
+     "unknown": 8
+    },
+    "uniform": {
+     "supported": 40,
+     "unknown": 48
+    },
+    "head": {
+     "supported": 1,
+     "unknown": 87
+    },
+    "face": {
+     "supported": 1,
+     "unknown": 87
+    },
+    "mouth": {
+     "supported": 1,
+     "uncertain": 1,
+     "unknown": 86
+    },
+    "snout": {
+     "supported": 1,
+     "conflicting": 1,
+     "unknown": 86
+    },
+    "eye": {
+     "supported": 4,
+     "unknown": 84
+    },
+    "back": {
+     "supported": 49,
+     "conflicting": 1,
+     "variant": 1,
+     "unknown": 37
+    },
+    "belly": {
+     "supported": 47,
+     "uncertain": 1,
+     "variant": 1,
+     "unknown": 39
+    },
+    "tail": {
+     "uncertain": 3,
+     "variant": 2,
+     "unknown": 83
+    },
+    "tailBase": {
+     "unknown": 88
+    },
+    "dorsalFin": {
+     "supported": 2,
+     "uncertain": 6,
+     "variant": 4,
+     "unknown": 76
+    },
+    "pectoralFin": {
+     "supported": 4,
+     "uncertain": 5,
+     "variant": 2,
+     "unknown": 77
+    },
+    "pelvicFin": {
+     "supported": 2,
+     "uncertain": 5,
+     "variant": 2,
+     "unknown": 79
+    },
+    "analFin": {
+     "supported": 4,
+     "uncertain": 5,
+     "variant": 2,
+     "unknown": 77
+    },
+    "fins": {
+     "supported": 6,
+     "uncertain": 6,
+     "variant": 4,
+     "unknown": 72
+    },
+    "limbs": {
+     "inapplicable": 88
+    },
+    "margin": {
+     "supported": 20,
+     "uncertain": 7,
+     "unknown": 61
+    },
+    "pattern": {
+     "supported": 53,
+     "variant": 1,
+     "unknown": 34
+    },
+    "stripes": {
+     "supported": 14,
+     "unplaced": 9,
+     "unknown": 3,
+     "inapplicable": 62
+    },
+    "bands": {
+     "supported": 2,
+     "unplaced": 1,
+     "inapplicable": 85
+    },
+    "spots": {
+     "supported": 23,
+     "unplaced": 2,
+     "inapplicable": 63
+    },
+    "variation": {
+     "supported": 13,
+     "unplaced": 11,
+     "unknown": 64
+    }
+   }
+  },
+  "ray": {
+   "species": 66,
+   "traits": {
+    "general": {
+     "supported": 55,
+     "unknown": 11
+    },
+    "primary": {
+     "supported": 42,
+     "uncertain": 4,
+     "unplaced": 4,
+     "variant": 1,
+     "unknown": 15
+    },
+    "secondary": {
+     "supported": 28,
+     "unplaced": 5,
+     "unknown": 15,
+     "inapplicable": 18
+    },
+    "predominant": {
+     "supported": 18,
+     "uncertain": 28,
+     "unplaced": 5,
+     "unknown": 15
+    },
+    "uniform": {
+     "supported": 31,
+     "unknown": 35
+    },
+    "head": {
+     "supported": 1,
+     "unknown": 65
+    },
+    "face": {
+     "supported": 1,
+     "unknown": 65
+    },
+    "mouth": {
+     "unknown": 66
+    },
+    "snout": {
+     "variant": 1,
+     "unknown": 65
+    },
+    "eye": {
+     "supported": 3,
+     "uncertain": 1,
+     "unknown": 62
+    },
+    "back": {
+     "supported": 36,
+     "uncertain": 2,
+     "unknown": 28
+    },
+    "belly": {
+     "supported": 42,
+     "uncertain": 1,
+     "conflicting": 1,
+     "unknown": 22
+    },
+    "tail": {
+     "supported": 7,
+     "uncertain": 2,
+     "unknown": 57
+    },
+    "tailBase": {
+     "unknown": 66
+    },
+    "dorsalFin": {
+     "supported": 1,
+     "unknown": 65
+    },
+    "pectoralFin": {
+     "supported": 2,
+     "uncertain": 1,
+     "unknown": 63
+    },
+    "pelvicFin": {
+     "supported": 3,
+     "unknown": 63
+    },
+    "analFin": {
+     "unknown": 66
+    },
+    "fins": {
+     "supported": 6,
+     "uncertain": 1,
+     "unknown": 59
+    },
+    "limbs": {
+     "inapplicable": 66
+    },
+    "margin": {
+     "supported": 1,
+     "uncertain": 3,
+     "unknown": 62
+    },
+    "pattern": {
+     "supported": 44,
+     "variant": 1,
+     "unknown": 21
+    },
+    "stripes": {
+     "supported": 11,
+     "unplaced": 11,
+     "unknown": 2,
+     "inapplicable": 42
+    },
+    "bands": {
+     "supported": 3,
+     "inapplicable": 63
+    },
+    "spots": {
+     "supported": 28,
+     "unplaced": 2,
+     "inapplicable": 36
+    },
+    "variation": {
+     "supported": 6,
+     "unplaced": 6,
+     "unknown": 54
+    }
+   }
+  },
+  "sea cucumber": {
+   "species": 37,
+   "traits": {
+    "general": {
+     "supported": 29,
+     "unknown": 8
+    },
+    "primary": {
+     "supported": 20,
+     "uncertain": 5,
+     "conflicting": 2,
+     "unplaced": 2,
+     "unknown": 8
+    },
+    "secondary": {
+     "supported": 10,
+     "unplaced": 4,
+     "unknown": 8,
+     "inapplicable": 15
+    },
+    "predominant": {
+     "supported": 15,
+     "uncertain": 10,
+     "unplaced": 4,
+     "unknown": 8
+    },
+    "uniform": {
+     "inapplicable": 37
+    },
+    "head": {
+     "unknown": 37
+    },
+    "face": {
+     "unknown": 37
+    },
+    "mouth": {
+     "unknown": 37
+    },
+    "snout": {
+     "unknown": 37
+    },
+    "eye": {
+     "uncertain": 1,
+     "unknown": 36
+    },
+    "back": {
+     "supported": 6,
+     "uncertain": 2,
+     "unknown": 29
+    },
+    "belly": {
+     "supported": 6,
+     "uncertain": 1,
+     "unknown": 30
+    },
+    "tail": {
+     "inapplicable": 37
+    },
+    "tailBase": {
+     "inapplicable": 37
+    },
+    "dorsalFin": {
+     "inapplicable": 37
+    },
+    "pectoralFin": {
+     "inapplicable": 37
+    },
+    "pelvicFin": {
+     "inapplicable": 37
+    },
+    "analFin": {
+     "inapplicable": 37
+    },
+    "fins": {
+     "inapplicable": 37
+    },
+    "limbs": {
+     "inapplicable": 37
+    },
+    "margin": {
+     "inapplicable": 37
+    },
+    "pattern": {
+     "supported": 18,
+     "variant": 1,
+     "unknown": 18
+    },
+    "stripes": {
+     "supported": 4,
+     "unplaced": 5,
+     "unknown": 1,
+     "inapplicable": 27
+    },
+    "bands": {
+     "supported": 2,
+     "inapplicable": 35
+    },
+    "spots": {
+     "supported": 12,
+     "unplaced": 1,
+     "inapplicable": 24
+    },
+    "variation": {
+     "supported": 2,
+     "unplaced": 1,
+     "unknown": 34
+    }
+   }
+  },
+  "seahorse": {
+   "species": 27,
+   "traits": {
+    "general": {
+     "supported": 22,
+     "variant": 1,
+     "unknown": 4
+    },
+    "primary": {
+     "supported": 10,
+     "uncertain": 5,
+     "unplaced": 6,
+     "variant": 1,
+     "unknown": 5
+    },
+    "secondary": {
+     "supported": 10,
+     "unplaced": 6,
+     "unknown": 6,
+     "inapplicable": 5
+    },
+    "predominant": {
+     "supported": 7,
+     "uncertain": 10,
+     "unplaced": 4,
+     "unknown": 6
+    },
+    "uniform": {
+     "supported": 11,
+     "unknown": 16
+    },
+    "head": {
+     "unknown": 27
+    },
+    "face": {
+     "unknown": 27
+    },
+    "mouth": {
+     "unknown": 27
+    },
+    "snout": {
+     "supported": 1,
+     "unknown": 26
+    },
+    "eye": {
+     "supported": 1,
+     "uncertain": 1,
+     "unknown": 25
+    },
+    "back": {
+     "unknown": 27
+    },
+    "belly": {
+     "supported": 1,
+     "unknown": 26
+    },
+    "tail": {
+     "unknown": 27
+    },
+    "tailBase": {
+     "unknown": 27
+    },
+    "dorsalFin": {
+     "unknown": 27
+    },
+    "pectoralFin": {
+     "unknown": 27
+    },
+    "pelvicFin": {
+     "unknown": 27
+    },
+    "analFin": {
+     "unknown": 27
+    },
+    "fins": {
+     "unknown": 27
+    },
+    "limbs": {
+     "inapplicable": 27
+    },
+    "margin": {
+     "unknown": 27
+    },
+    "pattern": {
+     "supported": 22,
+     "variant": 1,
+     "unknown": 4
+    },
+    "stripes": {
+     "supported": 9,
+     "unplaced": 6,
+     "unknown": 1,
+     "inapplicable": 11
+    },
+    "bands": {
+     "supported": 1,
+     "inapplicable": 26
+    },
+    "spots": {
+     "supported": 9,
+     "unplaced": 2,
+     "inapplicable": 16
+    },
+    "variation": {
+     "supported": 3,
+     "unplaced": 1,
+     "unknown": 23
+    }
+   }
+  },
+  "squid": {
+   "species": 17,
+   "traits": {
+    "general": {
+     "supported": 8,
+     "unknown": 9
+    },
+    "primary": {
+     "supported": 4,
+     "uncertain": 1,
+     "unknown": 12
+    },
+    "secondary": {
+     "unknown": 12,
+     "inapplicable": 5
+    },
+    "predominant": {
+     "supported": 5,
+     "unknown": 12
+    },
+    "uniform": {
+     "inapplicable": 17
+    },
+    "head": {
+     "unknown": 17
+    },
+    "face": {
+     "unknown": 17
+    },
+    "mouth": {
+     "unknown": 17
+    },
+    "snout": {
+     "unknown": 17
+    },
+    "eye": {
+     "unknown": 17
+    },
+    "back": {
+     "supported": 2,
+     "unknown": 15
+    },
+    "belly": {
+     "supported": 1,
+     "unknown": 16
+    },
+    "tail": {
+     "inapplicable": 17
+    },
+    "tailBase": {
+     "inapplicable": 17
+    },
+    "dorsalFin": {
+     "inapplicable": 17
+    },
+    "pectoralFin": {
+     "inapplicable": 17
+    },
+    "pelvicFin": {
+     "inapplicable": 17
+    },
+    "analFin": {
+     "inapplicable": 17
+    },
+    "fins": {
+     "inapplicable": 17
+    },
+    "limbs": {
+     "inapplicable": 17
+    },
+    "margin": {
+     "inapplicable": 17
+    },
+    "pattern": {
+     "supported": 6,
+     "unknown": 11
+    },
+    "stripes": {
+     "supported": 3,
+     "inapplicable": 14
+    },
+    "bands": {
+     "inapplicable": 17
+    },
+    "spots": {
+     "supported": 2,
+     "inapplicable": 15
+    },
+    "variation": {
+     "unplaced": 1,
+     "unknown": 16
+    }
+   }
+  },
+  "octopus": {
+   "species": 10,
+   "traits": {
+    "general": {
+     "supported": 7,
+     "unknown": 3
+    },
+    "primary": {
+     "supported": 6,
+     "unknown": 4
+    },
+    "secondary": {
+     "supported": 4,
+     "unknown": 4,
+     "inapplicable": 2
+    },
+    "predominant": {
+     "supported": 2,
+     "uncertain": 4,
+     "unknown": 4
+    },
+    "uniform": {
+     "inapplicable": 10
+    },
+    "head": {
+     "unknown": 10
+    },
+    "face": {
+     "unknown": 10
+    },
+    "mouth": {
+     "unknown": 10
+    },
+    "snout": {
+     "unknown": 10
+    },
+    "eye": {
+     "unknown": 10
+    },
+    "back": {
+     "supported": 1,
+     "unknown": 9
+    },
+    "belly": {
+     "supported": 1,
+     "unknown": 9
+    },
+    "tail": {
+     "inapplicable": 10
+    },
+    "tailBase": {
+     "inapplicable": 10
+    },
+    "dorsalFin": {
+     "inapplicable": 10
+    },
+    "pectoralFin": {
+     "inapplicable": 10
+    },
+    "pelvicFin": {
+     "inapplicable": 10
+    },
+    "analFin": {
+     "inapplicable": 10
+    },
+    "fins": {
+     "inapplicable": 10
+    },
+    "limbs": {
+     "inapplicable": 10
+    },
+    "margin": {
+     "inapplicable": 10
+    },
+    "pattern": {
+     "supported": 7,
+     "unknown": 3
+    },
+    "stripes": {
+     "supported": 2,
+     "inapplicable": 8
+    },
+    "bands": {
+     "inapplicable": 10
+    },
+    "spots": {
+     "supported": 3,
+     "unknown": 1,
+     "inapplicable": 6
+    },
+    "variation": {
+     "unknown": 10
+    }
+   }
+  },
+  "turtle": {
+   "species": 7,
+   "traits": {
+    "general": {
+     "supported": 7
+    },
+    "primary": {
+     "supported": 5,
+     "conflicting": 2
+    },
+    "secondary": {
+     "supported": 5,
+     "unplaced": 1,
+     "inapplicable": 1
+    },
+    "predominant": {
+     "supported": 1,
+     "uncertain": 5,
+     "unplaced": 1
+    },
+    "uniform": {
+     "inapplicable": 7
+    },
+    "head": {
+     "supported": 2,
+     "unknown": 5
+    },
+    "face": {
+     "unknown": 7
+    },
+    "mouth": {
+     "unknown": 7
+    },
+    "snout": {
+     "unknown": 7
+    },
+    "eye": {
+     "unknown": 7
+    },
+    "back": {
+     "supported": 4,
+     "unknown": 3
+    },
+    "belly": {
+     "supported": 1,
+     "variant": 1,
+     "unknown": 5
+    },
+    "tail": {
+     "inapplicable": 7
+    },
+    "tailBase": {
+     "inapplicable": 7
+    },
+    "dorsalFin": {
+     "inapplicable": 7
+    },
+    "pectoralFin": {
+     "inapplicable": 7
+    },
+    "pelvicFin": {
+     "inapplicable": 7
+    },
+    "analFin": {
+     "inapplicable": 7
+    },
+    "fins": {
+     "inapplicable": 7
+    },
+    "limbs": {
+     "inapplicable": 7
+    },
+    "margin": {
+     "inapplicable": 7
+    },
+    "pattern": {
+     "supported": 6,
+     "unknown": 1
+    },
+    "stripes": {
+     "supported": 3,
+     "unplaced": 2,
+     "inapplicable": 2
+    },
+    "bands": {
+     "inapplicable": 7
+    },
+    "spots": {
+     "supported": 4,
+     "inapplicable": 3
+    },
+    "variation": {
+     "supported": 2,
+     "unplaced": 5
+    }
+   }
+  },
+  "sea urchin": {
+   "species": 7,
+   "traits": {
+    "general": {
+     "supported": 4,
+     "unknown": 3
+    },
+    "primary": {
+     "supported": 4,
+     "unknown": 3
+    },
+    "secondary": {
+     "supported": 2,
+     "unknown": 3,
+     "inapplicable": 2
+    },
+    "predominant": {
+     "supported": 2,
+     "uncertain": 2,
+     "unknown": 3
+    },
+    "uniform": {
+     "inapplicable": 7
+    },
+    "head": {
+     "unknown": 7
+    },
+    "face": {
+     "unknown": 7
+    },
+    "mouth": {
+     "unknown": 7
+    },
+    "snout": {
+     "unknown": 7
+    },
+    "eye": {
+     "unknown": 7
+    },
+    "back": {
+     "unknown": 7
+    },
+    "belly": {
+     "unknown": 7
+    },
+    "tail": {
+     "inapplicable": 7
+    },
+    "tailBase": {
+     "inapplicable": 7
+    },
+    "dorsalFin": {
+     "inapplicable": 7
+    },
+    "pectoralFin": {
+     "inapplicable": 7
+    },
+    "pelvicFin": {
+     "inapplicable": 7
+    },
+    "analFin": {
+     "inapplicable": 7
+    },
+    "fins": {
+     "inapplicable": 7
+    },
+    "limbs": {
+     "inapplicable": 7
+    },
+    "margin": {
+     "inapplicable": 7
+    },
+    "pattern": {
+     "supported": 1,
+     "unknown": 6
+    },
+    "stripes": {
+     "unknown": 1,
+     "inapplicable": 6
+    },
+    "bands": {
+     "inapplicable": 7
+    },
+    "spots": {
+     "inapplicable": 7
+    },
+    "variation": {
+     "supported": 1,
+     "unplaced": 1,
+     "unknown": 5
+    }
+   }
+  },
+  "worm": {
+   "species": 6,
+   "traits": {
+    "general": {
+     "supported": 1,
+     "unknown": 5
+    },
+    "primary": {
+     "unknown": 6
+    },
+    "secondary": {
+     "unknown": 6
+    },
+    "predominant": {
+     "unknown": 6
+    },
+    "uniform": {
+     "inapplicable": 6
+    },
+    "head": {
+     "unknown": 6
+    },
+    "face": {
+     "unknown": 6
+    },
+    "mouth": {
+     "unknown": 6
+    },
+    "snout": {
+     "unknown": 6
+    },
+    "eye": {
+     "supported": 1,
+     "unknown": 5
+    },
+    "back": {
+     "unknown": 6
+    },
+    "belly": {
+     "unknown": 6
+    },
+    "tail": {
+     "inapplicable": 6
+    },
+    "tailBase": {
+     "inapplicable": 6
+    },
+    "dorsalFin": {
+     "inapplicable": 6
+    },
+    "pectoralFin": {
+     "inapplicable": 6
+    },
+    "pelvicFin": {
+     "inapplicable": 6
+    },
+    "analFin": {
+     "inapplicable": 6
+    },
+    "fins": {
+     "inapplicable": 6
+    },
+    "limbs": {
+     "inapplicable": 6
+    },
+    "margin": {
+     "inapplicable": 6
+    },
+    "pattern": {
+     "supported": 1,
+     "unknown": 5
+    },
+    "stripes": {
+     "supported": 1,
+     "inapplicable": 5
+    },
+    "bands": {
+     "inapplicable": 6
+    },
+    "spots": {
+     "inapplicable": 6
+    },
+    "variation": {
+     "unplaced": 1,
+     "unknown": 5
+    }
+   }
+  },
+  "jellyfish": {
+   "species": 5,
+   "traits": {
+    "general": {
+     "supported": 4,
+     "unknown": 1
+    },
+    "primary": {
+     "unplaced": 2,
+     "variant": 2,
+     "unknown": 1
+    },
+    "secondary": {
+     "unplaced": 2,
+     "unknown": 3
+    },
+    "predominant": {
+     "supported": 1,
+     "unplaced": 1,
+     "unknown": 3
+    },
+    "uniform": {
+     "inapplicable": 5
+    },
+    "head": {
+     "unknown": 5
+    },
+    "face": {
+     "unknown": 5
+    },
+    "mouth": {
+     "unknown": 5
+    },
+    "snout": {
+     "unknown": 5
+    },
+    "eye": {
+     "unknown": 5
+    },
+    "back": {
+     "unknown": 5
+    },
+    "belly": {
+     "unknown": 5
+    },
+    "tail": {
+     "inapplicable": 5
+    },
+    "tailBase": {
+     "inapplicable": 5
+    },
+    "dorsalFin": {
+     "inapplicable": 5
+    },
+    "pectoralFin": {
+     "inapplicable": 5
+    },
+    "pelvicFin": {
+     "inapplicable": 5
+    },
+    "analFin": {
+     "inapplicable": 5
+    },
+    "fins": {
+     "inapplicable": 5
+    },
+    "limbs": {
+     "inapplicable": 5
+    },
+    "margin": {
+     "inapplicable": 5
+    },
+    "pattern": {
+     "supported": 2,
+     "unknown": 3
+    },
+    "stripes": {
+     "supported": 2,
+     "inapplicable": 3
+    },
+    "bands": {
+     "inapplicable": 5
+    },
+    "spots": {
+     "unplaced": 1,
+     "inapplicable": 4
+    },
+    "variation": {
+     "supported": 2,
+     "unknown": 3
+    }
+   }
+  },
+  "horseshoe crab": {
+   "species": 1,
+   "traits": {
+    "general": {
+     "supported": 1
+    },
+    "primary": {
+     "supported": 1
+    },
+    "secondary": {
+     "supported": 1
+    },
+    "predominant": {
+     "uncertain": 1
+    },
+    "uniform": {
+     "inapplicable": 1
+    },
+    "head": {
+     "unknown": 1
+    },
+    "face": {
+     "unknown": 1
+    },
+    "mouth": {
+     "unknown": 1
+    },
+    "snout": {
+     "unknown": 1
+    },
+    "eye": {
+     "unknown": 1
+    },
+    "back": {
+     "unknown": 1
+    },
+    "belly": {
+     "unknown": 1
+    },
+    "tail": {
+     "inapplicable": 1
+    },
+    "tailBase": {
+     "inapplicable": 1
+    },
+    "dorsalFin": {
+     "inapplicable": 1
+    },
+    "pectoralFin": {
+     "inapplicable": 1
+    },
+    "pelvicFin": {
+     "inapplicable": 1
+    },
+    "analFin": {
+     "inapplicable": 1
+    },
+    "fins": {
+     "inapplicable": 1
+    },
+    "limbs": {
+     "inapplicable": 1
+    },
+    "margin": {
+     "inapplicable": 1
+    },
+    "pattern": {
+     "unknown": 1
+    },
+    "stripes": {
+     "inapplicable": 1
+    },
+    "bands": {
+     "inapplicable": 1
+    },
+    "spots": {
+     "inapplicable": 1
+    },
+    "variation": {
+     "unknown": 1
+    }
+   }
+  },
+  "sea squirt": {
+   "species": 1,
+   "traits": {
+    "general": {
+     "unknown": 1
+    },
+    "primary": {
+     "unknown": 1
+    },
+    "secondary": {
+     "unknown": 1
+    },
+    "predominant": {
+     "unknown": 1
+    },
+    "uniform": {
+     "inapplicable": 1
+    },
+    "head": {
+     "unknown": 1
+    },
+    "face": {
+     "unknown": 1
+    },
+    "mouth": {
+     "unknown": 1
+    },
+    "snout": {
+     "unknown": 1
+    },
+    "eye": {
+     "unknown": 1
+    },
+    "back": {
+     "unknown": 1
+    },
+    "belly": {
+     "unknown": 1
+    },
+    "tail": {
+     "inapplicable": 1
+    },
+    "tailBase": {
+     "inapplicable": 1
+    },
+    "dorsalFin": {
+     "inapplicable": 1
+    },
+    "pectoralFin": {
+     "inapplicable": 1
+    },
+    "pelvicFin": {
+     "inapplicable": 1
+    },
+    "analFin": {
+     "inapplicable": 1
+    },
+    "fins": {
+     "inapplicable": 1
+    },
+    "limbs": {
+     "inapplicable": 1
+    },
+    "margin": {
+     "inapplicable": 1
+    },
+    "pattern": {
+     "unknown": 1
+    },
+    "stripes": {
+     "inapplicable": 1
+    },
+    "bands": {
+     "inapplicable": 1
+    },
+    "spots": {
+     "inapplicable": 1
+    },
+    "variation": {
+     "unknown": 1
+    }
+   }
+  }
+ },
+ "families": {
+  "Labridae": {
+   "species": 546,
+   "primary": "187/546",
+   "tail": "83/546",
+   "fins": "114/546",
+   "head": "67/546",
+   "pattern": "361/546"
+  },
+  "Gobiidae": {
+   "species": 472,
+   "primary": "210/472",
+   "tail": "17/472",
+   "fins": "50/472",
+   "head": "22/472",
+   "pattern": "306/472"
+  },
+  "Pomacentridae": {
+   "species": 359,
+   "primary": "216/359",
+   "tail": "91/359",
+   "fins": "106/359",
+   "head": "54/359",
+   "pattern": "286/359"
+  },
+  "Blenniidae": {
+   "species": 322,
+   "primary": "95/322",
+   "tail": "15/322",
+   "fins": "23/322",
+   "head": "21/322",
+   "pattern": "201/322"
+  },
+  "Muraenidae": {
+   "species": 158,
+   "primary": "110/158",
+   "tail": "1/158",
+   "fins": "7/158",
+   "head": "15/158",
+   "pattern": "96/158"
+  },
+  "Epinephelidae": {
+   "species": 145,
+   "primary": "129/145",
+   "tail": "44/145",
+   "fins": "69/145",
+   "head": "44/145",
+   "pattern": "138/145"
+  },
+  "Scorpaenidae": {
+   "species": 144,
+   "primary": "52/144",
+   "tail": "5/144",
+   "fins": "13/144",
+   "head": "5/144",
+   "pattern": "88/144"
+  },
+  "Syngnathidae": {
+   "species": 139,
+   "primary": "60/139",
+   "tail": "12/139",
+   "fins": "1/139",
+   "head": "2/139",
+   "pattern": "79/139"
+  },
+  "Ophichthidae": {
+   "species": 129,
+   "primary": "49/129",
+   "tail": "0/129",
+   "fins": "4/129",
+   "head": "5/129",
+   "pattern": "45/129"
+  },
+  "Chaetodontidae": {
+   "species": 126,
+   "primary": "119/126",
+   "tail": "85/126",
+   "fins": "96/126",
+   "head": "31/126",
+   "pattern": "121/126"
+  },
+  "Anthiadidae": {
+   "species": 120,
+   "primary": "41/120",
+   "tail": "22/120",
+   "fins": "24/120",
+   "head": "5/120",
+   "pattern": "60/120"
+  },
+  "Apogonidae": {
+   "species": 108,
+   "primary": "68/108",
+   "tail": "3/108",
+   "fins": "14/108",
+   "head": "5/108",
+   "pattern": "96/108"
+  },
+  "Carangidae": {
+   "species": 100,
+   "primary": "83/100",
+   "tail": "44/100",
+   "fins": "58/100",
+   "head": "8/100",
+   "pattern": "78/100"
+  },
+  "Lutjanidae": {
+   "species": 96,
+   "primary": "87/96",
+   "tail": "47/96",
+   "fins": "54/96",
+   "head": "11/96",
+   "pattern": "78/96"
+  },
+  "Haemulidae": {
+   "species": 91,
+   "primary": "69/91",
+   "tail": "24/91",
+   "fins": "43/91",
+   "head": "12/91",
+   "pattern": "74/91"
+  },
+  "Sparidae": {
+   "species": 89,
+   "primary": "35/89",
+   "tail": "7/89",
+   "fins": "14/89",
+   "head": "5/89",
+   "pattern": "41/89"
+  },
+  "Pomacanthidae": {
+   "species": 83,
+   "primary": "70/83",
+   "tail": "65/83",
+   "fins": "63/83",
+   "head": "37/83",
+   "pattern": "80/83"
+  },
+  "Acanthuridae": {
+   "species": 80,
+   "primary": "68/80",
+   "tail": "63/80",
+   "fins": "53/80",
+   "head": "13/80",
+   "pattern": "74/80"
+  },
+  "Monacanthidae": {
+   "species": 73,
+   "primary": "33/73",
+   "tail": "17/73",
+   "fins": "14/73",
+   "head": "7/73",
+   "pattern": "41/73"
+  },
+  "Holocentridae": {
+   "species": 71,
+   "primary": "47/71",
+   "tail": "10/71",
+   "fins": "32/71",
+   "head": "14/71",
+   "pattern": "57/71"
+  },
+  "Tetraodontidae": {
+   "species": 70,
+   "primary": "36/70",
+   "tail": "12/70",
+   "fins": "13/70",
+   "head": "3/70",
+   "pattern": "47/70"
+  },
+  "Serranidae": {
+   "species": 55,
+   "primary": "31/55",
+   "tail": "7/55",
+   "fins": "17/55",
+   "head": "9/55",
+   "pattern": "35/55"
+  },
+  "Mullidae": {
+   "species": 51,
+   "primary": "34/51",
+   "tail": "20/51",
+   "fins": "14/51",
+   "head": "8/51",
+   "pattern": "43/51"
+  },
+  "Penaeidae": {
+   "species": 47,
+   "primary": "10/47",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/47",
+   "pattern": "10/47"
+  },
+  "Pinguipedidae": {
+   "species": 39,
+   "primary": "15/39",
+   "tail": "3/39",
+   "fins": "7/39",
+   "head": "3/39",
+   "pattern": "28/39"
+  },
+  "Balistidae": {
+   "species": 37,
+   "primary": "31/37",
+   "tail": "24/37",
+   "fins": "14/37",
+   "head": "8/37",
+   "pattern": "29/37"
+  },
+  "Synodontidae": {
+   "species": 37,
+   "primary": "19/37",
+   "tail": "2/37",
+   "fins": "6/37",
+   "head": "2/37",
+   "pattern": "33/37"
+  },
+  "Lethrinidae": {
+   "species": 36,
+   "primary": "34/36",
+   "tail": "6/36",
+   "fins": "16/36",
+   "head": "13/36",
+   "pattern": "36/36"
+  },
+  "Pseudochromidae": {
+   "species": 36,
+   "primary": "13/36",
+   "tail": "4/36",
+   "fins": "3/36",
+   "head": "6/36",
+   "pattern": "19/36"
+  },
+  "Cirrhitidae": {
+   "species": 31,
+   "primary": "19/31",
+   "tail": "3/31",
+   "fins": "3/31",
+   "head": "3/31",
+   "pattern": "25/31"
+  },
+  "Carcharhinidae": {
+   "species": 28,
+   "primary": "26/28",
+   "tail": "2/28",
+   "fins": "6/28",
+   "head": "1/28",
+   "pattern": "21/28"
+  },
+  "Liopropomatidae": {
+   "species": 28,
+   "primary": "13/28",
+   "tail": "3/28",
+   "fins": "5/28",
+   "head": "3/28",
+   "pattern": "19/28"
+  },
+  "Nemipteridae": {
+   "species": 28,
+   "primary": "25/28",
+   "tail": "3/28",
+   "fins": "6/28",
+   "head": "1/28",
+   "pattern": "28/28"
+  },
+  "Siganidae": {
+   "species": 28,
+   "primary": "28/28",
+   "tail": "11/28",
+   "fins": "14/28",
+   "head": "9/28",
+   "pattern": "28/28"
+  },
+  "Grammistidae": {
+   "species": 26,
+   "primary": "19/26",
+   "tail": "0/26",
+   "fins": "4/26",
+   "head": "8/26",
+   "pattern": "23/26"
+  },
+  "Holothuriidae": {
+   "species": 26,
+   "primary": "19/26",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/26",
+   "pattern": "12/26"
+  },
+  "Sciaenidae": {
+   "species": 26,
+   "primary": "12/26",
+   "tail": "4/26",
+   "fins": "8/26",
+   "head": "1/26",
+   "pattern": "16/26"
+  },
+  "Microdesmidae": {
+   "species": 24,
+   "primary": "19/24",
+   "tail": "3/24",
+   "fins": "4/24",
+   "head": "3/24",
+   "pattern": "18/24"
+  },
+  "Opistognathidae": {
+   "species": 23,
+   "primary": "0/23",
+   "tail": "0/23",
+   "fins": "1/23",
+   "head": "0/23",
+   "pattern": "12/23"
+  },
+  "Congridae": {
+   "species": 22,
+   "primary": "11/22",
+   "tail": "0/22",
+   "fins": "1/22",
+   "head": "0/22",
+   "pattern": "11/22"
+  },
+  "Ostraciidae": {
+   "species": 21,
+   "primary": "13/21",
+   "tail": "0/21",
+   "fins": "1/21",
+   "head": "0/21",
+   "pattern": "14/21"
+  },
+  "Pempheridae": {
+   "species": 19,
+   "primary": "4/19",
+   "tail": "1/19",
+   "fins": "3/19",
+   "head": "1/19",
+   "pattern": "7/19"
+  },
+  "Rajidae": {
+   "species": 19,
+   "primary": "9/19",
+   "tail": "0/19",
+   "fins": "2/19",
+   "head": "1/19",
+   "pattern": "17/19"
+  },
+  "Palinuridae": {
+   "species": 18,
+   "primary": "10/18",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/18",
+   "pattern": "13/18"
+  },
+  "Portunidae": {
+   "species": 17,
+   "primary": "10/17",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "1/17",
+   "pattern": "10/17"
+  },
+  "Bothidae": {
+   "species": 16,
+   "primary": "6/16",
+   "tail": "0/16",
+   "fins": "0/16",
+   "head": "0/16",
+   "pattern": "11/16"
+  },
+  "Dasyatidae": {
+   "species": 16,
+   "primary": "15/16",
+   "tail": "8/16",
+   "fins": "2/16",
+   "head": "0/16",
+   "pattern": "9/16"
+  },
+  "Priacanthidae": {
+   "species": 16,
+   "primary": "8/16",
+   "tail": "2/16",
+   "fins": "7/16",
+   "head": "1/16",
+   "pattern": "11/16"
+  },
+  "Diodontidae": {
+   "species": 15,
+   "primary": "8/15",
+   "tail": "1/15",
+   "fins": "1/15",
+   "head": "0/15",
+   "pattern": "12/15"
+  },
+  "Dorosomatidae": {
+   "species": 15,
+   "primary": "9/15",
+   "tail": "1/15",
+   "fins": "1/15",
+   "head": "1/15",
+   "pattern": "15/15"
+  },
+  "Gerreidae": {
+   "species": 14,
+   "primary": "9/14",
+   "tail": "1/14",
+   "fins": "5/14",
+   "head": "0/14",
+   "pattern": "12/14"
+  },
+  "Mugilidae": {
+   "species": 13,
+   "primary": "8/13",
+   "tail": "3/13",
+   "fins": "4/13",
+   "head": "0/13",
+   "pattern": "9/13"
+  },
+  "Plesiopidae": {
+   "species": 13,
+   "primary": "5/13",
+   "tail": "1/13",
+   "fins": "1/13",
+   "head": "1/13",
+   "pattern": "6/13"
+  },
+  "Pectinidae": {
+   "species": 12,
+   "primary": "5/12",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/12",
+   "pattern": "4/12"
+  },
+  "Muricidae": {
+   "species": 11,
+   "primary": "7/11",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/11",
+   "pattern": "4/11"
+  },
+  "Loliginidae": {
+   "species": 10,
+   "primary": "2/10",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/10",
+   "pattern": "4/10"
+  },
+  "Stichopodidae": {
+   "species": 10,
+   "primary": "8/10",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/10",
+   "pattern": "6/10"
+  },
+  "Hemiramphidae": {
+   "species": 9,
+   "primary": "5/9",
+   "tail": "2/9",
+   "fins": "1/9",
+   "head": "0/9",
+   "pattern": "2/9"
+  },
+  "Kyphosidae": {
+   "species": 9,
+   "primary": "6/9",
+   "tail": "2/9",
+   "fins": "2/9",
+   "head": "0/9",
+   "pattern": "9/9"
+  },
+  "Platycephalidae": {
+   "species": 9,
+   "primary": "3/9",
+   "tail": "2/9",
+   "fins": "3/9",
+   "head": "0/9",
+   "pattern": "9/9"
+  },
+  "Scyllaridae": {
+   "species": 9,
+   "primary": "7/9",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/9",
+   "pattern": "6/9"
+  },
+  "Triakidae": {
+   "species": 9,
+   "primary": "6/9",
+   "tail": "0/9",
+   "fins": "1/9",
+   "head": "0/9",
+   "pattern": "6/9"
+  },
+  "Callionymidae": {
+   "species": 8,
+   "primary": "2/8",
+   "tail": "1/8",
+   "fins": "2/8",
+   "head": "1/8",
+   "pattern": "3/8"
+  },
+  "Octopodidae": {
+   "species": 8,
+   "primary": "5/8",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/8",
+   "pattern": "6/8"
+  },
+  "Veneridae": {
+   "species": 8,
+   "primary": "2/8",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/8",
+   "pattern": "1/8"
+  },
+  "not recorded": {
+   "species": 8,
+   "primary": "7/8",
+   "tail": "2/7",
+   "fins": "3/7",
+   "head": "2/8",
+   "pattern": "8/8"
+  },
+  "Malacanthidae": {
+   "species": 7,
+   "primary": "7/7",
+   "tail": "4/7",
+   "fins": "4/7",
+   "head": "4/7",
+   "pattern": "5/7"
+  },
+  "Ommastrephidae": {
+   "species": 7,
+   "primary": "3/7",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/7",
+   "pattern": "2/7"
+  },
+  "Ostreidae": {
+   "species": 7,
+   "primary": "2/7",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/7",
+   "pattern": "0/7"
+  },
+  "Sepiidae": {
+   "species": 7,
+   "primary": "4/7",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/7",
+   "pattern": "2/7"
+  },
+  "Antennariidae": {
+   "species": 6,
+   "primary": "4/6",
+   "tail": "0/6",
+   "fins": "0/6",
+   "head": "1/6",
+   "pattern": "5/6"
+  },
+  "Arcidae": {
+   "species": 6,
+   "primary": "5/6",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/6",
+   "pattern": "1/6"
+  },
+  "Atherinidae": {
+   "species": 6,
+   "primary": "6/6",
+   "tail": "0/6",
+   "fins": "1/6",
+   "head": "1/6",
+   "pattern": "5/6"
+  },
+  "Cancridae": {
+   "species": 6,
+   "primary": "2/6",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/6",
+   "pattern": "2/6"
+  },
+  "Centrophoridae": {
+   "species": 6,
+   "primary": "5/6",
+   "tail": "0/6",
+   "fins": "0/6",
+   "head": "0/6",
+   "pattern": "0/6"
+  },
+  "Haliotidae": {
+   "species": 6,
+   "primary": "5/6",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/6",
+   "pattern": "0/6"
+  },
+  "Palaemonidae": {
+   "species": 6,
+   "primary": "4/6",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/6",
+   "pattern": "3/6"
+  },
+  "Sphyrnidae": {
+   "species": 6,
+   "primary": "6/6",
+   "tail": "0/6",
+   "fins": "0/6",
+   "head": "0/6",
+   "pattern": "1/6"
+  },
+  "Strombidae": {
+   "species": 6,
+   "primary": "3/6",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/6",
+   "pattern": "2/6"
+  },
+  "Cardiidae": {
+   "species": 5,
+   "primary": "3/5",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/5",
+   "pattern": "2/5"
+  },
+  "Cheloniidae": {
+   "species": 5,
+   "primary": "5/5",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "1/5",
+   "pattern": "4/5"
+  },
+  "Gymnuridae": {
+   "species": 5,
+   "primary": "3/5",
+   "tail": "1/5",
+   "fins": "1/5",
+   "head": "0/5",
+   "pattern": "3/5"
+  },
+  "Synanceiidae": {
+   "species": 5,
+   "primary": "5/5",
+   "tail": "0/5",
+   "fins": "0/5",
+   "head": "0/5",
+   "pattern": "5/5"
+  },
+  "Tetrarogidae": {
+   "species": 5,
+   "primary": "1/5",
+   "tail": "0/5",
+   "fins": "0/5",
+   "head": "1/5",
+   "pattern": "3/5"
+  },
+  "Volutidae": {
+   "species": 5,
+   "primary": "0/5",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/5",
+   "pattern": "1/5"
+  },
+  "Etmopteridae": {
+   "species": 4,
+   "primary": "4/4",
+   "tail": "0/4",
+   "fins": "0/4",
+   "head": "0/4",
+   "pattern": "3/4"
+  },
+  "Lamnidae": {
+   "species": 4,
+   "primary": "4/4",
+   "tail": "0/4",
+   "fins": "2/4",
+   "head": "0/4",
+   "pattern": "4/4"
+  },
+  "Mobulidae": {
+   "species": 4,
+   "primary": "4/4",
+   "tail": "0/4",
+   "fins": "0/4",
+   "head": "0/4",
+   "pattern": "4/4"
+  },
+  "Myliobatidae": {
+   "species": 4,
+   "primary": "4/4",
+   "tail": "0/4",
+   "fins": "1/4",
+   "head": "0/4",
+   "pattern": "3/4"
+  },
+  "Oxudercidae": {
+   "species": 4,
+   "primary": "2/4",
+   "tail": "1/4",
+   "fins": "1/4",
+   "head": "0/4",
+   "pattern": "4/4"
+  },
+  "Rhinobatidae": {
+   "species": 4,
+   "primary": "1/4",
+   "tail": "0/4",
+   "fins": "0/4",
+   "head": "0/4",
+   "pattern": "0/4"
+  },
+  "Sillaginidae": {
+   "species": 4,
+   "primary": "3/4",
+   "tail": "3/4",
+   "fins": "4/4",
+   "head": "0/4",
+   "pattern": "4/4"
+  },
+  "Squalidae": {
+   "species": 4,
+   "primary": "4/4",
+   "tail": "0/4",
+   "fins": "1/4",
+   "head": "0/4",
+   "pattern": "2/4"
+  },
+  "Alopiidae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "0/3",
+   "fins": "0/3",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Arhynchobatidae": {
+   "species": 3,
+   "primary": "1/3",
+   "tail": "0/3",
+   "fins": "0/3",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Aristeidae": {
+   "species": 3,
+   "primary": "1/3",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Echeneidae": {
+   "species": 3,
+   "primary": "2/3",
+   "tail": "2/3",
+   "fins": "1/3",
+   "head": "0/3",
+   "pattern": "2/3"
+  },
+  "Fistulariidae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "1/3",
+   "fins": "1/3",
+   "head": "0/3",
+   "pattern": "3/3"
+  },
+  "Geryonidae": {
+   "species": 3,
+   "primary": "0/3",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/3",
+   "pattern": "0/3"
+  },
+  "Girellidae": {
+   "species": 3,
+   "primary": "2/3",
+   "tail": "0/3",
+   "fins": "0/3",
+   "head": "0/3",
+   "pattern": "2/3"
+  },
+  "Microcanthidae": {
+   "species": 3,
+   "primary": "2/3",
+   "tail": "1/3",
+   "fins": "3/3",
+   "head": "0/3",
+   "pattern": "3/3"
+  },
+  "Nephropidae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Pelagiidae": {
+   "species": 3,
+   "primary": "0/3",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/3",
+   "pattern": "2/3"
+  },
+  "Pristidae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "0/3",
+   "fins": "1/3",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Scombridae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "1/3",
+   "fins": "2/3",
+   "head": "0/3",
+   "pattern": "3/3"
+  },
+  "Scorpididae": {
+   "species": 3,
+   "primary": "1/3",
+   "tail": "0/3",
+   "fins": "0/3",
+   "head": "0/3",
+   "pattern": "0/3"
+  },
+  "Somniosidae": {
+   "species": 3,
+   "primary": "3/3",
+   "tail": "0/3",
+   "fins": "0/3",
+   "head": "0/3",
+   "pattern": "0/3"
+  },
+  "Strongylocentrotidae": {
+   "species": 3,
+   "primary": "1/3",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/3",
+   "pattern": "1/3"
+  },
+  "Atelomycteridae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Carcinidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Dactylopteridae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Ephippidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "1/2",
+   "fins": "1/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Gecarcinidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Ginglymostomatidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "1/2",
+   "fins": "1/2",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Glaucostegidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Grapsidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Hemiscylliidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Hexanchidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "1/2",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Majidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Melongenidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Moringuidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Mytilidae": {
+   "species": 2,
+   "primary": "0/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Nassariidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Ocypodidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Oregoniidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Ranellidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Rhinidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Scyliorhinidae": {
+   "species": 2,
+   "primary": "2/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Sepiolidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/2",
+   "pattern": "0/2"
+  },
+  "Solenostomidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "2/2"
+  },
+  "Squatinidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "0/2",
+   "pattern": "1/2"
+  },
+  "Terapontidae": {
+   "species": 2,
+   "primary": "1/2",
+   "tail": "0/2",
+   "fins": "0/2",
+   "head": "1/2",
+   "pattern": "1/2"
+  },
+  "Aetobatidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Ambassidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Anomalopidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Arbaciidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Arcticidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Arenicolidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Astacidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Balanidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Belonidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Buccinidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Busyconidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Caesioscorpididae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Calappidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Callichiridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Campylonotidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Carapidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "1/1",
+   "pattern": "1/1"
+  },
+  "Carpiliidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Cetorhinidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Chanidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Coryphaenidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Cypraeidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Cyrenidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Dalatiidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Dermochelyidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Dinematichthyidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Donacidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Echinidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Echinorhinidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Eledonidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Elopidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "1/1",
+   "pattern": "0/1"
+  },
+  "Enteroctopodidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Galeocerdonidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Glyceridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Histiophrynidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Kuhliidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Labrisomidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Latidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "1/1",
+   "pattern": "0/1"
+  },
+  "Leiognathidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Limulidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Lucinidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Lumbrineridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Macrophthalmidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Malakichthyidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Monocentridae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Monodactylidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Munididae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Nereididae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Neritidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Niphonidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "1/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Odontaspididae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Ogcocephalidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Onuphidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Ophidiidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Oxynotidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Parechinidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Pegasidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Pentanchidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Pholadidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Phyllophoridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Plotosidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Polynemidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Pyuridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Rachycentridae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Rhincodontidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Rhinopteridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Sergestidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Sphyraenidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Stegostomatidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Stomolophidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Tathicarpidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Torpedinidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Toxopneustidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Trichonotidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Tripterygiidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Trochidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Ulmaridae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Uranoscopidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/1",
+   "fins": "1/1",
+   "head": "0/1",
+   "pattern": "1/1"
+  },
+  "Urechidae": {
+   "species": 1,
+   "primary": "0/1",
+   "tail": "0/0",
+   "fins": "0/0",
+   "head": "0/1",
+   "pattern": "0/1"
+  },
+  "Zanclidae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "1/1",
+   "fins": "1/1",
+   "head": "1/1",
+   "pattern": "1/1"
+  },
+  "Zenarchopteridae": {
+   "species": 1,
+   "primary": "1/1",
+   "tail": "0/1",
+   "fins": "0/1",
+   "head": "0/1",
+   "pattern": "0/1"
+  }
+ }
+}
