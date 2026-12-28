@@ -559,7 +559,7 @@ RESEARCHED_FEATURES = {
     "very long whip-like tail": "whipTail longTail", "very long tail": "longTail", "horns on the head": "horns", "tall back fin": "tallDorsal", "second back fin smaller": "smallSecondDorsal", "back fins the same size": "equalDorsals",
     "ridge along the back": "ridges", "ridges along the body": "ridges", "long pectoral fins": "fanFins", "blunt snout": "bluntHead", "broad blunt head": "bluntHead", "pointed snout": "longSnout", "long snout": "longSnout", "long pointed snout": "longSnout",
     "huge mouth": "bigMouth", "barbels": "barbels", "covers itself with seaweed": "decorated", "eyes on long stalks": "stalkedEyes", "paddle-shaped back legs": "paddleLegs", "very long legs": "longLegs", "long slender claws": "longClaws", "one claw larger than the other": "claws",
-    "see-through body": "transparent", "bumpy skin": "bumpySkin", "fin running around the whole body": "fringeFin", "very long arms": "arms", "long antennae": "antennae", "very long spiny antennae": "antennae", "long spike-like tail": "whipTail",
+    "see-through body": "transparent", "bumpy skin": "bumpySkin", "fin running around the whole body": "frill", "very long arms": "arms", "long antennae": "antennae", "very long spiny antennae": "antennae", "long spike-like tail": "whipTail",
 }
 
 

@@ -680,7 +680,7 @@ FEATURES = [
     ("longClaws", r"\b(?:very |extremely )?(?:long|elongated?) (?:(?:slender|thin|narrow|spiny|and) )*(?:claws|chelae|chelipeds|pincers)\b|\b(?:claws|chelae|chelipeds|pincers) (?:(?:are|very|extremely|and|narrow|slender) )*(?:long|elongated?)\b"),
     ("stalkedEyes", r"\b(?:long|stalked|tall) (?:eye ?stalks?|eyes)\b|\beyes? (?:(?:are|on|very|at|the|end|of) )*(?:long |tall )?stalks?\b"),
     ("bumpySkin", r"\b(?:warts?|warty|papillae|papillate|tubercles|tuberculate|teats|wrinkled|knobbly|bumpy|rugose)\b"),
-    ("fringeFin", r"\bfins?\b[^,]{0,40}\b(?:entire|whole|full|almost (?:the )?(?:entire|whole)|nearly (?:the )?(?:entire|whole)) (?:length of (?:the )?)?mantle\b|\bfins?\b[^,]{0,24}\b(?:surround\w*|encircl\w*|run\w* along|extend\w* (?:along|around))\b[^,]{0,20}\bmantle\b"),
+    ("frill", r"\bfins?\b[^,]{0,40}\b(?:entire|whole|full|almost (?:the )?(?:entire|whole)|nearly (?:the )?(?:entire|whole)) (?:length of (?:the )?)?mantle\b|\bfins?\b[^,]{0,24}\b(?:surround\w*|encircl\w*|run\w* along|extend\w* (?:along|around))\b[^,]{0,20}\bmantle\b"),
     ("tailSpine", r"\b(?:lancet|scalpel)\s?like\s+spine\b|\bspines?\s+on\s+(?:each side of\s+)?(?:the\s+)?caudal\s+peduncle\b|\bpeduncular\s+(?:spines?|plates?|bucklers?)\b"),
 ]
 # The outline of the tail fin: "caudal fin deeply forked", "a rounded tail". Not its lobes, corners or spots,
@@ -700,7 +700,7 @@ FEATURES = [(name, re.compile(pattern)) for name, pattern in [*FEATURES, *TAILS.
 SHELLFISH = {"crustacean", "mollusk", "octopus", "squid", "sea cucumber", "jellyfish", "sea star", "sea urchin", "worm", "sea squirt", "horseshoe crab"}
 FEATURES_OF = {**{name: {"ray"} for name in ("diamondDisc", "roundDisc", "wideDisc", "shortTail", "tailFlap", "projectingHead")}, "thorny": {"ray", "shark"},
                "equalDorsals": {"shark"}, "smallSecondDorsal": {"shark"}, "transparent": SHELLFISH, "bumpySkin": {"octopus", "sea cucumber"},
-               **{name: {"crustacean", "horseshoe crab"} for name in ("decorated", "paddleLegs", "longLegs", "longClaws", "stalkedEyes")}, "fringeFin": {"squid", "mollusk"}}
+               **{name: {"crustacean", "horseshoe crab"} for name in ("decorated", "paddleLegs", "longLegs", "longClaws", "stalkedEyes")}, "frill": {"squid", "mollusk"}}
 FEATURES_OF["decorated"] = {"crustacean", "sea urchin"}
 
 
