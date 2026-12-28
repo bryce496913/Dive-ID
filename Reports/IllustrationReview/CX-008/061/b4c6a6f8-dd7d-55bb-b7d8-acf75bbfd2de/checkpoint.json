@@ -1,0 +1,185 @@
+{
+  "id": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "c8111c69441bfbf3f39336d653f0c58d76da21c52f2e08a9ce411a1375a26906",
+      "usage": "standard candidate",
+      "processingID": "3a276f5323f0e822238f86781c7a19dd57051dc5b1edb62f8b6a712d44cd13a9",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/061/exports/contract/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/3a276f5323f0e822/display/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de-illus-adult-lateral-r1.webp",
+      "bytes": 115928,
+      "size": [
+        1024,
+        557
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "f2fa68f3c0cc322a4cb56f1755fb1ac50df167f306e4c80ed2c99bbd48a3a93e",
+      "usage": "standard candidate",
+      "processingID": "16c7e8f8a5ffa68fb002e785f21d6b8bbb2c7bb4485f8d988791226401638efb",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/061/exports/contract/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/16c7e8f8a5ffa68f/thumbnails/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11414,
+      "size": [
+        256,
+        139
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+      "variant": "adult",
+      "group": "benthic",
+      "view": "lateral",
+      "revision": 1,
+      "id": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+      "assetID": "illus:b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de:adult:lateral",
+      "scientificName": "Omobranchus fasciolatoceps",
+      "commonName": "Omobranchus fasciolatoceps",
+      "master": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/native.png",
+      "nativeSHA256": "7aa7651d53f29d972ce9c741674796b8676bb342776e1a6138df37c0fee1fda5",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Scale-like flank texture and exaggerated cheek bars need revision."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/generation.json",
+      "generationSHA256": "5988f64d95b4a98f7fd75b7b1038e6a4c7892c5b1f0363cf0a1619fa8957ec00",
+      "origin": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/generation.json",
+      "originSHA256": "5988f64d95b4a98f7fd75b7b1038e6a4c7892c5b1f0363cf0a1619fa8957ec00"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1845924,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            8,
+            1761,
+            887
+          ],
+          "margins": [
+            0,
+            8,
+            13,
+            0
+          ],
+          "occupancy": [
+            0.9926719278466741,
+            0.9909808342728298
+          ],
+          "centerOffset": [
+            -6.5,
+            4.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            39,
+            118,
+            1747,
+            754
+          ],
+          "margins": [
+            39,
+            118,
+            27,
+            133
+          ],
+          "occupancy": [
+            0.9627959413754228,
+            0.7170236753100339
+          ],
+          "centerOffset": [
+            6.0,
+            -7.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            40,
+            120,
+            1746,
+            753
+          ],
+          "margins": [
+            40,
+            120,
+            28,
+            134
+          ],
+          "occupancy": [
+            0.9616685456595265,
+            0.713641488162345
+          ],
+          "centerOffset": [
+            6.0,
+            -7.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 39,
+      "opaqueEdge": 0,
+      "components": 689,
+      "outsideLargest": 2121,
+      "enclosedTransparent": 2548,
+      "faint": 26877,
+      "possibleMatte": 6092
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "061",
+  "processed": "2026-12-28",
+  "scientificReview": "Scale-like flank texture and exaggerated cheek bars need revision.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+    "revision": 1,
+    "text": "Chestnut blenny with a rounded crest, three gold cheek bars and an orange tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "7aa7651d53f29d972ce9c741674796b8676bb342776e1a6138df37c0fee1fda5",
+    "hashes": [
+      "c8111c69441bfbf3f39336d653f0c58d76da21c52f2e08a9ce411a1375a26906",
+      "f2fa68f3c0cc322a4cb56f1755fb1ac50df167f306e4c80ed2c99bbd48a3a93e"
+    ]
+  }
+}
