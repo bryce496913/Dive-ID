@@ -1,0 +1,185 @@
+{
+  "id": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "cc804d3ab35117f066eeeaa68284b4088a6a47120eca9d2b804abfb7517da62b",
+      "usage": "standard candidate",
+      "processingID": "41e0ab0a2533b2fa4052a57cd86266c1b8a89e243330cfb220b552e5c31e4084",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/048/exports/contract/c0267a5d-9a19-5d13-a166-3cf0947946d1/41e0ab0a2533b2fa/display/c0267a5d-9a19-5d13-a166-3cf0947946d1-illus-adult-lateral-r1.webp",
+      "bytes": 134756,
+      "size": [
+        1024,
+        557
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "bbb6559a93f448ba1ae33a1084ea18dc0c0de7de43485035e0386d19b44550aa",
+      "usage": "standard candidate",
+      "processingID": "8b2c48dee3354646eac05a11d3f8aa0d6ebacebf9a2a7391a0216263164ee6b9",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/048/exports/contract/c0267a5d-9a19-5d13-a166-3cf0947946d1/8b2c48dee3354646/thumbnails/c0267a5d-9a19-5d13-a166-3cf0947946d1-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12602,
+      "size": [
+        256,
+        139
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 1,
+      "id": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+      "assetID": "illus:c0267a5d-9a19-5d13-a166-3cf0947946d1:adult:lateral",
+      "scientificName": "Cephalopholis taeniops",
+      "commonName": "Bluespotted seabass",
+      "master": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/native.png",
+      "nativeSHA256": "64a17c14d41f80bac08359fa6a48b4f8aa6638c9e7dc9b709111d2f5623eac16",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check visibility of spots at thumbnail size, fin edges and jaw angle."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+      "generationSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb",
+      "origin": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+      "originSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1960759,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            9,
+            1759,
+            887
+          ],
+          "margins": [
+            0,
+            9,
+            15,
+            0
+          ],
+          "occupancy": [
+            0.9915445321307779,
+            0.9898534385569335
+          ],
+          "centerOffset": [
+            -7.5,
+            4.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            28,
+            61,
+            1752,
+            852
+          ],
+          "margins": [
+            28,
+            61,
+            22,
+            35
+          ],
+          "occupancy": [
+            0.971815107102593,
+            0.8917700112739572
+          ],
+          "centerOffset": [
+            3.0,
+            13.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            29,
+            62,
+            1751,
+            851
+          ],
+          "margins": [
+            29,
+            62,
+            23,
+            36
+          ],
+          "occupancy": [
+            0.9706877113866967,
+            0.8895152198421646
+          ],
+          "centerOffset": [
+            3.0,
+            13.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 75,
+      "opaqueEdge": 0,
+      "components": 1358,
+      "outsideLargest": 6931,
+      "enclosedTransparent": 3417,
+      "faint": 22940,
+      "possibleMatte": 14380
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "048",
+  "processed": "2026-12-28",
+  "scientificReview": "Check visibility of spots at thumbnail size, fin edges and jaw angle.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+    "revision": 1,
+    "text": "Bluespotted seabass with blue dots over a dark reddish flank, navy pectoral and bright blue tail edge.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "64a17c14d41f80bac08359fa6a48b4f8aa6638c9e7dc9b709111d2f5623eac16",
+    "hashes": [
+      "cc804d3ab35117f066eeeaa68284b4088a6a47120eca9d2b804abfb7517da62b",
+      "bbb6559a93f448ba1ae33a1084ea18dc0c0de7de43485035e0386d19b44550aa"
+    ]
+  }
+}

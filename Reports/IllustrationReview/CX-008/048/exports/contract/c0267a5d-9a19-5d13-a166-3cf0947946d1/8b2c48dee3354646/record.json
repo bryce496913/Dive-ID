@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+    "assetID": "illus:c0267a5d-9a19-5d13-a166-3cf0947946d1:adult:lateral",
+    "scientificName": "Cephalopholis taeniops",
+    "commonName": "Bluespotted seabass",
+    "master": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/native.png",
+    "nativeSHA256": "64a17c14d41f80bac08359fa6a48b4f8aa6638c9e7dc9b709111d2f5623eac16",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check visibility of spots at thumbnail size, fin edges and jaw angle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+    "generationSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb",
+    "origin": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+    "originSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8b2c48dee3354646eac05a11d3f8aa0d6ebacebf9a2a7391a0216263164ee6b9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1759,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/c0267a5d-9a19-5d13-a166-3cf0947946d1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12602,
+  "format": "webp",
+  "sha256": "bbb6559a93f448ba1ae33a1084ea18dc0c0de7de43485035e0386d19b44550aa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          16,
+          246,
+          126
+        ],
+        "margins": [
+          13,
+          16,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          18,
+          244,
+          123
+        ],
+        "margins": [
+          15,
+          18,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          19,
+          243,
+          123
+        ],
+        "margins": [
+          15,
+          19,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 27,
+    "outsideLargest": 107,
+    "enclosedTransparent": 419,
+    "faint": 715,
+    "possibleMatte": 196
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.4347,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:23:53.200770+00:00"
+}

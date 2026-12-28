@@ -1,0 +1,185 @@
+{
+  "id": "f732a274-9cad-53c1-b200-96fb90a9494a",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "2538f8eab7c60a924582e3ee962492b0a7ecac26935cee6936e49dcd3fa99f43",
+      "usage": "standard candidate",
+      "processingID": "7aaa5546bcaa44b5f91cff562090f8dde2994abbcdbd5824e698995d75515c49",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/048/exports/contract/f732a274-9cad-53c1-b200-96fb90a9494a/7aaa5546bcaa44b5/display/f732a274-9cad-53c1-b200-96fb90a9494a-illus-adult-lateral-r2.webp",
+      "bytes": 114906,
+      "size": [
+        1024,
+        544
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "74eedcf9d5e936d6af35fca02579e05545758d7e1fc85b5c53b69da0e954517e",
+      "usage": "standard candidate",
+      "processingID": "9482703c6d5a0fbf705869114cae6889bcde848a7f84913a9ba8e80ac45398a9",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/048/exports/contract/f732a274-9cad-53c1-b200-96fb90a9494a/9482703c6d5a0fbf/thumbnails/f732a274-9cad-53c1-b200-96fb90a9494a-illus-adult-lateral-r2-thumb.webp",
+      "bytes": 12156,
+      "size": [
+        256,
+        136
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "f732a274-9cad-53c1-b200-96fb90a9494a",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 2,
+      "id": "f732a274-9cad-53c1-b200-96fb90a9494a",
+      "assetID": "illus:f732a274-9cad-53c1-b200-96fb90a9494a:adult:lateral",
+      "scientificName": "Cephalopholis miniata",
+      "commonName": "Coral hind",
+      "master": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/native.png",
+      "nativeSHA256": "c81aeb0bdba1629de4ebf45e45394734aa7faf40559279a0e6e4bad00ee9eefc",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Reject added upward cheek seam while short mouth remains. Retry with descending jaw."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/generation.json",
+      "generationSHA256": "2cc801fc1b9174bd9f2b528e91d2b3a9f6d8eefa09830245d6fbb77bed7080c7",
+      "origin": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/generation.json",
+      "originSHA256": "2cc801fc1b9174bd9f2b528e91d2b3a9f6d8eefa09830245d6fbb77bed7080c7"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1814141,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            22,
+            1744,
+            868
+          ],
+          "margins": [
+            0,
+            22,
+            30,
+            19
+          ],
+          "occupancy": [
+            0.9830890642615558,
+            0.9537767756482526
+          ],
+          "centerOffset": [
+            -15.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            37,
+            25,
+            1741,
+            861
+          ],
+          "margins": [
+            37,
+            25,
+            33,
+            26
+          ],
+          "occupancy": [
+            0.9605411499436303,
+            0.9425028184892897
+          ],
+          "centerOffset": [
+            2.0,
+            -0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            37,
+            26,
+            1740,
+            860
+          ],
+          "margins": [
+            37,
+            26,
+            34,
+            27
+          ],
+          "occupancy": [
+            0.9599774520856821,
+            0.9402480270574972
+          ],
+          "centerOffset": [
+            1.5,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 5,
+      "opaqueEdge": 0,
+      "components": 138,
+      "outsideLargest": 258,
+      "enclosedTransparent": 2503,
+      "faint": 14909,
+      "possibleMatte": 3213
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "048",
+  "processed": "2026-12-28",
+  "scientificReview": "Reject added upward cheek seam while short mouth remains. Retry with descending jaw.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "revision": 2,
+    "text": "Orange coral hind with blue spots, yellow pectoral and a curved line across its cheek.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "c81aeb0bdba1629de4ebf45e45394734aa7faf40559279a0e6e4bad00ee9eefc",
+    "hashes": [
+      "2538f8eab7c60a924582e3ee962492b0a7ecac26935cee6936e49dcd3fa99f43",
+      "74eedcf9d5e936d6af35fca02579e05545758d7e1fc85b5c53b69da0e954517e"
+    ]
+  }
+}

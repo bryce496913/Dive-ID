@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c0267a5d-9a19-5d13-a166-3cf0947946d1",
+    "assetID": "illus:c0267a5d-9a19-5d13-a166-3cf0947946d1:adult:lateral",
+    "scientificName": "Cephalopholis taeniops",
+    "commonName": "Bluespotted seabass",
+    "master": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/native.png",
+    "nativeSHA256": "64a17c14d41f80bac08359fa6a48b4f8aa6638c9e7dc9b709111d2f5623eac16",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check visibility of spots at thumbnail size, fin edges and jaw angle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+    "generationSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb",
+    "origin": "Reports/IllustrationReview/CX-008/048/c0267a5d-9a19-5d13-a166-3cf0947946d1/generation.json",
+    "originSHA256": "ad587e465249117cd779392f610b5770f5131948d7b455cd18c878905b2264fb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "41e0ab0a2533b2fa4052a57cd86266c1b8a89e243330cfb220b552e5c31e4084",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1759,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/c0267a5d-9a19-5d13-a166-3cf0947946d1-illus-adult-lateral-r1.webp",
+  "bytes": 134756,
+  "format": "webp",
+  "sha256": "cc804d3ab35117f066eeeaa68284b4088a6a47120eca9d2b804abfb7517da62b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          511
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8348294434470377
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          73,
+          974,
+          493
+        ],
+        "margins": [
+          61,
+          73,
+          50,
+          64
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7540394973070018
+        ],
+        "centerOffset": [
+          5.5,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          61,
+          74,
+          974,
+          492
+        ],
+        "margins": [
+          61,
+          74,
+          50,
+          65
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7504488330341114
+        ],
+        "centerOffset": [
+          5.5,
+          4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 274,
+    "outsideLargest": 1785,
+    "enclosedTransparent": 2145,
+    "faint": 5983,
+    "possibleMatte": 3306
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7794,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:23:53.143870+00:00"
+}

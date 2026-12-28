@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 3,
+    "id": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "assetID": "illus:f732a274-9cad-53c1-b200-96fb90a9494a:adult:lateral",
+    "scientificName": "Cephalopholis miniata",
+    "commonName": "Coral hind",
+    "master": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r3/native.png",
+    "nativeSHA256": "3269879b23914c87d38a6a6eeed9668acbb58c3f0093b9c3398198e80c94cd00",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Longer descending jaw below eye replaces r2 upward cheek seam. Specialist review required for contour up to orbit and exact maxilla endpoint. Check spot density and saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r3/generation.json",
+    "generationSHA256": "bea1c6e30fb8c946fadb88da46bebeddcde8e9d126f5eb6ce0efffe488a7b9d6",
+    "origin": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r3/generation.json",
+    "originSHA256": "bea1c6e30fb8c946fadb88da46bebeddcde8e9d126f5eb6ce0efffe488a7b9d6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "21cc31d755b7fa2c740323fc13aa8654ecc41c7906c1f64c63264f0d01fc569b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      33,
+      22,
+      1743,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/f732a274-9cad-53c1-b200-96fb90a9494a-illus-adult-lateral-r3-thumb.webp",
+  "bytes": 12842,
+  "format": "webp",
+  "sha256": "41acd40aa4759117a904daba534298092ce75e1c948fca826424cac96ee89f36",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          247,
+          128
+        ],
+        "margins": [
+          9,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.9296875,
+          0.855072463768116
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          11,
+          245,
+          126
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          244,
+          125
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.8115942028985508
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 13,
+    "enclosedTransparent": 464,
+    "faint": 664,
+    "possibleMatte": 73
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 12.1051,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:25:28.239921+00:00"
+}

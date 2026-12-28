@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b5173597-6ae9-5941-9a76-20df2c7bc93e",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b5173597-6ae9-5941-9a76-20df2c7bc93e",
+    "assetID": "illus:b5173597-6ae9-5941-9a76-20df2c7bc93e:adult:lateral",
+    "scientificName": "Cephalopholis spiloparaea",
+    "commonName": "Strawberry hind",
+    "master": "Reports/IllustrationReview/CX-008/048/b5173597-6ae9-5941-9a76-20df2c7bc93e/native.png",
+    "nativeSHA256": "f87e18f08306c4d66fcc39b6d31d49a73d76a08754af8801ebffe3a97dcd4d3a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check strength of pelvic yellow, jaw length and fleck density against salmon phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/b5173597-6ae9-5941-9a76-20df2c7bc93e/generation.json",
+    "generationSHA256": "db55266f4d5e61bff7e688f0d7ce86ef439dd29d89cc6f56150e5b0f45305032",
+    "origin": "Reports/IllustrationReview/CX-008/048/b5173597-6ae9-5941-9a76-20df2c7bc93e/generation.json",
+    "originSHA256": "db55266f4d5e61bff7e688f0d7ce86ef439dd29d89cc6f56150e5b0f45305032"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2895cd9e948b5f6812b15afbf3423aeb3aa256ccafb1d26b8c883f0ad8d0cef5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/b5173597-6ae9-5941-9a76-20df2c7bc93e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12490,
+  "format": "webp",
+  "sha256": "c07cacc37dd83f9d41a162f7ff67701b6263f31081e6c734076fedb864d40dba",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          14,
+          244,
+          125
+        ],
+        "margins": [
+          15,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          20,
+          242,
+          121
+        ],
+        "margins": [
+          17,
+          20,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7266187050359713
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          21,
+          242,
+          120
+        ],
+        "margins": [
+          17,
+          21,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7122302158273381
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 404,
+    "enclosedTransparent": 447,
+    "faint": 1031,
+    "possibleMatte": 461
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.8695,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:23:52.722874+00:00"
+}
