@@ -19,7 +19,7 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
     }
     struct Fixture: Decodable { let suiteID, provenance: String; let species: [String: [String: [String]]]; let scenarios: [Scenario] }
 
-    struct Turn { let topic, prompt, answer: String; let isWrong: Bool; let rank: Int?; let position: Int; let top: String; let confidence: Double; let shown: Int; let plausible, value: Double }
+    struct Turn { let topic, prompt, answer: String; let isWrong: Bool; let rank: Int?; let position: Int; let top: String; let confidence: Double; let shown: Int; let plausible, value, known: Double }
     struct Outcome {
         let scenario: Scenario
         var initialRank: Int?, initialTop: String, initialConfidence: Double, initialShown: Int
@@ -34,7 +34,7 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
         var finalTop: String { turns.last?.top ?? initialTop }
     }
 
-    static func fixture() throws -> Fixture { try JSONDecoder().decode(Fixture.self, from: Data(contentsOf: TestResources.fixture(named: "GuidedScenarios.v1"))) }
+    static func fixture(_ name: String = "GuidedScenarios.v1") throws -> Fixture { try JSONDecoder().decode(Fixture.self, from: Data(contentsOf: TestResources.fixture(named: name))) }
 
     /// What the simulated diver says.
     static func reply(_ question: RefinementQuestion, _ scenario: Scenario, _ truth: [String: [String]]) -> (RefinementAnswer, isWrong: Bool) {
@@ -45,8 +45,8 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
         return (question.offersSomethingElse ? .somethingElse : .notSure, false)
     }
 
-    static func run(_ scenario: Scenario, truth: [String: [String]], pack: OfflineIdentificationPack, limit: Int = GuidedIdentificationSession.questionLimit) async throws -> (outcome: Outcome, session: GuidedIdentificationSession) {
-        let engine = EvidenceIdentificationEngine(), target = pack.profiles.first { $0.scientificName == scenario.species }?.id
+    static func run(_ scenario: Scenario, truth: [String: [String]], pack: OfflineIdentificationPack, limit: Int = GuidedIdentificationSession.questionLimit, engine: EvidenceIdentificationEngine = .init()) async throws -> (outcome: Outcome, session: GuidedIdentificationSession) {
+        let target = pack.profiles.first { $0.scientificName == scenario.species }?.id
         func search(_ refinement: SearchRefinement?) async throws -> (GuidedIdentificationSession.Results, Double, Int) {
             let start = ContinuousClock.now
             let (trace, guidance) = try await engine.guidedTrace(description: scenario.description, refinement: refinement, pack: pack)
@@ -76,7 +76,7 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
             XCTAssertTrue(session.update(results, for: wanted))
             outcome.questionMs.append(ms); outcome.finalPosition = position
             outcome.turns.append(Turn(topic: question.topic.rawValue, prompt: question.prompt, answer: session.answers.last!.text, isWrong: isWrong, rank: rank(results.matches), position: position,
-                top: results.matches.first?.species.commonName ?? "none", confidence: results.matches.first?.score ?? 0, shown: results.matches.count, plausible: plausible, value: question.value))
+                top: results.matches.first?.species.commonName ?? "none", confidence: results.matches.first?.score ?? 0, shown: results.matches.count, plausible: plausible, value: question.value, known: question.known))
         }
         outcome.taps = taps
         outcome.stop = session.stop?.rawValue ?? ""
@@ -153,14 +153,14 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
         try JSONSerialization.data(withJSONObject: report, options: [.sortedKeys]).write(to: URL(fileURLWithPath: path))
     }
 
-    private static func text(_ outcome: Outcome) -> String {
+    static func text(_ outcome: Outcome) -> String {
         var lines = ["\(outcome.scenario.id) “\(outcome.scenario.description)” → \(outcome.scenario.species ?? "-") | start #\(outcome.initialRank.map(String.init) ?? "-") (of all \(outcome.initialPosition)) top \(outcome.initialTop) \(String(format: "%.2f", outcome.initialConfidence))"]
         lines += outcome.turns.map { "    \($0.prompt) \($0.answer)\($0.isWrong ? " (wrong)" : "") [\(String(format: "%.2f", $0.value)) bits, \(String(format: "%.0f", $0.plausible)) plausible] → #\($0.position) top \($0.top) \(String(format: "%.2f", $0.confidence)) (\($0.shown))" }
         lines.append("    stop \(outcome.stop), position \(outcome.initialPosition) → \(outcome.finalPosition)")
         return lines.joined(separator: "\n")
     }
 
-    private static func json(_ outcome: Outcome) -> [String: Any] {
+    static func json(_ outcome: Outcome) -> [String: Any] {
         func optional(_ value: Int?) -> Any { value.map { $0 as Any } ?? NSNull() }
         func round(_ value: Double) -> Double { (value * 1000).rounded() / 1000 }
         return ["id": outcome.scenario.id, "description": outcome.scenario.description, "species": outcome.scenario.species ?? "", "tags": outcome.scenario.tags,
