@@ -15,3 +15,9 @@ morphology before changing any values.
 
 See research-holds.json for photo IDs. School overlap and fin posture
 limit certainty. All four held. No source edits.
+
+Batch 054 adds Lutjanus quinquelineatus (8efd4937-5f3b-515e-8ea1-947d1be5862c).
+The held specimen has a distinct central tail notch despite truncate in
+the record. Confirm phase and fin posture. This batch also includes
+forked and emarginate values in other Lutjanus records, so check each
+species independently.
