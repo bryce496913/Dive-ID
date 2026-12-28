@@ -30,7 +30,7 @@ struct GuidedIdentificationSession: Sendable {
         let matchCount: Int
     }
 
-    /// "Add Details" answers of this search. Fixed: adding details starts a new search.
+    /// "Add Details" answers and visual choices of this search. Fixed: changing them starts a new search.
     let details: SearchRefinement
     let limit: Int
     private(set) var answers: [GuidedAnswer]
@@ -53,7 +53,7 @@ struct GuidedIdentificationSession: Sendable {
     private var latest: (topic: RefinementTopic, response: RefinementAnswer)?
 
     init(refinement: SearchRefinement?, results: Results, limit: Int = questionLimit) {
-        details = SearchRefinement(answers: refinement?.answers ?? [:])
+        details = SearchRefinement(answers: refinement?.answers ?? [:], visual: refinement?.visual)
         answers = refinement?.guided ?? []
         current = results
         original = answers.isEmpty ? results : nil

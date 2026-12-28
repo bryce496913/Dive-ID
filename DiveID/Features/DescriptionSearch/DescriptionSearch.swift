@@ -235,7 +235,7 @@ private struct ClueGuide: View {
 }
 
 /// Lays its children out in rows, wrapping to the next row when one is full.
-private struct FlowLayout: Layout {
+struct FlowLayout: Layout {
     var spacing: CGFloat
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {

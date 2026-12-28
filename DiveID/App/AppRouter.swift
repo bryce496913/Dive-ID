@@ -3,6 +3,7 @@ import Foundation
 
 enum AppRoute: Hashable {
     case descriptionSearch
+    case visualIdentification
     case photoIdentification
     case identificationResults(sessionID: UUID)
     case speciesDetail(Species, IdentificationMatch?)
@@ -36,6 +37,10 @@ final class AppRouter {
     @ObservationIgnored private var sessionUpdateTask: Task<Void, Never>?
     /// One field guide per visit, shared by its group screens; dropped when the guide closes.
     @ObservationIgnored private var fieldGuide: FieldGuideViewModel?
+    /// One visual builder per visit, kept behind the results and species pages it opens.
+    @ObservationIgnored private var visualSession: VisualIdentificationSession?
+    /// What the next builder starts from, when it is opened from a written search.
+    @ObservationIgnored private var visualStart: (note: String, refinement: SearchRefinement)?
     /// One Dive Log per visit, shared by its dive pages; dropped when the log closes.
     @ObservationIgnored private var diveLog: DiveLogViewModel?
 
@@ -71,6 +76,36 @@ final class AppRouter {
         return model
     }
 
+    func visualSession(service: any MarineLifeIdentificationService, catalog: any MarineSpeciesCatalogRepository,
+                       regionRepository: any SelectedDiveRegionRepository) -> VisualIdentificationSession {
+        if let visualSession { return visualSession }
+        let session = VisualIdentificationSession(note: visualStart?.note ?? "", refinement: visualStart?.refinement ?? SearchRefinement(), sessionStore: sessionStore,
+                                                  service: service, catalog: catalog, regionRepository: regionRepository)
+        visualStart = nil
+        visualSession = session
+        return session
+    }
+
+    /// Opens the builder for the search on screen: back to it when the search came from there, and
+    /// otherwise a new one that starts from what was written and answered.
+    func editVisualDescription(note: String, refinement: SearchRefinement) {
+        if let index = path.lastIndex(of: .visualIdentification) { path.removeSubrange((index + 1)...); return }
+        visualStart = (note, refinement)
+        path.append(.visualIdentification)
+    }
+
+    /// Answers given on a results page belong to the visit, so the builder takes them back when
+    /// the page it opened is left.
+    private func returnToBuilder(from previous: [AppRoute]) {
+        guard let visualSession, path.last == .visualIdentification, let start = previous.lastIndex(of: .visualIdentification), path.count == start + 1 else { return }
+        let left = previous[(start + 1)...].compactMap { if case .identificationResults(let id) = $0 { return id }; return nil as UUID? }
+        guard let id = left.last, let model = resultsModels[id], model.request != nil else { return }
+        var answers = model.currentRefinement
+        // Details added on a page the diver then went back from still count, as "Add Details" shows them.
+        if !model.isRefined, let latest = latestRefinements[id] { answers.answers = latest.answers }
+        visualSession.takeBack(answers)
+    }
+
     func fieldGuideModel(catalog: any MarineSpeciesCatalogRepository) -> FieldGuideViewModel {
         if let fieldGuide { return fieldGuide }
         let model = FieldGuideViewModel(catalog: catalog)
@@ -96,6 +131,8 @@ final class AppRouter {
     }
 
     private func reconcileSessions(previous: [AppRoute]) {
+        returnToBuilder(from: previous)
+        if !path.contains(.visualIdentification) { visualSession?.cancel(); visualSession = nil }
         if !path.contains(.fieldGuide) { fieldGuide = nil }
         if !path.contains(.savedIdentifications) { diveLog = nil }
         let active = Self.sessions(in: path)

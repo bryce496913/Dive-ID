@@ -37,6 +37,7 @@ enum IdentificationDiagnostics {
         var lines = ["Follow-up: \(String(format: "%.1f", guidance.plausible)) species still plausible"]
         if let question = guidance.question { lines.append("Next: \(question.topic.rawValue), worth the most") }
         if let stop = session?.stop ?? guidance.stop { lines.append("Stopped: \(stop.rawValue)") }
+        for line in refinement?.visual?.choices ?? [] { lines.append("Chosen: \(line.section.title): \(line.text)\(line.isSetAside ? " (set aside)" : "")") }
         for answer in refinement?.guided ?? [] {
             lines.append("Answer: \(answer.summaryLine)\(answer.isCorrection ? " (correction)" : "")\(answer.refinementTopic.map(guidance.setAside.contains) == true ? " (set aside)" : "")")
         }

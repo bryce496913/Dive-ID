@@ -1,0 +1,5996 @@
+{
+  "provenance" : "Written by an agent for CC-007C on 2026-12-28, before the builder was run. No diver chose these. Expected animals and answers come from general field-guide knowledge, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+  "schemaVersion" : 1,
+  "suites" : [
+    {
+      "cases" : 75,
+      "results" : [
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Blue",
+            "Colours: Tail: Yellow",
+            "Markings: Black blotches"
+          ],
+          "expected" : [
+            "Paracanthurus hepatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.57,
+              "name" : "Palette surgeonfish",
+              "scientificName" : "Paracanthurus hepatus"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Bumpnose trevally",
+              "scientificName" : "Atropus hedlandensis"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Variable-lined fusilier",
+              "scientificName" : "Caesio varilineata"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d01",
+          "initial" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Painted sweetlips",
+              "scientificName" : "Diagramma pictum"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Palette surgeonfish",
+              "scientificName" : "Paracanthurus hepatus"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Bumpnose trevally",
+              "scientificName" : "Atropus hedlandensis"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Orange",
+            "Markings: White vertical bars (two or three)",
+            "Where it was: Coral reef"
+          ],
+          "expected" : [
+            "Amphiprion ocellaris",
+            "Amphiprion percula"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.43,
+              "name" : "Clown anemonefish",
+              "scientificName" : "Amphiprion ocellaris"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Orange clownfish",
+              "scientificName" : "Amphiprion percula"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Orangefin anemonefish",
+              "scientificName" : "Amphiprion chrysopterus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d02",
+          "initial" : [
+            {
+              "confidence" : 0.43,
+              "name" : "Clown anemonefish",
+              "scientificName" : "Amphiprion ocellaris"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Orange clownfish",
+              "scientificName" : "Amphiprion percula"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Orangefin anemonefish",
+              "scientificName" : "Amphiprion chrysopterus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Like a box",
+            "Colours: Body: Yellow",
+            "Markings: Black spots"
+          ],
+          "expected" : [
+            "Ostracion cubicum"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.36,
+              "name" : "Yellow boxfish",
+              "scientificName" : "Ostracion cubicum"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Bluespotted boxfish",
+              "scientificName" : "Ostracion immaculatum"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Scarlet frogfish",
+              "scientificName" : "Abantennarius coccineus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d03",
+          "initial" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Yellow boxfish",
+              "scientificName" : "Ostracion cubicum"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Scrawled cowfish",
+              "scientificName" : "Acanthostracion quadricornis"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Spotted trunkfish",
+              "scientificName" : "Lactophrys bicaudalis"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef",
+            "box"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Black",
+              "question" : "What colour was its tail?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?",
+              "rank" : 5
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Black and white",
+            "Features: Long trailing fin"
+          ],
+          "expected" : [
+            "Zanclus cornutus",
+            "Heniochus acuminatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Blackstriped angelfish",
+              "scientificName" : "Genicanthus lamarck"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Moontail bullseye",
+              "scientificName" : "Priacanthus hamrur"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "French Angelfish",
+              "scientificName" : "Pomacanthus paru"
+            }
+          ],
+          "finalRank" : 5,
+          "id" : "d04",
+          "initial" : [
+            {
+              "confidence" : 0.41,
+              "name" : "Spotted prawn-goby",
+              "scientificName" : "Amblyeleotris guttata"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Filament-finned prawn-goby",
+              "scientificName" : "Stonogobiops nematodes"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Pennant coralfish",
+              "scientificName" : "Heniochus acuminatus"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the stripes?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Up and down",
+              "question" : "Which way did the stripes run?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Small tufts or tentacles",
+              "question" : "Was there anything on its head?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Red and white",
+            "Markings: Stripes",
+            "Features: Long spines"
+          ],
+          "expected" : [
+            "Pterois volitans",
+            "Pterois miles"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.61,
+              "name" : "Red Lionfish",
+              "scientificName" : "Pterois volitans"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Plaintail turkeyfish",
+              "scientificName" : "Pterois russelii"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Devil firefish",
+              "scientificName" : "Pterois miles"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d05",
+          "initial" : [
+            {
+              "confidence" : 0.45,
+              "name" : "Red Lionfish",
+              "scientificName" : "Pterois volitans"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Blackbar soldierfish",
+              "scientificName" : "Myripristis jacobus"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Hawaiian squirrelfish",
+              "scientificName" : "Sargocentron xantherythrum"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef",
+            "spines"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Green",
+            "Features: Hump on the forehead",
+            "Features: Thick lips",
+            "Size: About 1 metre"
+          ],
+          "expected" : [
+            "Cheilinus undulatus",
+            "Bolbometopon muricatum"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.66,
+              "name" : "Humphead wrasse",
+              "scientificName" : "Cheilinus undulatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Clown coris",
+              "scientificName" : "Coris aygula"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Green humphead parrotfish",
+              "scientificName" : "Bolbometopon muricatum"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d06",
+          "initial" : [
+            {
+              "confidence" : 0.63,
+              "name" : "Humphead wrasse",
+              "scientificName" : "Cheilinus undulatus"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Clown coris",
+              "scientificName" : "Coris aygula"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "Green humphead parrotfish",
+              "scientificName" : "Bolbometopon muricatum"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "reef",
+            "large"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Yellow",
+            "Features: Long, pointed nose"
+          ],
+          "expected" : [
+            "Forcipiger flavissimus",
+            "Forcipiger longirostris"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.49,
+              "name" : "Forcepsfish",
+              "scientificName" : "Forcipiger flavissimus"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Longnose butterflyfish",
+              "scientificName" : "Forcipiger longirostris"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Sailfin tang",
+              "scientificName" : "Zebrasoma velifer"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d07",
+          "initial" : [
+            {
+              "confidence" : 0.37,
+              "name" : "Forcepsfish",
+              "scientificName" : "Forcipiger flavissimus"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Longnose butterflyfish",
+              "scientificName" : "Forcipiger longirostris"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Bird wrasse",
+              "scientificName" : "Gomphosus varius"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "reef",
+            "snout"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What colour was its tail?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Yellow",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Tall and thin, like a plate",
+            "Colours: Body: Yellow"
+          ],
+          "expected" : [
+            "Zebrasoma flavescens"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Atlantic Blue Tang",
+              "scientificName" : "Acanthurus coeruleus"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Doubleband surgeonfish",
+              "scientificName" : "Acanthurus tennentii"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Pink maomao",
+              "scientificName" : "Caprodon longimanus"
+            }
+          ],
+          "id" : "d08",
+          "initial" : [
+            {
+              "confidence" : 0.19,
+              "name" : "Atlantic Blue Tang",
+              "scientificName" : "Acanthurus coeruleus"
+            },
+            {
+              "confidence" : 0.12,
+              "name" : "Queen Angelfish",
+              "scientificName" : "Holacanthus ciliaris"
+            },
+            {
+              "confidence" : 0.12,
+              "name" : "Scrawled Filefish",
+              "scientificName" : "Aluterus scriptus"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Black",
+            "Markings: White spots, belly"
+          ],
+          "expected" : [
+            "Balistoides conspicillum"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Clown triggerfish",
+              "scientificName" : "Balistoides conspicillum"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "White-streaked grouper",
+              "scientificName" : "Epinephelus ongus"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Snubnose grouper",
+              "scientificName" : "Epinephelus macrospilos"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d09",
+          "initial" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Clown triggerfish",
+              "scientificName" : "Balistoides conspicillum"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Scamp",
+              "scientificName" : "Mycteroperca phenax"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Blackspot shrimpgoby",
+              "scientificName" : "Cryptocentrus nigrocellatus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What colour was its tail?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Four to six",
+              "question" : "About how many stripes were there?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 5
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Yellow",
+            "Markings: White and blue vertical bars",
+            "Where it was: Coral reef"
+          ],
+          "expected" : [
+            "Pygoplites diacanthus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.46,
+              "name" : "Four-banded butterflyfish",
+              "scientificName" : "Chaetodon hoefleri"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "French Angelfish",
+              "scientificName" : "Pomacanthus paru"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Sixbar angelfish",
+              "scientificName" : "Pomacanthus sexstriatus"
+            }
+          ],
+          "finalRank" : 5,
+          "id" : "d10",
+          "initial" : [
+            {
+              "confidence" : 0.34,
+              "name" : "Twoband anemonefish",
+              "scientificName" : "Amphiprion bicinctus"
+            },
+            {
+              "confidence" : 0.22,
+              "name" : "Queen Angelfish",
+              "scientificName" : "Holacanthus ciliaris"
+            },
+            {
+              "confidence" : 0.22,
+              "name" : "Darkfin hind",
+              "scientificName" : "Cephalopholis urodeta"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What colour was its tail?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 4
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "More than six",
+              "question" : "About how many stripes were there?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 3
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Blue",
+            "Markings: Yellow horizontal stripes"
+          ],
+          "expected" : [
+            "Pomacanthus imperator"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.55,
+              "name" : "Yellow-striped sweetlips",
+              "scientificName" : "Plectorhinchus chrysotaenia"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Brassy chub",
+              "scientificName" : "Kyphosus vaigiensis"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Emperor angelfish",
+              "scientificName" : "Pomacanthus imperator"
+            }
+          ],
+          "finalRank" : 3,
+          "id" : "d11",
+          "initial" : [
+            {
+              "confidence" : 0.35,
+              "name" : "Greater amberjack",
+              "scientificName" : "Seriola dumerili"
+            },
+            {
+              "confidence" : 0.35,
+              "name" : "Lined surgeonfish",
+              "scientificName" : "Acanthurus lineatus"
+            },
+            {
+              "confidence" : 0.35,
+              "name" : "Yellowtail amberjack",
+              "scientificName" : "Seriola lalandi"
+            }
+          ],
+          "initialRank" : 10,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?"
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 7
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Tall and thin, like a plate",
+            "Colours: Body: White",
+            "Markings: Black eye-like spot (one), near the tail"
+          ],
+          "expected" : [
+            "Chaetodon capistratus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.57,
+              "name" : "Pacific double-saddle butterflyfish",
+              "scientificName" : "Chaetodon ulietensis"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Spot-tail butterflyfish",
+              "scientificName" : "Chaetodon ocellicaudus"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Millet butterflyfish",
+              "scientificName" : "Chaetodon miliaris"
+            }
+          ],
+          "finalRank" : 7,
+          "id" : "d12",
+          "initial" : [
+            {
+              "confidence" : 0.52,
+              "name" : "Pacific double-saddle butterflyfish",
+              "scientificName" : "Chaetodon ulietensis"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Blackspot sergeant",
+              "scientificName" : "Abudefduf sordidus"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Spot-tail butterflyfish",
+              "scientificName" : "Chaetodon ocellicaudus"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "pattern",
+            "lookalike"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "White",
+              "question" : "What colour was its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Yellow",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Tall and thin, like a plate",
+            "Colours: Body: Blue",
+            "Colours: Head: Black"
+          ],
+          "expected" : [
+            "Acanthurus leucosternon"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.48,
+              "name" : "Powderblue surgeonfish",
+              "scientificName" : "Acanthurus leucosternon"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "Sixbar angelfish",
+              "scientificName" : "Pomacanthus sexstriatus"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "Dot-dash grouper",
+              "scientificName" : "Epinephelus poecilonotus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d13",
+          "initial" : [
+            {
+              "confidence" : 0.37,
+              "name" : "Longnose trevally",
+              "scientificName" : "Platycaranx chrysophrys"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Powderblue surgeonfish",
+              "scientificName" : "Acanthurus leucosternon"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Melon butterflyfish",
+              "scientificName" : "Chaetodon trifasciatus"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts",
+            "lookalike"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its head?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Markings: Blue and yellow horizontal stripes (more than six)"
+          ],
+          "expected" : [
+            "Acanthurus lineatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.38,
+              "name" : "Lined surgeonfish",
+              "scientificName" : "Acanthurus lineatus"
+            },
+            {
+              "confidence" : 0.35,
+              "name" : "Yellow-striped sweetlips",
+              "scientificName" : "Plectorhinchus chrysotaenia"
+            },
+            {
+              "confidence" : 0.35,
+              "name" : "Brassy chub",
+              "scientificName" : "Kyphosus vaigiensis"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d14",
+          "initial" : [
+            {
+              "confidence" : 0.28,
+              "name" : "Brassy chub",
+              "scientificName" : "Kyphosus vaigiensis"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Lane snapper",
+              "scientificName" : "Lutjanus synagris"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Dory snapper",
+              "scientificName" : "Lutjanus fulviflamma"
+            }
+          ],
+          "initialRank" : 8,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Tall and thin, like a plate",
+            "Colours: Tail: Orange",
+            "Features: Sharp blade by the tail"
+          ],
+          "expected" : [
+            "Naso lituratus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.59,
+              "name" : "Bluespine unicornfish",
+              "scientificName" : "Naso unicornis"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Orangespine unicornfish",
+              "scientificName" : "Naso lituratus"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Orange-lined triggerfish",
+              "scientificName" : "Balistapus undulatus"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d15",
+          "initial" : [
+            {
+              "confidence" : 0.56,
+              "name" : "Bluespine unicornfish",
+              "scientificName" : "Naso unicornis"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Orange-lined triggerfish",
+              "scientificName" : "Balistapus undulatus"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Achilles tang",
+              "scientificName" : "Acanthurus achilles"
+            }
+          ],
+          "initialRank" : 4,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Features: Horns",
+            "Size: Arm length"
+          ],
+          "expected" : [
+            "Naso unicornis"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.53,
+              "name" : "Bluespine unicornfish",
+              "scientificName" : "Naso unicornis"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Spotted unicornfish",
+              "scientificName" : "Naso brevirostris"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Humpback unicornfish",
+              "scientificName" : "Naso brachycentron"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d16",
+          "initial" : [
+            {
+              "confidence" : 0.47,
+              "name" : "Whitemargin unicornfish",
+              "scientificName" : "Naso annulatus"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Bluespine unicornfish",
+              "scientificName" : "Naso unicornis"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Leopard moray eel",
+              "scientificName" : "Enchelycore pardalis"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Rounded",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Red",
+            "Markings: Blue spots (lots, all over)"
+          ],
+          "expected" : [
+            "Cephalopholis miniata"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Coral hind",
+              "scientificName" : "Cephalopholis miniata"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Halfmoon grouper",
+              "scientificName" : "Epinephelus rivulatus"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Darkfin hind",
+              "scientificName" : "Cephalopholis urodeta"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d17",
+          "initial" : [
+            {
+              "confidence" : 0.28,
+              "name" : "Yellow-edged lyretail",
+              "scientificName" : "Variola louti"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Coney",
+              "scientificName" : "Cephalopholis fulva"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Sixblotch hind",
+              "scientificName" : "Cephalopholis sexmaculata"
+            }
+          ],
+          "initialRank" : 7,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Yellow",
+              "question" : "What colour was its tail?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Four to six",
+              "question" : "About how many stripes were there?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 7
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Yellow",
+            "Markings: Blue horizontal stripes",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Lutjanus kasmira"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Panama porkfish",
+              "scientificName" : "Anisotremus taeniatus"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Ribboned sweetlips",
+              "scientificName" : "Plectorhinchus polytaenia"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Yellow-striped sweetlips",
+              "scientificName" : "Plectorhinchus chrysotaenia"
+            }
+          ],
+          "finalRank" : 7,
+          "id" : "d18",
+          "initial" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Common bluestripe snapper",
+              "scientificName" : "Lutjanus kasmira"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Lined surgeonfish",
+              "scientificName" : "Acanthurus lineatus"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Five-lined snapper",
+              "scientificName" : "Lutjanus quinquelineatus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern",
+            "lookalike"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?"
+            },
+            {
+              "answer" : "Up to the length of my arm",
+              "question" : "About how long was it?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: White",
+            "Markings: Red vertical bars (two or three)"
+          ],
+          "expected" : [
+            "Lutjanus sebae"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Pastel ringwrasse",
+              "scientificName" : "Hologymnosus doliatus"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Carolines parrotfish",
+              "scientificName" : "Calotomus carolinus"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Duskytail grouper",
+              "scientificName" : "Epinephelus bleekeri"
+            }
+          ],
+          "id" : "d19",
+          "initial" : [
+            {
+              "confidence" : 0.35,
+              "name" : "Pastel ringwrasse",
+              "scientificName" : "Hologymnosus doliatus"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Copperband butterflyfish",
+              "scientificName" : "Chelmon rostratus"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Dwarf hawkfish",
+              "scientificName" : "Cirrhitichthys falco"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "About how many stripes were there?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Yellow",
+            "Markings: Black vertical bars, head"
+          ],
+          "expected" : [
+            "Anisotremus virginicus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Silver moony",
+              "scientificName" : "Monodactylus argenteus"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Convict surgeonfish",
+              "scientificName" : "Acanthurus triostegus"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "Bluelashed butterflyfish",
+              "scientificName" : "Chaetodon bennetti"
+            }
+          ],
+          "id" : "d20",
+          "initial" : [
+            {
+              "confidence" : 0.46,
+              "name" : "Silver moony",
+              "scientificName" : "Monodactylus argenteus"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Convict surgeonfish",
+              "scientificName" : "Acanthurus triostegus"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Bluelashed butterflyfish",
+              "scientificName" : "Chaetodon bennetti"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Spots",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the spots?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Long and slender",
+            "Colours: Body: Silver",
+            "Features: Obvious teeth",
+            "Size: About 1 metre"
+          ],
+          "expected" : [
+            "Sphyraena barracuda"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.53,
+              "name" : "Great Barracuda",
+              "scientificName" : "Sphyraena barracuda"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Humphead wrasse",
+              "scientificName" : "Cheilinus undulatus"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Paintspotted moray",
+              "scientificName" : "Gymnothorax pictus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d21",
+          "initial" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Great Barracuda",
+              "scientificName" : "Sphyraena barracuda"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "Humphead wrasse",
+              "scientificName" : "Cheilinus undulatus"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "Manytooth conger",
+              "scientificName" : "Conger triporiceps"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "shape"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Long and slender",
+            "Features: Mouth like a tube",
+            "Size: About 1 metre"
+          ],
+          "expected" : [
+            "Fistularia commersonii"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.49,
+              "name" : "Bluespotted cornetfish",
+              "scientificName" : "Fistularia commersonii"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Trumpet emperor",
+              "scientificName" : "Lethrinus miniatus"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Red cornetfish",
+              "scientificName" : "Fistularia petimba"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d22",
+          "initial" : [
+            {
+              "confidence" : 0.48,
+              "name" : "Bluespotted cornetfish",
+              "scientificName" : "Fistularia commersonii"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Red cornetfish",
+              "scientificName" : "Fistularia petimba"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Cornetfish",
+              "scientificName" : "Fistularia tabacaria"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "shape"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: White",
+            "Markings: Yellow horizontal stripes (one)",
+            "Features: Whiskers"
+          ],
+          "expected" : [
+            "Mulloidichthys martinicus",
+            "Mulloidichthys vanicolensis"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Yellowstripe goatfish",
+              "scientificName" : "Mulloidichthys flavolineatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Yellowfin goatfish",
+              "scientificName" : "Mulloidichthys vanicolensis"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Yellowband goatfish",
+              "scientificName" : "Parupeneus chrysopleuron"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d23",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Yellowstripe goatfish",
+              "scientificName" : "Mulloidichthys flavolineatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Yellowfin goatfish",
+              "scientificName" : "Mulloidichthys vanicolensis"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Striped goatfish",
+              "scientificName" : "Upeneus vittatus"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Spots",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the spots?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Round, like a ball",
+            "Features: Puffed itself up",
+            "Features: Long spines"
+          ],
+          "expected" : [
+            "Diodon hystrix",
+            "Diodon holocanthus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Longspined porcupinefish",
+              "scientificName" : "Diodon holocanthus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Spotbase burrfish",
+              "scientificName" : "Cyclichthys spilostylus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Birdbeak burrfish",
+              "scientificName" : "Cyclichthys orbicularis"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d24",
+          "initial" : [
+            {
+              "confidence" : 0.56,
+              "name" : "Spotted porcupinefish",
+              "scientificName" : "Diodon hystrix"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Spotfin burrfish",
+              "scientificName" : "Chilomycterus reticulatus"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Black-blotched porcupinefish",
+              "scientificName" : "Diodon liturosus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What colour was its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Long and pointed",
+              "question" : "What was its nose like?",
+              "rank" : 3
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 4
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Round, like a ball",
+            "Colours: Body: White",
+            "Markings: Black saddles",
+            "Size: Finger length"
+          ],
+          "expected" : [
+            "Canthigaster valentini"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Magnificent rabbitfish",
+              "scientificName" : "Siganus magnificus"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Copperband butterflyfish",
+              "scientificName" : "Chelmon rostratus"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "False puffer",
+              "scientificName" : "Paraluteres prionurus"
+            }
+          ],
+          "finalRank" : 4,
+          "id" : "d25",
+          "initial" : [
+            {
+              "confidence" : 0.45,
+              "name" : "Valentin's sharpnose puffer",
+              "scientificName" : "Canthigaster valentini"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Pacific double-saddle butterflyfish",
+              "scientificName" : "Chaetodon ulietensis"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Blackwedged butterflyfish",
+              "scientificName" : "Chaetodon falcula"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Like a box",
+            "Colours: Body: Yellow",
+            "Features: Horns"
+          ],
+          "expected" : [
+            "Lactoria cornuta"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Longhorn cowfish",
+              "scientificName" : "Lactoria cornuta"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Scrawled cowfish",
+              "scientificName" : "Acanthostracion quadricornis"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Thornback cowfish",
+              "scientificName" : "Lactoria fornasini"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d26",
+          "initial" : [
+            {
+              "confidence" : 0.55,
+              "name" : "Longhorn cowfish",
+              "scientificName" : "Lactoria cornuta"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Scrawled cowfish",
+              "scientificName" : "Acanthostracion quadricornis"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "Thornback cowfish",
+              "scientificName" : "Lactoria fornasini"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "box"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Patches or blotches",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 8
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?",
+              "rank" : 8
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Lumpy, like a rock",
+            "Colours: Body: Brown",
+            "Behaviour: Resting or keeping still"
+          ],
+          "expected" : [
+            "Synanceia verrucosa"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.37,
+              "name" : "Broadbarred firefish",
+              "scientificName" : "Pteropterus antennatus"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Papuan scorpionfish",
+              "scientificName" : "Scorpaenopsis papuensis"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Bearded scorpionfish",
+              "scientificName" : "Scorpaenopsis barbata"
+            }
+          ],
+          "finalRank" : 8,
+          "id" : "d27",
+          "initial" : [
+            {
+              "confidence" : 0.28,
+              "name" : "Broadbarred firefish",
+              "scientificName" : "Pteropterus antennatus"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Radial firefish",
+              "scientificName" : "Pteropterus radiatus"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Leaf scorpionfish",
+              "scientificName" : "Taenianotus triacanthus"
+            }
+          ],
+          "initialRank" : 9,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "shape",
+            "camouflage"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Forked",
+              "question" : "What shape was the end of its tail?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Red",
+            "Features: Large eyes"
+          ],
+          "expected" : [
+            "Priacanthus hamrur"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.47,
+              "name" : "Sabre squirrelfish",
+              "scientificName" : "Sargocentron spiniferum"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Redcoat",
+              "scientificName" : "Sargocentron rubrum"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Lattice soldierfish",
+              "scientificName" : "Myripristis violacea"
+            }
+          ],
+          "id" : "d28",
+          "initial" : [
+            {
+              "confidence" : 0.36,
+              "name" : "Blackbar soldierfish",
+              "scientificName" : "Myripristis jacobus"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Longfinned bullseye",
+              "scientificName" : "Cookeolus japonicus"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Atlantic bigeye",
+              "scientificName" : "Priacanthus arenatus"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 2
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Yellow",
+            "Colours: Head: Black"
+          ],
+          "expected" : [
+            "Siganus vulpinus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.41,
+              "name" : "Sixbar angelfish",
+              "scientificName" : "Pomacanthus sexstriatus"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Foxface",
+              "scientificName" : "Siganus vulpinus"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Forcepsfish",
+              "scientificName" : "Forcipiger flavissimus"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d29",
+          "initial" : [
+            {
+              "confidence" : 0.29,
+              "name" : "Forcepsfish",
+              "scientificName" : "Forcipiger flavissimus"
+            },
+            {
+              "confidence" : 0.29,
+              "name" : "Foxface",
+              "scientificName" : "Siganus vulpinus"
+            },
+            {
+              "confidence" : 0.29,
+              "name" : "Blueside wrasse",
+              "scientificName" : "Cirrhilabrus cyanopleura"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Long and slender",
+            "Colours: Body: Blue",
+            "Markings: Black horizontal stripes (one)",
+            "Behaviour: Cleaning another animal"
+          ],
+          "expected" : [
+            "Labroides dimidiatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.59,
+              "name" : "Bluestriped fangblenny",
+              "scientificName" : "Plagiotremus rhinorhynchos"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "Bluestreak cleaner wrasse",
+              "scientificName" : "Labroides dimidiatus"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "False cleanerfish",
+              "scientificName" : "Aspidontus taeniatus"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d30",
+          "initial" : [
+            {
+              "confidence" : 0.53,
+              "name" : "Bluestriped fangblenny",
+              "scientificName" : "Plagiotremus rhinorhynchos"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Bluestreak cleaner wrasse",
+              "scientificName" : "Labroides dimidiatus"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "False cleanerfish",
+              "scientificName" : "Aspidontus taeniatus"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "colour-parts",
+            "lookalike"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Long and slender",
+              "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: White and red",
+            "Features: Tall back fin",
+            "Behaviour: Hovering"
+          ],
+          "expected" : [
+            "Nemateleotris magnifica"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Fire goby",
+              "scientificName" : "Nemateleotris magnifica"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "Blackfin dartfish",
+              "scientificName" : "Ptereleotris evides"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Blacktail goby",
+              "scientificName" : "Ptereleotris heteroptera"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d31",
+          "initial" : [
+            {
+              "confidence" : 0.46,
+              "name" : "Threadfin cardinalfish",
+              "scientificName" : "Zoramia leptacanthus"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Splittail bass",
+              "scientificName" : "Hemanthias peruanus"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Fire goby",
+              "scientificName" : "Nemateleotris magnifica"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "White",
+              "question" : "What was the main colour of its body?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the stripes?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 3
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Markings: Diagonal stripes"
+          ],
+          "expected" : [
+            "Rhinecanthus aculeatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.27,
+              "name" : "White grouper",
+              "scientificName" : "Epinephelus aeneus"
+            },
+            {
+              "confidence" : 0.27,
+              "name" : "Yellowbanded sweetlips",
+              "scientificName" : "Plectorhinchus lineatus"
+            },
+            {
+              "confidence" : 0.27,
+              "name" : "White-banded triggerfish",
+              "scientificName" : "Rhinecanthus aculeatus"
+            }
+          ],
+          "finalRank" : 3,
+          "id" : "d32",
+          "initial" : [
+
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?"
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Blue",
+            "Colours: Tail: Yellow",
+            "Size: Finger length"
+          ],
+          "expected" : [
+            "Chrysiptera parasema"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.45,
+              "name" : "Blacktail goby",
+              "scientificName" : "Ptereleotris heteroptera"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Regal demoiselle",
+              "scientificName" : "Neopomacentrus cyanomos"
+            },
+            {
+              "confidence" : 0.44,
+              "name" : "Yellowback anthias",
+              "scientificName" : "Mirolabrichthys evansi"
+            }
+          ],
+          "id" : "d33",
+          "initial" : [
+            {
+              "confidence" : 0.38,
+              "name" : "Blacktail goby",
+              "scientificName" : "Ptereleotris heteroptera"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Bicolor angelfish",
+              "scientificName" : "Centropyge bicolor"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Regal demoiselle",
+              "scientificName" : "Neopomacentrus cyanomos"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "colour-parts",
+            "lookalike"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Long and slender",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Green",
+            "Markings: Orange spots",
+            "Features: Long, pointed nose"
+          ],
+          "expected" : [
+            "Oxymonacanthus longirostris"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.53,
+              "name" : "Ornate pipefish",
+              "scientificName" : "Halicampus macrorhynchus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Harlequin filefish",
+              "scientificName" : "Oxymonacanthus longirostris"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Bird wrasse",
+              "scientificName" : "Gomphosus varius"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d34",
+          "initial" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Harlequin filefish",
+              "scientificName" : "Oxymonacanthus longirostris"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Bluespotted cornetfish",
+              "scientificName" : "Fistularia commersonii"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Bird wrasse",
+              "scientificName" : "Gomphosus varius"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Resting on the bottom",
+              "question" : "What was it doing?",
+              "rank" : 3
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Flat, like a pancake",
+            "Markings: Blue rings",
+            "Features: Both eyes on one side",
+            "Where it was: Sand"
+          ],
+          "expected" : [
+            "Bothus lunatus",
+            "Bothus mancus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.49,
+              "name" : "Wide-eyed flounder",
+              "scientificName" : "Bothus podas"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Threespot flounder",
+              "scientificName" : "Grammatobothus polyophthalmus"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Flowery flounder",
+              "scientificName" : "Bothus mancus"
+            }
+          ],
+          "finalRank" : 3,
+          "id" : "d35",
+          "initial" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Threespot flounder",
+              "scientificName" : "Grammatobothus polyophthalmus"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "Wide-eyed flounder",
+              "scientificName" : "Bothus podas"
+            },
+            {
+              "confidence" : 0.42,
+              "name" : "St. Helena flounder",
+              "scientificName" : "Bothus mellissi"
+            }
+          ],
+          "initialRank" : 7,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "reef",
+            "camouflage"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "White",
+              "question" : "What was the main colour of its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Forked",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Markings: Black vertical bars (four to six)",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Abudefduf saxatilis",
+            "Abudefduf vaigiensis"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Scissortail sergeant",
+              "scientificName" : "Abudefduf sexfasciatus"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Indo-Pacific sergeant",
+              "scientificName" : "Abudefduf vaigiensis"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Yellowtail sergeant",
+              "scientificName" : "Abudefduf notatus"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d36",
+          "initial" : [
+            {
+              "confidence" : 0.41,
+              "name" : "Convict surgeonfish",
+              "scientificName" : "Acanthurus triostegus"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Orange-spotted grouper",
+              "scientificName" : "Epinephelus coioides"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Indo-Pacific sergeant",
+              "scientificName" : "Abudefduf vaigiensis"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "five questions",
+          "tags" : [
+            "reef",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Short or blunt",
+              "question" : "What was its nose like?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Colours: Body: Grey",
+            "Markings: White spots",
+            "Size: Longer than a person"
+          ],
+          "expected" : [
+            "Rhincodon typus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Whale shark",
+              "scientificName" : "Rhincodon typus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Thresher",
+              "scientificName" : "Alopias vulpinus"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d37",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Piked dogfish",
+              "scientificName" : "Squalus acanthias"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Whale shark",
+              "scientificName" : "Rhincodon typus"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "shark"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Up to the length of my arm",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was its nose like?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Ray",
+            "Body shape: Flat, like a pancake",
+            "Markings: Blue spots",
+            "Features: Very long tail",
+            "Where it was: Sand"
+          ],
+          "expected" : [
+            "Taeniura lymma",
+            "Neotrygon kuhlii"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Brown ray",
+              "scientificName" : "Raja miraletus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Blue-spotted stingray",
+              "scientificName" : "Neotrygon kuhlii"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Spotted Eagle Ray",
+              "scientificName" : "Aetobatus narinari"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d38",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Spotted Eagle Ray",
+              "scientificName" : "Aetobatus narinari"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Blue-spotted stingray",
+              "scientificName" : "Neotrygon kuhlii"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Brown ray",
+              "scientificName" : "Raja miraletus"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "ray"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Features: Hammer-shaped head",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Sphyrna lewini",
+            "Sphyrna mokarran"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Smooth hammerhead",
+              "scientificName" : "Sphyrna zygaena"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Scalloped hammerhead",
+              "scientificName" : "Sphyrna lewini"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Winghead shark",
+              "scientificName" : "Eusphyra blochii"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d39",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Smooth hammerhead",
+              "scientificName" : "Sphyrna zygaena"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Scalloped hammerhead",
+              "scientificName" : "Sphyrna lewini"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Bonnethead",
+              "scientificName" : "Sphyrna tiburo"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "shark",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was its nose like?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Colours: Body: Grey",
+            "Markings: White fin edges",
+            "Behaviour: Resting or keeping still"
+          ],
+          "expected" : [
+            "Triaenodon obesus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.64,
+              "name" : "Whitetip reef shark",
+              "scientificName" : "Triaenodon obesus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Blacktip reef shark",
+              "scientificName" : "Carcharhinus melanopterus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Bluntnose sixgill shark",
+              "scientificName" : "Hexanchus griseus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d40",
+          "initial" : [
+            {
+              "confidence" : 0.6,
+              "name" : "Whitetip reef shark",
+              "scientificName" : "Triaenodon obesus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Blacktip reef shark",
+              "scientificName" : "Carcharhinus melanopterus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "shark"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "On sand",
+              "question" : "Where was it?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Colours: Body: Brown",
+            "Features: Whiskers",
+            "Behaviour: Resting or keeping still"
+          ],
+          "expected" : [
+            "Ginglymostoma cirratum"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Tawny nurse shark",
+              "scientificName" : "Nebrius ferrugineus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Nurse shark",
+              "scientificName" : "Ginglymostoma cirratum"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Sawback angelshark",
+              "scientificName" : "Squatina aculeata"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d41",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Tawny nurse shark",
+              "scientificName" : "Nebrius ferrugineus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Nurse shark",
+              "scientificName" : "Ginglymostoma cirratum"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Angel shark",
+              "scientificName" : "Squatina armata"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "shark"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Short or blunt",
+              "question" : "What was its nose like?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Markings: Vertical bars",
+            "Size: Longer than a person"
+          ],
+          "expected" : [
+            "Galeocerdo cuvier"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Tiger shark",
+              "scientificName" : "Galeocerdo cuvier"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Whale shark",
+              "scientificName" : "Rhincodon typus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d42",
+          "initial" : [
+            {
+              "confidence" : 0.57,
+              "name" : "Tiger shark",
+              "scientificName" : "Galeocerdo cuvier"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Whale shark",
+              "scientificName" : "Rhincodon typus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "shark",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Ray",
+            "Colours: Body: Black and white",
+            "Features: Horns",
+            "Features: Fins like wings",
+            "Size: Longer than a person"
+          ],
+          "expected" : [
+            "Mobula birostris",
+            "Mobula alfredi"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic manta ray",
+              "scientificName" : "Mobula birostris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Spinetail devil ray",
+              "scientificName" : "Mobula mobular"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Reef manta ray",
+              "scientificName" : "Mobula alfredi"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d43",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic manta ray",
+              "scientificName" : "Mobula birostris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Spinetail devil ray",
+              "scientificName" : "Mobula mobular"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Reef manta ray",
+              "scientificName" : "Mobula alfredi"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "ray",
+            "feature"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Black",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Ray",
+            "Markings: White spots",
+            "Features: Tail like a whip",
+            "Where it was: Open water"
+          ],
+          "expected" : [
+            "Aetobatus narinari",
+            "Aetobatus ocellatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Spotted Eagle Ray",
+              "scientificName" : "Aetobatus narinari"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic manta ray",
+              "scientificName" : "Mobula birostris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Reef manta ray",
+              "scientificName" : "Mobula alfredi"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d44",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Spotted Eagle Ray",
+              "scientificName" : "Aetobatus narinari"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Oceanic manta ray",
+              "scientificName" : "Mobula birostris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Ocellated eagle ray",
+              "scientificName" : "Aetobatus ocellatus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "ray",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 4
+            },
+            {
+              "answer" : "Spots",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the spots?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Eel or snake-like",
+            "Colours: Body: Brown",
+            "Where it was: Cave, hole or ledge"
+          ],
+          "expected" : [
+            "Gymnothorax javanicus",
+            "Gymnothorax funebris",
+            "Gymnothorax moringa"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.47,
+              "name" : "Giant moray",
+              "scientificName" : "Gymnothorax javanicus"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Turkey moray",
+              "scientificName" : "Gymnothorax meleagris"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Tiger reef-eel",
+              "scientificName" : "Scuticaria tigrina"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d45",
+          "initial" : [
+            {
+              "confidence" : 0.33,
+              "name" : "Turkey moray",
+              "scientificName" : "Gymnothorax meleagris"
+            },
+            {
+              "confidence" : 0.33,
+              "name" : "Yellow-edged moray",
+              "scientificName" : "Gymnothorax flavimarginatus"
+            },
+            {
+              "confidence" : 0.33,
+              "name" : "Tiger reef-eel",
+              "scientificName" : "Scuticaria tigrina"
+            }
+          ],
+          "initialRank" : 8,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "eel"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hiding in a hole or crack",
+              "question" : "What was it doing?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Eel or snake-like",
+            "Colours: Body: Black",
+            "Markings: White vertical bars"
+          ],
+          "expected" : [
+            "Gymnomuraena zebra"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.55,
+              "name" : "Zebra moray",
+              "scientificName" : "Gymnomuraena zebra"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Broadbanded moray",
+              "scientificName" : "Channomuraena vittata"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Banded snake eel",
+              "scientificName" : "Myrichthys colubrinus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d46",
+          "initial" : [
+            {
+              "confidence" : 0.47,
+              "name" : "Enneacampus ansorgii",
+              "scientificName" : "Enneacampus ansorgii"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Blotched moray",
+              "scientificName" : "Uropterygius fasciolatus"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Zebra moray",
+              "scientificName" : "Gymnomuraena zebra"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "eel",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "On sand",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Eel or snake-like",
+            "Colours: Body: Blue",
+            "Colours: Head: Yellow"
+          ],
+          "expected" : [
+            "Rhinomuraena quaesita"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Ribbon moray",
+              "scientificName" : "Rhinomuraena quaesita"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Undulated moray",
+              "scientificName" : "Gymnothorax undulatus"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Starry moray",
+              "scientificName" : "Echidna nebulosa"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d47",
+          "initial" : [
+            {
+              "confidence" : 0.41,
+              "name" : "Undulated moray",
+              "scientificName" : "Gymnothorax undulatus"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Ribbon moray",
+              "scientificName" : "Rhinomuraena quaesita"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Banded moray",
+              "scientificName" : "Gymnothorax rueppelliae"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "eel",
+            "colour"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Up to the length of my arm",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Eel or snake-like",
+            "Colours: Body: White",
+            "Markings: Black and yellow blotches"
+          ],
+          "expected" : [
+            "Echidna nebulosa"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.56,
+              "name" : "Starry moray",
+              "scientificName" : "Echidna nebulosa"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Greyface moray",
+              "scientificName" : "Gymnothorax thyrsoideus"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Masked garden eel",
+              "scientificName" : "Heteroconger lentiginosus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d48",
+          "initial" : [
+            {
+              "confidence" : 0.46,
+              "name" : "Starry moray",
+              "scientificName" : "Echidna nebulosa"
+            },
+            {
+              "confidence" : 0.43,
+              "name" : "Laced moray",
+              "scientificName" : "Gymnothorax favagineus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Greyface moray",
+              "scientificName" : "Gymnothorax thyrsoideus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "eel",
+            "pattern"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Yellow",
+              "question" : "What was the main colour of its body?"
+            },
+            {
+              "answer" : "Long and slender",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "In seagrass",
+              "question" : "Where was it?"
+            }
+          ],
+          "chosen" : [
+            "Features: Mouth like a tube",
+            "Behaviour: Upright or head down",
+            "Behaviour: Holding on with its tail"
+          ],
+          "expected" : [
+            "any seahorse"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Short-snouted seahorse",
+              "scientificName" : "Hippocampus hippocampus"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "Longnose seahorse",
+              "scientificName" : "Hippocampus trimaculatus"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Spotted seahorse",
+              "scientificName" : "Hippocampus kuda"
+            }
+          ],
+          "id" : "d49",
+          "initial" : [
+            {
+              "confidence" : 0.42,
+              "name" : "Spotted seahorse",
+              "scientificName" : "Hippocampus kuda"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Bluespotted cornetfish",
+              "scientificName" : "Fistularia commersonii"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Alligator pipefish",
+              "scientificName" : "Syngnathoides biaculeatus"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "seahorse"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "In seagrass",
+              "question" : "Where was it?"
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was its nose like?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Seahorse",
+            "Colours: Body: Yellow"
+          ],
+          "expected" : [
+            "any seahorse"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Lined seahorse",
+              "scientificName" : "Hippocampus erectus"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "Short-snouted seahorse",
+              "scientificName" : "Hippocampus hippocampus"
+            },
+            {
+              "confidence" : 0.54,
+              "name" : "Slender seahorse",
+              "scientificName" : "Hippocampus reidi"
+            }
+          ],
+          "id" : "d50",
+          "initial" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Spotted seahorse",
+              "scientificName" : "Hippocampus kuda"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "Longnose seahorse",
+              "scientificName" : "Hippocampus trimaculatus"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Lined seahorse",
+              "scientificName" : "Hippocampus erectus"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "seahorse"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Red or pink",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "With one other",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Like a leaf",
+            "Features: Mouth like a tube",
+            "Behaviour: Upright or head down"
+          ],
+          "expected" : [
+            "Solenostomus paradoxus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.63,
+              "name" : "Harlequin ghost pipefish",
+              "scientificName" : "Solenostomus paradoxus"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Harlequin filefish",
+              "scientificName" : "Oxymonacanthus longirostris"
+            },
+            {
+              "confidence" : 0.5,
+              "name" : "Japanese butterflyfish",
+              "scientificName" : "Chaetodon nippon"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d51",
+          "initial" : [
+            {
+              "confidence" : 0.54,
+              "name" : "Harlequin ghost pipefish",
+              "scientificName" : "Solenostomus paradoxus"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Japanese butterflyfish",
+              "scientificName" : "Chaetodon nippon"
+            },
+            {
+              "confidence" : 0.46,
+              "name" : "Halimeda ghostpipefish",
+              "scientificName" : "Solenostomus halimeda"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "seahorse",
+            "pipefish"
+          ]
+        },
+        {
+          "answers" : [
+
+          ],
+          "chosen" : [
+            "Body shape: Flat, like a pancake",
+            "Features: A hard shell",
+            "Features: Flippers",
+            "Size: About 1 metre"
+          ],
+          "expected" : [
+            "any turtle"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.71,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Leatherback turtle",
+              "scientificName" : "Dermochelys coriacea"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Loggerhead turtle",
+              "scientificName" : "Caretta caretta"
+            }
+          ],
+          "id" : "d52",
+          "initial" : [
+            {
+              "confidence" : 0.71,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Leatherback turtle",
+              "scientificName" : "Dermochelys coriacea"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Loggerhead turtle",
+              "scientificName" : "Caretta caretta"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "brief",
+            "turtle"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Patches or blotches",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Longer than my arm",
+              "question" : "About how long was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Turtle",
+            "Colours: Body: Brown",
+            "Features: Beak-like mouth",
+            "Where it was: Coral reef"
+          ],
+          "expected" : [
+            "Eretmochelys imbricata"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.6,
+              "name" : "Hawksbill turtle",
+              "scientificName" : "Eretmochelys imbricata"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Leatherback turtle",
+              "scientificName" : "Dermochelys coriacea"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d53",
+          "initial" : [
+            {
+              "confidence" : 0.56,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Loggerhead turtle",
+              "scientificName" : "Caretta caretta"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Hawksbill turtle",
+              "scientificName" : "Eretmochelys imbricata"
+            }
+          ],
+          "initialRank" : 3,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "turtle"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Spots",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the spots?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Turtle",
+            "Colours: Body: Black",
+            "Features: Ridges along the back",
+            "Size: Longer than a person"
+          ],
+          "expected" : [
+            "Dermochelys coriacea"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.57,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.57,
+              "name" : "Leatherback turtle",
+              "scientificName" : "Dermochelys coriacea"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Hawksbill turtle",
+              "scientificName" : "Eretmochelys imbricata"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d54",
+          "initial" : [
+            {
+              "confidence" : 0.56,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Leatherback turtle",
+              "scientificName" : "Dermochelys coriacea"
+            },
+            {
+              "confidence" : 0.47,
+              "name" : "Loggerhead turtle",
+              "scientificName" : "Caretta caretta"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "turtle"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Red or pink",
+              "question" : "What was the main colour of its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Yes",
+              "question" : "Did it have claws?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Crab, lobster or shrimp",
+            "Features: Long antennae",
+            "Size: Finger length"
+          ],
+          "expected" : [
+            "any crustacean"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Blunttooth swimcrab",
+              "scientificName" : "Callinectes bocourti"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Clown crab",
+              "scientificName" : "Carpilius maculatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Rugose swimcrab",
+              "scientificName" : "Callinectes exasperatus"
+            }
+          ],
+          "id" : "d55",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Small European locust lobster",
+              "scientificName" : "Scyllarus arctus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Sculptured mitten lobster",
+              "scientificName" : "Parribacus antarcticus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Danube crayfish",
+              "scientificName" : "Pontastacus leptodactylus"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "crustacean"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Spots",
+              "question" : "What markings did it have?",
+              "rank" : 4
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were the spots?",
+              "rank" : 4
+            }
+          ],
+          "chosen" : [
+            "Animal: Crab, lobster or shrimp",
+            "Body shape: Long, like a lobster",
+            "Features: Long antennae",
+            "Size: Forearm length",
+            "Where it was: Cave, hole or ledge"
+          ],
+          "expected" : [
+            "Panulirus argus",
+            "Panulirus versicolor",
+            "Panulirus ornatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Common spiny lobster",
+              "scientificName" : "Palinurus elephas"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Pronghorn spiny lobster",
+              "scientificName" : "Panulirus penicillatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Brown spiny lobster",
+              "scientificName" : "Panulirus echinatus"
+            }
+          ],
+          "finalRank" : 4,
+          "id" : "d56",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Ornate spiny lobster",
+              "scientificName" : "Panulirus ornatus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Common spiny lobster",
+              "scientificName" : "Palinurus elephas"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Caribbean spiny lobster",
+              "scientificName" : "Panulirus argus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "crustacean"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Blue or purple",
+              "question" : "What was the main colour of its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Up to the length of my arm",
+              "question" : "About how long was it?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Crab, lobster or shrimp",
+            "Body shape: Long, like a lobster",
+            "Features: Claws",
+            "Features: Long antennae"
+          ],
+          "expected" : [
+            "Homarus gammarus",
+            "Homarus americanus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.6,
+              "name" : "European lobster",
+              "scientificName" : "Homarus gammarus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "American lobster",
+              "scientificName" : "Homarus americanus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Ornate spiny lobster",
+              "scientificName" : "Panulirus ornatus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d57",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Norway lobster",
+              "scientificName" : "Nephrops norvegicus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "European lobster",
+              "scientificName" : "Homarus gammarus"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "American lobster",
+              "scientificName" : "Homarus americanus"
+            }
+          ],
+          "initialRank" : 2,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "crustacean"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Something with a shell, legs or arms, or a soft body",
+              "question" : "Which was it most like?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was it doing?"
+            },
+            {
+              "answer" : "No",
+              "question" : "Did it have claws?"
+            }
+          ],
+          "chosen" : [
+            "Colours: Body: Brown",
+            "Features: A hard shell",
+            "Features: Legs, or walks on its fins",
+            "Size: Forearm length",
+            "Where it was: Sand"
+          ],
+          "expected" : [
+            "Limulus polyphemus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.41,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Olive ridley turtle",
+              "scientificName" : "Lepidochelys olivacea"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Trumpet shell",
+              "scientificName" : "Charonia lampas"
+            }
+          ],
+          "id" : "d58",
+          "initial" : [
+            {
+              "confidence" : 0.4,
+              "name" : "Green Sea Turtle",
+              "scientificName" : "Chelonia mydas"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Smooth trunkfish",
+              "scientificName" : "Lactophrys triqueter"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Olive ridley turtle",
+              "scientificName" : "Lepidochelys olivacea"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "crustacean"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?"
+            },
+            {
+              "answer" : "Something with a shell, legs or arms, or a soft body",
+              "question" : "Which was it most like?"
+            },
+            {
+              "answer" : "Up to the length of my arm",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was it alone?"
+            }
+          ],
+          "chosen" : [
+            "Features: Arms or tentacles",
+            "Where it was: Cave, hole or ledge"
+          ],
+          "expected" : [
+            "any octopus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.5,
+              "name" : "Common octopus",
+              "scientificName" : "Octopus vulgaris"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Horned octopus",
+              "scientificName" : "Eledone cirrhosa"
+            },
+            {
+              "confidence" : 0.49,
+              "name" : "Patagonian giant octopus",
+              "scientificName" : "Enteroctopus megalocyathus"
+            }
+          ],
+          "id" : "d59",
+          "initial" : [
+            {
+              "confidence" : 0.4,
+              "name" : "Common cuttlefish",
+              "scientificName" : "Sepia officinalis"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "White-spotted octopus",
+              "scientificName" : "Callistoctopus macropus"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Common octopus",
+              "scientificName" : "Octopus vulgaris"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "octopus"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Alone",
+              "question" : "Was it alone?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Octopus",
+            "Colours: Body: Brown",
+            "Size: Arm length",
+            "Where it was: Cave, hole or ledge"
+          ],
+          "expected" : [
+            "Octopus vulgaris",
+            "Octopus cyanea"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Common octopus",
+              "scientificName" : "Octopus vulgaris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Horned octopus",
+              "scientificName" : "Eledone cirrhosa"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Patagonian giant octopus",
+              "scientificName" : "Enteroctopus megalocyathus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d60",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Common octopus",
+              "scientificName" : "Octopus vulgaris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Horned octopus",
+              "scientificName" : "Eledone cirrhosa"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Patagonian giant octopus",
+              "scientificName" : "Enteroctopus megalocyathus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "octopus"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Green",
+              "question" : "What was the main colour of its body?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?",
+              "rank" : 2
+            }
+          ],
+          "chosen" : [
+            "Animal: Squid",
+            "Size: Forearm length",
+            "Where it was: Coral reef",
+            "Behaviour: Hovering",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Sepioteuthis lessoniana"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.6,
+              "name" : "European squid",
+              "scientificName" : "Loligo vulgaris"
+            },
+            {
+              "confidence" : 0.58,
+              "name" : "Bigfin reef squid",
+              "scientificName" : "Sepioteuthis lessoniana"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "Longfin inshore squid",
+              "scientificName" : "Doryteuthis pealeii"
+            }
+          ],
+          "finalRank" : 2,
+          "id" : "d61",
+          "initial" : [
+            {
+              "confidence" : 0.58,
+              "name" : "Bigfin reef squid",
+              "scientificName" : "Sepioteuthis lessoniana"
+            },
+            {
+              "confidence" : 0.56,
+              "name" : "European squid",
+              "scientificName" : "Loligo vulgaris"
+            },
+            {
+              "confidence" : 0.55,
+              "name" : "Neon flying squid",
+              "scientificName" : "Ommastrephes bartramii"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "squid"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Brown",
+              "question" : "What was the main colour of its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Snail, clam or shell",
+            "Body shape: One coiled or domed shell",
+            "Where it was: Sand"
+          ],
+          "expected" : [
+            "any mollusk"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.55,
+              "name" : "Pink conch",
+              "scientificName" : "Aliger gigas"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Milk conch",
+              "scientificName" : "Macrostrombus costatus"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Trumpet shell",
+              "scientificName" : "Charonia lampas"
+            }
+          ],
+          "id" : "d62",
+          "initial" : [
+            {
+              "confidence" : 0.48,
+              "name" : "West Indian top shell",
+              "scientificName" : "Cittarium pica"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Purple whelk",
+              "scientificName" : "Rapana venosa"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Waved whelk",
+              "scientificName" : "Buccinum undatum"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "mollusk"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What did you notice about its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Did it have claws?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Something else",
+            "Colours: Body: Orange and blue",
+            "Where it was: Coral reef",
+            "Behaviour: Crawling or walking"
+          ],
+          "expected" : [
+
+          ],
+          "final" : [
+            {
+              "confidence" : 0.26,
+              "name" : "Purple whelk",
+              "scientificName" : "Rapana venosa"
+            },
+            {
+              "confidence" : 0.26,
+              "name" : "Giant land crab",
+              "scientificName" : "Cardisoma guanhumi"
+            },
+            {
+              "confidence" : 0.25,
+              "name" : "Blue swimming crab",
+              "scientificName" : "Portunus pelagicus"
+            }
+          ],
+          "id" : "d63",
+          "initial" : [
+            {
+              "confidence" : 0.26,
+              "name" : "Purple whelk",
+              "scientificName" : "Rapana venosa"
+            },
+            {
+              "confidence" : 0.26,
+              "name" : "Giant land crab",
+              "scientificName" : "Cardisoma guanhumi"
+            },
+            {
+              "confidence" : 0.25,
+              "name" : "Blue swimming crab",
+              "scientificName" : "Portunus pelagicus"
+            }
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "brief",
+            "unsupported"
+          ]
+        },
+        {
+          "answers" : [
+
+          ],
+          "chosen" : [
+            "Animal: Jellyfish",
+            "Colours: Body: White"
+          ],
+          "expected" : [
+            "Aurelia aurita"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.52,
+              "name" : "Moon jelly",
+              "scientificName" : "Aurelia aurita"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Purplestriped jelly",
+              "scientificName" : "Pelagia noctiluca"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Cannonball jellyfish",
+              "scientificName" : "Stomolophus meleagris"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d64",
+          "initial" : [
+            {
+              "confidence" : 0.52,
+              "name" : "Moon jelly",
+              "scientificName" : "Aurelia aurita"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Purplestriped jelly",
+              "scientificName" : "Pelagia noctiluca"
+            },
+            {
+              "confidence" : 0.48,
+              "name" : "Cannonball jellyfish",
+              "scientificName" : "Stomolophus meleagris"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "jellyfish"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 3
+            }
+          ],
+          "chosen" : [
+            "Animal: Sea cucumber",
+            "Colours: Body: Black",
+            "Where it was: Sand"
+          ],
+          "expected" : [
+            "Holothuria atra"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.53,
+              "name" : "Pinkfish",
+              "scientificName" : "Holothuria edulis"
+            },
+            {
+              "confidence" : 0.53,
+              "name" : "Hairy blackfish",
+              "scientificName" : "Actinopyga miliaris"
+            },
+            {
+              "confidence" : 0.52,
+              "name" : "Lollyfish",
+              "scientificName" : "Holothuria atra"
+            }
+          ],
+          "finalRank" : 3,
+          "id" : "d65",
+          "initial" : [
+            {
+              "confidence" : 0.51,
+              "name" : "Lollyfish",
+              "scientificName" : "Holothuria atra"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "Pinkfish",
+              "scientificName" : "Holothuria edulis"
+            },
+            {
+              "confidence" : 0.51,
+              "name" : "White threads fish",
+              "scientificName" : "Holothuria leucospilota"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "cucumber"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "Shorter than my hand",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Something with a shell, legs or arms, or a soft body",
+              "question" : "Which was it most like?"
+            },
+            {
+              "answer" : "None of these",
+              "question" : "What did you notice about its body?"
+            }
+          ],
+          "chosen" : [
+            "Body shape: Round, like a ball",
+            "Colours: Body: Black",
+            "Features: Long spines",
+            "Where it was: Rocky reef"
+          ],
+          "expected" : [
+            "any sea urchin"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Northern sea urchin",
+              "scientificName" : "Strongylocentrotus droebachiensis"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Chilean sea urchin",
+              "scientificName" : "Loxechinus albus"
+            },
+            {
+              "confidence" : 0.33,
+              "name" : "Stony sea urchin",
+              "scientificName" : "Paracentrotus lividus"
+            }
+          ],
+          "id" : "d66",
+          "initial" : [
+            {
+              "confidence" : 0.4,
+              "name" : "Striated surgeonfish",
+              "scientificName" : "Ctenochaetus striatus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Ringtail surgeonfish",
+              "scientificName" : "Acanthurus blochii"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Whitespotted grouper",
+              "scientificName" : "Epinephelus coeruleopunctatus"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "urchin"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "About how long was it?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Blue"
+          ],
+          "expected" : [
+
+          ],
+          "final" : [
+
+          ],
+          "id" : "d67",
+          "initial" : [
+
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "vague"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Size: Hand length",
+            "Colours: Colours: not sure",
+            "Markings: Markings: not sure"
+          ],
+          "expected" : [
+
+          ],
+          "final" : [
+
+          ],
+          "id" : "d68",
+          "initial" : [
+
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "vague",
+            "unsure"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "Which was it most like?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "About how long was it?"
+            }
+          ],
+          "chosen" : [
+            "Colours: Body: Brown",
+            "Where it was: Coral reef"
+          ],
+          "expected" : [
+
+          ],
+          "final" : [
+
+          ],
+          "id" : "d69",
+          "initial" : [
+
+          ],
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "vague"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour was its tail?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?",
+              "rank" : 6
+            },
+            {
+              "answer" : "No clear markings",
+              "question" : "What markings did it have?",
+              "rank" : 6
+            },
+            {
+              "answer" : "On the reef",
+              "question" : "Where was it?",
+              "rank" : 6
+            },
+            {
+              "answer" : "Forked",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 5
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Blue or green",
+            "Size: Finger length",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Chromis viridis"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.36,
+              "name" : "Ternate chromis",
+              "scientificName" : "Chromis ternatensis"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Regal demoiselle",
+              "scientificName" : "Neopomacentrus cyanomos"
+            },
+            {
+              "confidence" : 0.36,
+              "name" : "Yellowback anthias",
+              "scientificName" : "Mirolabrichthys evansi"
+            }
+          ],
+          "finalRank" : 5,
+          "id" : "d70",
+          "initial" : [
+            {
+              "confidence" : 0.24,
+              "name" : "Bluestreak cleaner wrasse",
+              "scientificName" : "Labroides dimidiatus"
+            },
+            {
+              "confidence" : 0.24,
+              "name" : "Blacktail goby",
+              "scientificName" : "Ptereleotris heteroptera"
+            },
+            {
+              "confidence" : 0.24,
+              "name" : "Ternate chromis",
+              "scientificName" : "Chromis ternatensis"
+            }
+          ],
+          "initialRank" : 7,
+          "stop" : "nothing left to ask",
+          "tags" : [
+            "ambiguous",
+            "either"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 9
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 5
+            },
+            {
+              "answer" : "Patches or blotches",
+              "question" : "What markings did it have?"
+            },
+            {
+              "answer" : "In a group",
+              "question" : "Was it alone?",
+              "rank" : 7
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where was it?",
+              "rank" : 7
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Round, like a ball",
+            "Colours: Body: Purple",
+            "Colours: Tail: Yellow"
+          ],
+          "expected" : [
+            "Paracanthurus hepatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.46,
+              "name" : "Bumpnose trevally",
+              "scientificName" : "Atropus hedlandensis"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Mackerel scad",
+              "scientificName" : "Decapterus macarellus"
+            },
+            {
+              "confidence" : 0.45,
+              "name" : "Variable-lined fusilier",
+              "scientificName" : "Caesio varilineata"
+            }
+          ],
+          "finalRank" : 7,
+          "id" : "d71",
+          "initial" : [
+            {
+              "confidence" : 0.32,
+              "name" : "Queen Angelfish",
+              "scientificName" : "Holacanthus ciliaris"
+            },
+            {
+              "confidence" : 0.32,
+              "name" : "Sailfin tang",
+              "scientificName" : "Zebrasoma velifer"
+            },
+            {
+              "confidence" : 0.32,
+              "name" : "Whitecheek surgeonfish",
+              "scientificName" : "Acanthurus nigricans"
+            }
+          ],
+          "initialRank" : 9,
+          "stop" : "five questions",
+          "tags" : [
+            "mistake"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?",
+              "rank" : 1
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Body shape: Round, like a ball",
+            "Colours: Body: Black",
+            "Markings: Yellow speckles"
+          ],
+          "expected" : [
+            "Pomacanthus paru"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.35,
+              "name" : "French Angelfish",
+              "scientificName" : "Pomacanthus paru"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Areolate grouper",
+              "scientificName" : "Epinephelus areolatus"
+            },
+            {
+              "confidence" : 0.34,
+              "name" : "Spotbase burrfish",
+              "scientificName" : "Cyclichthys spilostylus"
+            }
+          ],
+          "finalRank" : 1,
+          "id" : "d72",
+          "initial" : [
+            {
+              "confidence" : 0.28,
+              "name" : "French Angelfish",
+              "scientificName" : "Pomacanthus paru"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Dusky grouper",
+              "scientificName" : "Epinephelus marginatus"
+            },
+            {
+              "confidence" : 0.28,
+              "name" : "Brown surgeonfish",
+              "scientificName" : "Acanthurus nigrofuscus"
+            }
+          ],
+          "initialRank" : 1,
+          "stop" : "five questions",
+          "tags" : [
+            "mistake"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was the end of its tail?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Was there anything on its head?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Colours: Body: Green",
+            "Markings: Orange diagonal stripes",
+            "Size: About 1 metre"
+          ],
+          "expected" : [
+            "Balistapus undulatus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.43,
+              "name" : "Singapore parrotfish",
+              "scientificName" : "Scarus prasiognathos"
+            },
+            {
+              "confidence" : 0.41,
+              "name" : "Clown coris",
+              "scientificName" : "Coris aygula"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Humphead wrasse",
+              "scientificName" : "Cheilinus undulatus"
+            }
+          ],
+          "id" : "d73",
+          "initial" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Stoplight Parrotfish",
+              "scientificName" : "Sparisoma viride"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Tiger grouper",
+              "scientificName" : "Mycteroperca tigris"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Singapore parrotfish",
+              "scientificName" : "Scarus prasiognathos"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "mistake",
+            "size"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Tall or round from the side",
+              "question" : "What shape was its body?"
+            },
+            {
+              "answer" : "White",
+              "question" : "What colour was its tail?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?"
+            },
+            {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What markings did it have?"
+            }
+          ],
+          "chosen" : [
+            "Animal: Fish",
+            "Animal: Eel or snake-like",
+            "Colours: Body: Yellow and white",
+            "Behaviour: In a group or school"
+          ],
+          "expected" : [
+            "Hemitaurichthys polylepis"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.39,
+              "name" : "Areolate grouper",
+              "scientificName" : "Epinephelus areolatus"
+            },
+            {
+              "confidence" : 0.38,
+              "name" : "Convict surgeonfish",
+              "scientificName" : "Acanthurus triostegus"
+            },
+            {
+              "confidence" : 0.37,
+              "name" : "Whitespotted surgeonfish",
+              "scientificName" : "Acanthurus guttatus"
+            }
+          ],
+          "id" : "d74",
+          "initial" : [
+            {
+              "confidence" : 0.24,
+              "name" : "Blue-barred parrotfish",
+              "scientificName" : "Scarus ghobban"
+            },
+            {
+              "confidence" : 0.24,
+              "name" : "Painted sweetlips",
+              "scientificName" : "Diagramma pictum"
+            },
+            {
+              "confidence" : 0.24,
+              "name" : "Pacific double-saddle butterflyfish",
+              "scientificName" : "Chaetodon ulietensis"
+            }
+          ],
+          "stop" : "five questions",
+          "tags" : [
+            "multi-animal"
+          ]
+        },
+        {
+          "answers" : [
+            {
+              "answer" : "Grey or silver",
+              "question" : "What was the main colour of its body?",
+              "rank" : 4
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What shape was its body?",
+              "rank" : 4
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "Where were the spots?",
+              "rank" : 4
+            },
+            {
+              "answer" : "In open water",
+              "question" : "Where was it?",
+              "rank" : 3
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "What was its nose like?",
+              "rank" : 3
+            }
+          ],
+          "chosen" : [
+            "Animal: Shark",
+            "Animal: Ray",
+            "Markings: White spots",
+            "Size: Longer than a person"
+          ],
+          "expected" : [
+            "Rhincodon typus"
+          ],
+          "final" : [
+            {
+              "confidence" : 0.4,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.4,
+              "name" : "Piked dogfish",
+              "scientificName" : "Squalus acanthias"
+            },
+            {
+              "confidence" : 0.39,
+              "name" : "Whale shark",
+              "scientificName" : "Rhincodon typus"
+            }
+          ],
+          "finalRank" : 3,
+          "id" : "d75",
+          "initial" : [
+            {
+              "confidence" : 0.32,
+              "name" : "Oceanic whitetip shark",
+              "scientificName" : "Carcharhinus longimanus"
+            },
+            {
+              "confidence" : 0.32,
+              "name" : "Piked dogfish",
+              "scientificName" : "Squalus acanthias"
+            },
+            {
+              "confidence" : 0.32,
+              "name" : "White skate",
+              "scientificName" : "Rostroraja alba"
+            }
+          ],
+          "initialRank" : 5,
+          "stop" : "five questions",
+          "tags" : [
+            "multi-animal"
+          ]
+        }
+      ],
+      "suiteID" : "visual-development.v1",
+      "totals" : {
+        "askedWhatWasChosen" : 0,
+        "first" : [
+          25,
+          30
+        ],
+        "firstTen" : [
+          53,
+          56
+        ],
+        "firstThree" : [
+          43,
+          47
+        ],
+        "groupCases" : 7,
+        "nothingShown" : [
+          4,
+          3
+        ],
+        "openCases" : 4,
+        "openShownAsGood" : [
+          0,
+          0
+        ],
+        "questions" : 289,
+        "reciprocal" : [
+          34.45079365079365,
+          39.3202380952381
+        ],
+        "rightGroupFirst" : [
+          5,
+          7
+        ],
+        "rightGroupInTen" : [
+          5,
+          5
+        ],
+        "speciesCases" : 64,
+        "wrongShownAsGood" : [
+          0,
+          0
+        ]
+      },
+      "typeTotals" : {
+        "brief" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            5,
+            7
+          ],
+          "firstTen" : [
+            10,
+            10
+          ],
+          "firstThree" : [
+            9,
+            9
+          ],
+          "groupCases" : 4,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 1,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 58,
+          "reciprocal" : [
+            6.791666666666667,
+            8.2
+          ],
+          "rightGroupFirst" : [
+            3,
+            4
+          ],
+          "rightGroupInTen" : [
+            3,
+            3
+          ],
+          "speciesCases" : 10,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "crustacean" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            1
+          ],
+          "firstTen" : [
+            2,
+            2
+          ],
+          "firstThree" : [
+            2,
+            1
+          ],
+          "groupCases" : 1,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 13,
+          "reciprocal" : [
+            1.5,
+            1.25
+          ],
+          "rightGroupFirst" : [
+            1,
+            1
+          ],
+          "rightGroupInTen" : [
+            1,
+            1
+          ],
+          "speciesCases" : 3,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "eel" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            4
+          ],
+          "firstTen" : [
+            4,
+            4
+          ],
+          "firstThree" : [
+            3,
+            4
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 11,
+          "reciprocal" : [
+            1.9583333333333333,
+            4
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 4,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "lookalike" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            1
+          ],
+          "firstTen" : [
+            3,
+            4
+          ],
+          "firstThree" : [
+            3,
+            2
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 23,
+          "reciprocal" : [
+            2,
+            1.7857142857142856
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 5,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "mistake" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            1
+          ],
+          "firstTen" : [
+            2,
+            2
+          ],
+          "firstThree" : [
+            1,
+            1
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 13,
+          "reciprocal" : [
+            1.1111111111111112,
+            1.1428571428571428
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 3,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "mollusk" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            0,
+            0
+          ],
+          "firstTen" : [
+            0,
+            0
+          ],
+          "firstThree" : [
+            0,
+            0
+          ],
+          "groupCases" : 1,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 3,
+          "reciprocal" : [
+            0,
+            0
+          ],
+          "rightGroupFirst" : [
+            1,
+            1
+          ],
+          "rightGroupInTen" : [
+            1,
+            1
+          ],
+          "speciesCases" : 0,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "octopus" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            1
+          ],
+          "firstTen" : [
+            1,
+            1
+          ],
+          "firstThree" : [
+            1,
+            1
+          ],
+          "groupCases" : 1,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 7,
+          "reciprocal" : [
+            1,
+            1
+          ],
+          "rightGroupFirst" : [
+            0,
+            1
+          ],
+          "rightGroupInTen" : [
+            1,
+            0
+          ],
+          "speciesCases" : 1,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "ray" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            2,
+            2
+          ],
+          "firstTen" : [
+            3,
+            3
+          ],
+          "firstThree" : [
+            3,
+            3
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 7,
+          "reciprocal" : [
+            2.5,
+            2.5
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 3,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "reef" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            13,
+            16
+          ],
+          "firstTen" : [
+            28,
+            31
+          ],
+          "firstThree" : [
+            22,
+            25
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            1,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 164,
+          "reciprocal" : [
+            17.871825396825393,
+            21.060714285714283
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 36,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "seahorse" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            1,
+            1
+          ],
+          "firstTen" : [
+            1,
+            1
+          ],
+          "firstThree" : [
+            1,
+            1
+          ],
+          "groupCases" : 2,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 14,
+          "reciprocal" : [
+            1,
+            1
+          ],
+          "rightGroupFirst" : [
+            2,
+            2
+          ],
+          "rightGroupInTen" : [
+            1,
+            2
+          ],
+          "speciesCases" : 1,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "shark" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            2,
+            2
+          ],
+          "firstTen" : [
+            5,
+            5
+          ],
+          "firstThree" : [
+            5,
+            5
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 20,
+          "reciprocal" : [
+            3.333333333333333,
+            3.5
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 5,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "turtle" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            0,
+            1
+          ],
+          "firstTen" : [
+            2,
+            2
+          ],
+          "firstThree" : [
+            2,
+            2
+          ],
+          "groupCases" : 1,
+          "nothingShown" : [
+            0,
+            0
+          ],
+          "openCases" : 0,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 4,
+          "reciprocal" : [
+            0.8333333333333333,
+            1.5
+          ],
+          "rightGroupFirst" : [
+            1,
+            1
+          ],
+          "rightGroupInTen" : [
+            1,
+            1
+          ],
+          "speciesCases" : 2,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        },
+        "vague" : {
+          "askedWhatWasChosen" : 0,
+          "first" : [
+            0,
+            0
+          ],
+          "firstTen" : [
+            0,
+            0
+          ],
+          "firstThree" : [
+            0,
+            0
+          ],
+          "groupCases" : 0,
+          "nothingShown" : [
+            3,
+            3
+          ],
+          "openCases" : 3,
+          "openShownAsGood" : [
+            0,
+            0
+          ],
+          "questions" : 6,
+          "reciprocal" : [
+            0,
+            0
+          ],
+          "rightGroupFirst" : [
+            0,
+            0
+          ],
+          "rightGroupInTen" : [
+            0,
+            0
+          ],
+          "speciesCases" : 0,
+          "wrongShownAsGood" : [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "cases" : 54,
+      "suiteID" : "visual-check.v1",
+      "totals" : {
+        "askedWhatWasChosen" : 0,
+        "first" : [
+          17,
+          22
+        ],
+        "firstTen" : [
+          40,
+          41
+        ],
+        "firstThree" : [
+          30,
+          30
+        ],
+        "groupCases" : 3,
+        "nothingShown" : [
+          3,
+          2
+        ],
+        "openCases" : 3,
+        "openShownAsGood" : [
+          0,
+          0
+        ],
+        "questions" : 182,
+        "reciprocal" : [
+          24.462301587301585,
+          27.645238095238092
+        ],
+        "rightGroupFirst" : [
+          3,
+          3
+        ],
+        "rightGroupInTen" : [
+          3,
+          3
+        ],
+        "speciesCases" : 48,
+        "wrongShownAsGood" : [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

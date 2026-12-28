@@ -357,13 +357,13 @@ struct DiveLogExport: Sendable {
         "dive_duration_minutes", "dive_water_temperature", "dive_water_temperature_unit", "dive_visibility", "dive_visibility_unit",
         "dive_notes", "sighting_id", "identified_at", "common_name", "scientific_name", "sighting_depth", "sighting_depth_unit",
         "sighting_notes", "saved_from", "match_strength", "observation_description", "photo_recognizer", "photo_reference",
-        "observation_details_added",
+        "observation_details_added", "visual_description",
     ]
 
-    /// fieldGuide, search, photo, or photoPlaceholder (a test recognizer's placeholder result).
+    /// fieldGuide, search (a written description), visual (chosen in the visual builder, with or without a note), photo, or photoPlaceholder (a test recognizer's placeholder result).
     static func savedFrom(_ sighting: SavedIdentification) -> String {
         if sighting.isFromFieldGuide { return "fieldGuide" }
-        guard sighting.isFromPhoto else { return "search" }
+        guard sighting.isFromPhoto else { return sighting.refinement?.visual == nil ? "search" : "visual" }
         return sighting.isPlaceholderPhotoResult ? "photoPlaceholder" : "photo"
     }
 
@@ -386,6 +386,7 @@ struct DiveLogExport: Sendable {
                 sighting.photoRecognizer.map { "\($0.recognizerID) \($0.recognizerVersion)" } ?? "",
                 sighting.photoEvidence?.referenceFileName ?? sighting.photoEvidence?.referenceID ?? "",
                 sighting.refinement?.summaryLines.joined(separator: "; ") ?? "",
+                sighting.refinement?.visual?.summaryLines.joined(separator: "; ") ?? "",
             ]
             return values.map(Self.escape).joined(separator: ",")
         }

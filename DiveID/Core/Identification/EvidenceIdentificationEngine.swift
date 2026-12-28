@@ -76,7 +76,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let index = try await store.index(for: pack)
         try Task.checkCancellation()
         let parser = MarineObservationParser(index: index)
-        let reading = RefinementReader.read(parser.parse(description), refinement, parser: parser, ignoresEmptyNo: refining.ignoresEmptyNo)
+        let reading = RefinementReader.read(parser.parse(description), refinement, parser: parser, ignoresEmptyNo: refining.ignoresEmptyNo, visualAddsWording: refining.visualAddsWording)
         let balance = try await refining.weighing.balance(reading, ranker: ranker, index: index, catalogue: SpeciesProfileIndexStore.key(pack))
         let trace = try await trace(description: description, reading: reading.parsed, pack: pack, comparesAnyway: true, balance: balance,
                                     wordingLimit: refining.comparesAllWording && reading.hasAnswers ? .max : Self.wordingLimit)

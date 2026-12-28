@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "suiteID": "visual.v1",
+  "frozen": "2026-12-28, before the builder's choices were run through the search for the first time",
+  "suites": {
+    "development": "VisualDevelopment.v1, 75 cases. For engineering: every case may be read and traced.",
+    "check": "VisualCheck.v1, 54 cases. Run for the finished version. Totals only; no case is read."
+  },
+  "measures": [
+    "Species cases: whether an accepted species is first, in the first three or in the first ten, before any question and after up to five answers.",
+    "Group cases: whether most of the first ten are the right kind of animal, and the first is.",
+    "Cases that can't be settled: whether anything is shown as a good or strong match.",
+    "Every case: whether a wrong first match is shown as good or strong."
+  ],
+  "decision": [
+    "The ranking is not changed for these cases. The only setting they may decide is whether choices are also looked up in the records' wording, and it stays off unless development gains more than two first-ten places without a new wrong good match.",
+    "The check set is reported whatever it shows."
+  ],
+  "kinds": {
+    "synthetic": "Both sets: choices and answers written by an agent from general field-guide knowledge",
+    "independentDivers": "none, and the protected diver records were not opened"
+  },
+  "amendments": [
+    "2026-12-28: the check set was run twice. After its first run, reading development examples showed the app asking where the animal was although 'Cave, hole or ledge' was chosen. The fault and the measure that missed it were fixed, and both sets were run again. No case and no ranking changed. Both runs are in Reports/Identification/CC-007C.md."
+  ],
+  "limits": "One agent wrote both the cases and the builder. The check set is unseen as a result, not as a text. None of it measures real divers.",
+  "fixtureSHA256": {
+    "VisualDevelopment.v1.json": "ff3fd054c987b9db795c1bdcd0cf17443a54e26b7ce7760eee826481b35aa945",
+    "VisualCheck.v1.json": "c20d4cbde83318ff30440e0ec6d19c395bb815589050bdcf39ecd2286031b503"
+  }
+}

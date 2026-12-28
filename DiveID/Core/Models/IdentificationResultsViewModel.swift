@@ -212,7 +212,12 @@ final class IdentificationResultsViewModel {
 
     /// The clues this search already uses (empty for the first search), follow-up answers included.
     var currentRefinement: SearchRefinement { (guided.map(\.refinement) ?? request?.context.refinement) ?? SearchRefinement() }
-    var isRefined: Bool { request?.context.refinement != nil }
+    /// Details were added to an earlier search. Visual choices are where a search starts, not a detail.
+    var isRefined: Bool { request?.context.refinesSessionID != nil || request?.context.refinement.map { $0.visual == nil } ?? false }
+    /// What was chosen in the visual builder; nil for a written or photo search.
+    var visualChoices: VisualDescription? { request?.context.refinement?.visual }
+    /// What the diver wrote, as written; empty when a search has only choices.
+    var writtenDescription: String { if case .description(let text)? = request?.source { text } else { "" } }
     /// The first, unrefined search in this chain.
     var rootSessionID: UUID { request?.context.refinesSessionID ?? sessionID }
 
@@ -235,7 +240,7 @@ final class IdentificationResultsViewModel {
         guard let request, case .description(let description) = request.source else { return SearchRefinement.Dimension.allCases }
         let candidates: [Species]
         if case .loaded(let matches) = state { candidates = matches.map(\.species) } else { candidates = [] }
-        return RefinementQuestions.order(observation: await parser.parse(description), candidates: candidates, answered: Set(currentRefinement.guided.compactMap(\.refinementTopic)))
+        return RefinementQuestions.order(observation: await parser.parse(description), candidates: candidates, answered: Set(currentRefinement.guided.compactMap(\.refinementTopic)).union(visualChoices?.answered ?? []))
     }
 
     /// A new search: the same description, region and context, with these clues. Returns its
@@ -250,6 +255,8 @@ final class IdentificationResultsViewModel {
         }
         // A detail given now is newer than a follow-up answer about the same thing.
         var changed = refinement
+        // The choices are changed in the builder, never from here.
+        changed.visual = current.visual
         for dimension in SearchRefinement.Dimension.allCases {
             guard let answer = refinement.answers[dimension], answer != current.answers[dimension] else { continue }
             let topics = RefinementReader.topics(of: dimension, answer)

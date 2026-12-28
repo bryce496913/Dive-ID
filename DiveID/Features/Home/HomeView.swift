@@ -48,6 +48,15 @@ struct HomeView: View {
                 }
                 .disabled(!viewModel.canSearch)
                 .accessibilityIdentifier("describeAction")
+                HomeFeatureTile(
+                    title: AppCopy.visualTitle,
+                    subtitle: viewModel.canSearch ? AppCopy.visualSubtitle : "Unavailable for the selected dive region",
+                    symbol: "swatchpalette.fill"
+                ) {
+                    if viewModel.canSearch { router.navigate(to: .visualIdentification) }
+                }
+                .disabled(!viewModel.canSearch)
+                .accessibilityIdentifier("visualAction")
                 Text("More").font(.title3.bold()).accessibilityAddTraits(.isHeader)
                 LazyVGrid(columns: gridColumns, spacing: AppTheme.Spacing.m) {
                     HomeTile(
@@ -209,6 +218,52 @@ private struct HomePrimaryTile: View {
             .appCard(cornerRadius: AppTheme.heroRadius)
             .overlay(RoundedRectangle(cornerRadius: AppTheme.heroRadius, style: .continuous).strokeBorder(LinearGradient.appBrand, lineWidth: 1.5))
             .contentShape(RoundedRectangle(cornerRadius: AppTheme.heroRadius))
+            .opacity(isEnabled ? 1 : 0.5)
+        }
+        .buttonStyle(AppCardButtonStyle())
+    }
+}
+
+/// The second way to search, just below the first: as prominent, in less height.
+private struct HomeFeatureTile: View {
+    let title: String
+    let subtitle: String
+    let symbol: String
+    let action: () -> Void
+    @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @ScaledMetric(relativeTo: .title2) private var badgeSize: CGFloat = 52
+
+    private var layout: AnyLayout {
+        dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: AppTheme.Spacing.m))
+            : AnyLayout(HStackLayout(spacing: AppTheme.Spacing.l))
+    }
+
+    var body: some View {
+        Button(action: action) {
+            layout {
+                Image(systemName: symbol)
+                    .font(.title2)
+                    .frame(width: badgeSize, height: badgeSize)
+                    .background(LinearGradient.appBrand, in: RoundedRectangle(cornerRadius: AppTheme.controlRadius, style: .continuous))
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: AppTheme.Spacing.xxs) {
+                    Text(title).font(.headline)
+                    Text(subtitle).font(.subheadline).foregroundStyle(Color.appTextSecondary)
+                }
+                .multilineTextAlignment(.leading)
+                if !dynamicTypeSize.isAccessibilitySize {
+                    Spacer(minLength: 0)
+                    Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(Color.appTextSecondary).accessibilityHidden(true)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(AppTheme.Spacing.l)
+            .foregroundStyle(Color.appTextPrimary)
+            .appCard()
+            .overlay(RoundedRectangle(cornerRadius: AppTheme.radius, style: .continuous).strokeBorder(LinearGradient.appBrand, lineWidth: 1.5))
+            .contentShape(RoundedRectangle(cornerRadius: AppTheme.radius))
             .opacity(isEnabled ? 1 : 0.5)
         }
         .buttonStyle(AppCardButtonStyle())
