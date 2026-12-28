@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e7e33b06-a89c-5e0e-ba33-343e8927843f",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e7e33b06-a89c-5e0e-ba33-343e8927843f",
+    "assetID": "illus:e7e33b06-a89c-5e0e-ba33-343e8927843f:adult:lateral",
+    "scientificName": "Cirrhilabrus exquisitus",
+    "commonName": "Exquisite wrasse",
+    "master": "Reports/IllustrationReview/CX-008/038/e7e33b06-a89c-5e0e-ba33-343e8927843f/native.png",
+    "nativeSHA256": "97f8420e344a9af1b0fe85ff95bf1f3eb0d322e8c4b8af4ad8a40260c9fd2780",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm regional display pattern, pale bar contrast and red tail shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/e7e33b06-a89c-5e0e-ba33-343e8927843f/generation.json",
+    "generationSHA256": "a404dad2a158360505df16911d65c00d86c23becbf8d69c79cd0bf3740f1dd90",
+    "origin": "Reports/IllustrationReview/CX-008/038/e7e33b06-a89c-5e0e-ba33-343e8927843f/generation.json",
+    "originSHA256": "a404dad2a158360505df16911d65c00d86c23becbf8d69c79cd0bf3740f1dd90"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "704457b0ba37da61bb91cc77fa1a0ff6c6544fdf0026711b9b9c6d7ebf9bc07e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/e7e33b06-a89c-5e0e-ba33-343e8927843f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12374,
+  "format": "webp",
+  "sha256": "2452fb5ba05210465a97a6f6831539b577b7d6ebdf662a828a5faaaa492b97fc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          243,
+          123
+        ],
+        "margins": [
+          16,
+          13,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          17,
+          241,
+          121
+        ],
+        "margins": [
+          19,
+          17,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          241,
+          120
+        ],
+        "margins": [
+          19,
+          19,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7266187050359713
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 74,
+    "enclosedTransparent": 471,
+    "faint": 711,
+    "possibleMatte": 191
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.9136,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:47.671890+00:00"
+}

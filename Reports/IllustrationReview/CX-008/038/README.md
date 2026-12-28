@@ -1,0 +1,37 @@
+# CX-008 / 038 · Review candidates
+
+[Plate](plate.jpg) · [White](light.jpg) · [Thumbnail](thumb.jpg) · [Style comparison](style.jpg) · [Review CSV](review.csv)
+
+Every revision awaits human review. Scientific notes are AI-assisted. The candidate folders contain the source packets, native PNGs and checkpoint records with alpha measurements, processing hashes and draft accessibility text.
+
+Species | Revision | Files | Review
+---|---|---|---
+Choerodon oligacanthus | — | — | Hand-held small specimen. Confirm adult white patch extent and full fin outline in life. inaturalist:photo:257567423
+Choerodon robustus | — | — | Market specimen with folded fins and altered colour. Need live adult. inaturalist:photo:59649013
+Choerodon schoenleinii | — | — | Frontal cave view hides black flank spot and fin margins. inaturalist:photo:714371278
+Choerodon venustus | — | — | Pale handled fish with obscured mouth. Need live spot and edge pattern. inaturalist:photo:10692096
+Choerodon vitta | — | — | Distant fish with dark midline. Confirm red stripe in adult and caudal profile. inaturalist:photo:609679437
+[Choerodon zamboangae](5912c5f2-1d58-5fb0-bc0e-1c2d99162943/) | 1 | [master](5912c5f2-1d58-5fb0-bc0e-1c2d99162943/native.png) · [display](exports/contract/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/09c8f61d3de826ad/display/5912c5f2-1d58-5fb0-bc0e-1c2d99162943-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/5f551cca8743b51b/thumbnails/5912c5f2-1d58-5fb0-bc0e-1c2d99162943-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check canine visibility, cream wedge shape and dorsal count.
+Choerodon zosterophorus | — | — | Distant blue stripe visible but dorsal spotting and head indistinct. inaturalist:photo:428900514
+Cirrhilabrus beauperryi | — | — | Pink phase and soft focus. Confirm maturity and yellow dorsal. inaturalist:photo:14724647
+[Cirrhilabrus cyanopleura](c754044d-e36e-5876-aad1-e6e0b31e1c88/) | 1 | [master](c754044d-e36e-5876-aad1-e6e0b31e1c88/native.png) · [display](exports/contract/c754044d-e36e-5876-aad1-e6e0b31e1c88/1d1587b132d7ddc6/display/c754044d-e36e-5876-aad1-e6e0b31e1c88-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/c754044d-e36e-5876-aad1-e6e0b31e1c88/3e125b1a3243bd3d/thumbnails/c754044d-e36e-5876-aad1-e6e0b31e1c88-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Confirm phase, netting extent and tail rounding.
+[Cirrhilabrus exquisitus](e7e33b06-a89c-5e0e-ba33-343e8927843f/) | 1 | [master](e7e33b06-a89c-5e0e-ba33-343e8927843f/native.png) · [display](exports/contract/e7e33b06-a89c-5e0e-ba33-343e8927843f/bdebccf7c1eeb22b/display/e7e33b06-a89c-5e0e-ba33-343e8927843f-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/e7e33b06-a89c-5e0e-ba33-343e8927843f/704457b0ba37da61/thumbnails/e7e33b06-a89c-5e0e-ba33-343e8927843f-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Confirm regional display pattern, pale bar contrast and red tail shape.
+Cirrhilabrus joanallenae | — | — | Steep overhead angle on two red fish. Need lateral markings and naming check R13. inaturalist:photo:173342855
+[Cirrhilabrus laboutei](e93a9730-56aa-51a4-84b9-f0a6fa221a3c/) | 2 | [master](e93a9730-56aa-51a4-84b9-f0a6fa221a3c/r2/native.png) · [display](exports/contract/e93a9730-56aa-51a4-84b9-f0a6fa221a3c/8fab7605d1ceefab/display/e93a9730-56aa-51a4-84b9-f0a6fa221a3c-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/e93a9730-56aa-51a4-84b9-f0a6fa221a3c/45ad89dc3a672216/thumbnails/e93a9730-56aa-51a4-84b9-f0a6fa221a3c-illus-adult-lateral-r2-thumb.webp) | Pair passes · Upper lines now reach tail base. Check angular shoulder junction, line width, fin counts and maturity.
+Cirrhilabrus lineatus | — | — | Wide reef scene cannot resolve purple lines or fin rims. inaturalist:photo:605017621
+[Cirrhilabrus lubbocki](0024e24c-e05d-5351-b859-5dea48acd7fc/) | 1 | [master](0024e24c-e05d-5351-b859-5dea48acd7fc/native.png) · [display](exports/contract/0024e24c-e05d-5351-b859-5dea48acd7fc/e9cb4646a0557e8e/display/0024e24c-e05d-5351-b859-5dea48acd7fc-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/0024e24c-e05d-5351-b859-5dea48acd7fc/16a580615df74aa8/thumbnails/0024e24c-e05d-5351-b859-5dea48acd7fc-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check saturation, scale pattern density and fin counts.
+Cirrhilabrus luteovittatus | — | — | School silhouettes lose yellow bands and fin edges. inaturalist:photo:700008429
+[Cirrhilabrus punctatus](b530dcee-4577-554a-b5e8-9f3c50cea3b6/) | 1 | [master](b530dcee-4577-554a-b5e8-9f3c50cea3b6/native.png) · [display](exports/contract/b530dcee-4577-554a-b5e8-9f3c50cea3b6/0124a6601e5f0665/display/b530dcee-4577-554a-b5e8-9f3c50cea3b6-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/b530dcee-4577-554a-b5e8-9f3c50cea3b6/5e127be06e2c89da/thumbnails/b530dcee-4577-554a-b5e8-9f3c50cea3b6-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check filament origins, dorsal brightness and visibility of trailing tips.
+Cirrhilabrus rubripinnis | — | — | Head emerges from shelter but posterior body and red pelvics hidden. inaturalist:photo:40414652
+[Cirrhilabrus scottorum](b9b032aa-4122-5b75-a7bc-90f06a562b0d/) | 1 | [master](b9b032aa-4122-5b75-a7bc-90f06a562b0d/native.png) · [display](exports/contract/b9b032aa-4122-5b75-a7bc-90f06a562b0d/22c0d7a05910eb8d/display/b9b032aa-4122-5b75-a7bc-90f06a562b0d-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/b9b032aa-4122-5b75-a7bc-90f06a562b0d/82ed50af79a464fd/thumbnails/b9b032aa-4122-5b75-a7bc-90f06a562b0d-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check caudal indentation and regional colour form.
+Cirrhilabrus solorensis | — | — | Foreshortened portrait obscures posterior pattern. Check species complex and locality. inaturalist:photo:266487523
+Coris aurilineata | — | — | Cyan cast obscures gold line and spots. Need closer colour reference. inaturalist:photo:34270474
+Coris aygula | — | — | Twin orange dorsal patches with ocelli indicate juvenile appearance. Need large adult. inaturalist:photo:208436297
+[Coris batuensis](84325bdf-ba48-525f-9e79-98fcaa1bca57/) | 1 | [master](84325bdf-ba48-525f-9e79-98fcaa1bca57/native.png) · [display](exports/contract/84325bdf-ba48-525f-9e79-98fcaa1bca57/cc062bf3a144219a/display/84325bdf-ba48-525f-9e79-98fcaa1bca57-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/84325bdf-ba48-525f-9e79-98fcaa1bca57/fcb564ace6dee597/thumbnails/84325bdf-ba48-525f-9e79-98fcaa1bca57-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check bar number, faint lower spots and maturity of photographed phase.
+Coris caudimacula | — | — | Wide habitat frame does not resolve caudal marking. inaturalist:photo:367117596
+Coris dorsomacula | — | — | Small pale striped specimen in container. Confirm adult barring. inaturalist:photo:393187377
+[Coris formosa](ff6c5ca2-3721-510b-9176-7fe008b8a1c6/) | 1 | [master](ff6c5ca2-3721-510b-9176-7fe008b8a1c6/native.png) · [display](exports/contract/ff6c5ca2-3721-510b-9176-7fe008b8a1c6/f648335adbf47e84/display/ff6c5ca2-3721-510b-9176-7fe008b8a1c6-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/ff6c5ca2-3721-510b-9176-7fe008b8a1c6/65608fe255de410f/thumbnails/ff6c5ca2-3721-510b-9176-7fe008b8a1c6-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check stripe width, orange face extent and dorsal fin colour against additional adult views.
+
+[Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

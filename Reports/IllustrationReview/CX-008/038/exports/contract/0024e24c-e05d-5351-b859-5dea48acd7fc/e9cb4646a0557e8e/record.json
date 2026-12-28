@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0024e24c-e05d-5351-b859-5dea48acd7fc",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0024e24c-e05d-5351-b859-5dea48acd7fc",
+    "assetID": "illus:0024e24c-e05d-5351-b859-5dea48acd7fc:adult:lateral",
+    "scientificName": "Cirrhilabrus lubbocki",
+    "commonName": "Lubbock's wrasse",
+    "master": "Reports/IllustrationReview/CX-008/038/0024e24c-e05d-5351-b859-5dea48acd7fc/native.png",
+    "nativeSHA256": "a2fc00565f9eb63abd94e95e8f250baec395f24121e9e8bc3f9dd61b042f3424",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation, scale pattern density and fin counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/0024e24c-e05d-5351-b859-5dea48acd7fc/generation.json",
+    "generationSHA256": "d8bbf9931cdc319fff899e1df70b50c6e71b6dce72e2f9872e1c0a63927b3c3f",
+    "origin": "Reports/IllustrationReview/CX-008/038/0024e24c-e05d-5351-b859-5dea48acd7fc/generation.json",
+    "originSHA256": "d8bbf9931cdc319fff899e1df70b50c6e71b6dce72e2f9872e1c0a63927b3c3f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e9cb4646a0557e8e3a9ef1a51aeaed90bc6aa399ba32ec60dc1f4a0abdcf4387",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/0024e24c-e05d-5351-b859-5dea48acd7fc-illus-adult-lateral-r1.webp",
+  "bytes": 144716,
+  "format": "webp",
+  "sha256": "9d054bd337cfe421a75345e040fa958f407c17d9d18e6cf987960f2d8eb02a6c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          508
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          53
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          0.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          55,
+          84,
+          977,
+          497
+        ],
+        "margins": [
+          55,
+          84,
+          47,
+          64
+        ],
+        "occupancy": [
+          0.900390625,
+          0.7361853832442068
+        ],
+        "centerOffset": [
+          4.0,
+          10.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          55,
+          84,
+          976,
+          497
+        ],
+        "margins": [
+          55,
+          84,
+          48,
+          64
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.7361853832442068
+        ],
+        "centerOffset": [
+          3.5,
+          10.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 135,
+    "outsideLargest": 497,
+    "enclosedTransparent": 1954,
+    "faint": 5711,
+    "possibleMatte": 1049
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.2736,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:48.784310+00:00"
+}

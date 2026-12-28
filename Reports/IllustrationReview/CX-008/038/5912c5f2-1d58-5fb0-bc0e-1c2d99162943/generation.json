@@ -1,0 +1,76 @@
+{
+  "speciesId": "5912c5f2-1d58-5fb0-bc0e-1c2d99162943",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:10548",
+    "inaturalist:photo:489211550"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChoerodon zamboangae (Purple eyebrowed tuskfish), 5912c5f2-1d58-5fb0-bc0e-1c2d99162943. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 25–60 m.\n\nG — Biology\nadult. Stout deep tuskfish with convex blunt forehead and small visible canine tips. Slate olive back, silver white underside. Brilliant orange red horizontal stripe from pectoral base to tail, widening into dark crimson wedge above it behind pectoral, small cream patch at rear of wedge. Orange eye with fine violet blue eyebrow, pale pink squared tail and blue edged yellow striped anal. Dorsal fin: 13 spines, 7 soft rays. Anal fin: 3 spines, 10 soft rays\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "92bd2308add2a004afb669c02a078de4ea96807ce94f36222ff84875ab3b8af3",
+  "appearanceSHA256": "f4dbd795bf52b42efbfbbe4a3ed340e262c2ecf57f4d48428887e9219d2eee4a",
+  "identitySHA256": "3a490e885ecebfc3088322901411e62daae99b91d83d00c9151fcb70f8410a0d",
+  "promptSHA256": "63a7b42d5516d8afa5519fafbc72762dcbfe624c1eb34a8a2f4b7ff2f5e9cae6",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "5912c5f2-1d58-5fb0-bc0e-1c2d99162943",
+    "scientificName": "Choerodon zamboangae",
+    "commonName": "Purple eyebrowed tuskfish",
+    "group": "labroid",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Stout deep tuskfish with convex blunt forehead and small visible canine tips. Slate olive back, silver white underside. Brilliant orange red horizontal stripe from pectoral base to tail, widening into dark crimson wedge above it behind pectoral, small cream patch at rear of wedge. Orange eye with fine violet blue eyebrow, pale pink squared tail and blue edged yellow striped anal. Dorsal fin: 13 spines, 7 soft rays. Anal fin: 3 spines, 10 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:10548",
+      "inaturalist:photo:489211550"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    }
+  },
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/5912c5f2-1d58-5fb0-bc0e-1c2d99162943-inat-489211550.jpg",
+  "photoSHA256": "8f8984ce3aab79916b5bd2840014b25117528e868065b0cc6b8eadadbb20ed7d",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/038/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/native.png",
+    "sha256": "3701e4fd8e534fafd5d98c12a97b86bbd4d856c567c1151eb37a62fd71722bcb"
+  }
+}
