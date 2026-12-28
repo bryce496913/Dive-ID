@@ -52,6 +52,11 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
     var policy = CandidatePolicy.allSpecies
     var ranker = SpeciesEvidenceRanker()
     var store = SpeciesProfileIndexStore.shared
+    /// How questions are chosen and answers weighed.
+    var refining = IdentificationRefinementService()
+    /// The best text matches that count. The next one counts for nothing, though the last of these
+    /// often has more than half of what the best has.
+    static let wordingLimit = 50
     static let resultLimit = 10
 
     func search(description: String, pack: OfflineIdentificationPack) async throws -> DescriptionSearchResult {
@@ -67,14 +72,16 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         return result
     }
 
-    func guidedTrace(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack, service: IdentificationRefinementService = .init()) async throws -> (trace: Trace, guidance: RefinementGuidance) {
+    func guidedTrace(description: String, refinement: SearchRefinement?, pack: OfflineIdentificationPack) async throws -> (trace: Trace, guidance: RefinementGuidance) {
         let index = try await store.index(for: pack)
         try Task.checkCancellation()
         let parser = MarineObservationParser(index: index)
-        let reading = RefinementReader.read(parser.parse(description), refinement, parser: parser)
-        let trace = try await trace(description: description, reading: reading.parsed, pack: pack, comparesAnyway: true)
+        let reading = RefinementReader.read(parser.parse(description), refinement, parser: parser, ignoresEmptyNo: refining.ignoresEmptyNo)
+        let balance = try await refining.weighing.balance(reading, ranker: ranker, index: index, catalogue: SpeciesProfileIndexStore.key(pack))
+        let trace = try await trace(description: description, reading: reading.parsed, pack: pack, comparesAnyway: true, balance: balance,
+                                    wordingLimit: refining.comparesAllWording && reading.hasAnswers ? .max : Self.wordingLimit)
         try Task.checkCancellation()
-        var guidance = service.guidance(for: trace, index: index, settled: reading.settled, setAside: reading.setAside)
+        var guidance = refining.guidance(for: trace, index: index, settled: reading.settled, setAside: reading.setAside)
         guidance.described = reading.described
         return (trace, guidance)
     }
@@ -95,7 +102,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
 
     /// `reading` replaces what is read from the description, when later answers add to it.
     /// `comparesAnyway` ranks the species for a follow-up question even when none can be shown.
-    func trace(description: String, reading: ParsedDescription? = nil, pack: OfflineIdentificationPack, comparesAnyway: Bool = false) async throws -> Trace {
+    func trace(description: String, reading: ParsedDescription? = nil, pack: OfflineIdentificationPack, comparesAnyway: Bool = false, balance: [Double] = [], wordingLimit: Int = Self.wordingLimit) async throws -> Trace {
         try Task.checkCancellation()
         let index = try await store.index(for: pack)
         try Task.checkCancellation()
@@ -121,12 +128,12 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let level = IdentificationConfidenceEvaluator.informationLevel(parsed, namesSpecies: decisive > 0)
         guard level != .insufficient || !names.isEmpty else {
             return Trace(result: answer(.insufficientInformation), parsed: parsed, information: information, ranked: [], candidateCount: 0,
-                         compared: comparesAnyway ? try ranker.rank(parsed, index: index) : [])
+                         compared: comparesAnyway ? try ranker.rank(parsed, index: index, balance: balance) : [])
         }
 
-        let wording = ranker.weights.wording > 0 ? try await self.wording(parsed.wordingQuery, index, pack) : [:]
+        let wording = ranker.weights.wording > 0 ? try await self.wording(parsed.wordingQuery, index, pack, limit: wordingLimit) : [:]
         let candidates = try await self.candidates(description, parsed, index, pack)
-        let ranked = try ranker.rank(parsed, index: index, among: candidates, wording: wording)
+        let ranked = try ranker.rank(parsed, index: index, among: candidates, wording: wording, balance: balance)
         try Task.checkCancellation()
         // Evidence, not familiarity, admits a result.
         // A species' name and nothing else is a lookup: its relatives aren't possible matches.
@@ -174,11 +181,11 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
 
     /// The text index's best matches, 0...1 of the best. The structured traits say what fits; this
     /// uses what only the record's prose has. Without the index the search still works.
-    private func wording(_ description: String, _ index: SpeciesProfileIndex, _ pack: OfflineIdentificationPack) async throws -> [Int: Double] {
+    private func wording(_ description: String, _ index: SpeciesProfileIndex, _ pack: OfflineIdentificationPack, limit: Int) async throws -> [Int: Double] {
         let found: [RetrievedSpeciesCandidate]
         do {
             let documents = try await SearchIndexStore.shared.index(pack: pack, builder: SpeciesSearchDocumentBuilder())
-            found = try await BM25SpeciesCandidateRetriever().retrieve(query: description, index: documents, limit: 50)
+            found = try await BM25SpeciesCandidateRetriever().retrieve(query: description, index: documents, limit: limit)
         } catch is CancellationError { throw CancellationError() } catch { return [:] }
         let best = found.map(\.retrievalScore).max() ?? 0
         guard best > 0 else { return [:] }

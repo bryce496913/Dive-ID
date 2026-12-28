@@ -142,6 +142,28 @@ extension RefinementTopic {
         }
     }
 
+    /// How often a record that says something agrees with what a field guide would, 0...1. Measured
+    /// on 135 species (Reports/Identification/QuestionEffectiveness.md) and rounded; a figure from
+    /// few species is set lower.
+    var agreement: Double {
+        switch self {
+        case .animal, .bodyPlan: 0.95
+        case .shape, .stripeDirection, .stripeColor, .spotColor, .size, .place: 0.9
+        case .bodyColor, .finColor, .headColor, .company: 0.85
+        case .tailColor, .activity, .tailShape: 0.8
+        case .markings, .spotPlace, .spotCount, .whiskers, .head, .antennae, .claws, .limbColor, .depth: 0.7
+        case .stripeCount: 0.6
+        case .snout: 0.5
+        // Records call any firm back fin "spines"; a diver means a lionfish's or an urchin's.
+        case .spines: 0.2
+        }
+    }
+
+    /// "No clear markings" and "no long spines" are true of the animal and tell nothing about its
+    /// record: species a field guide calls plain have stripes on record as often as any other
+    /// (55% against 50%), and any firm back fin is recorded as spines. The answer is kept, and not used.
+    var noSaysNothing: Bool { self == .markings || self == .spines }
+
     var choices: [RefinementChoice] { Self.allChoices[self]! }
     func choice(_ key: String) -> RefinementChoice? { choices.first { $0.key == key } }
 

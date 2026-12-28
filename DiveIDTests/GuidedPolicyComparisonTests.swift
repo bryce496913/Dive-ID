@@ -15,8 +15,52 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     struct Suite { let name: String; let sessions: [(scenario: Evaluation.Scenario, truth: [String: [String]])]; let pack: OfflineIdentificationPack; let isFrozen: Bool }
 
     static let policies: [String: @Sendable () -> EvidenceIdentificationEngine] = [
-        "CC-007A": { EvidenceIdentificationEngine() },
+        "CC-007A": { EvidenceIdentificationEngine(refining: .cc007A) },
+        "CC-007B": { EvidenceIdentificationEngine() },
+        // One part at a time, each added to CC-007A.
+        "coverage": { engine { $0.weighing.comparesWithLikely = true; $0.weighing.ignoresSilence = true } },
+        "utility": { engine { $0.usesAgreement = true; $0.looksAhead = 0.5; $0.repetitionCost = 0.6; $0.knowsGroupShape = true } },
+        "incomplete": { engine { $0.comparesAllWording = true; $0.weighing.ignoresSilence = true; $0.ignoresEmptyNo = true } },
+        "contradictions": { engine { $0.weighing.mindsDoubtfulTails = true; $0.weighing.most = 1.6; $0.weighing.least = -1.2 } },
     ]
+
+    private static func engine(_ change: (inout IdentificationRefinementService) -> Void) -> EvidenceIdentificationEngine {
+        var service = IdentificationRefinementService.cc007A
+        change(&service)
+        return EvidenceIdentificationEngine(refining: service)
+    }
+
+    /// A listed policy, or for trying values out "name:key=value;key=value" from CC-007B.
+    static func engine(_ text: String) -> (@Sendable () -> EvidenceIdentificationEngine)? {
+        if let known = policies[text] { return known }
+        guard let colon = text.firstIndex(of: ":") else { return nil }
+        var service = IdentificationRefinementService()
+        for pair in text[text.index(after: colon)...].split(separator: ";") {
+            let parts = pair.split(separator: "=")
+            guard parts.count == 2, let value = Double(parts[1]) else { return nil }
+            switch parts[0] {
+            case "likely": service.weighing.comparesWithLikely = value > 0
+            case "silence": service.weighing.ignoresSilence = value > 0
+            case "most": service.weighing.most = value
+            case "least": service.weighing.least = value
+            case "wt": service.weighing.temperature = value
+            case "agree": service.usesAgreement = value > 0
+            case "no": service.ignoresEmptyNo = value > 0
+            case "group": service.knowsGroupShape = value > 0
+            case "deep": service.comparesAllWording = value > 0
+            case "tails": service.weighing.mindsDoubtfulTails = value > 0
+            case "repeat": service.repetitionCost = value
+            case "ahead": service.looksAhead = value
+            case "min": service.minimumValue = value
+            case "known": service.minimumKnown = value
+            case "n": service.considered = Int(value)
+            case "t": service.temperature = value
+            default: return nil
+            }
+        }
+        let chosen = service
+        return { EvidenceIdentificationEngine(refining: chosen) }
+    }
 
     func testComparePolicies() async throws {
         let environment = ProcessInfo.processInfo.environment
@@ -27,10 +71,10 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         for suiteName in list("DIVEID_GUIDED_SUITES", "known,development") {
             for suite in try await Self.suites(suiteName, pack: pack) {
                 for policy in list("DIVEID_GUIDED_POLICIES", "CC-007A") {
-                    let engine = try XCTUnwrap(Self.policies[policy], "no policy \(policy)")
+                    let engine = try XCTUnwrap(Self.engine(policy), "no policy \(policy)")
                     let outcomes = try await Self.outcomes(suite, engine)
                     let summary = Self.summary(outcomes)
-                    print("GUIDED \(suite.name) \(policy) \(Self.line(summary))")
+                    FileHandle.standardError.write(Data("GUIDED \(suite.name) \(policy) \(Self.line(summary))\n".utf8))
                     var result: [String: Any] = ["suite": suite.name, "policy": policy, "summary": summary]
                     if !suite.isFrozen { result["sessions"] = outcomes.map(Self.json) }
                     results.append(result)

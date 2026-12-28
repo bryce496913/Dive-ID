@@ -145,10 +145,26 @@ enum RefinementReader {
         let described: ParsedDescription
         /// Answers that no longer make sense, because an earlier one changed: kept, and not used.
         let setAside: Set<RefinementTopic>
+        /// The reading before the first follow-up answer, and after each one that was used, in order.
+        var before = ParsedDescription()
+        var steps: [Step] = []
+
+        struct Step: Sendable {
+            let topic: RefinementTopic
+            let parsed: ParsedDescription
+            /// It puts the description right, so it counts as if it had been written that way.
+            let isCorrection: Bool
+        }
+        /// An answer added something the description didn't say.
+        var hasAnswers: Bool {
+            var last = before
+            for step in steps { if !step.isCorrection, step.parsed != last { return true }; last = step.parsed }
+            return false
+        }
     }
 
-    static func read(_ described: ParsedDescription, _ refinement: SearchRefinement?, parser: MarineObservationParser) -> Reading {
-        guard let refinement, !refinement.isEmpty else { return Reading(parsed: described, settled: [], described: described, setAside: []) }
+    static func read(_ described: ParsedDescription, _ refinement: SearchRefinement?, parser: MarineObservationParser, ignoresEmptyNo: Bool = false) -> Reading {
+        guard let refinement, !refinement.isEmpty else { return Reading(parsed: described, settled: [], described: described, setAside: [], before: described) }
         var settled = Set<RefinementTopic>(), items: [SupplementaryObservation] = []
         for dimension in SearchRefinement.Dimension.allCases {
             guard let answer = refinement.answers[dimension] else { continue }
@@ -164,6 +180,8 @@ enum RefinementReader {
             }
         }
         var parsed = described.adding(items), setAside = Set<RefinementTopic>(), waiting = refinement.guided
+        let before = parsed
+        var steps: [Reading.Step] = []
         // An answer can depend on another given after it (its question changed place), so go
         // round until nothing more applies.
         var isMoving = true
@@ -172,16 +190,18 @@ enum RefinementReader {
             for answer in waiting {
                 guard let topic = answer.refinementTopic else { continue }
                 guard topic.applies(to: parsed) else { continue }
-                let observations = topic.observations(for: answer.response, offered: answer.offered)
+                var observations = topic.observations(for: answer.response, offered: answer.offered)
+                if ignoresEmptyNo, topic.noSaysNothing, observations.allSatisfy({ !$0.isPresent }) { observations = [] }
                 parsed = answer.isCorrection ? parsed.correcting(topic, to: observations)
                     : parsed.adding(observations.map { SupplementaryObservation(observation: $0, source: topic.title.lowercased()) })
+                if !observations.isEmpty || answer.isCorrection { steps.append(.init(topic: topic, parsed: parsed, isCorrection: answer.isCorrection)) }
                 waiting.removeAll { $0 == answer }; isMoving = true
                 break
             }
         }
         settled.formUnion(refinement.guided.compactMap(\.refinementTopic))
         setAside = Set(waiting.compactMap(\.refinementTopic))
-        return Reading(parsed: parsed, settled: settled, described: described, setAside: setAside)
+        return Reading(parsed: parsed, settled: settled, described: described, setAside: setAside, before: before, steps: steps)
     }
 
     /// The words of an "Add Details" answer, one observation each. None for "Not sure".

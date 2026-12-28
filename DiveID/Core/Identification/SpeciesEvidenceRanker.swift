@@ -22,9 +22,13 @@ struct SpeciesEvidence: Sendable {
     var familiarity = 0.0
     /// How closely the record's own wording matches; orders near-equal species and is never evidence.
     var wording = 0.0
-    var evidence: Double { contributions.reduce(0) { $0 + $1.value } }
+    /// What the follow-up answers count for once compared with the other likely species
+    /// (`AnswerWeighing`), less what they count for on their own. 0 without answers.
+    var answerBalance = 0.0
+    /// An answer that most likely species share never makes one look surer than its own traits do.
+    var evidence: Double { contributions.reduce(0) { $0 + $1.value } + min(0, answerBalance) }
     /// What the order uses.
-    var total: Double { evidence + familiarity + wording + (namesSpecies ? 100 : 0) }
+    var total: Double { evidence + max(0, answerBalance) + familiarity + wording + (namesSpecies ? 100 : 0) }
 }
 
 /// The constants of the evidence model. Each is a stated belief about descriptions, not a
@@ -64,7 +68,7 @@ struct SpeciesEvidenceRanker: Sendable {
     }
 
     /// Every species with its evidence, best first.
-    func rank(_ query: ParsedDescription, index: SpeciesProfileIndex, among candidates: [Int]? = nil, wording: [Int: Double] = [:]) throws -> [SpeciesEvidence] {
+    func rank(_ query: ParsedDescription, index: SpeciesProfileIndex, among candidates: [Int]? = nil, wording: [Int: Double] = [:], balance: [Double] = []) throws -> [SpeciesEvidence] {
         let prepared = Prepared(query: query, index: index, weights: weights)
         let names = nameMatches(query, index: index)
         let words = wordMatches(query, index: index)
@@ -80,11 +84,21 @@ struct SpeciesEvidenceRanker: Sendable {
                 evidence.contributions.append(EvidenceContribution(kind: .words, summary: "the word “\(word.word)” in its name", value: word.value))
             }
             evidence.wording = (wording[position] ?? 0) * weights.wording
+            if !balance.isEmpty { evidence.answerBalance = balance[position] }
             results.append(evidence)
         }
         return results.sorted { a, b in
             if a.total != b.total { return a.total > b.total }
             return index.profiles[a.index].id.uuidString < index.profiles[b.index].id.uuidString
+        }
+    }
+
+    /// Every species' evidence and familiarity, by position, without names, wording or order.
+    func totals(_ query: ParsedDescription, index: SpeciesProfileIndex) throws -> [Double] {
+        let prepared = Prepared(query: query, index: index, weights: weights)
+        return try index.profiles.indices.map { position in
+            if position % 512 == 0 { try Task.checkCancellation() }
+            return score(prepared, profile: index.profiles[position], position: position, index: index).total
         }
     }
 
