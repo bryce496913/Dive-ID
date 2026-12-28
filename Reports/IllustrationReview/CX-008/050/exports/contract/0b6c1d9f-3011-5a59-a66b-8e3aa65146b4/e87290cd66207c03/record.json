@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
+    "assetID": "illus:0b6c1d9f-3011-5a59-a66b-8e3aa65146b4:adult:lateral",
+    "scientificName": "Epinephelus lanceolatus",
+    "commonName": "Giant grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/0b6c1d9f-3011-5a59-a66b-8e3aa65146b4/native.png",
+    "nativeSHA256": "f5617453fdc5e0b13aa6287b9889e9eed597727c96e9d22c260f8d5c815b0df3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal stands higher than in swimming photo. Check spine count and mottling at adult size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/0b6c1d9f-3011-5a59-a66b-8e3aa65146b4/generation.json",
+    "generationSHA256": "1d21208b9d26d5b030161df110fad45b805e6cf739282c9e140c84c7e73ce6b5",
+    "origin": "Reports/IllustrationReview/CX-008/050/0b6c1d9f-3011-5a59-a66b-8e3aa65146b4/generation.json",
+    "originSHA256": "1d21208b9d26d5b030161df110fad45b805e6cf739282c9e140c84c7e73ce6b5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e87290cd66207c03bc66db3a6ea441bd3851219afa3b61267ef7659b1ad69149",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 556,
+  "path": "display/0b6c1d9f-3011-5a59-a66b-8e3aa65146b4-illus-adult-lateral-r1.webp",
+  "bytes": 140180,
+  "format": "webp",
+  "sha256": "18730cd65ab46acf7a70f29f4056582747397efbfec927de81380b0a1063ca6b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          510
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          53,
+          58,
+          969,
+          497
+        ],
+        "margins": [
+          53,
+          58,
+          55,
+          59
+        ],
+        "occupancy": [
+          0.89453125,
+          0.789568345323741
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          54,
+          59,
+          969,
+          497
+        ],
+        "margins": [
+          54,
+          59,
+          55,
+          59
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.7877697841726619
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 291,
+    "outsideLargest": 2410,
+    "enclosedTransparent": 2130,
+    "faint": 7391,
+    "possibleMatte": 5109
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3428,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:39:11.474317+00:00"
+}

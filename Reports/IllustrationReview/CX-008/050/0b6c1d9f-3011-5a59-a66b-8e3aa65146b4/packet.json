@@ -1,0 +1,74 @@
+{
+  "speciesId": "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6468",
+    "inaturalist:photo:10939740"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nEpinephelus lanceolatus (Giant grouper), 0b6c1d9f-3011-5a59-a66b-8e3aa65146b4. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 270 cm total length. Recorded at depths of 1–200 m.\n\nG — Biology\nadult. Very heavy giant grouper with massive broad sloping head, small eye and deep projecting lower jaw. Muted slate brown grey flanks nearly plain, faint mottling above. Low spiny dorsal rising to rounded soft part, broad rounded tail and paired fins yellow brown with dense dark speckling strongest toward edges. No juvenile bands or wrasse hump. Dorsal fin: 11 spines, 14–16 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "19947b006e83052377e2e8c4a6555d856ac34d4b2ee13db9210c1e7697d13ace",
+  "appearanceSHA256": "7fbda2a06aabd3054e1e00797e26d78ec94a055591749a4d89c2f95bf631c719",
+  "identitySHA256": "ec523ef8adc1b7cd875e9e8cd6697ae52f8126e6beaca538a8c2b9685c6d1f81",
+  "promptSHA256": "7575de0500f3b1d750789b22f1704b6ba67281eb23ec80dbcc6aba522af9fead",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei.",
+    "recorded_variation: Recorded forms: Juvenile: black, white and yellow; spots."
+  ],
+  "study": {
+    "speciesId": "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
+    "scientificName": "Epinephelus lanceolatus",
+    "commonName": "Giant grouper",
+    "group": "predator",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Very heavy giant grouper with massive broad sloping head, small eye and deep projecting lower jaw. Muted slate brown grey flanks nearly plain, faint mottling above. Low spiny dorsal rising to rounded soft part, broad rounded tail and paired fins yellow brown with dense dark speckling strongest toward edges. No juvenile bands or wrasse hump. Dorsal fin: 11 spines, 14–16 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:6468",
+      "inaturalist:photo:10939740"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    }
+  },
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/0b6c1d9f-3011-5a59-a66b-8e3aa65146b4-inat-10939740.jpg",
+  "photoSHA256": "d031070cc112f644fc6bce652fb1bd9a21aecad4af13c95b965ccf305c9b0067",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}
