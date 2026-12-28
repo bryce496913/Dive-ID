@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f30d37bb-6d96-5eee-96e5-5469d7bfa1ae",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f30d37bb-6d96-5eee-96e5-5469d7bfa1ae",
+    "assetID": "illus:f30d37bb-6d96-5eee-96e5-5469d7bfa1ae:adult:lateral",
+    "scientificName": "Hemigymnus fasciatus",
+    "commonName": "Barred thicklip",
+    "master": "Reports/IllustrationReview/CX-008/041/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/native.png",
+    "nativeSHA256": "afb15ca233ad084b43f48feaae777bebb88007dec3fe145ccf27ebdeb3f3a92b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check rear bar visibility, head colour and dorsal height."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/generation.json",
+    "generationSHA256": "9cb8535510f6292ec48fca75bfd34bd3fd5dfa7c80204e64905ebebbffc4cad8",
+    "origin": "Reports/IllustrationReview/CX-008/041/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/generation.json",
+    "originSHA256": "9cb8535510f6292ec48fca75bfd34bd3fd5dfa7c80204e64905ebebbffc4cad8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "db0af8e269431b86746defc7cd456b5f356fa31b64abb6b3583ca94793150b17",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae-illus-adult-lateral-r1.webp",
+  "bytes": 143588,
+  "format": "webp",
+  "sha256": "c30bccaa52834f6c072f9cdb3b568a3274ef197a6934380ae814060a122cf173",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          55,
+          970,
+          507
+        ],
+        "margins": [
+          68,
+          55,
+          54,
+          56
+        ],
+        "occupancy": [
+          0.880859375,
+          0.8028419182948491
+        ],
+        "centerOffset": [
+          7.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          56,
+          969,
+          507
+        ],
+        "margins": [
+          69,
+          56,
+          55,
+          56
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8010657193605684
+        ],
+        "centerOffset": [
+          7.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 120,
+    "outsideLargest": 696,
+    "enclosedTransparent": 2056,
+    "faint": 6969,
+    "possibleMatte": 4095
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5991,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:24:58.116846+00:00"
+}

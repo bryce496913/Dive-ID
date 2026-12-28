@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6c01745a-87d6-5f86-b164-426816c1c906",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c01745a-87d6-5f86-b164-426816c1c906",
+    "assetID": "illus:6c01745a-87d6-5f86-b164-426816c1c906:adult:lateral",
+    "scientificName": "Hologymnosus doliatus",
+    "commonName": "Pastel ringwrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/6c01745a-87d6-5f86-b164-426816c1c906/native.png",
+    "nativeSHA256": "2a7d020ac2aebfb2a0a26a7fc473b8c18e45401f3bdcd789742d65e436892dde",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar spacing, tail saturation and body depth against lateral evidence."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/6c01745a-87d6-5f86-b164-426816c1c906/generation.json",
+    "generationSHA256": "64a8f1dfa7f28cd8b44057ec5fb010182a8d040e039dc4e27f0f5013ed375576",
+    "origin": "Reports/IllustrationReview/CX-008/041/6c01745a-87d6-5f86-b164-426816c1c906/generation.json",
+    "originSHA256": "64a8f1dfa7f28cd8b44057ec5fb010182a8d040e039dc4e27f0f5013ed375576"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "11cc072e9b167bf87fe18b58c7339e22694d37a862cabbda7870728e4645287a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      55,
+      19,
+      2156,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/6c01745a-87d6-5f86-b164-426816c1c906-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10166,
+  "format": "webp",
+  "sha256": "ccdb9dfa16365655edd0f4c201f4afd3acc9f213ba495b5d3a46007a5fe1b37f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          12,
+          244,
+          88
+        ],
+        "margins": [
+          9,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.91796875,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          14,
+          242,
+          86
+        ],
+        "margins": [
+          11,
+          14,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          15,
+          241,
+          86
+        ],
+        "margins": [
+          12,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 8,
+    "enclosedTransparent": 404,
+    "faint": 567,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.1314,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:24:58.969412+00:00"
+}

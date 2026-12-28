@@ -1,0 +1,35 @@
+# CX-008 / 041 · Review candidates
+
+[Plate](plate.jpg) · [White](light.jpg) · [Thumbnail](thumb.jpg) · [Style comparison](style.jpg) · [Review CSV](review.csv)
+
+Every revision awaits human review. Scientific notes are AI-assisted. The candidate folders contain the source packets, native PNGs and checkpoint records with alpha measurements, processing hashes and draft accessibility text.
+
+Species | Revision | Files | Review
+---|---|---|---
+Halichoeres timorensis | — | — | Pale ringed dorsal and caudal spots. Confirm maturity and tail edge under better lighting. inaturalist:photo:610117203
+Halichoeres trimaculatus | — | — | Fish small against rubble. Need three spot positions in clear profile. inaturalist:photo:450447494
+Halichoeres trispilus | — | — | Check unusual exported spine counts R16 before generating. inaturalist:photo:263926705
+[Halichoeres zeylonicus](84fa676d-bfe7-5022-84e1-9c52c857862e/) | 1 | [master](84fa676d-bfe7-5022-84e1-9c52c857862e/native.png) · [display](exports/contract/84fa676d-bfe7-5022-84e1-9c52c857862e/e04e20776a505a72/display/84fa676d-bfe7-5022-84e1-9c52c857862e-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/84fa676d-bfe7-5022-84e1-9c52c857862e/80cf51037a66b87c/thumbnails/84fa676d-bfe7-5022-84e1-9c52c857862e-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Verify stripe width, pectoral mark contrast and tail rays.
+[Hemigymnus fasciatus](f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/) | 1 | [master](f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/native.png) · [display](exports/contract/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/db0af8e269431b86/display/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/ef594b115b2f355a/thumbnails/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check rear bar visibility, head colour and dorsal height.
+Hemigymnus melapterus | — | — | Yellow cast and coral overlap obscure eye band and tail shape. inaturalist:photo:536892909
+Hipposcarus longiceps | — | — | Hazy green cast loses beak and cheek detail. Confirm phase. inaturalist:photo:578352392
+[Hologymnosus annulatus](7d7d984f-7742-5336-aa5c-d9461da703c2/) | 1 | [master](7d7d984f-7742-5336-aa5c-d9461da703c2/native.png) · [display](exports/contract/7d7d984f-7742-5336-aa5c-d9461da703c2/7a47c59449d0eb03/display/7d7d984f-7742-5336-aa5c-d9461da703c2-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7d7d984f-7742-5336-aa5c-d9461da703c2/e25bc3b10d42c020/thumbnails/7d7d984f-7742-5336-aa5c-d9461da703c2-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check depth of tail fork and contrast of bars against live adults.
+[Hologymnosus doliatus](6c01745a-87d6-5f86-b164-426816c1c906/) | 1 | [master](6c01745a-87d6-5f86-b164-426816c1c906/native.png) · [display](exports/contract/6c01745a-87d6-5f86-b164-426816c1c906/de5a2318e8c2249a/display/6c01745a-87d6-5f86-b164-426816c1c906-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/6c01745a-87d6-5f86-b164-426816c1c906/11cc072e9b167bf8/thumbnails/6c01745a-87d6-5f86-b164-426816c1c906-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check bar spacing, tail saturation and body depth against lateral evidence.
+[Hologymnosus longipes](84967ac8-5317-5612-a09a-383100eb105f/) | 1 | [master](84967ac8-5317-5612-a09a-383100eb105f/native.png) · [display](exports/contract/84967ac8-5317-5612-a09a-383100eb105f/9e6c44de1d5369ed/display/84967ac8-5317-5612-a09a-383100eb105f-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/84967ac8-5317-5612-a09a-383100eb105f/d72be2007c86a6a5/thumbnails/84967ac8-5317-5612-a09a-383100eb105f-illus-adult-lateral-r1-thumb.webp) | Pair passes · Confirm snout length, tail spot contrast and fin counts.
+Iniistius aneitensis | — | — | Sand-coloured barred phase. Need adult yellow blotch confirmation. inaturalist:photo:15611911
+Iniistius griffithsi | — | — | Folded pectoral appears grey. Verify live orange colouring. inaturalist:photo:533283488
+Iniistius melanopus | — | — | Strongly curved tiny yellow fish with long leader. Need adult evidence. inaturalist:photo:309637985
+Iniistius pavo | — | — | Handled fish with flattened dorsal. Need intact leading spine profile and adult colour. inaturalist:photo:102444156
+Iniistius trivittatus | — | — | Substrate and glare mask anterior spines and pink fin borders. inaturalist:photo:544000654
+Labrichthys unilineatus | — | — | Dark lateral silhouette. Need lip structure and fin edge contrast. inaturalist:photo:267339767
+Labroides bicolor | — | — | Yellow narrow stripe on black suggests juvenile. Need adult pale forebody. inaturalist:photo:374938205
+[Labroides dimidiatus](20d7d30e-adce-57c6-8896-145b80e9d70e/) | 1 | [master](20d7d30e-adce-57c6-8896-145b80e9d70e/native.png) · [display](exports/contract/20d7d30e-adce-57c6-8896-145b80e9d70e/7598f17532b8132a/display/20d7d30e-adce-57c6-8896-145b80e9d70e-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/20d7d30e-adce-57c6-8896-145b80e9d70e/28954b077e518280/thumbnails/20d7d30e-adce-57c6-8896-145b80e9d70e-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check width of black band and caudal rounding. Range query R16 remains open.
+[Labroides pectoralis](f65ab929-3814-514e-8221-d842a83f78be/) | 1 | [master](f65ab929-3814-514e-8221-d842a83f78be/native.png) · [display](exports/contract/f65ab929-3814-514e-8221-d842a83f78be/7990f000ef3a154c/display/f65ab929-3814-514e-8221-d842a83f78be-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f65ab929-3814-514e-8221-d842a83f78be/ce5bf15a6239a423/thumbnails/f65ab929-3814-514e-8221-d842a83f78be-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Pelvic outline unresolved. Verify folded versus missing fins and spot location with additional ventrolateral evidence before acceptance.
+Labroides phthirophagus | — | — | Small cleaner against moray mouth. Need clear fin and tail margins. inaturalist:photo:570406540
+Labroides rubrolabiatus | — | — | Wide habitat frame loses red lip detail and caudal colour. inaturalist:photo:13222442
+Labropsis alleni | — | — | White rear and ringed spots. Verify adult phase and lip shape before use. inaturalist:photo:358162291
+Labropsis australis | — | — | Dark converging stripes and compressed tail. Verify maturity and extended fin shape. inaturalist:photo:332681031
+[Labropsis manabei](6b5a01df-13a9-5671-824c-5e80a0674e38/) | 1 | [master](6b5a01df-13a9-5671-824c-5e80a0674e38/native.png) · [display](exports/contract/6b5a01df-13a9-5671-824c-5e80a0674e38/407cc97dabb08856/display/6b5a01df-13a9-5671-824c-5e80a0674e38-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/6b5a01df-13a9-5671-824c-5e80a0674e38/fe6bc69107d302fa/thumbnails/6b5a01df-13a9-5671-824c-5e80a0674e38-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check prominence of gold patch, lip projection and posterior dorsal point.
+Labropsis micronesica | — | — | Dark angle and soft focus hide fine stripes and mouth outline. inaturalist:photo:32166285
+
+[Margin and encoding flags](issues.jpg)

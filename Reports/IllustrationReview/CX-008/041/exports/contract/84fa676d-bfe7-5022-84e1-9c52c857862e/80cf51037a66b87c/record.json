@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "84fa676d-bfe7-5022-84e1-9c52c857862e",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "84fa676d-bfe7-5022-84e1-9c52c857862e",
+    "assetID": "illus:84fa676d-bfe7-5022-84e1-9c52c857862e:adult:lateral",
+    "scientificName": "Halichoeres zeylonicus",
+    "commonName": "Goldstripe wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/84fa676d-bfe7-5022-84e1-9c52c857862e/native.png",
+    "nativeSHA256": "437002dc716454b8da8e5a6fdb6035c9784773f78c59f24b308694877c311a34",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify stripe width, pectoral mark contrast and tail rays."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/84fa676d-bfe7-5022-84e1-9c52c857862e/generation.json",
+    "generationSHA256": "cf08ddc5a711041cfb0ef46fc415549d09d08e7c86c50bb0991557950ac58ba0",
+    "origin": "Reports/IllustrationReview/CX-008/041/84fa676d-bfe7-5022-84e1-9c52c857862e/generation.json",
+    "originSHA256": "cf08ddc5a711041cfb0ef46fc415549d09d08e7c86c50bb0991557950ac58ba0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "80cf51037a66b87c1bcfc1117a03b79b8b2f9c382346b0f74460a45f30a67023",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2146,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/84fa676d-bfe7-5022-84e1-9c52c857862e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8970,
+  "format": "webp",
+  "sha256": "0f169b2b28201ffb45dee70181f5f06b18b1d85cad6f2e08e695fd4e441480ac",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          242,
+          88
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          16,
+          240,
+          86
+        ],
+        "margins": [
+          18,
+          16,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.693069306930693
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          17,
+          240,
+          85
+        ],
+        "margins": [
+          19,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6732673267326733
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 17,
+    "enclosedTransparent": 328,
+    "faint": 520,
+    "possibleMatte": 102
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.7877,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:24:57.687096+00:00"
+}

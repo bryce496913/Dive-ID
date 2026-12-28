@@ -1,0 +1,78 @@
+{
+  "speciesId": "6b5a01df-13a9-5671-824c-5e80a0674e38",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4866",
+    "inaturalist:photo:263572792"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nLabropsis manabei (Northern tubelip), 6b5a01df-13a9-5671-824c-5e80a0674e38. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 11.7 cm standard length. Recorded at depths of 5–30 m.\n\nG — Biology\nadult. Deep-bodied tubelip with protruding blue white fleshy lips, purple head, reddish iris and small black blotch at pectoral base on glowing orange patch. Dark burgundy body with copper scale centres. Bright gold patch across caudal peduncle, rounded deep blue tail, navy dorsal with pointed rear tip and dark blue anal. Dorsal fin: 9 spines, 11 soft rays. Anal fin: 3 spines, 10 soft rays\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "1ec4b3355f27b8b16d4a4f0d8ade6a1376006e367641beec54c6e6aedd9ec684",
+  "appearanceSHA256": "51aed16b94ca6c842ebded93f3401cd98f9f90a4c9f208b261d4918d60007488",
+  "identitySHA256": "8a2cdd45a5fc078fc754ce820146445ed236adfbc4e25608fc1bffeea4a41208",
+  "promptSHA256": "ad6cdb2d19e89894ba9f20a779b09e6ec7d4cd87553f2c4374834bc3c84cb4ff",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: black and blue; stripes; black stripes. Male: orange. Female: black and blue; stripes; black stripes."
+  ],
+  "study": {
+    "speciesId": "6b5a01df-13a9-5671-824c-5e80a0674e38",
+    "scientificName": "Labropsis manabei",
+    "commonName": "Northern tubelip",
+    "group": "labroid",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Deep-bodied tubelip with protruding blue white fleshy lips, purple head, reddish iris and small black blotch at pectoral base on glowing orange patch. Dark burgundy body with copper scale centres. Bright gold patch across caudal peduncle, rounded deep blue tail, navy dorsal with pointed rear tip and dark blue anal. Dorsal fin: 9 spines, 11 soft rays. Anal fin: 3 spines, 10 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:4866",
+      "inaturalist:photo:263572792"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    }
+  },
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/6b5a01df-13a9-5671-824c-5e80a0674e38-inat-263572792.jpg",
+  "photoSHA256": "1cb459561b1e147f6105d9d689b3a7a8e0590d302900cd816f4c95c314eae3ed",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/041/6b5a01df-13a9-5671-824c-5e80a0674e38/native.png",
+    "sha256": "12e5d2ab17838dbc068b6f0e1c6f3b8d42a27836c9c5461727b0d34d0bdec821"
+  }
+}

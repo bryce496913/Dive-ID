@@ -1,0 +1,76 @@
+{
+  "speciesId": "f30d37bb-6d96-5eee-96e5-5469d7bfa1ae",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5635",
+    "inaturalist:photo:254447119"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHemigymnus fasciatus (Barred thicklip), f30d37bb-6d96-5eee-96e5-5469d7bfa1ae. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–25 m.\n\nG — Biology\nadult. Deep oval thicklip with large fleshy white lips, lemon yellow face with green crown and looping pink orange cheek lines rimmed in turquoise, orange blue speckled nape. Abrupt transition behind head to very dark chocolate flank interrupted by three narrow pale vertical bars fading toward rear. Olive pelvic and nearly black broad squared tail. Dorsal fin: 9 spines, 10–11 soft rays. Anal fin: 3 spines, 11 soft rays\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "54d5615b37b1227cfdc6534ba13900fb7657497557a643f83ddcef27ffe98be6",
+  "appearanceSHA256": "ae65db38f6112b01acc51865f3a8fc9907e8030041c5451f11f0cfd09cb93424",
+  "identitySHA256": "d7a648eb2e8bf4373d0ce760017ccc0c4492597ce09b80264a44f631aad795c5",
+  "promptSHA256": "ea7587ad18dcd27a5b4ac8e2018c720883a802772fd497fe507b2f4ec4a13ec2",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "f30d37bb-6d96-5eee-96e5-5469d7bfa1ae",
+    "scientificName": "Hemigymnus fasciatus",
+    "commonName": "Barred thicklip",
+    "group": "labroid",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Deep oval thicklip with large fleshy white lips, lemon yellow face with green crown and looping pink orange cheek lines rimmed in turquoise, orange blue speckled nape. Abrupt transition behind head to very dark chocolate flank interrupted by three narrow pale vertical bars fading toward rear. Olive pelvic and nearly black broad squared tail. Dorsal fin: 9 spines, 10–11 soft rays. Anal fin: 3 spines, 11 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5635",
+      "inaturalist:photo:254447119"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    }
+  },
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae-inat-254447119.jpg",
+  "photoSHA256": "b27aecc0c031e9954c912b5114049d3db262b4fab0b07f2fa2f5d14cac4c59e9",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/041/f30d37bb-6d96-5eee-96e5-5469d7bfa1ae/native.png",
+    "sha256": "afb15ca233ad084b43f48feaae777bebb88007dec3fe145ccf27ebdeb3f3a92b"
+  }
+}
