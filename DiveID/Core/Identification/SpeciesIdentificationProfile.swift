@@ -23,7 +23,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 2
+    static let version = 3
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -81,6 +81,10 @@ struct SpeciesIdentificationProfile: Sendable {
     var subregions: Set<String> = []
     /// How likely a diver is to meet it, before any clue: small, and never shown as evidence.
     var familiarity = 0.0
+    /// The record's own word for how often it is met; very few records have one.
+    var occurrence = 0.0
+    /// 0...1 by how many Wikipedias describe it; nil when that isn't known for the catalogue.
+    var renown: Double? = nil
 }
 
 /// Every profile of one catalogue, with how common each trait is among the species that have
@@ -90,6 +94,9 @@ struct SpeciesProfileIndex: Sendable {
     let positions: [UUID: Int]
     /// Normalized names, with compounds split, to the species they name.
     let names: [String: [Int]]
+    /// Lesser names that only say a colour and a kind of animal ("Grey shark" for the spot-tail shark),
+    /// with the species they were given to. Whoever writes one is describing, so it doesn't name.
+    let describingNames: [String: Set<Int>]
     /// Common words of names, by first letter, for spelling correction.
     let nameWords: [Character: [[UInt8]]]
     let nameWordOwners: [String: [Int]]
@@ -106,13 +113,27 @@ struct SpeciesProfileIndex: Sendable {
     /// Natural logarithms of the recorded maximum sizes.
     let logSizes: [Double]
 
+    private static func onlyDescribes(_ words: [Substring]) -> Bool {
+        guard words.count > 1 else { return false }
+        return words.enumerated().allSatisfy { offset, word in
+            if offset < words.count - 1, ["spotted", "striped", "banded"].contains(word) { return true }
+            return (MarineVocabulary.lexicon[String(word)] ?? []).contains { concept in
+                switch concept {
+                case .color: offset < words.count - 1
+                case .group, .animalNoun: offset == words.count - 1
+                default: false
+                }
+            }
+        }
+    }
+
     init(pack: OfflineIdentificationPack) {
         let builder = SpeciesProfileBuilder(records: pack.profiles, enrichment: pack.enrichment)
         let built = pack.profiles.map { builder.profile($0) }
         profiles = built
         positions = Dictionary(built.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
 
-        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>()
+        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>(), describing: [String: Set<Int>] = [:]
         for (index, record) in pack.profiles.enumerated() {
             let isGroupName = { (name: String) in pack.groupNames.contains(LocalObservationParser.normalize(name)) }
             var own = Set<String>(), words = Set<String>()
@@ -127,11 +148,14 @@ struct SpeciesProfileIndex: Sendable {
                 if parts.count == 2, parts[1] == "fish", MarineVocabulary.lexicon[String(parts[0])] != nil { continue }
                 if parts.count == 1, MarineVocabulary.lexicon[key] != nil { continue }
                 own.insert(key)
+                if name != record.commonName, Self.onlyDescribes(parts) { describing[key, default: []].insert(index) }
             }
+            // Also listed as an alias, in other letters: it is still the name.
+            describing[LocalObservationParser.normalize(record.commonName)]?.remove(index)
             for key in own { names[key, default: []].append(index) }
             for word in words where word.count > 2 { owners[word, default: []].append(index) }
         }
-        self.names = names; nameWordOwners = owners; knownWords = known
+        self.names = names; describingNames = describing; nameWordOwners = owners; knownWords = known
         nameWords = Dictionary(grouping: known.filter { $0.count >= 6 && $0.allSatisfy(\.isLetter) }.sorted()) { $0.first! }.mapValues { $0.map { Array($0.utf8) } }
 
         let count = Double(max(built.count, 1))
@@ -262,7 +286,8 @@ final class SpeciesProfileBuilder {
         if let low = record.minimumDepthMeters, let high = record.maximumDepthMeters, low <= high { result.depth = low...high }
         else if let high = record.maximumDepthMeters { result.depth = 0...max(0, high) }
         result.regions = Set(record.regions); result.subregions = Set(record.subregions)
-        result.familiarity = Self.familiarity(record)
+        result.familiarity = Self.familiarity(record); result.occurrence = Self.occurrence(record)
+        if !enrichment.languages.isEmpty { result.renown = Double(enrichment.languages[record.id] ?? 0) / Double(SpeciesEnrichment.mostLanguages) }
         return result
     }
 
@@ -339,12 +364,15 @@ final class SpeciesProfileBuilder {
         if let range = record.geographicRange.range(of: "Recorded from "), let countries = Double(record.geographicRange[range.upperBound...].prefix { $0.isNumber }) {
             value += min(0.4, log(1 + countries) * 0.09)
         }
-        // How often it is met, where a record says so; most records don't.
-        switch record.regionalOccurrence { case .common: value += 1.2; case .regular: value += 1; case .introduced: value += 0.8; case .unknown, .occasional, .seasonal, .rare: break }
         value += min(0.3, Double(Set(record.aliases).count) * 0.05)
         if let shallowest = record.minimumDepthMeters, shallowest > 60 { value -= 0.8 }
         if record.regionalOccurrence == .rare { value -= 0.5 }
         return value
+    }
+
+    /// How often it is met, where a record says so; most records don't.
+    private static func occurrence(_ record: LocalSpeciesProfile) -> Double {
+        switch record.regionalOccurrence { case .common: 1.2; case .regular: 1; case .introduced: 0.8; case .unknown, .occasional, .seasonal, .rare: 0 }
     }
 }
 

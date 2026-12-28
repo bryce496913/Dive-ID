@@ -19,10 +19,13 @@ species record. Written for whoever adds evidence next, including Codex.
 | `…/ArticleObservations.jsonl` | What English Wikipedia says |
 | `…/KeyObservations.jsonl`, `IdentificationKeys.json` | What FishBase's identification keys say on the way to the species, and the title of each key |
 | `…/TranslatedObservations.jsonl` | What German, French, Spanish and Italian Wikipedia say |
+| `…/PhotoObservations.jsonl`, from `Data/Identification/PhotoReadings.txt` | Colours an agent read from one licensed photograph of a species ([rules](#colours-read-from-photographs)) |
+| `…/Languages.json` | In how many Wikipedias a species has an article: how widely it is known, never how it looks |
 | `Data/Identification/Research/<speciesID>.json` | Traits researched by hand, by Claude Code or Codex |
 | `…/IntegratedResearch.json` | Which research files the search may use |
 | `…/Register.jsonl` | One line per species: read or not, what was filled, missing or disputed |
-| `…/Distinctions.jsonl` | What tells look-alikes of one genus apart. For ranking work and later questions; the app doesn't read it |
+| `…/Distinctions.jsonl` | What tells look-alikes of one genus apart, and the pairs in `Data/Identification/ConfusedPairs.txt`. The app doesn't read it. [As a page](../Reports/Identification/LookAlikes.md) |
+| `Data/Identification/ColorResearchQueue.json` | Whose colours to research next. [What is known now](../Reports/Identification/ColorCoverage.md) |
 | `DiveID/Resources/IdentificationPacks/Global/Enrichment.json` | What the app reads. **Generated; never edit it** |
 
 ## The steps
@@ -32,6 +35,7 @@ FishBase and SeaLifeBase ─┐
 English Wikipedia ────────┤
 Identification keys ──────┼─► observations ─► checks ─► disputes set aside ─► Enrichment.json ─► search
 Four more Wikipedias ─────┤
+One photograph each ──────┤
 Hand research, once listed┘
 ```
 
@@ -51,6 +55,28 @@ not its lobes or a spot on it. It doesn't count towards completeness: most fishe
 
 **Crabs, snails and octopuses** have parts of their own: `claws`, `legs`, `antennae`, `arms`, `mantleEdge`. A crustacean's
 abdomen is stored as `tail`, which is what divers call it.
+
+### Colours read from photographs
+
+Written descriptions rarely give the colour of a tail or a fin. The archive holds one licensed photograph for 3,926 species, whose species
+the owner checked one by one. In CC-007D an agent looked at 941 of them, chosen among the best known species, and wrote down the colours it saw.
+
+- **The name was hidden** while looking, so that the reading is of the picture and not of memory.
+- **A photograph only fills a gap.** Where any text speaks of the same part, the text is used and the register notes whether the photograph agrees.
+- **Water adds blue.** In a photograph with a strong blue or green cast, those colours are left out.
+- **One photograph is one animal.** Where the sexes or phases differ and the photograph doesn't show which it is, it isn't used. A tail or fin
+  known only this way is listed as *uncertain* in the [coverage report](../Reports/Identification/ColorCoverage.md).
+- Every reading has `confidence: medium` and `review: unreviewed`. **Nobody has checked them.** Where a text could be compared, bodies agreed in about
+  88% and tails in 91%.
+- Only wild animals photographed by divers. No aquarium breeds, and never a Codex illustration.
+
+To add more, write lines in `PhotoReadings.txt` in the format at its top, then `enrich.py photos --date YYYY-MM-DD` and `enrich.py build`.
+
+### How the parts of a colour are kept
+
+One statement holds the colour, the part, whether it is only an edge, the marking it belongs to, the form and the source. What the colour *is* to the
+animal follows from that, so it isn't stored twice: `body` with one colour is dominant, with several secondary; `tail`, `fins` and their edges speak
+for themselves; `listed` is a colour of no stated part, and counts for less. No share of the body in percent is recorded, because no source gives one.
 
 ## What each status means
 
@@ -97,7 +123,10 @@ python3 Tools/Identification/enrich.py validate --all
 | Fetch and read the articles | `wikipedia.py --tables FOLDER`, then `enrich.py articles --date YYYY-MM-DD`. Downloads much and keeps little |
 | Read the keys | `enrich.py keys --date YYYY-MM-DD`, from the same tables. Needs `pyarrow` |
 | Read another language | `wikipedia.py --language de` (`fr`, `es`, `it`), then `enrich.py translated --date YYYY-MM-DD`. The word lists are in `gloss.py` |
+| Read photographs | `enrich.py photos --date YYYY-MM-DD` |
+| Count the languages | `wikipedia.py` for all five, then `enrich.py languages --date YYYY-MM-DD` |
 | Make the app's file | `enrich.py build` |
+| Renew the colour coverage and its queue | `color_coverage.py`, and `look_alikes.py` for the page of look-alikes |
 | Check everything | `enrich.py validate`. **Errors** stop it and must be fixed; **for scientific review** is a list for a person |
 | Renew coverage and the queue | `audit_traits.py` |
 | See what the questions can read | The two commands under [Coverage of the questions](#coverage-of-the-questions) |
@@ -132,7 +161,7 @@ don't collect them yet.
 | Characteristic | Now |
 |---|---|
 | Colours of the tail, fins and head | Offered. Few records have them ([coverage](../Reports/Identification/TopicCoverage.md)) |
-| Whole-animal colour of common reef fishes | Offered. The yellow tang's record says white and yellow, so "yellow" alone barely finds it |
+| Whole-animal colour of common reef fishes | Offered, and since CC-007D a tail and fins of the same colour count too |
 | Tail shape, from texts | Forked, rounded and pointed are offered. Straight isn't, because of the records' "truncate" (D-CC-46) |
 | Width of bands and lines, size of spots | Not offered. No trait for it |
 | Colour of a shell; transparent bodies | Not offered. No place or colour for it |
@@ -182,6 +211,7 @@ an agent. A marine biologist hasn't checked any.
 | English Wikipedia, 1 June 2023 ([files and checksums](../Tools/Identification/wikipedia-snapshot.json)) | Descriptions | CC BY-SA 3.0 |
 | Wikipedia in German, French, Spanish and Italian, 1 June 2023 ([files and checksums](../Tools/Identification/wikipedia-languages.json)) | Descriptions, read through word lists; no translation is stored | CC BY-SA 3.0 |
 | FishBase's identification keys, same release | Descriptions | CC BY-NC 4.0 |
+| Research photographs from iNaturalist, credited one by one in the evidence and in the [archive](../archive/legacy-species-images) | Colours seen, in Dive ID's words. The photographs stay outside the app | CC BY-NC 4.0, CC BY 4.0 or CC0, as listed for each |
 | Museum and field-guide pages, named in each research file | Single facts, in Dive ID's words | Facts only; no text copied |
 
 The repository stores facts, article titles and positions in the text, never the text. The app

@@ -3,6 +3,7 @@ import argparse
 import contextlib
 import io
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -11,6 +12,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit_traits as audit  # noqa: E402
+import color_coverage  # noqa: E402
 import describe  # noqa: E402
 import enrich  # noqa: E402
 import gloss  # noqa: E402
@@ -293,6 +295,77 @@ class ResolvingTests(unittest.TestCase):
         self.assertEqual(enrich.superseded(flat, []), [])
 
 
+class PhotoTests(unittest.TestCase):
+    """Colours an agent read from one photograph: they fill gaps and decide nothing."""
+    def rows(self, reading, tinted=False):
+        return enrich.photo_rows(reading, tinted, "1")
+
+    def test_a_reading_keeps_part_edge_form_and_marking(self):
+        body, edge, bars, young = self.rows("b=blue t!=yellow m=bars:black:side::2-3 form=juvenile b=red")
+        self.assertEqual((body["region"], body["colours"], body["form"]), ("body", ["blue"], "main"))
+        self.assertEqual((edge["region"], edge["edge"]), ("tail", True))
+        self.assertEqual((bars["pattern"], bars["direction"], bars["count"], bars["region"]), ("stripes", "vertical", [2, 3], "side"))
+        self.assertEqual(young["form"], "juvenile")
+
+    def test_water_adds_blue_so_a_tinted_photograph_gives_none(self):
+        self.assertEqual([r["region"] for r in self.rows("b=blue t=yellow", tinted=True)], ["tail"])
+
+    def test_a_text_about_the_same_part_always_wins(self):
+        photo = self.rows("b=red t=yellow")
+        use, confirmed, against, unusable = enrich.beside_text(photo, [colour(["blue"])], record())
+        self.assertEqual([r["region"] for r in use], ["tail"])
+        self.assertEqual((len(confirmed), len(against), len(unusable)), (0, 1, 0))
+        self.assertEqual(len(enrich.beside_text(photo, [colour(["red"])], record())[1]), 1)
+
+    def test_a_photograph_of_an_unknown_sex_is_not_used_where_the_sexes_differ(self):
+        use, _, _, unusable = enrich.beside_text(self.rows("b=red t=yellow"), [colour(["blue"], form="male"), colour(["green"], form="female")], record())
+        self.assertEqual((use, len(unusable)), ([], 2))
+
+
+class ColorCoverageTests(unittest.TestCase):
+    def states(self, forms=(), photo=(), disputed=(), **fields):
+        return color_coverage.survey(record(**fields), [{"form": "main", **f} for f in forms], {"photo": set(photo), "disputed": set(disputed)})
+
+    def test_unknown_is_never_no(self):
+        found = self.states()
+        self.assertEqual({found[t] for t in ("general", "primary", "tail", "fins", "head", "pattern", "margin", "uniform")}, {"unknown"})
+        self.assertEqual(found["stripes"], "inapplicable", "no stripes on record, so no stripe colour is missing")
+
+    def test_where_a_colour_comes_from_decides_its_state(self):
+        self.assertEqual(self.states([{"c": ["tail:yellow"]}])["tail"], "supported")
+        self.assertEqual(self.states([{"c": ["tail:yellow"]}], photo=["tail"])["tail"], "uncertain")
+        self.assertEqual(self.states([{"c": ["tail:dark"]}])["tail"], "uncertain")
+        self.assertEqual(self.states([{"c": ["tail:yellow"]}], disputed=["tail"])["tail"], "conflicting")
+        self.assertEqual(self.states([{"form": "juvenile", "c": ["tail:yellow"]}])["tail"], "variant")
+        self.assertEqual(self.states(colors=["blue"])["primary"], "unplaced")
+
+    def test_an_edge_is_not_the_colour_of_the_part(self):
+        found = self.states([{"c": ["tail!:yellow"]}])
+        self.assertEqual((found["tail"], found["margin"]), ("unknown", "supported"))
+
+    def test_an_animal_without_fins_lacks_no_fin_colour(self):
+        found = self.states(categories=["crustacean"])
+        self.assertEqual((found["tail"], found["fins"], found["limbs"]), ("inapplicable", "inapplicable", "unknown"))
+
+    def test_roles_follow_from_the_part_the_edge_and_the_form(self):
+        roles = color_coverage.roles([{"form": "main", "c": ["body:blue", "tail:yellow", "fins!:black"], "p": ["spots:white:head"]}, {"form": "juvenile", "c": ["listed:red"]}])
+        self.assertEqual({k: v for k, v in roles.items() if v}, {"dominant": 1, "tail": 1, "margin": 1, "pattern": 1, "accent": 1, "unspecified": 1, "variant-dependent": 1})
+
+
+class LanguageTests(unittest.TestCase):
+    def test_species_are_grouped_by_how_many_languages_describe_them(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "Languages.json"
+            path.write_text(json.dumps({"species": {ID.format(1): ["en"], ID.format(2): ["de", "en"], ID.format(3): ["fr"]}}))
+            with mock.patch.object(enrich, "KNOWN_IN", path):
+                self.assertEqual(enrich.known_in(), {"1": [ID.format(1), ID.format(3)], "2": [ID.format(2)]})
+
+    def test_a_language_only_partly_read_is_refused(self):
+        with tempfile.TemporaryDirectory() as folder, self.assertRaises(SystemExit) as refused:
+            enrich.read_languages(argparse.Namespace(cache=Path(folder), date="2026-12-28"))
+        self.assertIn("weren't read", str(refused.exception))
+
+
 class ValidationTests(unittest.TestCase):
     def test_errors_name_the_fault(self):
         fish, urchin = record(), record(categories=["sea urchin"])
@@ -416,6 +489,29 @@ class RepositoryTests(unittest.TestCase):
     def test_the_files_are_valid_and_up_to_date(self):
         with contextlib.redirect_stdout(io.StringIO()):
             enrich.validate(argparse.Namespace(all=False))
+
+    def test_the_colour_coverage_report_is_up_to_date(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            color_coverage.main(["--check"])
+
+    def test_the_look_alike_list_is_up_to_date(self):
+        done = subprocess.run([sys.executable, "-B", str(enrich.HERE / "look_alikes.py"), "--check"], capture_output=True, text=True)
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+
+    def test_every_often_confused_pair_is_listed_with_or_without_a_difference(self):
+        names = {r["scientificName"] for r in enrich.catalogue()}
+        wanted = {tuple(sorted(n.strip() for n in line.split("|"))) for line in enrich.CONFUSED.read_text().splitlines() if line.strip() and not line.startswith("#")}
+        self.assertLessEqual({n for pair in wanted for n in pair}, names)
+        rows = [json.loads(line) for line in (enrich.REPO / "Data/Identification/Enrichment/Distinctions.jsonl").read_text().splitlines()]
+        self.assertEqual({tuple(sorted(row["names"])) for row in rows if row.get("oftenConfused")}, wanted)
+
+    def test_a_photograph_reading_names_its_photograph_and_is_unreviewed(self):
+        for line in (enrich.REPO / "Data/Identification/Enrichment/PhotoObservations.jsonl").read_text().splitlines():
+            row = json.loads(line)
+            self.assertEqual(row["review"], "unreviewed", row["name"])
+            self.assertTrue(row["url"].startswith("https://www.inaturalist.org/photos/") and row["photographer"] and row["licence"], row["name"])
+            for item in row["observations"]:
+                self.assertEqual(item["basis"], "photo", row["name"])
 
     def test_every_line_the_search_reads_uses_known_words(self):
         app = json.loads(enrich.RUNTIME.read_text())

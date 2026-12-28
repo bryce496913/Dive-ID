@@ -69,13 +69,14 @@ and `saved_from` says `visual`. Older files open unchanged, and searches without
 
 ## How well it works
 
-Synthetic cases only: [the full report](../Reports/Identification/CC-007C.md), with fourteen worked examples.
+Synthetic cases only: [the newest figures](../Reports/Identification/CC-007D.md), and [the first report](../Reports/Identification/CC-007C.md) with fourteen worked examples.
+In brackets: CC-007C.
 
-| Right species, 48 check cases seen for the first time | Choices only | After up to five questions |
+| Right species, 48 check cases | Choices only | After up to five questions |
 |---|---:|---:|
-| First | 17 | 22 |
-| In the first three | 30 | 30 |
-| In the first ten | 40 | 41 |
+| First | 21 (17) | 23 (22) |
+| In the first three | 32 (30) | 37 (30) |
+| In the first ten | 43 (40) | 42 (41) |
 | Wrong, shown as good or strong | 0 | 0 |
 
 ## Accessibility

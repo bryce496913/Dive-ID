@@ -40,6 +40,9 @@ certain; a fish.
 
 - **Colours keep their place.** A yellow tail isn't a yellow fish. "On a yellow sponge" colours
   the sponge.
+- **How much of the animal.** "Completely yellow" and "yellow all over" speak of the whole animal, "mostly yellow" of most of it. "Yellow fish"
+  leaves it open. "All its fins are yellow" speaks of the fins.
+- **An edge isn't the part.** "Black tips on its fins", "a tail edged in white" and "only the tips are yellow" are edges.
 - **Colours are graded.** "Turquoise" is partly blue and partly green. The catalogue has 11
   colour words and stores pink as red and purple as blue, so those match less than fully.
 - **Patterns keep their colour, direction, number and place.** Bars run down, stripes along.
@@ -129,7 +132,23 @@ how common they are** (Atlantic Blue Tang, Stoplight Parrotfish, Red Lionfish, G
 Green Sea Turtle, Spotted Eagle Ray, Queen Angelfish, French Angelfish). They are also the
 answer in 56 of the 90 development cases, so development results flatter both engines.
 
+**How widely a species is known** is the other part, since CC-007D: up to 1.2 for a species with an article in all five Wikipedias that were read, as much
+as a record's own "common". It exists for every species, so the eight records above are no longer alone. It is a guess at what a diver is likely
+to have met, **never evidence**: it orders equals, isn't shown, and can't make a match good or strong by itself.
+
+**The whole animal's colour.** Since CC-007D the described body colour is also compared with the tail and fins on record, unless the diver spoke of them:
+
+| Described | Each of tail, fins and body in the same colour | In another colour |
+|---|---:|---:|
+| "Completely yellow" | +0.55 | −0.7, and −0.5 for markings in another colour |
+| "Mostly yellow" | +0.3 | −0.3 |
+| "Yellow", and no other colour or marking mentioned | +0.25 | −0.12 |
+| "Yellow" beside other colours or markings | 0 | 0 |
+| Tail or fins not recorded | 0 | 0 |
+
 **A name wins.** Typing a species' common or scientific name, or an alias, puts it first. With nothing else described, it is the only result.
+**Except** a lesser name that only says a colour and a kind of animal. "Grey shark" is listed as a name of the spot-tail shark and "brown stingray" of
+Jenkins whipray, but who writes them is describing. Since CC-007D they count as a description.
 
 ## Confidence
 
@@ -171,12 +190,12 @@ An answer is read like the observations above, and then counts only as far as it
 
 Since CC-007C a diver can tap what they saw instead of writing it. A choice holds the same observations the reader makes from words, and is
 weighed the same way. [Visual identification](VISUAL_IDENTIFICATION.md) lists what each choice means. **Ranking and written searches are unchanged.**
-The engine before this one, kept as the fallback, doesn't read choices.
+The engine before this one, kept as the fallback, doesn't read choices, and nothing about it changed in CC-007D.
 
 ## Results
 
-**Newest figures: [CC-007A](../Reports/Identification/CC-007A.md#description-search)**, the same engine with more evidence. Right species first in 77 of 90
-development, 93 of 125 tuning and 52 of 68 check descriptions. The sections below are the earlier passes.
+**Newest figures: [CC-007D](../Reports/Identification/CC-007D.md)**, with colours by body part. Right species first in 77 of 90
+development, 96 of 125 tuning and 53 of 68 check descriptions, and in the first ten in 88, 116 and 65. The sections below are the earlier passes.
 
 ### CC-006: the same engine with evidence beside the records
 

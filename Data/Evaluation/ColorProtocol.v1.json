@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "suiteID": "colour.v1",
+  "frozen": "2026-12-28, before any data, reading, mapping or ranking of CC-007D changed",
+  "suites": {
+    "development": "ColorDevelopment.v1, 177 cases. For engineering: every case may be read and traced.",
+    "check": "ColorCheck.v1, 73 cases. Run for the baseline and the finished version. Totals only; no result of a single case is read."
+  },
+  "measures": [
+    "Reading: every colour, part, edge and marking a case lists is read from its words, and nothing it lists as wrong is.",
+    "Search, by words, by choices and by both: whether an animal that fits is first, in the first three, five or ten; the mean of 1/rank; whether an animal that fits is ahead of every animal that must be lower.",
+    "Whether a wrong first match is shown as good (0.65) or strong (0.85).",
+    "Cases with no animals listed: whether anything is shown as good or strong."
+  ],
+  "decision": [
+    "Data, reading and ranking may be changed for what the development cases show in general, never for one species.",
+    "A change is kept when development gains and no known suite loses more than it gains; the simplest version with the same gain wins.",
+    "The check set is reported whatever it shows."
+  ],
+  "kinds": {
+    "synthetic": "Both sets: written by an agent from general field-guide knowledge",
+    "independentDivers": "none, and the protected diver records were not opened"
+  },
+  "amendments": [],
+  "limits": "One agent wrote the cases, the reader and the ranking. The check set is unseen as a result, not as a text. None of it measures real divers.",
+  "fixtureSHA256": {
+    "ColorDevelopment.v1.json": "3270724ed725a14ef33ee2691c54568b686b0ce11a13cded6dcb861986e4fed2",
+    "ColorCheck.v1.json": "9679a1bd36ea0b277db3358cdaf3e162187790c4503f1347b6375da47226da89"
+  }
+}

@@ -5,13 +5,13 @@
       "byRegion" : {
         "caribbean" : {
           "positive" : 16,
-          "top1" : 15,
+          "top1" : 14,
           "top10" : 15
         },
         "tropical-pacific" : {
           "positive" : 18,
-          "top1" : 11,
-          "top10" : 17
+          "top1" : 13,
+          "top10" : 18
         }
       },
       "cases" : [
@@ -20,7 +20,7 @@
           "displayed" : [
             "Atlantic Blue Tang",
             "Powderblue surgeonfish",
-            "Orangespine unicornfish"
+            "Palette surgeonfish"
           ],
           "error" : null,
           "id" : "v05-01-diagnostic",
@@ -28,7 +28,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.6048686846647513
+          "topScore" : 0.6045822490401636
         },
         {
           "confidenceCompliant" : true,
@@ -43,7 +43,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5732132516721771
+          "topScore" : 0.5889293852895348
         },
         {
           "confidenceCompliant" : true,
@@ -58,7 +58,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.572075734451077
+          "topScore" : 0.5713746200649895
         },
         {
           "confidenceCompliant" : true,
@@ -73,7 +73,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.699773890506313
+          "topScore" : 0.6996988524842942
         },
         {
           "confidenceCompliant" : true,
@@ -88,14 +88,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5409509601531617
+          "topScore" : 0.5411901818417428
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Blueblotch butterflyfish",
-            "Angelfish"
+            "Angelfish",
+            "Threespot angelfish"
           ],
           "error" : null,
           "id" : "v05-03-paraphrase",
@@ -103,29 +103,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5730788986863078
+          "topScore" : 0.5729858885134522
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "French Angelfish",
             "Queen Angelfish",
+            "French Angelfish",
             "Yellowbar angelfish"
           ],
           "error" : null,
           "id" : "v05-04-diagnostic",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 1,
+          "rank" : 2,
           "region" : "caribbean",
-          "topScore" : 0.547572118876676
+          "topScore" : 0.4407392152641532
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "French Angelfish",
-            "Bird wrasse",
-            "Queen Angelfish"
+            "Queen Angelfish",
+            "Bird wrasse"
           ],
           "error" : null,
           "id" : "v05-04-paraphrase",
@@ -133,13 +133,13 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.3543665878342873
+          "topScore" : 0.3316122234843305
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red Lionfish",
-            "Smallmouth squirrelfish",
+            "Devil firefish",
             "Plaintail turkeyfish"
           ],
           "error" : null,
@@ -153,9 +153,9 @@
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Broadstriped cardinalfish",
-            "Masked grouper",
-            "Great Barracuda"
+            "Great Barracuda",
+            "French Angelfish",
+            "Zebra turkeyfish"
           ],
           "error" : null,
           "id" : "v05-05-paraphrase",
@@ -163,14 +163,14 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.2534144331507657
+          "topScore" : 0.21083942259607424
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Great Barracuda",
-            "Snubnose grouper",
-            "Small toothed jobfish"
+            "Small toothed jobfish",
+            "Reef croaker"
           ],
           "error" : null,
           "id" : "v05-06-diagnostic",
@@ -178,14 +178,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7008626586498081
+          "topScore" : 0.7004978406610255
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Great Barracuda",
             "Humphead wrasse",
-            "Blackfin barracuda"
+            "Mediterranean moray"
           ],
           "error" : null,
           "id" : "v05-06-paraphrase",
@@ -193,7 +193,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5052080584562991
+          "topScore" : 0.4651369818071328
         },
         {
           "confidenceCompliant" : true,
@@ -208,7 +208,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7105749773452446
+          "topScore" : 0.7102230075245732
         },
         {
           "confidenceCompliant" : true,
@@ -229,8 +229,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Spotted Eagle Ray",
-            "Giant guitarfish",
-            "Common eagle ray"
+            "Common eagle ray",
+            "Giant guitarfish"
           ],
           "error" : null,
           "id" : "v05-08-diagnostic",
@@ -238,14 +238,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.8723276361663068
+          "topScore" : 0.8722619322890406
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Spotted Eagle Ray",
             "Oceanic manta ray",
-            "Pelagic stingray"
+            "Common eagle ray"
           ],
           "error" : null,
           "id" : "v05-08-paraphrase",
@@ -253,22 +253,22 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7255762691617498
+          "topScore" : 0.7257137145647838
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Green birdmouth wrasse",
             "Bird wrasse",
+            "Green birdmouth wrasse",
             "Spotted parrotfish"
           ],
           "error" : null,
           "id" : "v05-09-diagnostic",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.4701699861292359
+          "topScore" : 0.4650890345750789
         },
         {
           "confidenceCompliant" : true,
@@ -283,7 +283,7 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.6167768034318397
         },
         {
           "confidenceCompliant" : true,
@@ -298,29 +298,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6800622726009788
+          "topScore" : 0.6801445809667059
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Atlantic Blue Tang",
-            "Whitecheek surgeonfish",
-            "Red-toothed triggerfish"
+            "Blackspot surgeonfish",
+            "Bluespotted wrasse (Anampses caeruleopunctatus)",
+            "Ringtail surgeonfish"
           ],
           "error" : null,
           "id" : "v05-10-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : null,
+          "rank" : 7,
           "region" : "tropical-pacific",
-          "topScore" : 0.17706143412742426
+          "topScore" : 0.36974992574579746
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Blackbelly triggerfish",
-            "Yellow-spotted triggerfish"
+            "Titan triggerfish",
+            "Halfmoon triggerfish"
           ],
           "error" : null,
           "id" : "v05-11-diagnostic",
@@ -328,14 +328,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6919765319768687
+          "topScore" : 0.7193187348196715
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Pacific yellowtail emperor",
-            "Red-toothed triggerfish"
+            "Red-toothed triggerfish",
+            "Caribbean spiny lobster"
           ],
           "error" : null,
           "id" : "v05-11-paraphrase",
@@ -343,14 +343,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.25213792550749237
+          "topScore" : 0.25074322440163377
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red-toothed triggerfish",
-            "Yellow-spotted triggerfish",
-            "Rough triggerfish"
+            "Queen triggerfish",
+            "Grey triggerfish"
           ],
           "error" : null,
           "id" : "v05-12-diagnostic",
@@ -358,14 +358,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.64
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red-toothed triggerfish",
-            "Rough triggerfish",
-            "Queen triggerfish"
+            "Queen triggerfish",
+            "Rough triggerfish"
           ],
           "error" : null,
           "id" : "v05-12-paraphrase",
@@ -373,14 +373,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7440222925647855
+          "topScore" : 0.7439738570108438
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Orangespot surgeonfish",
             "Mimic surgeonfish",
-            "Whitecheek surgeonfish"
+            "Indian sail-fin surgeonfish"
           ],
           "error" : null,
           "id" : "v05-13-diagnostic",
@@ -388,7 +388,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.675806715969457
+          "topScore" : 0.6747892947128793
         },
         {
           "confidenceCompliant" : true,
@@ -403,14 +403,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.49984973567297286
+          "topScore" : 0.5001229807340044
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Lined surgeonfish",
             "Elegant unicornfish",
-            "Powderblue surgeonfish"
+            "Ringtail surgeonfish"
           ],
           "error" : null,
           "id" : "v05-14-diagnostic",
@@ -418,29 +418,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6640237409470262
+          "topScore" : 0.6639366040695605
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Ringtail surgeonfish",
             "Lined surgeonfish",
+            "Emperor angelfish",
             "Yellowbar angelfish"
           ],
           "error" : null,
           "id" : "v05-14-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.35428402159385397
+          "topScore" : 0.3230492077985574
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Tomato clownfish",
             "Fire clownfish",
-            "Barrier reef anemonefish"
+            "Saddleback clownfish"
           ],
           "error" : null,
           "id" : "v05-15-diagnostic",
@@ -448,22 +448,22 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.64
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Saddleback clownfish",
             "Clown anemonefish",
-            "Fire clownfish"
+            "Orange clownfish"
           ],
           "error" : null,
           "id" : "v05-15-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 3,
+          "rank" : 4,
           "region" : "tropical-pacific",
-          "topScore" : 0.5507636176924262
+          "topScore" : 0.5505133374239429
         },
         {
           "confidenceCompliant" : true,
@@ -478,7 +478,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7651648140067309
+          "topScore" : 0.7651718979013085
         },
         {
           "confidenceCompliant" : true,
@@ -493,7 +493,7 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.5165658234407455
+          "topScore" : 0.5166429616620687
         },
         {
           "confidenceCompliant" : true,
@@ -508,14 +508,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7223434404747453
+          "topScore" : 0.722026377737523
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Cockatoo waspfish",
             "Leaf scorpionfish",
-            "Spiny waspfish"
+            "Moorish idol"
           ],
           "error" : null,
           "id" : "v05-17-paraphrase",
@@ -530,7 +530,7 @@
           "displayed" : [
             "French Angelfish",
             "Queen Angelfish",
-            "Yellowbar angelfish"
+            "Semicircle angelfish"
           ],
           "error" : null,
           "id" : "v05-ambiguous-angelfish",
@@ -538,22 +538,22 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.4814377335660226
+          "topScore" : 0.4808856815432049
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Masked triggerfish",
-            "Red-toothed triggerfish",
-            "Rough triggerfish"
+            "Black triggerfish",
+            "Grey triggerfish",
+            "Yellow-spotted triggerfish"
           ],
           "error" : null,
           "id" : "v05-ambiguous-trigger",
           "kind" : "ambiguous",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.4773300831876879
+          "topScore" : 0.516250867389492
         },
         {
           "confidenceCompliant" : true,
@@ -637,8 +637,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Lined surgeonfish",
-            "Striated surgeonfish",
-            "Ringtail surgeonfish"
+            "Ringtail surgeonfish",
+            "Yellowfin surgeonfish"
           ],
           "error" : null,
           "id" : "v05-region-1",
@@ -646,7 +646,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.5674286929110522
+          "topScore" : 0.5677875312430081
         },
         {
           "confidenceCompliant" : true,
@@ -661,14 +661,14 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.3078518449146487
+          "topScore" : 0.30699590481141326
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Saucereye porgy",
-            "Yellowtail damselfish"
+            "Common dolphinfish",
+            "Atlantic horse mackerel"
           ],
           "error" : null,
           "id" : "v05-region-3",
@@ -676,7 +676,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.257009206954834
+          "topScore" : 0.25723228897626016
         },
         {
           "confidenceCompliant" : true,
@@ -691,7 +691,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.5241114135057707
+          "topScore" : 0.524349762785442
         }
       ],
       "counts" : {
@@ -716,15 +716,15 @@
           "total" : 4
         },
         "top1" : {
-          "hits" : 26,
+          "hits" : 27,
           "total" : 34
         },
         "top3" : {
-          "hits" : 32,
+          "hits" : 31,
           "total" : 34
         },
         "top10" : {
-          "hits" : 32,
+          "hits" : 33,
           "total" : 34
         }
       },
@@ -766,7 +766,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 26,
+          "hits" : 27,
           "metric" : "top1",
           "minimumRate" : 0.4,
           "note" : "",
@@ -774,7 +774,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 32,
+          "hits" : 33,
           "metric" : "top10",
           "minimumRate" : 0.8,
           "note" : "",
@@ -782,7 +782,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 32,
+          "hits" : 31,
           "metric" : "top3",
           "minimumRate" : 0.6,
           "note" : "",
@@ -796,7 +796,7 @@
       "byRegion" : {
         "caribbean" : {
           "positive" : 16,
-          "top1" : 13,
+          "top1" : 12,
           "top10" : 15
         },
         "tropical-pacific" : {
@@ -811,7 +811,7 @@
           "displayed" : [
             "Atlantic Blue Tang",
             "Palette surgeonfish",
-            "Lined surgeonfish"
+            "Powderblue surgeonfish"
           ],
           "error" : null,
           "id" : "v05-01-diagnostic",
@@ -826,7 +826,7 @@
           "displayed" : [
             "Atlantic Blue Tang",
             "Convict surgeonfish",
-            "Whitespotted surgeonfish"
+            "Palette surgeonfish"
           ],
           "error" : null,
           "id" : "v05-01-paraphrase",
@@ -849,7 +849,7 @@
           "outcome" : "evaluated",
           "rank" : 3,
           "region" : "caribbean",
-          "topScore" : 0.530327472600443
+          "topScore" : 0.5303579841436656
         },
         {
           "confidenceCompliant" : true,
@@ -870,8 +870,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Yellow-spotted triggerfish",
-            "Ring-tailed cardinalfish"
+            "Ring-tailed cardinalfish",
+            "Yellow-spotted triggerfish"
           ],
           "error" : null,
           "id" : "v05-03-diagnostic",
@@ -879,14 +879,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.48946543626577443
+          "topScore" : 0.489445694940293
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Yellowfin surgeonfish",
-            "Oriental sweetlips"
+            "Oriental sweetlips",
+            "Redtail filefish"
           ],
           "error" : null,
           "id" : "v05-03-paraphrase",
@@ -894,7 +894,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5316605117258373
+          "topScore" : 0.5316362068450187
         },
         {
           "confidenceCompliant" : true,
@@ -914,17 +914,17 @@
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "French Angelfish",
             "Queen Angelfish",
+            "French Angelfish",
             "Whitecheek surgeonfish"
           ],
           "error" : null,
           "id" : "v05-04-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 1,
+          "rank" : 2,
           "region" : "caribbean",
-          "topScore" : 0.18556901698563277
+          "topScore" : 0.16511507577048798
         },
         {
           "confidenceCompliant" : true,
@@ -954,7 +954,7 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.3178216965024232
+          "topScore" : 0.31779531806522743
         },
         {
           "confidenceCompliant" : true,
@@ -969,14 +969,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.697876358033606
+          "topScore" : 0.6978959850248024
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Great Barracuda",
-            "Humphead wrasse",
-            "Blackfin barracuda"
+            "Smalltooth emperor",
+            "Paintspotted moray"
           ],
           "error" : null,
           "id" : "v05-06-paraphrase",
@@ -1029,7 +1029,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.8717999887566001
+          "topScore" : 0.8718083170703848
         },
         {
           "confidenceCompliant" : true,
@@ -1044,7 +1044,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7262561710416833
+          "topScore" : 0.7262739543825898
         },
         {
           "confidenceCompliant" : true,
@@ -1089,14 +1089,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.567737875675075
+          "topScore" : 0.5676930768394234
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Red-toothed triggerfish",
-            "Blue-spotted spinefoot",
-            "Striped parrotfish"
+            "Striated surgeonfish",
+            "Elongate surgeonfish",
+            "Dark-banded fusilier"
           ],
           "error" : null,
           "id" : "v05-10-paraphrase",
@@ -1104,14 +1104,14 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.2937119780344095
+          "topScore" : 0.22530464582503784
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
             "Blackbelly triggerfish",
-            "Orange-lined triggerfish"
+            "Halfmoon triggerfish"
           ],
           "error" : null,
           "id" : "v05-11-diagnostic",
@@ -1119,14 +1119,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6943531284055637
+          "topScore" : 0.7225443961702445
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Red-toothed triggerfish",
-            "Blue-razor wrasse"
+            "Indian parrotfish",
+            "Red-toothed triggerfish"
           ],
           "error" : null,
           "id" : "v05-11-paraphrase",
@@ -1156,7 +1156,7 @@
           "displayed" : [
             "Red-toothed triggerfish",
             "Yellow-spotted triggerfish",
-            "Gilded triggerfish"
+            "Rough triggerfish"
           ],
           "error" : null,
           "id" : "v05-12-paraphrase",
@@ -1164,7 +1164,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.744050982682801
+          "topScore" : 0.7212585808630718
         },
         {
           "confidenceCompliant" : true,
@@ -1179,7 +1179,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6532049600399434
+          "topScore" : 0.6532115106091934
         },
         {
           "confidenceCompliant" : true,
@@ -1194,7 +1194,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.5029507330969494
+          "topScore" : 0.5029249382974599
         },
         {
           "confidenceCompliant" : true,
@@ -1209,7 +1209,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6465889707906727
+          "topScore" : 0.6465523439345959
         },
         {
           "confidenceCompliant" : true,
@@ -1224,7 +1224,7 @@
           "outcome" : "evaluated",
           "rank" : 4,
           "region" : "tropical-pacific",
-          "topScore" : 0.3611882059152761
+          "topScore" : 0.36112862149367775
         },
         {
           "confidenceCompliant" : true,
@@ -1254,7 +1254,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.5186363531209512
+          "topScore" : 0.48493955726314597
         },
         {
           "confidenceCompliant" : true,
@@ -1284,7 +1284,7 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.5239007448161985
+          "topScore" : 0.523851402782542
         },
         {
           "confidenceCompliant" : true,
@@ -1329,7 +1329,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.48151570222285256
+          "topScore" : 0.47185478107553636
         },
         {
           "confidenceCompliant" : true,
@@ -1437,7 +1437,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.5715376028772345
+          "topScore" : 0.5714931978381816
         },
         {
           "confidenceCompliant" : true,
@@ -1467,7 +1467,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.18786486334411068
+          "topScore" : 0.18791762243662535
         },
         {
           "confidenceCompliant" : true,
@@ -1482,7 +1482,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.5266011266802756
+          "topScore" : 0.5266318802997492
         }
       ],
       "counts" : {
@@ -1507,7 +1507,7 @@
           "total" : 4
         },
         "top1" : {
-          "hits" : 25,
+          "hits" : 24,
           "total" : 34
         },
         "top3" : {
@@ -1557,7 +1557,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 25,
+          "hits" : 24,
           "metric" : "top1",
           "minimumRate" : 0.4,
           "note" : "",
@@ -1626,8 +1626,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Black triggerfish",
-            "Pinktail triggerfish",
-            "Wedgetail triggerfish"
+            "Wedgetail triggerfish",
+            "Red-toothed triggerfish"
           ],
           "error" : null,
           "id" : "v05-10-diagnostic",
@@ -1640,8 +1640,8 @@
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Red-toothed triggerfish",
-            "Blue-spotted spinefoot",
+            "Dark-banded fusilier",
+            "Striated surgeonfish",
             "Ringtail surgeonfish"
           ],
           "error" : null,
@@ -1650,7 +1650,7 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.27799327652458905
+          "topScore" : 0.14945684879269003
         },
         {
           "confidenceCompliant" : true,
@@ -1665,14 +1665,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6857766192253282
+          "topScore" : 0.7146785628748127
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Red-toothed triggerfish",
-            "Violet squirrelfish"
+            "Indian parrotfish",
+            "Red-toothed triggerfish"
           ],
           "error" : null,
           "id" : "v05-11-paraphrase",
@@ -1695,7 +1695,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6978097620260039
+          "topScore" : 0.674490413678065
         },
         {
           "confidenceCompliant" : true,
@@ -1710,7 +1710,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7405816864197219
+          "topScore" : 0.7184392401220019
         },
         {
           "confidenceCompliant" : true,
@@ -1800,7 +1800,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.5093876658405834
+          "topScore" : 0.47586334930006846
         },
         {
           "confidenceCompliant" : true,
@@ -2134,13 +2134,13 @@
       "byRegion" : {
         "caribbean" : {
           "positive" : 16,
-          "top1" : 15,
+          "top1" : 14,
           "top10" : 15
         },
         "tropical-pacific" : {
           "positive" : 18,
-          "top1" : 11,
-          "top10" : 17
+          "top1" : 13,
+          "top10" : 18
         }
       },
       "cases" : [
@@ -2149,7 +2149,7 @@
           "displayed" : [
             "Atlantic Blue Tang",
             "Powderblue surgeonfish",
-            "Orangespine unicornfish"
+            "Palette surgeonfish"
           ],
           "error" : null,
           "id" : "v05-01-diagnostic",
@@ -2157,7 +2157,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.6048686846647513
+          "topScore" : 0.6045822490401636
         },
         {
           "confidenceCompliant" : true,
@@ -2172,7 +2172,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5732132516721771
+          "topScore" : 0.5889293852895348
         },
         {
           "confidenceCompliant" : true,
@@ -2187,7 +2187,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.572075734451077
+          "topScore" : 0.5713746200649895
         },
         {
           "confidenceCompliant" : true,
@@ -2202,7 +2202,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.699773890506313
+          "topScore" : 0.6996988524842942
         },
         {
           "confidenceCompliant" : true,
@@ -2217,14 +2217,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5409509601531617
+          "topScore" : 0.5411901818417428
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Blueblotch butterflyfish",
-            "Angelfish"
+            "Angelfish",
+            "Threespot angelfish"
           ],
           "error" : null,
           "id" : "v05-03-paraphrase",
@@ -2232,29 +2232,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5730788986863078
+          "topScore" : 0.5729858885134522
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "French Angelfish",
             "Queen Angelfish",
+            "French Angelfish",
             "Yellowbar angelfish"
           ],
           "error" : null,
           "id" : "v05-04-diagnostic",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 1,
+          "rank" : 2,
           "region" : "caribbean",
-          "topScore" : 0.547572118876676
+          "topScore" : 0.4407392152641532
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "French Angelfish",
-            "Bird wrasse",
-            "Queen Angelfish"
+            "Queen Angelfish",
+            "Bird wrasse"
           ],
           "error" : null,
           "id" : "v05-04-paraphrase",
@@ -2262,13 +2262,13 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.3543665878342873
+          "topScore" : 0.3316122234843305
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red Lionfish",
-            "Smallmouth squirrelfish",
+            "Devil firefish",
             "Plaintail turkeyfish"
           ],
           "error" : null,
@@ -2282,9 +2282,9 @@
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Broadstriped cardinalfish",
-            "Masked grouper",
-            "Great Barracuda"
+            "Great Barracuda",
+            "French Angelfish",
+            "Zebra turkeyfish"
           ],
           "error" : null,
           "id" : "v05-05-paraphrase",
@@ -2292,14 +2292,14 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.2534144331507657
+          "topScore" : 0.21083942259607424
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Great Barracuda",
-            "Snubnose grouper",
-            "Small toothed jobfish"
+            "Small toothed jobfish",
+            "Reef croaker"
           ],
           "error" : null,
           "id" : "v05-06-diagnostic",
@@ -2307,14 +2307,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7008626586498081
+          "topScore" : 0.7004978406610255
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Great Barracuda",
             "Humphead wrasse",
-            "Blackfin barracuda"
+            "Mediterranean moray"
           ],
           "error" : null,
           "id" : "v05-06-paraphrase",
@@ -2322,7 +2322,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.5052080584562991
+          "topScore" : 0.4651369818071328
         },
         {
           "confidenceCompliant" : true,
@@ -2337,7 +2337,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7105749773452446
+          "topScore" : 0.7102230075245732
         },
         {
           "confidenceCompliant" : true,
@@ -2358,8 +2358,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Spotted Eagle Ray",
-            "Giant guitarfish",
-            "Common eagle ray"
+            "Common eagle ray",
+            "Giant guitarfish"
           ],
           "error" : null,
           "id" : "v05-08-diagnostic",
@@ -2367,14 +2367,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.8723276361663068
+          "topScore" : 0.8722619322890406
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Spotted Eagle Ray",
             "Oceanic manta ray",
-            "Pelagic stingray"
+            "Common eagle ray"
           ],
           "error" : null,
           "id" : "v05-08-paraphrase",
@@ -2382,22 +2382,22 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.7255762691617498
+          "topScore" : 0.7257137145647838
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Green birdmouth wrasse",
             "Bird wrasse",
+            "Green birdmouth wrasse",
             "Spotted parrotfish"
           ],
           "error" : null,
           "id" : "v05-09-diagnostic",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.4701699861292359
+          "topScore" : 0.4650890345750789
         },
         {
           "confidenceCompliant" : true,
@@ -2412,7 +2412,7 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.6167768034318397
         },
         {
           "confidenceCompliant" : true,
@@ -2427,29 +2427,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6800622726009788
+          "topScore" : 0.6801445809667059
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Atlantic Blue Tang",
-            "Whitecheek surgeonfish",
-            "Red-toothed triggerfish"
+            "Blackspot surgeonfish",
+            "Bluespotted wrasse (Anampses caeruleopunctatus)",
+            "Ringtail surgeonfish"
           ],
           "error" : null,
           "id" : "v05-10-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : null,
+          "rank" : 7,
           "region" : "tropical-pacific",
-          "topScore" : 0.17706143412742426
+          "topScore" : 0.36974992574579746
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Blackbelly triggerfish",
-            "Yellow-spotted triggerfish"
+            "Titan triggerfish",
+            "Halfmoon triggerfish"
           ],
           "error" : null,
           "id" : "v05-11-diagnostic",
@@ -2457,14 +2457,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6919765319768687
+          "topScore" : 0.7193187348196715
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Pinktail triggerfish",
-            "Pacific yellowtail emperor",
-            "Red-toothed triggerfish"
+            "Red-toothed triggerfish",
+            "Caribbean spiny lobster"
           ],
           "error" : null,
           "id" : "v05-11-paraphrase",
@@ -2472,14 +2472,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.25213792550749237
+          "topScore" : 0.25074322440163377
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red-toothed triggerfish",
-            "Yellow-spotted triggerfish",
-            "Rough triggerfish"
+            "Queen triggerfish",
+            "Grey triggerfish"
           ],
           "error" : null,
           "id" : "v05-12-diagnostic",
@@ -2487,14 +2487,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.64
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Red-toothed triggerfish",
-            "Rough triggerfish",
-            "Queen triggerfish"
+            "Queen triggerfish",
+            "Rough triggerfish"
           ],
           "error" : null,
           "id" : "v05-12-paraphrase",
@@ -2502,14 +2502,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7440222925647855
+          "topScore" : 0.7439738570108438
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Orangespot surgeonfish",
             "Mimic surgeonfish",
-            "Whitecheek surgeonfish"
+            "Indian sail-fin surgeonfish"
           ],
           "error" : null,
           "id" : "v05-13-diagnostic",
@@ -2517,7 +2517,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.675806715969457
+          "topScore" : 0.6747892947128793
         },
         {
           "confidenceCompliant" : true,
@@ -2532,14 +2532,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.49984973567297286
+          "topScore" : 0.5001229807340044
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Lined surgeonfish",
             "Elegant unicornfish",
-            "Powderblue surgeonfish"
+            "Ringtail surgeonfish"
           ],
           "error" : null,
           "id" : "v05-14-diagnostic",
@@ -2547,29 +2547,29 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.6640237409470262
+          "topScore" : 0.6639366040695605
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Ringtail surgeonfish",
             "Lined surgeonfish",
+            "Emperor angelfish",
             "Yellowbar angelfish"
           ],
           "error" : null,
           "id" : "v05-14-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.35428402159385397
+          "topScore" : 0.3230492077985574
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Tomato clownfish",
             "Fire clownfish",
-            "Barrier reef anemonefish"
+            "Saddleback clownfish"
           ],
           "error" : null,
           "id" : "v05-15-diagnostic",
@@ -2577,22 +2577,22 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.58
+          "topScore" : 0.64
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Saddleback clownfish",
             "Clown anemonefish",
-            "Fire clownfish"
+            "Orange clownfish"
           ],
           "error" : null,
           "id" : "v05-15-paraphrase",
           "kind" : "identification",
           "outcome" : "evaluated",
-          "rank" : 3,
+          "rank" : 4,
           "region" : "tropical-pacific",
-          "topScore" : 0.5507636176924262
+          "topScore" : 0.5505133374239429
         },
         {
           "confidenceCompliant" : true,
@@ -2607,7 +2607,7 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7651648140067309
+          "topScore" : 0.7651718979013085
         },
         {
           "confidenceCompliant" : true,
@@ -2622,7 +2622,7 @@
           "outcome" : "evaluated",
           "rank" : 2,
           "region" : "tropical-pacific",
-          "topScore" : 0.5165658234407455
+          "topScore" : 0.5166429616620687
         },
         {
           "confidenceCompliant" : true,
@@ -2637,14 +2637,14 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.7223434404747453
+          "topScore" : 0.722026377737523
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Cockatoo waspfish",
             "Leaf scorpionfish",
-            "Spiny waspfish"
+            "Moorish idol"
           ],
           "error" : null,
           "id" : "v05-17-paraphrase",
@@ -2659,7 +2659,7 @@
           "displayed" : [
             "French Angelfish",
             "Queen Angelfish",
-            "Yellowbar angelfish"
+            "Semicircle angelfish"
           ],
           "error" : null,
           "id" : "v05-ambiguous-angelfish",
@@ -2667,22 +2667,22 @@
           "outcome" : "evaluated",
           "rank" : 1,
           "region" : "caribbean",
-          "topScore" : 0.4814377335660226
+          "topScore" : 0.4808856815432049
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Masked triggerfish",
-            "Red-toothed triggerfish",
-            "Rough triggerfish"
+            "Black triggerfish",
+            "Grey triggerfish",
+            "Yellow-spotted triggerfish"
           ],
           "error" : null,
           "id" : "v05-ambiguous-trigger",
           "kind" : "ambiguous",
           "outcome" : "evaluated",
-          "rank" : 2,
+          "rank" : 1,
           "region" : "tropical-pacific",
-          "topScore" : 0.4773300831876879
+          "topScore" : 0.516250867389492
         },
         {
           "confidenceCompliant" : true,
@@ -2766,8 +2766,8 @@
           "confidenceCompliant" : true,
           "displayed" : [
             "Lined surgeonfish",
-            "Striated surgeonfish",
-            "Ringtail surgeonfish"
+            "Ringtail surgeonfish",
+            "Yellowfin surgeonfish"
           ],
           "error" : null,
           "id" : "v05-region-1",
@@ -2775,7 +2775,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.5674286929110522
+          "topScore" : 0.5677875312430081
         },
         {
           "confidenceCompliant" : true,
@@ -2790,14 +2790,14 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "caribbean",
-          "topScore" : 0.3078518449146487
+          "topScore" : 0.30699590481141326
         },
         {
           "confidenceCompliant" : true,
           "displayed" : [
             "Queen Angelfish",
-            "Saucereye porgy",
-            "Yellowtail damselfish"
+            "Common dolphinfish",
+            "Atlantic horse mackerel"
           ],
           "error" : null,
           "id" : "v05-region-3",
@@ -2805,7 +2805,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.257009206954834
+          "topScore" : 0.25723228897626016
         },
         {
           "confidenceCompliant" : true,
@@ -2820,7 +2820,7 @@
           "outcome" : "results returned (no pack mismatch in Global)",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.5241114135057707
+          "topScore" : 0.524349762785442
         }
       ],
       "counts" : {
@@ -2845,15 +2845,15 @@
           "total" : 4
         },
         "top1" : {
-          "hits" : 26,
+          "hits" : 27,
           "total" : 34
         },
         "top3" : {
-          "hits" : 32,
+          "hits" : 31,
           "total" : 34
         },
         "top10" : {
-          "hits" : 32,
+          "hits" : 33,
           "total" : 34
         }
       },
@@ -2895,7 +2895,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 26,
+          "hits" : 27,
           "metric" : "top1",
           "minimumRate" : 0.4,
           "note" : "",
@@ -2903,7 +2903,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 32,
+          "hits" : 33,
           "metric" : "top10",
           "minimumRate" : 0.8,
           "note" : "",
@@ -2911,7 +2911,7 @@
         },
         {
           "denominator" : 34,
-          "hits" : 32,
+          "hits" : 31,
           "metric" : "top3",
           "minimumRate" : 0.6,
           "note" : "",
@@ -2978,9 +2978,9 @@
         {
           "confidenceCompliant" : true,
           "displayed" : [
-            "Blue-spotted spinefoot",
-            "Blue-barred parrotfish",
-            "Bluespine unicornfish"
+            "Dark-banded fusilier",
+            "Blue-lined large-eye bream",
+            "Pinstripe surgeonfish"
           ],
           "error" : null,
           "id" : "v05-10-paraphrase",
@@ -2988,7 +2988,7 @@
           "outcome" : "evaluated",
           "rank" : null,
           "region" : "tropical-pacific",
-          "topScore" : 0.2657553573371837
+          "topScore" : 0.154483090478906
         },
         {
           "confidenceCompliant" : true,

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Compare two ways of choosing and weighing follow-up questions, from the measured sessions.
 
-    python3 Tools/Identification/guided/report.py Reports/Identification/GuidedComparison.json \
-        --before CC-007A --after CC-007B --out Reports/Identification
+    python3 Tools/Identification/guided/report.py Reports/Identification/CC-007D/GuidedComparison.json \
+        --before CC-007C --after CC-007D --out Reports/Identification/CC-007D
+
+The files of CC-007B, in Reports/Identification itself, stay as that pass wrote them.
 
 Reads what `GuidedPolicyComparisonTests` wrote and writes `GuidedComparison.md` (every policy on every
 suite), `QuestionEffectiveness.md` (each question topic) and `GuidedRegressions.md` (each session that
@@ -48,8 +50,11 @@ def comparison(report, before, after):
         lines += [f"### {suite}, {first['withASpecies']} sessions with a known species", "",
                   "| | First | First 3 | First 5 | First 10 | Reciprocal rank | Higher / lower | Brought into ten | Wrong, shown good or strong | Questions | Helped / hurt | Not sure |",
                   "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
-        i = first["initial"]
-        lines.append(f"| Description only | {i['top1']} | {i['top3']} | {i['top5']} | {i['top10']} | {i['meanReciprocalRank']:.3f} | – | – | {first['wrongHighConfidenceInitial']} | – | – | – |")
+        starts = [(r["policy"], r["summary"]["initial"], r["summary"]["wrongHighConfidenceInitial"]) for r in rows]
+        same = all(s[1:] == starts[0][1:] for s in starts)
+        for policy, i, wrong in starts[:1] if same else starts:
+            name = "Description only" if same else f"Description only, {policy}"
+            lines.append(f"| {name} | {i['top1']} | {i['top3']} | {i['top5']} | {i['top10']} | {i['meanReciprocalRank']:.3f} | – | – | {wrong} | – | – | – |")
         for row in rows:
             s, f = row["summary"], row["summary"]["refined"]
             name = f"**{row['policy']}**" if row["policy"] == after else row["policy"]
@@ -117,8 +122,8 @@ def still_open(session):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("report", type=Path)
-    parser.add_argument("--before", default="CC-007A")
-    parser.add_argument("--after", default="CC-007B")
+    parser.add_argument("--before", default="CC-007C")
+    parser.add_argument("--after", default="CC-007D")
     parser.add_argument("--out", type=Path, required=True)
     options = parser.parse_args()
     report = json.loads(options.report.read_text())
@@ -130,7 +135,7 @@ def main():
     note = "Synthetic sessions with a simulated diver: they compare methods, and don't show how real divers will fare."
 
     (options.out / "GuidedComparison.md").write_text("\n".join(["# Guided questions, compared", "", generated, "", note,
-        "[What each policy is](CC-007B.md#ablation). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
+        "[What each one is](../CC-007D.md#what-each-step-did). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
 
     (options.out / "QuestionEffectiveness.md").write_text("\n".join(["# What each question is worth", "", generated, "", note, "",
         f"Sessions `known` and `development`, {options.before} against {options.after}. **On record** is the share of the species it applies to; **known among likely species** "

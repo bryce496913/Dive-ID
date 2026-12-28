@@ -291,7 +291,7 @@ extension VisualDescription {
             switch section {
             case .animal: topics.formUnion([.animal, .bodyPlan])
             case .shape: topics.insert(.shape)
-            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .headColor, .limbColor])
+            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .finTips, .headColor, .limbColor])
             case .markings: topics.insert(.markings)
             case .features: topics.formUnion([.tailShape, .snout, .whiskers, .spines, .head, .antennae, .claws])
             case .size: topics.insert(.size)

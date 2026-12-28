@@ -1,0 +1,6745 @@
+{
+ "schemaVersion": 1,
+ "suiteID": "colour-development.v1",
+ "provenance": "Written by an agent for CC-007D on 2026-12-28, before any data, mapping or ranking of that pass changed. No diver wrote these. The animals that fit come from general field-guide knowledge, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+ "cases": [
+  {
+   "id": "c001",
+   "tags": [
+    "words",
+    "uniform",
+    "vague"
+   ],
+   "text": "Completely yellow fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Zebrasoma flavescens",
+    "Gobiodon okinawae",
+    "Centropyge flavissima",
+    "Centropyge heraldi",
+    "Pomacentrus moluccensis",
+    "Pomacentrus sulfureus",
+    "Halichoeres chrysus",
+    "Chaetodon andamanensis",
+    "Parupeneus cyclostomus",
+    "Amblyglyphidodon aureus"
+   ],
+   "lower": [
+    "Acanthurus coeruleus",
+    "Holacanthus ciliaris"
+   ],
+   "readings": [
+    "body*:yellow"
+   ]
+  },
+  {
+   "id": "c002",
+   "tags": [
+    "words",
+    "vague"
+   ],
+   "text": "Bright yellow fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:yellow"
+   ]
+  },
+  {
+   "id": "c003",
+   "tags": [
+    "words",
+    "spot"
+   ],
+   "text": "Mostly yellow fish with a black spot",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ],
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon unimaculatus",
+    "Chaetodon andamanensis",
+    "Chaetodon speculum",
+    "Stegastes planifrons",
+    "Centropyge heraldi"
+   ],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body*:yellow",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c004",
+   "tags": [
+    "words",
+    "tail",
+    "contrast"
+   ],
+   "text": "Blue fish with a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Chrysiptera parasema",
+    "Zebrasoma xanthurum",
+    "Chrysiptera hemicyanea",
+    "Pomacentrus coelestis",
+    "Paracanthurus hepatus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Chrysiptera cyanea"
+   ],
+   "readings": [
+    "body:blue",
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c005",
+   "tags": [
+    "words",
+    "tail",
+    "contrast"
+   ],
+   "text": "Yellow fish with a blue tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma xanthurum",
+    "Chrysiptera parasema",
+    "Paracanthurus hepatus"
+   ],
+   "readings": [
+    "body:yellow",
+    "tail:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c006",
+   "tags": [
+    "words",
+    "fins"
+   ],
+   "text": "Black fish with yellow fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:black",
+    "fins:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c007",
+   "tags": [
+    "words",
+    "stripes"
+   ],
+   "text": "White fish with yellow stripes",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "stripes",
+      "colors": [
+       "yellow"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:white",
+    "stripes:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c008",
+   "tags": [
+    "words",
+    "stripes"
+   ],
+   "text": "Yellow and black striped fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "stripes",
+      "colors": [
+       "yellow",
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "stripes:yellow,black"
+   ]
+  },
+  {
+   "id": "c009",
+   "tags": [
+    "words",
+    "head"
+   ],
+   "text": "A fish with yellow around its eyes",
+   "visual": {
+    "animals": [
+     "fish"
+    ]
+   },
+   "species": [
+    "Chaetodon kleinii",
+    "Acanthurus nigricans",
+    "Zebrasoma rostratum",
+    "Acanthurus japonicus",
+    "Ctenochaetus strigosus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "eye:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c010",
+   "tags": [
+    "words",
+    "tips"
+   ],
+   "text": "Yellow only on the tips of its fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "yellow"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "fins!:yellow",
+    "-body:yellow",
+    "-fins:yellow"
+   ]
+  },
+  {
+   "id": "c011",
+   "tags": [
+    "words",
+    "back"
+   ],
+   "text": "Silver fish with a slightly yellow back",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "silver"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:silver",
+    "back?:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c012",
+   "tags": [
+    "words"
+   ],
+   "text": "Blue body with black markings",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "tailMarks",
+      "colors": []
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:blue",
+    "marks:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c013",
+   "tags": [
+    "words",
+    "tail"
+   ],
+   "text": "Dark fish with a white tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "tail": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:black,brown",
+    "tail:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c014",
+   "tags": [
+    "words",
+    "spots"
+   ],
+   "text": "Brown fish with pale spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:brown",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c015",
+   "tags": [
+    "words",
+    "uniform"
+   ],
+   "text": "Almost entirely black fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Zebrasoma rostratum",
+    "Zebrasoma scopas",
+    "Ctenochaetus hawaiiensis",
+    "Melichthys niger",
+    "Neoglyphidodon melas",
+    "Centropyge vrolikii",
+    "Hypoplectrus nigricans",
+    "Acanthurus thompsoni",
+    "Stegastes partitus"
+   ],
+   "lower": [
+    "Pomacanthus imperator"
+   ],
+   "readings": [
+    "body*:black"
+   ]
+  },
+  {
+   "id": "c016",
+   "tags": [
+    "words"
+   ],
+   "text": "Yellowish green fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:green,yellow"
+   ]
+  },
+  {
+   "id": "c017",
+   "tags": [
+    "words",
+    "either"
+   ],
+   "text": "Blue or maybe green fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue",
+       "green"
+      ],
+      "isEither": true
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:blue,green"
+   ]
+  },
+  {
+   "id": "c018",
+   "tags": [
+    "words",
+    "uniform"
+   ],
+   "text": "The whole fish was bright orange",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body*:orange"
+   ]
+  },
+  {
+   "id": "c019",
+   "tags": [
+    "words",
+    "tail",
+    "uniform"
+   ],
+   "text": "It was entirely blue apart from a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Chrysiptera parasema",
+    "Zebrasoma xanthurum",
+    "Chrysiptera hemicyanea",
+    "Pomacentrus coelestis"
+   ],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body*:blue",
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c020",
+   "tags": [
+    "words",
+    "uniform"
+   ],
+   "text": "All black fish except for a white ring round the tail base",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "rings",
+      "colors": [
+       "white"
+      ],
+      "place": "tailBase"
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body*:black",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c021",
+   "tags": [
+    "words"
+   ],
+   "text": "Mainly white with a black stripe through the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "eyeStripe",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body*:white",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c022",
+   "tags": [
+    "words",
+    "tail"
+   ],
+   "text": "Fish with a black tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "tail": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "tail:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c023",
+   "tags": [
+    "words",
+    "head"
+   ],
+   "text": "Fish with a black head and yellow body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:yellow",
+    "head:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c024",
+   "tags": [
+    "words",
+    "tips"
+   ],
+   "text": "The tips of the dorsal and tail fins were black",
+   "visual": {
+    "animals": [
+     "fish"
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "dorsalFin!:black",
+    "tail!:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c025",
+   "tags": [
+    "words",
+    "tips"
+   ],
+   "text": "Black edge on the tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "tail!:black",
+    "-tail:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c026",
+   "tags": [
+    "words",
+    "spots"
+   ],
+   "text": "White spots on a dark body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "spots:white",
+    "body:black,brown",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c027",
+   "tags": [
+    "words",
+    "back"
+   ],
+   "text": "Fish with an orange belly and blue back",
+   "visual": {
+    "animals": [
+     "fish"
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "belly:orange",
+    "back:blue",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c028",
+   "tags": [
+    "words",
+    "negative"
+   ],
+   "text": "Not yellow, more of a pale blue",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:blue"
+   ]
+  },
+  {
+   "id": "c029",
+   "tags": [
+    "words",
+    "half"
+   ],
+   "text": "Half black and half yellow, front half black",
+   "visual": {
+    "animals": [
+     "fish"
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "front:black"
+   ]
+  },
+  {
+   "id": "c030",
+   "tags": [
+    "words",
+    "uniform"
+   ],
+   "text": "A solid red fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Priacanthus hamrur",
+    "Heteropriacanthus cruentatus",
+    "Myripristis murdjan",
+    "Sargocentron spiniferum",
+    "Myripristis jacobus",
+    "Holocentrus rufus",
+    "Neocirrhites armatus"
+   ],
+   "lower": [
+    "Amphiprion clarkii"
+   ],
+   "readings": [
+    "body*:red"
+   ]
+  },
+  {
+   "id": "c031",
+   "tags": [
+    "words",
+    "uniform"
+   ],
+   "text": "A plain grey fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "isPlain": true
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body*:gray"
+   ]
+  },
+  {
+   "id": "c032",
+   "tags": [
+    "contrast-a",
+    "surgeonfish"
+   ],
+   "text": "Bright yellow fish, tall and thin like a plate",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Zebrasoma flavescens",
+    "Centropyge flavissima",
+    "Centropyge heraldi",
+    "Chaetodon andamanensis",
+    "Chaetodon semilarvatus",
+    "Chaetodon speculum"
+   ],
+   "lower": [
+    "Acanthurus coeruleus",
+    "Holacanthus ciliaris",
+    "Aluterus scriptus"
+   ],
+   "readings": [
+    "body:yellow"
+   ]
+  },
+  {
+   "id": "c033",
+   "tags": [
+    "contrast-a",
+    "surgeonfish",
+    "uniform"
+   ],
+   "text": "Completely yellow tall flat fish with a long snout, yellow tail and yellow fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSnout"
+    ]
+   },
+   "species": [
+    "Zebrasoma flavescens"
+   ],
+   "lower": [
+    "Acanthurus coeruleus",
+    "Holacanthus ciliaris",
+    "Zebrasoma xanthurum",
+    "Forcipiger flavissimus"
+   ],
+   "readings": [
+    "body*:yellow",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c034",
+   "tags": [
+    "contrast-a",
+    "surgeonfish",
+    "tail"
+   ],
+   "text": "Purple blue tang with a bright yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "purple",
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Zebrasoma xanthurum"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Acanthurus coeruleus"
+   ],
+   "readings": [
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c035",
+   "tags": [
+    "contrast-a",
+    "surgeonfish",
+    "tail"
+   ],
+   "text": "Bright blue tall fish with a black palette mark and a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "black"
+      ],
+      "place": "side"
+     }
+    ]
+   },
+   "species": [
+    "Paracanthurus hepatus"
+   ],
+   "lower": [
+    "Zebrasoma xanthurum",
+    "Acanthurus coeruleus"
+   ],
+   "readings": [
+    "body:blue",
+    "tail:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c036",
+   "tags": [
+    "contrast-a",
+    "surgeonfish",
+    "variant"
+   ],
+   "text": "Yellow surgeonfish young one with blue around the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "size": "hand"
+   },
+   "species": [
+    "Acanthurus coeruleus",
+    "Zebrasoma flavescens"
+   ],
+   "lower": [
+    "Paracanthurus hepatus"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c037",
+   "tags": [
+    "contrast-a",
+    "surgeonfish",
+    "fins"
+   ],
+   "text": "Powder blue tang with a black face, yellow dorsal fin and white throat",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Acanthurus leucosternon"
+   ],
+   "lower": [
+    "Acanthurus coeruleus",
+    "Paracanthurus hepatus"
+   ],
+   "readings": [
+    "body:blue",
+    "face:black",
+    "dorsalFin:yellow",
+    "-body:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c038",
+   "tags": [
+    "contrast-a",
+    "damselfish",
+    "tail"
+   ],
+   "text": "Small bright blue damselfish with a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Chrysiptera parasema",
+    "Chrysiptera hemicyanea",
+    "Pomacentrus coelestis"
+   ],
+   "lower": [
+    "Chrysiptera cyanea",
+    "Pomacentrus moluccensis"
+   ],
+   "readings": [
+    "body:blue",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c039",
+   "tags": [
+    "contrast-a",
+    "damselfish",
+    "uniform"
+   ],
+   "text": "Little blue damselfish, blue all over including the tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Chrysiptera cyanea",
+    "Pomacentrus coelestis",
+    "Pomacentrus caeruleus"
+   ],
+   "lower": [
+    "Chrysiptera parasema",
+    "Pomacentrus moluccensis"
+   ],
+   "readings": [
+    "body*:blue",
+    "tail:blue"
+   ]
+  },
+  {
+   "id": "c040",
+   "tags": [
+    "contrast-a",
+    "damselfish",
+    "uniform"
+   ],
+   "text": "Small completely yellow damselfish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Pomacentrus moluccensis",
+    "Pomacentrus sulfureus",
+    "Amblyglyphidodon aureus"
+   ],
+   "lower": [
+    "Chrysiptera parasema",
+    "Pomacentrus coelestis",
+    "Stegastes partitus"
+   ],
+   "readings": [
+    "body*:yellow"
+   ]
+  },
+  {
+   "id": "c041",
+   "tags": [
+    "contrast-a",
+    "angelfish"
+   ],
+   "text": "Angelfish, front half yellow and back half dark blue with a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow",
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Centropyge bicolor"
+   ],
+   "lower": [
+    "Centropyge flavissima",
+    "Holacanthus passer"
+   ],
+   "readings": [
+    "front:yellow",
+    "rear:blue",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c042",
+   "tags": [
+    "contrast-a",
+    "angelfish"
+   ],
+   "text": "Yellow angelfish with blue edges on the fins and blue ring round the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Centropyge flavissima"
+   ],
+   "lower": [
+    "Centropyge bicolor",
+    "Holacanthus ciliaris"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c043",
+   "tags": [
+    "angelfish",
+    "tail"
+   ],
+   "text": "Blue angelfish with yellow tail and a blue crown spot on its forehead",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Holacanthus ciliaris"
+   ],
+   "lower": [
+    "Centropyge flavissima",
+    "Zebrasoma xanthurum"
+   ],
+   "readings": [
+    "body:blue",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c044",
+   "tags": [
+    "angelfish",
+    "tail"
+   ],
+   "text": "Dark blue angelfish with one white vertical bar and a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Holacanthus passer"
+   ],
+   "lower": [
+    "Holacanthus ciliaris",
+    "Zebrasoma xanthurum"
+   ],
+   "readings": [
+    "tail:yellow",
+    "bars:white"
+   ]
+  },
+  {
+   "id": "c045",
+   "tags": [
+    "contrast-a",
+    "tail"
+   ],
+   "text": "Silvery blue fusilier with a yellow back and yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "torpedo",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Caesio cuning",
+    "Caesio xanthonota"
+   ],
+   "lower": [
+    "Pterocaesio tile",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "back:yellow",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c046",
+   "tags": [
+    "contrast-a",
+    "snapper",
+    "stripes"
+   ],
+   "text": "Yellow snapper with blue stripes along the body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Lutjanus kasmira",
+    "Lutjanus quinquelineatus",
+    "Haemulon sciurus",
+    "Haemulon flavolineatum"
+   ],
+   "lower": [
+    "Lutjanus fulvus",
+    "Ocyurus chrysurus"
+   ],
+   "readings": [
+    "body:yellow",
+    "stripes:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c047",
+   "tags": [
+    "snapper",
+    "tail"
+   ],
+   "text": "Snapper with a yellow stripe from the eye to a forked yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "yellow"
+      ],
+      "place": "side",
+      "count": "one"
+     }
+    ],
+    "features": [
+     "tail-forked"
+    ]
+   },
+   "species": [
+    "Ocyurus chrysurus",
+    "Mulloidichthys martinicus",
+    "Mulloidichthys vanicolensis"
+   ],
+   "lower": [
+    "Lutjanus kasmira"
+   ],
+   "readings": [
+    "stripes:yellow",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c048",
+   "tags": [
+    "wrasse",
+    "tail"
+   ],
+   "text": "Blue wrasse with a green body and yellow edges on a crescent tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green",
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ]
+   },
+   "species": [
+    "Thalassoma lunare"
+   ],
+   "lower": [
+    "Halichoeres chrysus"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c049",
+   "tags": [
+    "goatfish"
+   ],
+   "text": "Pale fish with a yellow back and tail, white belly, long yellow whiskers under the chin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "features": [
+     "barbels"
+    ],
+    "colors": {
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Parupeneus barberinus",
+    "Mulloidichthys flavolineatus",
+    "Mulloidichthys vanicolensis",
+    "Mulloidichthys martinicus",
+    "Parupeneus cyclostomus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "back:yellow",
+    "tail:yellow",
+    "belly:white"
+   ]
+  },
+  {
+   "id": "c050",
+   "tags": [
+    "contrast-b",
+    "butterflyfish"
+   ],
+   "text": "Yellow butterflyfish with a big black teardrop on its side",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "black"
+      ],
+      "place": "side"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon unimaculatus",
+    "Chaetodon speculum"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Chaetodon lunula"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c051",
+   "tags": [
+    "contrast-b",
+    "butterflyfish"
+   ],
+   "text": "Yellow butterflyfish with a black band through the eye and black tail base spot",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "eyeStripe",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon andamanensis",
+    "Chaetodon lunula",
+    "Chaetodon miliaris",
+    "Chaetodon speculum",
+    "Chaetodon citrinellus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Chaetodon semilarvatus"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c052",
+   "tags": [
+    "contrast-b",
+    "butterflyfish"
+   ],
+   "text": "All golden yellow butterflyfish with a blue grey patch behind the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "blue"
+      ],
+      "place": "head"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon semilarvatus"
+   ],
+   "lower": [
+    "Chaetodon unimaculatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body*:yellow",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c053",
+   "tags": [
+    "contrast-b",
+    "butterflyfish"
+   ],
+   "text": "White butterflyfish with yellow at the back and a black spot on the trailing fin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ],
+      "place": "backFin",
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon auriga",
+    "Chaetodon ocellatus",
+    "Chaetodon ephippium",
+    "Chaetodon xanthurus"
+   ],
+   "lower": [
+    "Chaetodon semilarvatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:white",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c054",
+   "tags": [
+    "butterflyfish",
+    "tail"
+   ],
+   "text": "White butterflyfish with thin black bars and a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon vagabundus",
+    "Chaetodon auriga",
+    "Chaetodon mertensii",
+    "Chaetodon xanthurus",
+    "Chaetodon paucifasciatus"
+   ],
+   "lower": [
+    "Chaetodon semilarvatus",
+    "Chaetodon capistratus"
+   ],
+   "readings": [
+    "body:white",
+    "bars:black",
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c055",
+   "tags": [
+    "butterflyfish",
+    "tail"
+   ],
+   "text": "White butterflyfish with a red tail patch and black chevrons",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Chaetodon paucifasciatus"
+   ],
+   "lower": [
+    "Chaetodon vagabundus",
+    "Chaetodon semilarvatus"
+   ],
+   "readings": [
+    "body:white",
+    "tail:red",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c056",
+   "tags": [
+    "butterflyfish",
+    "spot"
+   ],
+   "text": "Butterflyfish with a big black false eye near the tail and thin dark lines",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "markings": [
+     {
+      "pattern": "eyespot",
+      "colors": [
+       "black"
+      ],
+      "place": "tailBase",
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon capistratus"
+   ],
+   "lower": [
+    "Chaetodon semilarvatus",
+    "Chaetodon striatus"
+   ],
+   "readings": [
+    "eyespot:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c057",
+   "tags": [
+    "butterflyfish",
+    "tail"
+   ],
+   "text": "Dark butterflyfish with a white band behind the eye and a red tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "place": "head"
+     }
+    ]
+   },
+   "species": [
+    "Chaetodon collare"
+   ],
+   "lower": [
+    "Chaetodon semilarvatus",
+    "Chaetodon auriga"
+   ],
+   "readings": [
+    "tail:red"
+   ]
+  },
+  {
+   "id": "c058",
+   "tags": [
+    "bannerfish",
+    "tail"
+   ],
+   "text": "White tall fish with black bars and a very long white streamer, yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "streamer"
+    ]
+   },
+   "species": [
+    "Heniochus acuminatus",
+    "Heniochus diphreutes",
+    "Heniochus intermedius"
+   ],
+   "lower": [
+    "Zanclus cornutus",
+    "Chaetodon semilarvatus"
+   ],
+   "readings": [
+    "body:white",
+    "tail:yellow",
+    "bars:black"
+   ]
+  },
+  {
+   "id": "c059",
+   "tags": [
+    "bannerfish",
+    "tail"
+   ],
+   "text": "Black, white and yellow tall fish with a long streamer and a black tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white",
+       "black"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "streamer"
+    ]
+   },
+   "species": [
+    "Zanclus cornutus"
+   ],
+   "lower": [
+    "Heniochus acuminatus",
+    "Heniochus diphreutes"
+   ],
+   "readings": [
+    "tail:black"
+   ]
+  },
+  {
+   "id": "c060",
+   "tags": [
+    "bannerfish"
+   ],
+   "text": "Brown and white bannerfish with a hump on its forehead",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown",
+       "white"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Heniochus varius"
+   ],
+   "lower": [
+    "Heniochus diphreutes",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:brown,white"
+   ]
+  },
+  {
+   "id": "c061",
+   "tags": [
+    "contrast-b",
+    "butterflyfish",
+    "head"
+   ],
+   "text": "Yellow butterflyfish with a very long nose, black top of the head",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSnout"
+    ]
+   },
+   "species": [
+    "Forcipiger flavissimus",
+    "Forcipiger longirostris"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Chelmon rostratus"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c062",
+   "tags": [
+    "butterflyfish"
+   ],
+   "text": "White tall fish with orange bars and a long snout and a black eye spot on the fin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "orange"
+      ]
+     },
+     {
+      "pattern": "eyespot",
+      "colors": [
+       "black"
+      ],
+      "place": "backFin",
+      "count": "one"
+     }
+    ],
+    "features": [
+     "longSnout"
+    ]
+   },
+   "species": [
+    "Chelmon rostratus"
+   ],
+   "lower": [
+    "Forcipiger flavissimus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "bars:orange",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c063",
+   "tags": [
+    "butterflyfish",
+    "head"
+   ],
+   "text": "White butterflyfish with a yellow triangle back and brown head",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Hemitaurichthys polylepis"
+   ],
+   "lower": [
+    "Chaetodon semilarvatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:white",
+    "head:brown",
+    "-body:brown"
+   ]
+  },
+  {
+   "id": "c064",
+   "tags": [
+    "contrast-b",
+    "angelfish"
+   ],
+   "text": "Black angelfish with bright yellow edges on its scales and a yellow eye ring",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Pomacanthus paru"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Pomacanthus arcuatus"
+   ],
+   "readings": [
+    "body:black",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c065",
+   "tags": [
+    "angelfish",
+    "fins"
+   ],
+   "text": "Grey angelfish with a pale face and yellow inside the side fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Pomacanthus arcuatus"
+   ],
+   "lower": [
+    "Pomacanthus paru",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:gray",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c066",
+   "tags": [
+    "contrast-b",
+    "angelfish",
+    "tail"
+   ],
+   "text": "Angelfish with a yellow head and yellow tail and a jet black body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Holacanthus tricolor"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Pomacanthus paru",
+    "Holacanthus passer"
+   ],
+   "readings": [
+    "body:black",
+    "head:yellow",
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c067",
+   "tags": [
+    "angelfish",
+    "stripes"
+   ],
+   "text": "Angelfish with yellow and blue horizontal stripes and a dark mask over the eyes",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "yellow",
+       "blue"
+      ]
+     },
+     {
+      "pattern": "mask",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Pomacanthus imperator"
+   ],
+   "lower": [
+    "Pygoplites diacanthus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "stripes:yellow,blue",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c068",
+   "tags": [
+    "angelfish",
+    "tail"
+   ],
+   "text": "Orange yellow angelfish with blue and white vertical bars and a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white",
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Pygoplites diacanthus"
+   ],
+   "lower": [
+    "Pomacanthus imperator",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "bars:white,blue",
+    "tail:yellow"
+   ]
+  },
+  {
+   "id": "c069",
+   "tags": [
+    "contrast-b",
+    "angelfish"
+   ],
+   "text": "Dusky angelfish with a yellow blotch on its side, dark blue body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "yellow"
+      ],
+      "place": "side"
+     }
+    ]
+   },
+   "species": [
+    "Pomacanthus maculosus"
+   ],
+   "lower": [
+    "Centropyge flavissima",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c070",
+   "tags": [
+    "contrast-b",
+    "surgeonfish",
+    "spot"
+   ],
+   "text": "Black surgeonfish with an orange teardrop by the tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "orange"
+      ],
+      "place": "tailBase",
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Acanthurus achilles"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Paracanthurus hepatus"
+   ],
+   "readings": [
+    "body:black",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c071",
+   "tags": [
+    "contrast-b",
+    "surgeonfish"
+   ],
+   "text": "Black tall fish with a white tail base and no other marks",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Zebrasoma rostratum",
+    "Zebrasoma scopas",
+    "Acanthurus nigricans",
+    "Acanthurus tennentii",
+    "Acanthurus nigrofuscus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Pomacanthus imperator"
+   ],
+   "readings": [
+    "body:black",
+    "tailBase:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c072",
+   "tags": [
+    "surgeonfish",
+    "stripes"
+   ],
+   "text": "Pale surgeonfish with narrow black bars like a prison uniform",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Acanthurus triostegus"
+   ],
+   "lower": [
+    "Acanthurus lineatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "bars:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c073",
+   "tags": [
+    "surgeonfish",
+    "stripes"
+   ],
+   "text": "Surgeonfish with yellow and blue lines along its body and a pale blue belly",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "yellow",
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Acanthurus lineatus"
+   ],
+   "lower": [
+    "Acanthurus triostegus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "stripes:yellow,blue",
+    "belly:blue"
+   ]
+  },
+  {
+   "id": "c074",
+   "tags": [
+    "surgeonfish"
+   ],
+   "text": "Brown surgeonfish with an orange bar behind the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "orange"
+      ],
+      "place": "gill"
+     }
+    ]
+   },
+   "species": [
+    "Acanthurus olivaceus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Acanthurus coeruleus"
+   ],
+   "readings": [
+    "body:brown",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c075",
+   "tags": [
+    "surgeonfish",
+    "fins"
+   ],
+   "text": "Grey unicornfish with orange spines at the tail base and yellow dorsal fin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tailSpine"
+    ]
+   },
+   "species": [
+    "Naso lituratus",
+    "Naso elegans"
+   ],
+   "lower": [
+    "Naso unicornis",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:gray",
+    "dorsalFin:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c076",
+   "tags": [
+    "contrast-b",
+    "damselfish",
+    "stripes"
+   ],
+   "text": "Yellow damselfish with black vertical bars, five of them, silvery below",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ],
+      "count": "several"
+     }
+    ]
+   },
+   "species": [
+    "Abudefduf saxatilis",
+    "Abudefduf vaigiensis"
+   ],
+   "lower": [
+    "Pomacentrus moluccensis",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:yellow",
+    "bars:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c077",
+   "tags": [
+    "damselfish",
+    "tail"
+   ],
+   "text": "Small white damselfish with three black bars and a white tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ],
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Dascyllus aruanus"
+   ],
+   "lower": [
+    "Dascyllus melanurus",
+    "Dascyllus trimaculatus"
+   ],
+   "readings": [
+    "body:white",
+    "tail:white",
+    "bars:black"
+   ]
+  },
+  {
+   "id": "c078",
+   "tags": [
+    "damselfish",
+    "tail"
+   ],
+   "text": "Small white damselfish with black bars and a black tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ],
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Dascyllus melanurus"
+   ],
+   "lower": [
+    "Dascyllus trimaculatus",
+    "Pomacentrus moluccensis"
+   ],
+   "readings": [
+    "body:white",
+    "tail:black"
+   ]
+  },
+  {
+   "id": "c079",
+   "tags": [
+    "damselfish",
+    "spots"
+   ],
+   "text": "Small black fish with a white spot on its side and one on the forehead",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ],
+      "place": "side"
+     }
+    ]
+   },
+   "species": [
+    "Dascyllus trimaculatus"
+   ],
+   "lower": [
+    "Dascyllus aruanus",
+    "Pomacentrus moluccensis"
+   ],
+   "readings": [
+    "body:black",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c080",
+   "tags": [
+    "damselfish"
+   ],
+   "text": "Front half black, back half white, small damselfish with yellow patch between",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "black",
+       "white"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Stegastes partitus"
+   ],
+   "lower": [
+    "Pomacentrus moluccensis",
+    "Chrysiptera cyanea"
+   ],
+   "readings": [
+    "front:black",
+    "rear:white"
+   ]
+  },
+  {
+   "id": "c081",
+   "tags": [
+    "contrast-b",
+    "damselfish",
+    "tail"
+   ],
+   "text": "Dark brown damselfish with a bright yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Microspathodon chrysurus"
+   ],
+   "lower": [
+    "Pomacentrus moluccensis",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:brown",
+    "tail:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c082",
+   "tags": [
+    "damselfish",
+    "uniform"
+   ],
+   "text": "Bright orange fish all over living in cold kelp",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Hypsypops rubicundus"
+   ],
+   "lower": [
+    "Amphiprion ocellaris"
+   ],
+   "readings": [
+    "body*:orange"
+   ]
+  },
+  {
+   "id": "c083",
+   "tags": [
+    "clownfish",
+    "stripes"
+   ],
+   "text": "Orange fish with three white bands edged in black",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Amphiprion ocellaris",
+    "Amphiprion percula"
+   ],
+   "lower": [
+    "Amphiprion frenatus",
+    "Amphiprion akallopisos"
+   ],
+   "readings": [
+    "body:orange",
+    "bars:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c084",
+   "tags": [
+    "clownfish",
+    "tail"
+   ],
+   "text": "Black clownfish with yellow belly and tail and two white bars",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Amphiprion clarkii",
+    "Amphiprion bicinctus",
+    "Amphiprion sebae"
+   ],
+   "lower": [
+    "Amphiprion ocellaris",
+    "Amphiprion akallopisos"
+   ],
+   "readings": [
+    "body:black",
+    "tail:yellow",
+    "bars:white"
+   ]
+  },
+  {
+   "id": "c085",
+   "tags": [
+    "clownfish"
+   ],
+   "text": "Red clownfish with one white bar behind the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "place": "head",
+      "count": "one"
+     }
+    ],
+    "habitats": [
+     "anemone"
+    ]
+   },
+   "species": [
+    "Amphiprion frenatus",
+    "Amphiprion melanopus"
+   ],
+   "lower": [
+    "Amphiprion ocellaris",
+    "Amphiprion akallopisos"
+   ],
+   "readings": [
+    "body:red",
+    "bars:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c086",
+   "tags": [
+    "clownfish"
+   ],
+   "text": "Pink anemone fish with a white stripe down its back",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "pink"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "white"
+      ],
+      "place": "back",
+      "count": "one"
+     }
+    ],
+    "habitats": [
+     "anemone"
+    ]
+   },
+   "species": [
+    "Amphiprion perideraion",
+    "Amphiprion akallopisos"
+   ],
+   "lower": [
+    "Amphiprion ocellaris",
+    "Amphiprion clarkii"
+   ],
+   "readings": [
+    "body:pink",
+    "stripes:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c087",
+   "tags": [
+    "clownfish"
+   ],
+   "text": "Orange anemone fish with a black blotch on the side and no bars",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "black"
+      ],
+      "place": "side"
+     }
+    ],
+    "habitats": [
+     "anemone"
+    ]
+   },
+   "species": [
+    "Amphiprion ephippium"
+   ],
+   "lower": [
+    "Amphiprion ocellaris",
+    "Amphiprion akallopisos"
+   ],
+   "readings": [
+    "body:orange",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c088",
+   "tags": [
+    "clownfish"
+   ],
+   "text": "Dark red anemonefish with three thin gold or white bars and a cheek spine",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "white"
+      ],
+      "count": "few"
+     }
+    ],
+    "habitats": [
+     "anemone"
+    ]
+   },
+   "species": [
+    "Amphiprion biaculeatus"
+   ],
+   "lower": [
+    "Amphiprion akallopisos",
+    "Amphiprion perideraion"
+   ],
+   "readings": [
+    "body:red",
+    "bars:white"
+   ]
+  },
+  {
+   "id": "c089",
+   "tags": [
+    "wrasse"
+   ],
+   "text": "Small yellow wrasse with a black stripe",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Thalassoma bifasciatum",
+    "Halichoeres garnoti",
+    "Halichoeres chrysus"
+   ],
+   "lower": [
+    "Bodianus rufus"
+   ],
+   "readings": [
+    "body:yellow",
+    "stripes:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c090",
+   "tags": [
+    "wrasse",
+    "head",
+    "variant"
+   ],
+   "text": "Wrasse with a blue head, black and white collar and green body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Thalassoma bifasciatum"
+   ],
+   "lower": [
+    "Halichoeres chrysus",
+    "Labroides dimidiatus"
+   ],
+   "readings": [
+    "body:green",
+    "head:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c091",
+   "tags": [
+    "wrasse",
+    "uniform"
+   ],
+   "text": "Small all yellow wrasse with a black spot on the dorsal fin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ],
+      "place": "backFin"
+     }
+    ]
+   },
+   "species": [
+    "Halichoeres chrysus"
+   ],
+   "lower": [
+    "Thalassoma bifasciatum",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body*:yellow",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c092",
+   "tags": [
+    "wrasse"
+   ],
+   "text": "Small blue cleaner with a black stripe getting wider toward the tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "behaviors": [
+     "cleaning"
+    ]
+   },
+   "species": [
+    "Labroides dimidiatus",
+    "Labroides bicolor",
+    "Elacatinus oceanops"
+   ],
+   "lower": [
+    "Halichoeres chrysus"
+   ],
+   "readings": [
+    "body:blue",
+    "stripes:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c093",
+   "tags": [
+    "wrasse"
+   ],
+   "text": "Purple front and yellow back half hogfish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "purple",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Bodianus rufus"
+   ],
+   "lower": [
+    "Halichoeres chrysus",
+    "Bodianus pulchellus"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c094",
+   "tags": [
+    "wrasse",
+    "tail"
+   ],
+   "text": "Dark spotted wrasse with a bright yellow tail and red face",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Coris gaimard"
+   ],
+   "lower": [
+    "Halichoeres chrysus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "tail:yellow",
+    "spots",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c095",
+   "tags": [
+    "wrasse"
+   ],
+   "text": "Green wrasse with a long birdlike snout",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "longSnout"
+    ]
+   },
+   "species": [
+    "Gomphosus varius"
+   ],
+   "lower": [
+    "Thalassoma lunare",
+    "Halichoeres chrysus"
+   ],
+   "readings": [
+    "body:green"
+   ]
+  },
+  {
+   "id": "c096",
+   "tags": [
+    "parrotfish",
+    "variant"
+   ],
+   "text": "Brown parrotfish with a red belly and white spots on the scales",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Sparisoma viride"
+   ],
+   "lower": [
+    "Scarus coeruleus",
+    "Bolbometopon muricatum"
+   ],
+   "readings": [
+    "body:brown",
+    "belly:red",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c097",
+   "tags": [
+    "parrotfish",
+    "variant"
+   ],
+   "text": "Green parrotfish with a yellow spot near the gill and yellow at the tail base",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "yellow"
+      ],
+      "place": "gill",
+      "count": "one"
+     }
+    ]
+   },
+   "species": [
+    "Sparisoma viride"
+   ],
+   "lower": [
+    "Scarus coeruleus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:green",
+    "spots:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c098",
+   "tags": [
+    "parrotfish",
+    "uniform"
+   ],
+   "text": "Big all blue parrotfish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "arm",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Scarus coeruleus"
+   ],
+   "lower": [
+    "Sparisoma viride",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body*:blue"
+   ]
+  },
+  {
+   "id": "c099",
+   "tags": [
+    "parrotfish",
+    "variant"
+   ],
+   "text": "Parrotfish with dark and light stripes along the body and a yellow face",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "brown",
+       "white"
+      ]
+     }
+    ],
+    "colors": {
+     "head": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Scarus vetula",
+    "Scarus taeniopterus",
+    "Scarus iseri"
+   ],
+   "lower": [
+    "Scarus coeruleus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "stripes"
+   ]
+  },
+  {
+   "id": "c100",
+   "tags": [
+    "parrotfish"
+   ],
+   "text": "Huge green parrotfish with a big bump on its head",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "arm",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "humpHead"
+    ]
+   },
+   "species": [
+    "Bolbometopon muricatum"
+   ],
+   "lower": [
+    "Sparisoma viride",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:green"
+   ]
+  },
+  {
+   "id": "c101",
+   "tags": [
+    "contrast-b",
+    "triggerfish",
+    "fins"
+   ],
+   "text": "Black triggerfish with a white line at the base of the fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Melichthys niger",
+    "Melichthys indicus"
+   ],
+   "lower": [
+    "Balistoides conspicillum",
+    "Rhinecanthus aculeatus"
+   ],
+   "readings": [
+    "body:black",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c102",
+   "tags": [
+    "contrast-b",
+    "triggerfish",
+    "spots"
+   ],
+   "text": "Black triggerfish with big white spots on the belly and yellow lips",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ],
+      "place": "belly"
+     }
+    ]
+   },
+   "species": [
+    "Balistoides conspicillum"
+   ],
+   "lower": [
+    "Melichthys niger",
+    "Odonus niger"
+   ],
+   "readings": [
+    "body:black",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c103",
+   "tags": [
+    "triggerfish",
+    "tail"
+   ],
+   "text": "Green triggerfish with orange diagonal lines and an orange tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "orange"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "diagonal",
+      "colors": [
+       "orange"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Balistapus undulatus"
+   ],
+   "lower": [
+    "Odonus niger",
+    "Melichthys niger"
+   ],
+   "readings": [
+    "body:green",
+    "stripes:orange",
+    "tail:orange",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c104",
+   "tags": [
+    "triggerfish"
+   ],
+   "text": "Dark blue triggerfish with red teeth and a crescent tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ]
+   },
+   "species": [
+    "Odonus niger"
+   ],
+   "lower": [
+    "Rhinecanthus aculeatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:blue",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c105",
+   "tags": [
+    "triggerfish",
+    "tail"
+   ],
+   "text": "Triggerfish with a pink tail and pale fins, brown body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "pink"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Melichthys vidua"
+   ],
+   "lower": [
+    "Melichthys niger",
+    "Odonus niger"
+   ],
+   "readings": [
+    "body:brown",
+    "tail:pink",
+    "-body:pink"
+   ]
+  },
+  {
+   "id": "c106",
+   "tags": [
+    "contrast-b",
+    "boxfish",
+    "spots"
+   ],
+   "text": "Yellow box shaped fish with small black spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "box",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Ostracion cubicum"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Ostracion meleagris"
+   ],
+   "readings": [
+    "body:yellow",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c107",
+   "tags": [
+    "contrast-b",
+    "boxfish",
+    "spots"
+   ],
+   "text": "Dark boxfish covered in white spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "box",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Ostracion meleagris",
+    "Lactophrys triqueter"
+   ],
+   "lower": [
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c108",
+   "tags": [
+    "puffer",
+    "spots"
+   ],
+   "text": "Puffer with white spots on grey brown body and white belly",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "round",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray",
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Arothron hispidus"
+   ],
+   "lower": [
+    "Arothron meleagris",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "spots:white",
+    "belly:white"
+   ]
+  },
+  {
+   "id": "c109",
+   "tags": [
+    "puffer",
+    "spots",
+    "variant"
+   ],
+   "text": "Black puffer covered with tiny white dots all over",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "round",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "speckles",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Arothron meleagris"
+   ],
+   "lower": [
+    "Arothron hispidus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:black",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c110",
+   "tags": [
+    "puffer",
+    "tail"
+   ],
+   "text": "Small white puffer with black saddles and a yellow tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "round",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "saddles",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Canthigaster valentini"
+   ],
+   "lower": [
+    "Arothron hispidus",
+    "Canthigaster solandri"
+   ],
+   "readings": [
+    "body:white",
+    "saddles:black",
+    "tail:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c111",
+   "tags": [
+    "filefish",
+    "spots"
+   ],
+   "text": "Blue-green filefish with rows of orange spots and a long nose",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "turquoise"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "orange"
+      ]
+     }
+    ],
+    "features": [
+     "longSnout"
+    ]
+   },
+   "species": [
+    "Oxymonacanthus longirostris"
+   ],
+   "lower": [
+    "Aluterus scriptus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "spots:orange",
+    "-body:orange"
+   ]
+  },
+  {
+   "id": "c112",
+   "tags": [
+    "grouper",
+    "spots"
+   ],
+   "text": "Red grouper covered in small blue spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Cephalopholis miniata",
+    "Plectropomus leopardus"
+   ],
+   "lower": [
+    "Cephalopholis argus",
+    "Variola louti"
+   ],
+   "readings": [
+    "body:red",
+    "spots:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c113",
+   "tags": [
+    "grouper",
+    "spots"
+   ],
+   "text": "Brown grouper covered in small blue spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Cephalopholis argus"
+   ],
+   "lower": [
+    "Epinephelus striatus",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:brown",
+    "spots:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c114",
+   "tags": [
+    "grouper",
+    "tail"
+   ],
+   "text": "Red grouper with a crescent tail that has a yellow edge",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ],
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "yellow"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Variola louti"
+   ],
+   "lower": [
+    "Cephalopholis miniata",
+    "Cephalopholis argus"
+   ],
+   "readings": [
+    "body:red",
+    "tail!:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c115",
+   "tags": [
+    "grouper"
+   ],
+   "text": "Pale grouper with dark bars and a black saddle on the tail base",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "tan"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "brown"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Epinephelus striatus"
+   ],
+   "lower": [
+    "Cephalopholis argus",
+    "Variola louti"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c116",
+   "tags": [
+    "grouper",
+    "tail"
+   ],
+   "text": "Dark grouper with two white lines on its tail, body dark red to black",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Cephalopholis urodeta"
+   ],
+   "lower": [
+    "Cephalopholis argus",
+    "Variola louti"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c117",
+   "tags": [
+    "snapper",
+    "stripes"
+   ],
+   "text": "White snapper with three dark red bars",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "red"
+      ],
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Lutjanus sebae"
+   ],
+   "lower": [
+    "Lutjanus kasmira",
+    "Lutjanus bohar"
+   ],
+   "readings": [
+    "body:white",
+    "bars:red",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c118",
+   "tags": [
+    "contrast-b",
+    "snapper",
+    "tail"
+   ],
+   "text": "Silver snapper with a yellow tail, yellow fins and dark dorsal fin",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "silver"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Lutjanus fulvus",
+    "Lutjanus apodus"
+   ],
+   "lower": [
+    "Lutjanus kasmira",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:silver",
+    "tail:yellow",
+    "dorsalFin:black,brown",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c119",
+   "tags": [
+    "snapper",
+    "variant"
+   ],
+   "text": "Black and white fish, dark with white blotches when small, midnight snapper black all over",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Macolor niger",
+    "Macolor macularis"
+   ],
+   "lower": [
+    "Lutjanus kasmira"
+   ],
+   "readings": [
+    "body:black"
+   ]
+  },
+  {
+   "id": "c120",
+   "tags": [
+    "contrast-b",
+    "grunt",
+    "stripes"
+   ],
+   "text": "Yellow and silver striped grunt with two black bars at the head",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "yellow"
+      ]
+     },
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ],
+      "place": "head",
+      "count": "few"
+     }
+    ]
+   },
+   "species": [
+    "Anisotremus virginicus"
+   ],
+   "lower": [
+    "Haemulon carbonarium",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "stripes:yellow",
+    "bars:black"
+   ]
+  },
+  {
+   "id": "c121",
+   "tags": [
+    "contrast-b",
+    "grunt",
+    "tail"
+   ],
+   "text": "Yellow grunt with blue lines on the body and a black tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Haemulon sciurus"
+   ],
+   "lower": [
+    "Haemulon flavolineatum",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:yellow",
+    "stripes:blue",
+    "tail:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c122",
+   "tags": [
+    "sweetlips",
+    "spots"
+   ],
+   "text": "White sweetlips with black spots all over",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Plectorhinchus chaetodonoides"
+   ],
+   "lower": [
+    "Plectorhinchus vittatus",
+    "Plectorhinchus lineatus"
+   ],
+   "readings": [
+    "body:white",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c123",
+   "tags": [
+    "sweetlips",
+    "fins",
+    "stripes"
+   ],
+   "text": "White sweetlips with black stripes along the body and yellow fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Plectorhinchus vittatus",
+    "Plectorhinchus lineatus"
+   ],
+   "lower": [
+    "Plectorhinchus chaetodonoides",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:white",
+    "stripes:black",
+    "fins:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c124",
+   "tags": [
+    "uniform"
+   ],
+   "text": "Red fish with big eyes and nothing else, plain red",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "bigEyes"
+    ]
+   },
+   "species": [
+    "Priacanthus hamrur",
+    "Heteropriacanthus cruentatus",
+    "Myripristis murdjan",
+    "Myripristis jacobus"
+   ],
+   "lower": [
+    "Amphiprion frenatus",
+    "Cephalopholis miniata"
+   ],
+   "readings": [
+    "body*:red"
+   ]
+  },
+  {
+   "id": "c125",
+   "tags": [
+    "stripes"
+   ],
+   "text": "Red squirrelfish with thin white stripes along the body",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "lines",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Sargocentron diadema",
+    "Holocentrus rufus",
+    "Holocentrus adscensionis",
+    "Neoniphon sammara",
+    "Sargocentron spiniferum"
+   ],
+   "lower": [
+    "Cephalopholis miniata",
+    "Priacanthus hamrur"
+   ],
+   "readings": [
+    "body:red",
+    "stripes:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c126",
+   "tags": [
+    "goby",
+    "head"
+   ],
+   "text": "White goby with a yellow head and a blue line under the eye",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     },
+     "head": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Valenciennea strigata"
+   ],
+   "lower": [
+    "Gobiodon okinawae",
+    "Zebrasoma flavescens"
+   ],
+   "readings": [
+    "body:white",
+    "head:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c127",
+   "tags": [
+    "goby",
+    "uniform"
+   ],
+   "text": "Tiny all yellow goby on coral",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "tiny",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Gobiodon okinawae",
+    "Gobiodon citrinus",
+    "Cryptocentrus cinctus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Valenciennea strigata"
+   ],
+   "readings": [
+    "body*:yellow"
+   ]
+  },
+  {
+   "id": "c128",
+   "tags": [
+    "goby"
+   ],
+   "text": "White front, red back half small goby with a tall spike on its back",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "white",
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Nemateleotris magnifica"
+   ],
+   "lower": [
+    "Valenciennea strigata",
+    "Gobiodon okinawae"
+   ],
+   "readings": [
+    "front:white",
+    "rear:red"
+   ]
+  },
+  {
+   "id": "c129",
+   "tags": [
+    "blenny"
+   ],
+   "text": "Blenny with a blue grey front and yellow back half",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "long",
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue",
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Meiacanthus atrodorsalis",
+    "Ecsenius bicolor",
+    "Ecsenius gravieri"
+   ],
+   "lower": [
+    "Gobiodon okinawae"
+   ],
+   "readings": [
+    "front:blue,gray",
+    "rear:yellow"
+   ]
+  },
+  {
+   "id": "c130",
+   "tags": [
+    "dragonet"
+   ],
+   "text": "Small green and orange blue swirly fish, psychedelic patterns",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "size": "finger",
+    "colors": {
+     "body": {
+      "colors": [
+       "green",
+       "orange",
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Synchiropus splendidus"
+   ],
+   "lower": [
+    "Gobiodon okinawae",
+    "Zebrasoma flavescens"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c131",
+   "tags": [
+    "eel"
+   ],
+   "text": "Black eel with a yellow fin along the back, blue body",
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Rhinomuraena quaesita"
+   ],
+   "lower": [
+    "Gymnothorax funebris"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c132",
+   "tags": [
+    "moray",
+    "uniform"
+   ],
+   "text": "Green moray, all green",
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Gymnothorax funebris"
+   ],
+   "lower": [
+    "Rhinomuraena quaesita",
+    "Echidna nebulosa"
+   ],
+   "readings": [
+    "body*:green"
+   ]
+  },
+  {
+   "id": "c133",
+   "tags": [
+    "moray"
+   ],
+   "text": "White moray with yellow spots and black snowflake blotches",
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "blotches",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Echidna nebulosa"
+   ],
+   "lower": [
+    "Gymnothorax funebris",
+    "Gymnothorax javanicus"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c134",
+   "tags": [
+    "moray",
+    "stripes"
+   ],
+   "text": "Black and white banded eel, zebra stripes",
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black",
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Gymnomuraena zebra",
+    "Myrichthys colubrinus"
+   ],
+   "lower": [
+    "Gymnothorax funebris",
+    "Echidna nebulosa"
+   ],
+   "readings": [
+    "bars:black,white"
+   ]
+  },
+  {
+   "id": "c135",
+   "tags": [
+    "moray",
+    "spots"
+   ],
+   "text": "Dark brown moray with tiny yellow spots",
+   "visual": {
+    "animals": [
+     "eel"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "speckles",
+      "colors": [
+       "yellow"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Gymnothorax miliaris"
+   ],
+   "lower": [
+    "Gymnothorax funebris",
+    "Gymnomuraena zebra"
+   ],
+   "readings": [
+    "body:brown",
+    "spots:yellow",
+    "-body:yellow"
+   ]
+  },
+  {
+   "id": "c136",
+   "tags": [
+    "contrast-b",
+    "rabbitfish",
+    "head"
+   ],
+   "text": "Yellow rabbitfish with a black and white face",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "tall",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "mask",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Siganus vulpinus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Siganus corallinus"
+   ],
+   "readings": [
+    "body:yellow",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c137",
+   "tags": [
+    "goatfish",
+    "uniform"
+   ],
+   "text": "Yellow goatfish, all yellow, with whiskers",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "barbels"
+    ]
+   },
+   "species": [
+    "Parupeneus cyclostomus"
+   ],
+   "lower": [
+    "Zebrasoma flavescens",
+    "Parupeneus barberinus"
+   ],
+   "readings": [
+    "body*:yellow"
+   ]
+  },
+  {
+   "id": "c138",
+   "tags": [
+    "jack",
+    "tail",
+    "fins"
+   ],
+   "text": "Silver jack with a bright blue tail and blue fins",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "torpedo",
+    "colors": {
+     "body": {
+      "colors": [
+       "silver"
+      ],
+      "isEither": false
+     },
+     "tail": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     },
+     "fins": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Caranx melampygus"
+   ],
+   "lower": [
+    "Caranx ignobilis",
+    "Caranx sexfasciatus"
+   ],
+   "readings": [
+    "body:silver",
+    "tail:blue",
+    "fins:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c139",
+   "tags": [
+    "contrast-b",
+    "jack"
+   ],
+   "text": "Golden yellow jack with thin black bars",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "torpedo",
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Gnathanodon speciosus"
+   ],
+   "lower": [
+    "Caranx melampygus",
+    "Caranx ignobilis"
+   ],
+   "readings": [
+    "body:yellow",
+    "bars:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c140",
+   "tags": [
+    "jack",
+    "uniform"
+   ],
+   "text": "Black jack, all black",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "shape": "torpedo",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Caranx lugubris"
+   ],
+   "lower": [
+    "Caranx melampygus",
+    "Gnathanodon speciosus"
+   ],
+   "readings": [
+    "body*:black"
+   ]
+  },
+  {
+   "id": "c141",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Grey shark with black tips on all its fins",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Carcharhinus melanopterus",
+    "Carcharhinus limbatus",
+    "Carcharhinus brevipinna",
+    "Carcharhinus sorrah"
+   ],
+   "lower": [
+    "Triaenodon obesus",
+    "Galeocerdo cuvier",
+    "Carcharhinus albimarginatus"
+   ],
+   "readings": [
+    "body:gray",
+    "fins!:black",
+    "-body:black",
+    "-fins:black"
+   ]
+  },
+  {
+   "id": "c142",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Small brown reef shark with a black tipped dorsal fin in the shallows",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Carcharhinus melanopterus"
+   ],
+   "lower": [
+    "Triaenodon obesus",
+    "Carcharhinus albimarginatus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": [
+    "body:brown",
+    "dorsalFin!:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c143",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Slim grey shark with white tips on its dorsal fin and tail resting on the sand",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "behaviors": [
+     "resting"
+    ]
+   },
+   "species": [
+    "Triaenodon obesus"
+   ],
+   "lower": [
+    "Carcharhinus melanopterus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": [
+    "body:gray",
+    "dorsalFin!:white",
+    "tail!:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c144",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Grey shark with white edges on all the fins in the blue",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "species": [
+    "Carcharhinus albimarginatus",
+    "Triaenodon obesus",
+    "Carcharhinus longimanus"
+   ],
+   "lower": [
+    "Carcharhinus melanopterus",
+    "Carcharhinus limbatus"
+   ],
+   "readings": [
+    "body:gray",
+    "fins!:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c145",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Oceanic shark with big rounded fins with white tips",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "markings": [
+     {
+      "pattern": "finEdge",
+      "colors": [
+       "white"
+      ]
+     }
+    ],
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "species": [
+    "Carcharhinus longimanus",
+    "Carcharhinus albimarginatus"
+   ],
+   "lower": [
+    "Carcharhinus melanopterus"
+   ],
+   "readings": [
+    "fins!:white"
+   ]
+  },
+  {
+   "id": "c146",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Grey shark with a black edge along the back of its tail",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Carcharhinus amblyrhynchos"
+   ],
+   "lower": [
+    "Triaenodon obesus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": [
+    "body:gray",
+    "tail!:black",
+    "-body:black",
+    "-tail:black"
+   ]
+  },
+  {
+   "id": "c147",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "spots"
+   ],
+   "text": "Huge grey shark with white spots all over",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "size": "person",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "speckles",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Rhincodon typus"
+   ],
+   "lower": [
+    "Carcharhinus amblyrhynchos",
+    "Carcharhinus leucas"
+   ],
+   "readings": [
+    "body:gray",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c148",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "stripes"
+   ],
+   "text": "Large grey shark with dark vertical stripes",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "size": "person",
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "black"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Galeocerdo cuvier"
+   ],
+   "lower": [
+    "Carcharhinus leucas",
+    "Rhincodon typus"
+   ],
+   "readings": [
+    "body:gray",
+    "bars:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c149",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "uniform"
+   ],
+   "text": "Plain grey shark, no markings, stocky with a blunt snout",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    },
+    "isPlain": true
+   },
+   "species": [
+    "Carcharhinus leucas",
+    "Carcharhinus perezii",
+    "Carcharhinus plumbeus",
+    "Carcharhinus galapagensis",
+    "Carcharhinus amblyrhynchos",
+    "Carcharhinus falciformis"
+   ],
+   "lower": [
+    "Rhincodon typus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": [
+    "body*:gray"
+   ]
+  },
+  {
+   "id": "c150",
+   "tags": [
+    "shark",
+    "uniform"
+   ],
+   "text": "Plain brown shark lying on the bottom with whiskers at the nose",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "behaviors": [
+     "resting"
+    ],
+    "features": [
+     "barbels"
+    ]
+   },
+   "species": [
+    "Ginglymostoma cirratum",
+    "Nebrius ferrugineus"
+   ],
+   "lower": [
+    "Rhincodon typus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": [
+    "body*:brown"
+   ]
+  },
+  {
+   "id": "c151",
+   "tags": [
+    "shark"
+   ],
+   "text": "Yellowish brown shark with two dorsal fins the same size",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown",
+       "yellow"
+      ],
+      "isEither": true
+     }
+    }
+   },
+   "species": [
+    "Negaprion brevirostris",
+    "Negaprion acutidens"
+   ],
+   "lower": [
+    "Rhincodon typus",
+    "Galeocerdo cuvier"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c152",
+   "tags": [
+    "shark",
+    "back"
+   ],
+   "text": "Bright blue slender shark with a white belly in open water",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "shape": "long",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    },
+    "habitats": [
+     "openWater"
+    ]
+   },
+   "species": [
+    "Prionace glauca"
+   ],
+   "lower": [
+    "Carcharhinus leucas",
+    "Triaenodon obesus"
+   ],
+   "readings": [
+    "body:blue",
+    "belly:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c153",
+   "tags": [
+    "shark",
+    "spots"
+   ],
+   "text": "Pale yellow shark with dark spots and a very long tail",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "black"
+      ]
+     }
+    ],
+    "features": [
+     "longTail"
+    ]
+   },
+   "species": [
+    "Stegostoma tigrinum"
+   ],
+   "lower": [
+    "Rhincodon typus",
+    "Carcharhinus leucas"
+   ],
+   "readings": [
+    "body:yellow",
+    "spots:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c154",
+   "tags": [
+    "contrast-c",
+    "shark",
+    "tips"
+   ],
+   "text": "Black tip on the second dorsal and lower tail, shark is grey with a pointed snout",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Carcharhinus sorrah",
+    "Carcharhinus limbatus",
+    "Carcharhinus brevipinna",
+    "Carcharhinus melanopterus"
+   ],
+   "lower": [
+    "Triaenodon obesus",
+    "Rhincodon typus"
+   ],
+   "readings": [
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c155",
+   "tags": [
+    "ray",
+    "spots"
+   ],
+   "text": "Brown ray with bright blue spots",
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "blue"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Taeniura lymma",
+    "Neotrygon kuhlii"
+   ],
+   "lower": [
+    "Hypanus americanus",
+    "Aetobatus narinari"
+   ],
+   "readings": [
+    "body:brown",
+    "spots:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c156",
+   "tags": [
+    "ray",
+    "spots"
+   ],
+   "text": "Black ray with white spots",
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Aetobatus narinari",
+    "Aetobatus ocellatus"
+   ],
+   "lower": [
+    "Taeniura lymma",
+    "Hypanus americanus"
+   ],
+   "readings": [
+    "body:black",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c157",
+   "tags": [
+    "ray",
+    "uniform"
+   ],
+   "text": "Plain grey brown stingray buried in sand",
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray",
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "behaviors": [
+     "buried"
+    ]
+   },
+   "species": [
+    "Hypanus americanus",
+    "Pateobatis fai",
+    "Taeniurops meyeni"
+   ],
+   "lower": [
+    "Taeniura lymma",
+    "Aetobatus narinari"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c158",
+   "tags": [
+    "ray"
+   ],
+   "text": "Huge black ray with a white belly",
+   "visual": {
+    "animals": [
+     "ray"
+    ],
+    "size": "person",
+    "colors": {
+     "body": {
+      "colors": [
+       "black"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Mobula birostris",
+    "Mobula alfredi"
+   ],
+   "lower": [
+    "Taeniura lymma",
+    "Hypanus americanus"
+   ],
+   "readings": [
+    "body:black",
+    "belly:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c159",
+   "tags": [
+    "contrast-d",
+    "crustacean",
+    "spots"
+   ],
+   "text": "Red crab with white spots",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [
+    "Homarus americanus",
+    "Panulirus argus"
+   ],
+   "readings": [
+    "body:red",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c160",
+   "tags": [
+    "contrast-d",
+    "crustacean",
+    "spots"
+   ],
+   "text": "White crab with big red spots",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "white"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "red"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Carpilius maculatus"
+   ],
+   "lower": [
+    "Callinectes sapidus",
+    "Homarus americanus"
+   ],
+   "readings": [
+    "body:white",
+    "spots:red",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c161",
+   "tags": [
+    "contrast-d",
+    "crustacean",
+    "claws"
+   ],
+   "text": "Crab with bright blue claws",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "legs": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Callinectes sapidus"
+   ],
+   "lower": [
+    "Cancer pagurus",
+    "Carcinus maenas"
+   ],
+   "readings": [
+    "claws:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c162",
+   "tags": [
+    "contrast-d",
+    "crustacean",
+    "stripes"
+   ],
+   "text": "Red and white banded shrimp",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "shrimp",
+    "markings": [
+     {
+      "pattern": "bars",
+      "colors": [
+       "red",
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [],
+   "lower": [
+    "Homarus americanus",
+    "Panulirus argus"
+   ],
+   "readings": [
+    "bars:red,white",
+    "-body:red"
+   ]
+  },
+  {
+   "id": "c163",
+   "tags": [
+    "crustacean"
+   ],
+   "text": "Bright red rock crab with blue belly",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Grapsus grapsus"
+   ],
+   "lower": [
+    "Callinectes sapidus",
+    "Homarus americanus"
+   ],
+   "readings": [
+    "body:red",
+    "belly:blue",
+    "-body:blue"
+   ]
+  },
+  {
+   "id": "c164",
+   "tags": [
+    "crustacean"
+   ],
+   "text": "Dark blue black lobster with big claws",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "colors": {
+     "body": {
+      "colors": [
+       "blue",
+       "black"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "claws"
+    ]
+   },
+   "species": [
+    "Homarus gammarus",
+    "Homarus americanus"
+   ],
+   "lower": [
+    "Panulirus argus",
+    "Carpilius maculatus"
+   ],
+   "readings": []
+  },
+  {
+   "id": "c165",
+   "tags": [
+    "crustacean",
+    "spots"
+   ],
+   "text": "Brown spiny lobster with two pale spots on the tail",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "colors": {
+     "body": {
+      "colors": [
+       "brown"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ],
+      "place": "tail"
+     }
+    ]
+   },
+   "species": [
+    "Panulirus argus"
+   ],
+   "lower": [
+    "Homarus gammarus",
+    "Callinectes sapidus"
+   ],
+   "readings": [
+    "body:brown",
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c166",
+   "tags": [
+    "crustacean"
+   ],
+   "text": "Green and black spiny lobster with white lines and white feelers",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "lobster",
+    "colors": {
+     "body": {
+      "colors": [
+       "green"
+      ],
+      "isEither": false
+     }
+    },
+    "markings": [
+     {
+      "pattern": "stripes",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Panulirus versicolor"
+   ],
+   "lower": [
+    "Homarus gammarus",
+    "Callinectes sapidus"
+   ],
+   "readings": [
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c167",
+   "tags": [
+    "crustacean"
+   ],
+   "text": "Greenish brown crab on the shore",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "green",
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Carcinus maenas"
+   ],
+   "lower": [
+    "Carpilius maculatus",
+    "Grapsus grapsus"
+   ],
+   "readings": [
+    "body:green,brown"
+   ]
+  },
+  {
+   "id": "c168",
+   "tags": [
+    "crustacean",
+    "claws"
+   ],
+   "text": "Orange brown crab with black claw tips",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "orange",
+       "brown"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [
+    "Cancer pagurus"
+   ],
+   "lower": [
+    "Callinectes sapidus",
+    "Carpilius maculatus"
+   ],
+   "readings": [
+    "claws!:black",
+    "-body:black"
+   ]
+  },
+  {
+   "id": "c169",
+   "tags": [
+    "octopus",
+    "spots"
+   ],
+   "text": "Reddish brown octopus with white spots",
+   "visual": {
+    "animals": [
+     "octopus"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "red",
+       "brown"
+      ],
+      "isEither": true
+     }
+    },
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": [
+       "white"
+      ]
+     }
+    ]
+   },
+   "species": [
+    "Octopus vulgaris",
+    "Octopus cyanea",
+    "Callistoctopus macropus"
+   ],
+   "lower": [
+    "Sepia officinalis"
+   ],
+   "readings": [
+    "spots:white",
+    "-body:white"
+   ]
+  },
+  {
+   "id": "c170",
+   "tags": [
+    "vague"
+   ],
+   "text": "yellow fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "yellow"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:yellow"
+   ]
+  },
+  {
+   "id": "c171",
+   "tags": [
+    "vague"
+   ],
+   "text": "blue fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "blue"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:blue"
+   ]
+  },
+  {
+   "id": "c172",
+   "tags": [
+    "vague"
+   ],
+   "text": "grey shark",
+   "visual": {
+    "animals": [
+     "shark"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "gray"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:gray"
+   ]
+  },
+  {
+   "id": "c173",
+   "tags": [
+    "vague"
+   ],
+   "text": "black and white fish",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "black",
+       "white"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:black,white"
+   ]
+  },
+  {
+   "id": "c174",
+   "tags": [
+    "vague"
+   ],
+   "text": "something with yellow on it",
+   "visual": {},
+   "species": [],
+   "lower": [],
+   "readings": []
+  },
+  {
+   "id": "c175",
+   "tags": [
+    "vague"
+   ],
+   "text": "fish with spots",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "markings": [
+     {
+      "pattern": "spots",
+      "colors": []
+     }
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "spots"
+   ]
+  },
+  {
+   "id": "c176",
+   "tags": [
+    "vague"
+   ],
+   "text": "red crab",
+   "visual": {
+    "animals": [
+     "crustacean"
+    ],
+    "shape": "crab",
+    "colors": {
+     "body": {
+      "colors": [
+       "red"
+      ],
+      "isEither": false
+     }
+    }
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:red"
+   ]
+  },
+  {
+   "id": "c177",
+   "tags": [
+    "vague"
+   ],
+   "text": "silver fish with a forked tail",
+   "visual": {
+    "animals": [
+     "fish"
+    ],
+    "colors": {
+     "body": {
+      "colors": [
+       "silver"
+      ],
+      "isEither": false
+     }
+    },
+    "features": [
+     "tail-forked"
+    ]
+   },
+   "species": [],
+   "lower": [],
+   "readings": [
+    "body:silver"
+   ]
+  }
+ ]
+}

@@ -28,6 +28,7 @@ LANGUAGES = HERE / "wikipedia-languages.json"
 CACHE = REPO / "Data/Identification/cache"
 BINOMIAL = re.compile(r"\b([A-Z][a-z]+) ([a-z][a-z-]{2,})\b")
 # "Heniochus acuminatus is", and not "a parasite of Heniochus acuminatus" or "a genus of".
+CAPITALIZED = re.compile(r"[A-Z][a-z]+")
 VERB = re.compile(r"\b(?:is|are|was|were|may|can|refers?|has|have)\b")
 # The same two in German, French, Spanish and Italian.
 FOREIGN_VERB = re.compile(r"\b(?:ist|sind|war|wird|gehört|lebt|kann|est|sont|était|es|son|era|pertenece|è|sono|appartiene)\b")
@@ -119,9 +120,12 @@ def read_file(job):
         return name, f"can't be fetched: {error}", []
     if base64.b64encode(hashlib.md5(data).digest()).decode() != checksum:
         return name, "its checksum is wrong", []
-    kept = []
+    kept, genera = [], {n.split()[0] for n in names}
     for record in tf_records(data):
         article = example(record)
+        # `subject` needs one of the names in the opening or the title: most articles have no genus of ours there.
+        if article["title"] not in names and genera.isdisjoint(CAPITALIZED.findall(article["text"][:900])):
+            continue
         about = subject(article["title"], article["text"], names, foreign)
         if about:
             kept.append({"id": names[about], "name": about, "title": article["title"], "text": article["text"]})

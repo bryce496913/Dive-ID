@@ -16,6 +16,8 @@ struct AnswerWeighing: Sendable {
     /// fish is "long" to the question, gets little for it from the evidence, which has a word for
     /// each, and so would fall behind the slender ones.
     var sparesAgreement = true
+    /// Whether a match on another form, or on a colour of no stated part, is compared like the rest.
+    var comparesWithOtherLooks = true
     /// The most one answer can count for or against a species, so one mistake can be made good.
     var most = 1.6, least = -1.2
     /// Never lets an answer rest on a tail recorded as "truncate" (`tailIsDoubtful`).
@@ -26,7 +28,7 @@ struct AnswerWeighing: Sendable {
     /// Of a record's several values, a third or more: one that lists five colours agrees with none in particular.
     static let agreeingShare = 0.3
 
-    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, sparesAgreement: false, most: .infinity, least: -.infinity, mindsDoubtfulTails: false)
+    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, sparesAgreement: false, comparesWithOtherLooks: false, most: .infinity, least: -.infinity, mindsDoubtfulTails: false)
 
     /// For each species, what the answers count for here less what they count for on their own.
     /// Empty when nothing changes. Worked out from the description and the answers every time.
@@ -53,7 +55,11 @@ struct AnswerWeighing: Sendable {
             let usual = weight > 0 ? log(likelihood / weight) : 0
             for position in next.indices {
                 let change = next[position] - previous[position], own = readings[position]
-                var value = change - usual * own.say
+                // A record without a word on this for the usual look, that gained all the same, was
+                // compared on its juvenile or on colours of no stated part. It wasn't silent, and
+                // keeping all of it would put it before the records that do say so.
+                let gained = comparesWithOtherLooks && own.trust == 0 && own.isSuited && change > 0.2
+                var value = change - usual * (gained ? 1 : own.say)
                 if own.trust == 0, ignoresSilence { value = max(0, value) }
                 if sparesAgreement, let choice = step.choice, own.isRecorded, own.shares[choice] >= Self.agreeingShare { value = max(0, value) }
                 if own.isDoubtful, mindsDoubtfulTails { value = min(max(0, value), 0.3) }

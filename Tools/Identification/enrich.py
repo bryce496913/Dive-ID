@@ -8,6 +8,8 @@
     python3 Tools/Identification/enrich.py validate              check the evidence, the app's file and the register
     python3 Tools/Identification/enrich.py status [selection]    what is known, missing and disputed
     python3 Tools/Identification/enrich.py show SPECIES          one species: record, evidence, what the search gets
+    python3 Tools/Identification/enrich.py photos --date DAY     the readings of photographs in Data/Identification/PhotoReadings.txt
+    python3 Tools/Identification/enrich.py languages --date DAY  in how many Wikipedias each species has an article (needs wikipedia.py for all five)
     python3 Tools/Identification/enrich.py integrate FILE        let the build use a researched file
 
 Selection: --species ID|NAME  --family NAME  --group CATEGORY  --missing TRAIT  --batch NAME  --limit N
@@ -52,10 +54,15 @@ ARTICLES = FOLDER / "ArticleObservations.jsonl"
 KEYS = FOLDER / "KeyObservations.jsonl"
 KEY_TITLES = FOLDER / "IdentificationKeys.json"
 TRANSLATED = FOLDER / "TranslatedObservations.jsonl"
+PHOTO_READINGS = REPO / "Data/Identification/PhotoReadings.txt"
+KNOWN_IN = FOLDER / "Languages.json"
+PHOTOS = FOLDER / "PhotoObservations.jsonl"
+PHOTO_ARCHIVE = REPO / "archive/legacy-species-images"
 LANGUAGES = {"de": "German", "fr": "French", "es": "Spanish", "it": "Italian"}
 INTEGRATED = FOLDER / "IntegratedResearch.json"
 REGISTER = FOLDER / "Register.jsonl"
 DISTINCTIONS = FOLDER / "Distinctions.jsonl"
+CONFUSED = REPO / "Data/Identification/ConfusedPairs.txt"
 RESEARCH = REPO / "Data/Identification/Research"
 READER = 2  # raise when describe.py reads the same text differently
 RUNTIME_SCHEMA = 1
@@ -367,6 +374,107 @@ def read_translated(options):
                                   "batch": done.get(record["id"], {}).get("batch", name), "read": options.date, **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
         write_rows(TRANSLATED, {i: row for i, row in done.items() if row["observations"]}, records)
         print(f"{name}: {len(batch)} species, {total} observations")
+
+
+PHOTO_PARTS = {"b": "body", "t": "tail", "tb": "tailBase", "f": "fins", "df": "dorsalFin", "af": "analFin", "pf": "pectoralFin", "vf": "pelvicFin", "h": "head", "be": "belly", "bk": "back"}
+PHOTO_WORDS = {"barbels": "chin"}
+CAST = {"blue", "green", "gray", "purple"}  # what deep or murky water adds to a photograph
+
+
+def photo_rows(reading, tinted, photo):
+    """The observations of one reading. In a photograph with a strong blue or green cast, the
+    colours that water adds are left out."""
+    form, rows = "main", []
+    clear = lambda text: [c for c in dict.fromkeys(describe.COLOUR.get(w, w) for w in text.split(",") if w) if not (tinted and c in CAST)]
+    for item in reading.split():
+        part, value = item.split("=", 1)
+        edge = part.endswith("!")
+        part = part.rstrip("!")
+        row = {"kind": "colour", "form": form, "basis": "photo", "evidence": [{"field": "photo", "photo": photo}]}
+        if part == "form":
+            form = value
+            continue
+        if part == "m":
+            kind, colours, place, direction, count = (value.split(":") + [""] * 4)[:5]
+            if kind == "bars": kind, direction = "stripes", direction or "vertical"
+            low, _, high = count.partition("-")
+            found = clear(colours)
+            if not found: continue
+            row |= {"kind": "pattern", "pattern": kind, "colours": found, "region": place or None, "direction": direction or None, "count": [int(low), int(high or low)] if low else None}
+            row = {k: v for k, v in row.items() if v is not None}
+        else:
+            found = clear(value)
+            if not found: continue
+            row |= {"colours": found, "region": PHOTO_PARTS.get(part) or PHOTO_WORDS.get(part, part), **({"edge": True} if edge else {})}
+        rows.append(row)
+    return rows
+
+
+def has_cast(path):
+    from PIL import Image, ImageStat
+    red, green, blue = ImageStat.Stat(Image.open(path).convert("RGB")).mean
+    return red < 0.72 * max(green, blue)
+
+
+def read_photos(options):
+    """PhotoReadings.txt, with each photograph's credit, as observations."""
+    names = {r["id"]: r["scientificName"] for r in catalogue()}
+    manifest = json.loads((PHOTO_ARCHIVE / "legacy_image_manifest.json").read_text(encoding="utf-8"))
+    images = {(x["speciesID"], x["imageID"].rsplit(":", 1)[1]): x for v in manifest.values() if isinstance(v, list) for x in v if isinstance(x, dict) and "imageID" in x}
+    rows = []
+    for line in PHOTO_READINGS.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#") or not line.strip(): continue
+        key, reading = (x.strip() for x in line.split("|"))
+        species, photo = key.split()
+        image = images[(species, photo)]
+        tinted = reading != "-" and has_cast(REPO / image["archivedPath"])
+        rows.append({"id": species, "name": names[species], "source": f"iNaturalist:photo:{photo}", "url": image["sourcePageURL"], "photographer": image["photographer"], "licence": image["licence"],
+                     "method": "read from one photograph by an agent", "read": options.date, "confidence": "medium", "review": "unreviewed", **({"cast": True} if tinted else {}),
+                     "observations": merged(photo_rows(reading, tinted, photo)) if reading != "-" else []})
+    PHOTOS.write_text(lines(sorted(rows, key=lambda r: r["name"])), encoding="utf-8")
+    print(f"{len(rows)} photographs, {sum(bool(r['observations']) for r in rows)} with something to use, {sum('cast' in r for r in rows)} with a colour cast")
+
+
+SEXES = FORMS - {"main", "juvenile"}
+SPLIT_FINS = FIN_REGIONS - {"tail", "fins"}
+
+
+def beside_text(photo, rows, record):
+    """(observations to use, confirmed, contradicted, unusable) of a photograph's observations beside
+    everything written about the species. A photograph only fills a gap. Where a text already speaks
+    of the same part, the photograph is noted as agreeing or not and changes nothing. If the species
+    has different sexes or phases, a photograph that doesn't show which is not used."""
+    use, confirmed, against, unusable = [], [], [], []
+    colours = [r for r in rows if r["kind"] == "colour"]
+    phases = any(r["form"] in SEXES and r["region"] in ("body", "tail", "head", "listed", "fins") for r in colours)
+    stated_parts = defaultdict(list)
+    for text in audit_traits.free_features(record):
+        if match := PART_STATEMENT.match(text.strip()):
+            found = [describe.COLOUR[w.lower()] for w in match.groups()[:2] if w and w.lower() in describe.COLOUR]
+            if found: stated_parts[PART_WORDS[match.group(3).lower()]].append(found)
+    own = [describe.COLOUR.get(c.lower(), c.lower()) for c in record["colors"]]
+    for row in photo:
+        same = [r for r in rows if r["form"] == row["form"]]
+        if row["form"] == "main" and phases:
+            unusable.append(row); continue
+        if row["kind"] == "colour":
+            region = row["region"]
+            regions = {region, "fins"} if region in SPLIT_FINS else SPLIT_FINS | {"fins"} if region == "fins" else {region}
+            says = [r["colours"] for r in same if r["kind"] == "colour" and r["region"] in regions and bool(r.get("edge")) == bool(row.get("edge"))]
+            if not row.get("edge") and row["form"] == "main": says += [c for r in regions for c in stated_parts.get(r, [])]
+            if region == "body" and row["form"] == "main" and not says:
+                listed = [r["colours"] for r in same if r["kind"] == "colour" and r["region"] == "listed"] or ([own] if own else [])
+                if listed and not any(agree(row["colours"], c) for c in listed):
+                    against.append(row); continue
+        else:
+            marked = [r for r in same if r["kind"] == "pattern" and r.get("colours")]
+            says = [r["colours"] for r in marked if r["pattern"] == row["pattern"]]
+            if marked and not says:
+                unusable.append(row); continue  # the text already gives the markings, and what one calls a spot another calls a patch
+        if not says: use.append(row)
+        elif any(agree(row["colours"], c) for c in says): confirmed.append(row)
+        else: against.append(row)
+    return use, confirmed, against, unusable
 
 
 def mine(options):
@@ -692,6 +800,7 @@ def assemble():
     articles = {row["id"]: row for row in read_lines(ARTICLES)}
     key_rows = {row["id"]: row for row in read_lines(KEYS)}
     translated = {row["id"]: row for row in read_lines(TRANSLATED)}
+    photos = {row["id"]: row for row in read_lines(PHOTOS)}
     researched, refused = integrated_research(names)
     waiting = defaultdict(list)
     listed = {row["file"] for row in json.loads(INTEGRATED.read_text())["files"]} if INTEGRATED.exists() else set()
@@ -707,6 +816,9 @@ def assemble():
         rows = [r for r in rows if not row_errors(r, record)]  # one bad observation doesn't cost a species the rest
         rows, aside = set_aside(rows, record)
         active, disputes = resolve(rows)
+        photo = [r for r in photos.get(record["id"], {}).get("observations", []) if not row_errors(r, record)]
+        added, confirmed, against, unusable = beside_text(photo, rows, record)
+        active = active + added
         looks[record["id"]] = active
         forms = runtime_forms(active, record)
         if forms:
@@ -725,10 +837,11 @@ def assemble():
             state = "source_says_nothing"
         register.append({"id": record["id"], "name": record["scientificName"], "family": audit_traits.group_name(record), "state": state, "level": level(record, active), "levelBefore": level(record, []),
                          **({"batch": own["batch"]} if own else {}), **({"articleBatch": article["batch"]} if article else {}), **({"keyBatch": key_rows[record["id"]]["batch"]} if record["id"] in key_rows else {}), **({"translatedBatch": translated[record["id"]]["batch"]} if record["id"] in translated else {}), "lastRead": max([row["read"] for row in (own, article, *others) if row], default=None), "sources": sources,
-                         "observations": dict(sorted(counts.items())), "inBothSources": sum(both_sources(r) for r in rows), "inSeveralSources": sum(source_count(r) > 1 for r in rows), "forms": sorted({r["form"] for r in active} - {"main"}), "filled": [g for g in before if g not in gaps], "missing": gaps,
+                         "observations": dict(sorted(counts.items())), "inBothSources": sum(both_sources(r) for r in rows), "inSeveralSources": sum(source_count(r) > 1 for r in rows), "forms": sorted({r["form"] for r in active} - {"main"}),
+                         **({"photo": {k: v for k, v in (("source", photos[record["id"]]["source"]), ("added", [in_words(r) for r in added]), ("agrees", [in_words(r) for r in confirmed]), ("disagrees", [in_words(r) for r in against]), ("notUsed", [in_words(r) for r in unusable])) if v}} if photo else {}), "filled": [g for g in before if g not in gaps], "missing": gaps,
                          **({"disputed": disputes} if disputes else {}), **({"setAside": [in_words(r) for r in aside]} if aside else {}), **({"superseded": wrong} if (wrong := superseded(record, active)) else {}), **({"leftOut": own["leftOut"]} if own and own.get("leftOut") else {}),
                          **({"awaitingReview": waiting[record["id"]]} if record["id"] in waiting else {}), "integrated": bool(forms)})
-    app = {"schemaVersion": RUNTIME_SCHEMA, "reader": READER, "note": "Made by Tools/Identification/enrich.py from Data/Identification. Don't edit.", "species": species}
+    app = {"schemaVersion": RUNTIME_SCHEMA, "reader": READER, "note": "Made by Tools/Identification/enrich.py from Data/Identification. Don't edit.", **({"languages": known} if (known := known_in()) else {}), "species": species}
     return app, register, refused, distinctions(records, looks)
 
 
@@ -768,7 +881,8 @@ def compare(a, b):
 
 
 def distinctions(records, looks):
-    """For each species, the up to three of its genus that look most like it, and what tells them apart."""
+    """For each species, the up to three of its genus that look most like it, and what tells them apart.
+    Pairs divers often confuse are compared too, and stay in the list when nothing recorded differs."""
     genera = defaultdict(list)
     for record in records:
         look = visible(looks.get(record["id"], []))
@@ -784,10 +898,15 @@ def distinctions(records, looks):
             for _, _, other in sorted(ranked, key=lambda x: x[:2])[:3]:
                 first, second = sorted((record, other), key=lambda r: r["scientificName"])
                 pairs[(first["scientificName"], second["scientificName"])] = (first, second)
-    out = []
+    out, by_name, confused = [], {r["scientificName"]: r for r in records}, set()
+    for line in CONFUSED.read_text(encoding="utf-8").splitlines() if CONFUSED.exists() else ():
+        names = tuple(sorted(x.strip() for x in line.split("|")))
+        if line.startswith("#") or len(names) != 2 or not set(names) <= set(by_name): continue
+        confused.add(names)
+        pairs[names] = tuple(by_name[n] for n in names)
     for names, (first, second) in sorted(pairs.items()):
-        alike, differs = compare(visible(looks[first["id"]]), visible(looks[second["id"]]))
-        out.append({"ids": [first["id"], second["id"]], "names": list(names), "differs": differs, "alike": [f"{x['trait']}, {x['part']}" for x in alike]})
+        alike, differs = compare(visible(looks.get(first["id"], [])), visible(looks.get(second["id"], [])))
+        out.append({"ids": [first["id"], second["id"]], "names": list(names), **({"oftenConfused": True} if names in confused else {}), "differs": differs, "alike": [f"{x['trait']}, {x['part']}" for x in alike]})
     return out
 
 
@@ -803,6 +922,35 @@ def level(record, rows):
     has["body_shape"] |= any(r["kind"] == "shape" for r in main)
     has["diagnostic_anatomy"] |= any(r["kind"] == "feature" and r["value"] not in describe.TAILS for r in main)
     return audit_traits.completeness(has)
+
+
+def read_languages(options):
+    """In which Wikipedias each species has an article: how widely it is known. wikipedia.py keeps them."""
+    known = defaultdict(set)
+    for language in ("en", *LANGUAGES):
+        folder = options.cache / ("wikipedia" if language == "en" else f"wikipedia-{language}")
+        snapshot = json.loads((HERE / ("wikipedia-snapshot.json" if language == "en" else "wikipedia-languages.json")).read_text(encoding="utf-8"))
+        wanted, parts = set((snapshot if language == "en" else snapshot[language])["files"]), list(folder.glob("*.jsonl"))
+        missing = wanted - {p.stem for p in parts}
+        if missing:
+            raise SystemExit(f"{len(missing)} files of the {language} Wikipedia weren't read. A species in one would look unknown. Run wikipedia.py --language {language} again.")
+        for part in parts:
+            for line in part.read_text(encoding="utf-8").splitlines():
+                known[json.loads(line)["id"]].add(language)
+    KNOWN_IN.write_text(json.dumps({"note": "The Wikipedias, of the five that were read, with an article about the species. Only how widely it is known: never evidence about how it looks.",
+                                    "source": "Wikipedia, 1 June 2023 (TensorFlow Datasets wikipedia/20230601)", "read": options.date, "of": ["en", *LANGUAGES], "species": {
+                                        r["id"]: sorted(known[r["id"]]) for r in sorted(catalogue(), key=lambda r: r["id"]) if r["id"] in known}}, separators=(",", ":")).replace('],"', '],\n"') + "\n", encoding="utf-8")
+    print(f"{len(known)} species have an article; by number of languages: {dict(sorted(Counter(map(len, known.values())).items()))}")
+
+
+def known_in():
+    """Species by the number of Wikipedias that describe them, for the app's file."""
+    if not KNOWN_IN.exists():
+        return {}
+    groups = defaultdict(list)
+    for species, languages in json.loads(KNOWN_IN.read_text(encoding="utf-8"))["species"].items():
+        groups[str(len(languages))].append(species)
+    return {count: sorted(groups[count]) for count in sorted(groups)}
 
 
 def app_text(app):
@@ -825,7 +973,7 @@ def build(options):
         return
     for path, text in outputs:
         path.write_text(text, encoding="utf-8")
-    print(f"{len(app['species'])} species in the app's file; {len(register)} in the register; {len(apart)} pairs of look-alikes told apart")
+    print(f"{len(app['species'])} species in the app's file; {len(register)} in the register; {sum(bool(p['differs']) for p in apart)} pairs of look-alikes told apart")
 
 
 # ---------------------------------------------------------------- validating
@@ -835,7 +983,7 @@ def row_errors(row, record):
     found = []
     check = lambda ok, message: None if ok else found.append(message)
     check(row.get("form") in FORMS, f"form {row.get('form')!r} is unknown")
-    check(row.get("basis") in ("coded", "stated", "researched"), f"basis {row.get('basis')!r} is unknown")
+    check(row.get("basis") in ("coded", "stated", "researched", "photo"), f"basis {row.get('basis')!r} is unknown")
     check(bool(row.get("evidence")), "it has no evidence")
     kind = row.get("kind")
     region = row.get("region")
@@ -882,8 +1030,8 @@ def validate_rows(records, mined):
         if record["scientificName"] != row["name"]: errors.append(f"{where}: the catalogue calls it {record['scientificName']}")
         key = source_key(record)
         expected = f"{ {'fb': 'FishBase', 'slb': 'SeaLifeBase'}[key[0]]}:SpecCode:{key[1]}" if key else None
-        if not str(row.get("source")).startswith(("Wikipedia:", "FishBase:Keys:")) and row.get("source") != expected: errors.append(f"{where}: read from {row.get('source')}, but its record cites {expected}")
-        if row.get("reader") != READER: errors.append(f"{where}: read by an older version of describe.py; run mine")
+        if not str(row.get("source")).startswith(("Wikipedia:", "FishBase:Keys:", "iNaturalist:")) and row.get("source") != expected: errors.append(f"{where}: read from {row.get('source')}, but its record cites {expected}")
+        if row.get("reader") != READER and "photographer" not in row: errors.append(f"{where}: read by an older version of describe.py; run mine")
         known = set()
         for n, item in enumerate(row["observations"]):
             errors += [f"{where}: observation {n}: {e}" for e in row_errors(item, record)]
@@ -901,7 +1049,7 @@ def validate_rows(records, mined):
 def validate(options):
     records = catalogue()
     errors, warnings = validate_rows(records, read_lines(OBSERVATIONS))
-    for path in (ARTICLES, KEYS, TRANSLATED):
+    for path in (ARTICLES, KEYS, TRANSLATED, PHOTOS):
         more = validate_rows(records, read_lines(path))
         errors += more[0]; warnings += more[1]
     titles = json.loads(KEY_TITLES.read_text(encoding="utf-8"))["keys"] if KEY_TITLES.exists() else {}
@@ -968,6 +1116,7 @@ def show(options):
     mined = {row["id"]: row for row in read_lines(OBSERVATIONS)}
     articles = {row["id"]: row for row in read_lines(ARTICLES)}
     others = [{row["id"]: row for row in read_lines(path)} for path in (KEYS, TRANSLATED)]
+    photos = {row["id"]: row for row in read_lines(PHOTOS)}
     researched, _ = integrated_research(names)
     for record in select(records, options):
         print(f"{record['commonName']} ({record['scientificName']}) {record['id']}\n  record: {', '.join(record['colors']) or 'no colours'}; {', '.join(record['markings']) or 'no markings'}; {'; '.join(audit_traits.words(record)) or 'no features in words'}")
@@ -977,6 +1126,8 @@ def show(options):
             print(f"  {row['basis']}: {in_words(row)}  <- {', '.join(dict.fromkeys((LANGUAGES.get(e.get('language'), '') + ' Wikipedia ' if 'article' in e else '') + (e.get('field') or e['research']) for e in row['evidence']))}")
         for row in aside:
             print(f"  set aside, a plain description says otherwise or says it better: {in_words(row)}")
+        for title, group in zip(("a photograph shows", "a photograph agrees", "a photograph shows otherwise, not used", "a photograph shows, not used"), beside_text(photos.get(record["id"], {}).get("observations", []), rows, record)):
+            for row in group: print(f"  {title}: {in_words(row)}")
         for dispute in resolve(rows)[1]:
             print(f"  disputed: {dispute}")
 
@@ -999,7 +1150,7 @@ def integrate(options):
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("mine", "articles", "keys", "translated", "build", "validate", "status", "show", "integrate"):
+    for name in ("mine", "articles", "keys", "translated", "photos", "languages", "build", "validate", "status", "show", "integrate"):
         command = commands.add_parser(name)
         if name == "integrate":
             command.add_argument("files", nargs="+", type=Path, help="files in Data/Identification/Research")
@@ -1010,18 +1161,20 @@ def main(arguments=None):
             command.add_argument("--species", action="append", default=[]) if name != "show" else command.add_argument("species", nargs="+")
         if name in ("mine", "keys"):
             command.add_argument("--tables", type=Path, default=REPO / "Data/GlobalMarine/FishBase/cache", help="folder that fetch.py filled")
-        if name in ("articles", "translated"):
+        if name in ("articles", "translated", "languages"):
             command.add_argument("--cache", type=Path, default=REPO / "Data/Identification/cache", help="folder that wikipedia.py filled")
         if name in ("mine", "articles", "keys", "translated"):
             command.add_argument("--again", action="store_true", help="read species again that are already done")
             command.add_argument("--batch-size", type=int, default=500)
             command.add_argument("--date", required=True, help="today, YYYY-MM-DD")
+        if name in ("photos", "languages"):
+            command.add_argument("--date", required=True, help="the day they were read, YYYY-MM-DD")
         if name == "build":
             command.add_argument("--check", action="store_true")
         if name == "validate":
             command.add_argument("--all", action="store_true")
     options = parser.parse_args(arguments)
-    {"mine": mine, "articles": read_articles, "keys": read_keys, "translated": read_translated, "build": build, "validate": validate, "status": status, "show": show, "integrate": integrate}[options.command](options)
+    {"mine": mine, "articles": read_articles, "keys": read_keys, "translated": read_translated, "photos": read_photos, "languages": read_languages, "build": build, "validate": validate, "status": status, "show": show, "integrate": integrate}[options.command](options)
 
 
 if __name__ == "__main__":

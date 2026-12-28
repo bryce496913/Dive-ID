@@ -58,6 +58,8 @@ For every topic that applies and isn't settled:
 6. **Trust.** A record is trusted as far as records on that topic agreed with field guides for 135 species: 0.9 for stripe direction, 0.6 for
    the number of stripes, 0.2 for long spines (`RefinementTopic.agreement`). A tail recorded as "truncate" gets 0.1, because
    [those records are doubtful](../coordination/DECISIONS.md).
+   **The colour of the fins** needs records holding 80% (since CC-007D). Few records have it, half the divers aren't sure, and asked more freely it hurt
+   more often than it helped. **Tips or edges in another colour** are asked about on their own: divers do notice black fin tips.
 7. **Repetition** is the share of the likely species whose tail, fins or head have the colour of the body.
 8. **Memorability** is how likely a diver is to have noticed: 1 for the kind of animal, 0.95 for
    colour and shape, 0.45 for the shape of the tail. **Diagnostic value** is how much it says about the
@@ -72,7 +74,7 @@ octopus is never asked about its tail, nor a stingray about its shape: the name 
 | Kind | Topics |
 |---|---|
 | What it was | Kind of animal; legs, shell or arms |
-| Colour | Body, tail, fins, head; legs or claws, for animals that have them |
+| Colour | Body, tail, fins, head; tips and edges of the fins; legs or claws, for animals that have them |
 | Markings | Kind; stripe direction, number and colour; spot number, colour and place |
 | Shape and parts | Body shape, tail shape, nose, whiskers, long spines, head, feelers, claws |
 | Size and place | Length, where it was, depth. Units follow the app's setting |
@@ -94,7 +96,8 @@ The [engine's evidence](IDENTIFICATION_ENGINE.md) says what an answer would coun
 
 1. **Compared with the likely species.** What the answer does on average for the likely species whose records say something is taken
    off. If they are all tall, "tall" sets none of them apart, and a species whose shape isn't recorded keeps its place.
-2. **A silent record** neither gains nor loses.
+2. **A silent record** neither gains nor loses. One that gained on its juvenile's colours, or on a colour of no stated part, wasn't silent, and is
+   compared like the rest (CC-007D). Before, "yellow tail" gave a blue fish with a yellow juvenile more than a yellow fish.
 3. **A record that gives the very answer given** is never put down by it.
 4. **A tail recorded as "truncate"** can gain 0.3 at most, and never loses. The record itself isn't changed.
 5. **One answer** counts for at most +1.6 and −1.2, so later answers can make a mistake good. This rarely bites.
@@ -151,26 +154,28 @@ The screen gives the reason in one line. It never says the animal has been ident
 The first 80 sessions, 76 with a known species, are the ones every pass has been measured on. The other sets are new since CC-007B.
 In the `check` sets only totals were ever read.
 
-| | Description only | CC-007A | Now |
+| | Description only | CC-007C | Now |
 |---|---:|---:|---:|
-| **First 80:** species first | 13 (17%) | 23 (30%) | 24 (32%) |
-| … in the first three | 19 (25%) | 34 (45%) | 41 (54%) |
-| … in the first five | 25 (33%) | 47 (62%) | 49 (64%) |
-| … in the first ten | 27 (36%) | 57 (75%) | 63 (83%) |
+| **First 80:** species first | 14 (18%) | 24 (32%) | 33 (43%) |
+| … in the first three | 25 (33%) | 41 (54%) | 51 (67%) |
+| … in the first five | 27 (36%) | 49 (64%) | 59 (78%) |
+| … in the first ten | 34 (45%) | 63 (83%) | 65 (86%) |
 | … wrong, and shown as a good or strong match | 0 | 0 | 0 |
-| **Development**, 131: first / first ten | 33 / 81 | 43 / 97 | 56 / 103 |
-| **Check**, 118: first / first ten | 29 / 69 | 38 / 82 | 40 / 81 |
-| … wrong, and shown as a good or strong match | 3 | 8 | 4 |
+| **Development**, 131: first / first three / first ten | 33 / 61 / 90 | 56 / 86 / 103 | 59 / 87 / 108 |
+| **Check**, 118: first / first three / first ten | 36 / 58 / 74 | 40 / 60 / 81 | 45 / 71 / 88 |
+| … wrong, and shown as a good or strong match | – | 4 | 4 |
 
-- **The goal of 40% first and 65% in the first three is not met.** 80% in the first ten is.
-- **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 4 lower.
-- Full comparison: [GuidedComparison.md](../Reports/Identification/GuidedComparison.md). What each question is worth:
-  [QuestionEffectiveness.md](../Reports/Identification/QuestionEffectiveness.md). Eighteen sessions step by step, and every one that got worse:
-  [GuidedRegressions.md](../Reports/Identification/GuidedRegressions.md). Reasons and what was tried: [CC-007B.md](../Reports/Identification/CC-007B.md).
+- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 38%, 60% and 75%.
+- **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 3 lower.
+- Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007D/GuidedComparison.md). What each question is worth:
+  [QuestionEffectiveness.md](../Reports/Identification/CC-007D/QuestionEffectiveness.md). Every session that got worse:
+  [GuidedRegressions.md](../Reports/Identification/CC-007D/GuidedRegressions.md). Reasons and what was tried: [CC-007D.md](../Reports/Identification/CC-007D.md).
+  The same reports for [CC-007B](../Reports/Identification/CC-007B.md) are kept.
 
 ### Speed
 
-From an answer to the new list and the next question: median 53 ms (36 ms in CC-007A), 95% within 89 ms, longest 164 ms, on a 4-core Linux
+From an answer to the new list and the next question: median 79 ms, 95% within 162 ms, longest 209 ms (69, 129 and 221 for CC-007C, measured in
+the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
 ## What limits it
@@ -180,7 +185,7 @@ machine in Release. **Not an iPhone:** the device steps ask for that. No second 
 - **Records that differ from the animal.** Some list every colour of every life stage, or a shape a diver
   wouldn't choose. A true answer can then count against the right species.
 - **Invertebrates.** Few have colours, shapes or markings recorded. After "not a fish" the questions run out early.
-- **Fin colour** is asked often and answered poorly: half the simulated divers weren't sure, and answers hurt more often than they helped.
+- **Fin colour** is on record for a quarter of the fishes, so it is rarely asked.
 - **Memory.** One wrong answer can push the right species out of the first ten. That is why answers are easy to change.
 - The memorability and diagnostic values are judgement. Real divers' answers would show which questions they can answer.
 
@@ -188,7 +193,7 @@ machine in Release. **Not an iPhone:** the device steps ask for that. No second 
 
 ## Measure it
 
-Compare the current method with an earlier one. Policies: `CC-007A`, `CC-007B`, the steps between, or your own such as `"trial:ahead=0"`.
+Compare the current method with an earlier one. Policies choose the questions; the ranking is always the current one. They are `CC-007A`, `CC-007B`, the steps between, or your own such as `"trial:ahead=0"`.
 Leave the `check` suites for the end of a pass ([protocol](../Data/Evaluation/GuidedProtocol.v2.json)).
 
 ```sh
@@ -197,7 +202,7 @@ DIVEID_GUIDED_COMPARE="$PWD/comparison.json" DIVEID_GUIDED_SUITES=known,developm
 ```
 
 ```sh
-python3 Tools/Identification/guided/report.py comparison.json --before CC-007A --after CC-007B --out Reports/Identification
+python3 Tools/Identification/guided/report.py comparison.json --before CC-007A --after CC-007B --out /tmp
 ```
 
 The standing report on the first 80 sessions:

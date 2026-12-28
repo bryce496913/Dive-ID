@@ -9,6 +9,7 @@ enum RefinementTopic: String, CaseIterable, Codable, Sendable {
     case tailShape, snout, whiskers, spines, head, antennae, claws
     case size, place, activity, company, depth
     case limbColor
+    case finTips
 }
 
 /// One possible answer. The observation is what the engine compares; the label is what the
@@ -62,6 +63,7 @@ extension RefinementTopic {
         case .company: "Was it alone?"
         case .depth: "About how deep were you?"
         case .limbColor: "What colour were its legs or claws?"
+        case .finTips: "Did its fins have tips or edges in another colour?"
         }
     }
 
@@ -95,13 +97,14 @@ extension RefinementTopic {
         case .company: "Company"
         case .depth: "Depth"
         case .limbColor: "Leg or claw colour"
+        case .finTips: "Fin tips or edges"
         }
     }
 
     /// Whether the choices cover every animal, so "Something else" would mean nothing.
     var isExhaustive: Bool {
         switch self {
-        case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth: true
+        case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth, .finTips: true
         case .shape, .bodyColor, .tailColor, .finColor, .headColor, .stripeDirection, .stripeColor, .spotColor, .spotPlace, .tailShape, .place, .activity, .limbColor: false
         }
     }
@@ -118,7 +121,7 @@ extension RefinementTopic {
         case .size, .claws, .snout, .company, .place: 0.85
         case .stripeColor, .spines, .head: 0.8
         case .headColor, .spotColor, .spotPlace, .antennae, .activity, .limbColor: 0.75
-        case .spotCount, .stripeCount: 0.7
+        case .spotCount, .stripeCount, .finTips: 0.7
         case .finColor, .whiskers, .depth: 0.65
         // Few divers look, and a tail is forked or not depending on how it was held.
         case .tailShape: 0.45
@@ -132,7 +135,7 @@ extension RefinementTopic {
         // Also decides which other questions make sense, so it comes before most of them.
         case .animal: 1.5
         case .bodyPlan, .shape, .markings, .stripeDirection, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailShape: 1
-        case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace, .limbColor: 0.95
+        case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace, .limbColor, .finTips: 0.95
         case .bodyColor, .stripeCount, .spotCount: 0.9
         case .finColor: 0.85
         case .size: 0.7
@@ -151,7 +154,7 @@ extension RefinementTopic {
         case .shape, .stripeDirection, .stripeColor, .spotColor, .size, .place: 0.9
         case .bodyColor, .finColor, .headColor, .company: 0.85
         case .tailColor, .activity, .tailShape: 0.8
-        case .markings, .spotPlace, .spotCount, .whiskers, .head, .antennae, .claws, .limbColor, .depth: 0.7
+        case .markings, .spotPlace, .spotCount, .whiskers, .head, .antennae, .claws, .limbColor, .depth, .finTips: 0.7
         case .stripeCount: 0.6
         case .snout: 0.5
         // Records call any firm back fin "spines"; a diver means a lionfish's or an urchin's.
@@ -162,7 +165,7 @@ extension RefinementTopic {
     /// "No clear markings" and "no long spines" are true of the animal and tell nothing about its
     /// record: species a field guide calls plain have stripes on record as often as any other
     /// (55% against 50%), and any firm back fin is recorded as spines. The answer is kept, and not used.
-    var noSaysNothing: Bool { self == .markings || self == .spines }
+    var noSaysNothing: Bool { self == .markings || self == .spines || self == .finTips }
 
     var choices: [RefinementChoice] { Self.allChoices[self]! }
     func choice(_ key: String) -> RefinementChoice? { choices.first { $0.key == key } }
@@ -209,6 +212,10 @@ extension RefinementTopic {
             return RefinementChoice(key: entry.key, label: entry.label, observations: [seen(make(color), part.isEmpty ? color.words : "\(color.words) \(part)")])
         }
     }
+    private static var brightTips: ColorDescription {
+        let all = [MarineColor.yellow, .orange, .blue].map { ColorDescription($0) }.reduce(ColorDescription(.yellow)) { $0.merged($1) }
+        return ColorDescription(words: "yellow, orange or blue", Dictionary(uniqueKeysWithValues: zip(MarineColor.allCases, all.weights)))
+    }
     private static func yesNo(_ feature: AnatomyFeature) -> [RefinementChoice] {
         [.init(key: "yes", label: "Yes", observations: [Self.feature(feature)]), .init(key: "no", label: "No", observations: [Self.feature(feature, present: false)])]
     }
@@ -243,6 +250,12 @@ extension RefinementTopic {
         case .finColor: colors("fins") { .color($0, region: .fins, edge: false) }
         case .headColor: colors("head") { .color($0, region: .head, edge: false) }
         case .limbColor: colors("legs or claws") { .color($0, region: .legs, edge: false) }
+        case .finTips: [
+            .init(key: "dark", label: "Yes, black or dark", observations: [seen(.color(ColorDescription(.black), region: .fins, edge: true), "black fin tips or edges")]),
+            .init(key: "white", label: "Yes, white or pale", observations: [seen(.color(ColorDescription(.white), region: .fins, edge: true), "white fin tips or edges")]),
+            .init(key: "bright", label: "Yes, yellow, orange or blue", observations: [seen(.color(brightTips, region: .fins, edge: true), "bright fin tips or edges")]),
+            .init(key: "none", label: "No", observations: []),
+        ]
         case .markings: [
             .init(key: "stripes", label: "Stripes or bars", observations: [pattern(.stripes, "stripes")]),
             .init(key: "spots", label: "Spots", observations: [pattern(.spots, "spots")]),
@@ -347,7 +360,7 @@ extension RefinementTopic {
         case .stripeDirection, .stripeCount, .stripeColor: return has { if case .pattern(.stripes, _, _, _, _) = $0 { return true }; return false }
         case .spotCount, .spotColor, .spotPlace:
             return has { if case .pattern(let kind, _, _, _, _) = $0 { return kind == .spots || kind == .eyespot }; return false }
-        case .finColor, .tailColor, .tailShape, .whiskers, .snout: return !isNotFish
+        case .finColor, .finTips, .tailColor, .tailShape, .whiskers, .snout: return !isNotFish
         case .bodyPlan: return isNotFish
         case .antennae, .claws: return !isFish
         // Not before the diver has said it isn't a fish, and not of an animal without any.
@@ -385,6 +398,7 @@ extension RefinementTopic {
             switch item.kind {
             case .group(let id): topics.insert(.animal); if MarineGroups.byID[id]?.isBroad == false { topics.formUnion([.bodyPlan]) }
             case .shape(let shape): topics.insert(.shape); if shape == .serpentine { topics.insert(.animal) }
+            case .color(_, let region, true) where [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .tail].contains(region): topics.insert(.finTips)
             case .color(_, let region, let isEdge):
                 switch region {
                 case .body where !isEdge: topics.insert(.bodyColor)
@@ -429,7 +443,7 @@ extension RefinementTopic {
         if [PatternKind.stripes, .spots].allSatisfy({ wanted in parsed.observations.contains { if case .pattern(wanted, _, _, _, _) = $0.kind { return !$0.isPresent }; return false } }) { topics.insert(.markings) }
         for words in parsed.unobserved {
             if words.contains("tail") { topics.formUnion([.tailColor, .tailShape]) }
-            if words.contains("fin") { topics.insert(.finColor) }
+            if words.contains("fin") { topics.formUnion([.finColor, .finTips]) }
             if words.contains("head") || words.contains("face") { topics.formUnion([.headColor, .snout, .head, .whiskers]) }
             if words.contains("size") { topics.insert(.size) }
             if words.contains("colour") || words.contains("color") { topics.insert(.bodyColor) }

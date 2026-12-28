@@ -9,6 +9,10 @@ struct SpeciesEnrichment: Sendable, Hashable {
     /// Changes with the file, so that prepared searches are rebuilt.
     let version: String
     let forms: [UUID: [Form]]
+    /// In how many of five Wikipedias a species has an article: how widely it is known, and so
+    /// how likely a diver is to have met it. Never evidence. Empty when the file doesn't say.
+    var languages: [UUID: Int] = [:]
+    static let mostLanguages = 5
     static let none = SpeciesEnrichment(version: "", forms: [:])
     static let supportedSchema = 1
 
@@ -32,19 +36,24 @@ struct SpeciesEnrichment: Sendable, Hashable {
         }
     }
 
-    init(version: String, forms: [UUID: [Form]]) { self.version = version; self.forms = forms }
+    init(version: String, forms: [UUID: [Form]], languages: [UUID: Int] = [:]) { self.version = version; self.forms = forms; self.languages = languages }
 
     /// Nil for a file this version of the app can't use.
     init?(data: Data) {
-        struct File: Decodable { let schemaVersion: Int; let species: [String: [Form]] }
+        struct File: Decodable { let schemaVersion: Int; let species: [String: [Form]]; let languages: [String: [String]]? }
         guard let file = try? JSONDecoder().decode(File.self, from: data), file.schemaVersion == Self.supportedSchema else { return nil }
-        self.init(version: StableDigest.fnv1a64Hex(data), forms: Dictionary(file.species.compactMap { key, value in UUID(uuidString: key).map { ($0, value) } }, uniquingKeysWith: { first, _ in first }))
+        self.init(version: StableDigest.fnv1a64Hex(data), forms: Dictionary(file.species.compactMap { key, value in UUID(uuidString: key).map { ($0, value) } }, uniquingKeysWith: { first, _ in first }),
+                  languages: (file.languages ?? [:]).reduce(into: [:]) { known, item in
+                      guard let count = Int(item.key), (1...Self.mostLanguages).contains(count) else { return }
+                      for id in item.value.compactMap(UUID.init(uuidString:)) { known[id] = count }
+                  })
     }
 
     /// The part of it about some of the species, for a region or a filtered catalogue.
     func covering(_ profiles: [LocalSpeciesProfile]) -> SpeciesEnrichment {
-        guard !forms.isEmpty else { return self }
-        return SpeciesEnrichment(version: version, forms: profiles.reduce(into: [:]) { kept, profile in if let own = forms[profile.id] { kept[profile.id] = own } })
+        guard !forms.isEmpty || !languages.isEmpty else { return self }
+        return SpeciesEnrichment(version: version, forms: profiles.reduce(into: [:]) { kept, profile in if let own = forms[profile.id] { kept[profile.id] = own } },
+                                 languages: profiles.reduce(into: [:]) { kept, profile in kept[profile.id] = languages[profile.id] })
     }
 }
 

@@ -34,6 +34,10 @@ enum MarineVocabulary {
         case number(Int)
         case many
         case half
+        /// "Completely", "mostly": how much of the animal the colour beside it covers.
+        case extent(ColorExtent)
+        /// "Including the tail": the colour before goes for the parts after too.
+        case including
         case skip
     }
 
@@ -75,7 +79,7 @@ enum MarineVocabulary {
         (.pattern(.stripes, .vertical, nil), "bar|barred|vertical stripe|vertical line|vertical band|convict|zebra|zebra striped|zebra stripe|saddle bar"),
         (.pattern(.stripes, .horizontal, nil), "horizontal stripe|horizontal line|horizontal band|lengthwise stripe"),
         (.pattern(.stripes, .ring, nil), "ring|ringed"),
-        (.pattern(.stripes, nil, nil), "tiger striped|wavy line|squiggle|squiggly line|squiggly|zigzag|scribble"),
+        (.pattern(.stripes, nil, nil), "tiger striped|wavy line|squiggle|squiggly line|squiggly|zigzag|scribble|chevron"),
         (.pattern(.spots, nil, nil), "spot|spotted|spotty|dot|dotted|dotty|speckle|speckled|freckle|freckled|polka dot|polka|leopard print|circle|fleck|flecked"),
         (.pattern(.eyespot, nil, nil), "eyespot|eye spot|false eye|ocellu|ocellus|ocellated|fake eye"),
         (.pattern(.patches, nil, nil), "patch|patche|patchy|blotch|blotche|blotched|blotchy|mottled|mottling|marbled|splotch|splotche|splodge|blob"),
@@ -206,14 +210,17 @@ enum MarineVocabulary {
         (.rather, "rather than|instead of|as opposed to"),
         (.uncertain, "maybe|perhaps|possibly|probably|might|could be|could have been|i think|i thought|i guess|sort of|kind of|kinda|sorta|some kind of|some sort of|not sure if|not sure whether|not certain|i believe|seemed|appeared|almost|slightly|a bit|roughly|might have been|may have been|may|unsure|i'm not sure|a little bit|quite"),
         (.unobserved, "couldn't see|could not see|couldnt see|can't remember|cant remember|don't remember|dont remember|do not remember|didn't see|did not see|didnt see|didn't notice|did not notice|forgot|didn't get a look at|unable to see|couldn't make out|no idea|not sure about|couldn't tell|don't know|dont know"),
-        (.and, "and|plus|&"), (.or, "or"), (.stop, "but|though|although|however|while|whereas|yet|then|except"),
+        (.and, "and|plus|&"), (.or, "or"), (.stop, "but|though|although|however|while|whereas|yet|then|except|except for|apart from|aside from|other than|with the exception of"),
         (.place, "on|at|near|around|hanging around|going round|by|beside|behind|through|across|along|over|above|below|under|beneath|next to|between|towards|toward|down|against|close to|inside|into|onto|off|up|before|from|out of|in|base"),
         (.other, "following|followed|eating|chasing|cleaning a|cleaning another|with a|mouth of a|mouth of|riding|riding on|sharing|picking parasites off|alongside a|bigger than a|smaller than a|attached to a|stuck to a|on a|off a|clinging to a"),
-        (.copula, "is|was|were|are|looked|look|be|being|been|turned|only|just|mostly|mainly|bright|vivid|really|very|totally|completely|all"),
+        (.copula, "is|was|were|are|looked|look|be|being|been|turned|only|just|mostly|mainly|bright|vivid|really|very|totally|completely|all|predominantly|primarily|largely|almost entirely|almost completely|almost totally|almost all|nearly all|nearly entirely|mostly all"),
         (.like, "like|looked like|looks like|resembling|resembled|similar to|reminded me of|as if"), (.shaped, "shaped|looking|ish|style|type"),
         (.many, "many|lots of|loads of|lot of|load of|covered in|covered with|covered|several|numerous|hundreds of|full of|scattered|plenty of|dozens of|all over with|row of|rows of"),
         (.half, "half|halves"),
-        (.skip, "see through|transparent|translucent|no wait|not only|a|an|the|its|it|it's|his|her|their|i|we|you|they|them|he|she|there|that|this|these|those|which|who|whose|with|had|has|have|having|of|to|some|any|as|so|too|also|when|where|what|saw|seen|see|spotted one|me|my|our|us|for|did|do|does|got|went|came|going|swimming|swim|swam|moving|more|than|each|every|other|another|nice|cool|beautiful|gorgeous|lovely|pretty|amazing|funny|weird|strange|colourful|colorful|multicoloured|thick bodied|heavy|plain|patterned|pattern|colour|color|coloured|colored|look|kind|sort|pretty|super|extra|ridiculously|about|approximately|top|end|part|way|time|really"),
+        (.extent(.whole), "completely|totally|entirely|wholly|uniformly|uniform|fully|all|entire|whole|all over|overall|throughout|everywhere|all over with"),
+        (.extent(.most), "mostly|mainly|predominantly|primarily|largely|for the most part|almost entirely|almost completely|almost totally|almost all|nearly all|nearly entirely|mostly all|plain|solid"),
+        (.including, "including|includes|even|right down to"),
+        (.skip, "see through|transparent|translucent|no wait|not only|a|an|the|its|it|it's|his|her|their|i|we|you|they|them|he|she|there|that|this|these|those|which|who|whose|with|had|has|have|having|of|to|some|any|as|so|too|also|when|where|what|saw|seen|see|spotted one|me|my|our|us|for|did|do|does|got|went|came|going|swimming|swim|swam|moving|more|than|each|every|other|another|nice|cool|beautiful|gorgeous|lovely|pretty|amazing|funny|weird|strange|colourful|colorful|multicoloured|thick bodied|heavy|plain|entirely|wholly|uniformly|uniform|fully|entire|whole|solid|all over|overall|throughout|everywhere|including|patterned|pattern|colour|color|coloured|colored|look|kind|sort|pretty|super|extra|ridiculously|about|approximately|top|end|part|way|time|really"),
     ]
 
     /// Longest phrase, in words.

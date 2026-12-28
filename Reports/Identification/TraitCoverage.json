@@ -12,38 +12,38 @@
   },
   "any_colour": {
    "label": "Any colour",
-   "species": 3550,
-   "share": 0.7399,
+   "species": 3614,
+   "share": 0.7532,
    "recordsAlone": 2610
   },
   "primary_colour": {
    "label": "Main colour told from the others",
-   "species": 2726,
-   "share": 0.5682,
+   "species": 2916,
+   "share": 0.6078,
    "recordsAlone": 426
   },
   "pattern": {
    "label": "Any pattern",
-   "species": 3296,
-   "share": 0.687,
+   "species": 3325,
+   "share": 0.693,
    "recordsAlone": 2606
   },
   "pattern_located": {
    "label": "A pattern with its colour or place",
-   "species": 3044,
-   "share": 0.6344,
+   "species": 3089,
+   "share": 0.6438,
    "recordsAlone": 583
   },
   "tail_colour": {
    "label": "Tail colour",
-   "species": 769,
-   "share": 0.1603,
+   "species": 979,
+   "share": 0.204,
    "recordsAlone": 200
   },
   "fin_characteristics": {
    "label": "Fin characteristics beyond ray counts",
-   "species": 2711,
-   "share": 0.565,
+   "species": 2756,
+   "share": 0.5744,
    "recordsAlone": 2189
   },
   "diagnostic_anatomy": {
@@ -102,8 +102,8 @@
   },
   "life_stages": {
    "label": "Juvenile, male or female form",
-   "species": 1235,
-   "share": 0.2574,
+   "species": 1241,
+   "share": 0.2586,
    "recordsAlone": 711
   },
   "taxonomic_family": {
@@ -113,11 +113,11 @@
    "recordsAlone": 4790
   }
  },
- "speciesWithEvidence": 4174,
+ "speciesWithEvidence": 4197,
  "completeness": {
-  "complete": 2857,
-  "partially_useful": 921,
-  "generic_only": 1020
+  "complete": 2899,
+  "partially_useful": 923,
+  "generic_only": 976
  },
  "completenessRecordsAlone": {
   "complete": 1051,
@@ -125,43 +125,43 @@
   "generic_only": 1719
  },
  "missingHighValue": {
-  "any_colour": 1248,
-  "pattern": 1502,
+  "any_colour": 1184,
+  "pattern": 1473,
   "body_shape": 384,
-  "pattern_located": 1754,
-  "tail_colour": 4029,
+  "pattern_located": 1709,
+  "tail_colour": 3819,
   "distinguishing": 3029
  },
  "byCategory": {
   "fish": {
    "species": 3989,
-   "complete": 2659,
-   "partially_useful": 554,
-   "generic_only": 776
+   "complete": 2696,
+   "partially_useful": 546,
+   "generic_only": 747
   },
   "eel": {
    "species": 311,
-   "complete": 130,
-   "partially_useful": 72,
-   "generic_only": 109
+   "complete": 134,
+   "partially_useful": 77,
+   "generic_only": 100
   },
   "crustacean": {
    "species": 133,
    "complete": 0,
-   "partially_useful": 77,
-   "generic_only": 56
+   "partially_useful": 78,
+   "generic_only": 55
   },
   "mollusk": {
    "species": 93,
    "complete": 0,
-   "partially_useful": 57,
-   "generic_only": 36
+   "partially_useful": 61,
+   "generic_only": 32
   },
   "shark": {
    "species": 88,
-   "complete": 49,
+   "complete": 50,
    "partially_useful": 37,
-   "generic_only": 2
+   "generic_only": 1
   },
   "ray": {
    "species": 66,
@@ -232,12 +232,6 @@
  },
  "underrepresentedFamilies": [
   {
-   "family": "Ophichthidae",
-   "species": 129,
-   "complete": 32,
-   "generic_only": 62
-  },
-  {
    "family": "Penaeidae",
    "species": 47,
    "complete": 0,
@@ -246,12 +240,6 @@
   {
    "family": "Loliginidae",
    "species": 10,
-   "complete": 0,
-   "generic_only": 6
-  },
-  {
-   "family": "Pectinidae",
-   "species": 12,
    "complete": 0,
    "generic_only": 6
   },
@@ -280,6 +268,12 @@
    "generic_only": 4
   },
   {
+   "family": "Pectinidae",
+   "species": 12,
+   "complete": 0,
+   "generic_only": 4
+  },
+  {
    "family": "Volutidae",
    "species": 5,
    "complete": 0,
@@ -304,20 +298,8 @@
    "generic_only": 3
   },
   {
-   "family": "Scyllaridae",
-   "species": 9,
-   "complete": 0,
-   "generic_only": 3
-  },
-  {
    "family": "Cancridae",
    "species": 6,
-   "complete": 0,
-   "generic_only": 2
-  },
-  {
-   "family": "Cardiidae",
-   "species": 5,
    "complete": 0,
    "generic_only": 2
   },
@@ -340,20 +322,26 @@
    "generic_only": 2
   },
   {
+   "family": "Scyllaridae",
+   "species": 9,
+   "complete": 0,
+   "generic_only": 2
+  },
+  {
    "family": "Stichopodidae",
    "species": 10,
    "complete": 0,
    "generic_only": 2
   },
   {
-   "family": "Strombidae",
-   "species": 6,
-   "complete": 0,
-   "generic_only": 2
-  },
-  {
    "family": "Arcidae",
    "species": 6,
+   "complete": 0,
+   "generic_only": 1
+  },
+  {
+   "family": "Cardiidae",
+   "species": 5,
    "complete": 0,
    "generic_only": 1
   },
@@ -366,6 +354,12 @@
   {
    "family": "Sepiidae",
    "species": 7,
+   "complete": 0,
+   "generic_only": 1
+  },
+  {
+   "family": "Strombidae",
+   "species": 6,
    "complete": 0,
    "generic_only": 1
   },
@@ -537,10 +531,6 @@
   [
    "a0f69092-7f89-5d4c-a14f-f1e40e80e058",
    "0af0fe45-76ad-56a8-bc7e-8e02540791f1"
-  ],
-  [
-   "b7bb46f0-d827-5c4e-9940-201f78578d8d",
-   "568720e0-8936-5c79-b6b1-cffc0aa875c8"
   ],
   [
    "c888243f-8ea6-54ef-a46f-04027a2ecb88",
@@ -1041,9 +1031,7 @@
   "17049617-0e6a-5b20-86eb-d4ec1920a65d",
   "172fe289-574a-578f-88e8-66b5f23d57e3",
   "1798e4f2-870b-5aa3-8115-fefd62759b60",
-  "17eb2dca-8519-5578-86e3-34797e6a5456",
   "186a13ff-531f-5058-9aa1-5d6578648e3e",
-  "186b7c89-8e8d-559f-b7dc-0a5c5feef0ba",
   "190b39d2-7117-5658-9278-6fb15327d471",
   "193c72c5-cc8c-5aee-923b-df69cd649e24",
   "19881e38-b5e6-5aed-b93b-7514d7096c4f",
@@ -1068,17 +1056,12 @@
   "1e712ca3-ce83-5a2f-b4c5-8126bda26765",
   "1e7b8b36-624d-52bf-a5ea-daba90c5bf6f",
   "1e7e9fbe-e0d2-5651-8079-9a0ec8419847",
-  "1e80335f-0a78-5bf6-8633-79afdc6c23b8",
   "1ec5cd46-d543-5332-827b-e835f4d28d68",
   "1ecaa0b7-e301-5e16-9792-02cfbb39dbd0",
-  "1f0a296e-4eb7-5ca7-ba22-119c374b5c84",
   "1f0a9c68-c5e6-5db3-a928-eebb7c785b2a",
   "1f30b2d6-049e-59e3-93a3-e7c0992780d5",
   "1f44e1ce-3010-581a-89a0-3fbc2566afc1",
   "1f48d5f6-253f-564e-b0fb-bae3d1c7fdff",
-  "1f912378-d504-5e16-9cb0-13f1ed79d841",
-  "1fd4cf59-d685-5326-842e-65ee6360fc77",
-  "1ff92409-942d-54e2-bbde-f4bdb93c2bec",
   "203811dd-0fca-52d4-bcde-2c728ed87dd3",
   "20758186-2e7b-5b50-9347-f8bd476f6cf2",
   "20e5be0e-fe6c-55c6-ab19-09d8f8f8a99f",
@@ -1102,7 +1085,6 @@
   "24cd2beb-079e-5af5-8f90-23a08c9f4cf5",
   "24d44234-ad69-5f62-8fd8-6dc011e76dbb",
   "250cd360-6aa8-5876-84f8-64062bba8e2b",
-  "251053f6-35b5-54c1-8664-a8c218af7f7a",
   "25880bd9-0fc9-5305-b3f2-6cc92ac70af1",
   "2619969f-86dd-5dc4-960c-e3efe27af362",
   "26c90fb3-8f4e-5e14-9df5-621c560b18b2",
@@ -1133,7 +1115,6 @@
   "2e8bfbbd-4293-5eff-9640-92be79678b33",
   "2e8e2695-ea04-5592-b602-c5c2df932342",
   "2ebaceb1-e640-57b2-946a-47e341a3c221",
-  "2eee90d6-dfd0-58f5-93b5-03c320c82d2e",
   "2f60e73c-e6f4-528e-9a34-3a9936322a8f",
   "2f8e6d1e-cb40-544a-9126-49ee0099575c",
   "2fb40894-314e-5a19-88dd-9b7d7c006c23",
@@ -1162,7 +1143,6 @@
   "35cbd8b2-730d-5e84-a954-0c92dae2212c",
   "35d32de2-b95c-5985-9911-41433b9f2abb",
   "35efb39f-bc4f-5bca-9203-b7a47e27cdb8",
-  "36231f7f-4c18-5af9-91a8-dac0a837d014",
   "36255ca5-7298-5ad6-b394-e30b34cee7c7",
   "36be63e5-f48f-5ea6-a795-70aaba7bf985",
   "36f3a552-10c0-5ce0-ba47-0b8a0d91a9fc",
@@ -1261,7 +1241,6 @@
   "4ef01ea1-39cd-5a75-8e70-1cb78f10e328",
   "4f1da576-f5df-5604-9197-612a1a7d3ba1",
   "4f6c708a-3279-5a3b-b7f6-6b5303e1a2bd",
-  "4fe2d2a5-6615-5db2-b47b-e40bb55d4fb0",
   "4ffdcd08-468b-5789-80f5-a802638d6a59",
   "500ecb0b-3748-5765-9709-327a204b9caf",
   "50791c20-988d-5e41-bec4-f7bea7dd8ce0",
@@ -1270,7 +1249,6 @@
   "5149f652-b0dd-51a7-8116-ad8ccb6a10b6",
   "51792c7e-4c92-51f0-919a-9bc052fabd83",
   "51da897a-f652-5d13-8e83-f93c73a66304",
-  "52215de3-3e08-5a25-80ec-3eb345fc36aa",
   "5273cb9e-111e-540e-8518-fd216a4b8490",
   "527549cd-4fbe-5328-aacb-ea44ae98bc70",
   "5291bffa-9f83-552d-bd67-abf9f140fcc2",
@@ -1280,7 +1258,6 @@
   "54428e34-e267-574d-a54b-08850134ed90",
   "54657bd1-627a-5088-afda-2a7d1162c309",
   "54b8fff0-1071-5c83-b14a-2f5a0e7cdc49",
-  "54ce6a96-5241-5ddf-a449-7d6f891f7197",
   "54ff8265-8dd3-561f-ac8b-3c94d57cd24c",
   "55385cd3-7f91-536d-826f-dd6486f97c2b",
   "558bfb3c-7c29-59b4-8756-8ec3498139f7",
@@ -1339,14 +1316,12 @@
   "62eafc2e-1f51-590e-b312-1531fa5d3b5b",
   "62fb1334-5065-5256-a608-e489a927648d",
   "630f6a81-cef1-509d-a3ba-fd0bd3506794",
-  "63d73d38-7a91-5263-98f4-8aeef4841288",
   "63f1fbcb-16e5-5600-8d9a-6095295f2555",
   "6402f597-7d16-511a-b131-312bcf2eb1be",
   "6421cb9c-dac1-5405-b5b3-548dc47d337b",
   "6435d4a9-3a95-528f-90c0-15eb6281a217",
   "64424746-9567-59a3-9f02-37f1b8f477b6",
   "644c6599-2dbc-5994-8348-ca134da9761b",
-  "648647d9-ccf8-566a-b044-c953a8ca7a1f",
   "6493bdbc-2659-5dee-a605-98e461fb377f",
   "64da06c9-3a38-5460-a2d9-0d70a5899435",
   "64f4dac1-b963-5ad5-9c5d-6e840096a363",
@@ -1368,7 +1343,6 @@
   "6857fe5b-767f-55ab-89fc-5adc17dd25de",
   "68880499-6ee9-531f-9528-1390a86c02b8",
   "6899b247-3161-5d88-aa65-78bc35098679",
-  "69195ce0-42be-5751-a1ac-d6e0b5d4785c",
   "691d860d-eb5e-5eb3-b3f6-3cfa4a0b0a3a",
   "6941ed00-9324-52b5-b2e0-6527b1732b87",
   "6994a4a6-b7c6-5d1f-a6d3-7c6561966d46",
@@ -1397,12 +1371,10 @@
   "6f983291-7221-53b6-a077-88dd28c9509b",
   "6fb86385-b43d-51b1-82b6-51c325ea1640",
   "7024665f-f711-5a57-bc72-9a6788034d27",
-  "7037c73c-7827-52cc-a17b-0deb85fafdc3",
   "7080396e-a2ad-56ab-a095-a53cadede0c3",
   "70bbdea5-20f4-5902-8ace-512ae97e8c4b",
   "71110051-5afc-5ea3-a73e-fab84a4e5120",
   "71539b4d-5698-51bd-b011-608464b4cbcd",
-  "717e7fb2-48c0-5e40-9066-ce8a07000813",
   "719a2434-2068-543f-a56b-d57acd9430fb",
   "719f4faa-01bb-580c-a73d-efef02d90d2e",
   "72056059-839c-5c00-aa49-3fc6068b3790",
@@ -1424,7 +1396,6 @@
   "76b1fb5f-68e2-5dd8-bee0-9502c90896a8",
   "76b71c67-2a3a-5a46-9726-811f5f970d81",
   "76f7753e-f88d-55d2-8534-c82c30f070a0",
-  "7700e378-541f-5f75-94dc-3243a8a36871",
   "772b22da-30f9-5bba-a9b1-8d68b860e937",
   "779f7e69-696d-5619-a235-349b93596201",
   "7844c94d-0fba-5919-95c7-fe53ef3da83e",
@@ -1461,8 +1432,6 @@
   "7f70c461-c721-54e5-80a5-364503f26509",
   "7fd78cec-8b4d-52a6-8e57-e91dbf445d05",
   "80577754-645b-538e-92ee-56f4b4aae375",
-  "805a71e1-b1ec-554d-81a4-7f77d22fdf4f",
-  "80e74546-8a9b-5e92-8216-403e67c845a3",
   "812ba12c-6a31-55a3-b37b-a41614881ec0",
   "8143fc9e-edd3-5fca-b0cc-ee72bc2cd21c",
   "817439de-200f-52ef-b3a6-c903b85354a3",
@@ -1471,7 +1440,6 @@
   "8185030c-842e-5b0a-88f2-2f2af5a21bbe",
   "81a7cfcc-7783-598d-9f51-54b61b00b3f3",
   "81b05802-5635-5fb8-bf9d-b12641fd5216",
-  "81f259a3-2073-52a8-b0e8-17bcad330b33",
   "821be083-e6b5-5a6e-95c2-7262076d4ed5",
   "82c9c11a-90aa-584e-9a6c-2fb1ef932d28",
   "832ddade-419e-54a0-9626-593f0e70e51f",
@@ -1488,7 +1456,6 @@
   "86710e46-0565-5e39-97e8-7f1c34941091",
   "8764f723-be18-5049-a280-142a745074cb",
   "87a86d08-ffa3-5681-9443-870ce8bc4480",
-  "8804ce00-7218-5f1a-a43a-81cd809175ee",
   "887596ea-4c73-57df-9d85-8f5e63e3641a",
   "8882cd26-d1c1-5090-9afa-828257b0b1dc",
   "88966bfa-d323-55d2-81a9-a0c8a9fbb223",
@@ -1497,7 +1464,6 @@
   "8af68528-33f1-5d4c-bddd-89ce70d5de00",
   "8b3d3e2e-5306-5be0-9ab8-9ac067b09165",
   "8b56f1d9-e830-536a-937f-989263eadefd",
-  "8b8da3f0-9149-5a7e-a578-6d29bc2a785b",
   "8b90c2cb-2b1c-5fb0-a71b-9ab76dc6e44a",
   "8bd5f757-9009-59e7-a153-99a0f337f233",
   "8bd66acf-9e21-5604-911d-54eaf1bc141c",
@@ -1513,7 +1479,6 @@
   "8ec1647e-5788-5ded-806d-6e3041bd65ac",
   "8f25dca9-c0d2-53e8-9f6e-a37328650c6f",
   "8f5cf199-ca7f-5a53-a56e-4a99ee86bd52",
-  "8f6e51e3-e5ef-5aa8-91f3-4c564c2a5735",
   "9024f007-6aa1-521d-820b-e52d7ddcfb73",
   "904d7f83-e041-5992-9f71-fddd00c65f64",
   "906f7784-8dc1-537b-be36-6496a237f06d",
@@ -1527,7 +1492,6 @@
   "940ce7b5-8587-5fe0-9523-a98ce264346a",
   "94505d89-7965-5349-8784-fa3b56028079",
   "94a25417-998c-5829-bc11-9423da6198ea",
-  "94c86b10-5742-550a-85e8-71af76f41da5",
   "94cc2458-0473-50ea-bd85-4572b51cc934",
   "94e21361-dee4-589a-98da-9fb6d2212099",
   "94e669c3-93c0-586f-8c15-a0b7614f3a93",
@@ -1541,9 +1505,7 @@
   "965fb82b-a5a1-500b-8378-f37a1579f0ab",
   "9672edfa-aee3-5f0d-9cac-cede18cc2a94",
   "96ddd285-cf7f-5422-bf47-19aa764a3a2f",
-  "97214ac4-75e7-5e62-b323-739e4721b846",
   "97248551-d6cc-5ad2-9590-892620eb1d88",
-  "9739bc71-63a3-5988-88e9-fc2daad5b0c0",
   "9769a3dc-c72b-54db-8917-61774458afd2",
   "977deddb-34bb-5c32-a95a-3aac3425487a",
   "978f3c4d-690e-528e-9f8d-e1309322aaf6",
@@ -1566,7 +1528,6 @@
   "9c092982-c4ed-55d2-a444-c1aed3993cee",
   "9c590d2d-5c13-5024-b625-548ab097aae3",
   "9c73f3cc-8512-5eef-a7e6-f15eeee88b03",
-  "9cac6e3e-e112-50e0-aa91-e8ddadc065ce",
   "9ccf95d5-ac66-5ffe-8453-b069e3dbaf32",
   "9d1834a2-cb9d-5781-810f-35b93853dbee",
   "9d1ac91b-6fd9-5a23-a38f-d6732c68cd35",
@@ -1661,7 +1622,6 @@
   "b8814737-12f0-583f-b2e2-77ec65b04efe",
   "b89fae79-1200-5c94-aa73-df9ce1d0c14e",
   "b942cc6e-497e-53a0-94e7-01780a668846",
-  "b9c747bd-a24e-5aee-919d-8bcfe39f7b30",
   "b9cce882-2c47-5d12-800a-0954923aad47",
   "ba03a7f2-1188-5fd1-b493-e2ec2f512df6",
   "ba2fd9df-710e-5ae8-9868-2ce6c55c2435",
@@ -1674,14 +1634,12 @@
   "bb2212aa-e157-5bd8-afd0-4ed45a44a740",
   "bb6e207d-1a48-5c0f-8292-b779673d22e7",
   "bb8786fb-4f3a-5018-a681-f360e71d6423",
-  "bbb99c3e-6326-56c4-834a-90e701b73e1f",
   "bbdba186-6dd1-5897-825e-2fe73889000a",
   "bc29fb71-8c50-59cb-a55f-0bfb98c24dc0",
   "bc312e73-1817-5421-a4b1-ec079e6623a8",
   "bc31cc87-dd56-5340-89e0-5fd420782996",
   "bc8967d5-c3df-564e-a936-3a6ff2b342d1",
   "bcc2e34b-1dba-574a-8a20-6b04aee3994d",
-  "bd5444ad-1633-5f8f-b21c-2599cb053547",
   "bd78e8ad-b33b-5a65-8a0b-bf9b2b55dc0a",
   "bdae35af-32d4-5548-8b56-129f24c4d940",
   "bdb97543-4919-58ff-821c-5fee7e886a49",
@@ -1725,7 +1683,6 @@
   "c6f561ef-2719-5994-a1f9-be5b201bdcbb",
   "c70c107f-ec66-5e19-9fad-1a7541d0b411",
   "c7ddaa79-a831-5c6d-a2a3-0f914e898377",
-  "c7f9e87c-431d-5be6-997d-3fd1c40529df",
   "c887db51-8485-57ad-8176-7a8f08176bf3",
   "c8a04797-58bd-5f30-be0c-ff5088d95f3a",
   "c8c1235d-283f-56c7-be3b-b4d0cfaf5e87",
@@ -1769,7 +1726,6 @@
   "ced22c39-80f1-53df-a719-436c0fea3454",
   "cf27629e-3412-51b6-a7c1-ae6ef6c0453d",
   "cfa25311-4696-557a-a866-32cfe6996d4b",
-  "cfe3a5a0-24c0-57c5-b428-92273a1ec10e",
   "d02ab27e-e282-5ea5-a1fa-86ef7b06625d",
   "d045994d-29bc-59ff-8c5b-3a2d61618d1c",
   "d1e62e1f-7310-54e2-abeb-115934b14e16",
@@ -1782,8 +1738,6 @@
   "d33fecc2-d298-5c2d-ac5b-e7e6dfd30a6b",
   "d34b5c49-9eeb-5356-9e10-bb56e15df3c1",
   "d3921a52-b1dd-5010-9579-472d9cb4f829",
-  "d3d234a0-91d0-53bc-b35b-22fee1e8fd96",
-  "d447e29f-167a-555a-b4f3-aab887728c9e",
   "d44a4e49-c1c2-5937-a1ec-8ae7ae024627",
   "d46b277d-70e5-5c0a-8d88-1971ed6c2f7e",
   "d4d5b324-b4e5-5c81-b781-ab7e2a1c2e07",
@@ -1841,7 +1795,6 @@
   "e3799c4f-6a37-5572-a750-a163a3df65eb",
   "e43760e1-828c-5626-b574-db5c4ce8b2f8",
   "e49ce553-1b37-521f-bd0d-cd1e508388c3",
-  "e51e1b50-5118-55be-9436-14c684435e63",
   "e54a8ff9-51c3-513e-813d-2d9681dfb607",
   "e578f511-eed4-5baa-9610-a9f2d3bbcd84",
   "e580ef25-08d8-58e9-919b-aca89fcab2a8",
@@ -1872,7 +1825,6 @@
   "ecaa537a-9cd6-509c-a576-1ab2f5bc113f",
   "ed1affb1-185a-5309-9e68-3289a2ce10be",
   "ed5be863-9bc2-5ca8-ac84-867a7be04ccf",
-  "ed774901-5bf4-509b-907b-86cf92399054",
   "ed9ce56b-f634-5b52-9c21-2603ac2944ef",
   "ed9f49d4-cfdb-54d0-9dbc-243e766badf7",
   "ee4ee9b9-baca-5721-9260-3e7ebe27493b",
@@ -1884,7 +1836,6 @@
   "efb5a41e-9a7b-513d-a3c5-12838fc2f032",
   "f025fc6f-3a27-5a7a-985e-c6bb67fef050",
   "f02e0dff-745b-53e6-a2cf-73b3595ae044",
-  "f06fcb6a-29d1-57de-8b85-618ff9d301a9",
   "f075e9c7-8dbb-5dd7-8e7c-cf7d2f2ffd11",
   "f07b6cf3-9cc9-5119-9b1a-19aa486d1bdd",
   "f0999c6a-9308-5fef-9dd4-924795f7ddfe",
@@ -1906,17 +1857,14 @@
   "f41d1cb8-3de7-524f-851f-23f27bba9cea",
   "f45803e4-151b-5e2e-9bf4-a6ea193fa110",
   "f4a862bb-b3e8-5f48-9b42-84a627f7ab94",
-  "f516d516-20b5-5447-b9db-8c209c1f66ed",
   "f527b03a-8456-5522-8e3a-c327bd32dbdc",
   "f56068d4-dc1a-5333-88db-bed543801baf",
   "f57ad052-69b8-5772-93f3-60b37c68284a",
-  "f58c2755-f5e1-59d4-8de8-2a7c5394bcc1",
   "f5ab2039-9777-5b7f-ac04-1968194bd9bf",
   "f5b6923e-3091-589e-848f-1ebf3ce096f9",
   "f5f18976-ed6c-5013-93fd-93addf9cea0e",
   "f6d449e0-ed6f-52af-bcb2-f0ca91c9a836",
   "f70a1547-0b5e-5307-9c85-c5361c48b0cb",
-  "f72b9821-70c7-5465-8cd1-c5b1c4e62ea2",
   "f7671c4f-5c8a-58d2-b62a-86fd54681257",
   "f787e70b-678d-5a4a-955b-2a052945ef78",
   "f7df9ea5-bba3-568f-9564-a450c3907bb8",
@@ -1927,7 +1875,6 @@
   "f931e658-0b18-51e0-accf-ce15be1c554a",
   "f939e483-b88a-5e39-8882-c9ec0c430b10",
   "f93ba417-7c79-5d76-af25-d491acab65bd",
-  "f94d3611-7c59-51d6-83e2-d4e5768b1479",
   "f9bdafe2-98aa-5deb-85dd-eda8e96d1c55",
   "f9e3ec2f-53f9-5f88-8dd1-f9c826995fa3",
   "fa4f7847-5e47-5343-8825-0563b1eb0569",
@@ -1940,7 +1887,6 @@
   "fc20bdf3-41af-52dc-a40c-a49505a56b50",
   "fc3e6cc0-a0a3-54fe-aff4-a99654fd3b14",
   "fca9b667-1745-516f-ae9b-570f6dd54071",
-  "fcadb739-ba90-56b0-8e0e-a891e9f80bff",
   "fcb1748c-19e5-596b-8a3d-f3f71b4cba33",
   "fcb25cc5-663e-5045-ba30-1567f2d04602",
   "fd267449-6b81-593a-9985-f4c3f6958546",
@@ -1968,7 +1914,7 @@
   }
  },
  "enrichment": {
-  "speciesWithAReason": 4371,
+  "speciesWithAReason": 4273,
   "listed": 400
  }
 }
