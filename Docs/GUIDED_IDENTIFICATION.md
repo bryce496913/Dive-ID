@@ -174,8 +174,8 @@ In the `check` sets only totals were ever read.
 
 ### Speed
 
-From an answer to the new list and the next question: median 70 ms, 95% within 121 ms, longest 188 ms (53, 89 and 164 in CC-007B), measured
-while other work ran, on a 4-core Linux
+From an answer to the new list and the next question: median 79 ms, 95% within 162 ms, longest 209 ms (69, 129 and 221 for CC-007C, measured in
+the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
 ## What limits it
