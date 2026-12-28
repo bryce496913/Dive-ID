@@ -223,6 +223,9 @@ struct TopicReading {
         case .tailColor: isSuited = !finless; set(Self.palette(Self.region([.tail], look)), 0.95)
         case .finColor: isSuited = hasFins; set(Self.palette(Self.region([.fins, .dorsalFin, .pectoralFin], look)), 0.8)
         case .headColor: isSuited = !finless; set(Self.palette(Self.region([.head, .face], look)), 0.9)
+        case .limbColor:
+            isSuited = finless && !profile.features.union(profile.groupFeatures).isDisjoint(with: FeatureSet([.legs, .claws]))
+            set(Self.palette(Self.region([.legs, .claws], look)), 0.9)
         case .markings:
             var found: [Int] = []
             for pattern in look.patterns {

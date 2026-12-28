@@ -4,7 +4,7 @@ After a description search, the results screen can ask one short question at a t
 **Help narrow it down**. Each answer updates the matches in place. It is optional, works offline
 and changes nothing unless the diver answers.
 
-- **Built in CC-007 (2026-12-27).** Tested on Linux. Not yet built in Xcode or tried on an iPhone
+- **Built in CC-007 (2026-12-27),** with more evidence and one more question since CC-007A. Tested on Linux. Not yet built in Xcode or tried on an iPhone
   by an agent: [the device steps](DEVICE_TESTING.md#k-guided-questions) are for the owner.
 - It is part of the [identification engine](IDENTIFICATION_ENGINE.md), not a second one. An answer
   is weighed exactly like a clue in the description.
@@ -26,7 +26,7 @@ A species found by its name gets no question. Neither do photo searches, the fie
 
 | Part | File | Does |
 |---|---|---|
-| Topics | `Core/Identification/RefinementTopic.swift` | The 26 things that can be asked, their wording, answers and the observation each answer stands for |
+| Topics | `Core/Identification/RefinementTopic.swift` | The 27 things that can be asked, their wording, answers and the observation each answer stands for |
 | Choosing | `Core/Identification/IdentificationRefinementService.swift` | Scores every topic for the species still in the running and picks one, or says why not |
 | Reading | `Core/Identification/ObservationSupplement.swift` | Merges answers and added details with the description's own observations. Finds conflicts |
 | Session | `Core/Models/GuidedIdentificationSession.swift` | One search's answers, limits, results and stopping reason. A plain value, with no clock, task or screen |
@@ -64,7 +64,7 @@ octopus is never asked about its tail.
 | Kind | Topics |
 |---|---|
 | What it was | Kind of animal; legs, shell or arms |
-| Colour | Body, tail, fins, head |
+| Colour | Body, tail, fins, head; legs or claws, for animals that have them |
 | Markings | Kind; stripe direction, number and colour; spot number, colour and place |
 | Shape and parts | Body shape, tail shape, nose, whiskers, long spines, head, feelers, claws |
 | Size and place | Length, where it was, depth. Units follow the app's setting |
@@ -123,16 +123,22 @@ The screen gives the reason in one line. It never says the animal has been ident
 
 | Sessions with a known species: 76 | From the description | After the questions |
 |---|---:|---:|
-| Species first | 12 (16%) | 22 (29%) |
-| In the first three | 19 (25%) | 38 (50%) |
-| In the first five | 25 (33%) | 44 (58%) |
-| In the first ten | 30 (39%) | 54 (71%) |
+| Species first | 13 (17%) | 23 (30%) |
+| In the first three | 19 (25%) | 34 (45%) |
+| In the first five | 25 (33%) | 47 (62%) |
+| In the first ten | 27 (36%) | 57 (75%) |
 | Shown as a good or strong match, and wrong | 0 | 0 |
 
-- **4.55 questions** on average (4.66 taps), of at most five. 40 sessions ended higher in the ten shown, 8 lower. Among all species, 48 rose and 16 fell.
-- Stopped because: five answered 43, records say too little 31, a clear leader 1, "Not sure" three times 1,
+- **4.59 questions** on average (4.72 taps), of at most five. 43 sessions ended higher in the ten shown, 6 lower.
+- Stopped because: five answered 54, records say too little 20, "Not sure" three times 2,
   named 2, not in the catalogue 2.
-- **Unanswered searches are unchanged:** all 266 descriptions of the CC-006 evaluation give the same ranks and confidence as before.
+- **These are the figures with the evidence of CC-007A.** [Its report](../Reports/Identification/CC-007A.md#guided-identification) compares them with
+  CC-007, says why the targets of 40%, 65% and 80% were not met, and goes through the sessions that got worse.
+- What each question can read for the catalogue: [TopicCoverage.md](../Reports/Identification/TopicCoverage.md).
+
+### As measured in CC-007
+
+The rest of this section shows how sessions run. It was measured with the evidence of CC-007 and isn't kept up to date.
 
 The 8 that ended lower in the ten shown:
 

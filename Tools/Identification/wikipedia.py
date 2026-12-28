@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Fetch the Wikipedia articles about the catalogue's species, as a second source beside FishBase.
 
-    python3 Tools/Identification/wikipedia.py [--cache FOLDER] [--workers N]
+    python3 Tools/Identification/wikipedia.py [--language de] [--cache FOLDER] [--workers N]
 
-Reads a published snapshot of English Wikipedia (TensorFlow Datasets, 1 June 2023), 21 GB in 256
-files, one file at a time in memory, and keeps only articles whose first sentence is about a
+Reads a published snapshot of Wikipedia (TensorFlow Datasets, 1 June 2023), 21 GB in 256
+files for English and 5 to 10 GB for each other language of wikipedia-languages.json, one file at a time in memory, and keeps only articles whose first sentence is about a
 species of the catalogue: about 10 MB. Every file is checked against the checksum in
-wikipedia-snapshot.json. A stopped run continues where it was. The articles stay in the
+its snapshot file. A stopped run continues where it was. The articles stay in the
 cache, which Git ignores: the repository gets observations and a link, never the text.
 Articles are CC BY-SA; each observation names its article.
 """
@@ -24,10 +24,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 SNAPSHOT = HERE / "wikipedia-snapshot.json"
+LANGUAGES = HERE / "wikipedia-languages.json"
 CACHE = REPO / "Data/Identification/cache"
 BINOMIAL = re.compile(r"\b([A-Z][a-z]+) ([a-z][a-z-]{2,})\b")
 # "Heniochus acuminatus is", and not "a parasite of Heniochus acuminatus" or "a genus of".
 VERB = re.compile(r"\b(?:is|are|was|were|may|can|refers?|has|have)\b")
+# The same two in German, French, Spanish and Italian.
+FOREIGN_VERB = re.compile(r"\b(?:ist|sind|war|wird|gehört|lebt|kann|est|sont|était|es|son|era|pertenece|è|sono|appartiene)\b")
+FOREIGN_ANOTHER = re.compile(r"\b(?:ist|sind|est|es|è) (?:eine?|une?|una?|il|la|le) (?:\w+ )?(?:Gattung|Familie|Ordnung|Unterfamilie|Parasit\w*|genre|famille|ordre|género|familia|orden|genere|famiglia|ordine|parasit\w+)\b", re.I)
 ANOTHER = re.compile(r"\b(?:is|are) (?:a|an|the) (?:\w+ )?(?:genus|family|parasit\w+|order|subfamily|list|disease|copepod|nematode|monogenean|trematode|tapeworm)\b", re.I)
 
 
@@ -71,10 +75,10 @@ def tf_records(data):
         i += 16 + size
 
 
-def subject(title, text, names):
+def subject(title, text, names, foreign=False):
     """The catalogue species an article is about, or None. `names` maps binomials to IDs."""
     opening = re.split(r"(?<=[a-z)])\.\s", text[:900], maxsplit=1)[0]
-    if ANOTHER.search(opening):
+    if (FOREIGN_ANOTHER if foreign else ANOTHER).search(opening):
         return None
     if re.fullmatch(BINOMIAL.pattern, title) and title not in names and title.split()[1] not in ("fish", "shark", "ray", "eel"):
         latin = {m.group(0) for m in BINOMIAL.finditer(opening)} & set(names)
@@ -83,7 +87,7 @@ def subject(title, text, names):
             return None  # an article about another species that names one of ours
     # "The pennant coralfish (Heniochus acuminatus) is": before the verb, the name is the subject's.
     # "A bacterium that infects", "may refer to" and lists have it after.
-    verb = VERB.search(opening)
+    verb = (FOREIGN_VERB if foreign else VERB).search(opening)
     found = next((name for m in BINOMIAL.finditer(opening[:verb.start()] if verb else "") if (name := f"{m.group(1)} {m.group(2)}") in names), None)
     return found or (title if title in names else None)
 
@@ -102,7 +106,7 @@ def synonyms(names, tables):
 
 
 def read_file(job):
-    base, name, checksum, names = job
+    base, name, checksum, names, foreign = job
     error = None
     for _ in range(4):
         try:
@@ -118,7 +122,7 @@ def read_file(job):
     kept = []
     for record in tf_records(data):
         article = example(record)
-        about = subject(article["title"], article["text"], names)
+        about = subject(article["title"], article["text"], names, foreign)
         if about:
             kept.append({"id": names[about], "name": about, "title": article["title"], "text": article["text"]})
     return name, None, kept
@@ -127,18 +131,20 @@ def read_file(job):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--cache", type=Path, default=CACHE)
+    parser.add_argument("--language", default="en", help="en, or a language of wikipedia-languages.json")
     parser.add_argument("--tables", type=Path, help="fetch.py's folder, to find articles under older names too (needs pyarrow)")
     parser.add_argument("--workers", type=int, default=4)
     options = parser.parse_args()
-    snapshot = json.loads(SNAPSHOT.read_text())
+    foreign = options.language != "en"
+    snapshot = json.loads(LANGUAGES.read_text())[options.language] if foreign else json.loads(SNAPSHOT.read_text())
     catalogue = json.loads((REPO / "DiveID/Resources/IdentificationPacks/Global/Creatures.json").read_text())
     records_by_name = {r["scientificName"]: r for r in catalogue}
     names = {name: r["id"] for name, r in records_by_name.items()}
     if options.tables:
         names |= synonyms(records_by_name, options.tables)
-    parts = options.cache / "wikipedia"
+    parts = options.cache / (f"wikipedia-{options.language}" if foreign else "wikipedia")
     parts.mkdir(parents=True, exist_ok=True)
-    jobs = [(snapshot["base"], name, checksum, names) for name, checksum in snapshot["files"].items() if not (parts / f"{name}.jsonl").exists()]
+    jobs = [(snapshot["base"], name, checksum, names, foreign) for name, checksum in snapshot["files"].items() if not (parts / f"{name}.jsonl").exists()]
     failed = 0
     with ProcessPoolExecutor(options.workers) as pool:
         for name, error, kept in pool.map(read_file, jobs):

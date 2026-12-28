@@ -111,6 +111,16 @@ final class GuidedIdentificationTests: XCTestCase {
         XCTAssertTrue(creature.contains(.bodyPlan), "legs, a shell or arms come next")
     }
 
+    func testOnlyAnimalsWithLegsAreAskedTheirLegColour() async throws {
+        for text in ["blue butterflyfish", "fish", "brown eel", "sea turtle"] {
+            let asked = Set(try await search(text).guidance.ranked.map(\.topic))
+            XCTAssertFalse(asked.contains(.limbColor), text)
+        }
+        XCTAssertFalse(RefinementTopic.limbColor.applies(to: read("a crab with no legs", nil).parsed))
+        XCTAssertTrue(RefinementTopic.limbColor.applies(to: read("a crab", nil).parsed))
+        XCTAssertTrue(RefinementTopic.described(in: read("a crab with blue legs", nil).parsed).contains(.limbColor))
+    }
+
     func testVagueDescriptionsStartWithABroadQuestion() async throws {
         for text in ["A weird creature.", "A big animal."] { let first = try await search(text).guidance.question?.topic; XCTAssertEqual(first, .animal, text) }
         for text in ["Fish.", "Something blue.", "A weird creature.", "A big animal."] {

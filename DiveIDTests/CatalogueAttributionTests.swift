@@ -8,7 +8,7 @@ final class CatalogueAttributionTests: XCTestCase {
         XCTAssertEqual(CatalogueAttribution.licenseURL, "https://creativecommons.org/licenses/by-nc/4.0/")
         XCTAssertTrue(CatalogueAttribution.licenseNotice.contains("CC BY-NC 4.0"))
         XCTAssertTrue(CatalogueAttribution.modificationNotice.contains("changed"))
-        for words in ["Wikipedia", "CC BY-SA 3.0", "Nobody has reviewed them"] { XCTAssertTrue(CatalogueAttribution.searchEvidenceNotice.contains(words)) }
+        for words in ["Wikipedia articles in English, German, French, Spanish and Italian", "CC BY-SA 3.0", "Nobody has reviewed them"] { XCTAssertTrue(CatalogueAttribution.searchEvidenceNotice.contains(words)) }
     }
 
     /// Every Global record, approved or not, links to its source page and licence.

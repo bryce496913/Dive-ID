@@ -168,6 +168,9 @@ added to the text. "Add Details" feeds the same reading. **Without answers, resu
 
 ## Results
 
+**Newest figures: [CC-007A](../Reports/Identification/CC-007A.md#description-search)**, the same engine with more evidence. Right species first in 77 of 90
+development, 93 of 125 tuning and 52 of 68 check descriptions. The sections below are the earlier passes.
+
 ### CC-006: the same engine with evidence beside the records
 
 Release build, Linux, Global version 26, the same descriptions. No expected answer changed.
@@ -318,8 +321,8 @@ Of the 215 development and tuning descriptions, 75 rank better, 123 the same and
 
 Of the 45 development and tuning descriptions still not answered first, 20 fit several species
 equally, 10 lack data, 8 are ranked too low, 4 are too vague to answer and 3 are misread
-([each case](../Data/Identification/SearchFailures.json)). With the evidence, 1,332 species still have
-nothing recorded that a diver could see on the animal, and half have no main body colour
+([each case](../Data/Identification/SearchFailures.json)). With the evidence of CC-007A, 1,020 species
+still have nothing recorded that a diver could see on the animal
 ([coverage](../Reports/Identification/TraitCoverage.md)).
 
 Known engine limits, left for a pass of their own: "streamer" doesn't say which fin; "a black ball with

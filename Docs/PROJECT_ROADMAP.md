@@ -65,7 +65,9 @@ identification data. The two never share a record field or a folder. See the
 | CC-004B | Stability review before the owner's device test: fixes, [testing guide](DEVICE_TESTING.md), [export format](assets/PILOT_REVIEW_EXPORT.md) | Merged 2026-12-27. The owner accepted the 20 pilots and the app's presentation (D-CC-37) | – |
 | CC-005 | [Identification engine](IDENTIFICATION_ENGINE.md) rebuilt; what the catalogue lacks measured and ranked | Merged 2026-12-27. Tested on Linux. Not yet built in Xcode or timed on an iPhone | – |
 | CC-006 | [Species evidence](SPECIES_ENRICHMENT.md) from FishBase, Wikipedia and hand research beside the records, for the search | Merged 2026-12-27. Tested on Linux. Nobody has reviewed the evidence | – |
-| CC-007 | [Follow-up questions](GUIDED_IDENTIFICATION.md) on the results screen | Done and tested on Linux. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007 | [Follow-up questions](GUIDED_IDENTIFICATION.md) on the results screen | Merged 2026-12-27. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007A | [More evidence](../Reports/Identification/CC-007A.md) for the search and the questions | Done on Linux, in review. Accuracy targets not met | – |
+| CC-007B | Visual identification filters | Not started | The owner's brief |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

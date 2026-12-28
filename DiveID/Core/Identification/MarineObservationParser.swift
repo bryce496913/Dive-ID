@@ -41,6 +41,8 @@ struct MarineObservationParser: Sendable {
         var orientation: PatternOrientation? { first { if case .orientation(let value) = $0 { return value }; return nil } }
         var shape: ShapeClass? { first { if case .shape(let value) = $0 { return value }; return nil } }
         var feature: AnatomyFeature? { first { if case .feature(let value) = $0 { return value }; return nil } }
+        /// Legs, claws, feelers and arms: features that also have a colour.
+        var limb: BodyRegion? { region == nil ? feature.flatMap { MarineObservationParser.limbs[$0] } : nil }
         var group: String? { first { if case .group(let value) = $0 { return value }; return nil } }
         var habitat: String? { first { if case .habitat(let value) = $0 { return value }; return nil } }
         var behavior: String? { first { if case .behavior(let value) = $0 { return value }; return nil } }
@@ -254,7 +256,7 @@ struct MarineObservationParser: Sendable {
             while index < units.count, index < start + 6 {
                 let unit = units[index]
                 if unit.has(.place) || unit.words == "of" || unit.words == "to" || unit.words == "each" { sawPlace = true; index += 1; continue }
-                if let region = unit.region { return sawPlace ? (region, index) : nil }
+                if let region = unit.region ?? unit.limb { return sawPlace ? (region, index) : nil }
                 if unit.has(.skip) || unit.isModifier, unit.separator == nil, unit.color == nil { index += 1; continue }
                 return nil
             }
@@ -297,7 +299,7 @@ struct MarineObservationParser: Sendable {
             var before = start - 1
             while before >= 0, units[before].isModifier { if units[before].adjective != nil || units[before].size != nil { units[before].isUsed = true }; before -= 1 }
             let place = given.map { ($0, index) } ?? placedRegion(after: index + 1)
-            if let place { units[place.1].isUsed = true }
+            if let place, units[place.1].limb == nil { units[place.1].isUsed = true }  // legs are also a feature
             let end = max(index, place?.1 ?? index) + 1
             observe(.pattern(pattern.kind, colors: colors, region: place?.0 == .body ? nil : place?.0,
                              orientation: orientation(around: start..<index + 1, implied: pattern.orientation), count: count(before: start) ?? (start < index ? count(before: index) : nil)),
@@ -392,7 +394,7 @@ struct MarineObservationParser: Sendable {
             }
             // "A little yellow around the mouth", "orange on its tail".
             if next < units.count, let place = placedRegion(after: next), place.0 != .body {
-                units[place.1].isUsed = true
+                if units[place.1].limb == nil { units[place.1].isUsed = true }
                 let (own, rest) = attached(); body(rest)
                 for color in own { observe(.color(color, region: place.0, edge: false), units[index], index..<place.1 + 1) }
                 index = place.1 + 1; continue
@@ -404,6 +406,10 @@ struct MarineObservationParser: Sendable {
             if before >= 0, units[before].separator == nil, sawCopula || isLastWord, !(units[before].isUsed && units[before].region != nil && !sawCopula) {
                 if let region = units[before].region, region != .body {
                     units[before].isUsed = true
+                    for item in colors { observe(.color(item.color, region: region, edge: false), units[item.unit], before..<next) }
+                    index = next; continue
+                }
+                if let region = units[before].limb, sawCopula {  // "its claws were bright blue"
                     for item in colors { observe(.color(item.color, region: region, edge: false), units[item.unit], before..<next) }
                     index = next; continue
                 }
@@ -485,7 +491,8 @@ struct MarineObservationParser: Sendable {
     private static let regionOfFeature: [AnatomyFeature: BodyRegion] = [
         .tailSpine: .tailBase, .longSpines: .dorsalFin, .tallDorsal: .dorsalFin, .streamer: .dorsalFin, .beak: .mouth, .longSnout: .snout, .tubeMouth: .mouth, .thickLips: .mouth,
         .forkedTail: .tail, .crescentTail: .tail, .roundedTail: .tail, .pointedTail: .tail, .squareTail: .tail, .longTail: .tail, .whipTail: .tail, .humpHead: .forehead, .bigEyes: .eye, .fanFins: .pectoralFin, .wings: .pectoralFin,
-    ]
+    ].merging(limbs) { own, _ in own }
+    private static let limbs: [AnatomyFeature: BodyRegion] = [.claws: .claws, .legs: .legs, .antennae: .antennae, .arms: .arms, .frill: .mantleEdge]
 
     // MARK: Which animal it was
 

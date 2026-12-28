@@ -40,6 +40,8 @@ REPO = HERE.parents[1]
 sys.path[:0] = [str(HERE), str(HERE.parent / "FishBaseIntake")]
 import audit_traits  # noqa: E402
 import describe  # noqa: E402
+import gloss  # noqa: E402
+import idkeys  # noqa: E402
 import trait_evidence  # noqa: E402
 
 CATALOGUE = REPO / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
@@ -47,16 +49,20 @@ RUNTIME = REPO / "DiveID/Resources/IdentificationPacks/Global/Enrichment.json"
 FOLDER = REPO / "Data/Identification/Enrichment"
 OBSERVATIONS = FOLDER / "SourceObservations.jsonl"
 ARTICLES = FOLDER / "ArticleObservations.jsonl"
+KEYS = FOLDER / "KeyObservations.jsonl"
+KEY_TITLES = FOLDER / "IdentificationKeys.json"
+TRANSLATED = FOLDER / "TranslatedObservations.jsonl"
+LANGUAGES = {"de": "German", "fr": "French", "es": "Spanish", "it": "Italian"}
 INTEGRATED = FOLDER / "IntegratedResearch.json"
 REGISTER = FOLDER / "Register.jsonl"
 DISTINCTIONS = FOLDER / "Distinctions.jsonl"
 RESEARCH = REPO / "Data/Identification/Research"
-READER = 1  # raise when describe.py reads the same text differently
+READER = 2  # raise when describe.py reads the same text differently
 RUNTIME_SCHEMA = 1
 
 COLOURS = {"black", "blue", "brown", "gray", "green", "olive", "orange", "red", "silver", "white", "yellow", "pink", "purple", "dark"}
 REGIONS = {"body", "head", "face", "eye", "mouth", "snout", "forehead", "chin", "cheek", "gill", "back", "belly", "side", "front", "rear", "dorsalFin", "pectoralFin",
-           "pelvicFin", "analFin", "fins", "tail", "tailBase"}
+           "pelvicFin", "analFin", "fins", "tail", "tailBase", "claws", "legs", "antennae", "arms", "mantleEdge"}
 FIN_REGIONS = {"dorsalFin", "pectoralFin", "pelvicFin", "analFin", "fins", "tail"}
 KINDS = {"stripes", "spots", "eyespot", "patches", "saddles", "net", "marks"}
 DIRECTIONS = {"vertical", "horizontal", "diagonal", "ring"}
@@ -85,6 +91,10 @@ FAMILIES = [{"red", "orange", "pink"}, {"brown", "olive", "dark", "black"}, {"gr
 MISSING_PARTS = {"sea urchin": FIN_REGIONS | {"tail", "tailBase", "snout", "forehead", "gill", "cheek"}, "sea star": FIN_REGIONS | {"tail", "tailBase", "snout", "head", "gill"},
                  "sea cucumber": FIN_REGIONS | {"tail", "tailBase", "gill", "cheek"}, "jellyfish": FIN_REGIONS | {"tail", "head", "gill"}, "octopus": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "tail"},
                  "turtle": {"dorsalFin", "analFin", "pelvicFin", "gill"}, "crustacean": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "gill"}}
+# The other way round: parts only these animals have.
+LIMBS = {"claws", "legs", "antennae", "arms", "mantleEdge"}
+LIMBS_OF = {"crustacean": {"claws", "legs", "antennae"}, "horseshoe crab": {"legs"}, "mollusk": {"antennae", "arms", "mantleEdge"}, "octopus": {"arms", "mantleEdge"}, "squid": {"arms"},
+            "jellyfish": {"arms"}, "sea cucumber": {"arms"}, "sea star": {"arms"}, "worm": {"arms"}}
 WANTED = {"colour": "Main body colour", "part_colour": "Colour of the tail, a fin or another part", "pattern": "A marking with its colour and place", "shape": "Body shape", "feature": "A feature of the anatomy",
           "life": "Behaviour or habitat beyond the reef"}
 
@@ -125,7 +135,7 @@ def select(records, options, register=None):
     if register and options.missing:
         chosen = [r for r in chosen if options.missing in register[r["id"]]["missing"]]
     if register and options.batch:
-        chosen = [r for r in chosen if options.batch in (register[r["id"]].get("batch"), register[r["id"]].get("articleBatch"))]
+        chosen = [r for r in chosen if options.batch in (register[r["id"]].get(b) for b in ("batch", "articleBatch", "keyBatch", "translatedBatch"))]
     return chosen
 
 
@@ -172,7 +182,7 @@ def stated(fields):
 def observation_rows(found):
     out = []
     for item in found:
-        row = {"kind": item["kind"], "form": item["stage"], "basis": "stated", "evidence": [{"field": item["field"], "span": item["span"], **({"references": item["references"]} if item["references"] else {})}]}
+        row = {"kind": item["kind"], "form": item["stage"], "basis": "stated", "evidence": [{"field": item["field"], "span": item["span"], **({"references": item["references"]} if item["references"] else {}), **item.get("source", {})}]}
         if item["kind"] == "colour":
             row.update(colours=item["colours"], region=item["place"], **({"edge": True} if item["edge"] else {}))
         elif item["kind"] == "pattern":
@@ -216,15 +226,23 @@ def joined_direction(rows):
     return [r for r in rows if r is not codes[0]]
 
 
+def wording(record, text):
+    """A lobster's or shrimp's "abdomen" and "telson" are the tail a diver sees, not a belly. The
+    words are swapped for others of the same length, so spans still fit the original."""
+    if text and "crustacean" in record["categories"]:
+        text = re.sub(r"\b(?:abdomen|telson|uropods|tail fan|pleon)\b", lambda m: "tail".ljust(len(m.group(0))), text, flags=re.I)
+    return text
+
+
 def damaged(text):
     return bool(re.search("\ufffd|Ã.|â€", text or ""))
 
 
-def mine_species(species_row, morph, ecology):
+def mine_species(species_row, morph, ecology, record=None):
     fields = {"morphdat.AddChars": morph.get("AddChars"), "morphdat.RemarkSex": morph.get("RemarkSex"), "species.Comments": species_row.get("Comments"),
               "ecology.AddRems": " ".join(str(e.get("AddRems") or "") for e in ecology) or None}
     broken = sorted(name for name, text in fields.items() if damaged(text))
-    fields = {name: text for name, text in fields.items() if text and name not in broken}
+    fields = {name: wording(record, text) if record else text for name, text in fields.items() if text and name not in broken}
     rows, skipped = stated(fields)
     return merged(joined_direction(merged(rows + coded(morph)))), skipped, sorted(fields), broken
 
@@ -268,7 +286,7 @@ def read_articles(options):
         for record in batch:
             article = max(texts[record["id"]], key=lambda a: (a["name"] == record["scientificName"], len(a["text"])))  # the accepted name first
             names = [article["title"], record["commonName"], record["scientificName"], *record["aliases"]]
-            found, skipped = describe.read_article(article["text"], names)
+            found, skipped = describe.read_article(wording(record, article["text"]), names)
             rows = observation_rows(found)
             for row in rows:
                 for evidence in row["evidence"]:
@@ -279,6 +297,75 @@ def read_articles(options):
                                   "release": "2023-06-01", "textDigest": hashlib.sha256(article["text"].encode()).hexdigest()[:16], "reader": READER, "batch": done.get(record["id"], {}).get("batch", name), "read": options.date,
                                   **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
         write_rows(ARTICLES, done, records)
+        print(f"{name}: {len(batch)} species, {total} observations")
+
+
+def tables_of(options):
+    import fetch
+    return fetch, fetch.load_manifest()
+
+
+def read_keys(options):
+    """FishBase's identification keys: every choice that leads to a species."""
+    fetch, manifest = tables_of(options)
+    records = catalogue()
+    done = {row["id"]: row for row in read_lines(KEYS)}
+    keys = {row["KeyCode"]: row for row in fetch.read_table(manifest, options.tables, "fb", "keys", ["KeyCode", "RefNo", "Description"], offline=True)}
+    couplets = fetch.read_table(manifest, options.tables, "fb", "keyquestions", ["KeyCode", "CoupleNum", "CouplePart", "Question", "NextCouple", "SpecCode"], offline=True)
+    codes = {source_key(r)[1]: r for r in records if (source_key(r) or ("",))[0] == "fb"}
+    steps = idkeys.statements(couplets, keys, codes)
+    pending = [r for r in pending_species(options, records, done) if source_key(r) and source_key(r)[0] == "fb" and source_key(r)[1] in steps]
+    if not pending:
+        print("Nothing to read: every selected species is done.")
+    for name, batch in batches(pending, options, done, "key"):
+        total = 0
+        for record in batch:
+            own = steps[source_key(record)[1]]
+            found, skipped = idkeys.read(own, {code: keys[code]["RefNo"] for code, *_ in own})
+            rows = merged(observation_rows(found))
+            total += len(rows)
+            done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": f"FishBase:Keys:{','.join(str(c) for c in sorted({code for code, *_ in own}))}", "release": manifest["servers"]["fb"]["release"],
+                                  "reader": READER, "batch": done.get(record["id"], {}).get("batch", name), "read": options.date, **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
+        write_rows(KEYS, done, records)
+        print(f"{name}: {len(batch)} species, {total} observations")
+    used = sorted({e["key"] for row in done.values() for o in row["observations"] for e in o["evidence"]})
+    if used:
+        KEY_TITLES.write_text(json.dumps({"source": "FishBase v26.06, table keys", "licence": "CC BY-NC 4.0", "url": "https://www.fishbase.se/keys/description.php?keycode=<key>",
+                                          "keys": {str(c): {"title": keys[c]["Description"], "reference": keys[c]["RefNo"]} for c in used}}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def read_translated(options):
+    """The German, French, Spanish and Italian articles that wikipedia.py kept, through gloss.py."""
+    records = catalogue()
+    texts = defaultdict(dict)
+    for language in LANGUAGES:
+        for part in sorted((options.cache / f"wikipedia-{language}").glob("*.jsonl")):
+            for article in map(json.loads, part.read_text(encoding="utf-8").splitlines()):
+                own = texts[article["id"]].get(language)
+                if own is None or len(article["text"]) > len(own["text"]):
+                    texts[article["id"]][language] = article
+    if not texts:
+        raise SystemExit("No articles. Run python3 Tools/Identification/wikipedia.py --language de first.")
+    done = {row["id"]: row for row in read_lines(TRANSLATED)}
+    pending = [r for r in pending_species(options, records, done) if r["id"] in texts]
+    if not pending:
+        print("Nothing to read: every selected species is done.")
+    for name, batch in batches(pending, options, done, "translated"):
+        total = 0
+        for record in batch:
+            rows, skipped, used = [], Counter(), []
+            for language, article in texts[record["id"]].items():
+                found, left = gloss.read_article(article["text"], language, [article["title"], record["scientificName"], *record["aliases"]], crustacean="crustacean" in record["categories"])
+                for item in found:
+                    item["source"] = {"article": article["title"], "language": language, "read": item.pop("read")}
+                rows += observation_rows(found)
+                skipped.update(left)
+                used.append({"language": language, "title": article["title"], "url": f"https://{language}.wikipedia.org/wiki/" + urllib.parse.quote(article["title"].replace(" ", "_")), "textDigest": hashlib.sha256(article["text"].encode()).hexdigest()[:16]})
+            rows = [r for r in merged(rows) if not row_errors(r, record)]  # a fish with claws is a wrong word, not a find
+            total += len(rows)
+            done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": "Wikipedia:" + ", ".join(f"{u['language']}:{u['title']}" for u in used), "articles": used, "release": "2023-06-01", "reader": READER,
+                                  "batch": done.get(record["id"], {}).get("batch", name), "read": options.date, **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
+        write_rows(TRANSLATED, {i: row for i, row in done.items() if row["observations"]}, records)
         print(f"{name}: {len(batch)} species, {total} observations")
 
 
@@ -313,7 +400,7 @@ def mine(options):
         total = 0
         for record in batch:
             key = source_key(record)
-            rows, skipped, fields, broken = mine_species(species_rows.get(key, {}), morphs.get(key, {}), ecologies.get(key, []))
+            rows, skipped, fields, broken = mine_species(species_rows.get(key, {}), morphs.get(key, {}), ecologies.get(key, []), record)
             total += len(rows)
             done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": f"{ {'fb': 'FishBase', 'slb': 'SeaLifeBase'}[key[0]]}:SpecCode:{key[1]}",
                                   "release": manifest["servers"][key[0]]["release"] if "servers" in manifest else manifest.get("release"), "reader": READER, "batch": done.get(record["id"], {}).get("batch", name), "read": options.date,
@@ -326,7 +413,7 @@ def mine(options):
 # ---------------------------------------------------------------- researched evidence
 
 VARIANTS = {"all": "main", "adult": "main", "juvenile": "juvenile", "male": "male", "female": "female", "initial_phase": "initialPhase", "terminal_phase": "terminalPhase"}
-PLACE_WORDS = {"tail edge": ("tail", True), "tail tips": ("tail", True), "tail fin": ("tail", False), "behind the head": ("gill", False), "behind head": ("gill", False), "behind the eye": ("gill", False), "tail base": ("tailBase", False),
+PLACE_WORDS = {"claw tips": ("claws", True), "mantle edge": ("mantleEdge", False), "tentacles": ("antennae", False), "gill cover": ("gill", False), "tail edge": ("tail", True), "tail tips": ("tail", True), "tail fin": ("tail", False), "behind the head": ("gill", False), "behind head": ("gill", False), "behind the eye": ("gill", False), "tail base": ("tailBase", False),
                "whole body": ("body", False), "through the eye": ("eye", False), "along the side": ("side", False), "fin edges": ("fins", True), "shell": ("body", False), "back fin": ("dorsalFin", False)}
 
 
@@ -394,6 +481,13 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def wikipedia_read(trait):
+    """Which Wikipedia a researched trait came from, if only from one: the same article read by a
+    machine and by a researcher is one source, not two."""
+    hosts = {match.group(1) if (match := re.match(r"https://(\w+)\.wikipedia\.(?:org|com)/", s.get("url") or "")) else None for s in trait["sources"]}
+    return {"wikipedia": hosts.pop()} if len(hosts) == 1 and None not in hosts else {}
+
+
 def integrated_research(names):
     """{species ID: rows} of researched files listed for integration, and what was refused and why."""
     listed = {row["file"]: row for row in json.loads(INTEGRATED.read_text())["files"]} if INTEGRATED.exists() else {}
@@ -413,7 +507,7 @@ def integrated_research(names):
             usable = trait["review"]["status"] == "accepted" or trait["review"]["status"] == "unreviewed" and trait["confidence"] in ("high", "medium") and not trait["conflicts"]
             if usable:
                 for row in researched_rows(trait):
-                    rows[evidence["speciesID"]].append({**row, "evidence": [{"research": path.name, "trait": n}]})
+                    rows[evidence["speciesID"]].append({**row, "evidence": [{"research": path.name, "trait": n, **wikipedia_read(trait)}]})
     refused += [(name, "the file is missing") for name in listed if not (RESEARCH / name).exists()]
     return {i: merged(r) for i, r in rows.items()}, refused
 
@@ -423,6 +517,54 @@ def integrated_research(names):
 def agree(a, b):
     a, b = set(a), set(b)
     return bool(a & b) or any(a & family and b & family for family in FAMILIES)
+
+
+def is_secondary(row):
+    """Read only from an identification key or through a glossary: it fills a gap or agrees, and
+    never outweighs a plain description of the species."""
+    return all("key" in e or "language" in e for e in row["evidence"])
+
+
+def set_aside(rows, record):
+    """(rows to use, secondary rows the search must not use).
+
+    A secondary colour goes when it contradicts the record or a plain description. A secondary
+    pattern goes when it says only that there are spots or stripes, or when a plain description
+    already gives the usual look's markings with their colour and has no such kind: what one
+    language calls a spot another calls a patch, and a loose word would blur a good record."""
+    says = defaultdict(list)
+    for text in audit_traits.free_features(record):
+        match = PART_STATEMENT.match(text.strip())
+        colours = [describe.COLOUR[w.lower()] for w in match.groups()[:2] if w and w.lower() in describe.COLOUR] if match else []
+        if colours:
+            says[("main", PART_WORDS[match.group(3).lower()])].append(colours)
+    if len(record["colors"]) == 1 and record["colors"][0].lower() in COLOURS:
+        says[("main", "body")].append([record["colors"][0].lower()])
+    plain = lambda row: row["kind"] == "colour" and not row.get("edge")
+    for row in rows:
+        if plain(row) and not is_secondary(row):
+            says[(row["form"], row["region"])].append(row["colours"])
+    markings = [r for r in rows if r["kind"] == "pattern" and r["form"] == "main" and not is_secondary(r)]
+    described = {r["pattern"] for r in markings} if any(r.get("colours") for r in markings) else None
+    features = {r["value"] for r in rows if r["kind"] == "feature" and not is_secondary(r)}
+    tails = {side: {r["value"] for r in rows if r["kind"] == "feature" and r["value"] in describe.TAILS and r["form"] != "juvenile" and is_secondary(r) == side} for side in (False, True)}
+    kept, aside = [], []
+    for row in rows:
+        out = False
+        if is_secondary(row) and plain(row):
+            out = not all(agree(row["colours"], own) for own in says.get((row["form"], row["region"]), []))
+        elif is_secondary(row) and row["kind"] == "pattern":
+            bare = not any(row.get(k) for k in ("colours", "region", "direction", "count"))
+            out = bare or bool(described) and row["form"] == "main" and row["pattern"] not in described
+        elif is_secondary(row) and row["kind"] == "feature":
+            out = OPPOSITE.get(row["value"]) in features
+        if row["kind"] == "feature" and row["value"] in describe.TAILS:
+            # The record's own tail shape stands. Otherwise the plain descriptions decide, then the others,
+            # and only if they give one shape. A young animal's tail is not the species'.
+            out = bool(record.get("tailShape")) or not FINNED & set(record["categories"]) or row["form"] == "juvenile" or not describe.one_tail(tails[False] or tails[True]) \
+                or is_secondary(row) and bool(tails[False])
+        (aside if out else kept).append(row)
+    return kept, aside
 
 
 def resolve(rows):
@@ -452,9 +594,16 @@ def resolve(rows):
 
 def both_sources(row):
     """FishBase and Wikipedia say exactly the same."""
-    return len({"article" in e for e in row["evidence"] if "research" not in e}) == 2
+    return len({"article" in e for e in row["evidence"] if "research" not in e and "key" not in e and "language" not in e}) == 2
 
 
+def source_count(row):
+    """How many separate sources say it. Each Wikipedia is one; so is each key."""
+    return len({f"wikipedia:{e['wikipedia']}" if "wikipedia" in e else f"research:{e['research']}" if "research" in e else f"key:{e['key']}" if "key" in e else f"wikipedia:{e.get('language', 'en')}" if "article" in e else "source" for e in row["evidence"]})
+
+
+FINNED = {"fish", "eel", "shark", "ray", "seahorse"}
+OPPOSITE = {"longSnout": "bluntHead", "bluntHead": "longSnout"}
 PART_WORDS = {"tail": "tail", "caudal fin": "tail", "tail base": "tailBase", "dorsal fin": "dorsalFin", "anal fin": "analFin", "pectoral fins": "pectoralFin", "pelvic fins": "pelvicFin", "fins": "fins", "head": "head", "snout": "snout",
               "belly": "belly", "back": "back"}
 PART_STATEMENT = re.compile(rf"^(\w+)(?: and (\w+))? ({'|'.join(PART_WORDS)})\.?$", re.I)
@@ -464,7 +613,7 @@ def superseded(record, rows):
     """Statements of the record that its own source contradicts: "Black tail" where the source has a
     black spot on the tail, or only a black edge. The first import kept the colour and the part
     and lost what joined them."""
-    main = [r for r in rows if r["form"] == "main"]
+    main = [r for r in rows if r["form"] == "main" and not is_secondary(r)]
     found = []
     for text in audit_traits.free_features(record):
         match = PART_STATEMENT.match(text.strip())
@@ -479,8 +628,19 @@ def superseded(record, rows):
     return found
 
 
+def says_less(a, b):
+    """Whether marking `a` is `b` with something left out: "stripes" beside "two black stripes"."""
+    if a is b or a["pattern"] != b["pattern"] or a.get("region") != b.get("region"):
+        return False
+    same = all(a.get(k) is None or a.get(k) == b.get(k) for k in ("direction", "count"))
+    weight = lambda r: (len(r.get("colours", [])), bool(r.get("direction")), bool(r.get("count")))
+    return same and (not a.get("colours") or set(a["colours"]) == set(b["colours"])) and weight(a) != weight(b)
+
+
 def runtime_forms(rows, record):
     """The app's form of a species' rows. Lists that only repeat the record are left out."""
+    patterns = [r for r in rows if r["kind"] == "pattern"]
+    rows = [r for r in rows if r["kind"] != "pattern" or not any(r["form"] == o["form"] and says_less(r, o) for o in patterns)]
     forms = defaultdict(lambda: defaultdict(list))
     for row in rows:
         form, kind = forms[row["form"]], row["kind"]
@@ -530,6 +690,8 @@ def assemble():
     names = {r["id"]: r["scientificName"] for r in records}
     mined = {row["id"]: row for row in read_lines(OBSERVATIONS)}
     articles = {row["id"]: row for row in read_lines(ARTICLES)}
+    key_rows = {row["id"]: row for row in read_lines(KEYS)}
+    translated = {row["id"]: row for row in read_lines(TRANSLATED)}
     researched, refused = integrated_research(names)
     waiting = defaultdict(list)
     listed = {row["file"] for row in json.loads(INTEGRATED.read_text())["files"]} if INTEGRATED.exists() else set()
@@ -540,18 +702,20 @@ def assemble():
     for record in sorted(records, key=lambda r: r["scientificName"]):
         own = mined.get(record["id"])
         article = articles.get(record["id"])
-        rows = merged(copy.deepcopy((own or {}).get("observations", []) + (article or {}).get("observations", []) + researched.get(record["id"], [])))
+        others = [row for row in (key_rows.get(record["id"]), translated.get(record["id"])) if row]
+        rows = merged(copy.deepcopy([o for row in (own, article, *others) if row for o in row["observations"]] + researched.get(record["id"], [])))
         rows = [r for r in rows if not row_errors(r, record)]  # one bad observation doesn't cost a species the rest
+        rows, aside = set_aside(rows, record)
         active, disputes = resolve(rows)
         looks[record["id"]] = active
         forms = runtime_forms(active, record)
         if forms:
             species[record["id"]] = forms
         counts = Counter(r["basis"] for r in rows)
-        sources = [row["source"] for row in (own, article) if row]
+        sources = [row["source"] for row in (own, article, *others) if row]
         before = missing(record, [])
         gaps = missing(record, active)
-        if not own and not article and not researched.get(record["id"]):
+        if not own and not article and not others and not researched.get(record["id"]):
             state = "not_researched" if source_key(record) else "record_only"
         elif researched.get(record["id"]):
             state = "researched"
@@ -560,9 +724,9 @@ def assemble():
         else:
             state = "source_says_nothing"
         register.append({"id": record["id"], "name": record["scientificName"], "family": audit_traits.group_name(record), "state": state, "level": level(record, active), "levelBefore": level(record, []),
-                         **({"batch": own["batch"]} if own else {}), **({"articleBatch": article["batch"]} if article else {}), "lastRead": max([row["read"] for row in (own, article) if row], default=None), "sources": sources,
-                         "observations": dict(sorted(counts.items())), "inBothSources": sum(both_sources(r) for r in rows), "forms": sorted({r["form"] for r in active} - {"main"}), "filled": [g for g in before if g not in gaps], "missing": gaps,
-                         **({"disputed": disputes} if disputes else {}), **({"superseded": wrong} if (wrong := superseded(record, active)) else {}), **({"leftOut": own["leftOut"]} if own and own.get("leftOut") else {}),
+                         **({"batch": own["batch"]} if own else {}), **({"articleBatch": article["batch"]} if article else {}), **({"keyBatch": key_rows[record["id"]]["batch"]} if record["id"] in key_rows else {}), **({"translatedBatch": translated[record["id"]]["batch"]} if record["id"] in translated else {}), "lastRead": max([row["read"] for row in (own, article, *others) if row], default=None), "sources": sources,
+                         "observations": dict(sorted(counts.items())), "inBothSources": sum(both_sources(r) for r in rows), "inSeveralSources": sum(source_count(r) > 1 for r in rows), "forms": sorted({r["form"] for r in active} - {"main"}), "filled": [g for g in before if g not in gaps], "missing": gaps,
+                         **({"disputed": disputes} if disputes else {}), **({"setAside": [in_words(r) for r in aside]} if aside else {}), **({"superseded": wrong} if (wrong := superseded(record, active)) else {}), **({"leftOut": own["leftOut"]} if own and own.get("leftOut") else {}),
                          **({"awaitingReview": waiting[record["id"]]} if record["id"] in waiting else {}), "integrated": bool(forms)})
     app = {"schemaVersion": RUNTIME_SCHEMA, "reader": READER, "note": "Made by Tools/Identification/enrich.py from Data/Identification. Don't edit.", "species": species}
     return app, register, refused, distinctions(records, looks)
@@ -637,7 +801,7 @@ def level(record, rows):
     has["pattern"] |= bool(patterns)
     has["pattern_located"] |= any(r.get("colours") or r.get("region") for r in patterns)
     has["body_shape"] |= any(r["kind"] == "shape" for r in main)
-    has["diagnostic_anatomy"] |= any(r["kind"] == "feature" for r in main)
+    has["diagnostic_anatomy"] |= any(r["kind"] == "feature" and r["value"] not in describe.TAILS for r in main)
     return audit_traits.completeness(has)
 
 
@@ -680,10 +844,11 @@ def row_errors(row, record):
         check(not unknown, f"colours {unknown} are unknown")
         check(region in REGIONS or region is None and kind == "pattern" or region == "listed", f"body part {region!r} is unknown")
         lacking = set().union(*(MISSING_PARTS.get(c, set()) for c in record["categories"])) if record["categories"] else set()
+        if region in LIMBS and not any(region in LIMBS_OF.get(c, ()) for c in record["categories"]): lacking.add(region)
         check(region not in lacking, f"a {record['categories'][0] if record['categories'] else 'animal'} has no {region}")
     if kind == "colour":
         check(bool(row.get("colours")), "it names no colour")
-        check(not row.get("edge") or region in FIN_REGIONS, f"an edge colour on {region}")
+        check(not row.get("edge") or region in FIN_REGIONS | {"claws"}, f"an edge colour on {region}")
     elif kind == "pattern":
         check(row.get("pattern") in KINDS, f"pattern {row.get('pattern')!r} is unknown")
         check(row.get("direction") in DIRECTIONS | {None}, f"direction {row.get('direction')!r} is unknown")
@@ -717,7 +882,7 @@ def validate_rows(records, mined):
         if record["scientificName"] != row["name"]: errors.append(f"{where}: the catalogue calls it {record['scientificName']}")
         key = source_key(record)
         expected = f"{ {'fb': 'FishBase', 'slb': 'SeaLifeBase'}[key[0]]}:SpecCode:{key[1]}" if key else None
-        if not str(row.get("source")).startswith("Wikipedia:") and row.get("source") != expected: errors.append(f"{where}: read from {row.get('source')}, but its record cites {expected}")
+        if not str(row.get("source")).startswith(("Wikipedia:", "FishBase:Keys:")) and row.get("source") != expected: errors.append(f"{where}: read from {row.get('source')}, but its record cites {expected}")
         if row.get("reader") != READER: errors.append(f"{where}: read by an older version of describe.py; run mine")
         known = set()
         for n, item in enumerate(row["observations"]):
@@ -736,8 +901,12 @@ def validate_rows(records, mined):
 def validate(options):
     records = catalogue()
     errors, warnings = validate_rows(records, read_lines(OBSERVATIONS))
-    more = validate_rows(records, read_lines(ARTICLES))
-    errors += more[0]; warnings += more[1]
+    for path in (ARTICLES, KEYS, TRANSLATED):
+        more = validate_rows(records, read_lines(path))
+        errors += more[0]; warnings += more[1]
+    titles = json.loads(KEY_TITLES.read_text(encoding="utf-8"))["keys"] if KEY_TITLES.exists() else {}
+    errors += [f"{row['name']}: key {e['key']} is not in {KEY_TITLES.name}" for row in read_lines(KEYS) for o in row["observations"] for e in o["evidence"] if str(e["key"]) not in titles]
+    errors += [f"{row['name']}: language {e['language']!r} is unknown" for row in read_lines(TRANSLATED) for o in row["observations"] for e in o["evidence"] if e["language"] not in LANGUAGES]
     names = {r["id"]: r["scientificName"] for r in records}
     ids = Counter(r["id"] for r in records)
     errors += [f"catalogue: {i} is used by {n} species" for i, n in ids.items() if n > 1]
@@ -798,12 +967,16 @@ def show(options):
     names = {r["id"]: r["scientificName"] for r in records}
     mined = {row["id"]: row for row in read_lines(OBSERVATIONS)}
     articles = {row["id"]: row for row in read_lines(ARTICLES)}
+    others = [{row["id"]: row for row in read_lines(path)} for path in (KEYS, TRANSLATED)]
     researched, _ = integrated_research(names)
     for record in select(records, options):
         print(f"{record['commonName']} ({record['scientificName']}) {record['id']}\n  record: {', '.join(record['colors']) or 'no colours'}; {', '.join(record['markings']) or 'no markings'}; {'; '.join(audit_traits.words(record)) or 'no features in words'}")
-        rows = merged(mined.get(record["id"], {}).get("observations", []) + articles.get(record["id"], {}).get("observations", []) + researched.get(record["id"], []))
+        rows = merged(mined.get(record["id"], {}).get("observations", []) + articles.get(record["id"], {}).get("observations", []) + [o for layer in others for o in layer.get(record["id"], {}).get("observations", [])] + researched.get(record["id"], []))
+        rows, aside = set_aside(rows, record)
         for row in rows:
-            print(f"  {row['basis']}: {in_words(row)}  <- {', '.join(dict.fromkeys(('Wikipedia ' if 'article' in e else '') + (e.get('field') or e['research']) for e in row['evidence']))}")
+            print(f"  {row['basis']}: {in_words(row)}  <- {', '.join(dict.fromkeys((LANGUAGES.get(e.get('language'), '') + ' Wikipedia ' if 'article' in e else '') + (e.get('field') or e['research']) for e in row['evidence']))}")
+        for row in aside:
+            print(f"  set aside, a plain description says otherwise or says it better: {in_words(row)}")
         for dispute in resolve(rows)[1]:
             print(f"  disputed: {dispute}")
 
@@ -826,20 +999,20 @@ def integrate(options):
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("mine", "articles", "build", "validate", "status", "show", "integrate"):
+    for name in ("mine", "articles", "keys", "translated", "build", "validate", "status", "show", "integrate"):
         command = commands.add_parser(name)
         if name == "integrate":
             command.add_argument("files", nargs="+", type=Path, help="files in Data/Identification/Research")
-        if name in ("mine", "articles", "status", "show"):
+        if name in ("mine", "articles", "keys", "translated", "status", "show"):
             for flag in ("--family", "--group", "--missing", "--batch"):
                 command.add_argument(flag, choices=sorted(WANTED) if flag == "--missing" else None)
             command.add_argument("--limit", type=int)
             command.add_argument("--species", action="append", default=[]) if name != "show" else command.add_argument("species", nargs="+")
-        if name == "mine":
+        if name in ("mine", "keys"):
             command.add_argument("--tables", type=Path, default=REPO / "Data/GlobalMarine/FishBase/cache", help="folder that fetch.py filled")
-        if name == "articles":
+        if name in ("articles", "translated"):
             command.add_argument("--cache", type=Path, default=REPO / "Data/Identification/cache", help="folder that wikipedia.py filled")
-        if name in ("mine", "articles"):
+        if name in ("mine", "articles", "keys", "translated"):
             command.add_argument("--again", action="store_true", help="read species again that are already done")
             command.add_argument("--batch-size", type=int, default=500)
             command.add_argument("--date", required=True, help="today, YYYY-MM-DD")
@@ -848,7 +1021,7 @@ def main(arguments=None):
         if name == "validate":
             command.add_argument("--all", action="store_true")
     options = parser.parse_args(arguments)
-    {"mine": mine, "articles": read_articles, "build": build, "validate": validate, "status": status, "show": show, "integrate": integrate}[options.command](options)
+    {"mine": mine, "articles": read_articles, "keys": read_keys, "translated": read_translated, "build": build, "validate": validate, "status": status, "show": show, "integrate": integrate}[options.command](options)
 
 
 if __name__ == "__main__":

@@ -53,6 +53,15 @@ final class MarineObservationParserTests: XCTestCase {
         XCTAssertTrue(parse("the computer crashed on the table").observations.filter { if case .habitat = $0.kind { return false }; return true }.isEmpty)
     }
 
+    func testLegsClawsFeelersAndArmsKeepTheirColour() {
+        assertReads("crab with blue claws", ["blue@claws", "claws"], not: ["blue@body"])
+        assertReads("small crab with red legs and a white body", ["red@legs", "white@body", "legs"], not: ["red@body"])
+        assertReads("shrimp with long white antennae", ["white@antennae", "antennae"], not: ["white@body"])
+        assertReads("brown octopus with blue arms", ["brown@body", "blue@arms"])
+        assertReads("a crab, its claws were bright blue", ["blue@claws"], not: ["blue@body"])
+        assertReads("a crab with no claws", ["!claws"])
+    }
+
     func testRepetitionAddsNothing() {
         XCTAssertEqual(parse("blue blue blue fish, really really blue").observations.count, parse("blue fish").observations.count)
         XCTAssertEqual(parse("spots spots spots and spots").observations.count, 1)

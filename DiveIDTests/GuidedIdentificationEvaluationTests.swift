@@ -121,6 +121,38 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
         }
     }
 
+    /// What every question can read about every species, exactly as the app reads it. Set
+    /// DIVEID_TOPIC_READINGS to write it for Tools/Identification/topic_coverage.py, and
+    /// DIVEID_TOPIC_EVIDENCE to read another evidence file ("none" for the records alone).
+    func testWhatEachQuestionKnowsAcrossTheCatalogue() async throws {
+        let environment = ProcessInfo.processInfo.environment
+        var pack = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global)
+        if let other = environment["DIVEID_TOPIC_EVIDENCE"] {
+            let evidence = other == "none" ? .none : try XCTUnwrap(SpeciesEnrichment(data: Data(contentsOf: URL(fileURLWithPath: other))))
+            pack = OfflineIdentificationPack(metadata: pack.metadata, profiles: pack.profiles, enrichment: evidence)
+        }
+        let index = SpeciesProfileIndex(pack: pack)
+        var topics: [String: [Int]] = [:]
+        for topic in RefinementTopic.allCases {
+            // -1: makes no sense for the animal. 0: not recorded. Otherwise the choices its record allows, one bit each.
+            topics[topic.rawValue] = index.profiles.map { profile in
+                let reading = TopicReading(topic, profile)
+                guard reading.isSuited else { return -1 }
+                return reading.trust < 0.5 ? 0 : (0..<16).reduce(0) { reading.shares[$1] > 0.001 ? $0 | 1 << $1 : $0 }
+            }
+            if environment["DIVEID_TOPIC_EVIDENCE"] == nil { XCTAssertTrue(topics[topic.rawValue]!.contains { $0 > 0 }, "\(topic) is recorded for no species") }
+        }
+        // A silent record is never a "no".
+        for topic in [RefinementTopic.claws, .antennae, .whiskers, .head, .snout, .spines] {
+            let no = 1 << (topic.choices.count - 1)
+            XCTAssertFalse(topics[topic.rawValue]!.contains(no), "\(topic): not mentioned was read as none")
+        }
+        guard let path = environment["DIVEID_TOPIC_READINGS"] else { return }
+        let report: [String: Any] = ["species": pack.profiles.map { $0.id.uuidString.lowercased() }, "topics": topics,
+                                     "questions": Dictionary(uniqueKeysWithValues: RefinementTopic.allCases.map { ($0.rawValue, $0.question) }), "order": RefinementTopic.allCases.map(\.rawValue)]
+        try JSONSerialization.data(withJSONObject: report, options: [.sortedKeys]).write(to: URL(fileURLWithPath: path))
+    }
+
     private static func text(_ outcome: Outcome) -> String {
         var lines = ["\(outcome.scenario.id) “\(outcome.scenario.description)” → \(outcome.scenario.species ?? "-") | start #\(outcome.initialRank.map(String.init) ?? "-") (of all \(outcome.initialPosition)) top \(outcome.initialTop) \(String(format: "%.2f", outcome.initialConfidence))"]
         lines += outcome.turns.map { "    \($0.prompt) \($0.answer)\($0.isWrong ? " (wrong)" : "") [\(String(format: "%.2f", $0.value)) bits, \(String(format: "%.0f", $0.plausible)) plausible] → #\($0.position) top \($0.top) \(String(format: "%.2f", $0.confidence)) (\($0.shown))" }

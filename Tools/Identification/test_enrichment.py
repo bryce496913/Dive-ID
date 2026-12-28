@@ -13,6 +13,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audit_traits as audit  # noqa: E402
 import describe  # noqa: E402
 import enrich  # noqa: E402
+import gloss  # noqa: E402
+import idkeys  # noqa: E402
+import topic_coverage  # noqa: E402
 import wikipedia  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -98,6 +101,171 @@ class ArticleTests(unittest.TestCase):
         self.assertIsNone(wikipedia.subject("Some worm", "Some worm is a parasite that infects Zanclus cornutus.", self.NAMES))
 
 
+class TranslatedTests(unittest.TestCase):
+    """Reading German, French, Spanish and Italian through the glossary."""
+
+    def read(self, text, language, **more):
+        text = "Testus piscis a.\n" + text  # an article's first sentence says what the animal is, and is skipped
+        return {enrich.in_words(row) for row in enrich.observation_rows([{**item, "source": {"article": "A", "language": language}} for item in gloss.read_article(text, language, **more)[0]])}
+
+    def test_the_same_statement_in_four_languages(self):
+        for language, text in {"de": "Der Körper ist blau. Die Schwanzflosse ist gelb.", "fr": "Le corps est bleu. La nageoire caudale est jaune.", "es": "El cuerpo es azul. La aleta caudal es amarilla.",
+                               "it": "Il corpo è blu. La pinna caudale è gialla."}.items():
+            self.assertLessEqual({"body: blue", "tail: yellow"}, self.read(text, language), language)
+
+    def test_an_unknown_word_makes_nothing(self):
+        self.assertEqual(self.read("Der Fisch hat eine Quietscheente auf dem Kopf.", "de"), set())
+
+    def test_what_is_denied_is_not_recorded(self):
+        for language, text in {"de": "Der Körper hat keine schwarzen Streifen.", "fr": "Le corps est sans rayures noires.", "es": "El cuerpo no tiene rayas negras."}.items():
+            self.assertFalse(any("stripes" in x for x in self.read(text, language)), text)
+        self.assertTrue(any("black stripes" in x for x in self.read("Der Körper hat schwarze Streifen.", "de")))
+
+    def test_young_animals_keep_their_own_colours(self):
+        self.assertEqual(self.read("Les subadultes sont bleus avec une queue jaune.", "fr"), {"[juvenile] body: blue", "[juvenile] tail: yellow"})
+        self.assertEqual(self.read("Negli esemplari giovanili le fasce sono arancioni; sulle pinne sono presenti macchie nere.", "it") & {"black spots on fins", "black patches on fins"}, set())
+        self.assertEqual(self.read("Les jeunes sont noirs, alors que les adultes ont une queue jaune.", "fr") & {"tail: yellow"}, {"tail: yellow"})
+
+    def test_a_missing_horn_and_a_broad_snout_are_not_features(self):
+        self.assertEqual(self.read("Se identifica por la ausencia de cuerno en la frente.", "es"), set())
+        self.assertEqual(self.read("Er hat eine mehr breite als lange Schnauze.", "de"), set())
+        self.assertEqual(self.read("El hocico es largo.", "es"), {"feature: longSnout"})
+
+    def test_spans_point_at_the_original_words(self):
+        text = "Testus piscis a.\nDer Körper ist blau. Die Schwanzflosse ist gelb."
+        found = gloss.read_article(text, "de")[0]
+        self.assertEqual(len(found), 2)
+        for item in found:
+            start, end = item["span"]
+            self.assertTrue({"blue": "blau", "yellow": "gelb"}[item["colours"][0]] in text[start:end], text[start:end])
+
+
+class KeyTests(unittest.TestCase):
+    ROWS = [{"KeyCode": 5, "CoupleNum": 1, "CouplePart": "a", "Question": "Caudal fin yellow", "NextCouple": 2, "SpecCode": None}, {"KeyCode": 5, "CoupleNum": 1, "CouplePart": "b", "Question": "Caudal fin black", "NextCouple": None, "SpecCode": 8},
+            {"KeyCode": 5, "CoupleNum": 2, "CouplePart": "a", "Question": "Body with three black bars", "NextCouple": None, "SpecCode": 7}]
+
+    def steps(self, title="Key to the adults", rows=None):
+        return idkeys.statements(rows or self.ROWS, {5: {"Description": title}}, {7, 8})
+
+    def test_a_species_has_what_its_choice_and_the_ones_before_say(self):
+        found = {enrich.in_words(row) for row in enrich.observation_rows(idkeys.read(self.steps()[7], {5: 1})[0])}
+        self.assertIn("tail: yellow", found)
+        self.assertTrue(any("black stripes" in x for x in found), found)
+        self.assertEqual({enrich.in_words(row) for row in enrich.observation_rows(idkeys.read(self.steps()[8], {5: 1})[0])}, {"tail: black"})
+
+    def test_keys_to_larvae_and_hedged_choices_are_left_out(self):
+        self.assertEqual(self.steps("Key to the larvae of the genus"), {})
+        self.assertEqual(idkeys.read([(5, "1a", 1, "Caudal fin usually yellow")], {})[0], [])
+        self.assertEqual(idkeys.read([(5, "1a", 0, "Black spot present or absent")], {})[0], [])
+
+    def test_a_range_and_a_distance_in_spots_say_nothing(self):
+        for text in ("Snout short to very long, thick", "Dark spots separated by more than 2 spot diameters", "Swimbladder with 3 short horn-like extensions", "Naked area extending as a pair of horns, 1 on each side of midline"):
+            self.assertEqual(idkeys.read([(5, "1a", 0, text)], {})[0], [], text)
+
+
+class SecondaryTests(unittest.TestCase):
+    """Keys and translated articles fill gaps; they never outweigh a plain description."""
+
+    def key(self, row):
+        return {**row, "evidence": [{"field": "key", "span": [0, 5], "key": 5, "couplet": "1a"}]}
+
+    def kept(self, *rows, of=None):
+        return [enrich.in_words(r) for r in enrich.set_aside(list(rows), of or record())[0]]
+
+    def test_a_contradicting_colour_is_set_aside_and_a_new_part_is_kept(self):
+        self.assertEqual(self.kept(colour(["blue"], "tail"), self.key(colour(["yellow"], "tail")), self.key(colour(["red"], "head"))), ["tail: blue", "head: red"])
+        self.assertEqual(self.kept(self.key(colour(["yellow"], "tail")), of=record(distinguishingFeatures=["Black tail."])), [])
+
+    def test_a_bare_marking_says_nothing(self):
+        self.assertEqual(self.kept(self.key(pattern("spots", colours=[]))), [])
+        self.assertEqual(self.kept(self.key(pattern("spots", colours=["red"]))), ["red spots"])
+
+    def test_a_described_look_gets_no_new_kind_of_marking_from_a_loose_word(self):
+        self.assertEqual(self.kept(pattern("patches", colours=["black"]), self.key(pattern("spots", colours=["black"])), self.key(pattern("patches", colours=["black"], region="side"))), ["black patches", "black patches on side"])
+        self.assertEqual(self.kept(pattern("patches", colours=["black"]), self.key(pattern("spots", form="juvenile", colours=["black"]))), ["black patches", "[juvenile] black spots"])
+        self.assertEqual(len(self.kept(pattern("patches", colours=["black"]), pattern("spots", colours=["black"]))), 2, "plain descriptions are never set aside")
+
+    def test_a_long_snout_from_a_key_loses_to_a_blunt_head(self):
+        feature = lambda value: {"kind": "feature", "value": value, "form": "main", "basis": "stated", "evidence": [{"field": "species.Comments", "span": [0, 5]}]}
+        self.assertEqual(self.kept(feature("bluntHead"), self.key(feature("longSnout"))), ["feature: bluntHead"])
+        self.assertEqual(len(self.kept(self.key(feature("longSnout")))), 1)
+
+    def test_one_article_read_twice_is_one_source(self):
+        german = {"field": "Beschreibung", "span": [0, 5], "article": "A", "language": "de"}
+        by_hand = enrich.wikipedia_read({"sources": [{"url": "https://de.wikipedia.org/wiki/A"}]})
+        self.assertEqual(by_hand, {"wikipedia": "de"})
+        self.assertEqual(enrich.source_count({"evidence": [german, {"research": "x.json", "trait": 0, **by_hand}]}), 1)
+        self.assertEqual(enrich.wikipedia_read({"sources": [{"url": "https://de.wikipedia.org/wiki/A"}, {"url": "https://australian.museum/a"}]}), {})
+
+
+class TailTests(unittest.TestCase):
+    def read(self, text):
+        return {o["value"] for o in describe.read({"morphdat.AddChars": text})[0] if o["kind"] == "feature"}
+
+    def test_the_outline_of_the_tail_is_read(self):
+        self.assertEqual(self.read("Caudal fin deeply forked."), {"forkedTail"})
+        self.assertEqual(self.read("Rounded caudal fin (Ref. 1)."), {"roundedTail"})
+        self.assertEqual(self.read("Caudal fin slightly emarginate; scales large."), {"crescentTail"})
+
+    def test_lobes_spots_ranges_and_denials_are_not_the_outline(self):
+        for text in ("Rounded caudal fin lobes.", "Caudal fin lobes pointed.", "Caudal fin with a rounded black spot.", "Caudal fin rounded to slightly emarginate.", "Tail not forked."):
+            self.assertEqual(self.read(text), set(), text)
+
+    def test_the_record_and_agreement_decide(self):
+        tail = lambda value, field="species.Comments": {"kind": "feature", "value": value, "form": "main", "basis": "stated", "evidence": [{"field": field, "span": [0, 5]}]}
+        kept = lambda rows, **changes: [r["value"] for r in enrich.set_aside(rows, {**record(), **changes})[0]]
+        fish = {"tailShape": None, "categories": ["fish"]}
+        self.assertEqual(kept([tail("roundedTail")], **fish), ["roundedTail"])
+        self.assertEqual(kept([tail("roundedTail"), tail("forkedTail")], **fish), [])
+        self.assertEqual(kept([tail("roundedTail")], **{**fish, "tailShape": "forked"}), [])
+        self.assertEqual(kept([tail("roundedTail")], **{**fish, "categories": ["squid"]}), [])
+
+
+class LimbTests(unittest.TestCase):
+    def test_claws_legs_and_arms_keep_their_colour(self):
+        self.assertIn("claws: blue", said("Claws blue."))
+        self.assertIn("legs: red", said("Walking legs red."))
+        self.assertIn("arms: white", said("Arms white."))
+        self.assertFalse(any(x.startswith("body") for x in said("Claws blue.")))
+
+    def test_only_an_animal_that_has_the_part_gets_it(self):
+        crab = record(categories=["crustacean"])
+        self.assertEqual(enrich.row_errors(colour(["blue"], "claws"), crab), [])
+        self.assertEqual(enrich.row_errors(colour(["black"], "claws", edge=True), crab), [])
+        self.assertTrue(any("has no claws" in e for e in enrich.row_errors(colour(["blue"], "claws"), record())))
+        self.assertTrue(any("has no arms" in e for e in enrich.row_errors(colour(["blue"], "arms"), crab)))
+
+    def test_markings_on_the_head_and_body_are_not_the_heads_alone(self):
+        found = said("Dark spots on head and body.")
+        self.assertIn("dark spots", found)
+        self.assertNotIn("dark spots on head", found)
+
+
+class TopicCoverageTests(unittest.TestCase):
+    def readings(self):
+        return {"species": ["a", "b", "c", "d"], "order": ["markings", "stripeColor", "claws"], "questions": {"markings": "M?", "stripeColor": "S?", "claws": "C?"},
+                "topics": {"markings": [1, 2, 0, 1], "stripeColor": [4, 0, 0, 0], "claws": [-1, -1, 0, 1]}}
+
+    def test_unknown_inapplicable_and_recorded_are_told_apart(self):
+        state = topic_coverage.states(self.readings())
+        self.assertEqual(state["markings"], {"a": 1, "b": 2, "c": "unknown", "d": 1})
+        self.assertEqual(state["stripeColor"], {"a": 4, "b": "inapplicable", "c": "inapplicable", "d": "unknown"}, "a stripe's colour is asked only of a striped animal")
+        self.assertEqual(state["claws"], {"a": "inapplicable", "b": "inapplicable", "c": "unknown", "d": 1})
+
+    def test_a_question_divides_only_those_that_cannot_answer_alike(self):
+        self.assertEqual(topic_coverage.separated_share([1, 1, 2]), 0.6667)
+        self.assertEqual(topic_coverage.separated_share([1, 3, 2]), 0.3333)
+
+    def test_the_report_counts(self):
+        records = [record(n, categories=["crustacean"]) | {"id": i} for n, i in enumerate("abcd")]
+        guided = {"scenarios": [{"species": "x", "initial": {"positionAmongAll": 9}, "questions": [{"topic": "markings", "answer": "Spots", "positionAmongAll": 3}, {"topic": "claws", "answer": "Not sure", "positionAmongAll": 3}]}]}
+        rows = topic_coverage.cover(self.readings(), self.readings(), None, guided, records, [{"id": "c", "awaitingReview": ["f"]}], [("a", "b"), ("a", "d")])
+        self.assertEqual((rows[0]["eligible"], rows[0]["recorded"], rows[0]["unknown"], rows[0]["awaitingReview"]), (4, 3, 1, 1))
+        self.assertEqual((rows[0]["lookAlikesCompared"], rows[0]["lookAlikesSeparated"]), (2, 1))
+        self.assertEqual(rows[0]["evaluation"], {"asked": 1, "answered": 1, "movedUp": 1, "movedDown": 0})
+        self.assertEqual(rows[2]["evaluation"]["answered"], 0)
+
+
 class ResolvingTests(unittest.TestCase):
     def test_the_same_statement_twice_counts_once_and_keeps_both_sources(self):
         rows = enrich.merged([colour(["blue"]), {**colour(["blue"]), "evidence": [{"field": "opening", "span": [1, 9], "article": "A"}]}])
@@ -161,7 +329,7 @@ class BuildTests(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
         (self.root / "Research").mkdir()
-        paths = {name: self.root / f"{name}.json" for name in ("CATALOGUE", "RUNTIME", "OBSERVATIONS", "ARTICLES", "INTEGRATED", "REGISTER", "DISTINCTIONS")}
+        paths = {name: self.root / f"{name}.json" for name in ("CATALOGUE", "RUNTIME", "OBSERVATIONS", "ARTICLES", "INTEGRATED", "REGISTER", "DISTINCTIONS", "KEYS", "TRANSLATED")}
         patch = mock.patch.multiple(enrich, FOLDER=self.root, RESEARCH=self.root / "Research", **paths)
         patch.start()
         self.addCleanup(patch.stop)
