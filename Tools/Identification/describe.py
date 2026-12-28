@@ -643,6 +643,9 @@ def read_clause(words):
     return out
 
 
+DISC = r"(?:dis[ck]s?|pectoral fin dis[ck])"
+ANGULAR = r"(?:diamond(?: shaped)?|rhomb\w*|rhomboid\w*|kite shaped|lozenge(?: shaped)?|quadrangular)"
+CIRCULAR = r"(?:(?:sub)?circular|round|rounded|oval|ovoid|oblong)"
 FEATURES = [
     ("streamer", r"(?!.*\b(?:slightly|moderately|somewhat|short)\b[^,]{0,12}\b(?:filament\w*|prolonged|produced|elongated?)\b)(?:dorsal|caudal|tail|anal|soft|spine|spines|ray|rays|lobes?|fin)\b[^,]{0,40}\b(?:filamentous|filaments?|prolonged|produced|thread ?like|very elongated?)\b|(?<!slightly )(?<!moderately )(?<!somewhat )\b(?:filamentous|prolonged|thread ?like|trailing|greatly elongated?|very long)\b[^,]{0,24}\b(?:dorsal|caudal|tail|anal|spines?|rays?|lobes?|filaments?)\b"),
     ("humpHead", r"\b(?:hump|bump|bulbous|bulge)\b[^,]{0,24}\b(?:head|forehead|nape|snout)\b|\b(?:head|forehead|nape)\b[^,]{0,16}\b(?:hump|bump|bulbous|humped)\b"),
@@ -658,6 +661,26 @@ FEATURES = [
     ("projectingJaw", r"\b(?:projecting|protruding)\s+lower\s+jaw\b|\blower\s+jaw\s+(?:strongly\s+)?(?:projecting|protruding)\b"),
     ("barbels", r"\b(?:pairs? of|two|one|long|chin|maxillary|with)\s+(?:\w+\s+)?barbels?\b"),
     ("bluntHead", r"\b(?:blunt|steep)\s+(?:head|snout|forehead)\b|\bhead\s+(?:very\s+)?blunt\b"),
+    # Rays: the outline of the disc, the tail and the head.
+    ("diamondDisc", rf"\b{ANGULAR}\b[^,]{{0,30}}\b{DISC}\b|\b{DISC}\b[^,\d]{{0,30}}\b{ANGULAR}\b"),
+    ("roundDisc", rf"\b{CIRCULAR}\b(?! (?:corners?|edges?|margins?|tips?|snout|apices|angles?))[^,]{{0,16}}\b{DISC}\b|\b{DISC}\b (?:(?:is|nearly|almost|roughly|about|thick|thickened|fleshy|flattened|and) )*{CIRCULAR}\b(?! (?:corners?|edges?|margins?|tips?|outer))"),
+    ("wideDisc", rf"\b{DISC}\b[^,]{{0,20}}\b(?:much wider|much broader|extremely wide|very wide|very broad|twice as (?:wide|broad)|(?:one and a half|1\.5|two|2) times (?:as |wider|broader))|\b(?:disc|disk|body|rays?|species) [^,]{0,20}\b(?:much|far|about twice|nearly twice|over twice|almost twice|twice) (?:wider|broader|as wide|as broad) (?:than|as) (?:it is )?long\b"),
+    ("shortTail", r"\b(?:very |relatively |rather |extremely )?short (?:(?:slender|thin|thick|stout|and|filamentous) )*tail\b(?! (?:fin|lobe|stem|spine))|\btail (?:(?:is|very|relatively|rather|extremely) )*short\b"),
+    ("tailFlap", r"\b(?:ventral|dorsal|cutaneous|skin|tail|caudal|membranous|deep|broad|flag ?like|black|high|low)\s+(?:fin ?)?folds?\b|\btail\b[^,]{0,30}\b(?:fin ?folds?|flag)\b"),
+    ("thorny", r"\b(?<!small )(?<!few )(?<!tiny )(?:thorns?|thorny|bucklers?|spear shaped tubercles|large tubercles|enlarged (?:thorn ?like )?denticles)\b"),
+    ("projectingHead", r"\bhead\b[^,]{0,16}\b(?:protrud\w+|projecting|projects|distinct from) (?:\w+ ){0,3}disc\b|\b(?:protruding|projecting) (?:snout|head)\b"),
+    # Sharks: the two back fins beside each other.
+    ("equalDorsals", r"\bdorsal fins?\b[^,]{0,30}\b(?:(?:of |about |nearly |almost |roughly |approximately |the |a )*(?:equal|similar|same)(?:ly)?(?: in)? sized?(?! as anal)|equal in size|(?:nearly|almost|about|as) (?:as )?large as (?:the )?first)\b|\b(?:equal|similar|equally|similarly) (?:sized )?dorsal fins\b"),
+    ("smallSecondDorsal", r"\bsecond dorsal(?: fin)?\b[^,]{0,14}\b(?:much smaller|very small|tiny|minute|far smaller)\b|\b(?:tiny|minute|very small) second dorsal\b"),
+    # Animals that aren't fish.
+    ("transparent", r"(?<!fin )(?<!fins )\b(?:transparent|translucent|see ?through|glassy)\b(?! (?:fins?|margins?|edges?|membranes?|window|areas?|patch|larva\w*|eggs?|tips?|when young|secondary|cornea|papillae|skin))"),
+    ("decorated", r"\b(?:decorates?|decorating|decorated) (?:itself|themselves|shells?|carapaces?|body|bodies|with)\b|\b(?:covers?|camouflages?) (?:itself|themselves|shells?|carapaces?|body|bodies|backs?) (?:\w+ )?with\b"),
+    ("paddleLegs", r"\b(?:paddle ?(?:like|shaped)?|paddles|oar ?like|swimming legs?|swimmerets? shaped)\b(?! (?:tail|fins?|snout))|\blast (?:pair of )?(?:walking )?legs? (?:are |is )?(?:flattened|flat)\b"),
+    ("longLegs", r"\b(?:very |extremely |rather )?long (?:(?:slender|thin|spindly|spiny|walking|and) )*legs\b|\blegs (?:(?:are|is|very|extremely|and|slender|thin) )*long\b"),
+    ("longClaws", r"\b(?:very |extremely )?(?:long|elongated?) (?:(?:slender|thin|narrow|spiny|and) )*(?:claws|chelae|chelipeds|pincers)\b|\b(?:claws|chelae|chelipeds|pincers) (?:(?:are|very|extremely|and|narrow|slender) )*(?:long|elongated?)\b"),
+    ("stalkedEyes", r"\b(?:long|stalked|tall) (?:eye ?stalks?|eyes)\b|\beyes? (?:(?:are|on|very|at|the|end|of) )*(?:long |tall )?stalks?\b"),
+    ("bumpySkin", r"\b(?:warts?|warty|papillae|papillate|tubercles|tuberculate|teats|wrinkled|knobbly|bumpy|rugose)\b"),
+    ("fringeFin", r"\bfins?\b[^,]{0,40}\b(?:entire|whole|full|almost (?:the )?(?:entire|whole)|nearly (?:the )?(?:entire|whole)) (?:length of (?:the )?)?mantle\b|\bfins?\b[^,]{0,24}\b(?:surround\w*|encircl\w*|run\w* along|extend\w* (?:along|around))\b[^,]{0,20}\bmantle\b"),
     ("tailSpine", r"\b(?:lancet|scalpel)\s?like\s+spine\b|\bspines?\s+on\s+(?:each side of\s+)?(?:the\s+)?caudal\s+peduncle\b|\bpeduncular\s+(?:spines?|plates?|bucklers?)\b"),
 ]
 # The outline of the tail fin: "caudal fin deeply forked", "a rounded tail". Not its lobes, corners or spots,
@@ -672,19 +695,28 @@ ALIKE_TAILS = [{"forkedTail", "crescentTail"}, {"crescentTail", "squareTail"}]
 FEATURES = [(name, re.compile(pattern)) for name, pattern in [*FEATURES, *TAILS.items()]]
 
 
+# What a word means depends on the animal: a ray's "short tail" isn't a fish's, and a fish's "tubercles"
+# are not a sea cucumber's. A reading outside these animals is dropped.
+SHELLFISH = {"crustacean", "mollusk", "octopus", "squid", "sea cucumber", "jellyfish", "sea star", "sea urchin", "worm", "sea squirt", "horseshoe crab"}
+FEATURES_OF = {**{name: {"ray"} for name in ("diamondDisc", "roundDisc", "wideDisc", "shortTail", "tailFlap", "projectingHead")}, "thorny": {"ray", "shark"},
+               "equalDorsals": {"shark"}, "smallSecondDorsal": {"shark"}, "transparent": SHELLFISH, "bumpySkin": {"octopus", "sea cucumber"},
+               **{name: {"crustacean", "horseshoe crab"} for name in ("decorated", "paddleLegs", "longLegs", "longClaws", "stalkedEyes")}, "fringeFin": {"squid", "mollusk"}}
+FEATURES_OF["decorated"] = {"crustacean", "sea urchin"}
+
+
 def one_tail(found):
     return len(found) < 2 or any(set(found) <= pair for pair in ALIKE_TAILS)
 
 
 LIVES = [
-    ("behaviour", "hiding", r"\b(?:crevices?|under ledges|beneath ledges|ledges|overhangs?|in (?:small |large )?(?:holes|caves)|caves?|caverns?|hides?|hiding|takes? (?:shelter|refuge)|shelters?|sheltering|secretive|retreats?)\b"),
+    ("behaviour", "hiding", r"\b(?:crevices?|under ledges|beneath ledges|ledges|overhangs?|in (?:small |large )?(?:holes|caves)|caves|caverns?|hides?(?= (?:in|under|among|amongst|beneath|within|by|during|inside|between|behind|itself|when|at))|hiding|takes? (?:shelter|refuge)|shelters?(?= (?:in|under|among|amongst|beneath|within|by|during|inside|between|behind))|sheltering|secretive|retreats? (?:in|to|under|into))\b"),
     ("behaviour", "burrowing", r"\b(?:burrows?|burrowing|bur(?:y|ies|ied) (?:itself|themselves|in)|buried)\b"),
     ("behaviour", "resting", r"\brests?\s+(?:on|upon|in|under|motionless)\b|\bresting\s+(?:on|in|under)\b|\blies?\s+(?:motionless|on the|on sand)\b"),
     ("behaviour", "perching", r"\bperch(?:es|ed|ing)?\b"), ("behaviour", "hovering", r"\bhover(?:s|ing)?\b"),
-    ("behaviour", "schooling", r"\b(?:schools?|schooling|shoals?|large groups|aggregations?|gregarious)\b"), ("behaviour", "pairs", r"\bin pairs\b|\bpairs?\b(?! of)"),
+    ("behaviour", "schooling", r"\b(?:schools?|schooling|shoals?|large groups|aggregations?|gregarious)\b"), ("behaviour", "pairs", r"\b(?:in|as|monogamous|swims? in|form|forms|forming) (?:\w+ )?pairs\b|\bin a pair\b"),
     ("behaviour", "solitary", r"\b(?:solitary|singly)\b"), ("behaviour", "cleaning", r"\bcleaner\b|\bcleaning stations?\b|\bcleans (?:other|larger)\b"),
     ("behaviour", "camouflage", r"\b(?:camouflaged?|well camouflaged|cryptic|resembl\w+ (?:a )?(?:rock|leaf|leaves|algae|seaweed))\b"),
-    ("behaviour", "vertical", r"\b(?:head down|head up|vertical position|vertically)\b"), ("behaviour", "mouthbrooding", r"\bmouth ?brood\w*\b|\boral brood\w*\b|\bincubat\w+ (?:the )?eggs in (?:the|his|its|their) mouth"),
+    ("behaviour", "vertical", r"\b(?:head down|head up|(?:vertical|upright) (?:position|posture)|(?:swims?|hangs?|drifts?|floats?|stands?|hovers?) (?:\w+ )?vertically)\b"), ("behaviour", "mouthbrooding", r"\bmouth ?brood\w*\b|\boral brood\w*\b|\bincubat\w+ (?:the )?eggs in (?:the|his|its|their) mouth"),
     ("behaviour", "digging", r"\b(?:sifts?|sifting|digs?|digging|rooting|rummag\w+)\b"), ("behaviour", "grazing", r"\b(?:grazes?|grazing|scrap(?:es|ing))\b"),
     ("behaviour", "mound", r"\bmounds?\b"), ("behaviour", "crawling", r"\b(?:walks?|crawls?)\b"),
     ("habitat", "sand", r"\bsand(?:y)?\b"), ("habitat", "rubble", r"\brubble\b"), ("habitat", "mud", r"\b(?:mud|muddy|silt|silty)\b"), ("habitat", "rock", r"\b(?:rocky|rocks|boulders?)\b"),
