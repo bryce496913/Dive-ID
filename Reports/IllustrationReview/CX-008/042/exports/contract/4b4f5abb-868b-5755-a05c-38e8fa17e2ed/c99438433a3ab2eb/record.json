@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4b4f5abb-868b-5755-a05c-38e8fa17e2ed",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b4f5abb-868b-5755-a05c-38e8fa17e2ed",
+    "assetID": "illus:4b4f5abb-868b-5755-a05c-38e8fa17e2ed:adult:lateral",
+    "scientificName": "Paracheilinus cyaneus",
+    "commonName": "Blue flasherwrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/4b4f5abb-868b-5755-a05c-38e8fa17e2ed/native.png",
+    "nativeSHA256": "b2776f2f3623b220bacfd665ae415dac4484f7dd00bd3112752d72e26b9cbd00",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail lacks rounded central fan visible in reference. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/4b4f5abb-868b-5755-a05c-38e8fa17e2ed/generation.json",
+    "generationSHA256": "e0b96aa81ef53d13aa9a29f23b917be28f36278ce1b28942ea658373719e6c68",
+    "origin": "Reports/IllustrationReview/CX-008/042/4b4f5abb-868b-5755-a05c-38e8fa17e2ed/generation.json",
+    "originSHA256": "e0b96aa81ef53d13aa9a29f23b917be28f36278ce1b28942ea658373719e6c68"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c99438433a3ab2ebe0a60f9b45dfbe1ac2e77c02b7c3a6c06d42eae845b2ba1e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1801,
+      866
+    ],
+    "pad": 89
+  },
+  "width": 1024,
+  "height": 540,
+  "path": "display/4b4f5abb-868b-5755-a05c-38e8fa17e2ed-illus-adult-lateral-r1.webp",
+  "bytes": 128228,
+  "format": "webp",
+  "sha256": "fb451ae2183cf49b76b0c8f52e162231231f3ddc63dfb85c1f45973ed504878e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          494
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8296296296296296
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          57,
+          976,
+          485
+        ],
+        "margins": [
+          63,
+          57,
+          48,
+          55
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7925925925925926
+        ],
+        "centerOffset": [
+          7.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          58,
+          973,
+          484
+        ],
+        "margins": [
+          63,
+          58,
+          51,
+          56
+        ],
+        "occupancy": [
+          0.888671875,
+          0.7888888888888889
+        ],
+        "centerOffset": [
+          6.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 206,
+    "outsideLargest": 1650,
+    "enclosedTransparent": 12399,
+    "faint": 23931,
+    "possibleMatte": 16172
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5719,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:28.614002+00:00"
+}

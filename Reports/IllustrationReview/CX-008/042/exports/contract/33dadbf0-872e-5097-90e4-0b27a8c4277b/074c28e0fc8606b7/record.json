@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "33dadbf0-872e-5097-90e4-0b27a8c4277b",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "33dadbf0-872e-5097-90e4-0b27a8c4277b",
+    "assetID": "illus:33dadbf0-872e-5097-90e4-0b27a8c4277b:adult:lateral",
+    "scientificName": "Oxycheilinus arenatus",
+    "commonName": "Speckled maori wrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/33dadbf0-872e-5097-90e4-0b27a8c4277b/native.png",
+    "nativeSHA256": "638390c8b464ea7d2ffccd4b4e96284f343c593db31ed238bc91dcae13fa81f3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify spot regularity and tail width. Red stronger than in archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/33dadbf0-872e-5097-90e4-0b27a8c4277b/generation.json",
+    "generationSHA256": "b8ea2790f1c97f5a409a5fad4d31bbac0c31ffd6864460e4505648428b15a8c2",
+    "origin": "Reports/IllustrationReview/CX-008/042/33dadbf0-872e-5097-90e4-0b27a8c4277b/generation.json",
+    "originSHA256": "b8ea2790f1c97f5a409a5fad4d31bbac0c31ffd6864460e4505648428b15a8c2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "074c28e0fc8606b782cd89a12f4232042d5a53bff71b8aaedcaa682d5f22b3fb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1917,
+      820
+    ],
+    "pad": 95
+  },
+  "width": 256,
+  "height": 121,
+  "path": "thumbnails/33dadbf0-872e-5097-90e4-0b27a8c4277b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13510,
+  "format": "webp",
+  "sha256": "331bcf8ccd65cd47a678c935cc6e1a41d8e7ee83473253658c11a851af477f0f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          245,
+          109
+        ],
+        "margins": [
+          12,
+          10,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          12,
+          243,
+          107
+        ],
+        "margins": [
+          14,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7851239669421488
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          12,
+          243,
+          107
+        ],
+        "margins": [
+          14,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7851239669421488
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 23,
+    "enclosedTransparent": 469,
+    "faint": 667,
+    "possibleMatte": 137
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.872,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:26.349373+00:00"
+}

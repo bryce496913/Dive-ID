@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "dd13167c-1ea0-52d0-ab09-dd3e0e80fd30",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "dd13167c-1ea0-52d0-ab09-dd3e0e80fd30",
+    "assetID": "illus:dd13167c-1ea0-52d0-ab09-dd3e0e80fd30:adult:lateral",
+    "scientificName": "Labropsis xanthonota",
+    "commonName": "Yellowback tubelip",
+    "master": "Reports/IllustrationReview/CX-008/042/dd13167c-1ea0-52d0-ab09-dd3e0e80fd30/native.png",
+    "nativeSHA256": "b05c7a8c8f41a4cea83d1d8d749060b72d10688babbeea7019437950162576c9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check body depth, lip shape and dorsal height against folded reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/dd13167c-1ea0-52d0-ab09-dd3e0e80fd30/generation.json",
+    "generationSHA256": "c558d133bfcce09e306b411fadcc73e6534a1e8052c23104e30d227469649864",
+    "origin": "Reports/IllustrationReview/CX-008/042/dd13167c-1ea0-52d0-ab09-dd3e0e80fd30/generation.json",
+    "originSHA256": "c558d133bfcce09e306b411fadcc73e6534a1e8052c23104e30d227469649864"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a2395c6a8a5569131910e35db4cacb9e313c28248d779f45fdd1f0e2c41bf99d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1752,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/dd13167c-1ea0-52d0-ab09-dd3e0e80fd30-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13118,
+  "format": "webp",
+  "sha256": "9f9d99145031b05231576a895e904abe01cfc6b9e6366a7431cae94f6e41602b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          23,
+          242,
+          120
+        ],
+        "margins": [
+          17,
+          23,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6879432624113475
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          24,
+          241,
+          119
+        ],
+        "margins": [
+          17,
+          24,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.875,
+          0.6737588652482269
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 62,
+    "outsideLargest": 428,
+    "enclosedTransparent": 439,
+    "faint": 1014,
+    "possibleMatte": 546
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4922,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:23.906661+00:00"
+}

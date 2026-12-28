@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f0ae0a4b-b945-5133-a916-8de810a98f04",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f0ae0a4b-b945-5133-a916-8de810a98f04",
+    "assetID": "illus:f0ae0a4b-b945-5133-a916-8de810a98f04:adult:lateral",
+    "scientificName": "Paracheilinus carpenteri",
+    "commonName": "Pink flasher",
+    "master": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/native.png",
+    "nativeSHA256": "11f814ee06c8e10c05978f8fe81612b0019acbccfc115707d4deb72f66d687cf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Filaments faint on dark plate. Verify count and placement before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/generation.json",
+    "generationSHA256": "f4ed922cca89313bf5725db3763c03c62549f770d95fa16b2b1cea587832cc9a",
+    "origin": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/generation.json",
+    "originSHA256": "f4ed922cca89313bf5725db3763c03c62549f770d95fa16b2b1cea587832cc9a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "79541fb8100a113fe9a24c4b5350f5016a4b1604494faec6e382ab876e70ef84",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1857,
+      836
+    ],
+    "pad": 92
+  },
+  "width": 1024,
+  "height": 501,
+  "path": "display/f0ae0a4b-b945-5133-a916-8de810a98f04-illus-adult-lateral-r1.webp",
+  "bytes": 129782,
+  "format": "webp",
+  "sha256": "e4cbd89af66ce75be473d0abf2dcf51fd3bf4d1b1bfcd65fe57eed60b56d1014",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          973,
+          444
+        ],
+        "margins": [
+          46,
+          50,
+          51,
+          57
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.7864271457085829
+        ],
+        "centerOffset": [
+          -2.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          73,
+          53,
+          963,
+          435
+        ],
+        "margins": [
+          73,
+          53,
+          61,
+          66
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7624750499001997
+        ],
+        "centerOffset": [
+          6.0,
+          -6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          53,
+          962,
+          434
+        ],
+        "margins": [
+          74,
+          53,
+          62,
+          67
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7604790419161677
+        ],
+        "centerOffset": [
+          6.0,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 148,
+    "outsideLargest": 579,
+    "enclosedTransparent": 3199,
+    "faint": 8917,
+    "possibleMatte": 2948
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.3827,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:28.130578+00:00"
+}
