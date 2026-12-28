@@ -373,7 +373,7 @@ In every row the app showed possible matches at most, never a good or strong one
 | 17 | Ray that looked like half a shark | Ray; Flat front, shark-like tail | Guitarfishes and wedgefishes | – | Main colour | The words may find nothing, and then it asks. The taps should show guitarfishes |
 | 18 | Green moray with its mouth open in a hole | Eel or snake-like; Body: Green; Hiding | Green moray | 1st, 2nd | Length | Green all over |
 | 19 | Crab covered in bits of seaweed | Crab, lobster or shrimp; Wide, like a crab; Covered in seaweed or sponge | A spider crab | 1st, 1st | Main colour | It decorates itself |
-| 20 | Transparent shrimp with bands on its legs | Crab, lobster or shrimp; Slim, like a shrimp; See-through body | Common or rockpool prawn | 2nd, 1st | Main colour | See-through, and bands on the legs |
+| 20 | Transparent shrimp with bands on its legs | Crab, lobster or shrimp; Slim, like a shrimp; See-through body | Common or rockpool prawn | 4th, 3rd | Main colour | See-through, and bands on the legs |
 | 21 | Big lobster with no claws, long spiny feelers and white spots | Crab, lobster or shrimp; Long, like a lobster; Long antennae; Spots: White | A spiny lobster | 1st, 1st | Main colour | Spots, and bands on the legs |
 | 22 | Bright green thing with big eyes that punches | Crab, lobster or shrimp; Body: Green | No mantis shrimp: the catalogue has none | – | Kind of animal | Must **not** name an animal with a good or strong match |
 | 23 | Octopus changing colour on a rock | Octopus; Rocky reef | An octopus of the right ocean | 1st, 1st | Main colour | Colour that changes says little: must stay unsure |

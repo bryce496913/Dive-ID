@@ -2,9 +2,9 @@
 
 Written by `Tools/Identification/group_audit.py`: every pair within a family. A question is listed when both records answer it and no answer is the same.
 
-328 pairs; 111 were told apart after CC-007D and 198 now.
+328 pairs; 111 were told apart after CC-007D and 189 now.
 
-## Rajidae: 97 of 171 pairs
+## Rajidae: 90 of 171 pairs
 
 | Pair | Before | Now | Questions that separate them |
 |---|---:|---:|---|
@@ -14,7 +14,6 @@ Written by `Tools/Identification/group_audit.py`: every pair within a family. A 
 | *Caliraja rhina* and *Leucoraja ocellata* | 1 | 2 | discShape, spotPlace |
 | *Caliraja rhina* and *Raja brachyura* | 2 | 2 | bodyColor, spotPlace |
 | *Caliraja rhina* and *Raja undulata* | 2 | 2 | bodyColor, spotPlace |
-| *Caliraja rhina* and *Zearaja chilensis* | 0 | 2 | spotColor, spotPlace |
 | *Dipturus batis* and *Leucoraja erinaceus* | 1 | 2 | bodyColor, discShape |
 | *Dipturus batis* and *Leucoraja ocellata* | 1 | 2 | bodyColor, discShape |
 | *Dipturus batis* and *Raja microocellata* | 1 | 2 | bodyColor, stripeColor |
@@ -24,12 +23,9 @@ Written by `Tools/Identification/group_audit.py`: every pair within a family. A 
 | *Leucoraja erinaceus* and *Raja brachyura* | 1 | 2 | bodyColor, discShape |
 | *Leucoraja erinaceus* and *Raja undulata* | 1 | 2 | bodyColor, discShape |
 | *Leucoraja erinaceus* and *Rostroraja alba* | 1 | 2 | discShape, spotColor |
-| *Leucoraja erinaceus* and *Zearaja chilensis* | 0 | 2 | discShape, spotColor |
 | *Leucoraja ocellata* and *Rostroraja alba* | 1 | 2 | discShape, spotColor |
-| *Leucoraja ocellata* and *Zearaja chilensis* | 0 | 2 | discShape, spotColor |
 | *Raja brachyura* and *Raja microocellata* | 2 | 2 | bodyColor, markings |
 | *Raja brachyura* and *Rostroraja alba* | 2 | 2 | bodyColor, spotColor |
-| *Raja brachyura* and *Zearaja chilensis* | 0 | 2 | bodyColor, spotColor |
 | *Raja microocellata* and *Raja undulata* | 2 | 2 | bodyColor, stripeColor |
 | *Amblyraja frerichsi* and *Leucoraja erinaceus* | 0 | 1 | discShape |
 | *Amblyraja frerichsi* and *Leucoraja ocellata* | 0 | 1 | discShape |
@@ -48,9 +44,9 @@ Written by `Tools/Identification/group_audit.py`: every pair within a family. A 
 | *Dipturus batis* and *Raja asterias* | 1 | 1 | bodyColor |
 | *Dipturus batis* and *Raja brachyura* | 1 | 1 | bodyColor |
 | *Dipturus batis* and *Raja clavata* | 1 | 1 | bodyColor |
+| *Dipturus batis* and *Raja miraletus* | 1 | 1 | bodyColor |
 | *Dipturus batis* and *Raja montagui* | 1 | 1 | bodyColor |
 | *Dipturus batis* and *Rostroraja alba* | 1 | 1 | bodyColor |
-| *Dipturus batis* and *Zearaja chilensis* | 0 | 1 | bodyColor |
 | *Dipturus oxyrinchus* and *Leucoraja naevus* | 1 | 1 | markings |
 | *Dipturus oxyrinchus* and *Raja asterias* | 1 | 1 | markings |
 | *Dipturus oxyrinchus* and *Raja brachyura* | 1 | 1 | markings |
@@ -67,11 +63,11 @@ Written by `Tools/Identification/group_audit.py`: every pair within a family. A 
 | *Leucoraja erinaceus* and *Raja montagui* | 0 | 1 | discShape |
 | *Leucoraja erinaceus* and *Raja pita* | 0 | 1 | discShape |
 | *Leucoraja erinaceus* and *Rajella sadowskii* | 0 | 1 | discShape |
+| *Leucoraja erinaceus* and *Zearaja chilensis* | 0 | 1 | discShape |
 | *Leucoraja naevus* and *Leucoraja ocellata* | 0 | 1 | discShape |
 | *Leucoraja naevus* and *Raja microocellata* | 1 | 1 | markings |
 | *Leucoraja naevus* and *Raja pita* | 1 | 1 | spotColor |
 | *Leucoraja naevus* and *Rostroraja alba* | 1 | 1 | spotColor |
-| *Leucoraja naevus* and *Zearaja chilensis* | 0 | 1 | spotColor |
 | *Leucoraja ocellata* and *Raja asterias* | 0 | 1 | discShape |
 | *Leucoraja ocellata* and *Raja brachyura* | 0 | 1 | discShape |
 | *Leucoraja ocellata* and *Raja clavata* | 0 | 1 | discShape |
@@ -81,32 +77,29 @@ Written by `Tools/Identification/group_audit.py`: every pair within a family. A 
 | *Leucoraja ocellata* and *Raja pita* | 0 | 1 | discShape |
 | *Leucoraja ocellata* and *Raja undulata* | 0 | 1 | discShape |
 | *Leucoraja ocellata* and *Rajella sadowskii* | 0 | 1 | discShape |
+| *Leucoraja ocellata* and *Zearaja chilensis* | 0 | 1 | discShape |
 | *Raja asterias* and *Raja brachyura* | 1 | 1 | bodyColor |
 | *Raja asterias* and *Raja microocellata* | 1 | 1 | markings |
 | *Raja asterias* and *Raja undulata* | 1 | 1 | bodyColor |
+| *Raja asterias* and *Rostroraja alba* | 1 | 1 | spotColor |
 | *Raja brachyura* and *Raja clavata* | 1 | 1 | bodyColor |
 | *Raja brachyura* and *Raja miraletus* | 1 | 1 | bodyColor |
 | *Raja brachyura* and *Raja montagui* | 1 | 1 | bodyColor |
 | *Raja brachyura* and *Raja pita* | 1 | 1 | bodyColor |
 | *Raja clavata* and *Raja undulata* | 1 | 1 | bodyColor |
 | *Raja clavata* and *Rostroraja alba* | 1 | 1 | spotColor |
-| *Raja clavata* and *Zearaja chilensis* | 0 | 1 | spotColor |
 | *Raja microocellata* and *Raja miraletus* | 1 | 1 | markings |
 | *Raja microocellata* and *Raja montagui* | 1 | 1 | markings |
 | *Raja microocellata* and *Raja pita* | 0 | 1 | stripeColor |
 | *Raja miraletus* and *Raja undulata* | 1 | 1 | bodyColor |
 | *Raja miraletus* and *Rostroraja alba* | 1 | 1 | spotColor |
-| *Raja miraletus* and *Zearaja chilensis* | 0 | 1 | spotColor |
 | *Raja montagui* and *Raja undulata* | 1 | 1 | bodyColor |
 | *Raja montagui* and *Rostroraja alba* | 1 | 1 | spotColor |
-| *Raja montagui* and *Zearaja chilensis* | 0 | 1 | spotColor |
 | *Raja pita* and *Raja undulata* | 1 | 1 | bodyColor |
 | *Raja pita* and *Rostroraja alba* | 1 | 1 | spotColor |
-| *Raja pita* and *Zearaja chilensis* | 0 | 1 | spotColor |
 | *Raja undulata* and *Rostroraja alba* | 1 | 1 | bodyColor |
-| *Raja undulata* and *Zearaja chilensis* | 0 | 1 | bodyColor |
 
-Still alike: 74 pairs. Their records give the same answers.
+Still alike: 81 pairs. Their records give the same answers.
 
 ## Dasyatidae: 88 of 120 pairs
 
@@ -233,14 +226,9 @@ Still alike: 2 pairs. Their records give the same answers.
 
 Still alike: 4 pairs. Their records give the same answers.
 
-## Rhinobatidae: 2 of 6 pairs
+## Rhinobatidae: 0 of 6 pairs
 
-| Pair | Before | Now | Questions that separate them |
-|---|---:|---:|---|
-| *Pseudobatos glaucostigma* and *Rhinobatos albomaculatus* | 0 | 1 | spotColor |
-| *Pseudobatos glaucostigma* and *Rhinobatos rhinobatos* | 0 | 1 | bodyColor |
-
-Still alike: 4 pairs. Their records give the same answers.
+Still alike: 6 pairs. Mostly because these records say too little: *Pseudobatos glaucostigma*.
 
 ## Pristidae: 0 of 3 pairs
 

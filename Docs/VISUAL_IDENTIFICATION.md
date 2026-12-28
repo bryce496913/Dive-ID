@@ -79,12 +79,12 @@ In brackets: CC-007D.
 | Right species, check cases | Choices only | After up to five questions |
 |---|---:|---:|
 | **All kinds (48):** first | 22 (21) | 24 (23) |
-| In the first three | 33 (32) | 38 (37) |
+| In the first three | 32 (32) | 38 (37) |
 | In the first ten | 43 (43) | 42 (42) |
 | Wrong, shown as good or strong | 0 (0) | 0 (0) |
-| **Sharks, rays, invertebrates (30):** first | 16 (10) | 17 (14) |
-| In the first three | 26 (24) | 26 (24) |
-| In the first ten | 29 (27) | 28 (28) |
+| **Sharks, rays, invertebrates (30):** first | 14 (10) | 16 (14) |
+| In the first three | 25 (24) | 25 (24) |
+| In the first ten | 28 (27) | 28 (28) |
 | Wrong, shown as good or strong | 2 (1) | **2 (0)** |
 
 ## Accessibility

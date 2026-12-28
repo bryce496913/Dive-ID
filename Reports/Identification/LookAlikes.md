@@ -2,7 +2,7 @@
 
 Made by `Tools/Identification/look_alikes.py`; don't edit it by hand. Every pair is in `Data/Identification/Enrichment/Distinctions.jsonl`.
 
-2,951 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
+2,935 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
 The search gives no pair a bonus. The same traits are compared with what a diver describes. Nobody has reviewed these.
 
 | Group | Species | Pairs told apart | Most often by |
@@ -15,10 +15,10 @@ The search gives no pair a bonus. The same traits are compared with what a diver
 | Wrasses | 459 | 321 | body stripes direction (52), body stripes colour (41), body stripes count (39), body spots colour (36) |
 | Parrotfish | 88 | 20 | tail stripes colour (5), body spots colour (3), body colour (3), body stripes colour (3) |
 | Triggerfish | 37 | 15 | tail colour (5), body stripes count (3), dorsal fin colour (2), side stripes colour (2) |
-| Reef sharks | 39 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
+| Reef sharks | 39 | 27 | side stripes count (9), fins edge colour (6), tail edge colour (6), pectoralFin edge colour (5) |
 | Stingrays | 21 | 0 | – |
 | Moray eels | 158 | 113 | body spots colour (54), body colour (26), body stripes direction (13), head colour (6) |
-| Crustaceans | 133 | 26 | body colour (10), body stripes colour (6), antennae colour (4), body stripes count (3) |
+| Crustaceans | 133 | 13 | body colour (3), body stripes colour (3), body stripes count (3), antennae colour (3) |
 
 ## Often confused by divers
 
@@ -208,8 +208,8 @@ The 44 pairs in `Data/Identification/ConfusedPairs.txt`, across genera too. An a
 | Caribbean spiny lobster (*Panulirus argus*) / Painted spiny lobster (*Panulirus versicolor*) | stripes colour: red / black and white; stripes count: 1 / 2 |
 | Ornate spiny lobster (*Panulirus ornatus*) / Painted spiny lobster (*Panulirus versicolor*) | antennae: pink and red / white |
 | Edible crab (*Cancer pagurus*) / Clown crab (*Carpilius maculatus*) | body: brown / pink and white |
-| Kuruma prawn (*Penaeus japonicus*) / Giant tiger prawn (*Penaeus monodon*) | body: white / red |
 | Caribbean spiny lobster (*Panulirus argus*) / Pronghorn spiny lobster (*Panulirus penicillatus*) | spots count: 4 / 2; stripes colour: red / white |
 | Caribbean spiny lobster (*Panulirus argus*) / Royal spiny lobster (*Panulirus regius*) | stripes colour: red / dark and white |
 | Brown spiny lobster (*Panulirus echinatus*) / Ornate spiny lobster (*Panulirus ornatus*) | body: brown / blue and green |
 | Ornate spiny lobster (*Panulirus ornatus*) / Pronghorn spiny lobster (*Panulirus penicillatus*) | legs: black and white / green and red |
+| Pronghorn spiny lobster (*Panulirus penicillatus*) / Painted spiny lobster (*Panulirus versicolor*) | antennae: brown / white |

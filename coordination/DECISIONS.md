@@ -63,6 +63,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-57 | 2026-12-28 | "No markings" counts against a species with markings on its back or sides, and not against one marked only on the belly or mouth. | In effect (the CC-007E brief) |
 | D-CC-58 | 2026-12-28 | A mantle or carapace length is the length of a part: an animal that looked longer isn't ruled out by it, and it isn't used to choose the size question. | In effect (the CC-007E brief) |
 | D-CC-59 | 2026-12-28 | Each researched trait names the one source it was seen in, not every source looked at. A trait whose source could not be seen is not recorded. | In effect |
+| D-CC-61 | 2026-12-28 | A new fact seen only in a search excerpt stays out of the app until its page is read: 8 of 28 checked weren't on the page as written. | In effect for research from CC-007E on |
 
 ## Waiting for the owner
 
@@ -79,6 +80,7 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-46 | Trust the records' tail shape "truncate"? It comes from a FishBase code that seems to mean "none of the other shapes": a text also gives a shape for 144 of these species, and disagrees for 67, usually with "rounded". 1,025 records have it. | Stop using it where a text disagrees, once a person has looked at a sample. Since CC-007B a follow-up answer never rests on it; descriptions and records are unchanged. | The next data pass |
 | D-CC-14 | What if a species lacks sourced colours, markings and a photo (478 species)? | Leave it with today's placeholder until sourced. Since CC-002A no species has a photo in the app; 1,803 lack both colours and markings. | CX-008 |
 | D-CC-60 | The catalogue has no sea slugs, mantis shrimps, starfish, brittle stars, feather stars, anemones, hermit crabs or chimaeras. Should some be added? | Yes, a first set of about 60 common dive species, as new records the owner approves like any other. Until then the app says it doesn't have them. | A pass that adds records |
+| D-CC-62 | 510 facts from CC-006 to CC-007D in 138 research files also rest only on search excerpts, and are in the app. Withdraw them until their pages are read? | Yes for Release. For testing, keep them and read the pages next: about 143 are on sites this environment can now reach | D-CC-43 |
 
 ## D-CX-01 · 2026-12-26 · Owner decided
 

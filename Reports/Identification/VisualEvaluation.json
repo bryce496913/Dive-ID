@@ -214,7 +214,7 @@
           "id" : "d03",
           "initial" : [
             {
-              "confidence" : 0.51,
+              "confidence" : 0.5,
               "name" : "Yellow boxfish",
               "scientificName" : "Ostracion cubicum"
             },
@@ -326,22 +326,12 @@
             },
             {
               "answer" : "Not sure",
-              "question" : "What shape was its body?",
-              "rank" : 1
-            },
-            {
-              "answer" : "Up and down",
-              "question" : "Which way did the stripes run?",
+              "question" : "What colour was its tail?",
               "rank" : 1
             },
             {
               "answer" : "Not sure",
-              "question" : "About how many stripes were there?",
-              "rank" : 1
-            },
-            {
-              "answer" : "Small tufts or tentacles",
-              "question" : "Was there anything on its head?",
+              "question" : "What shape was its body?",
               "rank" : 1
             }
           ],
@@ -357,19 +347,19 @@
           ],
           "final" : [
             {
-              "confidence" : 0.57,
+              "confidence" : 0.45,
               "name" : "Red Lionfish",
               "scientificName" : "Pterois volitans"
             },
             {
-              "confidence" : 0.48,
+              "confidence" : 0.4,
               "name" : "Devil firefish",
               "scientificName" : "Pterois miles"
             },
             {
-              "confidence" : 0.48,
-              "name" : "Plaintail turkeyfish",
-              "scientificName" : "Pterois russelii"
+              "confidence" : 0.39,
+              "name" : "Longspine squirrelfish",
+              "scientificName" : "Holocentrus rufus"
             }
           ],
           "finalRank" : 1,
@@ -495,13 +485,13 @@
               "rank" : 1
             },
             {
-              "answer" : "With one other",
-              "question" : "Was it alone?",
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
               "rank" : 1
             },
             {
-              "answer" : "Not sure",
-              "question" : "Where was it?",
+              "answer" : "With one other",
+              "question" : "Was it alone?",
               "rank" : 1
             }
           ],
@@ -516,17 +506,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.5,
+              "confidence" : 0.52,
               "name" : "Forcepsfish",
               "scientificName" : "Forcipiger flavissimus"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.51,
               "name" : "Yellow tang",
               "scientificName" : "Zebrasoma flavescens"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.51,
               "name" : "Longnose butterflyfish",
               "scientificName" : "Forcipiger longirostris"
             }
@@ -551,7 +541,7 @@
             }
           ],
           "initialRank" : 1,
-          "stop" : "nothing left to ask",
+          "stop" : "five questions",
           "tags" : [
             "brief",
             "reef",
@@ -4004,7 +3994,7 @@
               "scientificName" : "Dermochelys coriacea"
             },
             {
-              "confidence" : 0.49,
+              "confidence" : 0.48,
               "name" : "Hawksbill turtle",
               "scientificName" : "Eretmochelys imbricata"
             }
@@ -4461,17 +4451,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.47,
-              "name" : "European squid",
-              "scientificName" : "Loligo vulgaris"
-            },
-            {
-              "confidence" : 0.47,
+              "confidence" : 0.53,
               "name" : "Longfin inshore squid",
               "scientificName" : "Doryteuthis pealeii"
             },
             {
-              "confidence" : 0.47,
+              "confidence" : 0.45,
+              "name" : "European squid",
+              "scientificName" : "Loligo vulgaris"
+            },
+            {
+              "confidence" : 0.45,
               "name" : "Mitre squid",
               "scientificName" : "Uroteuthis chinensis"
             }
@@ -4531,7 +4521,7 @@
               "scientificName" : "Charonia lampas"
             },
             {
-              "confidence" : 0.54,
+              "confidence" : 0.55,
               "name" : "Pink conch",
               "scientificName" : "Aliger gigas"
             },
@@ -4652,7 +4642,7 @@
               "scientificName" : "Pelagia noctiluca"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.48,
               "name" : "Cannonball jellyfish",
               "scientificName" : "Stomolophus meleagris"
             }
@@ -4671,7 +4661,7 @@
               "scientificName" : "Pelagia noctiluca"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.48,
               "name" : "Cannonball jellyfish",
               "scientificName" : "Stomolophus meleagris"
             }
@@ -4784,14 +4774,14 @@
               "scientificName" : "Paracentrotus lividus"
             },
             {
-              "confidence" : 0.27,
-              "name" : "Prickly redfish",
-              "scientificName" : "Thelenota ananas"
+              "confidence" : 0.32,
+              "name" : "Chilean sea urchin",
+              "scientificName" : "Loxechinus albus"
             },
             {
-              "confidence" : 0.27,
-              "name" : "Red Sea urchin",
-              "scientificName" : "Mesocentrotus franciscanus"
+              "confidence" : 0.32,
+              "name" : "Northern sea urchin",
+              "scientificName" : "Strongylocentrotus droebachiensis"
             }
           ],
           "id" : "d66",
@@ -4812,7 +4802,7 @@
               "scientificName" : "Acanthurus lineatus"
             }
           ],
-          "stop" : "five questions",
+          "stop" : "nothing left to ask",
           "tags" : [
             "urchin"
           ]
@@ -5404,7 +5394,7 @@
           0,
           0
         ],
-        "questions" : 293,
+        "questions" : 291,
         "reciprocal" : [
           37.38015873015873,
           43.84444444444445
@@ -5448,7 +5438,7 @@
             0,
             0
           ],
-          "questions" : 57,
+          "questions" : 55,
           "reciprocal" : [
             8.5,
             9.2
@@ -5792,7 +5782,7 @@
             0,
             0
           ],
-          "questions" : 164,
+          "questions" : 162,
           "reciprocal" : [
             20.346825396825395,
             24.394444444444446
@@ -5999,7 +5989,7 @@
           42
         ],
         "firstThree" : [
-          33,
+          32,
           38
         ],
         "groupCases" : 3,
@@ -6014,7 +6004,7 @@
         ],
         "questions" : 194,
         "reciprocal" : [
-          28.191666666666663,
+          28.10833333333333,
           30.909523809523805
         ],
         "rightGroupFirst" : [

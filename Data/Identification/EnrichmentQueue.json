@@ -3,7 +3,7 @@
  "pack": "global:26",
  "note": "Species the search knows too little about, most useful first. Input for research, not progress. Research comes back in the format of Tools/Identification/trait-evidence.schema.json, and only a named human accepts it.",
  "priority": "60 when a development search or guided session failed on this record's data; up to 40 for missing visible traits times familiarity; up to 8 when it looks identical to a relative on record; up to 6 for a contradiction; 10 for damaged text.",
- "speciesWithAReason": 4270,
+ "speciesWithAReason": 4272,
  "species": [
   {
    "rank": 1,
@@ -2111,6 +2111,46 @@
   },
   {
    "rank": 69,
+   "speciesID": "2975237f-8804-5fc3-a168-7ce4e970eda1",
+   "commonName": "Pink cuttlefish",
+   "scientificName": "Rhombosepion orbignyanum",
+   "family": "Sepiidae",
+   "priority": 18.0,
+   "familiarity": 0.45,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 70,
    "speciesID": "920acced-9d53-5d87-be96-0eef713f9322",
    "commonName": "Guinea shrimp",
    "scientificName": "Holthuispenaeopsis atlantica",
@@ -2150,7 +2190,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 70,
+   "rank": 71,
    "speciesID": "74bd8292-820d-5044-9401-db6b75d1886e",
    "commonName": "Drab moray",
    "scientificName": "Gymnothorax monochrous",
@@ -2187,7 +2227,7 @@
    ]
   },
   {
-   "rank": 71,
+   "rank": 72,
    "speciesID": "35ba2f7c-1d42-5947-a248-1f400fc2d7de",
    "commonName": "Hairy blackfish",
    "scientificName": "Actinopyga miliaris",
@@ -2219,7 +2259,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 72,
+   "rank": 73,
    "speciesID": "9b670c86-1ff3-54d5-b1ef-a9660c03a8d6",
    "commonName": "Samoan pipefish",
    "scientificName": "Halicampus mataafae",
@@ -2255,7 +2295,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 73,
+   "rank": 74,
    "speciesID": "5b0e3568-feba-5e9a-bef9-1206a82ef926",
    "commonName": "Loggerhead turtle",
    "scientificName": "Caretta caretta",
@@ -2287,7 +2327,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 74,
+   "rank": 75,
    "speciesID": "4eac5490-66a3-5fc4-8a02-989fbb9c5f1b",
    "commonName": "Common stingray",
    "scientificName": "Dasyatis pastinaca",
@@ -2319,7 +2359,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 75,
+   "rank": 76,
    "speciesID": "a46d3470-282c-58f1-bdda-84d72554d7ef",
    "commonName": "Black teatfish",
    "scientificName": "Holothuria nobilis",
@@ -2351,7 +2391,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 76,
+   "rank": 77,
    "speciesID": "21172668-4f0e-5847-8429-bf40d605c7c5",
    "commonName": "Lutke's halfbeak",
    "scientificName": "Hemiramphus lutkei",
@@ -2387,7 +2427,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 77,
+   "rank": 78,
    "speciesID": "f516d516-20b5-5447-b9db-8c209c1f66ed",
    "commonName": "Minstrel sweetlips",
    "scientificName": "Plectorhinchus schotaf",
@@ -2419,7 +2459,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 78,
+   "rank": 79,
    "speciesID": "b35af779-1dd6-56ce-b2f8-789f1fa2bb2b",
    "commonName": "Southern brown shrimp",
    "scientificName": "Penaeus subtilis",
@@ -2459,7 +2499,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 79,
+   "rank": 80,
    "speciesID": "cb6c04e2-ce75-52df-abf3-b7f04c57e02f",
    "commonName": "Deep-water rose shrimp",
    "scientificName": "Parapenaeus longirostris",
@@ -2495,7 +2535,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 80,
+   "rank": 81,
    "speciesID": "080ad2d9-1a5c-50aa-b33c-80923cb4cdc4",
    "commonName": "Dragonfish",
    "scientificName": "Stichopus monotuberculatus",
@@ -2535,7 +2575,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 81,
+   "rank": 82,
    "speciesID": "7080396e-a2ad-56ab-a095-a53cadede0c3",
    "commonName": "Seale's rockskipper",
    "scientificName": "Entomacrodus sealei",
@@ -2571,7 +2611,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 82,
+   "rank": 83,
    "speciesID": "00f689e6-cfc3-55e7-88c9-c4265a122e53",
    "commonName": "Picturesque dragonet",
    "scientificName": "Synchiropus picturatus",
@@ -2607,7 +2647,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 83,
+   "rank": 84,
    "speciesID": "b3636817-1b6d-5d34-a4a2-34b7524573a1",
    "commonName": "Daisy parrotfish",
    "scientificName": "Chlorurus sordidus",
@@ -2639,7 +2679,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 84,
+   "rank": 85,
    "speciesID": "ec28b7ad-3e5b-511e-b85b-c15083421969",
    "commonName": "Giant red shrimp",
    "scientificName": "Aristaeomorpha foliacea",
@@ -2675,7 +2715,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 85,
+   "rank": 86,
    "speciesID": "2f2f120f-442d-50a4-9186-501a5f2fe861",
    "commonName": "Stony sea urchin",
    "scientificName": "Paracentrotus lividus",
@@ -2711,7 +2751,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 86,
+   "rank": 87,
    "speciesID": "06221e4d-1f3b-5a41-9adf-4b97ceab457a",
    "commonName": "Spear shrimp",
    "scientificName": "Mierspenaeopsis hardwickii",
@@ -2751,7 +2791,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 87,
+   "rank": 88,
+   "speciesID": "ac4b726b-482f-5891-9ee6-b6f375ae31d7",
+   "commonName": "Red spotted shrimp",
+   "scientificName": "Penaeus brasiliensis",
+   "family": "Penaeidae",
+   "priority": 17.08,
+   "familiarity": 0.427,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 89,
    "speciesID": "0de44cde-50ca-5a0c-b39e-77cdb7db7e81",
    "commonName": "Rosy goatfish",
    "scientificName": "Parupeneus rubescens",
@@ -2787,7 +2867,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 88,
+   "rank": 90,
    "speciesID": "64f4dac1-b963-5ad5-9c5d-6e840096a363",
    "commonName": "Smokey chromis",
    "scientificName": "Chromis fumea",
@@ -2823,7 +2903,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 89,
+   "rank": 91,
    "speciesID": "54657bd1-627a-5088-afda-2a7d1162c309",
    "commonName": "Goby (Yongeichthys criniger)",
    "scientificName": "Yongeichthys criniger",
@@ -2859,7 +2939,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 90,
+   "rank": 92,
    "speciesID": "f30a9c72-0d1f-5641-90ca-f4ef7b498956",
    "commonName": "Xestus sabretooth blenny",
    "scientificName": "Petroscirtes xestus",
@@ -2891,7 +2971,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 91,
+   "rank": 93,
    "speciesID": "6d0ebf66-353a-5b93-8146-1b7834e76313",
    "commonName": "Atlantic seabob",
    "scientificName": "Xiphopenaeus kroyeri",
@@ -2931,7 +3011,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 92,
+   "rank": 94,
    "speciesID": "0114f22b-e07c-5efb-938a-fece13b268c4",
    "commonName": "Mushroom scorpionfish",
    "scientificName": "Scorpaena inermis",
@@ -2967,7 +3047,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 93,
+   "rank": 95,
    "speciesID": "9c092982-c4ed-55d2-a444-c1aed3993cee",
    "commonName": "Seychelle's blenny",
    "scientificName": "Stanulus seychellensis",
@@ -3003,7 +3083,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 94,
+   "rank": 96,
    "speciesID": "59a0f8ff-785a-5834-8208-067553931714",
    "commonName": "Fusca drum",
    "scientificName": "Umbrina ronchus",
@@ -3035,7 +3115,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 95,
+   "rank": 97,
    "speciesID": "06064aa1-1d70-5f2a-b965-bd9f3270fb48",
    "commonName": "Balao halfbeak",
    "scientificName": "Hemiramphus balao",
@@ -3063,7 +3143,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 96,
+   "rank": 98,
    "speciesID": "f80ef773-f930-5061-b086-8a75c4c9a97a",
    "commonName": "Largemouth triplefin",
    "scientificName": "Ucla xenogrammus",
@@ -3095,7 +3175,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 97,
+   "rank": 99,
    "speciesID": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
    "commonName": "Feathered river-garfish",
    "scientificName": "Zenarchopterus dispar",
@@ -3127,7 +3207,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 98,
+   "rank": 100,
    "speciesID": "55062c79-63e5-5cd3-9f52-51616510e631",
    "commonName": "Shy soldier",
    "scientificName": "Plectrypops lima",
@@ -3159,7 +3239,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 99,
+   "rank": 101,
    "speciesID": "651d64ee-e805-508b-9762-54b2c587f4f1",
    "commonName": "European prickly cockle",
    "scientificName": "Acanthocardia echinata",
@@ -3195,7 +3275,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 100,
+   "rank": 102,
    "speciesID": "47a4ed7a-21fd-55c7-bc5c-606b75026563",
    "commonName": "Shield fan lobster",
    "scientificName": "Evibacus princeps",
@@ -3235,7 +3315,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 101,
+   "rank": 103,
    "speciesID": "818439e4-9f37-5977-8968-f3a4c4187929",
    "commonName": "Lightfoot crab",
    "scientificName": "Grapsus grapsus",
@@ -3271,7 +3351,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 102,
+   "rank": 104,
    "speciesID": "3349021f-81eb-51b4-8948-856de8af4a19",
    "commonName": "Pineconefish",
    "scientificName": "Monocentris japonica",
@@ -3303,7 +3383,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 103,
+   "rank": 105,
    "speciesID": "45989e40-9432-5356-9562-2f4e0e66cb85",
    "commonName": "Redhead goby",
    "scientificName": "Paragobiodon echinocephalus",
@@ -3335,7 +3415,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 104,
+   "rank": 106,
    "speciesID": "2bf576a9-3639-5588-a8e9-719e9df5b221",
    "commonName": "New Guinean frogfish",
    "scientificName": "Abantennarius dorehensis",
@@ -3367,7 +3447,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 105,
+   "rank": 107,
    "speciesID": "c99eef11-e052-5dd4-99ca-0e9e7a4e980a",
    "commonName": "Redback longface wrasse",
    "scientificName": "Hologymnosus rhodonotus",
@@ -3403,7 +3483,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 106,
+   "rank": 108,
+   "speciesID": "73700582-5422-57e5-8251-02ed34720f40",
+   "commonName": "Tehuelche octopus",
+   "scientificName": "Octopus tehuelchus",
+   "family": "Octopodidae",
+   "priority": 16.16,
+   "familiarity": 0.404,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 109,
    "speciesID": "f1e9fd46-5083-5303-a5f9-a018063b102c",
    "commonName": "Bluedash rockskipper",
    "scientificName": "Blenniella paula",
@@ -3439,7 +3559,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 107,
+   "rank": 110,
    "speciesID": "b796a0f8-baec-5571-87f3-b5e3b22716bf",
    "commonName": "Tattoo-chin rockskipper",
    "scientificName": "Entomacrodus niuafoouensis",
@@ -3475,7 +3595,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 108,
+   "rank": 111,
    "speciesID": "0270ac6d-4357-5d78-8d2c-ea16b627410b",
    "commonName": "Balinese garfish",
    "scientificName": "Hyporhamphus balinensis",
@@ -3511,7 +3631,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 109,
+   "rank": 112,
    "speciesID": "54ff8265-8dd3-561f-ac8b-3c94d57cd24c",
    "commonName": "Hector's goby",
    "scientificName": "Koumansetta hectori",
@@ -3547,7 +3667,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 110,
+   "rank": 113,
    "speciesID": "72056059-839c-5c00-aa49-3fc6068b3790",
    "commonName": "Baldchin groper",
    "scientificName": "Choerodon rubescens",
@@ -3583,7 +3703,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 111,
+   "rank": 114,
    "speciesID": "65d49c0d-6a19-5c2e-a067-22de808a1804",
    "commonName": "Blue-spotted puffer (Omegophora cyanopunctata)",
    "scientificName": "Omegophora cyanopunctata",
@@ -3619,7 +3739,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 112,
+   "rank": 115,
    "speciesID": "31c6f348-012e-5fdb-b2fb-6c20f6bb062b",
    "commonName": "Fourband leatherjacket",
    "scientificName": "Pseudomonacanthus elongatus",
@@ -3655,7 +3775,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 113,
+   "rank": 116,
    "speciesID": "fb9410a7-e038-5069-bc44-d0b3f8bf33ac",
    "commonName": "Bullseye puffer",
    "scientificName": "Sphoeroides annulatus",
@@ -3691,7 +3811,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 114,
+   "rank": 117,
    "speciesID": "22a5774c-45d8-58d9-bb36-027b2ac7e5b3",
    "commonName": "Smooth hammerhead",
    "scientificName": "Sphyrna zygaena",
@@ -3723,7 +3843,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 115,
+   "rank": 118,
    "speciesID": "71c516a5-cb80-55ed-8de7-51705c387a20",
    "commonName": "Red-mouthed rock shell",
    "scientificName": "Stramonita haemastoma",
@@ -3755,7 +3875,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 116,
+   "rank": 119,
    "speciesID": "fdff563e-a8e3-55d2-856a-b52f4c0a8f19",
    "commonName": "Pink conch",
    "scientificName": "Aliger gigas",
@@ -3787,7 +3907,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 117,
+   "rank": 120,
    "speciesID": "8603cf17-aa4a-5ab4-8baa-650f49c738f9",
    "commonName": "Alligator pipefish",
    "scientificName": "Syngnathoides biaculeatus",
@@ -3819,7 +3939,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 118,
+   "rank": 121,
    "speciesID": "4f1da576-f5df-5604-9197-612a1a7d3ba1",
    "commonName": "Golden sandfish",
    "scientificName": "Holothuria lessoni",
@@ -3859,7 +3979,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 119,
+   "rank": 122,
    "speciesID": "1d25ee1b-78ba-5f64-8751-05618ebc1673",
    "commonName": "Indian white prawn",
    "scientificName": "Penaeus indicus",
@@ -3895,7 +4015,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 120,
+   "rank": 123,
    "speciesID": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
    "commonName": "Southern stingray",
    "scientificName": "Hypanus americanus",
@@ -3927,7 +4047,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 121,
+   "rank": 124,
    "speciesID": "3c60f537-a1fc-5423-8a0d-c3dd38171e4b",
    "commonName": "Surf eel",
    "scientificName": "Ichthyapus ophioneus",
@@ -3963,7 +4083,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 122,
+   "rank": 125,
    "speciesID": "5d5da8da-1031-5f81-8f64-ed7fadf509d8",
    "commonName": "Whitley's box",
    "scientificName": "Ostracion whitleyi",
@@ -3999,7 +4119,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 123,
+   "rank": 126,
    "speciesID": "b9cce882-2c47-5d12-800a-0954923aad47",
    "commonName": "Black-edged sweeper",
    "scientificName": "Pempheris molucca",
@@ -4035,7 +4155,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 124,
+   "rank": 127,
    "speciesID": "d1e62e1f-7310-54e2-abeb-115934b14e16",
    "commonName": "Snow's rockskipper",
    "scientificName": "Rhabdoblennius snowi",
@@ -4071,7 +4191,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 125,
+   "rank": 128,
    "speciesID": "06c5f50f-b983-5fac-92e2-62439530fdba",
    "commonName": "Slender giant moray",
    "scientificName": "Strophidon sathete",
@@ -4103,7 +4223,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 126,
+   "rank": 129,
    "speciesID": "772b22da-30f9-5bba-a9b1-8d68b860e937",
    "commonName": "Longfin inshore squid",
    "scientificName": "Doryteuthis pealeii",
@@ -4143,7 +4263,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 127,
+   "rank": 130,
    "speciesID": "7514a300-a619-5d79-942d-cfedba643c18",
    "commonName": "Dussumier's halfbeak",
    "scientificName": "Hyporhamphus dussumieri",
@@ -4175,7 +4295,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 128,
+   "rank": 131,
    "speciesID": "5f9af8f7-afc3-55a8-a47b-e4405792b273",
    "commonName": "Florida pompano",
    "scientificName": "Trachinotus carolinus",
@@ -4207,7 +4327,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 129,
+   "rank": 132,
    "speciesID": "c6cfd10c-b520-509e-a9cc-c654b924ca8a",
    "commonName": "Roundhead blenny",
    "scientificName": "Omobranchus obliquus",
@@ -4243,7 +4363,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 130,
+   "rank": 133,
    "speciesID": "05e77f13-d929-56f4-9097-9c9c8ffbe402",
    "commonName": "Quoy's parrotfish",
    "scientificName": "Scarus quoyi",
@@ -4279,7 +4399,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 131,
+   "rank": 134,
    "speciesID": "d93dc644-0e4b-54d3-9e14-20fbf550daf5",
    "commonName": "Eclipse parrotfish",
    "scientificName": "Scarus russelii",
@@ -4315,7 +4435,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 132,
+   "rank": 135,
    "speciesID": "3a7197bf-6cde-5ffc-af00-133a97e4b02b",
    "commonName": "Razorbelly scad",
    "scientificName": "Alepes kleinii",
@@ -4343,7 +4463,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 133,
+   "rank": 136,
    "speciesID": "8f1a0584-f050-519e-83e3-e6d665b90cbe",
    "commonName": "Bull shark",
    "scientificName": "Carcharhinus leucas",
@@ -4371,7 +4491,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 134,
+   "rank": 137,
    "speciesID": "19ebab8a-258b-5199-be92-e50a5cd83ba2",
    "commonName": "Sandbar shark",
    "scientificName": "Carcharhinus plumbeus",
@@ -4399,7 +4519,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 135,
+   "rank": 138,
    "speciesID": "d6d03c12-6341-5f25-a95f-ae2b409ae45b",
    "commonName": "Blue sea chub",
    "scientificName": "Kyphosus cinerascens",
@@ -4427,7 +4547,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 136,
+   "rank": 139,
    "speciesID": "af129fb0-7011-58af-b3db-b35e9becf142",
    "commonName": "Atlantic bigeye",
    "scientificName": "Priacanthus arenatus",
@@ -4455,7 +4575,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 137,
+   "rank": 140,
    "speciesID": "3b782e80-3c02-55ca-8952-58eb1262bd0f",
    "commonName": "Blue shark",
    "scientificName": "Prionace glauca",
@@ -4483,7 +4603,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 138,
+   "rank": 141,
    "speciesID": "0dc6da64-a7a8-5ad9-a36e-fac980ee5dd5",
    "commonName": "Doublespotted queenfish",
    "scientificName": "Scomberoides lysan",
@@ -4511,7 +4631,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 139,
+   "rank": 142,
    "speciesID": "076e6a60-8638-5e4a-95c8-980f2905276b",
    "commonName": "Milkspotted puffer",
    "scientificName": "Chelonodon patoca",
@@ -4539,7 +4659,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 140,
+   "rank": 143,
    "speciesID": "cff26673-ffd0-5fc7-9894-a7c9d10fa2ff",
    "commonName": "Knothead parrotfish",
    "scientificName": "Chlorurus oedema",
@@ -4571,7 +4691,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 141,
+   "rank": 144,
    "speciesID": "83e273c9-714e-5c8d-a26c-bdd74a6e86a1",
    "commonName": "Redfin worm-eel",
    "scientificName": "Scolecenchelys laticaudata",
@@ -4603,7 +4723,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 142,
+   "rank": 145,
    "speciesID": "69a95baa-cf5f-5268-bba9-9bf5af3f98db",
    "commonName": "Whitley's sergeant",
    "scientificName": "Abudefduf whitleyi",
@@ -4638,7 +4758,7 @@
    ]
   },
   {
-   "rank": 143,
+   "rank": 146,
    "speciesID": "21349407-2117-54a5-b14c-842aa0fe5934",
    "commonName": "West African mangrove oyster",
    "scientificName": "Crassostrea tulipa",
@@ -4678,7 +4798,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 144,
+   "rank": 147,
    "speciesID": "67b14eec-f275-51ab-9ceb-db780fbd33dd",
    "commonName": "Blue shrimp",
    "scientificName": "Penaeus stylirostris",
@@ -4718,7 +4838,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 145,
+   "rank": 148,
+   "speciesID": "ebcb014d-8006-5e70-8e57-0b1fb00eac1e",
+   "commonName": "Northern sea urchin",
+   "scientificName": "Strongylocentrotus droebachiensis",
+   "family": "Strongylocentrotidae",
+   "priority": 15.16,
+   "familiarity": 0.379,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 149,
    "speciesID": "d91e9753-decd-5bb1-8ab2-aae0b963f1df",
    "commonName": "Yellow pigmy brotula",
    "scientificName": "Dinematichthys iluocoeteoides",
@@ -4750,7 +4910,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 146,
+   "rank": 150,
    "speciesID": "5d5b513b-314c-568e-b4c6-c67ccbcd7c57",
    "commonName": "Waigieu seaperch",
    "scientificName": "Psammoperca waigiensis",
@@ -4782,7 +4942,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 147,
+   "rank": 151,
    "speciesID": "c9f6f6e1-4295-5bff-9538-248080eaa7a3",
    "commonName": "Finescale triggerfish",
    "scientificName": "Balistes polylepis",
@@ -4818,7 +4978,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 148,
+   "rank": 152,
    "speciesID": "9641ce9a-912d-5bac-85a4-fab5319373d6",
    "commonName": "Grooved-jaw worm eel",
    "scientificName": "Schismorhynchus labialis",
@@ -4854,7 +5014,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 149,
+   "rank": 153,
    "speciesID": "2b75f62d-aa7c-5c6f-a1d8-7bbe4e8102ac",
    "commonName": "Bluemoon parrotfish",
    "scientificName": "Chlorurus atrilunula",
@@ -4890,7 +5050,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 150,
+   "rank": 154,
    "speciesID": "1a165f04-0c0a-5b92-93f8-b141350aa234",
    "commonName": "Hawaiian chromis",
    "scientificName": "Chromis ovalis",
@@ -4926,7 +5086,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 151,
+   "rank": 155,
    "speciesID": "54428e34-e267-574d-a54b-08850134ed90",
    "commonName": "Disco blenny",
    "scientificName": "Meiacanthus smithi",
@@ -4962,7 +5122,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 152,
+   "rank": 156,
    "speciesID": "23438fd3-6e0b-5b27-850c-9132bc15f01b",
    "commonName": "Jenkin's scorpionfish",
    "scientificName": "Scorpaenopsis cacopsis",
@@ -4998,7 +5158,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 153,
+   "rank": 157,
    "speciesID": "7f5a93d1-1f55-52ef-bfe3-9bc9cf2f1d96",
    "commonName": "Gracilis wrasse",
    "scientificName": "Suezichthys devisi",
@@ -5034,7 +5194,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 154,
+   "rank": 158,
    "speciesID": "05342584-7a96-5f3c-aa88-df93b764949f",
    "commonName": "Shortfin pipefish",
    "scientificName": "Cosmocampus elucens",
@@ -5070,7 +5230,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 155,
+   "rank": 159,
    "speciesID": "a0acbe80-443f-54c4-ad54-def349f2e5ae",
    "commonName": "Dwarf sand perch",
    "scientificName": "Diplectrum bivittatum",
@@ -5106,7 +5266,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 156,
+   "rank": 160,
    "speciesID": "f075e9c7-8dbb-5dd7-8e7c-cf7d2f2ffd11",
    "commonName": "Masked moray",
    "scientificName": "Gymnothorax panamensis",
@@ -5142,7 +5302,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 157,
+   "rank": 161,
    "speciesID": "717e7fb2-48c0-5e40-9066-ce8a07000813",
    "commonName": "Olive green cockle",
    "scientificName": "Cerastoderma glaucum",
@@ -5178,7 +5338,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 158,
+   "rank": 162,
    "speciesID": "75140dc3-3ebb-52dc-b042-e52e35113a57",
    "commonName": "Sordid rubberlip",
    "scientificName": "Plectorhinchus sordidus",
@@ -5210,7 +5370,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 159,
+   "rank": 163,
    "speciesID": "2f60e73c-e6f4-528e-9a34-3a9936322a8f",
    "commonName": "Mertens' prawn-goby",
    "scientificName": "Vanderhorstia mertensi",
@@ -5246,7 +5406,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 160,
+   "rank": 164,
    "speciesID": "2fa29148-5347-58de-936f-62a47cbae5b1",
    "commonName": "Blue parrotfish",
    "scientificName": "Scarus coeruleus",
@@ -5274,7 +5434,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 161,
+   "rank": 165,
    "speciesID": "0b37b875-24c1-5c5c-ae4f-11471b96a711",
    "commonName": "Twosaddle goatfish",
    "scientificName": "Parupeneus insularis",
@@ -5306,7 +5466,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 162,
+   "rank": 166,
    "speciesID": "126571ad-a7bc-5cc6-9b45-f5c1b86ffe59",
    "commonName": "Surf redfish",
    "scientificName": "Actinopyga mauritiana",
@@ -5334,7 +5494,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 163,
+   "rank": 167,
    "speciesID": "e635827d-193f-5e38-9b20-f4eb8731b952",
    "commonName": "Sicklefin lemon shark",
    "scientificName": "Negaprion acutidens",
@@ -5362,7 +5522,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 164,
+   "rank": 168,
    "speciesID": "09082852-169b-5d31-abea-d39b275642d5",
    "commonName": "Common dentex",
    "scientificName": "Dentex dentex",
@@ -5398,7 +5558,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 165,
+   "rank": 169,
    "speciesID": "c4becf61-848b-5498-8b17-aa96911f840c",
    "commonName": "Indian squid",
    "scientificName": "Uroteuthis duvaucelii",
@@ -5438,7 +5598,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 166,
+   "rank": 170,
    "speciesID": "c5abbbc1-6454-5c22-a892-0c2a57644c81",
    "commonName": "Rock blenny",
    "scientificName": "Entomacrodus chiostictus",
@@ -5474,7 +5634,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 167,
+   "rank": 171,
    "speciesID": "961fa811-4d3b-5557-aba8-a2d2951babe6",
    "commonName": "Barnaclebill blenny",
    "scientificName": "Hypsoblennius brevipinnis",
@@ -5510,7 +5670,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 168,
+   "rank": 172,
    "speciesID": "f5f18976-ed6c-5013-93fd-93addf9cea0e",
    "commonName": "Celebes razorfish",
    "scientificName": "Iniistius celebicus",
@@ -5546,7 +5706,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 169,
+   "rank": 173,
    "speciesID": "3e9cd833-322a-5d83-a4cb-bae1c1371204",
    "commonName": "Spotted snake-eel",
    "scientificName": "Myrichthys tigrinus",
@@ -5582,7 +5742,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 170,
+   "rank": 174,
    "speciesID": "6688a6bf-1daa-5bb6-b3b3-5eafa96e06cb",
    "commonName": "Chameleon parrotfish",
    "scientificName": "Scarus chameleon",
@@ -5618,7 +5778,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 171,
+   "rank": 175,
    "speciesID": "1996dc5d-84c0-511d-9e80-21bb880a577e",
    "commonName": "Mosaic leatherjacket",
    "scientificName": "Eubalichthys mosaicus",
@@ -5654,7 +5814,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 172,
+   "rank": 176,
    "speciesID": "0d001eef-bd23-5b44-9d46-6aaf504cea35",
    "commonName": "Pinstriped wrasse",
    "scientificName": "Halichoeres vrolikii",
@@ -5690,7 +5850,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 173,
+   "rank": 177,
    "speciesID": "e49ce553-1b37-521f-bd0d-cd1e508388c3",
    "commonName": "Zebra blenny",
    "scientificName": "Istiblennius zebra",
@@ -5726,7 +5886,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 174,
+   "rank": 178,
    "speciesID": "aaf75f29-c3b5-51a2-b2c3-cf2098800135",
    "commonName": "Multicolour dottyback",
    "scientificName": "Ogilbyina novaehollandiae",
@@ -5762,7 +5922,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 175,
+   "rank": 179,
    "speciesID": "76b1fb5f-68e2-5dd8-bee0-9502c90896a8",
    "commonName": "Japanese leatherjacket",
    "scientificName": "Paramonacanthus nipponensis",
@@ -5798,7 +5958,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 176,
+   "rank": 180,
    "speciesID": "3abccfd4-3f41-539d-b39a-4db651cc08f5",
    "commonName": "Chicken grunt",
    "scientificName": "Parapristipoma trilineatum",
@@ -5834,7 +5994,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 177,
+   "rank": 181,
    "speciesID": "cdc4ab0f-88ed-52b2-ac10-dde44cb2e845",
    "commonName": "Short bigeye",
    "scientificName": "Pristigenys alta",
@@ -5866,7 +6026,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 178,
+   "rank": 182,
    "speciesID": "a8526cc8-3929-5f76-8890-b15b3d899b36",
    "commonName": "Yellowhead hulafish",
    "scientificName": "Trachinops noarlungae",
@@ -5902,7 +6062,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 179,
+   "rank": 183,
    "speciesID": "a0f69092-7f89-5d4c-a14f-f1e40e80e058",
    "commonName": "Giant damselfish",
    "scientificName": "Microspathodon dorsalis",
@@ -5937,7 +6097,7 @@
    ]
   },
   {
-   "rank": 180,
+   "rank": 184,
    "speciesID": "9d780e5f-d4e5-545b-8338-9cf60b73a95e",
    "commonName": "Panning's blackfish",
    "scientificName": "Actinopyga palauensis",
@@ -5969,7 +6129,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 181,
+   "rank": 185,
    "speciesID": "b7f79b57-d83d-56f6-9485-28d378a3a495",
    "commonName": "Longspine burrfish",
    "scientificName": "Tragulichthys jaculiferus",
@@ -6001,7 +6161,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 182,
+   "rank": 186,
    "speciesID": "f892a76b-0d04-5f39-be32-a76f2d125495",
    "commonName": "Neon damselfish",
    "scientificName": "Pomacentrus coelestis",
@@ -6029,7 +6189,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 183,
+   "rank": 187,
    "speciesID": "f72b9821-70c7-5465-8cd1-c5b1c4e62ea2",
    "commonName": "Queen scallop",
    "scientificName": "Aequipecten opercularis",
@@ -6065,7 +6225,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 184,
+   "rank": 188,
    "speciesID": "7c140b3f-ffd2-5e0b-aa01-61b7dbfb96c7",
    "commonName": "Captain parrotfish",
    "scientificName": "Chlorurus enneacanthus",
@@ -6101,7 +6261,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 185,
+   "rank": 189,
    "speciesID": "db8c57ab-ea83-5df9-b8f5-28c2867d5f6c",
    "commonName": "Pemba chromis",
    "scientificName": "Chromis pembae",
@@ -6137,7 +6297,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 186,
+   "rank": 190,
    "speciesID": "cc7eea04-29f2-5aa8-88f1-df78e580fecf",
    "commonName": "Haffara seabream",
    "scientificName": "Rhabdosargus haffara",
@@ -6173,7 +6333,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 187,
+   "rank": 191,
    "speciesID": "3efe6e4f-c1e6-5f98-9d50-fe1f163fa643",
    "commonName": "Dark-shouldered snake eel",
    "scientificName": "Ophichthus cephalozona",
@@ -6205,7 +6365,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 188,
+   "rank": 192,
    "speciesID": "20758186-2e7b-5b50-9347-f8bd476f6cf2",
    "commonName": "Red-cheek wrasse",
    "scientificName": "Thalassoma genivittatum",
@@ -6241,7 +6401,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 189,
+   "rank": 193,
    "speciesID": "b4af9066-fd9e-53fe-a10a-53d1d8b09f74",
    "commonName": "Slendertail moray",
    "scientificName": "Gymnothorax gracilicauda",
@@ -6276,7 +6436,7 @@
    ]
   },
   {
-   "rank": 190,
+   "rank": 194,
    "speciesID": "b83ce1c3-7041-5d65-af53-5ba51a3151ef",
    "commonName": "Shortnose batfish",
    "scientificName": "Ogcocephalus nasutus",
@@ -6308,7 +6468,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 191,
+   "rank": 195,
    "speciesID": "186b7c89-8e8d-559f-b7dc-0a5c5feef0ba",
    "commonName": "Yaeyama blenny",
    "scientificName": "Ecsenius yaeyamaensis",
@@ -6340,7 +6500,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 192,
+   "rank": 196,
    "speciesID": "c21ebf13-1c54-55c6-bd00-9c6943b1467c",
    "commonName": "Red squirrelfish",
    "scientificName": "Sargocentron hastatum",
@@ -6372,7 +6532,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 193,
+   "rank": 197,
    "speciesID": "84a80ba6-83c5-5756-b12e-9458f4ef0810",
    "commonName": "Spotted sharpnosed puffer",
    "scientificName": "Canthigaster punctatissima",
@@ -6408,7 +6568,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 194,
+   "rank": 198,
    "speciesID": "0b2fbced-2b22-56b6-b83e-0023321481d8",
    "commonName": "Luther's prawn-goby",
    "scientificName": "Cryptocentrus lutheri",
@@ -6444,7 +6604,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 195,
+   "rank": 199,
    "speciesID": "4bbf1dd5-963b-5da7-bf0d-4902afddc41f",
    "commonName": "White-spotted blenny",
    "scientificName": "Salarias alboguttatus",
@@ -6480,7 +6640,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 196,
+   "rank": 200,
    "speciesID": "7cc5b03f-a9f4-5415-9cdb-7fe8e64dd116",
    "commonName": "Sicklefin parrotfish",
    "scientificName": "Scarus falcipinnis",
@@ -6516,7 +6676,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 197,
+   "rank": 201,
    "speciesID": "b6e12178-980e-5221-807f-81a1d2d0394a",
    "commonName": "Longnose spurdog",
    "scientificName": "Squalus blainville",
@@ -6548,7 +6708,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 198,
+   "rank": 202,
    "speciesID": "fdf1c234-7f77-5c85-bcb7-809c5e15840e",
    "commonName": "Galápagos sheephead wrasse",
    "scientificName": "Bodianus darwini",
@@ -6584,7 +6744,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 199,
+   "rank": 203,
    "speciesID": "6a6a4c31-d6dc-572d-adfd-cfea40deaa87",
    "commonName": "D'Arros pipefish",
    "scientificName": "Cosmocampus darrosanus",
@@ -6620,7 +6780,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 200,
+   "rank": 204,
+   "speciesID": "5843b432-0f6a-5cd5-abd6-d7dc2aba94cb",
+   "commonName": "Mature Dosinia",
+   "scientificName": "Dosinia exoleta",
+   "family": "Veneridae",
+   "priority": 14.08,
+   "familiarity": 0.352,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 205,
    "speciesID": "0e4713bc-6ae9-5292-b8f2-96fe563fe929",
    "commonName": "European flying squid",
    "scientificName": "Todarodes sagittatus",
@@ -6656,7 +6856,43 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 201,
+   "rank": 206,
+   "speciesID": "8cf1d59f-2906-5770-8cf3-fb0ae3f734e3",
+   "commonName": "Spinous spider crab",
+   "scientificName": "Maja squinado",
+   "family": "Majidae",
+   "priority": 14.0,
+   "familiarity": 0.49,
+   "completeness": "partially_useful",
+   "reasons": [
+    "Not recorded: any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 207,
    "speciesID": "b257a685-8c5a-5e5a-ab38-0c32fad6a373",
    "commonName": "Chocolate chip sea cucumber",
    "scientificName": "Isostichopus badionotus",
@@ -6692,7 +6928,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 202,
+   "rank": 208,
    "speciesID": "16c35863-63e7-5546-bcaf-4a213321cca9",
    "commonName": "Red Sea seabream",
    "scientificName": "Diplodus noct",
@@ -6728,7 +6964,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 203,
+   "rank": 209,
    "speciesID": "529f73b0-c4de-56fc-98f4-30ed2a803a04",
    "commonName": "Two-spot razorfish",
    "scientificName": "Iniistius bimaculatus",
@@ -6764,7 +7000,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 204,
+   "rank": 210,
    "speciesID": "76b71c67-2a3a-5a46-9726-811f5f970d81",
    "commonName": "Threadfin anthias",
    "scientificName": "Nemanthias carberryi",
@@ -6800,7 +7036,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 205,
+   "rank": 211,
    "speciesID": "05ae12d7-19e7-56d4-93bb-f703aebfb7a7",
    "commonName": "Rusty parrotfish",
    "scientificName": "Scarus ferrugineus",
@@ -6836,7 +7072,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 206,
+   "rank": 212,
    "speciesID": "6435d4a9-3a95-528f-90c0-15eb6281a217",
    "commonName": "Oval damselfish",
    "scientificName": "Chromis alta",
@@ -6872,7 +7108,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 207,
+   "rank": 213,
    "speciesID": "60bff71e-a235-5190-aa27-a9b00a7d89ac",
    "commonName": "Saddle blenny",
    "scientificName": "Ecsenius sellifer",
@@ -6908,43 +7144,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 208,
-   "speciesID": "73700582-5422-57e5-8251-02ed34720f40",
-   "commonName": "Tehuelche octopus",
-   "scientificName": "Octopus tehuelchus",
-   "family": "Octopodidae",
-   "priority": 13.85,
-   "familiarity": 0.404,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "body_shape",
-     "wanted": "Overall shape from the side."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 209,
+   "rank": 214,
    "speciesID": "4ce317b4-fdcb-52bc-9ec0-bb2c85377875",
    "commonName": "Natal rockskipper",
    "scientificName": "Praealticus natalis",
@@ -6980,7 +7180,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 210,
+   "rank": 215,
    "speciesID": "aa42050a-99e4-5637-91d3-2b3b19457827",
    "commonName": "Hawaiian anthias",
    "scientificName": "Pseudanthias thompsoni",
@@ -7016,7 +7216,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 211,
+   "rank": 216,
    "speciesID": "7d777eae-4892-5b09-b2af-f87d46a6d5b6",
    "commonName": "Brighteye damselfish",
    "scientificName": "Plectroglyphidodon imparipennis",
@@ -7044,7 +7244,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 212,
+   "rank": 217,
    "speciesID": "39dcff62-fb5d-550e-9f97-f3b8cc8652cf",
    "commonName": "American cupped oyster",
    "scientificName": "Crassostrea virginica",
@@ -7080,7 +7280,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 213,
+   "rank": 218,
    "speciesID": "41ed93f2-7d9b-5695-8357-284e8abfc635",
    "commonName": "Black sea urchin",
    "scientificName": "Arbacia lixula",
@@ -7116,7 +7316,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 214,
+   "rank": 219,
+   "speciesID": "ced22c39-80f1-53df-a719-436c0fea3454",
+   "commonName": "Rainbow shrimp",
+   "scientificName": "Mierspenaeopsis sculptilis",
+   "family": "Penaeidae",
+   "priority": 13.76,
+   "familiarity": 0.344,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 220,
    "speciesID": "84f9e786-b66f-5f3d-9427-54ce872e6d1d",
    "commonName": "Witch prawn",
    "scientificName": "Penaeus canaliculatus",
@@ -7156,7 +7396,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 215,
+   "rank": 221,
    "speciesID": "8e771f1d-1faa-564d-94b4-961a1e8424ac",
    "commonName": "Black pomfret",
    "scientificName": "Parastromateus niger",
@@ -7184,7 +7424,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 216,
+   "rank": 222,
    "speciesID": "2d4f450c-08f9-5481-9467-73fa8c3907c7",
    "commonName": "African red snapper",
    "scientificName": "Lutjanus agennes",
@@ -7216,7 +7456,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 217,
+   "rank": 223,
    "speciesID": "e132d4ce-c44a-5268-b263-64c77174d53f",
    "commonName": "Heavybeak parrotfish",
    "scientificName": "Chlorurus gibbus",
@@ -7252,7 +7492,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 218,
+   "rank": 224,
    "speciesID": "bb2212aa-e157-5bd8-afd0-4ed45a44a740",
    "commonName": "Rainbow scorpionfish",
    "scientificName": "Scorpaenodes xyris",
@@ -7288,7 +7528,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 219,
+   "rank": 225,
    "speciesID": "0d98c143-e250-5d05-9f34-d52236fc60c9",
    "commonName": "Bearded roguefish",
    "scientificName": "Tetraroge barbata",
@@ -7324,7 +7564,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 220,
+   "rank": 226,
    "speciesID": "72bcebfe-02a8-5118-b5ac-d02b7677adc6",
    "commonName": "Goldbar wrasse",
    "scientificName": "Thalassoma hebraicum",
@@ -7360,7 +7600,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 221,
+   "rank": 227,
    "speciesID": "68880499-6ee9-531f-9528-1390a86c02b8",
    "commonName": "Geoffroy's wrasse",
    "scientificName": "Macropharyngodon geoffroy",
@@ -7396,7 +7636,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 222,
+   "rank": 228,
    "speciesID": "79719bba-1c20-5f35-931e-86681ec1c3a9",
    "commonName": "Seventyfour seabream",
    "scientificName": "Polysteganus undulosus",
@@ -7432,7 +7672,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 223,
+   "rank": 229,
    "speciesID": "5ad5c252-9cff-57dd-b1e7-ccf6fdc537d9",
    "commonName": "Whitetail major",
    "scientificName": "Stegastes leucorus",
@@ -7468,7 +7708,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 224,
+   "rank": 230,
    "speciesID": "9a1e7256-da5f-514b-be99-add6edcc11a1",
    "commonName": "Clarion major",
    "scientificName": "Stegastes redemptus",
@@ -7504,7 +7744,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 225,
+   "rank": 231,
    "speciesID": "9599ccd3-7689-5163-8f88-b85cd3dbc09a",
    "commonName": "Blacktail wrasse",
    "scientificName": "Thalassoma ballieui",
@@ -7540,7 +7780,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 226,
+   "rank": 232,
    "speciesID": "5722e47f-8bde-5178-bb28-121653dd8f85",
    "commonName": "Great mediterranean scallop",
    "scientificName": "Pecten jacobaeus",
@@ -7576,7 +7816,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 227,
+   "rank": 233,
    "speciesID": "ad349216-696d-5a91-877e-0a91bd733488",
    "commonName": "Candelamoa parrotfish",
    "scientificName": "Hipposcarus harid",
@@ -7608,7 +7848,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 228,
+   "rank": 234,
    "speciesID": "aad73bb1-7c6c-566c-a6ff-e50c5ac5e41d",
    "commonName": "Redspot wrasse",
    "scientificName": "Pseudocoris yamashiroi",
@@ -7640,7 +7880,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 229,
+   "rank": 235,
    "speciesID": "8e506f4a-1801-54c0-9719-0aaf2445d007",
    "commonName": "Footballer demoiselle",
    "scientificName": "Amblypomacentrus annulatus",
@@ -7672,7 +7912,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 230,
+   "rank": 236,
    "speciesID": "e0e165b1-a63c-5736-9937-b343009c913b",
    "commonName": "Southern demoiselle",
    "scientificName": "Chrysiptera notialis",
@@ -7707,7 +7947,7 @@
    ]
   },
   {
-   "rank": 231,
+   "rank": 237,
    "speciesID": "fc2a5799-cd19-5459-97b7-c4f3896ab0eb",
    "commonName": "Waite's splitfin",
    "scientificName": "Luzonichthys waitei",
@@ -7739,7 +7979,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 232,
+   "rank": 238,
    "speciesID": "8d6a8a11-c3a4-5177-8f5b-649225edc530",
    "commonName": "Blue-and-yellow grouper",
    "scientificName": "Epinephelus flavocaeruleus",
@@ -7767,7 +8007,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 233,
+   "rank": 239,
    "speciesID": "eda9b25c-131d-5645-b8ae-62f547862f16",
    "commonName": "Yellow chromis",
    "scientificName": "Chromis analis",
@@ -7798,7 +8038,7 @@
    ]
   },
   {
-   "rank": 234,
+   "rank": 240,
    "speciesID": "e8d00e68-7adf-5fce-b1d9-ea2d60a35733",
    "commonName": "Senegalese smooth swimcrab",
    "scientificName": "Sanquerus validus",
@@ -7838,7 +8078,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 235,
+   "rank": 241,
    "speciesID": "72ff456d-2732-5602-95cf-304ea39c23a5",
    "commonName": "Mangrove cupped oyster",
    "scientificName": "Crassostrea rhizophorae",
@@ -7874,7 +8114,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 236,
+   "rank": 242,
    "speciesID": "79af825d-7ce3-5273-8419-1c86c33d15f9",
    "commonName": "Mosaic moray",
    "scientificName": "Enchelycore ramosa",
@@ -7910,7 +8150,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 237,
+   "rank": 243,
    "speciesID": "e43760e1-828c-5626-b574-db5c4ce8b2f8",
    "commonName": "Finespotted moray",
    "scientificName": "Gymnothorax dovii",
@@ -7946,7 +8186,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 238,
+   "rank": 244,
    "speciesID": "a0253f75-0376-5653-8bca-2ce0f78b616f",
    "commonName": "Guinean damselfish",
    "scientificName": "Microspathodon frontatus",
@@ -7982,7 +8222,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 239,
+   "rank": 245,
    "speciesID": "2a027516-c1ec-51e3-9729-f9e1d3993369",
    "commonName": "Panamic soldierfish",
    "scientificName": "Myripristis leiognathus",
@@ -8018,7 +8258,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 240,
+   "rank": 246,
    "speciesID": "b8814737-12f0-583f-b2e2-77ec65b04efe",
    "commonName": "Bluespotted dottyback",
    "scientificName": "Pseudochromis persicus",
@@ -8054,7 +8294,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 241,
+   "rank": 247,
    "speciesID": "bcc2e34b-1dba-574a-8a20-6b04aee3994d",
    "commonName": "Shortjaw lizardfish",
    "scientificName": "Saurida normani",
@@ -8090,7 +8330,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 242,
+   "rank": 248,
    "speciesID": "87a86d08-ffa3-5681-9443-870ce8bc4480",
    "commonName": "Weedy stingfish",
    "scientificName": "Scorpaenopsis cirrosa",
@@ -8126,7 +8366,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 243,
+   "rank": 249,
    "speciesID": "e1861e13-6b40-5407-a4cd-a9274f944feb",
    "commonName": "Rainbow parrotfish",
    "scientificName": "Scarus guacamaia",
@@ -8154,7 +8394,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 244,
+   "rank": 250,
    "speciesID": "6c97e514-395d-5f01-a4b1-d11e0cc60de4",
    "commonName": "Red-banded prawn-goby",
    "scientificName": "Amblyeleotris fasciata",
@@ -8186,7 +8426,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 245,
+   "rank": 251,
    "speciesID": "6843cce4-1a90-5b73-b03b-9f568e28e6dd",
    "commonName": "Western blue groper",
    "scientificName": "Achoerodus gouldii",
@@ -8218,7 +8458,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 246,
+   "rank": 252,
    "speciesID": "f8d905fe-124c-5fa2-b3aa-7a60faf106d9",
    "commonName": "Spotted dwarfgoby",
    "scientificName": "Eviota guttata",
@@ -8250,7 +8490,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 247,
+   "rank": 253,
    "speciesID": "c87fdec5-fdd0-5917-a1c8-c5e09f883499",
    "commonName": "Hairfinned leatherjacket",
    "scientificName": "Paramonacanthus japonicus",
@@ -8282,7 +8522,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 248,
+   "rank": 254,
    "speciesID": "829792e3-0a8b-530b-980e-51b48bb67894",
    "commonName": "Slender damsel",
    "scientificName": "Pomacentrus leptus",
@@ -8318,7 +8558,7 @@
    ]
   },
   {
-   "rank": 249,
+   "rank": 255,
    "speciesID": "4402cce3-f45a-5693-8837-9a15e33975af",
    "commonName": "Jenny mojarra",
    "scientificName": "Eucinostomus gula",
@@ -8346,7 +8586,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 250,
+   "rank": 256,
    "speciesID": "1ff92409-942d-54e2-bbde-f4bdb93c2bec",
    "commonName": "Pygmy filefish",
    "scientificName": "Stephanolepis setifer",
@@ -8374,7 +8614,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 251,
+   "rank": 257,
+   "speciesID": "6ba55b43-d76b-54c6-a8eb-a9a45d71b076",
+   "commonName": "Lusitanian cownose ray",
+   "scientificName": "Rhinoptera marginata",
+   "family": "Rhinopteridae",
+   "priority": 13.24,
+   "familiarity": 0.331,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 258,
    "speciesID": "da762fed-1a0c-5d50-b8eb-2affc66bd2c9",
    "commonName": "Tuberculate abalone",
    "scientificName": "Haliotis tuberculata",
@@ -8410,7 +8690,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 252,
+   "rank": 259,
    "speciesID": "a996ba7f-c604-5973-95ba-6be1cd751189",
    "commonName": "Dwarf bobtail squid",
    "scientificName": "Sepiola rondeletii",
@@ -8446,7 +8726,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 253,
+   "rank": 260,
    "speciesID": "6402f597-7d16-511a-b131-312bcf2eb1be",
    "commonName": "Whiskered velvet shrimp",
    "scientificName": "Metapenaeopsis barbata",
@@ -8486,7 +8766,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 254,
+   "rank": 261,
    "speciesID": "85d3c199-3f7e-5ef0-8d3d-5218c857ae4c",
    "commonName": "Filament blenny",
    "scientificName": "Alticus monochrus",
@@ -8522,7 +8802,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 255,
+   "rank": 262,
    "speciesID": "dc75b17c-46ed-5a04-a11c-f4f577560fb7",
    "commonName": "Pacific porgy",
    "scientificName": "Calamus brachysomus",
@@ -8558,7 +8838,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 256,
+   "rank": 263,
    "speciesID": "69d2ba34-51ff-5690-b663-47fb53dbbd39",
    "commonName": "Whitenose pipefish",
    "scientificName": "Cosmocampus albirostris",
@@ -8594,7 +8874,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 257,
+   "rank": 264,
    "speciesID": "8f25dca9-c0d2-53e8-9f6e-a37328650c6f",
    "commonName": "Japanese fold dragonet",
    "scientificName": "Diplogrammus xenicus",
@@ -8630,7 +8910,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 258,
+   "rank": 265,
    "speciesID": "740581e7-bba2-52c2-b2e9-cdab87add266",
    "commonName": "Red-striped coralgoby",
    "scientificName": "Gobiodon axillaris",
@@ -8666,7 +8946,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 259,
+   "rank": 266,
    "speciesID": "bef668c5-f971-58c2-99b2-3bbcf5e19462",
    "commonName": "Eyeline coralgoby",
    "scientificName": "Gobiodon oculolineatus",
@@ -8702,7 +8982,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 260,
+   "rank": 267,
    "speciesID": "2d062813-4539-54f1-b4ca-f23754d120e2",
    "commonName": "Panamic green moray",
    "scientificName": "Gymnothorax castaneus",
@@ -8738,7 +9018,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 261,
+   "rank": 268,
    "speciesID": "578ab41a-86ed-5e4f-87da-bce498992978",
    "commonName": "Deepreef scorpionfish",
    "scientificName": "Scorpaenodes tredecimspinosus",
@@ -8774,7 +9054,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 262,
+   "rank": 269,
    "speciesID": "5cf0f3f3-bc59-5045-a39d-cfaa92bdb677",
    "commonName": "Barred serrano",
    "scientificName": "Serranus psittacinus",
@@ -8810,7 +9090,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 263,
+   "rank": 270,
    "speciesID": "ef187792-fff2-50ea-af23-ddbd8fc7d424",
    "commonName": "Cortez rainbow wrasse",
    "scientificName": "Thalassoma lucasanum",
@@ -8846,7 +9126,47 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 264,
+   "rank": 271,
+   "speciesID": "bdae35af-32d4-5548-8b56-129f24c4d940",
+   "commonName": "Giant Pacific sea scallop",
+   "scientificName": "Patinopecten caurinus",
+   "family": "Pectinidae",
+   "priority": 13.16,
+   "familiarity": 0.329,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 272,
    "speciesID": "e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3",
    "commonName": "Moon jelly",
    "scientificName": "Aurelia aurita",
@@ -8878,7 +9198,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 265,
+   "rank": 273,
    "speciesID": "72aafd4f-3a5e-539c-8485-6222163ebdc1",
    "commonName": "Northwest black bream",
    "scientificName": "Acanthopagrus palmaris",
@@ -8914,7 +9234,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 266,
+   "rank": 274,
    "speciesID": "2ebaceb1-e640-57b2-946a-47e341a3c221",
    "commonName": "Pigsnout pipefish",
    "scientificName": "Choeroichthys suillus",
@@ -8950,7 +9270,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 267,
+   "rank": 275,
    "speciesID": "56db889f-fc2b-592c-b630-e420162800eb",
    "commonName": "St. Helena chromis",
    "scientificName": "Chromis sanctaehelenae",
@@ -8986,7 +9306,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 268,
+   "rank": 276,
    "speciesID": "042547cf-2420-5eae-8135-f513b3e6bdf8",
    "commonName": "Mutant wrasse",
    "scientificName": "Cirrhilabrus apterygia",
@@ -9022,7 +9342,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 269,
+   "rank": 277,
    "speciesID": "b2e751c6-17fc-5a77-a7fd-72b8c4043b22",
    "commonName": "Queensland combtooth blenny",
    "scientificName": "Ecsenius mandibularis",
@@ -9058,7 +9378,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 270,
+   "rank": 278,
    "speciesID": "2619969f-86dd-5dc4-960c-e3efe27af362",
    "commonName": "Ewa blenny",
    "scientificName": "Plagiotremus ewaensis",
@@ -9094,7 +9414,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 271,
+   "rank": 279,
    "speciesID": "453fe0fb-4ce5-5c3c-b602-09ee30ba75d5",
    "commonName": "Seven-banded wrasse",
    "scientificName": "Thalassoma septemfasciatum",
@@ -9130,7 +9450,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 272,
+   "rank": 280,
    "speciesID": "919a3d36-6841-577a-acd3-179b2d8624da",
    "commonName": "Pelagic stingray",
    "scientificName": "Pteroplatytrygon violacea",
@@ -9162,7 +9482,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 273,
+   "rank": 281,
    "speciesID": "b756ea9c-b3c3-504c-bd91-5ac56c4fe41d",
    "commonName": "Common bobtail squid",
    "scientificName": "Sepietta oweniana",
@@ -9202,7 +9522,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 274,
+   "rank": 282,
    "speciesID": "3d4e80c1-015a-57fd-a247-c866a8a809b9",
    "commonName": "Dwarf scorpionfish (Scorpaena elachys)",
    "scientificName": "Scorpaena elachys",
@@ -9238,7 +9558,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 275,
+   "rank": 283,
    "speciesID": "931ac251-4a44-5762-ab03-ac5041ced25d",
    "commonName": "Antique ark",
    "scientificName": "Anadara antiquata",
@@ -9274,7 +9594,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 276,
+   "rank": 284,
    "speciesID": "cbf42373-7b12-5523-a26e-5437b4c834ee",
    "commonName": "Bonnethead",
    "scientificName": "Sphyrna tiburo",
@@ -9306,7 +9626,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 277,
+   "rank": 285,
    "speciesID": "e61177a3-b90c-5ac6-9850-e2d15bd1957b",
    "commonName": "Striped venus clam",
    "scientificName": "Chamelea gallina",
@@ -9342,7 +9662,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 278,
+   "rank": 286,
    "speciesID": "dacef1e7-5d26-5503-bef6-6a7b0e7a1f5f",
    "commonName": "Prickly puffer",
    "scientificName": "Ephippion guttifer",
@@ -9378,7 +9698,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 279,
+   "rank": 287,
    "speciesID": "29403bfc-6823-509e-b42e-d411116dc53e",
    "commonName": "Southern common seabream",
    "scientificName": "Pagrus africanus",
@@ -9414,7 +9734,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 280,
+   "rank": 288,
    "speciesID": "662aceb7-ba26-53fc-8df4-d8bae735c44d",
    "commonName": "Indo-Pacific swamp crab",
    "scientificName": "Scylla serrata",
@@ -9446,7 +9766,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 281,
+   "rank": 289,
    "speciesID": "626391fe-4720-571b-8dbf-28998bfb5e5a",
    "commonName": "Big-lip damsel",
    "scientificName": "Cheiloprion labiatus",
@@ -9474,7 +9794,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 282,
+   "rank": 290,
    "speciesID": "7194fadc-2097-5c88-a2a0-73be24070ba9",
    "commonName": "Brown puller",
    "scientificName": "Chromis hypsilepis",
@@ -9506,7 +9826,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 283,
+   "rank": 291,
    "speciesID": "c8a04797-58bd-5f30-be0c-ff5088d95f3a",
    "commonName": "Bastard seahorse",
    "scientificName": "Acentronura gracilissima",
@@ -9542,7 +9862,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 284,
+   "rank": 292,
    "speciesID": "2ca07679-407b-5642-82bc-1bf065581868",
    "commonName": "Allardice's moray",
    "scientificName": "Anarchias allardicei",
@@ -9579,7 +9899,7 @@
    ]
   },
   {
-   "rank": 285,
+   "rank": 293,
    "speciesID": "4403a6c3-5301-577a-b24f-c016efe5d2d9",
    "commonName": "Stripe eel",
    "scientificName": "Aprognathodon platyventris",
@@ -9615,7 +9935,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 286,
+   "rank": 294,
    "speciesID": "aa1989dc-c4fc-5c1e-974e-561065be1f03",
    "commonName": "Longlure flounder",
    "scientificName": "Asterorhombus filifer",
@@ -9651,7 +9971,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 287,
+   "rank": 295,
    "speciesID": "a6000c85-69e7-53a5-969f-661a9495e8b6",
    "commonName": "Blue humphead parrotfish",
    "scientificName": "Chlorurus cyanescens",
@@ -9687,7 +10007,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 288,
+   "rank": 296,
    "speciesID": "585b675c-960a-574a-8cf6-eaf30dd6261b",
    "commonName": "Sinai parrotfish",
    "scientificName": "Chlorurus genazonatus",
@@ -9723,7 +10043,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 289,
+   "rank": 297,
    "speciesID": "b7e067f9-a717-58ba-92ce-445ca12dabe1",
    "commonName": "Troschel's parrotfish",
    "scientificName": "Chlorurus troschelii",
@@ -9759,7 +10079,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 290,
+   "rank": 298,
    "speciesID": "4079267b-da77-551b-906a-8637ca8c1772",
    "commonName": "Comical blenny",
    "scientificName": "Ecsenius opsifrontalis",
@@ -9795,7 +10115,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 291,
+   "rank": 299,
    "speciesID": "decfbb8b-9564-5a37-ba50-429b0530050e",
    "commonName": "Slenderjaw moray",
    "scientificName": "Enchelycore octaviana",
@@ -9831,7 +10151,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 292,
+   "rank": 300,
    "speciesID": "de7df70d-d4ab-5685-a4d7-819258424d03",
    "commonName": "Sharp-nosed sand goby",
    "scientificName": "Favonigobius gymnauchen",
@@ -9867,7 +10187,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 293,
+   "rank": 301,
    "speciesID": "fd267449-6b81-593a-9985-f4c3f6958546",
    "commonName": "Mangrove blenny",
    "scientificName": "Lupinoblennius vinctus",
@@ -9903,7 +10223,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 294,
+   "rank": 302,
    "speciesID": "7dcb24f9-bbcd-59b7-99c8-6edd3fe8ec20",
    "commonName": "Hourglass moray",
    "scientificName": "Muraena clepsydra",
@@ -9939,7 +10259,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 295,
+   "rank": 303,
    "speciesID": "c9ba7738-919a-5256-b3e0-48b8d5a7bfae",
    "commonName": "Loosetooth parrotfish",
    "scientificName": "Nicholsina denticulata",
@@ -9975,7 +10295,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 296,
+   "rank": 304,
    "speciesID": "a8dd120f-5ca9-5491-8010-e659e11a3e20",
    "commonName": "Spotfin goby",
    "scientificName": "Oxyurichthys stigmalophius",
@@ -10011,7 +10331,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 297,
+   "rank": 305,
    "speciesID": "691d860d-eb5e-5eb3-b3f6-3cfa4a0b0a3a",
    "commonName": "Giant sweetlips",
    "scientificName": "Plectorhinchus obscurus",
@@ -10047,7 +10367,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 298,
+   "rank": 306,
    "speciesID": "5bc35c31-d612-5f55-94dc-718cf72dec31",
    "commonName": "Whitespotted longfin",
    "scientificName": "Plesiops nigricans",
@@ -10083,7 +10403,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 299,
+   "rank": 307,
    "speciesID": "e07f2652-674c-549e-a7b2-76a4a645f6dc",
    "commonName": "Agile chromis",
    "scientificName": "Pycnochromis agilis",
@@ -10119,7 +10439,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 300,
+   "rank": 308,
    "speciesID": "0e728649-4842-59c5-8255-c661ecc2ff50",
    "commonName": "Barchin blenny",
    "scientificName": "Rhabdoblennius rhabdotrachelus",
@@ -10155,7 +10475,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 301,
+   "rank": 309,
    "speciesID": "081e2188-f9dc-54ee-894a-d098ef940d0d",
    "commonName": "Red Sea parrotfish",
    "scientificName": "Scarus collana",
@@ -10191,7 +10511,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 302,
+   "rank": 310,
    "speciesID": "2cfd09d7-8219-5f4b-874f-1aa9e36e98fa",
    "commonName": "Bumphead parrotfish",
    "scientificName": "Scarus perrico",
@@ -10227,7 +10547,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 303,
+   "rank": 311,
    "speciesID": "b37fe2aa-2f4c-54b8-a9b0-20de159c8fac",
    "commonName": "Southern white shrimp",
    "scientificName": "Penaeus schmitti",
@@ -10267,7 +10587,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 304,
+   "rank": 312,
    "speciesID": "5b2544e3-c848-56a6-8add-c80374803fe8",
    "commonName": "Green moray",
    "scientificName": "Gymnothorax funebris",
@@ -10295,7 +10615,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 305,
+   "rank": 313,
    "speciesID": "90b04503-bb37-5d82-81e6-318d3808b0d8",
    "commonName": "Royal dottyback",
    "scientificName": "Pictichromis paccagnellae",
@@ -10327,7 +10647,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 306,
+   "rank": 314,
    "speciesID": "e51e1b50-5118-55be-9436-14c684435e63",
    "commonName": "Soft-coral goby",
    "scientificName": "Pleurosicya boldinghi",
@@ -10359,7 +10679,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 307,
+   "rank": 315,
    "speciesID": "8804ce00-7218-5f1a-a43a-81cd809175ee",
    "commonName": "Red rock cod",
    "scientificName": "Scorpaena papillosa",
@@ -10391,7 +10711,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 308,
+   "rank": 316,
    "speciesID": "44773a33-ac23-5c9f-bf7c-14de597e5840",
    "commonName": "Small toothed jobfish",
    "scientificName": "Aphareus furca",
@@ -10415,7 +10735,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 309,
+   "rank": 317,
    "speciesID": "1cfb5344-fdc0-5ac4-a9d7-7b374e759d01",
    "commonName": "Pinkfish",
    "scientificName": "Holothuria edulis",
@@ -10443,43 +10763,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 310,
-   "speciesID": "2975237f-8804-5fc3-a168-7ce4e970eda1",
-   "commonName": "Pink cuttlefish",
-   "scientificName": "Rhombosepion orbignyanum",
-   "family": "Sepiidae",
-   "priority": 12.86,
-   "familiarity": 0.45,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "body_shape",
-     "wanted": "Overall shape from the side."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 311,
+   "rank": 318,
    "speciesID": "9e557a85-b9c9-5e5c-98ff-72707b53b08c",
    "commonName": "Silver sillago",
    "scientificName": "Sillago sihama",
@@ -10503,7 +10787,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 312,
+   "rank": 319,
    "speciesID": "7f0771f1-ae33-59b7-b63f-d71910b95f60",
    "commonName": "Brown land crab",
    "scientificName": "Cardisoma carnifex",
@@ -10539,7 +10823,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 313,
+   "rank": 320,
    "speciesID": "edf2eaae-af83-5d40-b309-fc0bccc1f454",
    "commonName": "Irish mojarra",
    "scientificName": "Diapterus auratus",
@@ -10571,7 +10855,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 314,
+   "rank": 321,
    "speciesID": "060ff3a6-f37b-5073-b7fb-33a4d523a046",
    "commonName": "Variegated scallop",
    "scientificName": "Mimachlamys varia",
@@ -10607,7 +10891,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 315,
+   "rank": 322,
    "speciesID": "3bae6b10-d1de-51fb-9e6a-ace896400a74",
    "commonName": "Double-ended pipefish",
    "scientificName": "Trachyrhamphus bicoarctatus",
@@ -10635,7 +10919,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 316,
+   "rank": 323,
    "speciesID": "c00daff1-9b65-5fa5-b7f4-64e255b3e53c",
    "commonName": "Jumbo flying squid",
    "scientificName": "Dosidicus gigas",
@@ -10671,7 +10955,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 317,
+   "rank": 324,
    "speciesID": "3afa7118-5141-5284-a8c0-af8148b418fe",
    "commonName": "Brown dottyback",
    "scientificName": "Pseudochromis fuscus",
@@ -10703,7 +10987,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 318,
+   "rank": 325,
    "speciesID": "a6b5e772-35b3-5090-8b75-8d542ccda112",
    "commonName": "Shortfinned worm eel",
    "scientificName": "Scolecenchelys australis",
@@ -10739,7 +11023,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 319,
+   "rank": 326,
    "speciesID": "64056d2d-71d2-56a4-85b1-75321e110443",
    "commonName": "Pyramid butterflyfish",
    "scientificName": "Hemitaurichthys polylepis",
@@ -10767,7 +11051,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 320,
+   "rank": 327,
    "speciesID": "3784ba9b-0ee2-5a8a-8100-7527c886a8f7",
    "commonName": "Peruvian chromis",
    "scientificName": "Azurina intercrusma",
@@ -10803,7 +11087,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 321,
+   "rank": 328,
    "speciesID": "dcfbc977-a926-5ab0-9d27-9529d350f337",
    "commonName": "Yellowfin fairy wrasse",
    "scientificName": "Cirrhilabrus flavidorsalis",
@@ -10839,7 +11123,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 322,
+   "rank": 329,
    "speciesID": "c2bcb7a8-b986-578b-acac-119053092518",
    "commonName": "Gulf blenny",
    "scientificName": "Ecsenius pulcher",
@@ -10875,7 +11159,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 323,
+   "rank": 330,
    "speciesID": "6836a9a7-ef0b-5428-ae0d-b136fbc5d224",
    "commonName": "Paradox goby",
    "scientificName": "Gobiosoma paradoxum",
@@ -10911,7 +11195,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 324,
+   "rank": 331,
    "speciesID": "dab21383-624f-540f-820f-0b39a9a6b9ea",
    "commonName": "Booth's pipefish",
    "scientificName": "Halicampus boothae",
@@ -10947,7 +11231,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 325,
+   "rank": 332,
    "speciesID": "13280891-67f3-509e-8f23-38208d6db670",
    "commonName": "Fowler's rockskipper",
    "scientificName": "Litobranchus fowleri",
@@ -10983,7 +11267,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 326,
+   "rank": 333,
    "speciesID": "e19ae36f-4fc0-5899-81f6-9c1e0e7a44f4",
    "commonName": "Redlip blenny",
    "scientificName": "Ophioblennius macclurei",
@@ -11019,7 +11303,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 327,
+   "rank": 334,
    "speciesID": "bbdba186-6dd1-5897-825e-2fe73889000a",
    "commonName": "Norfolk cardinalfish",
    "scientificName": "Ostorhinchus norfolcensis",
@@ -11055,7 +11339,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 328,
+   "rank": 335,
    "speciesID": "bf4a7c7d-860f-5da6-8ea9-dd342084ecac",
    "commonName": "Zebra sweetlip",
    "scientificName": "Plectorhinchus paulayi",
@@ -11091,7 +11375,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 329,
+   "rank": 336,
    "speciesID": "af7e165a-696d-5acd-85da-e8f6843364f4",
    "commonName": "Dark damsel",
    "scientificName": "Pomacentrus aquilus",
@@ -11127,7 +11411,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 330,
+   "rank": 337,
    "speciesID": "3089d779-a97d-5025-9352-94c16d57a97a",
    "commonName": "Sun-set wrasse",
    "scientificName": "Thalassoma grammaticum",
@@ -11163,7 +11447,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 331,
+   "rank": 338,
    "speciesID": "30562656-9bae-5002-8df8-0937ff72131d",
    "commonName": "Saw pipefish",
    "scientificName": "Trachyrhamphus serratus",
@@ -11199,7 +11483,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 332,
+   "rank": 339,
    "speciesID": "c5453bcb-20ad-5ea2-aa5c-d2252f865ce7",
    "commonName": "Blotched swimming crab",
    "scientificName": "Portunus spinimanus",
@@ -11239,7 +11523,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 333,
+   "rank": 340,
    "speciesID": "773fb6e3-88a1-5a4e-bcc6-77bdad42edb3",
    "commonName": "Elegant cuttlefish",
    "scientificName": "Rhombosepion elegans",
@@ -11275,7 +11559,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 334,
+   "rank": 341,
    "speciesID": "3fa2132f-c1fd-526e-bd40-c638805e4f9a",
    "commonName": "Lookdown",
    "scientificName": "Selene vomer",
@@ -11307,7 +11591,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 335,
+   "rank": 342,
    "speciesID": "11f6e3d7-c9c7-582c-aa95-7c9c5bf824b5",
    "commonName": "Redbanded seabream",
    "scientificName": "Pagrus auriga",
@@ -11339,7 +11623,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 336,
+   "rank": 343,
    "speciesID": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
    "commonName": "Florida fighting conch",
    "scientificName": "Strombus pugilis",
@@ -11375,7 +11659,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 337,
+   "rank": 344,
    "speciesID": "a04e72aa-5d96-53db-9477-dfb4cd2e6c23",
    "commonName": "Black hamlet",
    "scientificName": "Hypoplectrus nigricans",
@@ -11407,7 +11691,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 338,
+   "rank": 345,
    "speciesID": "4b102ed7-5996-5577-996d-a5d43870bc78",
    "commonName": "Atlantic Bay scallop",
    "scientificName": "Argopecten irradians",
@@ -11443,7 +11727,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 339,
+   "rank": 346,
    "speciesID": "c7e2a36f-0f63-5f2f-a213-931943cc42e6",
    "commonName": "Northern brown shrimp",
    "scientificName": "Penaeus aztecus",
@@ -11475,7 +11759,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 340,
+   "rank": 347,
    "speciesID": "f9c8b9ca-caed-5d30-b729-ed0a2ec37aca",
    "commonName": "Darter goby",
    "scientificName": "Ctenogobius boleosoma",
@@ -11507,7 +11791,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 341,
+   "rank": 348,
    "speciesID": "4e112a89-8f6d-5bed-80af-701158a46816",
    "commonName": "Halichoeres rubrovirens",
    "scientificName": "Halichoeres rubrovirens",
@@ -11536,7 +11820,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 342,
+   "rank": 349,
    "speciesID": "335fcfe5-6acb-5228-9d45-7eebfe10ee00",
    "commonName": "Greenfish (Stichopus chloronotus)",
    "scientificName": "Stichopus chloronotus",
@@ -11564,7 +11848,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 343,
+   "rank": 350,
    "speciesID": "6723c9d1-5cb7-5b0b-9205-944c6d5ee4fd",
    "commonName": "Strap-weed file-fish",
    "scientificName": "Pseudomonacanthus macrurus",
@@ -11596,7 +11880,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 344,
+   "rank": 351,
    "speciesID": "6680f8de-6518-5bab-82d1-8872b5ba7c43",
    "commonName": "Yellowfin chromis",
    "scientificName": "Chromis xanthopterygia",
@@ -11631,7 +11915,7 @@
    ]
   },
   {
-   "rank": 345,
+   "rank": 352,
    "speciesID": "5842ca16-e3ba-500a-96e5-35969c0d8454",
    "commonName": "Canary dentex",
    "scientificName": "Dentex canariensis",
@@ -11667,7 +11951,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 346,
+   "rank": 353,
    "speciesID": "d235d269-a09f-5d19-9fe5-9cfbea29957f",
    "commonName": "Whip eel",
    "scientificName": "Bascanichthys scuticaris",
@@ -11703,7 +11987,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 347,
+   "rank": 354,
    "speciesID": "f02e0dff-745b-53e6-a2cf-73b3595ae044",
    "commonName": "Sandwich isle file",
    "scientificName": "Cantherhines sandwichiensis",
@@ -11739,7 +12023,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 348,
+   "rank": 355,
    "speciesID": "8185030c-842e-5b0a-88f2-2f2af5a21bbe",
    "commonName": "Valparaiso chromis",
    "scientificName": "Chromis crusma",
@@ -11775,7 +12059,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 349,
+   "rank": 356,
    "speciesID": "b347441b-55ad-5267-9cfb-7463b5cd52b7",
    "commonName": "Yellowfin soapfish",
    "scientificName": "Diploprion drachi",
@@ -11811,7 +12095,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 350,
+   "rank": 357,
    "speciesID": "d2251966-e3cb-521e-9852-55c5a678570b",
    "commonName": "Singlespot dwarfgoby",
    "scientificName": "Eviota monostigma",
@@ -11847,7 +12131,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 351,
+   "rank": 358,
    "speciesID": "e00ecb16-252a-5958-ae23-f20460962db2",
    "commonName": "Splitbanded goby",
    "scientificName": "Gymneleotris seminuda",
@@ -11883,7 +12167,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 352,
+   "rank": 359,
    "speciesID": "621088fa-d658-5da0-86bf-aa22bef7b418",
    "commonName": "Cloudy goby",
    "scientificName": "Hazeus nephodes",
@@ -11919,7 +12203,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 353,
+   "rank": 360,
    "speciesID": "156c3697-8cdb-5803-8eb5-2c517c75bc37",
    "commonName": "African basslet",
    "scientificName": "Liopropoma africanum",
@@ -11955,7 +12239,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 354,
+   "rank": 361,
    "speciesID": "ebe4f5c3-68d1-555c-8bf5-033c0cac1c9b",
    "commonName": "Wrasse ass bass",
    "scientificName": "Liopropoma fasciatum",
@@ -11991,7 +12275,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 355,
+   "rank": 362,
    "speciesID": "0c2583fa-7f02-59ac-8223-76b28ff6d965",
    "commonName": "Papuan jawfish",
    "scientificName": "Opistognathus papuensis",
@@ -12027,7 +12311,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 356,
+   "rank": 363,
    "speciesID": "8bd66acf-9e21-5604-911d-54eaf1bc141c",
    "commonName": "Taiwanese mullet",
    "scientificName": "Osteomugil formosae",
@@ -12063,7 +12347,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 357,
+   "rank": 364,
    "speciesID": "421ff422-e805-5726-9b57-988e1b621053",
    "commonName": "Bluetail trunkfish",
    "scientificName": "Ostracion cyanurus",
@@ -12099,7 +12383,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 358,
+   "rank": 365,
    "speciesID": "bf731560-c67d-5b82-95ea-7fad20c1b5a1",
    "commonName": "Hair-finned filefish",
    "scientificName": "Paramonacanthus oblongus",
@@ -12135,7 +12419,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 359,
+   "rank": 366,
    "speciesID": "630f6a81-cef1-509d-a3ba-fd0bd3506794",
    "commonName": "Pot-bellied leatherjacket",
    "scientificName": "Pseudomonacanthus peroni",
@@ -12171,7 +12455,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 360,
+   "rank": 367,
    "speciesID": "30658622-a29f-5331-83c6-70fde464269c",
    "commonName": "Blue goby",
    "scientificName": "Ptereleotris calliura",
@@ -12207,7 +12491,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 361,
+   "rank": 368,
    "speciesID": "7be902ad-2415-55c0-a87d-4098d9e286c1",
    "commonName": "Longfang moray",
    "scientificName": "Enchelynassa canina",
@@ -12239,7 +12523,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 362,
+   "rank": 369,
    "speciesID": "6162741a-689b-5d2e-81ba-885d66af2b75",
    "commonName": "Cape conger",
    "scientificName": "Conger wilsoni",
@@ -12267,7 +12551,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 363,
+   "rank": 370,
    "speciesID": "2c242694-2609-5698-881e-e26140f8af9a",
    "commonName": "Leaf scorpionfish",
    "scientificName": "Taenianotus triacanthus",
@@ -12292,7 +12576,87 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 364,
+   "rank": 371,
+   "speciesID": "35cbd8b2-730d-5e84-a954-0c92dae2212c",
+   "commonName": "Yellowleg shrimp",
+   "scientificName": "Penaeus californiensis",
+   "family": "Penaeidae",
+   "priority": 12.36,
+   "familiarity": 0.309,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 372,
+   "speciesID": "250cd360-6aa8-5876-84f8-64062bba8e2b",
+   "commonName": "Cannonball jellyfish",
+   "scientificName": "Stomolophus meleagris",
+   "family": "Stomolophidae",
+   "priority": 12.36,
+   "familiarity": 0.309,
+   "completeness": "generic_only",
+   "reasons": [
+    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern",
+     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
+    },
+    {
+     "trait": "body_shape",
+     "wanted": "Overall shape from the side."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
+    },
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 373,
    "speciesID": "61766c17-59fa-5b4c-a7ce-91a4f10df0f4",
    "commonName": "Cleftbelly trevally",
    "scientificName": "Atropus atropos",
@@ -12324,7 +12688,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 365,
+   "rank": 374,
    "speciesID": "96938621-211d-5df8-bb5a-d78ae4d6f3cf",
    "commonName": "Spiny waspfish",
    "scientificName": "Ablabys macracanthus",
@@ -12353,7 +12717,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 366,
+   "rank": 375,
    "speciesID": "457ca84e-440d-59b6-b02c-d6d6e0dd4460",
    "commonName": "Rough triggerfish",
    "scientificName": "Canthidermis maculata",
@@ -12377,7 +12741,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 367,
+   "rank": 376,
    "speciesID": "f6f60a43-e7d2-5ced-ba08-e87d9471c97b",
    "commonName": "Tawny nurse shark",
    "scientificName": "Nebrius ferrugineus",
@@ -12401,7 +12765,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 368,
+   "rank": 377,
    "speciesID": "66088e58-406c-5ce2-aa41-45dd1983b74d",
    "commonName": "Bluestreak damselfish",
    "scientificName": "Neoglyphidodon oxyodon",
@@ -12433,7 +12797,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 369,
+   "rank": 378,
    "speciesID": "2779edf0-5b37-5043-8293-6f70649dc33f",
    "commonName": "Swallow damsel",
    "scientificName": "Azurina hirundo",
@@ -12469,7 +12833,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 370,
+   "rank": 379,
    "speciesID": "650c3698-b644-5530-ae82-46f46c8cdcb7",
    "commonName": "Japanese inflator filefish",
    "scientificName": "Brachaluteres ulvarum",
@@ -12505,7 +12869,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 371,
+   "rank": 380,
    "speciesID": "354a6ea0-3ed4-55b8-ab70-d5cc5b310513",
    "commonName": "Canthidermis willughbeii",
    "scientificName": "Canthidermis willughbeii",
@@ -12541,7 +12905,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 372,
+   "rank": 381,
    "speciesID": "144e5ecd-2db3-57ab-a5c2-8948530248b8",
    "commonName": "Nahacky's angelfish",
    "scientificName": "Centropyge nahackyi",
@@ -12577,7 +12941,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 373,
+   "rank": 382,
    "speciesID": "3a325ddc-f07a-5e8a-ac7e-c45b2d84c915",
    "commonName": "Lord Howe Island moray",
    "scientificName": "Gymnothorax annasona",
@@ -12613,7 +12977,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 374,
+   "rank": 383,
    "speciesID": "7d7dbdd7-52c4-5b7d-99c5-0e2557ed12d4",
    "commonName": "Golden wrasse",
    "scientificName": "Halichoeres melanotis",
@@ -12649,7 +13013,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 375,
+   "rank": 384,
    "speciesID": "97f7aaa4-844b-588c-a8a1-615e365bce23",
    "commonName": "St. Helena seaperch",
    "scientificName": "Holanthias fronticinctus",
@@ -12685,7 +13049,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 376,
+   "rank": 385,
    "speciesID": "203811dd-0fca-52d4-bcde-2c728ed87dd3",
    "commonName": "Spotcheek goby",
    "scientificName": "Lythrypnus rhizophora",
@@ -12721,7 +13085,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 377,
+   "rank": 386,
    "speciesID": "496e2c3e-3553-5a25-a1cd-e2d17a6f4d5b",
    "commonName": "Changos octopus",
    "scientificName": "Octopus mimus",
@@ -12757,7 +13121,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 378,
+   "rank": 387,
    "speciesID": "37cfb13b-3398-59f7-9e37-7f50940b2e36",
    "commonName": "Galactacma scorpionfish",
    "scientificName": "Sebastapistes galactacma",
@@ -12793,7 +13157,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 379,
+   "rank": 388,
    "speciesID": "6ae06cb7-cb33-52b8-bd63-ff0812a3cc37",
    "commonName": "Moyer's dragonet",
    "scientificName": "Synchiropus moyeri",
@@ -12829,7 +13193,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 380,
+   "rank": 389,
    "speciesID": "f70a1547-0b5e-5307-9c85-c5361c48b0cb",
    "commonName": "St. Helena wrasse",
    "scientificName": "Thalassoma sanctaehelenae",
@@ -12865,7 +13229,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 381,
+   "rank": 390,
    "speciesID": "ba2fd9df-710e-5ae8-9868-2ce6c55c2435",
    "commonName": "Marbled moray",
    "scientificName": "Uropterygius macularius",
@@ -12901,7 +13265,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 382,
+   "rank": 391,
    "speciesID": "5f8046e3-85ec-56e0-8d40-5dab308787bc",
    "commonName": "Giant shovelnose ray",
    "scientificName": "Glaucostegus typus",
@@ -12937,7 +13301,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 383,
+   "rank": 392,
    "speciesID": "b1408a53-96b6-5f27-a403-adddeb6ca451",
    "commonName": "Longnosed skate",
    "scientificName": "Dipturus oxyrinchus",
@@ -12969,7 +13333,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 384,
+   "rank": 393,
    "speciesID": "876e9d4a-f051-5eee-9e89-5019563b020e",
    "commonName": "Leatherjacket",
    "scientificName": "Oligoplites saurus",
@@ -12993,7 +13357,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 385,
+   "rank": 394,
    "speciesID": "c58bcc22-0912-5adc-8238-b88a07889e38",
    "commonName": "Longcomb sawfish",
    "scientificName": "Pristis zijsron",
@@ -13025,7 +13389,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 386,
+   "rank": 395,
    "speciesID": "11845ac9-0987-5897-b8a5-8ca18ab86592",
    "commonName": "Blue-and-yellow wrasse",
    "scientificName": "Anampses lennardi",
@@ -13057,7 +13421,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 387,
+   "rank": 396,
    "speciesID": "db9e486f-ee6e-5b4d-bc7d-13c6a5f20315",
    "commonName": "Ocular blenny",
    "scientificName": "Ecsenius oculus",
@@ -13089,7 +13453,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 388,
+   "rank": 397,
    "speciesID": "63de1b90-d9ae-524b-a6f9-0c94a13622d6",
    "commonName": "Cardinal soldierfish",
    "scientificName": "Plectrypops retrospinis",
@@ -13121,7 +13485,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 389,
+   "rank": 398,
    "speciesID": "8026b30a-098b-5435-ae27-e3261ccb1171",
    "commonName": "Günther's wrasse",
    "scientificName": "Pseudolabrus guentheri",
@@ -13153,7 +13517,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 390,
+   "rank": 399,
    "speciesID": "70bbdea5-20f4-5902-8ace-512ae97e8c4b",
    "commonName": "Midsize squid",
    "scientificName": "Alloteuthis media",
@@ -13193,7 +13557,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 391,
+   "rank": 400,
    "speciesID": "21c2e958-b30e-5eb8-8a1b-086366561855",
    "commonName": "Large whip goby",
    "scientificName": "Bryaninops amplus",
@@ -13220,282 +13584,6 @@
     {
      "trait": "distinguishing_feature",
      "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 392,
-   "speciesID": "1fd4cf59-d685-5326-842e-65ee6360fc77",
-   "commonName": "Conger",
-   "scientificName": "Conger verreauxi",
-   "family": "Congridae",
-   "priority": 12.09,
-   "familiarity": 0.529,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 393,
-   "speciesID": "36231f7f-4c18-5af9-91a8-dac0a837d014",
-   "commonName": "Yellow moray",
-   "scientificName": "Gymnothorax prasinus",
-   "family": "Muraenidae",
-   "priority": 12.09,
-   "familiarity": 0.529,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 394,
-   "speciesID": "12f70661-e2b8-56a5-a006-430e468dcc70",
-   "commonName": "Yellow shrimp",
-   "scientificName": "Metapenaeus brevicornis",
-   "family": "Penaeidae",
-   "priority": 12.08,
-   "familiarity": 0.302,
-   "completeness": "generic_only",
-   "reasons": [
-    "Not recorded: any colour, any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "body_shape",
-     "wanted": "Overall shape from the side."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 395,
-   "speciesID": "7a662be3-854f-5819-8d32-cb8b1f19a00b",
-   "commonName": "Fire goby",
-   "scientificName": "Nemateleotris magnifica",
-   "family": "Microdesmidae",
-   "priority": 12.06,
-   "familiarity": 0.844,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 396,
-   "speciesID": "1b715c21-bd7f-5c70-9ab7-209deaad26c6",
-   "commonName": "Purplestriped jelly",
-   "scientificName": "Pelagia noctiluca",
-   "family": "Pelagiidae",
-   "priority": 12.03,
-   "familiarity": 0.421,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, body shape, a pattern with its colour or place, tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "body_shape",
-     "wanted": "Overall shape from the side."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 397,
-   "speciesID": "402755f8-b4ec-5855-b2ce-e705444b2a73",
-   "commonName": "Pelagic thresher",
-   "scientificName": "Alopias pelagicus",
-   "family": "Alopiidae",
-   "priority": 12.0,
-   "familiarity": 0.7,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 398,
-   "speciesID": "b61dcc9a-1bf0-5622-9c2c-3de88f1ca1a5",
-   "commonName": "Bigeye thresher",
-   "scientificName": "Alopias superciliosus",
-   "family": "Alopiidae",
-   "priority": 12.0,
-   "familiarity": 0.7,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 399,
-   "speciesID": "2401e157-fac1-581d-9b8a-d6f0ef951978",
-   "commonName": "Tope shark",
-   "scientificName": "Galeorhinus galeus",
-   "family": "Triakidae",
-   "priority": 12.0,
-   "familiarity": 0.7,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 400,
-   "speciesID": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
-   "commonName": "Sharpnose sevengill shark",
-   "scientificName": "Heptranchias perlo",
-   "family": "Hexanchidae",
-   "priority": 12.0,
-   "familiarity": 0.7,
-   "completeness": "partially_useful",
-   "reasons": [
-    "Not recorded: any pattern, a pattern with its colour or place, tail colour."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "pattern",
-     "wanted": "Spots, stripes (along), bars (down) or none, with colour, number and place."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    },
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
     }
    ],
    "sameRecordedAppearanceAs": []

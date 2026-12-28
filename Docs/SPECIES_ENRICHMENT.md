@@ -78,7 +78,8 @@ A word can mean another thing in another animal: a ray's "short tail", a sea cuc
 belongs to, and a reading outside them is dropped. A white belly is kept as the belly's colour and never as the back's.
 
 A research file names **one source per trait**: the page or excerpt it was seen in. Traits from the stored Wikipedia articles also give the characters they were read from.
-Most museum and database pages could only be read as search excerpts, and say so.
+A page that could only be seen as a search excerpt gives a *low* confidence fact, which stays in the research file and out of the app until someone reads the page. Of 28 such facts
+checked against their page, 8 weren't there as written. 114 of CC-007E's wait like this. **510 older ones, in 138 files, are still in use** and need the same check.
 
 [`group_audit.py`](../Tools/Identification/group_audit.py) counts what each animal group has on record and which similar species it tells apart:
 [the audit](../Reports/Identification/CC-007E/GroupAudit.md), [rays pair by pair](../Reports/Identification/CC-007E/RayDifferences.md).

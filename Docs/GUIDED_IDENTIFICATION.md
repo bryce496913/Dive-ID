@@ -166,15 +166,15 @@ In the `check` sets only totals were ever read.
 | … in the first five | 27 (36%) | 59 (78%) | 59 (78%) |
 | … in the first ten | 34 (45%) | 65 (86%) | 65 (86%) |
 | … wrong, and shown as a good or strong match | 0 | 0 | 0 |
-| **Development**, 131: first / first three / first ten | 33 / 60 / 90 | 59 / 87 / 108 | 60 / 87 / 109 |
-| **Check**, 118: first / first three / first ten | 37 / 59 / 75 | 45 / 71 / 88 | 46 / 72 / 90 |
+| **Development**, 131: first / first three / first ten | 33 / 60 / 90 | 59 / 87 / 108 | 60 / 88 / 109 |
+| **Check**, 118: first / first three / first ten | 37 / 59 / 75 | 45 / 71 / 88 | 46 / 73 / 90 |
 | … wrong, and shown as a good or strong match | 3 | 4 | 3 |
-| **Sharks, rays, invertebrates**, 103 | 49 / 74 / 88 | 47 / 72 / 94 | 57 / 89 / 98 |
+| **Sharks, rays, invertebrates**, 103 | 48 / 73 / 88 | 47 / 72 / 94 | 57 / 89 / 98 |
 | … wrong, and shown as a good or strong match | 1 | 2 | 1 |
-| **The same animals, check**, 77 | 26 / 41 / 56 | 18 / 41 / 60 | 30 / 50 / 62 |
+| **The same animals, check**, 77 | 26 / 42 / 56 | 18 / 41 / 60 | 31 / 48 / 63 |
 | … wrong, and shown as a good or strong match | 3 | 2 | **4** |
 
-- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 39%, 61% and 76%.
+- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 39%, 62% and 76%.
 - **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 3 lower.
 - Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007E/GuidedComparison.md). What each question is worth:
   [QuestionEffectiveness.md](../Reports/Identification/CC-007E/QuestionEffectiveness.md). Every session that got worse:

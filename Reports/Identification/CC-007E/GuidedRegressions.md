@@ -235,9 +235,9 @@ At the start: place 3, leading: Nursehound, Whitetip reef shark, Bull shark.
 | | Questions and the right species' place | Ends | Leading at the end | Confidence | Stopped |
 |---|---|---:|---|---:|---|
 | CC-007D | markings: No clear markings 1 → 1<br>place: On sand 1 → 4<br>finTips: No 4 → 4 | 4 | Whitetip reef shark, Nurse shark, Nervous shark | 0.48 | notRecorded |
-| CC-007E | markings: No clear markings 3 → 3<br>place: On sand 3 → 6<br>finTips: No 6 → 6 | 6 | Nursehound, Whitetip reef shark, Blacktip reef shark | 0.58 | notRecorded |
+| CC-007E | markings: No clear markings 3 → 3<br>place: On sand 3 → 5<br>finTips: No 5 → 5 | 5 | Nursehound, Whitetip reef shark, Nurse shark | 0.58 | notRecorded |
 
-Still open: 5 other species still stand ahead; nothing is shown as more than a possible match; the records say too little for another question.
+Still open: 4 other species still stand ahead; nothing is shown as more than a possible match; the records say too little for another question.
 
 ### “bunch of grey sharks cruising along the drop off” (Carcharhinus amblyrhynchos, oth-006)
 
@@ -323,7 +323,7 @@ At the start: place 2, leading: Great mediterranean scallop, Great Atlantic scal
 | | Questions and the right species' place | Ends | Leading at the end | Confidence | Stopped |
 |---|---|---:|---|---:|---|
 | CC-007D | bodyColor: Brown 2 → 8 | 8 | Great mediterranean scallop, Queen scallop, Peruvian calico scallop | 0.49 | notRecorded |
-| CC-007E | bodyColor: Brown 2 → 8<br>markings: No clear markings 8 → 8 | 8 | Great mediterranean scallop, Queen scallop, Peruvian calico scallop | 0.49 | notRecorded |
+| CC-007E | bodyColor: Brown 2 → 8 | 8 | Great mediterranean scallop, Queen scallop, Peruvian calico scallop | 0.49 | notRecorded |
 
 Still open: 7 other species still stand ahead; nothing is shown as more than a possible match; the records say too little for another question.
 
@@ -343,20 +343,19 @@ By place in the ten shown, as the totals count it.
 | “huge round black stingray with blotches” | Taeniurops meyeni | 1 | **3** | 1 | no longer falls |
 | “small orange fish with a dark ring at the tail” | Ostorhinchus aureus | 3 | **6** | **15** | tailColor: Black 3 → 19 |
 | “weird flat crustacean at night” | Scyllarides aequinoctialis | 3 | **4** | **5** | bodyColor: Brown 3 → 7 |
-| “shrimp buried in the sand” | Penaeus japonicus | 7 | 4 | **8** | bodyColor: Brown 7 → 12 |
 | “red octopus with white spots” | Callistoctopus macropus | 1 | **2** | 1 | no longer falls |
 | “pale sea cucumber with black spots” | Pearsonothuria graeffei | 2 | 1 | **3** | size: Hand to forearm length 2 → 3 |
 | “sea cucumber with eye spots all over” | Bohadschia argus | 1 | **4** | **4** | spotColor: Brown 1 → 4 |
 | “brown eel with white dots” | Gymnothorax meleagris | 5 | **23** | **24** | size: Shorter than my hand (wrong) 5 → 24 |
 | “brown grouper with spots” | Cephalopholis argus | 1 | **5** | **5** | spotColor: Black (wrong) 1 → 12 |
 | “grey shark on a drop off” | Carcharhinus amblyrhynchos | 1 | **3** | **3** | finTips: Yes, black or dark 1 → 3 |
-| “big fat grey shark with a blunt nose” | Carcharhinus leucas | 3 | **4** | **6** | place: On sand 3 → 6 |
+| “big fat grey shark with a blunt nose” | Carcharhinus leucas | 3 | **4** | **5** | place: On sand 3 → 5 |
 | “reddish banded grouper” | Epinephelus fasciatus | 1 | **2** | **2** | tailColor: Red or pink 1 → 3 |
 | “red snapper in a school” | Lutjanus gibbus | 8 | **19** | **19** | shape: Tall or round from the side 7 → 19 |
 | “yellow fish, tall and thin” | Zebrasoma flavescens | 7 | **12** | **12** | size: Hand to forearm length 7 → 17 |
 | “butterflyfish with a spot” | Chaetodon capistratus | 2 | **7** | **7** | bodyColor: White 2 → 14 |
 | “blue fish with a yellow tail” | Paracanthurus hepatus | 1 | **2** | **2** | shape: Tall or round from the side 1 → 2 |
-| “black fish with white dots” | Balistoides conspicillum | 2 | **5** | **5** | shape: Long and slender (wrong) 2 → 98 |
+| “black fish with white dots” | Balistoides conspicillum | 2 | **5** | **5** | shape: Long and slender (wrong) 2 → 99 |
 | “skinny shark asleep under a ledge” | Triaenodon obesus | 1 | **6** | 1 | no longer falls |
 | “bunch of grey sharks cruising along the drop off” | Carcharhinus amblyrhynchos | 1 | **3** | **3** | finTips: Yes, black or dark 1 → 3 |
 | “small thin shark, black and white blotches, hiding in the coral” | Atelomycterus marmoratus | 1 | 2 | **2** | finTips: Yes, white or pale 1 → 2 |
@@ -372,6 +371,5 @@ By place in the ten shown, as the totals count it.
 | “red octopus with white spots” | Callistoctopus macropus | 1 | **2** | 1 | no longer falls |
 | “thin armed orangey red octopus with white dots out at night” | Callistoctopus macropus | 1 | **3** | 1 | no longer falls |
 | “cuttlefish with zebra stripes” | Sepia officinalis | 1 | **2** | **2** | bodyColor: Brown 1 → 2 |
-| “reddish squid with triangle fins at the back” | Loligo vulgaris | 2 | 1 | **4** | place: In open water 1 → 4 |
 | “scallop flat on the sand” | Pecten maximus | 2 | **8** | **8** | bodyColor: Brown 2 → 8 |
 | “sea cucumber with eye spots all over it” | Bohadschia argus | 1 | 1 | **2** | size: Hand to forearm length 1 → 2 |
