@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4548b6d8-3f39-5d50-bf44-4a30b39c70ce",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4548b6d8-3f39-5d50-bf44-4a30b39c70ce",
+    "assetID": "illus:4548b6d8-3f39-5d50-bf44-4a30b39c70ce:adult:lateral",
+    "scientificName": "Hypoplectrus puella",
+    "commonName": "Barred hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/native.png",
+    "nativeSHA256": "a861b35550c3d33ce84ed7f57c45410876129e4e843a62b989d889b31a4f39c8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check angle of head bars and reach of central band."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/generation.json",
+    "generationSHA256": "e6a4adf815bf26cdfe27ce7a2794a6d54651a734b42e99ac5d7606cb0adfc1c9",
+    "origin": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/generation.json",
+    "originSHA256": "e6a4adf815bf26cdfe27ce7a2794a6d54651a734b42e99ac5d7606cb0adfc1c9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8685c0f2307beb1d0cb8c9da64b4eea763ee0798d89a32b3b92110fabc6dd154",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/4548b6d8-3f39-5d50-bf44-4a30b39c70ce-illus-adult-lateral-r1.webp",
+  "bytes": 136888,
+  "format": "webp",
+  "sha256": "75490abb53c7a96947ea16c0e9e12d7c5097e62a30a9e8367240ff478331d549",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          46,
+          960,
+          514
+        ],
+        "margins": [
+          59,
+          46,
+          64,
+          46
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          -2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          77,
+          52,
+          953,
+          509
+        ],
+        "margins": [
+          77,
+          52,
+          71,
+          51
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8160714285714286
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          53,
+          952,
+          509
+        ],
+        "margins": [
+          77,
+          53,
+          72,
+          51
+        ],
+        "occupancy": [
+          0.8544921875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 214,
+    "outsideLargest": 818,
+    "enclosedTransparent": 2077,
+    "faint": 8206,
+    "possibleMatte": 3952
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0473,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:07.172155+00:00"
+}

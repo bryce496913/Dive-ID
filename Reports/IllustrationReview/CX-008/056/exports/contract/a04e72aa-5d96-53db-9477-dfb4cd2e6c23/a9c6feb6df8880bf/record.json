@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a04e72aa-5d96-53db-9477-dfb4cd2e6c23",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a04e72aa-5d96-53db-9477-dfb4cd2e6c23",
+    "assetID": "illus:a04e72aa-5d96-53db-9477-dfb4cd2e6c23:adult:lateral",
+    "scientificName": "Hypoplectrus nigricans",
+    "commonName": "Black hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/a04e72aa-5d96-53db-9477-dfb4cd2e6c23/native.png",
+    "nativeSHA256": "e4818d9af11735327f35d1ba5cd214291d6bb8445a465a2c775e482641344361",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify eye contrast and dark fin translucency against live reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/a04e72aa-5d96-53db-9477-dfb4cd2e6c23/generation.json",
+    "generationSHA256": "375d0c20fe587bb104b685a4f5a2f914b9e36e24f63b90f295377beda8541543",
+    "origin": "Reports/IllustrationReview/CX-008/056/a04e72aa-5d96-53db-9477-dfb4cd2e6c23/generation.json",
+    "originSHA256": "375d0c20fe587bb104b685a4f5a2f914b9e36e24f63b90f295377beda8541543"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a9c6feb6df8880bf80f3d5201cd692bb061daf0247c4f68b53ea91458982a03a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      41,
+      6,
+      1771,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/a04e72aa-5d96-53db-9477-dfb4cd2e6c23-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10358,
+  "format": "webp",
+  "sha256": "e203ff0989c7d6ed85dfca9b8175e681de706a12a9f42318bbb2c20e69a30491",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          10,
+          244,
+          132
+        ],
+        "margins": [
+          13,
+          10,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8591549295774648
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          238,
+          130
+        ],
+        "margins": [
+          15,
+          12,
+          18,
+          12
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8309859154929577
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          12,
+          237,
+          129
+        ],
+        "margins": [
+          16,
+          12,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.823943661971831
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 7,
+    "enclosedTransparent": 456,
+    "faint": 673,
+    "possibleMatte": 193
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0034,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:06.574634+00:00"
+}

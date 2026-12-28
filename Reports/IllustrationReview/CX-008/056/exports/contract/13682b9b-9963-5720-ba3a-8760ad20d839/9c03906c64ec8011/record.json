@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "13682b9b-9963-5720-ba3a-8760ad20d839",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "13682b9b-9963-5720-ba3a-8760ad20d839",
+    "assetID": "illus:13682b9b-9963-5720-ba3a-8760ad20d839:adult:lateral",
+    "scientificName": "Hypoplectrus unicolor",
+    "commonName": "Butter hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/native.png",
+    "nativeSHA256": "e92b7c3f3b9c22ddf08e75d60f7db672964651e395c3275cd0a7850d3ab39a40",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Black mark extends too low relative to reference. Reduce to upper saddle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/generation.json",
+    "generationSHA256": "27f0954ca773d104539997ee17989c5dc77a5b4c90ed7c2362acbf01dca53608",
+    "origin": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/generation.json",
+    "originSHA256": "27f0954ca773d104539997ee17989c5dc77a5b4c90ed7c2362acbf01dca53608"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9c03906c64ec80113ca471070f2436c8181658a9fda8b520bda6dd0b276a0a53",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/13682b9b-9963-5720-ba3a-8760ad20d839-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11308,
+  "format": "webp",
+  "sha256": "96f878a141230b2cfd6b2f817b381fcf5c96ea1bab8c55d426340dd052027bcf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          242,
+          127
+        ],
+        "margins": [
+          17,
+          11,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          16,
+          240,
+          125
+        ],
+        "margins": [
+          19,
+          16,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          17,
+          239,
+          125
+        ],
+        "margins": [
+          20,
+          17,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 28,
+    "outsideLargest": 134,
+    "enclosedTransparent": 467,
+    "faint": 799,
+    "possibleMatte": 274
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4026,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:07.830914+00:00"
+}
