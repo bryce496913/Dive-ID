@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "22f6fb26-42df-5301-8e88-0a193795c0d2",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "22f6fb26-42df-5301-8e88-0a193795c0d2",
+    "assetID": "illus:22f6fb26-42df-5301-8e88-0a193795c0d2:adult:lateral",
+    "scientificName": "Amblyeleotris arcupinna",
+    "commonName": "Arcfin shrimpgoby",
+    "master": "Reports/IllustrationReview/CX-008/063/22f6fb26-42df-5301-8e88-0a193795c0d2/r2/native.png",
+    "nativeSHA256": "67e4328c110a5ace739d782f412c21880bb406bfdca6b306bc379d161226cd85",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Extension removed. Check dark fleck density and faint terminal band."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/063/22f6fb26-42df-5301-8e88-0a193795c0d2/r2/generation.json",
+    "generationSHA256": "d1e526d36e51ddfcba43bba380b1117f6d6a158ebfa52f858ffebf468ceda026",
+    "origin": "Reports/IllustrationReview/CX-008/063/22f6fb26-42df-5301-8e88-0a193795c0d2/r2/generation.json",
+    "originSHA256": "d1e526d36e51ddfcba43bba380b1117f6d6a158ebfa52f858ffebf468ceda026"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b23b9c7335117b594e2fe34c048cc1083a320a706de87b7d94bc1cac47c030f9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/22f6fb26-42df-5301-8e88-0a193795c0d2-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11308,
+  "format": "webp",
+  "sha256": "8d6ebdc8617653c1e2fefe6959ddf24ec18a24762ef201425eb639180dba1615",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          25,
+          242,
+          125
+        ],
+        "margins": [
+          15,
+          25,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          5.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          27,
+          239,
+          122
+        ],
+        "margins": [
+          17,
+          27,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.6785714285714286
+        ],
+        "centerOffset": [
+          0.0,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          28,
+          238,
+          122
+        ],
+        "margins": [
+          18,
+          28,
+          18,
+          18
+        ],
+        "occupancy": [
+          0.859375,
+          0.6714285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 25,
+    "enclosedTransparent": 489,
+    "faint": 802,
+    "possibleMatte": 274
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.2276,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:57:43.063330+00:00"
+}
