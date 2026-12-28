@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0fe4f1ed-89b1-5a92-9741-54ae550aa028",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0fe4f1ed-89b1-5a92-9741-54ae550aa028",
+    "assetID": "illus:0fe4f1ed-89b1-5a92-9741-54ae550aa028:adult:lateral",
+    "scientificName": "Variola albimarginata",
+    "commonName": "White-edged lyretail",
+    "master": "Reports/IllustrationReview/CX-008/052/0fe4f1ed-89b1-5a92-9741-54ae550aa028/native.png",
+    "nativeSHA256": "35001530631d1fe38ab68dd6f87a42d080252027aa0d2f045c9f376bb27ad809",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation and white border thickness. Confirm dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/0fe4f1ed-89b1-5a92-9741-54ae550aa028/generation.json",
+    "generationSHA256": "38d85fd4f18873065bf16e84354a8223437c7b1cdf568e654af082de02bf61f6",
+    "origin": "Reports/IllustrationReview/CX-008/052/0fe4f1ed-89b1-5a92-9741-54ae550aa028/generation.json",
+    "originSHA256": "38d85fd4f18873065bf16e84354a8223437c7b1cdf568e654af082de02bf61f6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f061b808c8150152dc44cb54d941cac53e7fda13866b8deb4e4211c5dc19cb59",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/0fe4f1ed-89b1-5a92-9741-54ae550aa028-illus-adult-lateral-r1.webp",
+  "bytes": 129534,
+  "format": "webp",
+  "sha256": "77189601ccd68ae5c54c7eb4b8886c52730dbd8eb65a381bc060b7f2aeb7a196",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          511
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8348294434470377
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          95,
+          962,
+          461
+        ],
+        "margins": [
+          78,
+          95,
+          62,
+          96
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6570915619389587
+        ],
+        "centerOffset": [
+          8.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          96,
+          960,
+          461
+        ],
+        "margins": [
+          79,
+          96,
+          64,
+          96
+        ],
+        "occupancy": [
+          0.8603515625,
+          0.6552962298025135
+        ],
+        "centerOffset": [
+          7.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1210,
+    "outsideLargest": 8797,
+    "enclosedTransparent": 3479,
+    "faint": 22948,
+    "possibleMatte": 12033
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.2078,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:48.666915+00:00"
+}

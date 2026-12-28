@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0677d91f-301b-55b4-a7f9-fe1d5e605bc4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0677d91f-301b-55b4-a7f9-fe1d5e605bc4",
+    "assetID": "illus:0677d91f-301b-55b4-a7f9-fe1d5e605bc4:adult:lateral",
+    "scientificName": "Triso dermopterus",
+    "commonName": "Oval grouper",
+    "master": "Reports/IllustrationReview/CX-008/052/0677d91f-301b-55b4-a7f9-fe1d5e605bc4/native.png",
+    "nativeSHA256": "7d8220da4883c32ef4505c8e11e4dc6bb89e76bcec49399e9aade77bb942f746",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check body depth and tail margin brightness against angled low-light reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/0677d91f-301b-55b4-a7f9-fe1d5e605bc4/generation.json",
+    "generationSHA256": "0b4bde76db97d4b7dd8d8bf0370d660a9f4848d07760e819c9959b37a1e54bf1",
+    "origin": "Reports/IllustrationReview/CX-008/052/0677d91f-301b-55b4-a7f9-fe1d5e605bc4/generation.json",
+    "originSHA256": "0b4bde76db97d4b7dd8d8bf0370d660a9f4848d07760e819c9959b37a1e54bf1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8fc3dc7416c66b1c2f27a03caa8b76ac09ef441cc0053a1546fc77539e8c84a9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      17,
+      1744,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/0677d91f-301b-55b4-a7f9-fe1d5e605bc4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10816,
+  "format": "webp",
+  "sha256": "7d0a8d0ce1b8b29223efbf0baf7b304dc77d5abf930af24c2b70dc41b87721a2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          243,
+          130
+        ],
+        "margins": [
+          12,
+          10,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.851063829787234
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          11,
+          241,
+          128
+        ],
+        "margins": [
+          14,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          12,
+          241,
+          127
+        ],
+        "margins": [
+          15,
+          12,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 483,
+    "faint": 661,
+    "possibleMatte": 183
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6431,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:48.229336+00:00"
+}

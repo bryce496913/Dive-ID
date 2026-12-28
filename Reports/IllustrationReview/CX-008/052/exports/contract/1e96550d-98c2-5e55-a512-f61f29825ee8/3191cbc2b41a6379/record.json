@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1e96550d-98c2-5e55-a512-f61f29825ee8",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1e96550d-98c2-5e55-a512-f61f29825ee8",
+    "assetID": "illus:1e96550d-98c2-5e55-a512-f61f29825ee8:adult:lateral",
+    "scientificName": "Aprion virescens",
+    "commonName": "Green jobfish",
+    "master": "Reports/IllustrationReview/CX-008/052/1e96550d-98c2-5e55-a512-f61f29825ee8/native.png",
+    "nativeSHA256": "1cba313964e5d2e93effefc7824e50e550387e4173a0fd52a45308bbef98cc51",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify jaw length and scale prominence against distant swimmer."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/1e96550d-98c2-5e55-a512-f61f29825ee8/generation.json",
+    "generationSHA256": "c3cd9f428b7db68d3adb2ddf98446e6a6b3c0362815bc22c99a49cbf0f589410",
+    "origin": "Reports/IllustrationReview/CX-008/052/1e96550d-98c2-5e55-a512-f61f29825ee8/generation.json",
+    "originSHA256": "c3cd9f428b7db68d3adb2ddf98446e6a6b3c0362815bc22c99a49cbf0f589410"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3191cbc2b41a6379598f719cbb26d1104a8e7a0cd6123ac340688d1b5418325e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/1e96550d-98c2-5e55-a512-f61f29825ee8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9670,
+  "format": "webp",
+  "sha256": "278f03aca0b5a4beef3015c2551d339194fa15b2f7571b74bf4d58bcfb3c0a84",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          15,
+          245,
+          120
+        ],
+        "margins": [
+          15,
+          15,
+          11,
+          20
+        ],
+        "occupancy": [
+          0.8984375,
+          0.75
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          29,
+          243,
+          111
+        ],
+        "margins": [
+          17,
+          29,
+          13,
+          29
+        ],
+        "occupancy": [
+          0.8828125,
+          0.5857142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          31,
+          241,
+          111
+        ],
+        "margins": [
+          18,
+          31,
+          15,
+          29
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5714285714285714
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 43,
+    "enclosedTransparent": 442,
+    "faint": 654,
+    "possibleMatte": 162
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6349,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:49.161124+00:00"
+}

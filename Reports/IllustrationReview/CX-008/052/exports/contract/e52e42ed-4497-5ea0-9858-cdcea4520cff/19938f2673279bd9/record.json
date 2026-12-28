@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e52e42ed-4497-5ea0-9858-cdcea4520cff",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e52e42ed-4497-5ea0-9858-cdcea4520cff",
+    "assetID": "illus:e52e42ed-4497-5ea0-9858-cdcea4520cff:adult:lateral",
+    "scientificName": "Caesio cuning",
+    "commonName": "Redbelly yellowtail fusilier",
+    "master": "Reports/IllustrationReview/CX-008/052/e52e42ed-4497-5ea0-9858-cdcea4520cff/native.png",
+    "nativeSHA256": "9870f336ab40386875cd90db0b9374fd8080a3764cfbee796a12f8f7144af631",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow restricted to fin and rear unlike yellowback. Confirm dorsal saturation and belly phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/e52e42ed-4497-5ea0-9858-cdcea4520cff/generation.json",
+    "generationSHA256": "a930ac39335a812506e91da18eed658bcf2ebc5b3d5520d21c7792dad0afd66d",
+    "origin": "Reports/IllustrationReview/CX-008/052/e52e42ed-4497-5ea0-9858-cdcea4520cff/generation.json",
+    "originSHA256": "a930ac39335a812506e91da18eed658bcf2ebc5b3d5520d21c7792dad0afd66d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "19938f2673279bd9503ddbe604f5c6a989f24b8a39e0b41abb2d9ef90f5318ae",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/e52e42ed-4497-5ea0-9858-cdcea4520cff-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9024,
+  "format": "webp",
+  "sha256": "ef3f61898e9113900bf4af9e129a15e4dae7c4ded3930c7449bf7a9f9315271e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          88
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.77
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          240,
+          86
+        ],
+        "margins": [
+          18,
+          13,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.73
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          239,
+          86
+        ],
+        "margins": [
+          18,
+          14,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.72
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 405,
+    "enclosedTransparent": 460,
+    "faint": 989,
+    "possibleMatte": 502
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4034,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:49.669693+00:00"
+}
