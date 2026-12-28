@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ffadf689-450a-5699-a5aa-f363e72c7eb0",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ffadf689-450a-5699-a5aa-f363e72c7eb0",
+    "assetID": "illus:ffadf689-450a-5699-a5aa-f363e72c7eb0:adult:lateral",
+    "scientificName": "Genicanthus lamarck",
+    "commonName": "Blackstriped angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/native.png",
+    "nativeSHA256": "f45b56f5dad54db79570c6f771b314f382c6deaf8c6a34e4fffb22bd1affbae8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm sex-linked stripe width and lower lines. Check pale pelvic tips and spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/generation.json",
+    "generationSHA256": "f1832720044068c7804302249949d671db75e1262b49a170fe4b4fd2d8d727ed",
+    "origin": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/generation.json",
+    "originSHA256": "f1832720044068c7804302249949d671db75e1262b49a170fe4b4fd2d8d727ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "04f33d6108dad7811e66090e1c6e1143eea22edae244c1a4eba03f45ea4e3553",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      47,
+      0,
+      1758,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 575,
+  "path": "display/ffadf689-450a-5699-a5aa-f363e72c7eb0-illus-adult-lateral-r1.webp",
+  "bytes": 121882,
+  "format": "webp",
+  "sha256": "931fb43b9b1b2c02cd1b2c56bf8879e1e0a6019d0a4776533da32f7eaf38dfc4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          529
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.84
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          83,
+          54,
+          969,
+          522
+        ],
+        "margins": [
+          83,
+          54,
+          55,
+          53
+        ],
+        "occupancy": [
+          0.865234375,
+          0.8139130434782609
+        ],
+        "centerOffset": [
+          14.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          84,
+          56,
+          967,
+          520
+        ],
+        "margins": [
+          84,
+          56,
+          57,
+          55
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.8069565217391305
+        ],
+        "centerOffset": [
+          13.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 300,
+    "outsideLargest": 1519,
+    "enclosedTransparent": 3355,
+    "faint": 12581,
+    "possibleMatte": 9632
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7305,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:16:49.634163+00:00"
+}

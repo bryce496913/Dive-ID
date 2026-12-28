@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "35a2f700-56df-5390-a3e2-5e83f306798e",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 2,
+    "id": "35a2f700-56df-5390-a3e2-5e83f306798e",
+    "assetID": "illus:35a2f700-56df-5390-a3e2-5e83f306798e:adult:lateral",
+    "scientificName": "Pomacanthus sexstriatus",
+    "commonName": "Sixbar angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/native.png",
+    "nativeSHA256": "44c09464aeb7664fe67a7c382f282e48e68a446b095d192b95a337d5b45385c6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Improved scale centres, pelvic length and dorsal spots. Check rounded dorsal versus swept photo, bar spacing and pelvic attachment."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/generation.json",
+    "generationSHA256": "0bbefff0863fdcea303836b3027a49012a78d529445cf1dc0f4d2e3c18661b89",
+    "origin": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/generation.json",
+    "originSHA256": "0bbefff0863fdcea303836b3027a49012a78d529445cf1dc0f4d2e3c18661b89"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4637c1efa106ffaccaaa358e69596909aaec6f8347cd9d17ab77496c332f284b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      14,
+      1522,
+      1010
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 175,
+  "path": "thumbnails/35a2f700-56df-5390-a3e2-5e83f306798e-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 18298,
+  "format": "webp",
+  "sha256": "bb880bbb8c77a43e23ed285b9a3049caae4cbc63e0a64954e2da07ba39864a24",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          246,
+          166
+        ],
+        "margins": [
+          18,
+          10,
+          10,
+          9
+        ],
+        "occupancy": [
+          0.890625,
+          0.8914285714285715
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          12,
+          244,
+          164
+        ],
+        "margins": [
+          20,
+          12,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.875,
+          0.8685714285714285
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          13,
+          243,
+          163
+        ],
+        "margins": [
+          20,
+          13,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          3.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 44,
+    "enclosedTransparent": 652,
+    "faint": 924,
+    "possibleMatte": 289
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7539,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:18:43.780844+00:00"
+}

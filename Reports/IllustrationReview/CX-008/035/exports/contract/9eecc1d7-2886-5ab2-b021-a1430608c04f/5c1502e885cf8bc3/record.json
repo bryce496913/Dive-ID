@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9eecc1d7-2886-5ab2-b021-a1430608c04f",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 2,
+    "id": "9eecc1d7-2886-5ab2-b021-a1430608c04f",
+    "assetID": "illus:9eecc1d7-2886-5ab2-b021-a1430608c04f:adult:lateral",
+    "scientificName": "Pomacanthus asfur",
+    "commonName": "Arabian angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/r2/native.png",
+    "nativeSHA256": "3b99fcc212e184c9fdf056dc03a0b2bbc892c5c151ab2b12336213142d93304b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Upper bar now broad with lower tip swept back. Lower bar may still be too wide. Check pectoral colour and thin tips."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/r2/generation.json",
+    "generationSHA256": "54be29ac269af6789b069d46a58c39d6db9fd6b517118b50130a41b0d74c7d49",
+    "origin": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/r2/generation.json",
+    "originSHA256": "54be29ac269af6789b069d46a58c39d6db9fd6b517118b50130a41b0d74c7d49"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5c1502e885cf8bc3cc1c9c3a52a3a9fa23e4dd3d281134aaac89b109d234a8b3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      47,
+      1506,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 1024,
+  "height": 696,
+  "path": "display/9eecc1d7-2886-5ab2-b021-a1430608c04f-illus-adult-lateral-r2.webp",
+  "bytes": 143814,
+  "format": "webp",
+  "sha256": "f129b10f27d10e3bfb5af37ed7ea9e51a1c6c53e5a7dcc9445034835ad9b4224",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          76,
+          45,
+          978,
+          639
+        ],
+        "margins": [
+          76,
+          45,
+          46,
+          57
+        ],
+        "occupancy": [
+          0.880859375,
+          0.853448275862069
+        ],
+        "centerOffset": [
+          15.0,
+          -6.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          100,
+          47,
+          977,
+          628
+        ],
+        "margins": [
+          100,
+          47,
+          47,
+          68
+        ],
+        "occupancy": [
+          0.8564453125,
+          0.8347701149425287
+        ],
+        "centerOffset": [
+          26.5,
+          -10.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          101,
+          48,
+          974,
+          627
+        ],
+        "margins": [
+          101,
+          48,
+          50,
+          69
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.8318965517241379
+        ],
+        "centerOffset": [
+          25.5,
+          -10.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 48,
+    "outsideLargest": 211,
+    "enclosedTransparent": 2838,
+    "faint": 9466,
+    "possibleMatte": 4222
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8425,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:18:42.878498+00:00"
+}

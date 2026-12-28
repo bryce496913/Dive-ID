@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5eb2be4c-61f3-596c-b14a-2bcb20449c30",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5eb2be4c-61f3-596c-b14a-2bcb20449c30",
+    "assetID": "illus:5eb2be4c-61f3-596c-b14a-2bcb20449c30:adult:lateral",
+    "scientificName": "Chaetodontoplus personifer",
+    "commonName": "Blueface angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/5eb2be4c-61f3-596c-b14a-2bcb20449c30/native.png",
+    "nativeSHA256": "cbe67a4039f5009991ca6471bed4b687fa76b4a2139a65f212951ca1ce17d526",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check band width against C. meredithi and extent of yellow breast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/5eb2be4c-61f3-596c-b14a-2bcb20449c30/generation.json",
+    "generationSHA256": "72c2e95a81367691f7aa8ed8ab04c9768cbd2848d5ff3041068191112de1179c",
+    "origin": "Reports/IllustrationReview/CX-008/035/5eb2be4c-61f3-596c-b14a-2bcb20449c30/generation.json",
+    "originSHA256": "72c2e95a81367691f7aa8ed8ab04c9768cbd2848d5ff3041068191112de1179c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4289effcefc0f0e0a8029859b5d3d05129c6da58472bfe3a71045ba4cd4a095e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/5eb2be4c-61f3-596c-b14a-2bcb20449c30-illus-adult-lateral-r1.webp",
+  "bytes": 138372,
+  "format": "webp",
+  "sha256": "03420b7babc45ef1846202e519d99e15db0b2dfb77605444bbd1e001019f6803",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          75,
+          79,
+          966,
+          635
+        ],
+        "margins": [
+          75,
+          79,
+          58,
+          79
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7787114845938375
+        ],
+        "centerOffset": [
+          8.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          80,
+          965,
+          634
+        ],
+        "margins": [
+          76,
+          80,
+          59,
+          80
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.7759103641456583
+        ],
+        "centerOffset": [
+          8.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 152,
+    "outsideLargest": 853,
+    "enclosedTransparent": 1909,
+    "faint": 10037,
+    "possibleMatte": 1667
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0272,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:16:49.162522+00:00"
+}

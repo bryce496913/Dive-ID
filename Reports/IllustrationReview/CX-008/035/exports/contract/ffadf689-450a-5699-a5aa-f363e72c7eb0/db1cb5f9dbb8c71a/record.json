@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ffadf689-450a-5699-a5aa-f363e72c7eb0",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ffadf689-450a-5699-a5aa-f363e72c7eb0",
+    "assetID": "illus:ffadf689-450a-5699-a5aa-f363e72c7eb0:adult:lateral",
+    "scientificName": "Genicanthus lamarck",
+    "commonName": "Blackstriped angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/native.png",
+    "nativeSHA256": "f45b56f5dad54db79570c6f771b314f382c6deaf8c6a34e4fffb22bd1affbae8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm sex-linked stripe width and lower lines. Check pale pelvic tips and spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/generation.json",
+    "generationSHA256": "f1832720044068c7804302249949d671db75e1262b49a170fe4b4fd2d8d727ed",
+    "origin": "Reports/IllustrationReview/CX-008/035/ffadf689-450a-5699-a5aa-f363e72c7eb0/generation.json",
+    "originSHA256": "f1832720044068c7804302249949d671db75e1262b49a170fe4b4fd2d8d727ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "db1cb5f9dbb8c71a8ad73ed3fe227018e628fd683af035307e929e8f734f0f2a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      47,
+      0,
+      1758,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 144,
+  "path": "thumbnails/ffadf689-450a-5699-a5aa-f363e72c7eb0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12842,
+  "format": "webp",
+  "sha256": "a3d4dccb0af277c6d65324490580f963260886e673d6dd583ef6381810d16992",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          244,
+          133
+        ],
+        "margins": [
+          18,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8472222222222222
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          13,
+          242,
+          131
+        ],
+        "margins": [
+          20,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8194444444444444
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          15,
+          240,
+          129
+        ],
+        "margins": [
+          21,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7916666666666666
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 20,
+    "outsideLargest": 61,
+    "enclosedTransparent": 568,
+    "faint": 960,
+    "possibleMatte": 495
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7544,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:16:49.777674+00:00"
+}
