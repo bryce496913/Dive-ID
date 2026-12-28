@@ -135,6 +135,24 @@ final class GuidedQuestionSelectionTests: XCTestCase {
         }
     }
 
+    func testARecordThatGivesTheAnswerIsNotPutDownByIt() async throws {
+        // "Long and slender" covers both, and the evidence alone holds only the second.
+        let pack = try await global(), index = try await SpeciesProfileIndexStore.shared.index(for: pack), ranker = SpeciesEvidenceRanker(), parser = MarineObservationParser(index: index)
+        let answer = GuidedAnswer(.shape, .option("long"))
+        check([answer])
+        let long = try XCTUnwrap(RefinementTopic.shape.choices.firstIndex { $0.key == "long" })
+        var refinement = SearchRefinement(); refinement.guided = [answer]
+        let reading = RefinementReader.read(parser.parse("yellow fish"), refinement, parser: parser)
+        let before = try ranker.totals(reading.before, index: index), after = try ranker.totals(reading.parsed, index: index)
+        let balance = try await AnswerWeighing().balance(reading, ranker: ranker, index: index, catalogue: UUID().uuidString)
+        let agreeing = index.profiles.indices.filter { let record = TopicReading(.shape, index.profiles[$0]); return record.isRecorded && record.shares[long] >= AnswerWeighing.agreeingShare }
+        XCTAssertGreaterThan(agreeing.count, 1000)
+        var strict = AnswerWeighing(); strict.sparesAgreement = false
+        let without = try await strict.balance(reading, ranker: ranker, index: index, catalogue: UUID().uuidString)
+        XCTAssertTrue(agreeing.contains { after[$0] - before[$0] + without[$0] < -0.05 }, "compared with slender fishes, torpedo-shaped ones would fall for being long")
+        for position in agreeing { XCTAssertGreaterThanOrEqual(after[position] - before[position] + balance[position], -1e-9, pack.profiles[position].scientificName) }
+    }
+
     func testNoClearMarkingsAndNoLongSpinesAreKeptAndCountForNothing() async throws {
         let records = [species("Striped", markings: ["black stripes"]), species("Plain")]
         let after = try await changes("blue fish", [GuidedAnswer(.markings, .option("plain")), GuidedAnswer(.spines, .option("no"))], records)

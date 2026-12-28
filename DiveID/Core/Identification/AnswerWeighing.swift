@@ -12,6 +12,10 @@ struct AnswerWeighing: Sendable {
     var comparesWithLikely = true
     /// A record that says nothing about the question can't count against its species.
     var ignoresSilence = true
+    /// A record that gives the answer given can't count against its species either. A torpedo-shaped
+    /// fish is "long" to the question, gets little for it from the evidence, which has a word for
+    /// each, and so would fall behind the slender ones.
+    var sparesAgreement = true
     /// The most one answer can count for or against a species, so one mistake can be made good.
     var most = 1.6, least = -1.2
     /// Never lets an answer rest on a tail recorded as "truncate" (`tailIsDoubtful`).
@@ -19,12 +23,15 @@ struct AnswerWeighing: Sendable {
     /// See `IdentificationRefinementService.temperature`.
     var temperature = 1.5
 
-    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, most: .infinity, least: -.infinity, mindsDoubtfulTails: false)
+    /// Of a record's several values, a third or more: one that lists five colours agrees with none in particular.
+    static let agreeingShare = 0.3
+
+    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, sparesAgreement: false, most: .infinity, least: -.infinity, mindsDoubtfulTails: false)
 
     /// For each species, what the answers count for here less what they count for on their own.
     /// Empty when nothing changes. Worked out from the description and the answers every time.
     func balance(_ reading: RefinementReader.Reading, ranker: SpeciesEvidenceRanker, index: SpeciesProfileIndex, catalogue: String, store: AnswerTotalsStore = .shared) async throws -> [Double] {
-        guard comparesWithLikely || ignoresSilence || most < .infinity || least > -.infinity || mindsDoubtfulTails, reading.hasAnswers else { return [] }
+        guard comparesWithLikely || ignoresSilence || sparesAgreement || most < .infinity || least > -.infinity || mindsDoubtfulTails, reading.hasAnswers else { return [] }
         var previous = try await store.totals(reading.before, catalogue: catalogue, ranker: ranker, index: index), standing = previous
         var balance = [Double](repeating: 0, count: previous.count)
         for step in reading.steps {
@@ -48,6 +55,7 @@ struct AnswerWeighing: Sendable {
                 let change = next[position] - previous[position], own = readings[position]
                 var value = change - usual * own.say
                 if own.trust == 0, ignoresSilence { value = max(0, value) }
+                if sparesAgreement, let choice = step.choice, own.isRecorded, own.shares[choice] >= Self.agreeingShare { value = max(0, value) }
                 if own.isDoubtful, mindsDoubtfulTails { value = min(max(0, value), 0.3) }
                 value = min(most, max(least, value))
                 balance[position] += value - change

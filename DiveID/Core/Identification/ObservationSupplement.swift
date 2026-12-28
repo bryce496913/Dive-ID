@@ -152,6 +152,8 @@ enum RefinementReader {
         struct Step: Sendable {
             let topic: RefinementTopic
             let parsed: ParsedDescription
+            /// Position of the choice in the topic's list; nil for "Something else".
+            var choice: Int?
             /// It puts the description right, so it counts as if it had been written that way.
             let isCorrection: Bool
         }
@@ -194,7 +196,11 @@ enum RefinementReader {
                 if ignoresEmptyNo, topic.noSaysNothing, observations.allSatisfy({ !$0.isPresent }) { observations = [] }
                 parsed = answer.isCorrection ? parsed.correcting(topic, to: observations)
                     : parsed.adding(observations.map { SupplementaryObservation(observation: $0, source: topic.title.lowercased()) })
-                if !observations.isEmpty || answer.isCorrection { steps.append(.init(topic: topic, parsed: parsed, isCorrection: answer.isCorrection)) }
+                if !observations.isEmpty || answer.isCorrection {
+                    var choice: Int?
+                    if case .option(let key) = answer.response { choice = topic.choices.firstIndex { $0.key == key } }
+                    steps.append(.init(topic: topic, parsed: parsed, choice: choice, isCorrection: answer.isCorrection))
+                }
                 waiting.removeAll { $0 == answer }; isMoving = true
                 break
             }

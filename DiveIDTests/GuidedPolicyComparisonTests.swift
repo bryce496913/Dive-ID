@@ -21,7 +21,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         "coverage": { engine { $0.weighing.comparesWithLikely = true; $0.weighing.ignoresSilence = true } },
         "utility": { engine { $0.usesAgreement = true; $0.looksAhead = 0.5; $0.repetitionCost = 0.6; $0.knowsGroupShape = true } },
         "incomplete": { engine { $0.comparesAllWording = true; $0.weighing.ignoresSilence = true; $0.ignoresEmptyNo = true } },
-        "contradictions": { engine { $0.weighing.mindsDoubtfulTails = true; $0.weighing.most = 1.6; $0.weighing.least = -1.2 } },
+        "contradictions": { engine { $0.weighing.mindsDoubtfulTails = true; $0.weighing.sparesAgreement = true; $0.weighing.most = 1.6; $0.weighing.least = -1.2 } },
     ]
 
     private static func engine(_ change: (inout IdentificationRefinementService) -> Void) -> EvidenceIdentificationEngine {
@@ -48,6 +48,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             case "no": service.ignoresEmptyNo = value > 0
             case "group": service.knowsGroupShape = value > 0
             case "deep": service.comparesAllWording = value > 0
+            case "spares": service.weighing.sparesAgreement = value > 0
             case "tails": service.weighing.mindsDoubtfulTails = value > 0
             case "repeat": service.repetitionCost = value
             case "ahead": service.looksAhead = value
@@ -110,7 +111,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         case "known": return try written("GuidedScenarios.v1", isFrozen: false)
         case "development": return try written("GuidedDevelopment.v2", isFrozen: false)
         case "check": return try written("GuidedCheck.v2", isFrozen: true)
-        case "catalogue-development", "catalogue-check": return catalogue(name, pack: pack)
+        case "catalogue-development", "catalogue-check", "catalogue-check-2": return catalogue(name, pack: pack)
         default: XCTFail("no suite \(name)"); return []
         }
     }
@@ -146,7 +147,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             used.insert(profile.id)
         }
         let hidden = OfflineIdentificationPack(metadata: pack.metadata, profiles: pack.profiles, enrichment: SpeciesEnrichment(version: pack.enrichment.version + "-hidden-" + name, forms: pack.enrichment.forms.filter { !used.contains($0.key) }))
-        return [Suite(name: name, sessions: sessions, pack: pack, isFrozen: name.hasSuffix("check")), Suite(name: name + "-hidden", sessions: sessions, pack: hidden, isFrozen: name.hasSuffix("check"))]
+        return [Suite(name: name, sessions: sessions, pack: pack, isFrozen: name.hasPrefix("catalogue-check")), Suite(name: name + "-hidden", sessions: sessions, pack: hidden, isFrozen: name.hasPrefix("catalogue-check"))]
     }
 
     // MARK: Figures
