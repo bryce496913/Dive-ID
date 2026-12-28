@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b11545a0-fe8b-566c-bee4-4c44b53e8c20",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b11545a0-fe8b-566c-bee4-4c44b53e8c20",
+    "assetID": "illus:b11545a0-fe8b-566c-bee4-4c44b53e8c20:adult:lateral",
+    "scientificName": "Halichoeres tenuispinis",
+    "commonName": "Chinese Wrasse",
+    "master": "Reports/IllustrationReview/CX-008/040/b11545a0-fe8b-566c-bee4-4c44b53e8c20/native.png",
+    "nativeSHA256": "8bc281905d1e734502f24ede850db5ce5c74c73dc45b4cf7c4cd9bd245cdd027",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check full tail outline and contrast of the red scale marks in better light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/040/b11545a0-fe8b-566c-bee4-4c44b53e8c20/generation.json",
+    "generationSHA256": "d153e5f118c4ddf195a88557303eac2033e666408ed8c112b6370d27f253c24a",
+    "origin": "Reports/IllustrationReview/CX-008/040/b11545a0-fe8b-566c-bee4-4c44b53e8c20/generation.json",
+    "originSHA256": "d153e5f118c4ddf195a88557303eac2033e666408ed8c112b6370d27f253c24a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "76e1fc082ca3210fe17f053e1c07313b509f97722aed5e2d6c8017c4f9852f61",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      2,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/b11545a0-fe8b-566c-bee4-4c44b53e8c20-illus-adult-lateral-r1.webp",
+  "bytes": 118116,
+  "format": "webp",
+  "sha256": "c1b1cb003cf6aeb4870dc7f3d7788ad4454d99e02d44a3a69e928dabe853ad3a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          64,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          64,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          9.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          66,
+          91,
+          962,
+          461
+        ],
+        "margins": [
+          66,
+          91,
+          62,
+          97
+        ],
+        "occupancy": [
+          0.875,
+          0.6630824372759857
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          93,
+          962,
+          460
+        ],
+        "margins": [
+          67,
+          93,
+          62,
+          98
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.6577060931899642
+        ],
+        "centerOffset": [
+          2.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 265,
+    "outsideLargest": 1467,
+    "enclosedTransparent": 2003,
+    "faint": 6671,
+    "possibleMatte": 3897
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.459,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:17:53.956177+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ff5aeab3-bed4-5262-b6dd-27d8b2449f39",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ff5aeab3-bed4-5262-b6dd-27d8b2449f39",
+    "assetID": "illus:ff5aeab3-bed4-5262-b6dd-27d8b2449f39:adult:lateral",
+    "scientificName": "Halichoeres ornatissimus",
+    "commonName": "Ornamented wrasse",
+    "master": "Reports/IllustrationReview/CX-008/040/ff5aeab3-bed4-5262-b6dd-27d8b2449f39/native.png",
+    "nativeSHA256": "531c0c7a4df69fade11dee584628c02887b7e61ff951a49ef5f4982bf35c4c28",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Facial curves are simplified. Verify extent of cheek bands, dorsal spines and blue belly against a live specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/040/ff5aeab3-bed4-5262-b6dd-27d8b2449f39/generation.json",
+    "generationSHA256": "c11c0a20706c5373408d03507db49425b1fe744ffada64d2c86fa6ff05c4a4dc",
+    "origin": "Reports/IllustrationReview/CX-008/040/ff5aeab3-bed4-5262-b6dd-27d8b2449f39/generation.json",
+    "originSHA256": "c11c0a20706c5373408d03507db49425b1fe744ffada64d2c86fa6ff05c4a4dc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "07d10b43ae40103da2004ec2fe4e82e89e4b7ee3368b47d9c69abf756070b34b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/ff5aeab3-bed4-5262-b6dd-27d8b2449f39-illus-adult-lateral-r1.webp",
+  "bytes": 149074,
+  "format": "webp",
+  "sha256": "244775e6f10895955c1fad6af993ce47591a25db3f0d0f04180577ee3462cd99",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          76,
+          969,
+          493
+        ],
+        "margins": [
+          63,
+          76,
+          55,
+          69
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7419928825622776
+        ],
+        "centerOffset": [
+          4.0,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          77,
+          969,
+          492
+        ],
+        "margins": [
+          64,
+          77,
+          55,
+          70
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7384341637010676
+        ],
+        "centerOffset": [
+          4.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 779,
+    "outsideLargest": 21281,
+    "enclosedTransparent": 3851,
+    "faint": 28782,
+    "possibleMatte": 24939
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7599,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:17:53.040176+00:00"
+}
