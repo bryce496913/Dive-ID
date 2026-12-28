@@ -1,8 +1,8 @@
 # Global pack: search quality and performance at full size (2026-10-22)
 
 > **Rerun with the [evidence engine](IDENTIFICATION_ENGINE.md) and the evidence
-> beside the records ([CC-006](SPECIES_ENRICHMENT.md)), 2026-12-27.** `Reports/GlobalPackEvaluation.json`
-> now holds its results: recall 34/34, first 27/34, top three 32/34, top ten 32/34, no-match 6/6,
+> beside the records ([CC-007A](SPECIES_ENRICHMENT.md)), 2026-12-28.** `Reports/GlobalPackEvaluation.json`
+> now holds its results: recall 34/34, first 26/34, top three 32/34, top ten 32/34, no-match 6/6,
 > confidence 46/46. Two cases miss the top ten: `v05-05-paraphrase` and `v05-10-paraphrase`.
 > Everything below is about the engine before it.
 

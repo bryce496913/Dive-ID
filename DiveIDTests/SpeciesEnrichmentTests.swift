@@ -66,6 +66,29 @@ final class SpeciesEnrichmentTests: XCTestCase {
         XCTAssertEqual(unknown, [])
     }
 
+    func testPartsOfCrabsAndOctopusesAreRead() throws {
+        for (word, region) in [("claws", BodyRegion.claws), ("legs", .legs), ("antennae", .antennae), ("arms", .arms), ("mantleEdge", .mantleEdge)] {
+            XCTAssertEqual(try XCTUnwrap(SpeciesEnrichment.color("\(word):blue")).region, region)
+        }
+        let tips = try XCTUnwrap(SpeciesEnrichment.color("claws!:black"))
+        XCTAssertTrue(tips.isEdge)
+    }
+
+    /// The record is silent, so the evidence's tail shape counts, for and against.
+    func testATailShapeFromTheEvidenceCounts() throws {
+        let records = [Self.record(1, "Alpha"), Self.record(2, "Beta"), Self.record(3, "Gamma")]
+        let found = try ranked("a rounded tail", Self.pack(records, [1: [Form(features: ["roundedTail"])], 2: [Form(features: ["forkedTail"])]]))
+        XCTAssertEqual(found.first?.name, "Alpha")
+        XCTAssertTrue(try profile(records[0], [Form(features: ["forkedTail"])]).knowsTailShape)
+        XCTAssertFalse(try profile(records[0], [Form(features: ["bigEyes"])]).knowsTailShape, "silence is not a shape")
+    }
+
+    func testAClawColourFindsTheRightCrabAndSilenceIsNoContradiction() throws {
+        let records = [Self.record(1, "Alpha"), Self.record(2, "Beta"), Self.record(3, "Gamma")]
+        let found = try ranked("blue claws", Self.pack(records, [1: [Form(colors: ["claws:blue"])], 2: [Form(colors: ["claws:red"])]]))
+        XCTAssertEqual(found.map(\.name), ["Alpha", "Gamma", "Beta"], "not recorded lies between a match and a contradiction")
+    }
+
     // MARK: Beside the record
 
     func testATraitInBothTheRecordAndTheEvidenceCountsOnce() throws {

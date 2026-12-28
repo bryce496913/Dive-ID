@@ -70,6 +70,9 @@ struct ColorDescription: Hashable, Codable, Sendable {
 enum BodyRegion: Int, CaseIterable, Codable, Sendable {
     case body, head, face, eye, mouth, snout, forehead, chin, cheek, gill, back, belly, side, front, rear
     case dorsalFin, pectoralFin, pelvicFin, analFin, fins, tail, tailBase
+    /// Crustaceans', octopuses' and sea slugs' parts. `antennae` includes a sea slug's horns, and
+    /// `arms` an octopus's or a jellyfish's tentacles.
+    case claws, legs, antennae, arms, mantleEdge
 
     /// The part's plain name.
     var name: String {
@@ -81,6 +84,8 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
         case .tailBase: "tail base"
         case .rear: "rear half"
         case .front: "front half"
+        case .antennae: "feelers"
+        case .mantleEdge: "edge of the mantle"
         default: String(describing: self)
         }
     }
@@ -94,7 +99,7 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
     private static let related: [Set<BodyRegion>] = [
         [.head, .face, .forehead, .cheek, .snout, .chin, .mouth], [.face, .eye, .cheek, .head], [.gill, .cheek, .side, .front],
         [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin], [.back, .dorsalFin], [.belly, .pelvicFin, .analFin],
-        [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back],
+        [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back], [.claws, .legs],
     ]
 }
 

@@ -68,7 +68,10 @@ PLACES = [
     ("fins", "fins|all fins|other fins|unpaired fins|vertical fins|fin"), ("medianFins", "median fins"),
     ("head", "head|nape|top of head|dorsal part of head|side of head|sides of head|upper part of head|head region|carapace front"),
     ("face", "face"), ("snout", "snout|snout tip|tip of snout|rostrum"), ("forehead", "forehead|interorbital|interorbital space|interorbital area|interorbital region"),
-    ("cheek", "cheek|cheeks|preopercle|suborbital area"), ("gill", "opercle|operculum|gill cover|gill opening|gill slit|opercular flap|opercular margin|upper end of gill opening|edge of operculum|opercular membrane|posterior edge of operculum"),
+    ("cheek", "cheek|cheeks|preopercle|suborbital area"), ("claws", "claws|claw|chelae|chela|chelipeds|cheliped|pincers|pincer"), ("legs", "legs|leg|walking legs|walking leg|ambulatory legs|pereiopods|pereopods"),
+    ("antennae", "antennae|antenna|antennal flagella|antennal flagellum|rhinophores|rhinophore"), ("arms", "arms|arm|tentacles|tentacle"),
+    ("mantleEdge", "mantle margin|mantle edge|margin of mantle|margin of the mantle|edge of mantle|edge of the mantle|mantle skirt|parapodial margin|parapodial margins"),
+    ("gill", "gill plume|gill plumes|branchial plume|gill tuft|gill tufts|gill branches|opercle|operculum|gill cover|gill opening|gill slit|opercular flap|opercular margin|upper end of gill opening|edge of operculum|opercular membrane|posterior edge of operculum"),
     ("eye", "eye|eyes|iris|orbit"), ("mouth", "lips|lip|mouth|jaws|jaw|upper lip|lower lip"), ("chin", "chin|throat"),
     ("back", "back|dorsum|dorsal surface|dorsal side|upper body|upper half of body|upper part of body|upper sides|upper side|upper half|upper surface|dorsal part of body|dorsal half of body|dorsal half|dorsal profile|midline of back|upper two thirds of body|dorsal midline|above lateral line|upper back|dorsal portion"),
     ("belly", "belly|abdomen|venter|ventral surface|ventral side|underside|undersides|lower body|lower half of body|lower part of body|lower sides|lower side|lower half|ventral part of body|ventral half|ventral half of body|breast|thorax|lower surface|below lateral line|ventral portion"),
@@ -76,9 +79,9 @@ PLACES = [
     ("rear", "posterior half of body|posterior part of body|rear half of body|posterior half|posterior portion of body|rear of body|posterior body"),
     ("front", "anterior half of body|anterior part of body|front half of body|anterior half|anterior portion of body|anterior body"),
     ("face", "mask|facial mask"), ("body", "skin|body|trunk|body side|carapace|shell|disc|disk|mantle"),
-    (None, "teeth|tooth|gill rakers|gill raker|peritoneum|mouth cavity|inside of mouth|inner mouth|buccal cavity|pharynx|tongue|barbel|barbels|spine|spines|dorsal spines|rays|ray|filament|filaments|pupil|gill membrane|gill membranes|cirrus|cirri|tentacle|tentacles"
+    (None, "teeth|tooth|gill rakers|gill raker|peritoneum|mouth cavity|inside of mouth|inner mouth|buccal cavity|pharynx|tongue|barbel|barbels|spine|spines|dorsal spines|rays|ray|filament|filaments|pupil|gill membrane|gill membranes|cirrus|cirri"
            "|egg|eggs|larva|larvae|scale|scales|each scale|scale centers|scale margins|scale rows|esca|lure|illicium|photophore|photophores|luminous organ|papillae|stalk|stalks|palps|testes|ovary|flesh|meat|intestine|vertebrae|skin flaps|skin flap|scutes|scute|lateral line scales|lateral line pores|pores|ridge|ridges"
-           "|legs|leg|claws|claw|chelae|chela|chelipeds|cheliped|antennae|antenna|arms|arm|hydroids|coral|corals|sponge|sponges|sand|mud|algae|water|reef|reefs|substrate"),
+           "|hydroids|coral|corals|sponge|sponges|sand|mud|algae|water|reef|reefs|substrate"),
 ]
 PLACE = {tuple(phrase.split()): place for place, phrases in PLACES for phrase in phrases.split("|")}
 LONGEST = max(map(len, PLACE))
@@ -442,6 +445,9 @@ def read_clause(words):
                 colours = list(dict.fromkeys(listed))
                 for k in range(i, end):
                     c.used[k] = True
+        # "Bars on head, body and fins" are all over it, not on the head alone.
+        if places and set(places) & {"head", "gill"} and re.match(r"(?:the )?(?:[a-z]+ )?(?:head|operculum|opercle) (?:and|,) (?:the )?(?:body|trunk|sides?)\b", " ".join(w[i + 2:i + 9])):
+            places = None
         for k in range(max(0, start), i + 1):
             c.used[k] = True
         if kind != "stripes":
@@ -640,7 +646,7 @@ def read_clause(words):
 FEATURES = [
     ("streamer", r"(?!.*\b(?:slightly|moderately|somewhat|short)\b[^,]{0,12}\b(?:filament\w*|prolonged|produced|elongated?)\b)(?:dorsal|caudal|tail|anal|soft|spine|spines|ray|rays|lobes?|fin)\b[^,]{0,40}\b(?:filamentous|filaments?|prolonged|produced|thread ?like|very elongated?)\b|(?<!slightly )(?<!moderately )(?<!somewhat )\b(?:filamentous|prolonged|thread ?like|trailing|greatly elongated?|very long)\b[^,]{0,24}\b(?:dorsal|caudal|tail|anal|spines?|rays?|lobes?|filaments?)\b"),
     ("humpHead", r"\b(?:hump|bump|bulbous|bulge)\b[^,]{0,24}\b(?:head|forehead|nape|snout)\b|\b(?:head|forehead|nape)\b[^,]{0,16}\b(?:hump|bump|bulbous|humped)\b"),
-    ("horns", r"\b(?:horns?|horn ?like)\b"),
+    ("horns", r"\b(?:horns?|horn ?like)\b(?! (?:of|from|x africa|covered))"),
     ("longSnout", r"\b(?:snouts?|rostrum)\b[^,\d]{0,16}\b(?:very long|long|elongated?|produced|prolonged|beak ?like)\b|\b(?:long|elongated?|produced|prolonged|beak ?like|extended)\s+(?:and \w+ )?(?:snouts?|rostrum|nose)\b"),
     ("tubeMouth", r"\b(?:tubular|tube ?like|tubiform)\s+(?:snouts?|mouths?)\b|\b(?:snout|mouth)\s+(?:tubular|tube ?like)\b"),
     ("thickLips", r"\blips?\b[^,]{0,12}\b(?:thick|fleshy|large|swollen)\b|\b(?:thick|fleshy|swollen|enlarged)\s+(?:and \w+ )?lips\b"),
@@ -654,7 +660,22 @@ FEATURES = [
     ("bluntHead", r"\b(?:blunt|steep)\s+(?:head|snout|forehead)\b|\bhead\s+(?:very\s+)?blunt\b"),
     ("tailSpine", r"\b(?:lancet|scalpel)\s?like\s+spine\b|\bspines?\s+on\s+(?:each side of\s+)?(?:the\s+)?caudal\s+peduncle\b|\bpeduncular\s+(?:spines?|plates?|bucklers?)\b"),
 ]
-FEATURES = [(name, re.compile(pattern)) for name, pattern in FEATURES]
+# The outline of the tail fin: "caudal fin deeply forked", "a rounded tail". Not its lobes, corners or spots,
+# and not a range ("rounded to truncate").
+HOW = r"(?:(?:very|deeply|slightly|moderately|strongly|weakly|broadly|distinctly|clearly|gently|shallowly|somewhat|evenly|is|are|of adults|shape) )*"
+OUTLINE = r"(?:caudal(?: fin)?|tail(?: fin)?)"
+NOT_FIN = r"(?! (?:fin|to|or|lobes?|corners?|tips?|rays?|spots?|spines?|base|peduncle|blotch|bars?|ends?|scales?|mark|ocellus|patch|area|margin of|in juveniles?|filaments?))"
+TAILS = {name: rf"\b{OUTLINE} {HOW}(?:{words})\b{NOT_FIN}|\b(?:{words}) {OUTLINE}\b{NOT_FIN}"
+         for name, words in {"forkedTail": "forked|bifurcated", "crescentTail": "lunate|emarginate|crescent shaped|crescentic", "roundedTail": "rounded|round", "pointedTail": "pointed", "squareTail": "truncate|truncated|squared"}.items()}
+# These two pairs shade into each other; any other two are two shapes, and nothing says which.
+ALIKE_TAILS = [{"forkedTail", "crescentTail"}, {"crescentTail", "squareTail"}]
+FEATURES = [(name, re.compile(pattern)) for name, pattern in [*FEATURES, *TAILS.items()]]
+
+
+def one_tail(found):
+    return len(found) < 2 or any(set(found) <= pair for pair in ALIKE_TAILS)
+
+
 LIVES = [
     ("behaviour", "hiding", r"\b(?:crevices?|under ledges|beneath ledges|ledges|overhangs?|in (?:small |large )?(?:holes|caves)|caves?|caverns?|hides?|hiding|takes? (?:shelter|refuge)|shelters?|sheltering|secretive|retreats?)\b"),
     ("behaviour", "burrowing", r"\b(?:burrows?|burrowing|bur(?:y|ies|ied) (?:itself|themselves|in)|buried)\b"),
@@ -835,9 +856,10 @@ def read(fields):
                         if "each" in plain or "every" in plain:
                             item["count"] = None  # "a spot on each scale" isn't one spot
                     note(item, a + offset, b + offset)
-                for name, pattern in FEATURES:
-                    hit = matches(pattern, plain)
-                    if hit: note(dict(kind="feature", value=name), *hit)
+                hits = {name: hit for name, pattern in FEATURES if (hit := matches(pattern, plain))}
+                tails = [name for name in hits if name in TAILS]
+                for name, hit in hits.items():
+                    if name not in tails or one_tail(tails): note(dict(kind="feature", value=name), *hit)
             else:
                 if DIET.search(joined) or MIMIC.search(joined) or SKIP[2][1].search(joined) or SKIP[4][1].search(joined):
                     continue

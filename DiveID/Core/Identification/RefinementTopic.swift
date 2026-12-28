@@ -8,6 +8,7 @@ enum RefinementTopic: String, CaseIterable, Codable, Sendable {
     case markings, stripeDirection, stripeCount, stripeColor, spotCount, spotColor, spotPlace
     case tailShape, snout, whiskers, spines, head, antennae, claws
     case size, place, activity, company, depth
+    case limbColor
 }
 
 /// One possible answer. The observation is what the engine compares; the label is what the
@@ -60,6 +61,7 @@ extension RefinementTopic {
         case .activity: "What was it doing?"
         case .company: "Was it alone?"
         case .depth: "About how deep were you?"
+        case .limbColor: "What colour were its legs or claws?"
         }
     }
 
@@ -92,6 +94,7 @@ extension RefinementTopic {
         case .activity: "What it was doing"
         case .company: "Company"
         case .depth: "Depth"
+        case .limbColor: "Leg or claw colour"
         }
     }
 
@@ -99,7 +102,7 @@ extension RefinementTopic {
     var isExhaustive: Bool {
         switch self {
         case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth: true
-        case .shape, .bodyColor, .tailColor, .finColor, .headColor, .stripeDirection, .stripeColor, .spotColor, .spotPlace, .tailShape, .place, .activity: false
+        case .shape, .bodyColor, .tailColor, .finColor, .headColor, .stripeDirection, .stripeColor, .spotColor, .spotPlace, .tailShape, .place, .activity, .limbColor: false
         }
     }
 
@@ -114,7 +117,7 @@ extension RefinementTopic {
         case .tailColor, .markings, .stripeDirection: 0.9
         case .size, .claws, .snout, .company, .place: 0.85
         case .stripeColor, .spines, .head: 0.8
-        case .headColor, .spotColor, .spotPlace, .antennae, .activity: 0.75
+        case .headColor, .spotColor, .spotPlace, .antennae, .activity, .limbColor: 0.75
         case .spotCount, .stripeCount: 0.7
         case .finColor, .whiskers, .depth: 0.65
         // Few divers look, and a tail is forked or not depending on how it was held.
@@ -129,7 +132,7 @@ extension RefinementTopic {
         // Also decides which other questions make sense, so it comes before most of them.
         case .animal: 1.5
         case .bodyPlan, .shape, .markings, .stripeDirection, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailShape: 1
-        case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace: 0.95
+        case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace, .limbColor: 0.95
         case .bodyColor, .stripeCount, .spotCount: 0.9
         case .finColor: 0.85
         case .size: 0.7
@@ -217,6 +220,7 @@ extension RefinementTopic {
         case .tailColor: colors("tail") { .color($0, region: .tail, edge: false) }
         case .finColor: colors("fins") { .color($0, region: .fins, edge: false) }
         case .headColor: colors("head") { .color($0, region: .head, edge: false) }
+        case .limbColor: colors("legs or claws") { .color($0, region: .legs, edge: false) }
         case .markings: [
             .init(key: "stripes", label: "Stripes or bars", observations: [pattern(.stripes, "stripes")]),
             .init(key: "spots", label: "Spots", observations: [pattern(.spots, "spots")]),
@@ -324,6 +328,8 @@ extension RefinementTopic {
         case .finColor, .tailColor, .tailShape, .whiskers, .snout: return !isNotFish
         case .bodyPlan: return isNotFish
         case .antennae, .claws: return !isFish
+        // Not before the diver has said it isn't a fish, and not of an animal without any.
+        case .limbColor: return isNotFish && !parsed.observations.contains { if case .feature(.legs) = $0.kind { return !$0.isPresent }; return false }
         default: return true
         }
     }
@@ -363,6 +369,7 @@ extension RefinementTopic {
                 case .tail, .tailBase, .rear: topics.insert(.tailColor)
                 case .fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin: topics.insert(.finColor)
                 case .head, .face, .front, .snout, .cheek: topics.insert(.headColor)
+                case .legs, .claws: topics.insert(.limbColor)
                 default: break
                 }
             case .pattern(let kind, let colors, let region, let orientation, let count):

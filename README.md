@@ -43,13 +43,13 @@ opening from their own snapshots.
 
 **Global is the default for new installs and is available in Release** (owner decision,
 2026-10-23), after every Global record was approved in batch review. Every Global record
-is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the evidence engine (2026-12-27), runs the 34 positive V05 cases against all 4,798 records
+is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the evidence engine (2026-12-28), runs the 34 positive V05 cases against all 4,798 records
 ([report](Docs/GlobalPackEvaluation.md#caribbean-species-in-global-2026-10-23),
 [raw results](Reports/GlobalPackEvaluation.json)):
 
 | Global, 4,798 records | Candidate recall | First | Top three | Top ten | No-match | Confidence compliance |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| As written | 34/34 | 27/34 | 32/34 | 32/34 | 6/6 | 46/46 |
+| As written | 34/34 | 26/34 | 32/34 | 32/34 | 6/6 | 46/46 |
 
 All applicable aggregate gates pass (region conflict does not apply to a single
 worldwide pack). Two positive descriptions still miss the top ten, each because the
@@ -59,7 +59,7 @@ record lacks the described trait (listed for review in
 
 On all 116 development cases (the V05 cases plus the benchmark's development split),
 the previous engine puts the expected species first in 69 of 90 identification
-cases on Global (the evidence engine: 74 in CC-005, 78 since CC-006), up from 52 before the 2026-10-27 changes
+cases on Global (the evidence engine: 74 in CC-005, 78 in CC-006, 77 since CC-007A), up from 52 before the 2026-10-27 changes
 ([GlobalRankingImprovement.md](Docs/GlobalRankingImprovement.md),
 [raw results](Reports/GlobalProductionRankingDevelopment.json)). Those changes were made
 while looking at these cases, so the independent diver pilot remains the real test.
@@ -104,7 +104,7 @@ To test the app on an iPhone, follow [the testing guide](Docs/DEVICE_TESTING.md)
 Saved identifications remain accessible independently of search access.
 Global species text comes from FishBase and SeaLifeBase (release v26.06, CC BY-NC 4.0).
 The app credits both on its Data Sources and Credits screen and links each species
-to its source page. The description search also uses facts from English Wikipedia (CC BY-SA 3.0),
+to its source page. The description search also uses facts from Wikipedia in five languages (CC BY-SA 3.0),
 credited there too.
 Do not add `DEBUG` to Release, promote synthetic fixtures, or treat search quality
 as human publication approval.
@@ -272,7 +272,7 @@ With the production engine:
   confidence 46/46.
 - **Release (each case in its retired region's replacement: Caribbean cases in Tropical
   Atlantic Regions, 1,039 approved records; Tropical Pacific cases in Indo-Pacific Regions,
-  3,592):** all 46 cases are eligible, giving candidate recall 34/34, top1 27/34,
+  3,592):** all 46 cases are eligible, giving candidate recall 34/34, top1 26/34,
   top3 32/34, top10 33/34, no-match 6/6, region conflicts 4/4, confidence 46/46. Release
   asserts the production engine's gates, not each case: one positive case misses its rank
   limit (`v05-10-paraphrase` misses the top ten, as in Global). The structured full-pack

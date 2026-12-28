@@ -104,6 +104,9 @@ def coverage(record):
     }
 
 
+TAILS = {"forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail"}
+
+
 def with_evidence(has, forms):
     """The same measures with what the search reads beside the record."""
     has = dict(has)
@@ -119,8 +122,10 @@ def with_evidence(has, forms):
         has["pattern_located"] |= any(any(p[1:3]) for p in patterns)
         has["tail_colour"] |= any(place in ("tail", "tail!") for place, _ in colours)
         has["fin_characteristics"] |= any(place.rstrip("!").endswith(("Fin", "fins", "tail")) for place, _ in colours)
-        has["diagnostic_anatomy"] |= bool(form.get("f"))
-        has["distinguishing"] |= bool(form.get("f"))
+        # Most fishes share one of five tail outlines: that alone tells nothing apart, as in the records.
+        has["fin_characteristics"] |= bool(TAILS & set(form.get("f", [])))
+        has["diagnostic_anatomy"] |= bool(set(form.get("f", [])) - TAILS)
+        has["distinguishing"] |= bool(set(form.get("f", [])) - TAILS)
         has["body_shape"] |= bool(form.get("s"))
     has["behaviour"] |= any(form.get("b") for form in forms)
     has["habitat"] |= any(form.get("h") for form in forms)

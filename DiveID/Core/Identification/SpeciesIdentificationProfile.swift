@@ -188,6 +188,7 @@ final class SpeciesProfileBuilder {
 
     private static let shapeOfTerm: [String: ShapeClass] = ["serpentine": .serpentine, "elongated": .elongated, "torpedo": .torpedo, "compressed": .compressed, "oval": .compressed, "round": .round, "disk": .round, "robust": .round, "flat": .flat, "leaflike": .leaflike]
     private static let tails: [String: [AnatomyFeature]] = ["forked": [.forkedTail], "lunate": [.crescentTail, .forkedTail], "emarginate": [.crescentTail], "rounded": [.roundedTail], "pointed": [.pointedTail], "truncate": [.squareTail], "heterocercal": []]
+    private static let tailShapes: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
     /// Templated phrases that repeat a structured field, or that no diver sees.
     private static let fieldPrefixes = ["colours:", "markings:", "body shape:", "tail:", "mouth:", "family:", "dorsal fin:", "anal fin:"]
 
@@ -271,7 +272,11 @@ final class SpeciesProfileBuilder {
         if form.form == "main" { stage = nil } else if let known = SpeciesLifeStage(rawValue: form.form) { stage = known } else { return }
         let colors = form.colors.compactMap(SpeciesEnrichment.color), patterns = form.patterns.compactMap(SpeciesEnrichment.pattern)
         if stage == nil {
-            for feature in form.features { if let known = SpeciesEnrichment.features[feature] { profile.features.insert(FeatureSet(known)) } }
+            for feature in form.features {
+                guard let known = SpeciesEnrichment.features[feature] else { continue }
+                profile.features.insert(FeatureSet(known))
+                if Self.tailShapes.contains(known) { profile.knowsTailShape = true }
+            }
             profile.shapes.formUnion(form.shapes.compactMap { SpeciesEnrichment.shapes[$0] })
         }
         guard !(colors.isEmpty && patterns.isEmpty) else { return }
