@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3e1e474e-d9dc-5df5-b6eb-03301b1f6b91",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3e1e474e-d9dc-5df5-b6eb-03301b1f6b91",
+    "assetID": "illus:3e1e474e-d9dc-5df5-b6eb-03301b1f6b91:adult:lateral",
+    "scientificName": "Choerodon monostigma",
+    "commonName": "Darkspot tuskfish",
+    "master": "Reports/IllustrationReview/CX-008/037/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/native.png",
+    "nativeSHA256": "eb2b431729958781a829bf4dc817067f305026c5462dcdafde2cfb4f7dacfef3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot sequence visible. Check saddle size, tail darkness and adult phase. Mouth closed."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/037/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/generation.json",
+    "generationSHA256": "f577fe65d29ea2263327fcaaa7c2452511f372e740510e855b9945cd7a5e3a1f",
+    "origin": "Reports/IllustrationReview/CX-008/037/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/generation.json",
+    "originSHA256": "f577fe65d29ea2263327fcaaa7c2452511f372e740510e855b9945cd7a5e3a1f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "56ceec1ab4d8465c15411a3f5ab30a00ead0fa3b47e87626e5245360b7e42ef0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1748,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 556,
+  "path": "display/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91-illus-adult-lateral-r1.webp",
+  "bytes": 148326,
+  "format": "webp",
+  "sha256": "36b2401a8d735687c3f2abc77bd868071cde4f264998711acfabea5a9a9d2bf5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          61,
+          45,
+          975,
+          510
+        ],
+        "margins": [
+          61,
+          45,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8363309352517986
+        ],
+        "centerOffset": [
+          6.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          47,
+          973,
+          504
+        ],
+        "margins": [
+          63,
+          47,
+          51,
+          52
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8219424460431655
+        ],
+        "centerOffset": [
+          6.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          48,
+          972,
+          503
+        ],
+        "margins": [
+          63,
+          48,
+          52,
+          53
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.8183453237410072
+        ],
+        "centerOffset": [
+          5.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 92,
+    "enclosedTransparent": 2126,
+    "faint": 5793,
+    "possibleMatte": 1028
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.683,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:32:45.457794+00:00"
+}

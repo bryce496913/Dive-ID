@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "91387cef-9e00-514c-8b70-ff5b7d4a5070",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "91387cef-9e00-514c-8b70-ff5b7d4a5070",
+    "assetID": "illus:91387cef-9e00-514c-8b70-ff5b7d4a5070:adult:lateral",
+    "scientificName": "Cheilio inermis",
+    "commonName": "Cigar wrasse",
+    "master": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/native.png",
+    "nativeSHA256": "b70e996d3f45e1ed81a8e6faba3254c0551bd78f83617ab43479384e80a9d045",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify stripe length, dorsal spots and reddish rows under neutral light. Closed mouth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/generation.json",
+    "generationSHA256": "9b43ff7d558a90011aa87f892cf19168f3d445900bd355d4aa7f0f66bf4c9519",
+    "origin": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/generation.json",
+    "originSHA256": "9b43ff7d558a90011aa87f892cf19168f3d445900bd355d4aa7f0f66bf4c9519"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "39c6095b8eb6f8e33dd61d2d584d95a7896a0814ab8fb9f3dd74de8f56bc8c0e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      34,
+      0,
+      2142,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 412,
+  "path": "display/91387cef-9e00-514c-8b70-ff5b7d4a5070-illus-adult-lateral-r1.webp",
+  "bytes": 80768,
+  "format": "webp",
+  "sha256": "c36c989a382d680575db629e485f078dbeb86e29227bdeb9c553807391e69be4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          355
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          57
+        ],
+        "occupancy": [
+          0.91015625,
+          0.75
+        ],
+        "centerOffset": [
+          0.0,
+          -5.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          98,
+          974,
+          316
+        ],
+        "margins": [
+          48,
+          98,
+          50,
+          96
+        ],
+        "occupancy": [
+          0.904296875,
+          0.529126213592233
+        ],
+        "centerOffset": [
+          -1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          99,
+          974,
+          315
+        ],
+        "margins": [
+          48,
+          99,
+          50,
+          97
+        ],
+        "occupancy": [
+          0.904296875,
+          0.5242718446601942
+        ],
+        "centerOffset": [
+          -1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 88,
+    "enclosedTransparent": 1716,
+    "faint": 3665,
+    "possibleMatte": 1442
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5055,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:32:44.509696+00:00"
+}
