@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "585ec2be-2772-5f8f-b785-2e5d2a937b49",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "585ec2be-2772-5f8f-b785-2e5d2a937b49",
+    "assetID": "illus:585ec2be-2772-5f8f-b785-2e5d2a937b49:adult:lateral",
+    "scientificName": "Centropyge aurantia",
+    "commonName": "Golden angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/585ec2be-2772-5f8f-b785-2e5d2a937b49/native.png",
+    "nativeSHA256": "2cea4949c25541193d0eeb5e9ec9b153c5d80225e56a7dee99f2910349771031",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify saturation and fin ray markings. Lines more regular than photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/585ec2be-2772-5f8f-b785-2e5d2a937b49/generation.json",
+    "generationSHA256": "22abd6839e06b4bb6768394fac8a1687bb6dd74d0eca697892924d62fdfa84ca",
+    "origin": "Reports/IllustrationReview/CX-008/033/585ec2be-2772-5f8f-b785-2e5d2a937b49/generation.json",
+    "originSHA256": "22abd6839e06b4bb6768394fac8a1687bb6dd74d0eca697892924d62fdfa84ca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f1c44f874d1e1317df3043b3f23586c68b0ab25185b14a66749dae428670ee1e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1522,
+      1008
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 174,
+  "path": "thumbnails/585ec2be-2772-5f8f-b785-2e5d2a937b49-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14920,
+  "format": "webp",
+  "sha256": "78dba6760ef811a0a7e08900040c8aea5d284995908c9cba39de532f413f758c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          24,
+          12,
+          238,
+          157
+        ],
+        "margins": [
+          24,
+          12,
+          18,
+          17
+        ],
+        "occupancy": [
+          0.8359375,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          3.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          26,
+          18,
+          236,
+          155
+        ],
+        "margins": [
+          26,
+          18,
+          20,
+          19
+        ],
+        "occupancy": [
+          0.8203125,
+          0.7873563218390804
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          19,
+          235,
+          154
+        ],
+        "margins": [
+          26,
+          19,
+          21,
+          20
+        ],
+        "occupancy": [
+          0.81640625,
+          0.7758620689655172
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 26,
+    "enclosedTransparent": 467,
+    "faint": 725,
+    "possibleMatte": 113
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.1909,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:03:01.532524+00:00"
+}

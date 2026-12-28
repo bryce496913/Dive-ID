@@ -1,0 +1,185 @@
+{
+  "id": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "4c1c9d4f6573fc8fa6b333bcc2edb74884c0aac3d6469459965ec7fb4794188d",
+      "usage": "standard candidate",
+      "processingID": "6cd0bfaa1b73c3cd470c8e29c7ae7dc6993c3fa787e09fed8b39cc3e5ba21413",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/033/exports/contract/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/6cd0bfaa1b73c3cd/display/e699bb69-3f84-5ca4-b312-cc6c84e6ff05-illus-adult-lateral-r1.webp",
+      "bytes": 142418,
+      "size": [
+        1024,
+        719
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "30fddcf4d8e3a4f2ff3ea29aa11dd81a09aaa00fde8d45f5a3f15b1b8f0fef6b",
+      "usage": "standard candidate",
+      "processingID": "ca5b7ffc7e55c866c6b6fa907d016eff25618f94ab3234e68769c5fd52a8a85f",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/033/exports/contract/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/ca5b7ffc7e55c866/thumbnails/e699bb69-3f84-5ca4-b312-cc6c84e6ff05-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13064,
+      "size": [
+        256,
+        180
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+      "variant": "adult",
+      "group": "ornate",
+      "view": "lateral",
+      "revision": 1,
+      "id": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+      "assetID": "illus:e699bb69-3f84-5ca4-b312-cc6c84e6ff05:adult:lateral",
+      "scientificName": "Centropyge aurantonotus",
+      "commonName": "Flameback angelfish",
+      "master": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/native.png",
+      "nativeSHA256": "5cc679bfd4aed9ff7a7fccd03b0e804e35f82b5efeb2d2b8a171dbc7913e1c64",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check cap depth and dark tail against C. acanthops. Photo small."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/generation.json",
+      "generationSHA256": "7bc07e6fef3254b18f9e3335107cd202ff2bf9cb547da0cd4b7e53f226ab18d9",
+      "origin": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/generation.json",
+      "originSHA256": "7bc07e6fef3254b18f9e3335107cd202ff2bf9cb547da0cd4b7e53f226ab18d9"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2262200,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1522,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.9908854166666666,
+            1.0
+          ],
+          "centerOffset": [
+            -7.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            93,
+            91,
+            1476,
+            944
+          ],
+          "margins": [
+            93,
+            91,
+            60,
+            80
+          ],
+          "occupancy": [
+            0.900390625,
+            0.8330078125
+          ],
+          "centerOffset": [
+            16.5,
+            5.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            94,
+            92,
+            1475,
+            943
+          ],
+          "margins": [
+            94,
+            92,
+            61,
+            81
+          ],
+          "occupancy": [
+            0.8990885416666666,
+            0.8310546875
+          ],
+          "centerOffset": [
+            16.5,
+            5.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 142,
+      "opaqueEdge": 0,
+      "components": 3442,
+      "outsideLargest": 28084,
+      "enclosedTransparent": 4770,
+      "faint": 62118,
+      "possibleMatte": 2305
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "033",
+  "processed": "2026-12-28",
+  "scientificReview": "Check cap depth and dark tail against C. acanthops. Photo small.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+    "revision": 1,
+    "text": "Flameback angelfish with a yellow-orange cap over a deep blue body and blue tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "5cc679bfd4aed9ff7a7fccd03b0e804e35f82b5efeb2d2b8a171dbc7913e1c64",
+    "hashes": [
+      "4c1c9d4f6573fc8fa6b333bcc2edb74884c0aac3d6469459965ec7fb4794188d",
+      "30fddcf4d8e3a4f2ff3ea29aa11dd81a09aaa00fde8d45f5a3f15b1b8f0fef6b"
+    ]
+  }
+}

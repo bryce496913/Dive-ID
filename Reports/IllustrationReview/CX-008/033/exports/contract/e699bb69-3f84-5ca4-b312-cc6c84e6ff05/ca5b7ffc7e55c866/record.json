@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e699bb69-3f84-5ca4-b312-cc6c84e6ff05",
+    "assetID": "illus:e699bb69-3f84-5ca4-b312-cc6c84e6ff05:adult:lateral",
+    "scientificName": "Centropyge aurantonotus",
+    "commonName": "Flameback angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/native.png",
+    "nativeSHA256": "5cc679bfd4aed9ff7a7fccd03b0e804e35f82b5efeb2d2b8a171dbc7913e1c64",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cap depth and dark tail against C. acanthops. Photo small."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/generation.json",
+    "generationSHA256": "7bc07e6fef3254b18f9e3335107cd202ff2bf9cb547da0cd4b7e53f226ab18d9",
+    "origin": "Reports/IllustrationReview/CX-008/033/e699bb69-3f84-5ca4-b312-cc6c84e6ff05/generation.json",
+    "originSHA256": "7bc07e6fef3254b18f9e3335107cd202ff2bf9cb547da0cd4b7e53f226ab18d9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ca5b7ffc7e55c866c6b6fa907d016eff25618f94ab3234e68769c5fd52a8a85f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/e699bb69-3f84-5ca4-b312-cc6c84e6ff05-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13064,
+  "format": "webp",
+  "sha256": "30fddcf4d8e3a4f2ff3ea29aa11dd81a09aaa00fde8d45f5a3f15b1b8f0fef6b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          23,
+          11,
+          240,
+          166
+        ],
+        "margins": [
+          23,
+          11,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8611111111111112
+        ],
+        "centerOffset": [
+          3.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          25,
+          25,
+          238,
+          157
+        ],
+        "margins": [
+          25,
+          25,
+          18,
+          23
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7333333333333333
+        ],
+        "centerOffset": [
+          3.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          26,
+          237,
+          156
+        ],
+        "margins": [
+          26,
+          26,
+          19,
+          24
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7222222222222222
+        ],
+        "centerOffset": [
+          3.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 63,
+    "outsideLargest": 534,
+    "enclosedTransparent": 498,
+    "faint": 1228,
+    "possibleMatte": 591
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1941,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:03:02.062967+00:00"
+}
