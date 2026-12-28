@@ -67,6 +67,9 @@ struct SpeciesIdentificationProfile: Sendable {
     var definingFeatures = FeatureSet()
     /// The record gives a tail shape, so another shape is a real difference.
     var knowsTailShape = false
+    /// The record says "truncate" and nothing confirms it. Where a text also gives a shape it
+    /// disagrees about half the time (D-CC-46), so a follow-up answer never rests on it.
+    var tailIsDoubtful = false
     var habitats: Set<String> = []
     var groupHabitats: Set<String> = []
     var behaviors: Set<String> = []
@@ -211,7 +214,7 @@ final class SpeciesProfileBuilder {
         let outlines: Set<String> = ["torpedo", "elongated", "serpentine", "compressed", "flat"]
         let hasOutline = !outlines.isDisjoint(with: record.bodyShapes)
         result.shapes = Set(record.bodyShapes.filter { !hasOutline || !["oval", "round"].contains($0) }.compactMap { Self.shapeOfTerm[$0] })
-        if let tail = record.tailShape, let found = Self.tails[tail] { result.features.insert(FeatureSet(found)); result.knowsTailShape = !found.isEmpty }
+        if let tail = record.tailShape, let found = Self.tails[tail] { result.features.insert(FeatureSet(found)); result.knowsTailShape = !found.isEmpty; result.tailIsDoubtful = tail == "truncate" }
         for mouth in record.mouthAndHeadShape {
             switch mouth {
             case "tube-like mouth": result.features.insert(FeatureSet(.tubeMouth))
@@ -275,7 +278,7 @@ final class SpeciesProfileBuilder {
             for feature in form.features {
                 guard let known = SpeciesEnrichment.features[feature] else { continue }
                 profile.features.insert(FeatureSet(known))
-                if Self.tailShapes.contains(known) { profile.knowsTailShape = true }
+                if Self.tailShapes.contains(known) { profile.knowsTailShape = true; if known == .squareTail { profile.tailIsDoubtful = false } }
             }
             profile.shapes.formUnion(form.shapes.compactMap { SpeciesEnrichment.shapes[$0] })
         }

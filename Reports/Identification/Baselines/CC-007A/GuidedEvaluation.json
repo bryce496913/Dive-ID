@@ -1,0 +1,6269 @@
+{
+  "environment" : "Release, Ubuntu 24.04.5 LTS, 4 cores; not an iPhone",
+  "note" : "Synthetic, oracle-assisted: the simulated diver never misremembers unless the scenario says so. This shows what the questions can do with good answers, not how real divers will fare.",
+  "pack" : "global:26",
+  "provenance" : "Written by an agent for CC-007 on 2026-12-27. The descriptions are synthetic and no diver wrote them. The answers a simulated diver gives come from general field-guide knowledge of the living animals, not from the app's records, so a record can disagree. Not reviewed by a person. Never use as evidence about a species.",
+  "questionLimit" : 5,
+  "scenarios" : [
+    {
+      "description" : "Blue fish with a yellow tail",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 14,
+        "rank" : null,
+        "top" : "Scribbled angelfish"
+      },
+      "id" : "guided-001",
+      "initial" : {
+        "confidence" : 0.33,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Palette surgeonfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.388,
+          "expectedBits" : 0.38,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.43,
+          "expectedBits" : 0.35,
+          "positionAmongAll" : 7,
+          "question" : "What colour were its fins?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.485,
+          "expectedBits" : 0.241,
+          "positionAmongAll" : 5,
+          "question" : "About how long was it?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.58,
+          "expectedBits" : 0.21,
+          "positionAmongAll" : 7,
+          "question" : "What markings did it have?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Mackerel scad",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Straight across",
+          "confidence" : 0.58,
+          "expectedBits" : 0.186,
+          "positionAmongAll" : 14,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Scribbled angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Paracanthurus hepatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "ambiguous"
+      ]
+    },
+    {
+      "description" : "blue fish",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 7,
+        "rank" : 7,
+        "top" : "Mackerel scad"
+      },
+      "id" : "guided-002",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 46,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.205,
+          "expectedBits" : 0.591,
+          "positionAmongAll" : 31,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.371,
+          "expectedBits" : 0.654,
+          "positionAmongAll" : 1,
+          "question" : "What colour was its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.415,
+          "expectedBits" : 0.349,
+          "positionAmongAll" : 7,
+          "question" : "What colour were its fins?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.471,
+          "expectedBits" : 0.237,
+          "positionAmongAll" : 5,
+          "question" : "About how long was it?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.58,
+          "expectedBits" : 0.21,
+          "positionAmongAll" : 7,
+          "question" : "What markings did it have?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Mackerel scad",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Paracanthurus hepatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "vague",
+        "colour"
+      ]
+    },
+    {
+      "description" : "blue fish",
+      "final" : {
+        "confidence" : 0.435,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Blue unicornfish"
+      },
+      "id" : "guided-003",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 2,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.205,
+          "expectedBits" : 0.591,
+          "positionAmongAll" : 2,
+          "question" : "What shape was its body?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.364,
+          "expectedBits" : 0.654,
+          "positionAmongAll" : 5,
+          "question" : "What colour was its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Yellowstriped fairy basslet",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.277,
+          "expectedBits" : 0.241,
+          "positionAmongAll" : 6,
+          "question" : "What markings did it have?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Yellowstriped fairy basslet",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.277,
+          "expectedBits" : 0.212,
+          "positionAmongAll" : 6,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Yellowstriped fairy basslet",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.435,
+          "expectedBits" : 0.193,
+          "positionAmongAll" : 3,
+          "question" : "About how long was it?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Blue unicornfish",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Acanthurus coeruleus",
+      "stop" : "limitReached",
+      "tags" : [
+        "vague",
+        "colour"
+      ]
+    },
+    {
+      "description" : "Something blue.",
+      "final" : {
+        "confidence" : 0.427,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "top" : "Palette surgeonfish"
+      },
+      "id" : "guided-004",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 1,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "A fish",
+          "confidence" : 0,
+          "expectedBits" : 0.808,
+          "positionAmongAll" : 1,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.205,
+          "expectedBits" : 0.591,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.371,
+          "expectedBits" : 0.718,
+          "positionAmongAll" : 7,
+          "question" : "What colour was its tail?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.371,
+          "expectedBits" : 0.355,
+          "positionAmongAll" : 7,
+          "question" : "What colour were its fins?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.427,
+          "expectedBits" : 0.23,
+          "positionAmongAll" : 5,
+          "question" : "About how long was it?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Holacanthus ciliaris",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "colour"
+      ]
+    },
+    {
+      "description" : "Fish.",
+      "final" : {
+        "confidence" : 0.364,
+        "positionAmongAll" : 210,
+        "rank" : null,
+        "top" : "Lined surgeonfish"
+      },
+      "id" : "guided-005",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 29,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0,
+          "expectedBits" : 0.846,
+          "positionAmongAll" : 7,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.171,
+          "expectedBits" : 0.611,
+          "positionAmongAll" : 1378,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Atlantic Blue Tang",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.21,
+          "expectedBits" : 0.268,
+          "positionAmongAll" : 1087,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Atlantic Blue Tang",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.309,
+          "expectedBits" : 0.715,
+          "positionAmongAll" : 406,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Lined surgeonfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Along the body",
+          "confidence" : 0.364,
+          "expectedBits" : 0.536,
+          "positionAmongAll" : 210,
+          "question" : "Which way did the stripes run?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Lined surgeonfish",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        }
+      ],
+      "species" : "Lutjanus kasmira",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad"
+      ]
+    },
+    {
+      "description" : "Fish.",
+      "final" : {
+        "confidence" : 0.415,
+        "positionAmongAll" : 7,
+        "rank" : 7,
+        "top" : "Yellowtail clownfish"
+      },
+      "id" : "guided-006",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 995,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Orange",
+          "confidence" : 0,
+          "expectedBits" : 0.846,
+          "positionAmongAll" : 91,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.181,
+          "expectedBits" : 0.609,
+          "positionAmongAll" : 81,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Orange",
+          "confidence" : 0.357,
+          "expectedBits" : 0.558,
+          "positionAmongAll" : 114,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Orange angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.34,
+          "expectedBits" : 0.29,
+          "positionAmongAll" : 87,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.415,
+          "expectedBits" : 0.771,
+          "positionAmongAll" : 7,
+          "question" : "What colour were the stripes?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Yellowtail clownfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Amphiprion ocellaris",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad"
+      ]
+    },
+    {
+      "description" : "A weird creature.",
+      "final" : {
+        "confidence" : 0.422,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Pharaoh cuttlefish"
+      },
+      "id" : "guided-007",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 1077,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0,
+          "expectedBits" : 0.863,
+          "positionAmongAll" : 92,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Arms or tentacles",
+          "confidence" : 0.331,
+          "expectedBits" : 0.894,
+          "positionAmongAll" : 9,
+          "question" : "What did you notice about its body?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "European squid",
+          "topic" : "bodyPlan",
+          "wrong" : false
+        },
+        {
+          "answer" : "Brown",
+          "confidence" : 0.361,
+          "expectedBits" : 0.697,
+          "positionAmongAll" : 4,
+          "question" : "What was the main colour of its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "White-spotted octopus",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.422,
+          "expectedBits" : 0.237,
+          "positionAmongAll" : 3,
+          "question" : "About how long was it?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Pharaoh cuttlefish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.422,
+          "expectedBits" : 0.257,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Pharaoh cuttlefish",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Octopus cyanea",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "nonfish"
+      ]
+    },
+    {
+      "description" : "A weird creature.",
+      "final" : {
+        "confidence" : 0.286,
+        "positionAmongAll" : 13,
+        "rank" : null,
+        "top" : "Amber fish"
+      },
+      "id" : "guided-008",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 565,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0,
+          "expectedBits" : 0.863,
+          "positionAmongAll" : 34,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Legs or claws",
+          "confidence" : 0,
+          "expectedBits" : 0.894,
+          "positionAmongAll" : 18,
+          "question" : "What did you notice about its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyPlan",
+          "wrong" : false
+        },
+        {
+          "answer" : "Brown",
+          "confidence" : 0.245,
+          "expectedBits" : 0.749,
+          "positionAmongAll" : 47,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Western king prawn",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No",
+          "confidence" : 0.245,
+          "expectedBits" : 0.157,
+          "positionAmongAll" : 31,
+          "question" : "Did it have claws?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Western king prawn",
+          "topic" : "claws",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.286,
+          "expectedBits" : 0.185,
+          "positionAmongAll" : 13,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Amber fish",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Panulirus argus",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "nonfish"
+      ]
+    },
+    {
+      "description" : "A big animal.",
+      "final" : {
+        "confidence" : 0.319,
+        "positionAmongAll" : 53,
+        "rank" : null,
+        "top" : "Scalloped hammerhead"
+      },
+      "id" : "guided-009",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 1238,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "A shark or ray",
+          "confidence" : 0,
+          "expectedBits" : 1.227,
+          "positionAmongAll" : 140,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0,
+          "expectedBits" : 0.629,
+          "positionAmongAll" : 130,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.256,
+          "expectedBits" : 0.444,
+          "positionAmongAll" : 95,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Birdbeak dogfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.256,
+          "expectedBits" : 0.239,
+          "positionAmongAll" : 95,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Birdbeak dogfish",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "In open water",
+          "confidence" : 0.319,
+          "expectedBits" : 0.189,
+          "positionAmongAll" : 53,
+          "question" : "Where was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Scalloped hammerhead",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Rhincodon typus",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "shark"
+      ]
+    },
+    {
+      "description" : "A big animal.",
+      "final" : {
+        "confidence" : 0.48,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Green Sea Turtle"
+      },
+      "id" : "guided-010",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 2,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0,
+          "expectedBits" : 1.227,
+          "positionAmongAll" : 1,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "A shell",
+          "confidence" : 0.412,
+          "expectedBits" : 0.974,
+          "positionAmongAll" : 1,
+          "question" : "What did you notice about its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green Sea Turtle",
+          "topic" : "bodyPlan",
+          "wrong" : false
+        },
+        {
+          "answer" : "Brown",
+          "confidence" : 0.438,
+          "expectedBits" : 0.621,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green Sea Turtle",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.438,
+          "expectedBits" : 0.148,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green Sea Turtle",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "In seagrass",
+          "confidence" : 0.48,
+          "expectedBits" : 0.138,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green Sea Turtle",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Chelonia mydas",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "nonfish"
+      ]
+    },
+    {
+      "description" : "A big animal.",
+      "final" : {
+        "confidence" : 0.495,
+        "positionAmongAll" : 9,
+        "rank" : 9,
+        "top" : "Thornback ray"
+      },
+      "id" : "guided-011",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 634,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "A shark or ray",
+          "confidence" : 0,
+          "expectedBits" : 1.227,
+          "positionAmongAll" : 106,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0,
+          "expectedBits" : 0.629,
+          "positionAmongAll" : 37,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Flat, like a pancake",
+          "confidence" : 0.419,
+          "expectedBits" : 0.46,
+          "positionAmongAll" : 6,
+          "question" : "What shape was its body?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Thornback ray",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.495,
+          "expectedBits" : 0.244,
+          "positionAmongAll" : 9,
+          "question" : "What markings did it have?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Thornback ray",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.495,
+          "expectedBits" : 0.171,
+          "positionAmongAll" : 9,
+          "question" : "What was its nose like?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Thornback ray",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Mobula birostris",
+      "stop" : "limitReached",
+      "tags" : [
+        "broad",
+        "ray"
+      ]
+    },
+    {
+      "description" : "weird fish that looked like a rock",
+      "final" : {
+        "confidence" : 0.403,
+        "positionAmongAll" : 47,
+        "rank" : null,
+        "top" : "Broadbarred firefish"
+      },
+      "id" : "guided-012",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 17,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0,
+          "expectedBits" : 0.839,
+          "positionAmongAll" : 6,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Lumpy, like a rock",
+          "confidence" : 0.309,
+          "expectedBits" : 0.629,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Stonefish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.392,
+          "expectedBits" : 0.25,
+          "positionAmongAll" : 55,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Broadbarred firefish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.403,
+          "expectedBits" : 0.124,
+          "positionAmongAll" : 47,
+          "question" : "Where was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Broadbarred firefish",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.403,
+          "expectedBits" : 0.122,
+          "positionAmongAll" : 47,
+          "question" : "Was there anything on its head?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Broadbarred firefish",
+          "topic" : "head",
+          "wrong" : false
+        }
+      ],
+      "species" : "Synanceia verrucosa",
+      "stop" : "limitReached",
+      "tags" : [
+        "shape",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "long brown thing hiding in a hole",
+      "final" : {
+        "confidence" : 0.426,
+        "positionAmongAll" : 11,
+        "rank" : null,
+        "top" : "Goldspotted eel"
+      },
+      "id" : "guided-013",
+      "initial" : {
+        "confidence" : 0.176,
+        "positionAmongAll" : 54,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Red Lionfish"
+      },
+      "questions" : [
+        {
+          "answer" : "An eel or snake",
+          "confidence" : 0.176,
+          "expectedBits" : 1.586,
+          "positionAmongAll" : 54,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Longer than my arm",
+          "confidence" : 0.315,
+          "expectedBits" : 0.383,
+          "positionAmongAll" : 19,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brownbanded bambooshark",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.349,
+          "expectedBits" : 0.302,
+          "positionAmongAll" : 12,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brownbanded bambooshark",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.426,
+          "expectedBits" : 0.46,
+          "positionAmongAll" : 11,
+          "question" : "What colour were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Goldspotted eel",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.426,
+          "expectedBits" : 0.281,
+          "positionAmongAll" : 11,
+          "question" : "Where were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Goldspotted eel",
+          "topic" : "spotPlace",
+          "wrong" : false
+        }
+      ],
+      "species" : "Gymnothorax javanicus",
+      "stop" : "limitReached",
+      "tags" : [
+        "eel"
+      ]
+    },
+    {
+      "description" : "creature like a snake in the reef",
+      "final" : {
+        "confidence" : 0.433,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Ribbon moray"
+      },
+      "id" : "guided-014",
+      "initial" : {
+        "confidence" : 0.257,
+        "positionAmongAll" : 91,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Banded snake eel"
+      },
+      "questions" : [
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.318,
+          "expectedBits" : 0.626,
+          "positionAmongAll" : 4,
+          "question" : "What was the main colour of its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Janss' pipefish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up to the length of my arm",
+          "confidence" : 0.428,
+          "expectedBits" : 0.297,
+          "positionAmongAll" : 2,
+          "question" : "About how long was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Paintspotted moray",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.433,
+          "expectedBits" : 0.18,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Ribbon moray",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Rhinomuraena quaesita",
+      "stop" : "notRecorded",
+      "tags" : [
+        "eel",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "a green eel",
+      "final" : {
+        "confidence" : 0.513,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Yellow moray"
+      },
+      "id" : "guided-015",
+      "initial" : {
+        "confidence" : 0.419,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Green moray"
+      },
+      "questions" : [
+        {
+          "answer" : "Longer than my arm",
+          "confidence" : 0.519,
+          "expectedBits" : 0.166,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green moray",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.519,
+          "expectedBits" : 0.152,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green moray",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.528,
+          "expectedBits" : 0.127,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Green moray",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Short or blunt",
+          "confidence" : 0.513,
+          "expectedBits" : 0.123,
+          "positionAmongAll" : 3,
+          "question" : "What was its nose like?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Yellow moray",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Gymnothorax funebris",
+      "stop" : "notRecorded",
+      "tags" : [
+        "eel"
+      ]
+    },
+    {
+      "description" : "white eel with yellow bits",
+      "final" : {
+        "confidence" : 0.64,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Starry moray"
+      },
+      "id" : "guided-016",
+      "initial" : {
+        "confidence" : 0.453,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Starry moray"
+      },
+      "questions" : [
+        {
+          "answer" : "Like a snake",
+          "confidence" : 0.573,
+          "expectedBits" : 0.12,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Starry moray",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up to the length of my arm",
+          "confidence" : 0.64,
+          "expectedBits" : 0.103,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Starry moray",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hiding in a hole or crack",
+          "confidence" : 0.64,
+          "expectedBits" : 0.093,
+          "positionAmongAll" : 1,
+          "question" : "What was it doing?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Starry moray",
+          "topic" : "activity",
+          "wrong" : false
+        }
+      ],
+      "species" : "Echidna nebulosa",
+      "stop" : "notRecorded",
+      "tags" : [
+        "eel"
+      ]
+    },
+    {
+      "description" : "flat animal on the sand",
+      "final" : {
+        "confidence" : 0.446,
+        "positionAmongAll" : 12,
+        "rank" : null,
+        "top" : "Brown ray"
+      },
+      "id" : "guided-017",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 31,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.374,
+          "expectedBits" : 0.891,
+          "positionAmongAll" : 34,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "A shark or ray",
+          "confidence" : 0.379,
+          "expectedBits" : 1.076,
+          "positionAmongAll" : 22,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.412,
+          "expectedBits" : 0.277,
+          "positionAmongAll" : 20,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.446,
+          "expectedBits" : 0.326,
+          "positionAmongAll" : 12,
+          "question" : "What colour were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.446,
+          "expectedBits" : 0.225,
+          "positionAmongAll" : 12,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Taeniura lymma",
+      "stop" : "limitReached",
+      "tags" : [
+        "ray",
+        "habitat"
+      ]
+    },
+    {
+      "description" : "flat animal lying on the sand",
+      "final" : {
+        "confidence" : 0.387,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Brown ray"
+      },
+      "id" : "guided-018",
+      "initial" : {
+        "confidence" : 0.393,
+        "positionAmongAll" : 50,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Spotted Eagle Ray"
+      },
+      "questions" : [
+        {
+          "answer" : "A fish",
+          "confidence" : 0.393,
+          "expectedBits" : 0.984,
+          "positionAmongAll" : 32,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Wide-eyed flounder",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Brown",
+          "confidence" : 0.421,
+          "expectedBits" : 0.748,
+          "positionAmongAll" : 25,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Wide-eyed flounder",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.452,
+          "expectedBits" : 0.225,
+          "positionAmongAll" : 25,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Wide-eyed flounder",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.476,
+          "expectedBits" : 0.462,
+          "positionAmongAll" : 10,
+          "question" : "What colour were the spots?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Bluespotted cornetfish",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.387,
+          "expectedBits" : 0.244,
+          "positionAmongAll" : 4,
+          "question" : "About how long was it?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Brown ray",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Bothus lunatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "flatfish",
+        "habitat"
+      ]
+    },
+    {
+      "description" : "big shark with spots",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "top" : "Lesser spotted dogfish"
+      },
+      "id" : "guided-019",
+      "initial" : {
+        "confidence" : 0.525,
+        "positionAmongAll" : 11,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Oceanic whitetip shark"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.546,
+          "expectedBits" : 0.538,
+          "positionAmongAll" : 8,
+          "question" : "What was the main colour of its body?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Oceanic whitetip shark",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.58,
+          "expectedBits" : 0.239,
+          "positionAmongAll" : 4,
+          "question" : "What colour were the spots?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Smooth-hound",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.229,
+          "positionAmongAll" : 4,
+          "question" : "What was its nose like?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Smooth-hound",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "On sand",
+          "confidence" : 0.58,
+          "expectedBits" : 0.15,
+          "positionAmongAll" : 2,
+          "question" : "Where was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Lesser spotted dogfish",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Stegostoma tigrinum",
+      "stop" : "notRecorded",
+      "tags" : [
+        "shark",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "big shark with spots",
+      "final" : {
+        "confidence" : 0.64,
+        "positionAmongAll" : 9,
+        "rank" : 9,
+        "top" : "Oceanic whitetip shark"
+      },
+      "id" : "guided-020",
+      "initial" : {
+        "confidence" : 0.525,
+        "positionAmongAll" : 45,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Oceanic whitetip shark"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.552,
+          "expectedBits" : 0.538,
+          "positionAmongAll" : 59,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spot-tail shark",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.552,
+          "expectedBits" : 0.255,
+          "positionAmongAll" : 59,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spot-tail shark",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.616,
+          "expectedBits" : 0.243,
+          "positionAmongAll" : 13,
+          "question" : "What colour were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Oceanic whitetip shark",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "In open water",
+          "confidence" : 0.64,
+          "expectedBits" : 0.182,
+          "positionAmongAll" : 9,
+          "question" : "Where was it?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Oceanic whitetip shark",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Rhincodon typus",
+      "stop" : "notRecorded",
+      "tags" : [
+        "shark",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "a shark sleeping on the bottom",
+      "final" : {
+        "confidence" : 0.54,
+        "positionAmongAll" : 17,
+        "rank" : null,
+        "top" : "Prickly shark"
+      },
+      "id" : "guided-021",
+      "initial" : {
+        "confidence" : 0.457,
+        "positionAmongAll" : 40,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Whitetip reef shark"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.478,
+          "expectedBits" : 0.54,
+          "positionAmongAll" : 36,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Brownbanded bambooshark",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.482,
+          "expectedBits" : 0.24,
+          "positionAmongAll" : 41,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Prickly shark",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.482,
+          "expectedBits" : 0.234,
+          "positionAmongAll" : 41,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Prickly shark",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "On sand",
+          "confidence" : 0.504,
+          "expectedBits" : 0.152,
+          "positionAmongAll" : 25,
+          "question" : "Where was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Prickly shark",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.54,
+          "expectedBits" : 0.169,
+          "positionAmongAll" : 17,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Prickly shark",
+          "topic" : "shape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Ginglymostoma cirratum",
+      "stop" : "limitReached",
+      "tags" : [
+        "shark",
+        "behaviour"
+      ]
+    },
+    {
+      "description" : "grey shark on the reef",
+      "final" : {
+        "confidence" : 0.489,
+        "positionAmongAll" : 20,
+        "rank" : null,
+        "top" : "Scalloped hammerhead"
+      },
+      "id" : "guided-022",
+      "initial" : {
+        "confidence" : 0.512,
+        "positionAmongAll" : 16,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Spot-tail shark"
+      },
+      "questions" : [
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.489,
+          "expectedBits" : 0.284,
+          "positionAmongAll" : 20,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Scalloped hammerhead",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.489,
+          "expectedBits" : 0.24,
+          "positionAmongAll" : 20,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Scalloped hammerhead",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Triaenodon obesus",
+      "stop" : "notRecorded",
+      "tags" : [
+        "shark"
+      ]
+    },
+    {
+      "description" : "shark with a wide strange head",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Scalloped hammerhead"
+      },
+      "id" : "guided-023",
+      "initial" : {
+        "confidence" : 0.408,
+        "positionAmongAll" : 49,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Whitetip reef shark"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.446,
+          "expectedBits" : 0.555,
+          "positionAmongAll" : 14,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spinner shark",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.446,
+          "expectedBits" : 0.281,
+          "positionAmongAll" : 4,
+          "question" : "What markings did it have?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Milk shark",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.446,
+          "expectedBits" : 0.259,
+          "positionAmongAll" : 4,
+          "question" : "What was its nose like?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Milk shark",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "In open water",
+          "confidence" : 0.508,
+          "expectedBits" : 0.176,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Scalloped hammerhead",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Longer than my arm",
+          "confidence" : 0.58,
+          "expectedBits" : 0.101,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Scalloped hammerhead",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Sphyrna lewini",
+      "stop" : "notRecorded",
+      "tags" : [
+        "shark",
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "a ray with spots flying through the water",
+      "final" : {
+        "confidence" : 0.726,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Spotted Eagle Ray"
+      },
+      "id" : "guided-024",
+      "initial" : {
+        "confidence" : 0.53,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Spotted Eagle Ray"
+      },
+      "questions" : [
+        {
+          "answer" : "Black",
+          "confidence" : 0.555,
+          "expectedBits" : 0.666,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.6,
+          "expectedBits" : 0.311,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the spots?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Flat, like a pancake",
+          "confidence" : 0.726,
+          "expectedBits" : 0.263,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.726,
+          "expectedBits" : 0.243,
+          "positionAmongAll" : 1,
+          "question" : "What was its nose like?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.726,
+          "expectedBits" : 0.157,
+          "positionAmongAll" : 1,
+          "question" : "Was there anything on its head?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Spotted Eagle Ray",
+          "topic" : "head",
+          "wrong" : false
+        }
+      ],
+      "species" : "Aetobatus narinari",
+      "stop" : "limitReached",
+      "tags" : [
+        "ray",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "yellow fish with a long nose",
+      "final" : {
+        "confidence" : 0.364,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Forcepsfish"
+      },
+      "id" : "guided-025",
+      "initial" : {
+        "confidence" : 0.373,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Forcepsfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.427,
+          "expectedBits" : 0.599,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.338,
+          "expectedBits" : 0.275,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.338,
+          "expectedBits" : 0.196,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.364,
+          "expectedBits" : 0.152,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.364,
+          "expectedBits" : 0.193,
+          "positionAmongAll" : 1,
+          "question" : "What colour were its fins?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "finColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Forcipiger flavissimus",
+      "stop" : "limitReached",
+      "tags" : [
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "bright yellow fish with black markings",
+      "final" : {
+        "confidence" : 0.401,
+        "positionAmongAll" : 148,
+        "rank" : null,
+        "top" : "Queen Angelfish"
+      },
+      "id" : "guided-026",
+      "initial" : {
+        "confidence" : 0.201,
+        "positionAmongAll" : 164,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Yellow boxfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.169,
+          "expectedBits" : 0.46,
+          "positionAmongAll" : 110,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.169,
+          "expectedBits" : 0.272,
+          "positionAmongAll" : 110,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.249,
+          "expectedBits" : 0.239,
+          "positionAmongAll" : 76,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.401,
+          "expectedBits" : 0.341,
+          "positionAmongAll" : 148,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.401,
+          "expectedBits" : 0.268,
+          "positionAmongAll" : 148,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Siganus vulpinus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "striped fish with a lot of spikes",
+      "final" : {
+        "confidence" : 0.474,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Red Lionfish"
+      },
+      "id" : "guided-027",
+      "initial" : {
+        "confidence" : 0.335,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Red Lionfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Red or pink",
+          "confidence" : 0.391,
+          "expectedBits" : 1.002,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.474,
+          "expectedBits" : 0.533,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the stripes?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.474,
+          "expectedBits" : 0.431,
+          "positionAmongAll" : 1,
+          "question" : "Which way did the stripes run?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.474,
+          "expectedBits" : 0.397,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "More than six",
+          "confidence" : 0.474,
+          "expectedBits" : 0.263,
+          "positionAmongAll" : 1,
+          "question" : "About how many stripes were there?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Pterois volitans",
+      "stop" : "limitReached",
+      "tags" : [
+        "pattern",
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "spiky fish",
+      "final" : {
+        "confidence" : 0.454,
+        "positionAmongAll" : 6,
+        "rank" : 6,
+        "top" : "Moontail bullseye"
+      },
+      "id" : "guided-028",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 29,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.344,
+          "expectedBits" : 0.852,
+          "positionAmongAll" : 13,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowfin surgeonfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.344,
+          "expectedBits" : 0.404,
+          "positionAmongAll" : 13,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowfin surgeonfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.344,
+          "expectedBits" : 0.317,
+          "positionAmongAll" : 13,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowfin surgeonfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.38,
+          "expectedBits" : 0.24,
+          "positionAmongAll" : 9,
+          "question" : "What markings did it have?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Arrowfin bigeye",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.454,
+          "expectedBits" : 0.71,
+          "positionAmongAll" : 6,
+          "question" : "What colour were the spots?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Moontail bullseye",
+          "topic" : "spotColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Diodon hystrix",
+      "stop" : "limitReached",
+      "tags" : [
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "small orange fish",
+      "final" : {
+        "confidence" : 0.512,
+        "positionAmongAll" : 10,
+        "rank" : 10,
+        "top" : "Whitespotted filefish"
+      },
+      "id" : "guided-029",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 28,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.225,
+          "expectedBits" : 0.58,
+          "positionAmongAll" : 34,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Sea goldie",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Orange",
+          "confidence" : 0.393,
+          "expectedBits" : 0.513,
+          "positionAmongAll" : 62,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Orange angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Rounded",
+          "confidence" : 0.429,
+          "expectedBits" : 0.306,
+          "positionAmongAll" : 9,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Harlequin filefish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Orange",
+          "confidence" : 0.492,
+          "expectedBits" : 0.219,
+          "positionAmongAll" : 13,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.512,
+          "expectedBits" : 0.234,
+          "positionAmongAll" : 10,
+          "question" : "What markings did it have?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Amphiprion ocellaris",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "size"
+      ]
+    },
+    {
+      "description" : "small red fish",
+      "final" : {
+        "confidence" : 0.348,
+        "positionAmongAll" : 13,
+        "rank" : null,
+        "top" : "Blackstripe coris"
+      },
+      "id" : "guided-030",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 49,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.211,
+          "expectedBits" : 0.578,
+          "positionAmongAll" : 200,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellow pigmy brotula",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.219,
+          "expectedBits" : 0.185,
+          "positionAmongAll" : 147,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Fivestripe wrasse",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.342,
+          "expectedBits" : 0.566,
+          "positionAmongAll" : 37,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Meteor perch",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.292,
+          "expectedBits" : 0.443,
+          "positionAmongAll" : 21,
+          "question" : "Which way did the stripes run?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bluehead",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "One",
+          "confidence" : 0.348,
+          "expectedBits" : 0.437,
+          "positionAmongAll" : 13,
+          "question" : "About how many stripes were there?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Blackstripe coris",
+          "topic" : "stripeCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Myripristis jacobus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "size"
+      ]
+    },
+    {
+      "description" : "small red fish with stripes",
+      "final" : {
+        "confidence" : 0.418,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Flame angel"
+      },
+      "id" : "guided-031",
+      "initial" : {
+        "confidence" : 0.188,
+        "positionAmongAll" : 37,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Fivestripe wrasse"
+      },
+      "questions" : [
+        {
+          "answer" : "Black",
+          "confidence" : 0.302,
+          "expectedBits" : 0.574,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the stripes?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Flame angel",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.364,
+          "expectedBits" : 0.396,
+          "positionAmongAll" : 1,
+          "question" : "Which way did the stripes run?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Flame angel",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Four to six",
+          "confidence" : 0.364,
+          "expectedBits" : 0.416,
+          "positionAmongAll" : 1,
+          "question" : "About how many stripes were there?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Flame angel",
+          "topic" : "stripeCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.418,
+          "expectedBits" : 0.438,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Flame angel",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.418,
+          "expectedBits" : 0.277,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Flame angel",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Centropyge loriculus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "size",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "red fish with blue dots",
+      "final" : {
+        "confidence" : 0.464,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "top" : "Rapanui sandy"
+      },
+      "id" : "guided-032",
+      "initial" : {
+        "confidence" : 0.219,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "shown" : 10,
+        "top" : "Long-barbel goatfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Rounded",
+          "confidence" : 0.433,
+          "expectedBits" : 0.346,
+          "positionAmongAll" : 5,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Harlequin filefish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.439,
+          "expectedBits" : 0.467,
+          "positionAmongAll" : 10,
+          "question" : "What shape was its body?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Pink-speckled shrimpgoby",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.439,
+          "expectedBits" : 0.339,
+          "positionAmongAll" : 10,
+          "question" : "Where were the spots?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Pink-speckled shrimpgoby",
+          "topic" : "spotPlace",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.464,
+          "expectedBits" : 0.184,
+          "positionAmongAll" : 5,
+          "question" : "About how long was it?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Rapanui sandy",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.464,
+          "expectedBits" : 0.288,
+          "positionAmongAll" : 5,
+          "question" : "What colour were its fins?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Rapanui sandy",
+          "topic" : "finColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Cephalopholis miniata",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "silver fish in a large school",
+      "final" : {
+        "confidence" : 0.48,
+        "positionAmongAll" : 31,
+        "rank" : null,
+        "top" : "Bludger"
+      },
+      "id" : "guided-033",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 234,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.256,
+          "expectedBits" : 0.601,
+          "positionAmongAll" : 139,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Slender silverbiddy",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.256,
+          "expectedBits" : 0.287,
+          "positionAmongAll" : 139,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Slender silverbiddy",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.252,
+          "expectedBits" : 0.239,
+          "positionAmongAll" : 182,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bludger",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Forked",
+          "confidence" : 0.372,
+          "expectedBits" : 0.275,
+          "positionAmongAll" : 89,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bludger",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up to the length of my arm",
+          "confidence" : 0.48,
+          "expectedBits" : 0.229,
+          "positionAmongAll" : 31,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bludger",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Caranx sexfasciatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "company"
+      ]
+    },
+    {
+      "description" : "long silver fish with big teeth",
+      "final" : {
+        "confidence" : 0.63,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Great Barracuda"
+      },
+      "id" : "guided-034",
+      "initial" : {
+        "confidence" : 0.41,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Great Barracuda"
+      },
+      "questions" : [
+        {
+          "answer" : "Longer than my arm",
+          "confidence" : 0.511,
+          "expectedBits" : 0.355,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Great Barracuda",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.538,
+          "expectedBits" : 0.253,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Great Barracuda",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.595,
+          "expectedBits" : 0.394,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the spots?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Great Barracuda",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "In open water",
+          "confidence" : 0.63,
+          "expectedBits" : 0.107,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Great Barracuda",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.63,
+          "expectedBits" : 0.19,
+          "positionAmongAll" : 1,
+          "question" : "What colour was its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Great Barracuda",
+          "topic" : "tailColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Sphyraena barracuda",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "black and white fish",
+      "final" : {
+        "confidence" : 0.518,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Whitetail dascyllus"
+      },
+      "id" : "guided-035",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 2,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.217,
+          "expectedBits" : 0.627,
+          "positionAmongAll" : 19,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Black and white snapper",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.339,
+          "expectedBits" : 0.461,
+          "positionAmongAll" : 5,
+          "question" : "What colour was its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Whitemargin unicornfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.364,
+          "expectedBits" : 0.341,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Yellowtail clownfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.476,
+          "expectedBits" : 0.562,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the stripes?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Whitetail dascyllus",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.518,
+          "expectedBits" : 0.561,
+          "positionAmongAll" : 1,
+          "question" : "Which way did the stripes run?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Whitetail dascyllus",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        }
+      ],
+      "species" : "Dascyllus aruanus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour"
+      ]
+    },
+    {
+      "description" : "black fish with white dots",
+      "final" : {
+        "confidence" : 0.493,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "top" : "Rough triggerfish"
+      },
+      "id" : "guided-036",
+      "initial" : {
+        "confidence" : 0.245,
+        "positionAmongAll" : 12,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Axilspot hogfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.31,
+          "expectedBits" : 0.509,
+          "positionAmongAll" : 8,
+          "question" : "What shape was its body?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Axilspot hogfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.31,
+          "expectedBits" : 0.339,
+          "positionAmongAll" : 8,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Axilspot hogfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.372,
+          "expectedBits" : 0.245,
+          "positionAmongAll" : 2,
+          "question" : "About how long was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Coral grouper",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "On its side",
+          "confidence" : 0.493,
+          "expectedBits" : 0.219,
+          "positionAmongAll" : 2,
+          "question" : "Where were the spots?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Rough triggerfish",
+          "topic" : "spotPlace",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.493,
+          "expectedBits" : 0.208,
+          "positionAmongAll" : 2,
+          "question" : "What colour were its fins?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Rough triggerfish",
+          "topic" : "finColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Balistoides conspicillum",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "little black fish with a white spot",
+      "final" : {
+        "confidence" : 0.523,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Threespot dascyllus"
+      },
+      "id" : "guided-037",
+      "initial" : {
+        "confidence" : 0.259,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "shown" : 10,
+        "top" : "New Guinean frogfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.322,
+          "expectedBits" : 0.601,
+          "positionAmongAll" : 4,
+          "question" : "What shape was its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "New Guinean frogfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.322,
+          "expectedBits" : 0.37,
+          "positionAmongAll" : 4,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "New Guinean frogfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "On its side",
+          "confidence" : 0.467,
+          "expectedBits" : 0.288,
+          "positionAmongAll" : 1,
+          "question" : "Where were the spots?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Threespot dascyllus",
+          "topic" : "spotPlace",
+          "wrong" : false
+        },
+        {
+          "answer" : "A few",
+          "confidence" : 0.483,
+          "expectedBits" : 0.13,
+          "positionAmongAll" : 1,
+          "question" : "About how many spots were there?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Threespot dascyllus",
+          "topic" : "spotCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "In a group",
+          "confidence" : 0.523,
+          "expectedBits" : 0.11,
+          "positionAmongAll" : 1,
+          "question" : "Was it alone?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Threespot dascyllus",
+          "topic" : "company",
+          "wrong" : false
+        }
+      ],
+      "species" : "Dascyllus trimaculatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "striped fish in a group",
+      "final" : {
+        "confidence" : 0.467,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Sixbar angelfish"
+      },
+      "id" : "guided-038",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 182,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.2,
+          "expectedBits" : 0.875,
+          "positionAmongAll" : 45,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Red Lionfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.31,
+          "expectedBits" : 0.638,
+          "positionAmongAll" : 26,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spanish flag snapper",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.31,
+          "expectedBits" : 0.557,
+          "positionAmongAll" : 13,
+          "question" : "Which way did the stripes run?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spanish flag snapper",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Four to six",
+          "confidence" : 0.417,
+          "expectedBits" : 0.53,
+          "positionAmongAll" : 4,
+          "question" : "About how many stripes were there?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Sixbar angelfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.467,
+          "expectedBits" : 0.404,
+          "positionAmongAll" : 4,
+          "question" : "What shape was its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Sixbar angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Abudefduf saxatilis",
+      "stop" : "limitReached",
+      "tags" : [
+        "pattern",
+        "company"
+      ]
+    },
+    {
+      "description" : "black and yellow striped fish",
+      "final" : {
+        "confidence" : 0.512,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Banded butterflyfish"
+      },
+      "id" : "guided-039",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 7,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.251,
+          "expectedBits" : 0.87,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Blackstripe cardinalfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.314,
+          "expectedBits" : 0.507,
+          "positionAmongAll" : 1,
+          "question" : "Which way did the stripes run?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Moorish idol",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Two or three",
+          "confidence" : 0.305,
+          "expectedBits" : 0.54,
+          "positionAmongAll" : 16,
+          "question" : "About how many stripes were there?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Blackstripe cardinalfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.364,
+          "expectedBits" : 0.454,
+          "positionAmongAll" : 12,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Blackstripe cardinalfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.512,
+          "expectedBits" : 0.42,
+          "positionAmongAll" : 4,
+          "question" : "What colour was its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Banded butterflyfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Zanclus cornutus",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "fish with stripes and a long fin trailing from its back",
+      "final" : {
+        "confidence" : 0.583,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "top" : "Sulawesi fangblenny"
+      },
+      "id" : "guided-040",
+      "initial" : {
+        "confidence" : 0.399,
+        "positionAmongAll" : 146,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Twin fangblenny"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.428,
+          "expectedBits" : 1.01,
+          "positionAmongAll" : 87,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Redbreasted wrasse",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up and down",
+          "confidence" : 0.478,
+          "expectedBits" : 0.554,
+          "positionAmongAll" : 38,
+          "question" : "Which way did the stripes run?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Redbreasted wrasse",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.517,
+          "expectedBits" : 0.585,
+          "positionAmongAll" : 19,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Redbreasted wrasse",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Two or three",
+          "confidence" : 0.583,
+          "expectedBits" : 0.398,
+          "positionAmongAll" : 5,
+          "question" : "About how many stripes were there?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Sulawesi fangblenny",
+          "topic" : "stripeCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.583,
+          "expectedBits" : 0.294,
+          "positionAmongAll" : 5,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Sulawesi fangblenny",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Heniochus acuminatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "pattern",
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "big fish with a bump on its head",
+      "final" : {
+        "confidence" : 0.566,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Humphead wrasse"
+      },
+      "id" : "guided-041",
+      "initial" : {
+        "confidence" : 0.46,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Humphead wrasse"
+      },
+      "questions" : [
+        {
+          "answer" : "Green",
+          "confidence" : 0.524,
+          "expectedBits" : 0.759,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.565,
+          "expectedBits" : 0.412,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Rounded",
+          "confidence" : 0.64,
+          "expectedBits" : 0.325,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.566,
+          "expectedBits" : 0.136,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Short or blunt",
+          "confidence" : 0.566,
+          "expectedBits" : 0.116,
+          "positionAmongAll" : 1,
+          "question" : "What was its nose like?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Cheilinus undulatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "anatomy",
+        "size"
+      ]
+    },
+    {
+      "description" : "big fish with a bump on its head",
+      "final" : {
+        "confidence" : 0.579,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "top" : "Clown coris"
+      },
+      "id" : "guided-042",
+      "initial" : {
+        "confidence" : 0.46,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "shown" : 10,
+        "top" : "Humphead wrasse"
+      },
+      "questions" : [
+        {
+          "answer" : "Green",
+          "confidence" : 0.524,
+          "expectedBits" : 0.759,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.565,
+          "expectedBits" : 0.412,
+          "positionAmongAll" : 3,
+          "question" : "What shape was its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.565,
+          "expectedBits" : 0.325,
+          "positionAmongAll" : 3,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Humphead wrasse",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.57,
+          "expectedBits" : 0.175,
+          "positionAmongAll" : 2,
+          "question" : "What markings did it have?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Clown coris",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.579,
+          "expectedBits" : 0.111,
+          "positionAmongAll" : 2,
+          "question" : "Where was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Clown coris",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Bolbometopon muricatum",
+      "stop" : "notRecorded",
+      "tags" : [
+        "anatomy",
+        "size"
+      ]
+    },
+    {
+      "description" : "blue angelfish with yellow",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "top" : "Yellowface angelfish"
+      },
+      "id" : "guided-043",
+      "initial" : {
+        "confidence" : 0.499,
+        "positionAmongAll" : 10,
+        "rank" : 10,
+        "shown" : 10,
+        "top" : "Queen Angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.58,
+          "expectedBits" : 0.793,
+          "positionAmongAll" : 7,
+          "question" : "What colour was its tail?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.58,
+          "expectedBits" : 0.402,
+          "positionAmongAll" : 12,
+          "question" : "What colour was its head?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowface angelfish",
+          "topic" : "headColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.328,
+          "positionAmongAll" : 12,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowface angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.58,
+          "expectedBits" : 0.221,
+          "positionAmongAll" : 9,
+          "question" : "What markings did it have?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Yellowface angelfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.58,
+          "expectedBits" : 0.58,
+          "positionAmongAll" : 5,
+          "question" : "What colour were the stripes?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Yellowface angelfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Pomacanthus imperator",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "colour"
+      ]
+    },
+    {
+      "description" : "angelfish",
+      "final" : {
+        "confidence" : 0.551,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Bluespotted angelfish"
+      },
+      "id" : "guided-044",
+      "initial" : {
+        "confidence" : 0.416,
+        "positionAmongAll" : 29,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.409,
+          "expectedBits" : 1.156,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.511,
+          "expectedBits" : 0.625,
+          "positionAmongAll" : 1,
+          "question" : "What colour was its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Gray angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.511,
+          "expectedBits" : 0.367,
+          "positionAmongAll" : 1,
+          "question" : "What colour were its fins?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Gray angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.478,
+          "expectedBits" : 0.202,
+          "positionAmongAll" : 5,
+          "question" : "What markings did it have?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Bluespotted angelfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Straight across",
+          "confidence" : 0.551,
+          "expectedBits" : 0.187,
+          "positionAmongAll" : 4,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Bluespotted angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Pomacanthus arcuatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "ambiguous"
+      ]
+    },
+    {
+      "description" : "dark angelfish",
+      "final" : {
+        "confidence" : 0.465,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "French Angelfish"
+      },
+      "id" : "guided-045",
+      "initial" : {
+        "confidence" : 0.435,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "French Angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Black",
+          "confidence" : 0.532,
+          "expectedBits" : 0.591,
+          "positionAmongAll" : 3,
+          "question" : "What colour was its tail?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Semicircle angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.561,
+          "expectedBits" : 0.456,
+          "positionAmongAll" : 1,
+          "question" : "What colour was its head?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "French Angelfish",
+          "topic" : "headColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.561,
+          "expectedBits" : 0.277,
+          "positionAmongAll" : 1,
+          "question" : "What colour were its fins?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "French Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.64,
+          "expectedBits" : 0.185,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Vanderloos angelfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Rounded",
+          "confidence" : 0.465,
+          "expectedBits" : 0.142,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "French Angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Pomacanthus paru",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "colour"
+      ]
+    },
+    {
+      "description" : "angelfish, yellow and black",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Bicolor angelfish"
+      },
+      "id" : "guided-046",
+      "initial" : {
+        "confidence" : 0.463,
+        "positionAmongAll" : 16,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "French Angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.607,
+          "expectedBits" : 0.811,
+          "positionAmongAll" : 11,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.58,
+          "expectedBits" : 0.576,
+          "positionAmongAll" : 2,
+          "question" : "What colour was its head?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Orangeback angelfish",
+          "topic" : "headColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.373,
+          "positionAmongAll" : 2,
+          "question" : "What colour were its fins?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Orangeback angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.58,
+          "expectedBits" : 0.278,
+          "positionAmongAll" : 4,
+          "question" : "What markings did it have?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.186,
+          "positionAmongAll" : 4,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Holacanthus tricolor",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "colour"
+      ]
+    },
+    {
+      "description" : "butterflyfish with a spot",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 6,
+        "rank" : 6,
+        "top" : "Pacific double-saddle butterflyfish"
+      },
+      "id" : "guided-047",
+      "initial" : {
+        "confidence" : 0.43,
+        "positionAmongAll" : 19,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Spotband butterflyfish"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.471,
+          "expectedBits" : 1.021,
+          "positionAmongAll" : 23,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "On or near the tail",
+          "confidence" : 0.574,
+          "expectedBits" : 0.401,
+          "positionAmongAll" : 6,
+          "question" : "Where were the spots?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "spotPlace",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.58,
+          "expectedBits" : 0.215,
+          "positionAmongAll" : 6,
+          "question" : "What colour were the spots?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.161,
+          "positionAmongAll" : 6,
+          "question" : "What colour were its fins?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.58,
+          "expectedBits" : 0.149,
+          "positionAmongAll" : 6,
+          "question" : "What colour was its tail?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Chaetodon capistratus",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "butterflyfish",
+      "final" : {
+        "confidence" : 0.533,
+        "positionAmongAll" : 32,
+        "rank" : null,
+        "top" : "Mertens' Butterflyfish"
+      },
+      "id" : "guided-048",
+      "initial" : {
+        "confidence" : 0.393,
+        "positionAmongAll" : 32,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Pennant coralfish"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.438,
+          "expectedBits" : 0.854,
+          "positionAmongAll" : 44,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.438,
+          "expectedBits" : 0.431,
+          "positionAmongAll" : 44,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.464,
+          "expectedBits" : 0.192,
+          "positionAmongAll" : 40,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.533,
+          "expectedBits" : 0.466,
+          "positionAmongAll" : 32,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Mertens' Butterflyfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.533,
+          "expectedBits" : 0.367,
+          "positionAmongAll" : 32,
+          "question" : "About how many stripes were there?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Mertens' Butterflyfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Chaetodon auriga",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "ambiguous"
+      ]
+    },
+    {
+      "description" : "surgeonfish",
+      "final" : {
+        "confidence" : 0.351,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Powderblue surgeonfish"
+      },
+      "id" : "guided-049",
+      "initial" : {
+        "confidence" : 0.418,
+        "positionAmongAll" : 33,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Yellowfin surgeonfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.467,
+          "expectedBits" : 0.822,
+          "positionAmongAll" : 6,
+          "question" : "What was the main colour of its body?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Atlantic Blue Tang",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.577,
+          "expectedBits" : 0.875,
+          "positionAmongAll" : 1,
+          "question" : "What colour was its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Powderblue surgeonfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.64,
+          "expectedBits" : 0.359,
+          "positionAmongAll" : 2,
+          "question" : "What colour were its fins?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Yellowfin surgeonfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.529,
+          "expectedBits" : 0.225,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Powderblue surgeonfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "No",
+          "confidence" : 0.351,
+          "expectedBits" : 0.163,
+          "positionAmongAll" : 1,
+          "question" : "Did it have long spines?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Powderblue surgeonfish",
+          "topic" : "spines",
+          "wrong" : false
+        }
+      ],
+      "species" : "Acanthurus leucosternon",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "ambiguous"
+      ]
+    },
+    {
+      "description" : "yellow fish in a school with stripes",
+      "final" : {
+        "confidence" : 0.483,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Diagonal butterflyfish"
+      },
+      "id" : "guided-050",
+      "initial" : {
+        "confidence" : 0.218,
+        "positionAmongAll" : 21,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Chinamanfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.32,
+          "expectedBits" : 0.646,
+          "positionAmongAll" : 13,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Golden African snapper",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.47,
+          "expectedBits" : 0.429,
+          "positionAmongAll" : 4,
+          "question" : "What colour was its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Vermilion snapper",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Slanted",
+          "confidence" : 0.472,
+          "expectedBits" : 0.498,
+          "positionAmongAll" : 6,
+          "question" : "Which way did the stripes run?",
+          "rank" : 6,
+          "shown" : 10,
+          "top" : "Bigeye snapper",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.458,
+          "expectedBits" : 0.407,
+          "positionAmongAll" : 2,
+          "question" : "What shape was its body?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Yellowbanded sweetlips",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "More than six",
+          "confidence" : 0.483,
+          "expectedBits" : 0.272,
+          "positionAmongAll" : 3,
+          "question" : "About how many stripes were there?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Diagonal butterflyfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Haemulon flavolineatum",
+      "stop" : "limitReached",
+      "tags" : [
+        "colour",
+        "pattern"
+      ]
+    },
+    {
+      "description" : "fish with whiskers digging in the sand",
+      "final" : {
+        "confidence" : 0.64,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Yellowstripe goatfish"
+      },
+      "id" : "guided-051",
+      "initial" : {
+        "confidence" : 0.473,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "shown" : 10,
+        "top" : "Yellowstripe goatfish"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.495,
+          "expectedBits" : 0.792,
+          "positionAmongAll" : 4,
+          "question" : "What was the main colour of its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Japanese goatfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.536,
+          "expectedBits" : 0.142,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Yellowstripe goatfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.58,
+          "expectedBits" : 0.519,
+          "positionAmongAll" : 2,
+          "question" : "What colour were the stripes?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Yellowstripe goatfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Along the body",
+          "confidence" : 0.58,
+          "expectedBits" : 0.473,
+          "positionAmongAll" : 2,
+          "question" : "Which way did the stripes run?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Yellowstripe goatfish",
+          "topic" : "stripeDirection",
+          "wrong" : false
+        },
+        {
+          "answer" : "One",
+          "confidence" : 0.64,
+          "expectedBits" : 0.369,
+          "positionAmongAll" : 4,
+          "question" : "About how many stripes were there?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Yellowstripe goatfish",
+          "topic" : "stripeCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Mulloidichthys vanicolensis",
+      "stop" : "limitReached",
+      "tags" : [
+        "anatomy",
+        "behaviour"
+      ]
+    },
+    {
+      "description" : "tiny colourful fish crawling on the reef",
+      "final" : {
+        "confidence" : 0.318,
+        "positionAmongAll" : 112,
+        "rank" : null,
+        "top" : "Colin's fairygoby"
+      },
+      "id" : "guided-052",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 310,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.183,
+          "expectedBits" : 0.81,
+          "positionAmongAll" : 50,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Waite's splitfin",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.183,
+          "expectedBits" : 0.488,
+          "positionAmongAll" : 50,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Waite's splitfin",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.242,
+          "expectedBits" : 0.395,
+          "positionAmongAll" : 248,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Waite's splitfin",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.283,
+          "expectedBits" : 0.235,
+          "positionAmongAll" : 175,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Colin's fairygoby",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.318,
+          "expectedBits" : 0.76,
+          "positionAmongAll" : 112,
+          "question" : "What colour were the stripes?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Colin's fairygoby",
+          "topic" : "stripeColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Synchiropus splendidus",
+      "stop" : "limitReached",
+      "tags" : [
+        "behaviour",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "tiny fish hovering over the sand, half white half red",
+      "final" : {
+        "confidence" : 0.407,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Fire goby"
+      },
+      "id" : "guided-053",
+      "initial" : {
+        "confidence" : 0.361,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Fire goby"
+      },
+      "questions" : [
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.407,
+          "expectedBits" : 0.328,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Fire goby",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.407,
+          "expectedBits" : 0.175,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Fire goby",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Nemateleotris magnifica",
+      "stop" : "notRecorded",
+      "tags" : [
+        "colour",
+        "behaviour"
+      ]
+    },
+    {
+      "description" : "thin blue fish hovering in a pair",
+      "final" : {
+        "confidence" : 0.325,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Hovering goby"
+      },
+      "id" : "guided-054",
+      "initial" : {
+        "confidence" : 0.346,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "shown" : 10,
+        "top" : "Blue blanquillo"
+      },
+      "questions" : [
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.346,
+          "expectedBits" : 0.215,
+          "positionAmongAll" : 5,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Blue blanquillo",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.261,
+          "expectedBits" : 0.194,
+          "positionAmongAll" : 5,
+          "question" : "What markings did it have?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Blue blanquillo",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Shorter than my hand",
+          "confidence" : 0.325,
+          "expectedBits" : 0.165,
+          "positionAmongAll" : 3,
+          "question" : "About how long was it?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Hovering goby",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Ptereleotris evides",
+      "stop" : "notRecorded",
+      "tags" : [
+        "colour",
+        "behaviour"
+      ]
+    },
+    {
+      "description" : "small box shaped fish",
+      "final" : {
+        "confidence" : 0.476,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Longhorn cowfish"
+      },
+      "id" : "guided-055",
+      "initial" : {
+        "confidence" : 0.213,
+        "positionAmongAll" : 16,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Yellow boxfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.267,
+          "expectedBits" : 0.827,
+          "positionAmongAll" : 13,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellow boxfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.299,
+          "expectedBits" : 0.28,
+          "positionAmongAll" : 8,
+          "question" : "What markings did it have?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Yellow boxfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.369,
+          "expectedBits" : 0.545,
+          "positionAmongAll" : 5,
+          "question" : "What colour were the spots?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Yellow boxfish",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.369,
+          "expectedBits" : 0.297,
+          "positionAmongAll" : 5,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Yellow boxfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Horns",
+          "confidence" : 0.476,
+          "expectedBits" : 0.124,
+          "positionAmongAll" : 1,
+          "question" : "Was there anything on its head?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Longhorn cowfish",
+          "topic" : "head",
+          "wrong" : false
+        }
+      ],
+      "species" : "Lactoria cornuta",
+      "stop" : "limitReached",
+      "tags" : [
+        "shape"
+      ]
+    },
+    {
+      "description" : "small puffer",
+      "final" : {
+        "confidence" : 0.609,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Valentin's sharpnose puffer"
+      },
+      "id" : "guided-056",
+      "initial" : {
+        "confidence" : 0.452,
+        "positionAmongAll" : 25,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Bennett's sharpnose puffer"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.494,
+          "expectedBits" : 0.557,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Valentin's sharpnose puffer",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.518,
+          "expectedBits" : 0.189,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Valentin's sharpnose puffer",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.557,
+          "expectedBits" : 0.454,
+          "positionAmongAll" : 1,
+          "question" : "What colour were the stripes?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Valentin's sharpnose puffer",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Four to six",
+          "confidence" : 0.609,
+          "expectedBits" : 0.189,
+          "positionAmongAll" : 1,
+          "question" : "About how many stripes were there?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Valentin's sharpnose puffer",
+          "topic" : "stripeCount",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.609,
+          "expectedBits" : 0.194,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Valentin's sharpnose puffer",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Canthigaster valentini",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "size"
+      ]
+    },
+    {
+      "description" : "triggerfish on the sand",
+      "final" : {
+        "confidence" : 0.591,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Grey triggerfish"
+      },
+      "id" : "guided-057",
+      "initial" : {
+        "confidence" : 0.476,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "shown" : 10,
+        "top" : "Titan triggerfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.509,
+          "expectedBits" : 0.814,
+          "positionAmongAll" : 9,
+          "question" : "What was the main colour of its body?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Grey triggerfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.509,
+          "expectedBits" : 0.236,
+          "positionAmongAll" : 9,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Grey triggerfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.532,
+          "expectedBits" : 0.202,
+          "positionAmongAll" : 7,
+          "question" : "What markings did it have?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Grey triggerfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.591,
+          "expectedBits" : 0.578,
+          "positionAmongAll" : 4,
+          "question" : "What colour were the stripes?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Grey triggerfish",
+          "topic" : "stripeColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.591,
+          "expectedBits" : 0.34,
+          "positionAmongAll" : 4,
+          "question" : "What colour was its tail?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Grey triggerfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Rhinecanthus aculeatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "group",
+        "habitat"
+      ]
+    },
+    {
+      "description" : "fish lying on the sand like a lizard",
+      "final" : {
+        "confidence" : 0.594,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "top" : "Inshore lizardfish"
+      },
+      "id" : "guided-058",
+      "initial" : {
+        "confidence" : 0.511,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "shown" : 10,
+        "top" : "Atlantic lizardfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.532,
+          "expectedBits" : 0.856,
+          "positionAmongAll" : 4,
+          "question" : "What was the main colour of its body?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Inshore lizardfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.594,
+          "expectedBits" : 0.279,
+          "positionAmongAll" : 2,
+          "question" : "What markings did it have?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Inshore lizardfish",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Synodus variegatus",
+      "stop" : "notRecorded",
+      "tags" : [
+        "group",
+        "behaviour"
+      ]
+    },
+    {
+      "description" : "small creature with long antennae",
+      "final" : {
+        "confidence" : 0.496,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "top" : "Brown spiny lobster"
+      },
+      "id" : "guided-059",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 25,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0,
+          "expectedBits" : 0.882,
+          "positionAmongAll" : 25,
+          "question" : "Which was it most like?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Brown",
+          "confidence" : 0.391,
+          "expectedBits" : 0.736,
+          "positionAmongAll" : 49,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Small European locust lobster",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Spots",
+          "confidence" : 0.424,
+          "expectedBits" : 0.167,
+          "positionAmongAll" : 21,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Small European locust lobster",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.383,
+          "expectedBits" : 0.432,
+          "positionAmongAll" : 5,
+          "question" : "What colour were the spots?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Pronghorn spiny lobster",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Legs or claws",
+          "confidence" : 0.496,
+          "expectedBits" : 0.183,
+          "positionAmongAll" : 5,
+          "question" : "What did you notice about its body?",
+          "rank" : 5,
+          "shown" : 10,
+          "top" : "Brown spiny lobster",
+          "topic" : "bodyPlan",
+          "wrong" : false
+        }
+      ],
+      "species" : "Panulirus argus",
+      "stop" : "limitReached",
+      "tags" : [
+        "nonfish",
+        "anatomy"
+      ]
+    },
+    {
+      "description" : "a sea turtle",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Hawksbill turtle"
+      },
+      "id" : "guided-060",
+      "initial" : {
+        "confidence" : 0.479,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "shown" : 7,
+        "top" : "Green Sea Turtle"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.502,
+          "expectedBits" : 0.53,
+          "positionAmongAll" : 4,
+          "question" : "What was the main colour of its body?",
+          "rank" : 4,
+          "shown" : 7,
+          "top" : "Green Sea Turtle",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.521,
+          "expectedBits" : 0.212,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 7,
+          "top" : "Green Sea Turtle",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Up to the length of my arm",
+          "confidence" : 0.58,
+          "expectedBits" : 0.111,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 7,
+          "top" : "Hawksbill turtle",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Eretmochelys imbricata",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish",
+        "group"
+      ]
+    },
+    {
+      "description" : "a turtle eating seagrass",
+      "final" : {
+        "confidence" : 0.621,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Green Sea Turtle"
+      },
+      "id" : "guided-061",
+      "initial" : {
+        "confidence" : 0.522,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 7,
+        "top" : "Green Sea Turtle"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.543,
+          "expectedBits" : 0.509,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 7,
+          "top" : "Green Sea Turtle",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.543,
+          "expectedBits" : 0.174,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 7,
+          "top" : "Green Sea Turtle",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Longer than my arm",
+          "confidence" : 0.621,
+          "expectedBits" : 0.092,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 7,
+          "top" : "Green Sea Turtle",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Chelonia mydas",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish",
+        "group"
+      ]
+    },
+    {
+      "description" : "octopus",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "top" : "Horned octopus"
+      },
+      "id" : "guided-062",
+      "initial" : {
+        "confidence" : 0.475,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "shown" : 10,
+        "top" : "Common octopus"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.498,
+          "expectedBits" : 0.652,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "White-spotted octopus",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.541,
+          "expectedBits" : 0.264,
+          "positionAmongAll" : 2,
+          "question" : "About how long was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Horned octopus",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.541,
+          "expectedBits" : 0.269,
+          "positionAmongAll" : 2,
+          "question" : "What markings did it have?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Horned octopus",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Alone",
+          "confidence" : 0.578,
+          "expectedBits" : 0.113,
+          "positionAmongAll" : 2,
+          "question" : "Was it alone?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Horned octopus",
+          "topic" : "company",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the reef",
+          "confidence" : 0.58,
+          "expectedBits" : 0.104,
+          "positionAmongAll" : 2,
+          "question" : "Where was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Horned octopus",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Octopus cyanea",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "a jellyfish",
+      "final" : {
+        "confidence" : 0.56,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Moon jelly"
+      },
+      "id" : "guided-063",
+      "initial" : {
+        "confidence" : 0.481,
+        "positionAmongAll" : 2,
+        "rank" : 2,
+        "shown" : 5,
+        "top" : "Purplestriped jelly"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.519,
+          "expectedBits" : 0.483,
+          "positionAmongAll" : 1,
+          "question" : "What was the main colour of its body?",
+          "rank" : 1,
+          "shown" : 5,
+          "top" : "Moon jelly",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "In open water",
+          "confidence" : 0.56,
+          "expectedBits" : 0.099,
+          "positionAmongAll" : 1,
+          "question" : "Where was it?",
+          "rank" : 1,
+          "shown" : 5,
+          "top" : "Moon jelly",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Aurelia aurita",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish",
+        "group"
+      ]
+    },
+    {
+      "description" : "a black sausage thing lying on the sand",
+      "final" : {
+        "confidence" : 0.295,
+        "positionAmongAll" : 4,
+        "rank" : 4,
+        "top" : "Tubular sea cucumber"
+      },
+      "id" : "guided-064",
+      "initial" : {
+        "confidence" : 0.318,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "shown" : 10,
+        "top" : "Tubular sea cucumber"
+      },
+      "questions" : [
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0.323,
+          "expectedBits" : 1.103,
+          "positionAmongAll" : 2,
+          "question" : "Which was it most like?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Tubular sea cucumber",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.347,
+          "expectedBits" : 0.236,
+          "positionAmongAll" : 3,
+          "question" : "What markings did it have?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "White threads fish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "None of these",
+          "confidence" : 0.347,
+          "expectedBits" : 0.35,
+          "positionAmongAll" : 3,
+          "question" : "What did you notice about its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "White threads fish",
+          "topic" : "bodyPlan",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.295,
+          "expectedBits" : 0.116,
+          "positionAmongAll" : 4,
+          "question" : "About how long was it?",
+          "rank" : 4,
+          "shown" : 10,
+          "top" : "Tubular sea cucumber",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Holothuria atra",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "big shell on the sand",
+      "final" : {
+        "confidence" : 0.491,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Pink conch"
+      },
+      "id" : "guided-065",
+      "initial" : {
+        "confidence" : 0.372,
+        "positionAmongAll" : 11,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Green Sea Turtle"
+      },
+      "questions" : [
+        {
+          "answer" : "Brown",
+          "confidence" : 0.4,
+          "expectedBits" : 0.745,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Green Sea Turtle",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.429,
+          "expectedBits" : 0.189,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Pink conch",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Something with a shell, legs or arms, or a soft body",
+          "confidence" : 0.434,
+          "expectedBits" : 0.202,
+          "positionAmongAll" : 1,
+          "question" : "Which was it most like?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Pink conch",
+          "topic" : "animal",
+          "wrong" : false
+        },
+        {
+          "answer" : "Crawling or walking",
+          "confidence" : 0.491,
+          "expectedBits" : 0.096,
+          "positionAmongAll" : 1,
+          "question" : "What was it doing?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Pink conch",
+          "topic" : "activity",
+          "wrong" : false
+        }
+      ],
+      "species" : "Aliger gigas",
+      "stop" : "notRecorded",
+      "tags" : [
+        "nonfish"
+      ]
+    },
+    {
+      "description" : "seahorse",
+      "final" : {
+        "confidence" : 0.64,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Slender seahorse"
+      },
+      "id" : "guided-066",
+      "initial" : {
+        "confidence" : 0.458,
+        "positionAmongAll" : 5,
+        "rank" : 5,
+        "shown" : 10,
+        "top" : "Lined seahorse"
+      },
+      "questions" : [
+        {
+          "answer" : "Yellow",
+          "confidence" : 0.503,
+          "expectedBits" : 0.508,
+          "positionAmongAll" : 9,
+          "question" : "What was the main colour of its body?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Spotted seahorse",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.514,
+          "expectedBits" : 0.303,
+          "positionAmongAll" : 2,
+          "question" : "What markings did it have?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Short-snouted seahorse",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "No",
+          "confidence" : 0.514,
+          "expectedBits" : 0.163,
+          "positionAmongAll" : 2,
+          "question" : "Did it have long spines?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Short-snouted seahorse",
+          "topic" : "spines",
+          "wrong" : false
+        },
+        {
+          "answer" : "In seagrass",
+          "confidence" : 0.55,
+          "expectedBits" : 0.14,
+          "positionAmongAll" : 2,
+          "question" : "Where was it?",
+          "rank" : 2,
+          "shown" : 10,
+          "top" : "Short-snouted seahorse",
+          "topic" : "place",
+          "wrong" : false
+        },
+        {
+          "answer" : "Like a tube",
+          "confidence" : 0.64,
+          "expectedBits" : 0.142,
+          "positionAmongAll" : 1,
+          "question" : "What was its nose like?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Slender seahorse",
+          "topic" : "snout",
+          "wrong" : false
+        }
+      ],
+      "species" : "Hippocampus reidi",
+      "stop" : "notRecorded",
+      "tags" : [
+        "group",
+        "sparse"
+      ]
+    },
+    {
+      "description" : "blue fish with a yellow tail, I couldn't see the head",
+      "final" : {
+        "confidence" : 0.571,
+        "positionAmongAll" : 12,
+        "rank" : null,
+        "top" : "Blackeye thicklip"
+      },
+      "id" : "guided-067",
+      "initial" : {
+        "confidence" : 0.325,
+        "positionAmongAll" : 9,
+        "rank" : 9,
+        "shown" : 10,
+        "top" : "Yellowface angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.383,
+          "expectedBits" : 0.368,
+          "positionAmongAll" : 9,
+          "question" : "What shape was its body?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Yellowface angelfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.448,
+          "expectedBits" : 0.315,
+          "positionAmongAll" : 10,
+          "question" : "What colour were its fins?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Yellowback anthias",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.554,
+          "expectedBits" : 0.258,
+          "positionAmongAll" : 7,
+          "question" : "What markings did it have?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Mackerel scad",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Straight across",
+          "confidence" : 0.58,
+          "expectedBits" : 0.238,
+          "positionAmongAll" : 19,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.571,
+          "expectedBits" : 0.17,
+          "positionAmongAll" : 12,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Blackeye thicklip",
+          "topic" : "size",
+          "wrong" : false
+        }
+      ],
+      "species" : "Paracanthurus hepatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "unseen"
+      ]
+    },
+    {
+      "description" : "blue fish",
+      "final" : {
+        "confidence" : 0,
+        "positionAmongAll" : 46,
+        "rank" : null,
+        "top" : "none"
+      },
+      "id" : "guided-068",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 46,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Not sure",
+          "confidence" : 0,
+          "expectedBits" : 0.591,
+          "positionAmongAll" : 46,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0,
+          "expectedBits" : 0.23,
+          "positionAmongAll" : 46,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0,
+          "expectedBits" : 0.229,
+          "positionAmongAll" : 46,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Paracanthurus hepatus",
+      "stop" : "repeatedNotSure",
+      "tags" : [
+        "notsure"
+      ]
+    },
+    {
+      "description" : "angelfish",
+      "final" : {
+        "confidence" : 0.409,
+        "positionAmongAll" : 3,
+        "rank" : 3,
+        "top" : "Queen Angelfish"
+      },
+      "id" : "guided-069",
+      "initial" : {
+        "confidence" : 0.416,
+        "positionAmongAll" : 29,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Angelfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.409,
+          "expectedBits" : 1.156,
+          "positionAmongAll" : 3,
+          "question" : "What was the main colour of its body?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.409,
+          "expectedBits" : 0.625,
+          "positionAmongAll" : 3,
+          "question" : "What colour was its tail?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.409,
+          "expectedBits" : 0.362,
+          "positionAmongAll" : 3,
+          "question" : "What colour were its fins?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.409,
+          "expectedBits" : 0.352,
+          "positionAmongAll" : 3,
+          "question" : "What colour was its head?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "headColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Pomacanthus arcuatus",
+      "stop" : "repeatedNotSure",
+      "tags" : [
+        "notsure",
+        "partial"
+      ]
+    },
+    {
+      "description" : "black and white fish",
+      "final" : {
+        "confidence" : 0.168,
+        "positionAmongAll" : 12,
+        "rank" : null,
+        "top" : "Honeyhead damsel"
+      },
+      "id" : "guided-070",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 2,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Not sure",
+          "confidence" : 0,
+          "expectedBits" : 0.627,
+          "positionAmongAll" : 2,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 0,
+          "top" : "none",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Shorter than my hand",
+          "confidence" : 0.168,
+          "expectedBits" : 0.229,
+          "positionAmongAll" : 12,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Honeyhead damsel",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.168,
+          "expectedBits" : 0.295,
+          "positionAmongAll" : 12,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Honeyhead damsel",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.168,
+          "expectedBits" : 0.213,
+          "positionAmongAll" : 12,
+          "question" : "What markings did it have?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Honeyhead damsel",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.168,
+          "expectedBits" : 0.134,
+          "positionAmongAll" : 12,
+          "question" : "Where was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Honeyhead damsel",
+          "topic" : "place",
+          "wrong" : false
+        }
+      ],
+      "species" : "Dascyllus aruanus",
+      "stop" : "notRecorded",
+      "tags" : [
+        "partial"
+      ]
+    },
+    {
+      "description" : "blue fish with a yellow tail",
+      "final" : {
+        "confidence" : 0.612,
+        "positionAmongAll" : 29,
+        "rank" : null,
+        "top" : "Bicolor angelfish"
+      },
+      "id" : "guided-071",
+      "initial" : {
+        "confidence" : 0.33,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Palette surgeonfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.388,
+          "expectedBits" : 0.38,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Palette surgeonfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Blue or purple",
+          "confidence" : 0.43,
+          "expectedBits" : 0.35,
+          "positionAmongAll" : 7,
+          "question" : "What colour were its fins?",
+          "rank" : 7,
+          "shown" : 10,
+          "top" : "Queen Angelfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Shorter than my hand",
+          "confidence" : 0.479,
+          "expectedBits" : 0.241,
+          "positionAmongAll" : 15,
+          "question" : "About how long was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Yellowback anthias",
+          "topic" : "size",
+          "wrong" : true
+        },
+        {
+          "answer" : "Patches or blotches",
+          "confidence" : 0.549,
+          "expectedBits" : 0.246,
+          "positionAmongAll" : 10,
+          "question" : "What markings did it have?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Straight across",
+          "confidence" : 0.612,
+          "expectedBits" : 0.202,
+          "positionAmongAll" : 29,
+          "question" : "What shape was the end of its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Bicolor angelfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        }
+      ],
+      "species" : "Paracanthurus hepatus",
+      "stop" : "limitReached",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "small orange fish",
+      "final" : {
+        "confidence" : 0.512,
+        "positionAmongAll" : 10,
+        "rank" : 10,
+        "top" : "Whitespotted filefish"
+      },
+      "id" : "guided-072",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 28,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.225,
+          "expectedBits" : 0.58,
+          "positionAmongAll" : 34,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Sea goldie",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Orange",
+          "confidence" : 0.393,
+          "expectedBits" : 0.513,
+          "positionAmongAll" : 62,
+          "question" : "What colour was its tail?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Orange angelfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Rounded",
+          "confidence" : 0.429,
+          "expectedBits" : 0.306,
+          "positionAmongAll" : 9,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Harlequin filefish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Orange",
+          "confidence" : 0.492,
+          "expectedBits" : 0.219,
+          "positionAmongAll" : 13,
+          "question" : "What colour were its fins?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Stripes or bars",
+          "confidence" : 0.512,
+          "expectedBits" : 0.234,
+          "positionAmongAll" : 10,
+          "question" : "What markings did it have?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Whitespotted filefish",
+          "topic" : "markings",
+          "wrong" : false
+        }
+      ],
+      "species" : "Amphiprion ocellaris",
+      "stop" : "limitReached",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "big shark with spots",
+      "final" : {
+        "confidence" : 0.58,
+        "positionAmongAll" : 15,
+        "rank" : null,
+        "top" : "Atlantic sharpnose shark"
+      },
+      "id" : "guided-073",
+      "initial" : {
+        "confidence" : 0.525,
+        "positionAmongAll" : 45,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Oceanic whitetip shark"
+      },
+      "questions" : [
+        {
+          "answer" : "Grey or silver",
+          "confidence" : 0.552,
+          "expectedBits" : 0.538,
+          "positionAmongAll" : 59,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spot-tail shark",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.552,
+          "expectedBits" : 0.255,
+          "positionAmongAll" : 59,
+          "question" : "What was its nose like?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Spot-tail shark",
+          "topic" : "snout",
+          "wrong" : false
+        },
+        {
+          "answer" : "White",
+          "confidence" : 0.616,
+          "expectedBits" : 0.243,
+          "positionAmongAll" : 13,
+          "question" : "What colour were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Oceanic whitetip shark",
+          "topic" : "spotColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "On sand",
+          "confidence" : 0.58,
+          "expectedBits" : 0.182,
+          "positionAmongAll" : 15,
+          "question" : "Where was it?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Atlantic sharpnose shark",
+          "topic" : "place",
+          "wrong" : true
+        }
+      ],
+      "species" : "Rhincodon typus",
+      "stop" : "notRecorded",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "yellow fish with a long nose",
+      "final" : {
+        "confidence" : 0.364,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Forcepsfish"
+      },
+      "id" : "guided-074",
+      "initial" : {
+        "confidence" : 0.373,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 10,
+        "top" : "Forcepsfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Tall or round from the side",
+          "confidence" : 0.427,
+          "expectedBits" : 0.599,
+          "positionAmongAll" : 1,
+          "question" : "What shape was its body?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "shape",
+          "wrong" : false
+        },
+        {
+          "answer" : "No clear markings",
+          "confidence" : 0.338,
+          "expectedBits" : 0.275,
+          "positionAmongAll" : 1,
+          "question" : "What markings did it have?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "markings",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.338,
+          "expectedBits" : 0.196,
+          "positionAmongAll" : 1,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.364,
+          "expectedBits" : 0.152,
+          "positionAmongAll" : 1,
+          "question" : "About how long was it?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.364,
+          "expectedBits" : 0.193,
+          "positionAmongAll" : 1,
+          "question" : "What colour were its fins?",
+          "rank" : 1,
+          "shown" : 10,
+          "top" : "Forcepsfish",
+          "topic" : "finColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Forcipiger flavissimus",
+      "stop" : "limitReached",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "butterflyfish with a spot",
+      "final" : {
+        "confidence" : 0.634,
+        "positionAmongAll" : 8,
+        "rank" : 8,
+        "top" : "Spotnape butterflyfish"
+      },
+      "id" : "guided-075",
+      "initial" : {
+        "confidence" : 0.43,
+        "positionAmongAll" : 19,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Spotband butterflyfish"
+      },
+      "questions" : [
+        {
+          "answer" : "White",
+          "confidence" : 0.471,
+          "expectedBits" : 1.021,
+          "positionAmongAll" : 23,
+          "question" : "What was the main colour of its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Pacific double-saddle butterflyfish",
+          "topic" : "bodyColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "On the head",
+          "confidence" : 0.575,
+          "expectedBits" : 0.401,
+          "positionAmongAll" : 3,
+          "question" : "Where were the spots?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Mertens' Butterflyfish",
+          "topic" : "spotPlace",
+          "wrong" : true
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.575,
+          "expectedBits" : 0.289,
+          "positionAmongAll" : 3,
+          "question" : "What colour was its tail?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Mertens' Butterflyfish",
+          "topic" : "tailColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.575,
+          "expectedBits" : 0.191,
+          "positionAmongAll" : 3,
+          "question" : "What colour were its fins?",
+          "rank" : 3,
+          "shown" : 10,
+          "top" : "Mertens' Butterflyfish",
+          "topic" : "finColor",
+          "wrong" : false
+        },
+        {
+          "answer" : "Black",
+          "confidence" : 0.634,
+          "expectedBits" : 0.187,
+          "positionAmongAll" : 8,
+          "question" : "What colour were the spots?",
+          "rank" : 8,
+          "shown" : 10,
+          "top" : "Spotnape butterflyfish",
+          "topic" : "spotColor",
+          "wrong" : false
+        }
+      ],
+      "species" : "Chaetodon capistratus",
+      "stop" : "limitReached",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "black fish with white dots",
+      "final" : {
+        "confidence" : 0.457,
+        "positionAmongAll" : 10,
+        "rank" : 10,
+        "top" : "Axilspot hogfish"
+      },
+      "id" : "guided-076",
+      "initial" : {
+        "confidence" : 0.245,
+        "positionAmongAll" : 12,
+        "rank" : null,
+        "shown" : 10,
+        "top" : "Axilspot hogfish"
+      },
+      "questions" : [
+        {
+          "answer" : "Long and slender",
+          "confidence" : 0.278,
+          "expectedBits" : 0.509,
+          "positionAmongAll" : 367,
+          "question" : "What shape was its body?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Axilspot hogfish",
+          "topic" : "shape",
+          "wrong" : true
+        },
+        {
+          "answer" : "On its side",
+          "confidence" : 0.356,
+          "expectedBits" : 0.322,
+          "positionAmongAll" : 31,
+          "question" : "Where were the spots?",
+          "rank" : null,
+          "shown" : 10,
+          "top" : "Axilspot hogfish",
+          "topic" : "spotPlace",
+          "wrong" : false
+        },
+        {
+          "answer" : "Hand to forearm length",
+          "confidence" : 0.431,
+          "expectedBits" : 0.281,
+          "positionAmongAll" : 9,
+          "question" : "About how long was it?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Rockmover wrasse",
+          "topic" : "size",
+          "wrong" : false
+        },
+        {
+          "answer" : "Not sure",
+          "confidence" : 0.431,
+          "expectedBits" : 0.27,
+          "positionAmongAll" : 9,
+          "question" : "What shape was the end of its tail?",
+          "rank" : 9,
+          "shown" : 10,
+          "top" : "Rockmover wrasse",
+          "topic" : "tailShape",
+          "wrong" : false
+        },
+        {
+          "answer" : "Lots, all over",
+          "confidence" : 0.457,
+          "expectedBits" : 0.161,
+          "positionAmongAll" : 10,
+          "question" : "About how many spots were there?",
+          "rank" : 10,
+          "shown" : 10,
+          "top" : "Axilspot hogfish",
+          "topic" : "spotCount",
+          "wrong" : false
+        }
+      ],
+      "species" : "Balistoides conspicillum",
+      "stop" : "limitReached",
+      "tags" : [
+        "wrong"
+      ]
+    },
+    {
+      "description" : "Zanclus cornutus",
+      "final" : {
+        "confidence" : 0.95,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Moorish idol"
+      },
+      "id" : "guided-077",
+      "initial" : {
+        "confidence" : 0.95,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 1,
+        "top" : "Moorish idol"
+      },
+      "questions" : [
+
+      ],
+      "species" : "Zanclus cornutus",
+      "stop" : "named",
+      "tags" : [
+        "named"
+      ]
+    },
+    {
+      "description" : "clown anemonefish",
+      "final" : {
+        "confidence" : 0.95,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "top" : "Clown anemonefish"
+      },
+      "id" : "guided-078",
+      "initial" : {
+        "confidence" : 0.95,
+        "positionAmongAll" : 1,
+        "rank" : 1,
+        "shown" : 1,
+        "top" : "Clown anemonefish"
+      },
+      "questions" : [
+
+      ],
+      "species" : "Amphiprion ocellaris",
+      "stop" : "named",
+      "tags" : [
+        "named"
+      ]
+    },
+    {
+      "description" : "a dolphin jumping out of the water",
+      "final" : {
+        "confidence" : 0,
+        "positionAmongAll" : 0,
+        "rank" : null,
+        "top" : "none"
+      },
+      "id" : "guided-079",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 0,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+
+      ],
+      "species" : "",
+      "stop" : "outsideCatalogue",
+      "tags" : [
+        "outside"
+      ]
+    },
+    {
+      "description" : "little colourful slug crawling on the reef",
+      "final" : {
+        "confidence" : 0,
+        "positionAmongAll" : 0,
+        "rank" : null,
+        "top" : "none"
+      },
+      "id" : "guided-080",
+      "initial" : {
+        "confidence" : 0,
+        "positionAmongAll" : 0,
+        "rank" : null,
+        "shown" : 0,
+        "top" : "none"
+      },
+      "questions" : [
+
+      ],
+      "species" : "",
+      "stop" : "outsideCatalogue",
+      "tags" : [
+        "outside"
+      ]
+    }
+  ],
+  "schemaVersion" : 1,
+  "suiteID" : "guided-scenarios.v1",
+  "summary" : {
+    "averageQuestions" : 4.59,
+    "averageTaps" : 4.72,
+    "improved" : [
+      "guided-002",
+      "guided-003",
+      "guided-004",
+      "guided-006",
+      "guided-007",
+      "guided-010",
+      "guided-011",
+      "guided-014",
+      "guided-018",
+      "guided-019",
+      "guided-020",
+      "guided-023",
+      "guided-028",
+      "guided-029",
+      "guided-031",
+      "guided-035",
+      "guided-036",
+      "guided-037",
+      "guided-038",
+      "guided-039",
+      "guided-040",
+      "guided-042",
+      "guided-043",
+      "guided-044",
+      "guided-046",
+      "guided-047",
+      "guided-049",
+      "guided-050",
+      "guided-054",
+      "guided-055",
+      "guided-056",
+      "guided-057",
+      "guided-058",
+      "guided-059",
+      "guided-060",
+      "guided-062",
+      "guided-063",
+      "guided-065",
+      "guided-066",
+      "guided-069",
+      "guided-072",
+      "guided-075",
+      "guided-076"
+    ],
+    "initial" : {
+      "top1" : 13,
+      "top3" : 19,
+      "top5" : 25,
+      "top10" : 27
+    },
+    "refined" : {
+      "top1" : 23,
+      "top3" : 34,
+      "top5" : 47,
+      "top10" : 57
+    },
+    "scenarios" : 80,
+    "searchAndQuestionMs" : {
+      "maximum" : 97.08,
+      "median" : 34.19,
+      "p95" : 71.41
+    },
+    "stops" : {
+      "limitReached" : 54,
+      "named" : 2,
+      "notRecorded" : 20,
+      "outsideCatalogue" : 2,
+      "repeatedNotSure" : 2
+    },
+    "withASpecies" : 76,
+    "worsened" : [
+      "guided-001",
+      "guided-015",
+      "guided-032",
+      "guided-064",
+      "guided-067",
+      "guided-071"
+    ],
+    "wrongHighConfidenceInitial" : [
+
+    ],
+    "wrongHighConfidenceRefined" : [
+
+    ]
+  }
+}

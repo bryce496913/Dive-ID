@@ -111,28 +111,28 @@ The 45 development descriptions the engine doesn't answer first, each read and g
 
 ## What to add first
 
-4,363 species have at least one reason to be enriched. The first 400 are in the
+4,371 species have at least one reason to be enriched. The first 400 are in the
 [enrichment queue](../../Data/Identification/EnrichmentQueue.json); the first 20:
 
 | | Species | Wanted |
 |---:|---|---|
-| 1 | Giant grouper (*Epinephelus lanceolatus*) | tail colour, distinguishing feature, primary colour, pattern location |
-| 2 | Atlantic goliath grouper (*Epinephelus itajara*) | tail colour, distinguishing feature, primary colour, pattern location |
-| 3 | Arc-eye hawkfish (*Paracirrhites arcatus*) | tail colour, distinguishing feature, pattern location |
-| 4 | Guineafowl puffer (*Arothron meleagris*) | tail colour, distinguishing feature, primary colour, life stage appearance |
-| 5 | Blackside hawkfish (*Paracirrhites forsteri*) | tail colour, distinguishing feature, pattern location |
-| 6 | Black triggerfish (*Melichthys niger*) | distinguishing feature, fin colour, pattern location |
-| 7 | Blackspotted puffer (*Arothron nigropunctatus*) | tail colour, primary colour, life stage appearance |
-| 8 | Longhorn cowfish (*Lactoria cornuta*) | tail colour, primary colour |
-| 9 | Red Lionfish (*Pterois volitans*) | tail colour, fin colour, pattern location |
-| 10 | Porkfish (*Anisotremus virginicus*) | pattern location |
-| 11 | Bluecheek butterflyfish (*Chaetodon semilarvatus*) | primary colour, pattern location |
-| 12 | Bluespotted cornetfish (*Fistularia commersonii*) | primary colour |
-| 13 | Rockmover wrasse (*Novaculichthys taeniourus*) | life stage appearance |
-| 14 | Ballyhoo halfbeak (*Hemiramphus brasiliensis*) | primary colour, pattern, pattern location, tail colour, distinguishing feature |
-| 15 | Tigertooth croaker (*Otolithes ruber*) | primary colour, pattern, pattern location, tail colour, distinguishing feature |
-| 16 | Minstrel sweetlips (*Plectorhinchus schotaf*) | primary colour, pattern, pattern location, tail colour, distinguishing feature |
-| 17 | Lollyfish (*Holothuria atra*) | pattern, body shape, pattern location, tail colour, distinguishing feature |
-| 18 | Whitemouth jack (*Uraspis uraspis*) | primary colour, pattern, pattern location, tail colour, distinguishing feature |
-| 19 | Bluntsnout gregory (*Stegastes punctatus*) | primary colour, pattern location, tail colour, distinguishing feature |
-| 20 | Lunartail puffer (*Lagocephalus lunaris*) | primary colour, pattern, pattern location, tail colour, distinguishing feature |
+| 1 | Common octopus (*Octopus vulgaris*) | pattern, body shape, pattern location, tail colour, distinguishing feature |
+| 2 | Stonefish (*Synanceia verrucosa*) | pattern, pattern location, tail colour, distinguishing feature |
+| 3 | Slender seahorse (*Hippocampus reidi*) | body shape, tail colour, distinguishing feature, primary colour |
+| 4 | Giant grouper (*Epinephelus lanceolatus*) | tail colour, distinguishing feature, primary colour, pattern location |
+| 5 | Atlantic goliath grouper (*Epinephelus itajara*) | tail colour, distinguishing feature, primary colour, pattern location |
+| 6 | Arc-eye hawkfish (*Paracirrhites arcatus*) | tail colour, distinguishing feature, pattern location |
+| 7 | Guineafowl puffer (*Arothron meleagris*) | tail colour, distinguishing feature, primary colour, life stage appearance |
+| 8 | Potato grouper (*Epinephelus tukula*) | tail colour, distinguishing feature, diagnostic anatomy |
+| 9 | Blackside hawkfish (*Paracirrhites forsteri*) | tail colour, distinguishing feature, pattern location |
+| 10 | Peacock hind (*Cephalopholis argus*) | distinguishing feature, fin colour |
+| 11 | Black triggerfish (*Melichthys niger*) | distinguishing feature, fin colour, pattern location |
+| 12 | Okinawa goby (*Gobiodon okinawae*) | tail colour, distinguishing feature, diagnostic anatomy |
+| 13 | Convict surgeonfish (*Acanthurus triostegus*) | tail colour |
+| 14 | White-banded triggerfish (*Rhinecanthus aculeatus*) | tail colour, primary colour |
+| 15 | Blackspotted puffer (*Arothron nigropunctatus*) | tail colour, primary colour, life stage appearance |
+| 16 | Longhorn cowfish (*Lactoria cornuta*) | tail colour, primary colour |
+| 17 | Squirrelfish (*Holocentrus adscensionis*) | tail colour, pattern location, fin colour |
+| 18 | Red Lionfish (*Pterois volitans*) | tail colour, fin colour, pattern location |
+| 19 | Porkfish (*Anisotremus virginicus*) | pattern location |
+| 20 | Bluecheek butterflyfish (*Chaetodon semilarvatus*) | primary colour, pattern location |

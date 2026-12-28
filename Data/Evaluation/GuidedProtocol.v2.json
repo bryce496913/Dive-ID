@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "suiteID": "guided.v2",
+  "frozen": "2026-12-28, before any run of these sessions and before any change to the ranking or the questions",
+  "suites": {
+    "known": "The 80 sessions of CC-007 (GuidedScenarios.v1). They shaped CC-007, so they no longer show whether a change generalises.",
+    "development": "GuidedDevelopment.v2. For engineering: every session may be read and traced.",
+    "check": "GuidedCheck.v2. Families differ from development, except seahorses with pipefishes and sea turtles, where the species differ. Run once for the baseline and once for the finished version. Totals only; no session is read.",
+    "catalogue-development": "150 species picked by a hash of the suite's name. Description and answers come from the app's own records, with memory gaps and one wrong answer in ten. Run twice: as recorded, and with the evidence beside the record hidden from the app and not from the diver, to stand for a thinly recorded species.",
+    "catalogue-check": "The same with 150 other species, picked by its own name. Totals only.",
+    "catalogue-check-2": "The same again, added by an amendment. Totals only."
+  },
+  "kinds": {
+    "synthetic": "known, development and check: descriptions and answers written by an agent from general field-guide knowledge",
+    "catalogueDerived": "catalogue-development and catalogue-check",
+    "independentlySourced": "none",
+    "independentDivers": "none, and the protected diver records were not opened"
+  },
+  "decision": [
+    "Adopt a change only if it raises the mean reciprocal rank on development and doesn't lower the first ten on known, development or catalogue-development by more than two sessions.",
+    "A wrong first match shown as good or strong must not become more frequent in any suite.",
+    "Constants are stated beliefs or measured agreement between field-guide answers and records. None is searched for the best score on known.",
+    "The check suites are reported whatever they show. If the finished version is worse there than CC-007A, it isn't switched on."
+  ],
+  "amendments": [
+    "2026-12-28, after the first run of the check suites on the finished version (commit b3a333e): reading development sessions showed that an answer could put down a record that gives that very answer. It was fixed, and the check suites were run a second time. No check session was read, and nothing was chosen by their totals, but their second totals are a second look. Both runs are reported.",
+    "catalogue-check-2 was added for that second run: 150 more species, picked by its own name, never run before."
+  ],
+  "limits": "One agent wrote both the sessions and the ranking. The check set is unseen as a result, not as a text. None of it measures real divers.",
+  "fixtureSHA256": {
+    "GuidedScenarios.v1.json": "805fb23b848b3d28ebff0a1738a92df87ecb43bf9dafc742590ff1c469060395",
+    "GuidedDevelopment.v2.json": "1943e49010822c215cbeb3963982d78f04d5b8709dae50cdea39a0f17325c8b0",
+    "GuidedCheck.v2.json": "0e7ee5f90762ac1e9847e8e595c438f4376864956801e6381062c11a2191a9ea"
+  }
+}

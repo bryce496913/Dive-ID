@@ -220,7 +220,7 @@ def audit(catalogue, failures, pack, evidence=None):
             categories[category][levels[record["id"]]] += 1
 
     named_in_failures = defaultdict(list)
-    for failure in failures["failures"]:
+    for failure in failures["failures"] + failures.get("guided", []):
         for species in failure["speciesIDs"]:
             named_in_failures[species.lower()].append(failure)
     unknown = sorted(set(named_in_failures) - set(names))
@@ -235,7 +235,8 @@ def audit(catalogue, failures, pack, evidence=None):
         reasons, wanted = [], [{"trait": REQUESTS[f][0], "wanted": REQUESTS[f][1]} for f in missing]
         blocking = [f for f in named_in_failures.get(species, []) if f["cause"] in ("missing_data", "incorrect_data")]
         for failure in blocking:
-            reasons.append(f"Development search {failure['case']} failed on its data: {failure['note']}")
+            kind = "Guided session" if failure in failures.get("guided", []) else "Development search"
+            reasons.append(f"{kind} {failure['case']} failed on its data: {failure['note']}")
             wanted += [w for w in failure.get("wanted", []) if w["trait"] not in {x["trait"] for x in wanted}]
         if species in conflicts:
             reasons += conflicts[species]
@@ -281,7 +282,7 @@ def audit(catalogue, failures, pack, evidence=None):
         "schemaVersion": 1, "pack": pack,
         "note": "Species the search knows too little about, most useful first. Input for research, not progress. Research comes back in the format of "
                 "Tools/Identification/trait-evidence.schema.json, and only a named human accepts it.",
-        "priority": "60 when a development search failed on this record's data; up to 40 for missing visible traits times familiarity; up to 8 when it looks identical "
+        "priority": "60 when a development search or guided session failed on this record's data; up to 40 for missing visible traits times familiarity; up to 8 when it looks identical "
                     "to a relative on record; up to 6 for a contradiction; 10 for damaged text.",
         "speciesWithAReason": waiting, "species": queue,
     }

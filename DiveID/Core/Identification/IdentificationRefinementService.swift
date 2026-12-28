@@ -53,6 +53,8 @@ struct RefinementGuidance: Sendable {
     var stop: RefinementStop? = nil
     /// Every question that was worth asking, best first, for diagnostics.
     var ranked: [RefinementQuestion] = []
+    /// Every topic that was weighed up, asked or not, for diagnostics.
+    var assessments: [IdentificationRefinementService.Assessment] = []
     /// Answers kept and not used, because what they were about has changed.
     var setAside: Set<RefinementTopic> = []
     /// What the description itself says, so it can be corrected.
@@ -63,11 +65,13 @@ struct RefinementGuidance: Sendable {
 
 /// Chooses the question that is expected to narrow the species down the most.
 ///
-/// Each species still in the running is weighted by its evidence. For each topic its record
-/// gives the chance of each answer; a record that is silent gives none, so it neither gains
-/// nor loses. The question's worth is the expected drop in uncertainty (information gain),
-/// times how well divers notice and remember the thing, times how much it says about the
-/// species. Docs/IDENTIFICATION_ENGINE.md#follow-up-questions gives the formula.
+/// Each species still in the running is weighted by its evidence: a weight for comparing
+/// questions, not a probability to show. For each topic its record gives the chance of each
+/// answer; a record that is silent gives none, so it neither gains nor loses, and a question few
+/// records can tell apart is worth little by itself. The question's worth is half the expected drop
+/// in uncertainty and half the expected change among the first three, less what only repeats the
+/// body's colour, times how well divers notice and remember the thing, times how much it says
+/// about the species. Docs/IDENTIFICATION_ENGINE.md#follow-up-questions gives the formula.
 struct IdentificationRefinementService: Sendable {
     /// Evidence this far apart makes one species e times likelier than another. Softer than the
     /// evidence itself, which treats clues as independent when they partly aren't.
@@ -85,6 +89,27 @@ struct IdentificationRefinementService: Sendable {
     /// so nobody is asked about something almost none of them have.
     var minimumKnownPresence = 0.06
     var mostChoices = 4
+    /// How an answer counts once it is given.
+    var weighing = AnswerWeighing()
+    /// Trusts a record as far as records on that topic agree with field guides
+    /// (`RefinementTopic.agreement`), and not the same for all.
+    var usesAgreement = true
+    /// Once there are answers, gives every species its own text score: with a cut at the best 50, two
+    /// that fit equally well were half a point apart for being 50th and 51st.
+    var comparesAllWording = true
+    /// See `RefinementTopic.noSaysNothing`.
+    var ignoresEmptyNo = true
+    /// How much a question loses where its answer repeats what is known: fins the colour of the body.
+    var repetitionCost = 0.6
+    /// Doesn't ask for a shape the animal's name gives: "stingray", "eel".
+    var knowsGroupShape = true
+    /// How much a question is judged by whether the first three would change, 0...1; the rest by the
+    /// uncertainty it takes away. Uncertainty alone also favours sorting out species far behind.
+    var looksAhead = 0.5
+
+    /// How questions were chosen and answers counted before CC-007B, for comparing the two.
+    static let cc007A = IdentificationRefinementService(weighing: .asDescribed, usesAgreement: false, comparesAllWording: false,
+                                                        ignoresEmptyNo: false, repetitionCost: 0, knowsGroupShape: false, looksAhead: 0)
 
     func guidance(for trace: EvidenceIdentificationEngine.Trace, index: SpeciesProfileIndex, settled: Set<RefinementTopic> = [], setAside: Set<RefinementTopic> = []) -> RefinementGuidance {
         var result = RefinementGuidance(setAside: setAside)
@@ -98,10 +123,13 @@ struct IdentificationRefinementService: Sendable {
         let candidates = Self.weights(isNarrowed ? Array(compared.prefix(considered)) : compared, temperature: temperature)
         result.plausible = 1 / candidates.reduce(0) { $0 + $1.weight * $1.weight }
 
-        let asked = settled.union(RefinementTopic.described(in: trace.parsed)).subtracting(setAside)
+        var asked = settled.union(RefinementTopic.described(in: trace.parsed)).subtracting(setAside)
+        if knowsGroupShape, trace.parsed.observations.contains(where: { if case .group(let id) = $0.kind { return $0.isPresent && MarineGroups.byID[id].map { !$0.shapes.isEmpty && !$0.isBroad } ?? false }; return false }) { asked.insert(.shape) }
         var isUnrecorded = false
         for topic in RefinementTopic.allCases where !asked.contains(topic) && !setAside.contains(topic) && topic.applies(to: trace.parsed) {
-            switch evaluate(topic, candidates, index) {
+            let assessment = assess(topic, candidates, index)
+            result.assessments.append(assessment)
+            switch assessment.outcome {
             case .question(let question): result.ranked.append(question)
             case .notRecorded: isUnrecorded = true
             case .noDifference: break
@@ -130,9 +158,40 @@ struct IdentificationRefinementService: Sendable {
 
     // MARK: One question
 
-    enum Evaluation { case question(RefinementQuestion), notRecorded, noDifference }
+    enum Evaluation: Sendable { case question(RefinementQuestion), notRecorded, noDifference }
+
+    /// One topic weighed up for one search: every figure behind its value, for the diagnostics
+    /// panel and tests. All shares are by weight among the species that still fit.
+    struct Assessment: Sendable {
+        let topic: RefinementTopic
+        /// Species compared, and those whose records say something.
+        var candidates = 0, speaking = 0
+        /// Weight of the species the question makes sense for, of those whose records say something
+        /// (`unknown` is the rest), and of those whose record is known to be wrong often.
+        var suited = 0.0, known = 0.0, disputed = 0.0
+        var unknown: Double { max(0, 1 - known) }
+        /// How likely each choice is, from the records that say something, by its key.
+        var answers: [(key: String, chance: Double)] = []
+        /// Uncertainty an answer is expected to take away, in bits; and weight it is expected to add to the first three.
+        var gain = 0.0, lead = 0.0
+        /// Share of the answers that would only repeat the body's colour, and that need "Something else".
+        var repetition = 0.0, open = 0.0
+        /// How far a record that says something is trusted.
+        var reliability = 0.0
+        var value = 0.0
+        /// Why it can or can't be asked, in a few words.
+        var reason = ""
+        var outcome = Evaluation.noDifference
+    }
 
     func evaluate(_ topic: RefinementTopic, _ candidates: [(index: Int, weight: Double)], _ index: SpeciesProfileIndex) -> Evaluation {
+        assess(topic, candidates, index).outcome
+    }
+
+    func assess(_ topic: RefinementTopic, _ candidates: [(index: Int, weight: Double)], _ index: SpeciesProfileIndex) -> Assessment {
+        var result = Assessment(topic: topic, candidates: candidates.count)
+        result.reliability = usesAgreement ? topic.agreement : 0.88
+        func leave(_ outcome: Evaluation, _ reason: String) -> Assessment { result.outcome = outcome; result.reason = reason; return result }
         let count = topic.choices.count
         var readings: [(weight: Double, reading: TopicReading)] = []
         readings.reserveCapacity(candidates.count)
@@ -140,22 +199,25 @@ struct IdentificationRefinementService: Sendable {
         for (position, weight) in candidates {
             let reading = TopicReading(topic, index.profiles[position])
             if reading.isSuited { suited += weight }
-            if reading.trust > 0 { known += weight; marginal += reading.shares * weight }
+            if reading.trust > 0 { known += weight; marginal += reading.shares * weight; result.speaking += 1 }
+            if reading.isDoubtful { result.disputed += weight }
             if reading.trust >= 0.5 { recorded += weight }
             readings.append((weight, reading))
         }
+        result.suited = suited; result.known = known
         // Not about fins when some of the animals have none.
-        guard suited >= 0.8 else { return .noDifference }
+        guard suited >= 0.8 else { return leave(.noDifference, "makes no sense for some of them") }
         let isPresence = topic.isPresence
-        guard known >= minimumKnown, !isPresence || recorded >= minimumKnownPresence else { return .notRecorded }
+        guard known >= minimumKnown, !isPresence || recorded >= minimumKnownPresence else { return leave(.notRecorded, "too few records say") }
         marginal /= known
+        result.answers = topic.choices.indices.map { (topic.choices[$0].key, marginal[$0]) }
 
         // The choices that the species still in the running make likely, in the topic's order.
         let offered: [Int]
         if topic.showsEveryChoice { offered = Array(0..<count) }
         else {
             offered = (0..<count).filter { marginal[$0] >= 0.04 }.sorted { marginal[$0] == marginal[$1] ? $0 < $1 : marginal[$0] > marginal[$1] }.prefix(mostChoices).sorted()
-            guard offered.count > 1 else { return .noDifference }
+            guard offered.count > 1 else { return leave(.noDifference, "the records all say the same") }
         }
 
         // Chance of each answer from each species, then the expected drop in uncertainty.
@@ -169,7 +231,12 @@ struct IdentificationRefinementService: Sendable {
             for (slot, choice) in slots.enumerated() { values[slot] = reading.shares[choice]; other -= reading.shares[choice] }
             if answers > rest { values[rest] = max(0, other) }
             // Divers and records are both wrong sometimes.
-            return values.map { $0 * reading.trust * 0.88 + (1 - reading.trust * 0.88) * floor }
+            let sure = reading.isDoubtful && weighing.mindsDoubtfulTails ? 0.1 : usesAgreement ? min(reading.trust * 0.95, topic.agreement) : reading.trust * 0.88
+            values = values.map { $0 * sure + (1 - sure) * floor }
+            guard ignoresEmptyNo, topic.noSaysNothing else { return values }
+            // One diver in three saw no markings, whatever the record says.
+            let no = answers - 1, others = 1 - values[no]
+            return values.indices.map { $0 == no ? 0.33 : values[$0] * 0.67 / others }
         }
         var before = 0.0, after = [Double](repeating: 0, count: answers), totals = [Double](repeating: 0, count: answers)
         for (weight, reading) in readings where weight > 0 && reading.trust > 0 {
@@ -184,9 +251,42 @@ struct IdentificationRefinementService: Sendable {
         let entropyAfter = zip(after, totals).reduce(0) { $0 + $1.0 + ($1.1 > 0 ? $1.1 * log2($1.1) : 0) }
         let gain = max(0, entropyBefore - entropyAfter)
         let other = totals.dropFirst(offered.count).reduce(0, +) / known
-        let value = gain * topic.memorability * topic.diagnosticValue * (1 - openEndedCost * other)
-        guard value >= minimumValue else { return known < 0.7 && !isPresence ? .notRecorded : .noDifference }
-        return .question(RefinementQuestion(topic: topic, offered: offered.map { topic.choices[$0].key }, offersSomethingElse: !topic.isExhaustive || offered.count < count, value: value, known: isPresence ? recorded : known))
+        result.gain = gain; result.open = other
+        var worth = gain
+        if looksAhead > 0 {
+            // The weight of the first three now, and what it is expected to be after the answer. A silent
+            // record is as likely to go with one answer as with another, so it stays where it is.
+            let share = totals.map { $0 / known }, leading = readings.sorted { $0.weight > $1.weight }.prefix(considered).map { ($0.weight, $0.reading.trust > 0 ? chances($0.reading) : share) }
+            var after = 0.0
+            for slot in 0..<answers {
+                var first = SIMD3<Double>.zero
+                for (weight, chances) in leading {
+                    let joint = weight * chances[slot]
+                    if joint > first[0] { first = [joint, first[0], first[1]] } else if joint > first[1] { first = [first[0], joint, first[1]] } else if joint > first[2] { first[2] = joint }
+                }
+                after += first.sum()
+            }
+            let before = leading.prefix(3).reduce(0) { $0 + $1.0 }
+            result.lead = max(0, after - before)
+            // A quarter more weight on the first three is worth about a bit.
+            worth = gain * (1 - looksAhead) + result.lead * 4 * looksAhead
+        }
+        if repetitionCost > 0 { result.repetition = repetition(topic, candidates, index, known) }
+        worth *= 1 - repetitionCost * result.repetition
+        let value = worth * topic.memorability * topic.diagnosticValue * (1 - openEndedCost * other)
+        result.value = value
+        guard value >= minimumValue else { return leave(known < 0.7 && !isPresence ? .notRecorded : .noDifference, "an answer would change too little") }
+        return leave(.question(RefinementQuestion(topic: topic, offered: offered.map { topic.choices[$0].key }, offersSomethingElse: !topic.isExhaustive || offered.count < count, value: value, known: isPresence ? recorded : known)), "useful")
+    }
+
+    /// Share of the likely species whose part has the colour of the body: asking again says little.
+    private func repetition(_ topic: RefinementTopic, _ candidates: [(index: Int, weight: Double)], _ index: SpeciesProfileIndex, _ known: Double) -> Double {
+        guard [.tailColor, .finColor, .headColor, .limbColor].contains(topic), known > 0 else { return 0 }
+        return candidates.reduce(0) { sum, item in
+            let part = TopicReading(topic, index.profiles[item.index]), body = TopicReading(.bodyColor, index.profiles[item.index])
+            guard part.trust > 0, body.trust > 0 else { return sum }
+            return sum + item.weight * (0..<16).reduce(0) { $0 + min(part.shares[$1], body.shares[$1]) }
+        } / known
     }
 }
 
@@ -198,6 +298,10 @@ struct TopicReading {
     var trust = 0.0
     /// False when the question makes no sense for the animal.
     var isSuited = true
+    /// The record's answer is known to be wrong often, so nothing rests on it.
+    var isDoubtful = false
+    /// The record itself says something. A trait merely not mentioned is a weak sign, not a record.
+    var isRecorded: Bool { trust >= 0.5 && isSuited }
 
     init(_ topic: RefinementTopic, _ profile: SpeciesIdentificationProfile) {
         let look = profile.appearances[0]
@@ -252,6 +356,7 @@ struct TopicReading {
             isSuited = hasFins
             guard profile.knowsTailShape else { return }
             let all = profile.features
+            isDoubtful = profile.tailIsDoubtful && all.contains(FeatureSet(.squareTail))
             // A slightly curved edge ("emarginate") looks forked to some and straight to others.
             if all.contains(FeatureSet(.forkedTail)) { set([0], 0.95) } else if all.contains(FeatureSet(.crescentTail)) { set([0, 2], 0.8) }
             else if all.contains(FeatureSet(.roundedTail)) { set([1], 0.95) } else if all.contains(FeatureSet(.squareTail)) { set([2], 0.85) }
