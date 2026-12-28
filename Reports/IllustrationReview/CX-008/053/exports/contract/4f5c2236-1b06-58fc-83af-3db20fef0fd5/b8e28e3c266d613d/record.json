@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4f5c2236-1b06-58fc-83af-3db20fef0fd5",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "4f5c2236-1b06-58fc-83af-3db20fef0fd5",
+    "assetID": "illus:4f5c2236-1b06-58fc-83af-3db20fef0fd5:adult:lateral",
+    "scientificName": "Lutjanus biguttatus",
+    "commonName": "Two-spot banded snapper",
+    "master": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/r2/native.png",
+    "nativeSHA256": "e819dd212488ed007d1f4d911e190f7d5604f884ee0101f4597365e188964358",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail notch reduced to slight concavity. Both spots and stripe retained. Check dorsal height, yellow saturation and spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/r2/generation.json",
+    "generationSHA256": "aa62c3c026f362350267115f683bcd66b82ceabbb6a2e5c275bb40205a86b48b",
+    "origin": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/r2/generation.json",
+    "originSHA256": "aa62c3c026f362350267115f683bcd66b82ceabbb6a2e5c275bb40205a86b48b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b8e28e3c266d613dff2bcf63f978992ba05d210eabf1771143dde909eac9750b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      35,
+      19,
+      1726,
+      871
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4f5c2236-1b06-58fc-83af-3db20fef0fd5-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11202,
+  "format": "webp",
+  "sha256": "f1ae2f46629225d56ca95c01a19aad7592b2de635d811a1f10a1331e2390f14f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          11,
+          246,
+          130
+        ],
+        "margins": [
+          10,
+          11,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.85
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          13,
+          244,
+          128
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          14,
+          243,
+          127
+        ],
+        "margins": [
+          12,
+          14,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 22,
+    "enclosedTransparent": 435,
+    "faint": 702,
+    "possibleMatte": 50
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8441,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:58:09.387783+00:00"
+}
