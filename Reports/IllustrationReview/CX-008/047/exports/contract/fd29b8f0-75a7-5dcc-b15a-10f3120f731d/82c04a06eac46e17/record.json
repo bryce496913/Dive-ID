@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fd29b8f0-75a7-5dcc-b15a-10f3120f731d",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fd29b8f0-75a7-5dcc-b15a-10f3120f731d",
+    "assetID": "illus:fd29b8f0-75a7-5dcc-b15a-10f3120f731d:adult:lateral",
+    "scientificName": "Cephalopholis fulva",
+    "commonName": "Coney",
+    "master": "Reports/IllustrationReview/CX-008/047/fd29b8f0-75a7-5dcc-b15a-10f3120f731d/native.png",
+    "nativeSHA256": "41edb833bd642f1eb651c7601749aca6b22688e687bb667caeddd0ed8bea6caf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check jaw length, spot colour and caudal outline where photo is angled."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/fd29b8f0-75a7-5dcc-b15a-10f3120f731d/generation.json",
+    "generationSHA256": "e677e646745c1bba3ba382b9e73002a166c2d113a6d6de7fea7b3fa2c1af63b2",
+    "origin": "Reports/IllustrationReview/CX-008/047/fd29b8f0-75a7-5dcc-b15a-10f3120f731d/generation.json",
+    "originSHA256": "e677e646745c1bba3ba382b9e73002a166c2d113a6d6de7fea7b3fa2c1af63b2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "82c04a06eac46e17956b66f6100f07d90dc01cc4c849e0eccbef7495bef7e917",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fd29b8f0-75a7-5dcc-b15a-10f3120f731d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 18784,
+  "format": "webp",
+  "sha256": "58f5c6bab7cb88f31ba221b8271ca2570ebd402268688699ed8476863e47d797",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          9,
+          245,
+          129
+        ],
+        "margins": [
+          11,
+          9,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          11,
+          244,
+          126
+        ],
+        "margins": [
+          13,
+          11,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          18,
+          241,
+          124
+        ],
+        "margins": [
+          15,
+          18,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 23,
+    "outsideLargest": 56,
+    "enclosedTransparent": 245,
+    "faint": 4907,
+    "possibleMatte": 1996
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.099,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:16:57.528774+00:00"
+}

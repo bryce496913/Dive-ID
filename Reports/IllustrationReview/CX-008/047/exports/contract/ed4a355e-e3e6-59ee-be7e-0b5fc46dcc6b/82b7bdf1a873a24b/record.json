@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b",
+    "assetID": "illus:ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b:adult:lateral",
+    "scientificName": "Naso thynnoides",
+    "commonName": "Onespine unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/047/ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b/native.png",
+    "nativeSHA256": "ec0fdba0c96c1d2d7203c103e9ce728b03557067ffe0d47517f05fc313efd43a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check prominence of keel and scales, dorsal height and eye size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b/generation.json",
+    "generationSHA256": "cb338f2025bb2d9f87d3dd0bad6c7473a061ccf1deca6eea42eb7d7e89ed4976",
+    "origin": "Reports/IllustrationReview/CX-008/047/ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b/generation.json",
+    "originSHA256": "cb338f2025bb2d9f87d3dd0bad6c7473a061ccf1deca6eea42eb7d7e89ed4976"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "82b7bdf1a873a24bf1c1687c0019b1c72c247230df26cc4b8ccac46ee8182a6c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      19,
+      1746,
+      784
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 508,
+  "path": "display/ed4a355e-e3e6-59ee-be7e-0b5fc46dcc6b-illus-adult-lateral-r1.webp",
+  "bytes": 100802,
+  "format": "webp",
+  "sha256": "0193c600653ffaae129dc728ec388bcfb35f812b9565f0c02e5f075ae683c770",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          83,
+          979,
+          461
+        ],
+        "margins": [
+          46,
+          83,
+          45,
+          47
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.7440944881889764
+        ],
+        "centerOffset": [
+          0.5,
+          18.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          51,
+          91,
+          977,
+          441
+        ],
+        "margins": [
+          51,
+          91,
+          47,
+          67
+        ],
+        "occupancy": [
+          0.904296875,
+          0.6889763779527559
+        ],
+        "centerOffset": [
+          2.0,
+          12.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          52,
+          92,
+          976,
+          441
+        ],
+        "margins": [
+          52,
+          92,
+          48,
+          67
+        ],
+        "occupancy": [
+          0.90234375,
+          0.687007874015748
+        ],
+        "centerOffset": [
+          2.0,
+          12.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 39,
+    "enclosedTransparent": 1897,
+    "faint": 4165,
+    "possibleMatte": 1901
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1417,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:16:55.412845+00:00"
+}

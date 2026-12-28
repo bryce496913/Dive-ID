@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+    "assetID": "illus:7185ade9-5a22-59e8-926a-016eb22ba6d2:adult:lateral",
+    "scientificName": "Aethaloperca rogaa",
+    "commonName": "Redmouth grouper",
+    "master": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/native.png",
+    "nativeSHA256": "9400f69d668710e04181583a528eced4bad11f83e4ec994d9e212dea84951cf3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pale flank and lips closer to observed light phase. Check jaw endpoint below eye, facial patch density and dorsal spine count before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/generation.json",
+    "generationSHA256": "8d41aa1efb6bc87418f4d592542fdb59f297b3bbe9e40e5d631967bed05c32b7",
+    "origin": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/generation.json",
+    "originSHA256": "8d41aa1efb6bc87418f4d592542fdb59f297b3bbe9e40e5d631967bed05c32b7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "47b413ab4934c1240d621073bf38568b4869f75fd83726845932a4e8e16773e0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      2,
+      13,
+      1745,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/7185ade9-5a22-59e8-926a-016eb22ba6d2-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 13102,
+  "format": "webp",
+  "sha256": "100d45e47a199851cb6eec1cc17fa16e0e045e327b7f338b1b7c7c879571d32b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          9,
+          246,
+          130
+        ],
+        "margins": [
+          14,
+          9,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.8642857142857143
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          11,
+          244,
+          128
+        ],
+        "margins": [
+          16,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 3,
+    "enclosedTransparent": 481,
+    "faint": 680,
+    "possibleMatte": 168
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.322,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:17:47.124143+00:00"
+}

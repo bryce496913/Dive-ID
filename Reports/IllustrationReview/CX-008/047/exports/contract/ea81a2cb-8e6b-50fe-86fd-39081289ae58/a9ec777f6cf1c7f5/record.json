@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ea81a2cb-8e6b-50fe-86fd-39081289ae58",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ea81a2cb-8e6b-50fe-86fd-39081289ae58",
+    "assetID": "illus:ea81a2cb-8e6b-50fe-86fd-39081289ae58:adult:lateral",
+    "scientificName": "Prionurus microlepidotus",
+    "commonName": "Sixplate sawtail",
+    "master": "Reports/IllustrationReview/CX-008/047/ea81a2cb-8e6b-50fe-86fd-39081289ae58/native.png",
+    "nativeSHA256": "2ca7f0f8c97ac5da832a1a16952b81870a9922c2e62ddc2e56cde8e9541564d8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six plates distinguishable at native scale. Check their spacing, dorsal spines and pectoral saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/ea81a2cb-8e6b-50fe-86fd-39081289ae58/generation.json",
+    "generationSHA256": "02d28991bfa833aae5412ed8199b31823011c11cebf0e70444f008dc9d7bd737",
+    "origin": "Reports/IllustrationReview/CX-008/047/ea81a2cb-8e6b-50fe-86fd-39081289ae58/generation.json",
+    "originSHA256": "02d28991bfa833aae5412ed8199b31823011c11cebf0e70444f008dc9d7bd737"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a9ec777f6cf1c7f51209e5371ff9fa1e87f2385482a737e86c0efb0c928f041f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/ea81a2cb-8e6b-50fe-86fd-39081289ae58-illus-adult-lateral-r1.webp",
+  "bytes": 114914,
+  "format": "webp",
+  "sha256": "f8e9047a9d3288682183d2ef329edfd82ff6c296ded9a8177a2edd27389d3b86",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          69,
+          975,
+          486
+        ],
+        "margins": [
+          63,
+          69,
+          49,
+          72
+        ],
+        "occupancy": [
+          0.890625,
+          0.7473118279569892
+        ],
+        "centerOffset": [
+          7.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          69,
+          974,
+          485
+        ],
+        "margins": [
+          63,
+          69,
+          50,
+          73
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7455197132616488
+        ],
+        "centerOffset": [
+          6.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 367,
+    "outsideLargest": 3736,
+    "enclosedTransparent": 2095,
+    "faint": 9504,
+    "possibleMatte": 6808
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9783,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:16:55.897155+00:00"
+}
