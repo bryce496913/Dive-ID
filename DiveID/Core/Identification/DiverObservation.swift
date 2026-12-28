@@ -170,6 +170,9 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
     case squareTail, longTail, whipTail, tailSpine, cheekSpine, upturnedMouth, projectingJaw, bigTeeth, shell, flippers, humpHead
     case bluntHead, horns, headTufts, wings, claws, antennae, arms, bigEyes, thickLips, inflates, ridges, hammerHead, saw, smallMouth
     case eyesOneSide, bigMouth, fanFins, sucker, legs, pointedHead, stinger, frill
+    // CC-007E. New ones go at the end: a raw value is a position in a set. The set holds 64.
+    case diamondDisc, roundDisc, wideDisc, shortTail, tailFlap, projectingHead, thorny, equalDorsals, smallSecondDorsal, transparent, decorated
+    case paddleLegs, longLegs, longClaws, stalkedEyes, spiralShell, hingedShell, earShell, bumpySkin
 
     var name: String {
         switch self {
@@ -206,6 +209,25 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
         case .thickLips: "thick lips"
         case .inflates: "puffs up"
         case .ridges: "ridges along the back"
+        case .diamondDisc: "diamond-shaped body"
+        case .roundDisc: "round body"
+        case .wideDisc: "very wide body"
+        case .shortTail: "short tail"
+        case .tailFlap: "flap of skin on the tail"
+        case .projectingHead: "head that sticks out in front"
+        case .thorny: "thorns on the back"
+        case .equalDorsals: "two back fins the same size"
+        case .smallSecondDorsal: "small second back fin"
+        case .transparent: "see-through body"
+        case .decorated: "covered in seaweed or sponge"
+        case .paddleLegs: "back legs like paddles"
+        case .longLegs: "long, thin legs"
+        case .longClaws: "long, thin claws"
+        case .stalkedEyes: "eyes on stalks"
+        case .spiralShell: "spiral shell"
+        case .hingedShell: "shell in two halves"
+        case .earShell: "ear-shaped shell"
+        case .bumpySkin: "bumpy skin"
         case .hammerHead: "hammer-shaped head"
         case .saw: "saw-like snout"
         case .smallMouth: "small mouth"
@@ -230,7 +252,8 @@ struct FeatureSet: OptionSet, Hashable, Sendable {
 
 /// A range of centimetres or metres; how it was given decides how much it is trusted.
 struct MeasuredRange: Hashable, Codable, Sendable {
-    enum Basis: String, Codable, Sendable { case measured, comparison, word }
+    /// `width` is a ray's, from wing tip to wing tip; the others are lengths, or don't say.
+    enum Basis: String, Codable, Sendable { case measured, comparison, word, width }
     let lower: Double
     let upper: Double
     let basis: Basis

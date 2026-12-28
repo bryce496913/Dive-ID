@@ -137,12 +137,16 @@ enum VisualTraits {
             shape("lumpy", "Lumpy, like a rock", .lumpy, ["fish"]),
             shape("leaf", "Like a leaf", .leaflike, ["fish"]),
             shape("flat", "Flat, like a pancake", .flat, ["fish", "shark", "ray"]),
+            .init(key: "roundDisc", label: "Round or oval from above", kinds: ["ray"], isCommon: false, observations: [seen(.feature(.roundDisc), AnatomyFeature.roundDisc.name)]),
+            .init(key: "diamondDisc", label: "Like a diamond or kite", kinds: ["ray"], isCommon: false, observations: [seen(.feature(.diamondDisc), AnatomyFeature.diamondDisc.name)]),
+            .init(key: "wideDisc", label: "Much wider than long", kinds: ["ray"], isCommon: false, observations: [seen(.feature(.wideDisc), AnatomyFeature.wideDisc.name)]),
             .init(key: "guitar", label: "Flat front, shark-like tail", kinds: ["ray"], isCommon: false, observations: [group("guitarfish", "guitar-shaped ray")]),
             .init(key: "crab", label: "Wide, like a crab", kinds: ["crustacean"], isCommon: false, observations: [group("crab")]),
             .init(key: "lobster", label: "Long, like a lobster", kinds: ["crustacean"], isCommon: false, observations: [group("lobster")]),
             .init(key: "shrimp", label: "Slim, like a shrimp", kinds: ["crustacean"], isCommon: false, observations: [group("shrimp")]),
             .init(key: "snail", label: "One coiled or domed shell", kinds: ["mollusk"], isCommon: false, observations: [group("conch", "sea snail")]),
             .init(key: "clam", label: "Two-part shell", kinds: ["mollusk"], isCommon: false, observations: [group("bivalve", "two-part shell")]),
+            .init(key: "ear", label: "Flat, like an ear", kinds: ["mollusk"], isCommon: false, observations: [group("abalone", "ear-shaped shell")]),
         ]
     }()
 
@@ -224,7 +228,8 @@ enum VisualTraits {
         .init(key: "head", label: "Head", region: .head), .init(key: "back", label: "Back", region: .back), .init(key: "side", label: "Side", region: .side),
         .init(key: "belly", label: "Belly", region: .belly), .init(key: "gill", label: "Behind the head", region: .gill, kinds: finned),
         .init(key: "backFin", label: "Back fin", region: .dorsalFin, kinds: ["fish", "seahorse", "shark"]), .init(key: "fins", label: "Fins", region: .fins, kinds: ["fish", "seahorse", "shark", "ray"]),
-        .init(key: "tailBase", label: "Near the tail", region: .tailBase, kinds: finned), .init(key: "tail", label: "Tail", region: .tail, kinds: finned),
+        .init(key: "tailBase", label: "Near the tail", region: .tailBase, kinds: finned), .init(key: "tail", label: "Tail", region: .tail, kinds: finned.union(["crustacean"])),
+        .init(key: "legs", label: "Legs or claws", region: .legs, kinds: limbed),
     ]
     static func hasPlaces(_ key: String) -> Bool { entryByKey[key]?.places ?? false }
     /// It is a colour on a part, and says nothing until the colour is chosen.
@@ -287,10 +292,10 @@ enum VisualTraits {
         feature(.bigEyes, "Large eyes", ["fish", "squid", "cuttlefish"]),
         feature(.eyesOneSide, "Both eyes on one side", ["fish"], common: false),
         feature(.streamer, "Long trailing fin", ["fish"]),
-        feature(.tallDorsal, "Tall back fin", ["fish"], common: false),
+        feature(.tallDorsal, "Tall back fin", ["fish", "shark"], common: false),
         feature(.fanFins, "Large fins like fans", ["fish"]),
         feature(.wings, "Fins like wings", ["ray", "fish"], common: false),
-        feature(.longSpines, "Long spines", ["fish", "urchin", "crustacean"]),
+        feature(.longSpines, "Long spines", ["fish", "urchin", "crustacean", "shark"]),
         feature(.tailSpine, "Sharp blade by the tail", ["fish"], common: false),
         tail("forked", "Forked tail"), tail("rounded", "Rounded tail"), tail("pointed", "Pointed tail"),
         feature(.whipTail, "Tail like a whip", ["ray"], common: false),
@@ -304,6 +309,19 @@ enum VisualTraits {
         feature(.shell, "A hard shell", ["other", "crustacean", "turtle", "mollusk"]),
         feature(.flippers, "Flippers", ["turtle", "other"], common: false),
         feature(.frill, "Frilly fin around the body", ["cuttlefish", "squid", "other"], common: false),
+        feature(.shortTail, "Short tail", ["ray"], common: false),
+        feature(.tailFlap, "Flap of skin on the tail", ["ray"], common: false),
+        feature(.projectingHead, "Head that sticks out in front", ["ray"], common: false),
+        feature(.thorny, "Thorns along the back", ["ray", "shark"], common: false),
+        feature(.equalDorsals, "Two back fins the same size", ["shark"], common: false),
+        feature(.smallSecondDorsal, "Tiny second back fin", ["shark"], common: false),
+        feature(.transparent, "See-through body", ["crustacean", "squid", "jellyfish", "fish", "other"], common: false),
+        feature(.decorated, "Covered in seaweed or sponge", ["crustacean", "urchin"], common: false),
+        feature(.longLegs, "Long, thin legs", ["crustacean"], common: false),
+        feature(.paddleLegs, "Back legs like paddles", ["crustacean"], common: false),
+        feature(.longClaws, "Long, thin claws", ["crustacean"], common: false),
+        feature(.stalkedEyes, "Eyes on stalks", ["crustacean"], common: false),
+        .init(key: "bumpy", label: "Bumpy skin", kinds: ["octopus", "cuttlefish", "cucumber", "other"], isCommon: false, observations: [seen(.feature(.bumpySkin), AnatomyFeature.bumpySkin.name)]),
     ]
 
     // MARK: Size, place, behaviour and depth

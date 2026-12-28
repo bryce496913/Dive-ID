@@ -104,8 +104,33 @@ struct MarineObservationParser: Sendable {
         }
         result.unusedWords = units.filter { $0.separator == nil && $0.concepts.isEmpty && Double($0.words) == nil }.map(\.words)
         result.excludedWords = Set(units.filter { !$0.isPresent || $0.isUnobserved }.flatMap { unit in unit.range.map { words[$0].position } })
+        if !isRecord { Self.readOutline(&result) }
         result.observations = Self.merged(result.observations)
         return result
+    }
+
+    /// "Diamond shaped", "a round ray", "a bumpy sea cucumber": words that mean a fish's outline from the
+    /// side, and something of their own for an animal that is flat or soft.
+    private static func readOutline(_ result: inout ParsedDescription) {
+        let kinds = result.observations.compactMap { item -> String? in if item.isPresent, case .group(let id) = item.kind { return id }; return nil }
+        let isRay = kinds.contains(where: MarineGroups.isDiscShaped), isSoft = kinds.contains { ["octopus", "cuttlefish", "sea cucumber", "sea slug"].contains($0) }
+        // "A squid looking thing" may well not be one.
+        for (position, item) in result.observations.enumerated() {
+            guard item.isPresent, case .group = item.kind, result.normalized.contains("\(item.phrase) looking ") else { continue }
+            result.observations[position].certainty = min(item.certainty, 0.6)
+        }
+        // A ray's "fat tail" is no outline of a tail fin: it is thick.
+        if isRay { result.observations.removeAll { $0.kind == .feature(.roundedTail) } }
+        for item in result.observations {
+            guard case .shape(let shape) = item.kind else { continue }
+            let words = Set(item.phrase.split(separator: " "))
+            let feature: AnatomyFeature? = if shape == .flat, !words.isDisjoint(with: ["diamond", "kite"]), isRay || kinds.isEmpty { .diamondDisc }
+                else if isRay, shape == .round || !words.isDisjoint(with: ["disc", "disk", "oval"]) { .roundDisc }
+                else if isSoft, !words.isDisjoint(with: ["bumpy", "warty", "knobbly", "lumpy"]) { .bumpySkin } else { nil }
+            // One word, one clue: a ray's "round" is its disc, not also a round fish's body.
+            if feature != nil, isRay { result.observations.removeAll { $0.kind == item.kind } }
+            if let feature { result.observations.append(DiverObservation(kind: .feature(feature), isPresent: item.isPresent, certainty: item.certainty, phrase: item.phrase)) }
+        }
     }
 
     /// One edit from exactly one word used in the catalogue's names.
@@ -546,7 +571,7 @@ struct MarineObservationParser: Sendable {
         .pointed: [([.snout, .head, .face, .mouth], .pointedHead), ([.tail], .pointedTail)],
         .blunt: [([.head, .forehead, .face, .snout], .bluntHead)],
         .round: [([.head, .forehead], .bluntHead), ([.tail], .roundedTail)],
-        .forked: [([.tail], .forkedTail)], .curved: [([.tail], .crescentTail)],
+        .short: [([.tail], .shortTail)], .forked: [([.tail], .forkedTail)], .curved: [([.tail], .crescentTail)],
         .thick: [([.mouth], .thickLips)],
     ]
 
@@ -600,9 +625,9 @@ struct MarineObservationParser: Sendable {
     /// Where a coloured feature is, for comparison with records. Others have no region of their own.
     private static let regionOfFeature: [AnatomyFeature: BodyRegion] = [
         .tailSpine: .tailBase, .longSpines: .dorsalFin, .tallDorsal: .dorsalFin, .streamer: .dorsalFin, .beak: .mouth, .longSnout: .snout, .tubeMouth: .mouth, .thickLips: .mouth,
-        .forkedTail: .tail, .crescentTail: .tail, .roundedTail: .tail, .pointedTail: .tail, .squareTail: .tail, .longTail: .tail, .whipTail: .tail, .humpHead: .forehead, .bigEyes: .eye, .fanFins: .pectoralFin, .wings: .pectoralFin,
+        .forkedTail: .tail, .crescentTail: .tail, .roundedTail: .tail, .pointedTail: .tail, .squareTail: .tail, .longTail: .tail, .whipTail: .tail, .shortTail: .tail, .tailFlap: .tail, .equalDorsals: .dorsalFin, .smallSecondDorsal: .dorsalFin, .humpHead: .forehead, .bigEyes: .eye, .fanFins: .pectoralFin, .wings: .pectoralFin,
     ].merging(limbs) { own, _ in own }
-    private static let limbs: [AnatomyFeature: BodyRegion] = [.claws: .claws, .legs: .legs, .antennae: .antennae, .arms: .arms, .frill: .mantleEdge]
+    private static let limbs: [AnatomyFeature: BodyRegion] = [.claws: .claws, .legs: .legs, .antennae: .antennae, .arms: .arms, .frill: .mantleEdge, .longLegs: .legs, .paddleLegs: .legs, .longClaws: .claws]
 
     // MARK: Which animal it was
 
@@ -648,10 +673,15 @@ struct MarineObservationParser: Sendable {
             units[index].isUsed = true
         }
         let specific = subjects.filter { MarineGroups.byID[$0.id]?.isBroad == false }
+        // "Half shark, half ray" and "a ray that looked like half a shark" are neither for certain.
+        func isHalf(_ index: Int) -> Bool {
+            var before = index - 1
+            while before > 0, ["a", "an"].contains(units[before].words) { before -= 1 }
+            return before >= 0 && units[before].has(.half)
+        }
+        let areHalves = specific.count > 1 && specific.contains { isHalf($0.index) }
         for subject in specific.isEmpty ? subjects : specific {
-            let unit = units[subject.index]
-            // "Half shark, half ray" is neither for certain.
-            let isHalf = subject.index > 0 && units[subject.index - 1].has(.half)
+            let unit = units[subject.index], isHalf = areHalves || isHalf(subject.index)
             result.observations.append(DiverObservation(kind: .group(subject.id), isPresent: unit.isPresent, certainty: isHalf ? 0.5 : unit.certainty, phrase: unit.words))
             if unit.isPresent { result.subjectGroups.append(subject.id) }
         }
@@ -668,7 +698,9 @@ struct MarineObservationParser: Sendable {
                 result.observations.append(DiverObservation(kind: kind, isPresent: unit.isPresent, certainty: unit.certainty * certainty, phrase: unit.words))
             }
             for concept in unit.concepts { if case .lifeStage(let stage) = concept, unit.isPresent { result.lifeStages.insert(stage) } }
-            if let feature = unit.feature, !unit.isUsed { observe(.feature(feature)) }
+            // "See-through fins" are not a see-through animal.
+            let isOfPart = unit.feature == .transparent && index + 1 < units.count && units[index + 1].separator == nil && units[index + 1].region != nil && units[index + 1].region != .body
+            if let feature = unit.feature, !unit.isUsed, !isOfPart { observe(.feature(feature)) }
             var before = index - 1
             while before >= 0, units[before].separator == nil, units[before].has(.skip) || units[before].isModifier || units[before].color != nil { before -= 1 }
             let place = before >= 0 && units[before].separator == nil && (units[before].has(.place) || units[before].has(.other)) ? units[before].words : nil

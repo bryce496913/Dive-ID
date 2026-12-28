@@ -125,8 +125,11 @@ final class EvidenceIdentificationEngineTests: XCTestCase {
         let look = index.profiles[0].appearances[0]
         XCTAssertTrue(look.regional.contains { $0.region == .tail && $0.source == .nameDerived })
         XCTAssertTrue(look.regional.contains { $0.region == .belly && $0.source == .recordText })
-        XCTAssertFalse(index.profiles[0].features.contains(FeatureSet(.wings)), "what rays have isn't written into the species' own traits")
-        XCTAssertTrue(index.profiles[0].groupFeatures.contains(FeatureSet(.wings)))
+        // Eagle rays have wings; since CC-007E not every ray does.
+        let eagle = SpeciesProfileIndex(pack: Self.pack([Self.record(1, "Test Eagle Ray", category: "ray")])).profiles[0]
+        XCTAssertFalse(eagle.features.contains(FeatureSet(.wings)), "what eagle rays have isn't written into the species' own traits")
+        XCTAssertTrue(eagle.groupFeatures.contains(FeatureSet(.wings)))
+        XCTAssertFalse(index.profiles[0].groupFeatures.contains(FeatureSet(.wings)))
         XCTAssertLessThan(TraitSource.groupKnowledge.trust, TraitSource.nameDerived.trust); XCTAssertLessThan(TraitSource.nameDerived.trust, TraitSource.recordField.trust)
     }
 

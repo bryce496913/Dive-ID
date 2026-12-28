@@ -46,13 +46,13 @@ enum MarineGroups {
         .init(id: sharkOrRay, plural: "sharks and rays", words: [], categories: ["shark", "ray"], isBroad: true),
         .init(id: notFish, plural: "animals that aren't fish", words: [], categories: finlessCategories, isBroad: true),
         .init(id: "shark", plural: "sharks", words: ["shark"], categories: ["shark"], features: [.bigTeeth]),
-        .init(id: "ray", plural: "rays", words: ["ray", "stingray", "sting ray", "skate"], categories: ["ray"], shapes: [.flat], features: [.wings, .longTail, .whipTail], defining: [.wings], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
+        .init(id: "ray", plural: "rays", words: ["ray", "stingray", "sting ray"], categories: ["ray"], shapes: [.flat], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
         .init(id: "eel", plural: "eels", words: ["eel"], categories: ["eel"], shapes: [.serpentine]),
         .init(id: "turtle", plural: "turtles", words: ["turtle", "sea turtle", "tortoise", "reptile"], categories: ["turtle"], features: [.shell, .flippers, .beak], defining: [.shell, .flippers]),
         .init(id: "octopus", plural: "octopuses", words: ["octopus", "octopuse", "octopi", "octopu"], categories: ["octopus"], features: [.arms], defining: [.arms], habitats: ["reef"], behaviors: ["hiding"]),
         .init(id: "squid", plural: "squids", words: ["squid"], categories: ["squid"], features: [.arms, .bigEyes], defining: [.arms], behaviors: ["hovering", "schooling"]),
         .init(id: "crustacean", plural: "crustaceans", words: ["crustacean"], categories: ["crustacean"], features: [.legs, .antennae]),
-        .init(id: "mollusk", plural: "shells and other molluscs", words: ["mollusk", "mollusc", "seashell", "sea shell", "sea snail", "snail"], categories: ["mollusk"], features: [.shell]),
+        .init(id: "mollusk", plural: "shells and other molluscs", words: ["mollusk", "mollusc", "seashell", "sea shell", "sea snail", "snail"], categories: ["mollusk"]),
         .init(id: "seahorse", plural: "seahorses", words: ["seahorse", "sea horse", "horse shaped", "looked like a horse", "like a horse"], genera: ["Hippocampus"], features: [.tubeMouth], defining: [.tubeMouth], behaviors: ["clinging"]),
         .init(id: "sea cucumber", plural: "sea cucumbers", words: ["sea cucumber", "holothurian"], categories: ["sea cucumber"], shapes: [.lumpy], habitats: ["sand"], behaviors: ["resting"]),
         .init(id: "sea urchin", plural: "sea urchins", words: ["sea urchin", "urchin"], categories: ["sea urchin"], shapes: [.round], features: [.longSpines], defining: [.longSpines]),
@@ -63,17 +63,24 @@ enum MarineGroups {
 
         // Sharks and rays.
         .init(id: "whale shark", plural: "whale sharks", words: ["whale shark", "whaleshark"], families: ["Rhincodontidae"], features: [.bigMouth, .ridges]),
-        .init(id: "hammerhead", plural: "hammerheads", words: ["hammerhead", "hammerhead shark", "bonnethead"], families: ["Sphyrnidae"], features: [.hammerHead], defining: [.hammerHead]),
-        .init(id: "thresher", plural: "thresher sharks", words: ["thresher", "thresher shark"], families: ["Alopiidae"], features: [.longTail]),
+        .init(id: "hammerhead", plural: "hammerheads", words: ["hammerhead", "hammerhead shark", "bonnethead"], families: ["Sphyrnidae"], features: [.hammerHead, .smallSecondDorsal, .tallDorsal], defining: [.hammerHead]),
+        .init(id: "thresher", plural: "thresher sharks", words: ["thresher", "thresher shark"], families: ["Alopiidae"], features: [.longTail, .smallSecondDorsal]),
         .init(id: "nurse shark", plural: "nurse sharks", words: ["nurse shark"], families: ["Ginglymostomatidae"], features: [.barbels], behaviors: ["resting"]),
         .init(id: "zebra shark", plural: "zebra sharks", words: ["zebra shark", "leopard shark"], families: ["Stegostomatidae"], features: [.longTail, .barbels, .ridges], behaviors: ["resting"]),
         .init(id: "bamboo shark", plural: "bamboo sharks", words: ["bamboo shark", "epaulette shark", "carpet shark"], families: ["Hemiscylliidae"], features: [.barbels, .legs], behaviors: ["resting", "hiding"]),
         .init(id: "angel shark", plural: "angel sharks", words: ["angel shark", "angelshark"], families: ["Squatinidae"], shapes: [.flat], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
         .init(id: "sawfish", plural: "sawfishes", words: ["sawfish", "saw fish"], families: ["Pristidae"], features: [.saw], defining: [.saw]),
         .init(id: "guitarfish", plural: "guitarfishes and wedgefishes", words: ["guitarfish", "guitar fish", "wedgefish", "shovelnose ray", "shovelnose"], families: ["Rhinobatidae", "Rhinidae", "Glaucostegidae"], shapes: [.flat], features: [.pointedHead], habitats: ["sand"], behaviors: ["resting"]),
-        .init(id: "manta", plural: "mantas and devil rays", words: ["manta", "manta ray", "devil ray", "devilray", "mobula"], families: ["Mobulidae"], shapes: [.flat], features: [.wings, .horns, .bigMouth], defining: [.wings, .horns], habitats: ["open water"], behaviors: ["flying"]),
-        .init(id: "eagle ray", plural: "eagle rays", words: ["eagle ray", "eagleray"], families: ["Aetobatidae", "Myliobatidae"], genera: ["Aetobatus"], shapes: [.flat], features: [.wings, .longTail, .whipTail, .beak, .longSnout], defining: [.wings, .longSnout, .whipTail], habitats: ["open water"], behaviors: ["flying", "schooling"]),
-        .init(id: "electric ray", plural: "electric rays", words: ["electric ray", "torpedo ray"], families: ["Torpedinidae"], shapes: [.flat, .round]),
+        .init(id: "manta", plural: "mantas and devil rays", words: ["manta", "manta ray", "devil ray", "devilray", "mobula"], families: ["Mobulidae"], shapes: [.flat], features: [.wings, .horns, .bigMouth, .wideDisc, .diamondDisc], defining: [.wings, .horns], habitats: ["open water"], behaviors: ["flying"]),
+        .init(id: "eagle ray", plural: "eagle rays", words: ["eagle ray", "eagleray"], families: ["Aetobatidae", "Myliobatidae"], genera: ["Aetobatus"], shapes: [.flat], features: [.wings, .longTail, .whipTail, .beak, .longSnout, .projectingHead, .diamondDisc, .wideDisc], defining: [.wings, .longSnout, .whipTail], habitats: ["open water"], behaviors: ["flying", "schooling"]),
+        .init(id: "electric ray", plural: "electric rays", words: ["electric ray", "torpedo ray"], families: ["Torpedinidae", "Narcinidae"], shapes: [.flat, .round], features: [.roundDisc, .shortTail]),
+        .init(id: "skate", plural: "skates", words: ["skate"], families: ["Rajidae", "Arhynchobatidae"], shapes: [.flat], features: [.diamondDisc, .thorny, .shortTail], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
+        .init(id: "butterfly ray", plural: "butterfly rays", words: ["butterfly ray"], families: ["Gymnuridae"], shapes: [.flat], features: [.wings, .wideDisc, .shortTail], defining: [.wings, .wideDisc, .shortTail], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
+        .init(id: "cownose ray", plural: "cownose rays", words: ["cownose ray", "cow nose ray"], families: ["Rhinopteridae"], shapes: [.flat], features: [.wings, .longTail, .whipTail, .diamondDisc, .wideDisc], defining: [.wings], habitats: ["open water"], behaviors: ["schooling", "flying"]),
+        // No words of their own: what families share, for the comparison and the sentences.
+        .init(id: "whiptail stingray", plural: "stingrays", words: [], families: ["Dasyatidae"], shapes: [.flat], features: [.wings, .longTail, .whipTail], defining: [.wings], habitats: ["sand"], behaviors: ["burrowing", "resting"]),
+        .init(id: "requiem shark", plural: "requiem sharks", words: ["requiem shark", "whaler shark"], families: ["Carcharhinidae", "Galeocerdonidae"], excludedGenera: ["Negaprion", "Triaenodon", "Lamiopsis", "Glyphis"], features: [.smallSecondDorsal]),
+        .init(id: "mackerel shark", plural: "mackerel sharks", words: ["mackerel shark"], families: ["Lamnidae"], features: [.smallSecondDorsal]),
 
         // Eels.
         .init(id: "moray", plural: "moray eels", words: ["moray", "moray eel", "morey", "morey eel"], families: ["Muraenidae"], shapes: [.serpentine], features: [.bigTeeth, .bigMouth], habitats: ["reef"], behaviors: ["hiding"]),
@@ -171,8 +178,12 @@ enum MarineGroups {
         .init(id: "shrimp", plural: "shrimps and prawns", words: ["shrimp", "prawn"], families: ["Penaeidae", "Palaemonidae", "Aristeidae", "Sergestidae", "Campylonotidae"], features: [.antennae, .legs]),
         .init(id: "cuttlefish", plural: "cuttlefishes", words: ["cuttlefish", "cuttle fish"], families: ["Sepiidae"], features: [.arms, .bigEyes, .frill], defining: [.arms], habitats: ["sand"], behaviors: ["hovering", "camouflage"]),
         .init(id: "conch", plural: "conchs and other sea snails", words: ["conch", "whelk", "cowrie", "cowry", "triton"], families: ["Strombidae", "Volutidae", "Ranellidae", "Melongenidae", "Muricidae", "Buccinidae", "Busyconidae", "Cypraeidae", "Nassariidae", "Neritidae", "Trochidae"], features: [.shell], defining: [.shell], habitats: ["sand"], behaviors: ["crawling"]),
-        .init(id: "bivalve", plural: "clams, oysters and scallops", words: ["clam", "oyster", "scallop", "mussel", "cockle"], families: ["Pectinidae", "Veneridae", "Ostreidae", "Arcidae", "Cardiidae", "Mytilidae", "Cyrenidae", "Donacidae", "Lucinidae", "Pholadidae", "Arcticidae", "Tridacnidae"], features: [.shell], defining: [.shell]),
-        .init(id: "abalone", plural: "abalones", words: ["abalone"], families: ["Haliotidae"], features: [.shell]),
+        .init(id: "bivalve", plural: "clams, oysters and scallops", words: ["clam", "oyster", "scallop", "mussel", "cockle"], families: ["Pectinidae", "Veneridae", "Ostreidae", "Arcidae", "Cardiidae", "Mytilidae", "Cyrenidae", "Donacidae", "Lucinidae", "Pholadidae", "Arcticidae", "Tridacnidae"], features: [.shell, .hingedShell], defining: [.shell, .hingedShell]),
+        .init(id: "abalone", plural: "abalones", words: ["abalone"], families: ["Haliotidae"], features: [.shell, .earShell], defining: [.shell, .earShell]),
+        .init(id: "coiled shell", plural: "sea snails", words: [], families: ["Strombidae", "Volutidae", "Ranellidae", "Melongenidae", "Muricidae", "Buccinidae", "Busyconidae", "Nassariidae", "Neritidae", "Trochidae"], features: [.spiralShell], defining: [.spiralShell]),
+        .init(id: "swimming crab", plural: "swimming crabs", words: ["swimming crab", "swimmer crab"], families: ["Portunidae"], excludedGenera: ["Carcinus"], features: [.claws, .legs, .shell, .paddleLegs], defining: [.claws, .paddleLegs], behaviors: ["burrowing", "crawling"]),
+        .init(id: "spider crab", plural: "spider crabs", words: ["spider crab", "decorator crab"], families: ["Majidae", "Oregoniidae", "Inachidae", "Epialtidae", "Mithracidae"], features: [.claws, .legs, .shell, .longLegs, .decorated], defining: [.claws], behaviors: ["crawling"]),
+        .init(id: "ghost crab", plural: "ghost and fiddler crabs", words: ["ghost crab", "fiddler crab"], families: ["Ocypodidae", "Macrophthalmidae"], excludedGenera: ["Ucides"], features: [.claws, .legs, .stalkedEyes], defining: [.claws], habitats: ["sand"], behaviors: ["burrowing", "crawling"]),
 
         // Known to divers, and outside the catalogue unless a record is added.
         .init(id: "sea slug", plural: "sea slugs", words: ["nudibranch", "sea slug", "slug", "nudi", "sea hare", "flatworm"], families: ["Chromodorididae", "Phyllidiidae", "Aplysiidae"]),
@@ -192,7 +203,12 @@ enum MarineGroups {
 
     /// Animals without the fins and tail of a fish, which are never asked about them.
     static func isFinless(_ id: String) -> Bool { finless.contains(id) }
-    private static let finless: Set<String> = finlessCategories.union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "bivalve", "abalone", "sea slug", "starfish", "feather star", "coral", "sponge", "mantis shrimp"])
+    private static let finless: Set<String> = finlessCategories.union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "coiled shell", "bivalve", "abalone", "swimming crab", "spider crab", "ghost crab", "sea slug", "starfish", "feather star", "coral", "sponge", "mantis shrimp"])
+
+    /// Groups whose name already says what the body looks like from above.
+    static let kindsWithOutline: Set<String> = ["guitarfish", "sawfish", "butterfly ray", "electric ray"]
+    /// A ray with a disc: one whose body can be round or like a diamond.
+    static func isDiscShaped(_ id: String) -> Bool { ["ray", "manta", "eagle ray", "electric ray", "skate", "butterfly ray", "cownose ray", "whiptail stingray"].contains(id) }
 
     enum Relation { case covers, refines, excludes, other }
     /// Whether a chosen kind of animal covers a written one ("crustacean" and "crab"), is a narrower
@@ -213,10 +229,10 @@ enum MarineGroups {
     }
     private static let outside: Set<String> = ["dolphin", "whale", "seal", "manatee", "bird", "land animal", "turtle"]
     private static let kinds: [String: Set<String>] = [
-        "shark": ["whale shark", "hammerhead", "thresher", "nurse shark", "zebra shark", "bamboo shark", "angel shark"],
-        "ray": ["sawfish", "guitarfish", "manta", "eagle ray", "electric ray"],
-        "crustacean": ["crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "mantis shrimp"],
-        "mollusk": ["conch", "bivalve", "abalone", "sea slug"],
+        "shark": ["whale shark", "hammerhead", "thresher", "nurse shark", "zebra shark", "bamboo shark", "angel shark", "requiem shark", "mackerel shark"],
+        "ray": ["sawfish", "guitarfish", "manta", "eagle ray", "electric ray", "skate", "butterfly ray", "cownose ray", "whiptail stingray"],
+        "crustacean": ["crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "mantis shrimp", "swimming crab", "spider crab", "ghost crab"],
+        "mollusk": ["conch", "coiled shell", "bivalve", "abalone", "sea slug"],
     ]
     /// The main group a narrower one belongs to; itself when it is a main group.
     private static func kind(of id: String) -> String { kinds.first { $0.value.contains(id) }?.key ?? (byID[id]?.categories.isEmpty == false || isFinless(id) || outside.contains(id) ? id : "fish") }

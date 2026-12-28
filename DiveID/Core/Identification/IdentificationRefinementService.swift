@@ -99,6 +99,9 @@ struct IdentificationRefinementService: Sendable {
     /// Once there are answers, gives every species its own text score: with a cut at the best 50, two
     /// that fit equally well were half a point apart for being 50th and 51st.
     var comparesAllWording = true
+    /// What is left of the worth of a close look at a shark or ray after "not sure" about another:
+    /// who couldn't say whether it was round seldom knows how long its tail was.
+    var afterUnsure = 0.5
     /// See `RefinementTopic.noSaysNothing`.
     var ignoresEmptyNo = true
     /// Whether visual choices are also looked up in the records' own wording, as follow-up answers are.
@@ -117,7 +120,7 @@ struct IdentificationRefinementService: Sendable {
     static let cc007A = IdentificationRefinementService(weighing: .asDescribed, usesAgreement: false, comparesAllWording: false,
                                                         ignoresEmptyNo: false, repetitionCost: 0, knowsGroupShape: false, looksAhead: 0)
 
-    func guidance(for trace: EvidenceIdentificationEngine.Trace, index: SpeciesProfileIndex, settled: Set<RefinementTopic> = [], setAside: Set<RefinementTopic> = []) -> RefinementGuidance {
+    func guidance(for trace: EvidenceIdentificationEngine.Trace, index: SpeciesProfileIndex, settled: Set<RefinementTopic> = [], setAside: Set<RefinementTopic> = [], unsure: Set<RefinementTopic> = []) -> RefinementGuidance {
         var result = RefinementGuidance(setAside: setAside)
         if trace.isNamed { result.stop = .named; return result }
         guard !trace.compared.isEmpty else { result.stop = .outsideCatalogue; return result }
@@ -136,7 +139,9 @@ struct IdentificationRefinementService: Sendable {
             let assessment = assess(topic, candidates, index)
             result.assessments.append(assessment)
             switch assessment.outcome {
-            case .question(let question): result.ranked.append(question)
+            case .question(var question):
+                if topic.isCloseLook, unsure.contains(where: \.isCloseLook) { question.value *= afterUnsure }
+                if question.value >= minimumValue { result.ranked.append(question) }
             case .notRecorded: isUnrecorded = true
             case .noDifference: break
             }
@@ -385,14 +390,44 @@ struct TopicReading {
         case .head: isSuited = !finless; presence(profile, [(.humpHead, 0), (.horns, 1), (.headTufts, 2)], otherwise: 3)
         case .antennae: isSuited = finless; presence(profile, [(.antennae, 0)], otherwise: 1)
         case .claws: isSuited = finless; presence(profile, [(.claws, 0)], otherwise: 1)
+        case .discShape:
+            isSuited = profile.groups.contains("ray")
+            if !profile.groups.isDisjoint(with: ["guitarfish", "sawfish"]) { set([3], 0.85) }
+            else { either(profile, [(.roundDisc, 0), (.diamondDisc, 1), (.wideDisc, 2)]) }
+        case .tailLength:
+            isSuited = profile.groups.contains("ray")
+            either(profile, [(.longTail, 0), (.whipTail, 0), (.shortTail, 1)])
+        case .tailMarks:
+            // Mentioned only where they are there, as fin tips are.
+            isSuited = profile.groups.contains("ray")
+            let colors = Self.region([.tail], look)
+            let found = [look.patterns.contains { $0.kind == .stripes && $0.region == .tail && $0.orientation != .horizontal } ? 0 : nil, colors.contains(ColorSet(.white)) ? 1 : nil, colors.contains(ColorSet(.black)) ? 2 : nil].compactMap { $0 }
+            if found.isEmpty { set([3], 0.3) } else { set(found, 0.8) }
+        case .width:
+            isSuited = profile.groups.contains("ray")
+            guard let maximum = profile.maximumSize, profile.sizeIsWidth else { return }
+            sizes(topic, maximum)
+        case .rough: isSuited = profile.groups.contains("ray"); presence(profile, [(.thorny, 0)], otherwise: 1)
+        case .backFins: isSuited = profile.groups.contains("shark"); either(profile, [(.equalDorsals, 0), (.smallSecondDorsal, 1)])
+        case .backFinTip, .tailEdge:
+            isSuited = profile.groups.contains("shark")
+            let part: BodyRegion = topic == .tailEdge ? .tail : .dorsalFin
+            // "White-tipped fins" says it of each of them, a little less surely.
+            let own = Self.edges([part], look), found = Self.darkOrWhite(own.isEmpty ? Self.edges([.fins], look) : own)
+            if found.isEmpty { set([2], 0.3) } else { set(found, own.isEmpty ? 0.6 : 0.85) }
+        case .limbBands:
+            isSuited = finless && !profile.features.union(profile.groupFeatures).isDisjoint(with: FeatureSet([.legs, .claws]))
+            if look.patterns.contains(where: { $0.kind == .stripes && [.legs, .claws].contains($0.region) }) { set([0], 0.8) } else { set([1], 0.3) }
+        case .seeThrough: isSuited = finless; presence(profile, [(.transparent, 0)], otherwise: 1)
+        case .shellKind:
+            isSuited = profile.groups.contains("mollusk") && !profile.groups.contains("cuttlefish")
+            either(profile, [(.spiralShell, 0), (.hingedShell, 1), (.earShell, 2)])
+        case .skin:
+            isSuited = !profile.groups.isDisjoint(with: ["octopus", "cuttlefish", "sea cucumber", "sea slug"])
+            presence(profile, [(.bumpySkin, 1)], otherwise: 0)
         case .size:
-            guard let maximum = profile.maximumSize, !profile.sizeIsWidth else { return }
-            for (slot, choice) in topic.choices.enumerated() {
-                if case .size(let range) = choice.observations[0].kind { shares[slot] = max(0, SpeciesEvidenceRanker.sizeProbability(range, logMaximum: log(maximum))) }
-            }
-            let sum = shares.sum()
-            guard sum > 0 else { return }
-            shares /= sum; trust = 0.9
+            guard let maximum = profile.maximumSize, !profile.sizeIsWidth, !profile.sizeIsPart else { return }
+            sizes(topic, maximum)
         case .place:
             let places = ["reef": 0, "sand": 1, "open water": 2, "seagrass": 3, "mangrove": 4, "anemone": 5]
             let own = profile.habitats.compactMap { places[$0] }
@@ -428,6 +463,29 @@ struct TopicReading {
         if !found.isEmpty { set(found, 0.9); return }
         let group = traits.filter { profile.groupFeatures.contains(FeatureSet($0.0)) }.map(\.1)
         if !group.isEmpty { set(group, 0.5) } else { set([no], 0.3) }
+    }
+
+    private mutating func sizes(_ topic: RefinementTopic, _ maximum: Double) {
+        for (slot, choice) in topic.choices.enumerated() {
+            if case .size(let range) = choice.observations[0].kind { shares[slot] = max(0, SpeciesEvidenceRanker.sizeProbability(range, logMaximum: log(maximum))) }
+        }
+        let sum = shares.sum()
+        guard sum > 0 else { return }
+        shares /= sum; trust = 0.9
+    }
+
+    /// One of several shapes a part always has. Silent when neither the record nor the family says.
+    private mutating func either(_ profile: SpeciesIdentificationProfile, _ traits: [(AnatomyFeature, Int)]) {
+        func found(_ features: FeatureSet) -> Set<Int> { Set(traits.filter { features.contains(FeatureSet($0.0)) }.map(\.1)) }
+        let own = found(profile.features.union(profile.nameFeatures).union(profile.definingFeatures))
+        if own.isEmpty { set(found(profile.groupFeatures), 0.6) } else { set(own, 0.85) }
+    }
+
+    private static func edges(_ regions: Set<BodyRegion>, _ look: SpeciesIdentificationProfile.Appearance) -> ColorSet {
+        look.regional.reduce(into: ColorSet()) { if $1.isEdge, regions.contains($1.region) { $0.formUnion($1.colors) } }
+    }
+    private static func darkOrWhite(_ colors: ColorSet) -> [Int] {
+        [colors.isDisjoint(with: [ColorSet(.black), ColorSet(.brown)]) ? nil : 0, colors.isDisjoint(with: [ColorSet(.white), ColorSet(.silver)]) ? nil : 1].compactMap { $0 }
     }
 
     private static func shape(_ shape: ShapeClass) -> Int {
@@ -469,6 +527,6 @@ struct TopicReading {
 extension RefinementTopic {
     /// Traits records mention only when they are there.
     var isPresence: Bool {
-        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws, .finTips: true; default: false }
+        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin: true; default: false }
     }
 }

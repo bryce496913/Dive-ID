@@ -17,6 +17,8 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static let policies: [String: @Sendable () -> EvidenceIdentificationEngine] = [
         "CC-007A": { EvidenceIdentificationEngine(refining: .cc007A) },
         "CC-007B": { EvidenceIdentificationEngine() },
+        // The current engine without the questions CC-007E added for sharks, rays and invertebrates.
+        "old-questions": { var service = IdentificationRefinementService(); service.omitted = [.discShape, .tailLength, .tailMarks, .width, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .shellKind, .skin]; return EvidenceIdentificationEngine(refining: service) },
         // One part at a time, each added to CC-007A.
         "coverage": { engine { $0.weighing.comparesWithLikely = true; $0.weighing.ignoresSilence = true } },
         "utility": { engine { $0.usesAgreement = true; $0.looksAhead = 0.5; $0.repetitionCost = 0.6; $0.knowsGroupShape = true } },
@@ -34,7 +36,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static func engine(_ text: String) -> (@Sendable () -> EvidenceIdentificationEngine)? {
         if let known = policies[text] { return known }
         guard let colon = text.firstIndex(of: ":") else { return nil }
-        var service = IdentificationRefinementService()
+        var service = IdentificationRefinementService(), weights = EvidenceWeights.standard
         for pair in text[text.index(after: colon)...].split(separator: ";") {
             let parts = pair.split(separator: "=")
             guard parts.count == 2, let value = Double(parts[1]) else { return nil }
@@ -56,14 +58,18 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             case "known": service.minimumKnown = value
             case "noFinColour": if value > 0 { service.omitted.insert(.finColor) }
             case "noFinTips": if value > 0 { service.omitted.insert(.finTips) }
+            case "unsure": service.afterUnsure = value
             case "finKnown": service.minimumKnownFins = value
             case "n": service.considered = Int(value)
             case "t": service.temperature = value
+            // One of these per run: kept totals don't know the weights they were made with.
+            case "renown": weights.renown = value
+            case "familiarity": weights.familiarity = value
             default: return nil
             }
         }
-        let chosen = service
-        return { EvidenceIdentificationEngine(refining: chosen) }
+        let chosen = service, ranker = SpeciesEvidenceRanker(weights: weights)
+        return { EvidenceIdentificationEngine(ranker: ranker, refining: chosen) }
     }
 
     func testComparePolicies() async throws {

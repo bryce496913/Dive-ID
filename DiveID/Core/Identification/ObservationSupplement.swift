@@ -136,7 +136,7 @@ extension ParsedDescription {
         case (.color(_, let first, let firstEdge), .color(_, let second, let secondEdge)): first == second && firstEdge == secondEdge
         case (.pattern(let first, _, _, _, _), .pattern(let second, _, _, _, _)): first == second || Set([first, second]) == [.spots, .eyespot]
         case (.shape, .shape), (.size, .size), (.depth, .depth): true
-        case (.feature(let first), .feature(let second)): first == second || RefinementTopic.tailShapes.contains(first) && RefinementTopic.tailShapes.contains(second)
+        case (.feature(let first), .feature(let second)): first == second || [RefinementTopic.tailShapes, RefinementTopic.discShapes, RefinementTopic.secondDorsals, RefinementTopic.shellKinds, [.longTail, .shortTail]].contains { $0.contains(first) && $0.contains(second) }
         case (.group(let first), .group(let second)): MarineGroups.byID[first]?.isBroad == true && MarineGroups.byID[second]?.isBroad == true
         case (.behavior(let first), .behavior(let second)): company.contains(first) && company.contains(second)
         default: false

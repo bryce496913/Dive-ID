@@ -218,6 +218,25 @@ struct SpeciesEvidenceRanker: Sendable {
 
     private static let tailFeatures: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
 
+    /// Parts that have one shape or another, where a record of one speaks against the other: how strongly.
+    /// What a family is known to have here counts nearly as much as a species' own record of it: a skate
+    /// whose record doesn't mention its outline isn't less of a diamond than one whose does.
+    /// A round and a diamond-shaped disc shade into each other, and so do a diamond and a wide one.
+    private static let alternatives: [AnatomyFeature: [(AnatomyFeature, Double)]] = [
+        .roundDisc: [(.wideDisc, 0.9), (.diamondDisc, 0.5)], .diamondDisc: [(.roundDisc, 0.5)], .wideDisc: [(.roundDisc, 0.9)],
+        .shortTail: [(.longTail, 0.7), (.whipTail, 0.5)], .longTail: [(.shortTail, 0.7)], .whipTail: [(.shortTail, 0.5)],
+        .equalDorsals: [(.smallSecondDorsal, 0.8)], .smallSecondDorsal: [(.equalDorsals, 0.8)],
+        .spiralShell: [(.hingedShell, 2), (.earShell, 1)], .hingedShell: [(.spiralShell, 2), (.earShell, 1.5)], .earShell: [(.spiralShell, 1), (.hingedShell, 1.5)],
+    ]
+    /// An outline that whole families share: right for the animal, and no sign of which of them it is.
+    static let outlines = Set(alternatives.keys.map(\.name) + [ShapeClass.flat.name])
+    private static func contradiction(_ feature: AnatomyFeature, _ profile: SpeciesIdentificationProfile) -> Double? {
+        guard let others = alternatives[feature] else { return nil }
+        let own = profile.features.union(profile.definingFeatures)
+        guard !own.contains(FeatureSet(feature)) else { return nil }
+        return others.first { own.contains(FeatureSet($0.0)) }?.1
+    }
+
     /// Traits all forms of the species share.
     private func structural(_ item: DiverObservation, _ prepared: Prepared, _ profile: SpeciesIdentificationProfile, _ index: SpeciesProfileIndex, _ result: inout SpeciesEvidence) {
         func add(_ kind: EvidenceContribution.Kind, _ summary: String, _ value: Double, _ source: TraitSource? = nil) {
@@ -254,29 +273,35 @@ struct SpeciesEvidenceRanker: Sendable {
             // An unusual shape is rarely said of an animal without it.
             let noise = [.boxy, .leaflike, .lumpy, .flat, .serpentine].contains(shape) ? 0.06 : 0.15
             let byRecord = recorded.map { ratio(fit: $0, share: share, hit: 0.8, noise: noise) }
-            let byGroup = known > 0 ? ratio(fit: known, share: share, hit: 0.8, noise: noise) * TraitSource.groupKnowledge.trust : 0
+            let byGroup = known > 0 ? ratio(fit: known, share: share, hit: 0.8, noise: noise) * (shape == .flat && profile.groups.contains("ray") ? 1 : TraitSource.groupKnowledge.trust) : 0  // every ray is flat
             if let byRecord, byRecord >= byGroup || byGroup == 0 { add(.shape, nearest(profile.shapes, byRecord), max(-1.2, byRecord), .recordField) }
             else if byGroup > 0 { add(.shape, nearest(profile.groupShapes, byGroup), byGroup, .groupKnowledge) }
             else if byRecord == nil { result.unrecorded.append("body shape") }
 
         case .feature(let feature):
             let bit = FeatureSet(feature), share = index.featureShare[feature.rawValue]
-            let source: TraitSource? = profile.features.contains(bit) ? .recordText : profile.nameFeatures.contains(bit) ? .nameDerived : profile.groupFeatures.contains(bit) ? .groupKnowledge : nil
+            // What a family mostly has gives way to what the species' own record says instead.
+            let source: TraitSource? = profile.features.contains(bit) ? .recordText : profile.nameFeatures.contains(bit) ? .nameDerived : profile.groupFeatures.contains(bit) && Self.contradiction(feature, profile) == nil ? .groupKnowledge : nil
             guard item.isPresent else { return denied(.feature, feature.name, has: source != nil, strength: source == .groupKnowledge ? 0.6 : 1.4, source) }
             if let source {
-                add(.feature, feature.name, min(3, ratio(fit: 1, share: share, hit: 0.8, noise: 0.03)) * (source == .groupKnowledge && profile.definingFeatures.contains(bit) ? 0.95 : source.trust), source)
+                add(.feature, feature.name, min(3, ratio(fit: 1, share: share, hit: 0.8, noise: 0.03)) * (source == .groupKnowledge && (profile.definingFeatures.contains(bit) || Self.alternatives[feature] != nil) ? 0.95 : source.trust), source)
             } else if Self.tailFeatures.contains(feature), profile.knowsTailShape {
                 let isNear = feature == .crescentTail && profile.features.contains(FeatureSet(.forkedTail)) || feature == .forkedTail && profile.features.contains(FeatureSet(.crescentTail)) || feature == .roundedTail && profile.features.contains(FeatureSet(.squareTail))
                 if !isNear { add(.feature, feature.name, -0.7, .recordField) }
+            } else if let strength = Self.contradiction(feature, profile) { add(.feature, feature.name, -strength, .recordText)
             } else { result.unrecorded.append(feature.name) }
 
         case .size(let range):
             guard let maximum = profile.maximumSize else { result.unrecorded.append("size"); return }
-            let trust = (range.basis == .measured ? 1.0 : range.basis == .comparison ? 0.85 : 0.6) * (profile.sizeIsWidth ? 0.5 : 1)
-            let probability = Self.sizeProbability(range, logMaximum: log(maximum))
+            // A width beside a recorded length, or the reverse, says less: how wide a ray is for its length differs.
+            let isAcross = range.basis == .width, isMixed = isAcross != profile.sizeIsWidth
+            let trust = (range.basis == .measured ? 1.0 : range.basis == .word ? 0.6 : 0.85) * (isMixed ? 0.5 : 1)
+            let probability = Self.sizeProbability(range, logMaximum: log(isAcross && isMixed ? maximum * 0.65 : maximum))
             var value = log((probability + 0.01) / (prepared.sizeBackground + 0.01))
             // Several stages are smaller than the adult the record measures.
             if prepared.query.lifeStages.contains(.juvenile), range.middle < maximum { value = max(value, -0.2) }
+            // Longer than a recorded mantle or carapace is what the whole animal is.
+            if profile.sizeIsPart { value = min(range.middle > maximum ? max(value, 0) : value, 0.5) }
             add(.size, value >= 0 ? "a size that fits" : "described size", max(-3, min(1.6, value)) * trust * (item.isPresent ? 1 : -0.3), .recordField)
 
         case .depth(let range):
@@ -404,6 +429,12 @@ struct SpeciesEvidenceRanker: Sendable {
             let summary = Self.patternSummary(kind, colors, region, orientation, count)
             let known = look.patterns
             guard item.isPresent else {
+                // "No markings" is about all of them. One on the belly or the mouth is easily missed.
+                if kind == .marks, region == nil {
+                    let seen = known.filter { ![.belly, .mouth, .eye].contains($0.region ?? .body) }
+                    if !seen.isEmpty { add(.pattern, summary, seen.contains { ($0.region ?? .body) == .body } ? -0.8 : -0.3, .recordField) }
+                    return
+                }
                 let hits = known.filter { kind.fit($0.kind) >= 0.8 && (region == nil || $0.region.map { $0.overlap(region!) > 0 } ?? false) && (colors.isEmpty || $0.colors.isEmpty || colors[0].fit($0.colors) > 0.5) }
                 if !hits.isEmpty { add(.pattern, summary, -1.2, .recordField) } else if !known.isEmpty { items.append(EvidenceContribution(kind: .pattern, summary: "no \(kind.name)", value: 0.2 * item.certainty, source: .recordField)) }
                 return
