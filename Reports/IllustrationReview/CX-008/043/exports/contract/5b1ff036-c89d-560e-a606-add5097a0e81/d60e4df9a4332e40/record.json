@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5b1ff036-c89d-560e-a606-add5097a0e81",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5b1ff036-c89d-560e-a606-add5097a0e81",
+    "assetID": "illus:5b1ff036-c89d-560e-a606-add5097a0e81:adult:lateral",
+    "scientificName": "Paracheilinus lineopunctatus",
+    "commonName": "Spot-lined flasher",
+    "master": "Reports/IllustrationReview/CX-008/043/5b1ff036-c89d-560e-a606-add5097a0e81/native.png",
+    "nativeSHA256": "f3c69039b45f7cb9159b8ef205d2bcc2dbb4582880d648e8c044522bacb07d53",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Four long rays visible. Confirm natural variation and fin spread against further display views."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/5b1ff036-c89d-560e-a606-add5097a0e81/generation.json",
+    "generationSHA256": "6fcd95b0abd05341dee1fbfa348a93ee1866c7c2c3799d0ba40352b153b8852c",
+    "origin": "Reports/IllustrationReview/CX-008/043/5b1ff036-c89d-560e-a606-add5097a0e81/generation.json",
+    "originSHA256": "6fcd95b0abd05341dee1fbfa348a93ee1866c7c2c3799d0ba40352b153b8852c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d60e4df9a4332e40893a732fe614e40dd1e007ad69dfe04df2dbdd205d43600e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/5b1ff036-c89d-560e-a606-add5097a0e81-illus-adult-lateral-r1.webp",
+  "bytes": 157710,
+  "format": "webp",
+  "sha256": "e28cf94910c5f936342c8d6d725457362d01e4b850317186469af408d3f28db2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          72,
+          69,
+          953,
+          481
+        ],
+        "margins": [
+          72,
+          69,
+          71,
+          77
+        ],
+        "occupancy": [
+          0.8603515625,
+          0.7383512544802867
+        ],
+        "centerOffset": [
+          0.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          73,
+          70,
+          952,
+          480
+        ],
+        "margins": [
+          73,
+          70,
+          72,
+          78
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7347670250896058
+        ],
+        "centerOffset": [
+          0.5,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1087,
+    "outsideLargest": 21864,
+    "enclosedTransparent": 7156,
+    "faint": 48927,
+    "possibleMatte": 23782
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3895,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:40:28.700379+00:00"
+}
