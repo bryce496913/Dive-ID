@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5421edb5-6295-55cc-a00f-65083900623f",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5421edb5-6295-55cc-a00f-65083900623f",
+    "assetID": "illus:5421edb5-6295-55cc-a00f-65083900623f:adult:lateral",
+    "scientificName": "Coryphopterus tortugae",
+    "commonName": "Patch-reef goby",
+    "master": "Reports/IllustrationReview/CX-008/065/5421edb5-6295-55cc-a00f-65083900623f/native.png",
+    "nativeSHA256": "87609f60fb502be00dcd84262e6bf5bf9e613649a3bf8c4c864e207f05004c95",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Cheek stripes clear. Review line through eye, faint blue dots and position of tail bar."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/065/5421edb5-6295-55cc-a00f-65083900623f/generation.json",
+    "generationSHA256": "f28c1ae2ecc8643db859c3092ba49d05e272e3796810afe8e2e85fe0d01c5f92",
+    "origin": "Reports/IllustrationReview/CX-008/065/5421edb5-6295-55cc-a00f-65083900623f/generation.json",
+    "originSHA256": "f28c1ae2ecc8643db859c3092ba49d05e272e3796810afe8e2e85fe0d01c5f92"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "90df62e01c11978a1732f5cea5306e53789a0299bd46d9913bc4c195ac89eedb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 399,
+  "path": "display/5421edb5-6295-55cc-a00f-65083900623f-illus-adult-lateral-r1.webp",
+  "bytes": 103402,
+  "format": "webp",
+  "sha256": "f91484e56692f83566713b6f8673204fb8fd4d6f784732a2c518732524d47123",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          58,
+          46,
+          978,
+          350
+        ],
+        "margins": [
+          58,
+          46,
+          46,
+          49
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7619047619047619
+        ],
+        "centerOffset": [
+          6.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          48,
+          973,
+          318
+        ],
+        "margins": [
+          60,
+          48,
+          51,
+          81
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.6766917293233082
+        ],
+        "centerOffset": [
+          4.5,
+          -16.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          61,
+          49,
+          973,
+          318
+        ],
+        "margins": [
+          61,
+          49,
+          51,
+          81
+        ],
+        "occupancy": [
+          0.890625,
+          0.6741854636591479
+        ],
+        "centerOffset": [
+          5.0,
+          -16.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 99,
+    "enclosedTransparent": 2053,
+    "faint": 4982,
+    "possibleMatte": 2701
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2745,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:13:23.719453+00:00"
+}
