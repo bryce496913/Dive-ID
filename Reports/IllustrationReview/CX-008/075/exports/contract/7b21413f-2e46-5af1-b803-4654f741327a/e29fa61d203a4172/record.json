@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7b21413f-2e46-5af1-b803-4654f741327a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7b21413f-2e46-5af1-b803-4654f741327a",
+    "assetID": "illus:7b21413f-2e46-5af1-b803-4654f741327a:adult:lateral",
+    "scientificName": "Hypoplectrodes nigroruber",
+    "commonName": "Banded seaperch",
+    "master": "Reports/IllustrationReview/CX-008/075/7b21413f-2e46-5af1-b803-4654f741327a/r2/native.png",
+    "nativeSHA256": "e36c02857ea89ecdac6ec835a85e46df94d9d483c01635e959c92cc5403b5919",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Extra stripe removed. Check cheek fleck shape, bar spacing and fin counts against additional adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/075/7b21413f-2e46-5af1-b803-4654f741327a/r2/generation.json",
+    "generationSHA256": "d0021911dd7e8b15c230fe5b8b49b64f8803da86c13870dc98f5181d8e0595d3",
+    "origin": "Reports/IllustrationReview/CX-008/075/7b21413f-2e46-5af1-b803-4654f741327a/r2/generation.json",
+    "originSHA256": "d0021911dd7e8b15c230fe5b8b49b64f8803da86c13870dc98f5181d8e0595d3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e29fa61d203a4172316a08c104b41af409afb1ab90a9d2b9e65c6fb021bcbe40",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1743,
+      864
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/7b21413f-2e46-5af1-b803-4654f741327a-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11734,
+  "format": "webp",
+  "sha256": "ccab6a34c8bb0154d04faa05951d0a181d71f0143ebc8fc0881b399ab7b15ffa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          15,
+          247,
+          124
+        ],
+        "margins": [
+          14,
+          15,
+          9,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8014705882352942
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          17,
+          245,
+          122
+        ],
+        "margins": [
+          16,
+          17,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7720588235294118
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          18,
+          244,
+          122
+        ],
+        "margins": [
+          16,
+          18,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7647058823529411
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 26,
+    "enclosedTransparent": 444,
+    "faint": 656,
+    "possibleMatte": 131
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.265,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:29:03.559846+00:00"
+}

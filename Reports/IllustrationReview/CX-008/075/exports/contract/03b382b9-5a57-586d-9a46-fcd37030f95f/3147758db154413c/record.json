@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "03b382b9-5a57-586d-9a46-fcd37030f95f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "03b382b9-5a57-586d-9a46-fcd37030f95f",
+    "assetID": "illus:03b382b9-5a57-586d-9a46-fcd37030f95f:adult:lateral",
+    "scientificName": "Caprodon schlegelii",
+    "commonName": "Sunrise perch",
+    "master": "Reports/IllustrationReview/CX-008/075/03b382b9-5a57-586d-9a46-fcd37030f95f/native.png",
+    "nativeSHA256": "4c6751d5515a30e68c6fb0330b89fd8b500ee04af9662386e9dd62ddf486ae06",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extent of dorsal spots and tail fork against folded specimen fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/075/03b382b9-5a57-586d-9a46-fcd37030f95f/generation.json",
+    "generationSHA256": "5d6ad052023d5b7220deff833e34f341408fc5a948d0ca3c23ba8938ecdf26cf",
+    "origin": "Reports/IllustrationReview/CX-008/075/03b382b9-5a57-586d-9a46-fcd37030f95f/generation.json",
+    "originSHA256": "5d6ad052023d5b7220deff833e34f341408fc5a948d0ca3c23ba8938ecdf26cf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3147758db154413cf3ed5072674b64164ebe7e66429750d4f0d65cb945db7f0c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/03b382b9-5a57-586d-9a46-fcd37030f95f-illus-adult-lateral-r1.webp",
+  "bytes": 135404,
+  "format": "webp",
+  "sha256": "734624032abf01b0869f1b6cf49642df4eeb93657d6d6633a8f42647d934d45b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          88,
+          956,
+          480
+        ],
+        "margins": [
+          70,
+          88,
+          68,
+          78
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7025089605734767
+        ],
+        "centerOffset": [
+          1.0,
+          5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          89,
+          955,
+          479
+        ],
+        "margins": [
+          71,
+          89,
+          69,
+          79
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6989247311827957
+        ],
+        "centerOffset": [
+          1.0,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 460,
+    "outsideLargest": 3293,
+    "enclosedTransparent": 2158,
+    "faint": 9586,
+    "possibleMatte": 4086
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6037,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:28:18.733213+00:00"
+}

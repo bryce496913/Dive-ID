@@ -1,0 +1,178 @@
+{
+  "source": {
+    "speciesId": "17532f45-593e-5a9d-8147-f0e6e0072f0c",
+    "variant": "adult",
+    "group": "irregular",
+    "view": "lateral",
+    "revision": 1,
+    "id": "17532f45-593e-5a9d-8147-f0e6e0072f0c",
+    "assetID": "illus:17532f45-593e-5a9d-8147-f0e6e0072f0c:adult:lateral",
+    "scientificName": "Abantennarius coccineus",
+    "commonName": "Scarlet frogfish",
+    "master": "Reports/IllustrationReview/CX-008/075/17532f45-593e-5a9d-8147-f0e6e0072f0c/native.png",
+    "nativeSHA256": "701e3dc6f89fad44ac28cab04e53a144c3588de7f856e7a17c89dcc499ffd383",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check lure length and pointed dorsal spines against the softer profile in the observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/075/17532f45-593e-5a9d-8147-f0e6e0072f0c/generation.json",
+    "generationSHA256": "25557216aa09afaf32b26681bf780ac6fd7d2b7cfe1866250d4108153c1b2156",
+    "origin": "Reports/IllustrationReview/CX-008/075/17532f45-593e-5a9d-8147-f0e6e0072f0c/generation.json",
+    "originSHA256": "25557216aa09afaf32b26681bf780ac6fd7d2b7cfe1866250d4108153c1b2156"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "66bd87e73cd388cdafe33278325136d229b8d7cbc3c6fe1162c617139c806765",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/17532f45-593e-5a9d-8147-f0e6e0072f0c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 18052,
+  "format": "webp",
+  "sha256": "c26537ddfe40b4411d74015d1e37dc71d785ac11c56fc5da9cd4cd364f570a86",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          238,
+          164
+        ],
+        "margins": [
+          17,
+          11,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8595505617977528
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          21,
+          236,
+          160
+        ],
+        "margins": [
+          24,
+          21,
+          20,
+          18
+        ],
+        "occupancy": [
+          0.828125,
+          0.7808988764044944
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          21,
+          235,
+          159
+        ],
+        "margins": [
+          24,
+          21,
+          21,
+          19
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7752808988764045
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 393,
+    "enclosedTransparent": 590,
+    "faint": 1296,
+    "possibleMatte": 447
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4911,
+  "issues": [
+    "strict margins",
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:28:18.417055+00:00"
+}
