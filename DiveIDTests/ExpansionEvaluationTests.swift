@@ -90,6 +90,18 @@ final class ExpansionEvaluationTests: XCTestCase {
         }
     }
 
+    /// Two species called "chocolate chip star" and "… sea star" share an everyday name, so it settles neither.
+    func testStarSeaStarAndStarfishAreOneName() async throws {
+        let (_, expanded, _) = try await Self.packs(), engine = EvidenceIdentificationEngine()
+        for text in ["chocolate chip star", "chocolate chip starfish", "chocolate chip sea star"] {
+            let found = try await engine.guidedTrace(description: text, refinement: nil, pack: expanded).trace.result.candidates
+            XCTAssertEqual(Set(found.prefix(2).map(\.profile.scientificName)), ["Protoreaster nodosus", "Nidorellia armata"], text)
+            XCTAssertLessThan(found.first?.score ?? 1, 0.75, text)
+        }
+        let one = try await engine.guidedTrace(description: "sunflower starfish", refinement: nil, pack: expanded).trace.result.candidates.first
+        XCTAssertEqual(one?.profile.scientificName, "Pycnopodia helianthoides"); XCTAssertGreaterThan(one?.score ?? 0, 0.9)
+    }
+
     /// Descriptions of animals the catalogue has had all along keep their answers when the set comes in.
     func testOldAnswersStayWithTheStagedSpeciesAdded() async throws {
         let (now, expanded, _) = try await Self.packs(), engine = EvidenceIdentificationEngine()

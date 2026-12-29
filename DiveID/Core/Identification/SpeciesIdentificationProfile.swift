@@ -156,6 +156,13 @@ struct SpeciesProfileIndex: Sendable {
         }.count
     }
 
+    /// "Chocolate chip star", "… sea star" and "… starfish" are one name to a diver. "Blue starfish" describes, so it isn't made from "Blue star".
+    private static func starNames(_ name: String) -> [String] {
+        let endings = [" sea star", " starfish", " star"]
+        guard let ending = endings.first(where: name.hasSuffix) else { return [] }
+        return endings.map { name.dropLast(ending.count) + $0 }.filter { $0 != name && !onlyDescribes($0.split(separator: " ")) }
+    }
+
     private static func onlyDescribes(_ words: [Substring]) -> Bool {
         guard words.count > 1 else { return false }
         return words.enumerated().allSatisfy { offset, word in
@@ -199,6 +206,7 @@ struct SpeciesProfileIndex: Sendable {
                 own.insert(key)
                 if name != record.commonName, Self.onlyDescribes(parts) { describing[key, default: []].insert(index) }
             }
+            if built[index].groups.contains("starfish") { own.formUnion(own.flatMap(Self.starNames)) }
             // Also listed as an alias, in other letters: it is still the name.
             describing[LocalObservationParser.normalize(record.commonName)]?.remove(index)
             let main = DescriptionNormalizer.tokens(record.commonName).filter(\.isWord).flatMap { MarineObservationParser.compound($0.word) ?? [$0.word] }.map { Substring($0) }
