@@ -44,7 +44,7 @@ final class PilotIllustrationTests: XCTestCase {
         addTeardownBlock { try? FileManager.default.removeItem(at: app) }
         let global = app.appendingPathComponent("IdentificationPacks/Global", isDirectory: true)
         try FileManager.default.createDirectory(at: global, withIntermediateDirectories: true)
-        try Data(#"{"packVersion": 26}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
+        try Data(#"{"packVersion": 27}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
         let bundle = try XCTUnwrap(Bundle(url: app))
         let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle)] + IllustrationPack.unapproved(in: bundle) }
         // As in Release and Internal: no folder, no pilots, and nothing found in the repository instead.
@@ -86,7 +86,7 @@ final class PilotIllustrationTests: XCTestCase {
                 assets[0]["pilot"] = nil
             }
         }
-        let store = SpeciesIllustrationStore(packs: { [IllustrationPack(directory: approved, cataloguePackVersion: 26), Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
+        let store = SpeciesIllustrationStore(packs: { [IllustrationPack(directory: approved, cataloguePackVersion: 27), Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
         let shown = await store.load(.init(speciesID: lionfish)), other = await store.load(.init(speciesID: turtle))
         XCTAssertNil(shown.image?.asset.pilot)
         XCTAssertNotNil(other.image?.asset.pilot)
@@ -121,7 +121,7 @@ final class PilotIllustrationTests: XCTestCase {
             XCTAssertEqual(library.diagnostics.map(\.code), [code])
             XCTAssertEqual(library.illustratedSpeciesIDs.count, 19)
         }
-        XCTAssertEqual(SpeciesIllustrationLibrary(manifest: nil, cataloguePackVersion: 26, eligibility: .pilot).diagnostics.map(\.code), [.pilotMissing])
+        XCTAssertEqual(SpeciesIllustrationLibrary(manifest: nil, cataloguePackVersion: 27, eligibility: .pilot).diagnostics.map(\.code), [.pilotMissing])
 
         // A valid picture of another animal of the same size, and one that isn't there.
         let folder = try pack { _ in }, display = "display/\(id)-illus-adult-lateral-r3.webp"
@@ -132,7 +132,7 @@ final class PilotIllustrationTests: XCTestCase {
                 data[data.count - 100] ^= 0xFF
                 try data.write(to: file)
             }
-            let store = SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
+            let store = SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
             let page = await store.load(.init(speciesID: lionfish, rendition: .full)), other = await store.load(.init(speciesID: turtle, rendition: .full))
             XCTAssertEqual(page, state)
             XCTAssertNotNil(other.image)
@@ -241,9 +241,9 @@ final class PilotIllustrationTests: XCTestCase {
     }
 #endif
 
-    private static func pack() -> IllustrationPack { IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot) }
+    private static func pack() -> IllustrationPack { IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot) }
     private static func candidates() -> IllustrationPack {
-        IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 26, eligibility: .pilot)
+        IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 27, eligibility: .pilot)
     }
 #endif
 
@@ -254,7 +254,7 @@ final class PilotIllustrationTests: XCTestCase {
     }
 
     private func library(_ manifest: JSON, _ eligibility: IllustrationEligibility) throws -> SpeciesIllustrationLibrary {
-        SpeciesIllustrationLibrary(manifest: try JSONSerialization.data(withJSONObject: manifest), cataloguePackVersion: 26, eligibility: eligibility)
+        SpeciesIllustrationLibrary(manifest: try JSONSerialization.data(withJSONObject: manifest), cataloguePackVersion: 27, eligibility: eligibility)
     }
 
     private func edit(_ manifest: inout JSON, _ change: (inout [JSON]) -> Void) {
