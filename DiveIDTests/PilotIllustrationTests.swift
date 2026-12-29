@@ -180,6 +180,23 @@ final class PilotIllustrationTests: XCTestCase {
         }
     }
 
+    /// Ranking, match strength, questions, choices and regions can't use a picture, because
+    /// nothing that decides them can see one. Whoever changes that meets this test first.
+    func testNothingThatIdentifiesCanSeeAnIllustration() throws {
+        let core = Self.folder.deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("DiveID/Core", isDirectory: true)
+        var read = 0
+        for folder in ["Identification", "Services"] {
+            for file in try FileManager.default.contentsOfDirectory(at: core.appendingPathComponent(folder), includingPropertiesForKeys: nil)
+            where file.pathExtension == "swift" && file.lastPathComponent != "SpeciesIllustrationStore.swift" {
+                read += 1
+                let source = try String(contentsOf: file, encoding: .utf8)
+                for word in ["SpeciesIllustration", "speciesIllustrations", "IllustrationPack"] { XCTAssertFalse(source.contains(word), "\(file.lastPathComponent) mentions \(word)") }
+            }
+        }
+        XCTAssertGreaterThan(read, 20)
+    }
+
     func testThePagePlateFollowsTheAnimalsShape() async throws {
         let store = SpeciesIllustrationStore(packs: { [Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
         for pilot in await store.pilots() {

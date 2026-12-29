@@ -112,7 +112,7 @@ struct PilotDetails: View {
         DisclosureGroup("Details") {
             VStack(alignment: .leading, spacing: AppTheme.Spacing.m) {
                 if let review = pilot.pilot {
-                    item("Science", ([Self.words(review.scientificQA), review.severity].compactMap { $0 }.joined(separator: ", ") + ". " + [review.issue, review.action].compactMap { $0 }.joined(separator: " ")))
+                    item("Science", Self.science(review))
                     item("Technical", "\(Self.words(review.technicalQA)): \(review.technicalIssues)")
                     item("Status", "In this Debug build for review. Not approved, and not in Release or Internal.")
                     if let batch = review.batch { item("Batch", "\(review.collection ?? "") \(batch)" + (review.group.map { ", \($0) group" } ?? "")) }
@@ -138,6 +138,12 @@ struct PilotDetails: View {
     }
 
     static func words(_ status: String) -> String { status.replacingOccurrences(of: "_", with: " ").lowercased() }
+
+    private static func science(_ review: SpeciesIllustration.Pilot) -> String {
+        let status = [words(review.scientificQA), review.severity].compactMap { $0 }.joined(separator: ", ")
+        let rest = [review.issue, review.action].compactMap { $0 }.joined(separator: " ")
+        return "\(status). \(rest)"
+    }
 
     private static func file(_ file: SpeciesIllustration.File) -> String {
         "\(file.width) × \(file.height) px" + (file.bytes.map { ", \($0 / 1_000) KB" } ?? "")
