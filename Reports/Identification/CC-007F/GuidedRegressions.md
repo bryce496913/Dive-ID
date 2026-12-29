@@ -301,7 +301,7 @@ At the start: place 1, leading: Big blue octopus, White-spotted octopus, Common 
 | | Questions and the right species' place | Ends | Leading at the end | Confidence | Stopped |
 |---|---|---:|---|---:|---|
 | CC-007E | bodyColor: Brown 1 → 1<br>markings: Patches or blotches 1 → 3<br>size: Up to the length of my arm 3 → 3<br>place: On the reef 3 → 3 | 3 | Common octopus, Horned octopus, Big blue octopus | 0.58 | notRecorded |
-| CC-007F | bodyColor: Brown 1 → 1<br>markings: Patches or blotches 1 → 3<br>size: Up to the length of my arm 3 → 3<br>place: On the reef 3 → 3 | 3 | Common octopus, Horned octopus, Big blue octopus | 0.50 | notRecorded |
+| CC-007F | bodyColor: Brown 1 → 1<br>markings: Patches or blotches 1 → 3<br>size: Up to the length of my arm 3 → 3<br>place: On the reef 3 → 3 | 3 | Common octopus, Horned octopus, Big blue octopus | 0.58 | notRecorded |
 
 Still open: 2 other species still stand ahead; nothing is shown as more than a possible match; the records say too little for another question.
 
@@ -333,7 +333,7 @@ By place in the ten shown, as the totals count it.
 
 | Session | Species | Start | CC-007E | CC-007F | Largest fall now |
 |---|---|---:|---:|---:|---|
-| “brown fish with orange lips” | Naso lituratus | 2 | **3** | **5** | tailColor: White 2 → 10 |
+| “brown fish with orange lips” | Naso lituratus | 2 | **3** | **3** | tailColor: White 2 → 10 |
 | “butterflyfish, white I think, maybe yellow fins” | Chaetodon ocellatus | 6 | **17** | **17** | tailColor: White 6 → 13 |
 | “pair of yellow fish hovering under a coral ledge” | Chaetodon semilarvatus | 5 | **10** | **10** | stripeColor: Orange 12 → 23 |
 | “giant grey grouper with a few dark blotches” | Epinephelus tukula | 7 | **10** | **10** | tailShape: Rounded 6 → 10 |
@@ -341,10 +341,11 @@ By place in the ten shown, as the totals count it.
 | “tiny yellow fish sitting on coral” | Gobiodon okinawae | 1 | **5** | **5** | tailShape: Rounded 2 → 5 |
 | “stingray with blue spots” | Neotrygon kuhlii | 2 | **3** | **3** | bodyColor: Brown 2 → 3 |
 | “small orange fish with a dark ring at the tail” | Ostorhinchus aureus | 3 | **15** | **16** | tailColor: Black 3 → 20 |
-| “weird flat crustacean at night” | Scyllarides aequinoctialis | 3 | **5** | 3 | no longer falls |
+| “weird flat crustacean at night” | Scyllarides aequinoctialis | 3 | **5** | **5** | bodyColor: Brown 3 → 7 |
+| “shrimp buried in the sand” | Penaeus japonicus | 7 | 4 | **8** | bodyColor: Brown 7 → 13 |
 | “pale sea cucumber with black spots” | Pearsonothuria graeffei | 2 | **3** | **3** | size: Hand to forearm length 2 → 3 |
 | “sea cucumber with eye spots all over” | Bohadschia argus | 1 | **4** | **4** | spotColor: Brown 1 → 4 |
-| “brown eel with white dots” | Gymnothorax meleagris | 5 | **24** | **25** | size: Shorter than my hand (wrong) 5 → 25 |
+| “brown eel with white dots” | Gymnothorax meleagris | 5 | **24** | **24** | size: Shorter than my hand (wrong) 5 → 24 |
 | “brown grouper with spots” | Cephalopholis argus | 1 | **5** | **5** | spotColor: Black (wrong) 1 → 12 |
 | “grey shark on a drop off” | Carcharhinus amblyrhynchos | 1 | **3** | **3** | finTips: Yes, black or dark 1 → 3 |
 | “big fat grey shark with a blunt nose” | Carcharhinus leucas | 3 | **5** | **6** | place: On sand 3 → 6 |
@@ -363,5 +364,6 @@ By place in the ten shown, as the totals count it.
 | “octopus changing colour on a rock” | Octopus cyanea | 1 | **3** | **3** | markings: Patches or blotches 1 → 3 |
 | “brown octopus out on the reef in the daytime” | Octopus cyanea | 1 | **3** | **3** | markings: Patches or blotches 1 → 3 |
 | “cuttlefish with zebra stripes” | Sepia officinalis | 1 | **2** | **2** | bodyColor: Brown 1 → 2 |
+| “reddish squid with triangle fins at the back” | Loligo vulgaris | 2 | 1 | **4** | place: In open water 1 → 4 |
 | “scallop flat on the sand” | Pecten maximus | 2 | **8** | **8** | bodyColor: Brown 2 → 8 |
 | “sea cucumber with eye spots all over it” | Bohadschia argus | 1 | **2** | **2** | size: Hand to forearm length 1 → 2 |

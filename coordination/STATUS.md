@@ -10,7 +10,7 @@ _Updated 2026-12-29 by CC-007F._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 to CC-007E are merged. CC-007F [checked every fact that came from a search excerpt and made good and strong matches stricter](../Reports/Identification/CC-007F.md), in @@PR@@, not merged. No species record changed |
+| Current pass | None. CC-005 to CC-007E are merged. CC-007F [checked every fact that came from a search excerpt and made good and strong matches stricter](../Reports/Identification/CC-007F.md), in [PR 210](https://github.com/bryce496913/Dive-ID/pull/210), not merged. No species record changed |
 | Next pass | The owner chooses: first the Xcode build and the [device test](../Docs/DEVICE_TESTING.md), which nothing since CC-004B has had. Then CC-008 (approved art), or records for animals the catalogue lacks ([D-CC-60](DECISIONS.md), [proposal](../Reports/Identification/CC-007F/MissingGroups.md)) |
 | Latest handover | [CC-007F](handovers/claude/CC-007F.md) |
 | Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007F have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |

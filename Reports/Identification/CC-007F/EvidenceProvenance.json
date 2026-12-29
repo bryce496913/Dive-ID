@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "observations": 121743,
- "used": 118730,
+ "used": 118742,
  "classes": {
   "structured_record": {
    "meaning": "Structured data of FishBase or SeaLifeBase in a species record the owner approved",
@@ -16,12 +16,12 @@
   "source_description": {
    "meaning": "Read by a program from a description in FishBase or SeaLifeBase",
    "observations": 19254,
-   "used": 18870
+   "used": 18869
   },
   "identification_key": {
    "meaning": "Read by a program from an identification key in FishBase",
    "observations": 4532,
-   "used": 3836
+   "used": 3835
   },
   "secondary_reference": {
    "meaning": "Read by a program from a Wikipedia article",
@@ -31,7 +31,7 @@
   "secondary_other_language": {
    "meaning": "Read by a program from a Wikipedia article in another language",
    "observations": 7676,
-   "used": 7055
+   "used": 7050
   },
   "agent_read_page": {
    "meaning": "An agent opened the page and wrote the fact down",
@@ -40,8 +40,8 @@
   },
   "excerpt_confirmed": {
    "meaning": "Found in a search excerpt; its own source was then read and says it",
-   "observations": 174,
-   "used": 172
+   "observations": 287,
+   "used": 284
   },
   "excerpt_corroborated": {
    "meaning": "Found in a search excerpt; another source that was read says it",
@@ -50,23 +50,23 @@
   },
   "excerpt_corrected": {
    "meaning": "Found in a search excerpt; the source says something else, and the correction is used",
-   "observations": 32,
-   "used": 32
+   "observations": 13,
+   "used": 13
   },
   "excerpt_wrong": {
    "meaning": "Found in a search excerpt; what was read contradicts it or puts it on another form",
-   "observations": 21,
+   "observations": 14,
    "used": 0
   },
   "excerpt_unresolved": {
    "meaning": "Found in a search excerpt; nobody could check it",
-   "observations": 156,
-   "used": 105
+   "observations": 69,
+   "used": 32
   },
   "agent_read_photo": {
    "meaning": "An agent looked at one licensed photograph of the species",
    "observations": 2223,
-   "used": 1208
+   "used": 1207
   },
   "unknown": {
    "meaning": "No source is named",
@@ -86,9 +86,9 @@
   },
   "body_shape": {
    "agent_read_page": 10,
-   "excerpt_confirmed": 2,
+   "excerpt_confirmed": 3,
    "excerpt_corroborated": 1,
-   "excerpt_unresolved": 2
+   "excerpt_unresolved": 1
   },
   "colour": {
    "agent_read_photo": 1589,
@@ -106,9 +106,9 @@
   },
   "diagnostic_anatomy": {
    "agent_read_page": 69,
-   "excerpt_confirmed": 5,
+   "excerpt_confirmed": 8,
    "excerpt_corroborated": 16,
-   "excerpt_unresolved": 12,
+   "excerpt_unresolved": 9,
    "excerpt_wrong": 1
   },
   "distinguishing_feature": {
@@ -125,11 +125,10 @@
   },
   "fin_colour": {
    "agent_read_page": 123,
-   "excerpt_confirmed": 11,
-   "excerpt_corrected": 2,
+   "excerpt_confirmed": 18,
    "excerpt_corroborated": 20,
-   "excerpt_unresolved": 6,
-   "excerpt_wrong": 4
+   "excerpt_unresolved": 2,
+   "excerpt_wrong": 3
   },
   "habitat": {
    "excerpt_corroborated": 2,
@@ -141,11 +140,11 @@
   "pattern": {
    "agent_read_page": 342,
    "agent_read_photo": 634,
-   "excerpt_confirmed": 68,
-   "excerpt_corrected": 14,
+   "excerpt_confirmed": 109,
+   "excerpt_corrected": 8,
    "excerpt_corroborated": 101,
-   "excerpt_unresolved": 49,
-   "excerpt_wrong": 9,
+   "excerpt_unresolved": 18,
+   "excerpt_wrong": 5,
    "identification_key": 2992,
    "secondary_other_language": 2645,
    "secondary_reference": 2678,
@@ -155,10 +154,10 @@
   },
   "primary_colour": {
    "agent_read_page": 193,
-   "excerpt_confirmed": 48,
-   "excerpt_corrected": 12,
+   "excerpt_confirmed": 81,
+   "excerpt_corrected": 3,
    "excerpt_corroborated": 82,
-   "excerpt_unresolved": 53,
+   "excerpt_unresolved": 29,
    "excerpt_wrong": 4
   },
   "region": {
@@ -166,11 +165,10 @@
   },
   "secondary_colour": {
    "agent_read_page": 89,
-   "excerpt_confirmed": 26,
-   "excerpt_corrected": 4,
+   "excerpt_confirmed": 44,
+   "excerpt_corrected": 2,
    "excerpt_corroborated": 15,
-   "excerpt_unresolved": 22,
-   "excerpt_wrong": 1
+   "excerpt_unresolved": 7
   },
   "shape": {
    "source_description": 315,
@@ -181,21 +179,21 @@
   },
   "tail_colour": {
    "agent_read_page": 84,
-   "excerpt_confirmed": 13,
+   "excerpt_confirmed": 23,
    "excerpt_corroborated": 5,
-   "excerpt_unresolved": 11,
-   "excerpt_wrong": 2
+   "excerpt_unresolved": 2,
+   "excerpt_wrong": 1
   }
  },
- "conflicting": 339,
- "unconfirmedAndUsed": 105,
+ "conflicting": 330,
+ "unconfirmedAndUsed": 32,
  "withoutSource": [],
  "speciesWhoseLooksRestOn": {
-  "only Wikipedia or a photograph": 289,
+  "only Wikipedia or a photograph": 288,
   "only one photograph": 35,
-  "only unconfirmed excerpts": 7
+  "only unconfirmed excerpts": 4
  },
- "speciesWithAnyLook": 3994,
+ "speciesWithAnyLook": 3997,
  "reviewedByAPersonBesidesTheRecords": 0,
  "excerpts": {
   "facts": 629,
@@ -205,36 +203,36 @@
   "used before CC-007F": {
    "facts": 510,
    "outcomes": {
+    "SOURCE_CONFIRMED": 265,
     "INDEPENDENTLY_CORROBORATED": 192,
-    "SOURCE_CONFIRMED": 167,
-    "SOURCE_UNAVAILABLE": 94,
-    "PARTIALLY_SUPPORTED": 36,
-    "CONFLICTING_EVIDENCE": 12,
-    "INCORRECT_EXTRACTION": 4,
+    "SOURCE_UNAVAILABLE": 24,
+    "PARTIALLY_SUPPORTED": 14,
+    "INCORRECT_EXTRACTION": 6,
+    "CONFLICTING_EVIDENCE": 4,
     "INSUFFICIENT_EVIDENCE": 3,
     "WRONG_VARIANT": 2
    },
    "eligibility": {
-    "eligible": 359,
-    "unresolved": 106,
-    "corrected": 29,
-    "withheld": 16
+    "eligible": 457,
+    "unresolved": 32,
+    "corrected": 11,
+    "withheld": 10
    }
   },
   "withheld before CC-007F": {
    "facts": 119,
    "outcomes": {
     "INDEPENDENTLY_CORROBORATED": 54,
-    "SOURCE_UNAVAILABLE": 48,
-    "SOURCE_CONFIRMED": 7,
-    "PARTIALLY_SUPPORTED": 5,
-    "CONFLICTING_EVIDENCE": 5
+    "SOURCE_UNAVAILABLE": 36,
+    "SOURCE_CONFIRMED": 22,
+    "CONFLICTING_EVIDENCE": 4,
+    "PARTIALLY_SUPPORTED": 3
    },
    "eligibility": {
-    "eligible": 61,
-    "unresolved": 50,
-    "withheld": 5,
-    "corrected": 3
+    "eligible": 76,
+    "unresolved": 37,
+    "withheld": 4,
+    "corrected": 2
    }
   },
   "settled in CC-007E": {

@@ -94,11 +94,11 @@ A fact seen only in an excerpt goes into a research file as `low`, its source sa
 
 | Outcome | Means | In the app |
 |---|---|---|
-| `SOURCE_CONFIRMED` | The page itself was read and says it | Yes |
+| `SOURCE_CONFIRMED` | The page itself was read and says it. If another source differs, `note` says how | Yes |
 | `INDEPENDENTLY_CORROBORATED` | Another source that was read says it | Yes |
 | `PARTIALLY_SUPPORTED` | Part of it holds. `corrected` says which | The corrected fact |
 | `INCORRECT_EXTRACTION`, `WRONG_SPECIES`, `WRONG_VARIANT` | It says something else, or it is about another animal or form | No, or the corrected fact |
-| `CONFLICTING_EVIDENCE` | What was read contradicts it | No |
+| `CONFLICTING_EVIDENCE` | What was read contradicts it, and its own page couldn't be read or doesn't settle it | No |
 | `SOURCE_UNAVAILABLE`, `INSUFFICIENT_EVIDENCE`, `PENDING_HUMAN_REVIEW` | Nobody could settle it | Only if the app used it before CC-007F, and then as supporting evidence |
 
 - A row names the fact, the page or source that was read, how, and when. It belongs to exactly those words: change the fact and it needs a new row.

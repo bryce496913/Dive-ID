@@ -2,7 +2,7 @@
 
 Made by `Tools/Identification/look_alikes.py`; don't edit it by hand. Every pair is in `Data/Identification/Enrichment/Distinctions.jsonl`.
 
-2,950 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
+2,949 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
 The search gives no pair a bonus. The same traits are compared with what a diver describes. Nobody has reviewed these.
 
 | Group | Species | Pairs told apart | Most often by |
@@ -18,7 +18,7 @@ The search gives no pair a bonus. The same traits are compared with what a diver
 | Reef sharks | 39 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
 | Stingrays | 21 | 0 | – |
 | Moray eels | 158 | 113 | body spots colour (54), body colour (26), body stripes direction (13), head colour (6) |
-| Crustaceans | 133 | 24 | body colour (10), body stripes colour (4), antennae colour (4), body stripes count (3) |
+| Crustaceans | 133 | 23 | body colour (9), body stripes colour (4), antennae colour (4), body stripes count (3) |
 
 ## Often confused by divers
 
@@ -211,5 +211,5 @@ The 44 pairs in `Data/Identification/ConfusedPairs.txt`, across genera too. An a
 | Kuruma prawn (*Penaeus japonicus*) / Giant tiger prawn (*Penaeus monodon*) | body: white / red |
 | Caribbean spiny lobster (*Panulirus argus*) / Pronghorn spiny lobster (*Panulirus penicillatus*) | spots count: 4 / 2; stripes colour: red / white |
 | Caribbean spiny lobster (*Panulirus argus*) / Royal spiny lobster (*Panulirus regius*) | stripes colour: red / dark and white |
-| Brown spiny lobster (*Panulirus echinatus*) / Scalloped spiny lobster (*Panulirus homarus*) | body: brown / green |
 | Brown spiny lobster (*Panulirus echinatus*) / Ornate spiny lobster (*Panulirus ornatus*) | body: brown / blue and green |
+| Ornate spiny lobster (*Panulirus ornatus*) / Pronghorn spiny lobster (*Panulirus penicillatus*) | legs: black and white / green and red |

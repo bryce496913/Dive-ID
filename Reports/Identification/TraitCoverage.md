@@ -10,20 +10,20 @@ with the evidence kept beside it for 4,200 of them ([how](../../Docs/SPECIES_ENR
 
 | Trait | Records alone | With evidence | Share |
 |---|---:|---:|---:|
-| Body shape | 4,414 | 4,417 | 92% |
-| Any colour | 2,610 | 3,627 | 76% |
-| Main colour told from the others | 426 | 2,935 | 61% |
-| Any pattern | 2,606 | 3,331 | 69% |
-| A pattern with its colour or place | 583 | 3,096 | 65% |
-| Tail colour | 200 | 980 | 20% |
+| Body shape | 4,414 | 4,418 | 92% |
+| Any colour | 2,610 | 3,630 | 76% |
+| Main colour told from the others | 426 | 2,937 | 61% |
+| Any pattern | 2,606 | 3,333 | 69% |
+| A pattern with its colour or place | 583 | 3,098 | 65% |
+| Tail colour | 200 | 981 | 20% |
 | Fin characteristics beyond ray counts | 2,189 | 2,757 | 57% |
-| Diagnostic anatomy | 199 | 994 | 21% |
+| Diagnostic anatomy | 199 | 996 | 21% |
 | Maximum size | 4,622 | 4,622 | 96% |
 | Depth range | 3,797 | 3,797 | 79% |
 | Behaviour | 1,555 | 2,524 | 53% |
 | Habitat beyond reef, shallow or deep | 2,448 | 3,427 | 71% |
 | Distribution | 4,795 | 4,795 | 100% |
-| A distinguishing feature in words | 1,259 | 1,843 | 38% |
+| A distinguishing feature in words | 1,259 | 1,845 | 38% |
 | Similar species | 349 | 349 | 7% |
 | Alternative names | 3,202 | 3,202 | 67% |
 | Juvenile, male or female form | 711 | 1,242 | 26% |
@@ -36,18 +36,18 @@ alphabetically and never says which is main.
 
 | | Records alone | With evidence | |
 |---|---:|---:|---|
-| Complete | 1,051 | 2,903 | Colour, pattern, shape and size, and a feature or placed pattern |
-| Partially useful | 2,028 | 933 | Something seen on the animal, but not all of that |
-| Generic only | 1,719 | 962 | Nothing seen on the animal: at most its shape, tail, size, depth, habitat and range |
+| Complete | 1,051 | 2,904 | Colour, pattern, shape and size, and a feature or placed pattern |
+| Partially useful | 2,028 | 934 | Something seen on the animal, but not all of that |
+| Generic only | 1,719 | 960 | Nothing seen on the animal: at most its shape, tail, size, depth, habitat and range |
 
 | Group | Species | Complete | Partly useful | Generic only |
 |---|---:|---:|---:|---:|
 | fish | 3,989 | 2,696 | 546 | 747 |
 | eel | 311 | 134 | 77 | 100 |
-| crustacean | 133 | 1 | 77 | 55 |
-| mollusk | 93 | 0 | 67 | 26 |
+| crustacean | 133 | 1 | 78 | 54 |
+| mollusk | 93 | 1 | 66 | 26 |
 | shark | 88 | 51 | 36 | 1 |
-| ray | 66 | 20 | 38 | 8 |
+| ray | 66 | 20 | 39 | 7 |
 | sea cucumber | 37 | 0 | 31 | 6 |
 | seahorse | 27 | 0 | 23 | 4 |
 | squid | 17 | 0 | 9 | 8 |
@@ -68,18 +68,18 @@ alphabetically and never says which is main.
 | Penaeidae | 47 | 0 | 30 |
 | Loliginidae | 10 | 0 | 6 |
 | Portunidae | 17 | 0 | 5 |
-| Veneridae | 8 | 0 | 5 |
+| Veneridae | 8 | 1 | 5 |
 | Hemiramphidae | 9 | 2 | 4 |
 | Holothuriidae | 26 | 0 | 4 |
 | Pectinidae | 12 | 0 | 4 |
 | Volutidae | 5 | 0 | 4 |
 | Muricidae | 11 | 0 | 3 |
 | Ostreidae | 7 | 0 | 3 |
-| Palinuridae | 18 | 0 | 3 |
 | Scyllaridae | 9 | 1 | 3 |
 | Cancridae | 6 | 0 | 2 |
 | Gymnuridae | 5 | 0 | 2 |
 | Ommastrephidae | 7 | 0 | 2 |
+| Palaemonidae | 6 | 0 | 2 |
 
 ## Problems found
 

@@ -8,31 +8,31 @@ All 4,798 species, trait by trait. Made by `Tools/Identification/color_coverage.
 
 | Trait | Before | Now | Applies to | Share | Supported | Uncertain | Sources disagree | Unplaced | Only another form | Unknown | Doesn't apply |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Any colour | 3,542 | 3,556 | 4,798 | 74% | 3,556 | 0 | 0 | 0 | 59 | 1,183 | 0 |
-| Body colour | 2,626 | 2,646 | 4,798 | 55% | 2,349 | 242 | 55 | 492 | 175 | 1,485 | 0 |
-| A second body colour | 1,128 | 1,138 | 3,328 | 34% | 1,138 | 0 | 0 | 596 | 0 | 1,594 | 1,470 |
-| One colour predominates | 2,785 | 2,805 | 4,798 | 58% | 1,667 | 1,138 | 0 | 399 | 0 | 1,594 | 0 |
-| Whether it is one colour all over | 2,039 | 2,043 | 4,481 | 46% | 2,043 | 0 | 0 | 0 | 0 | 2,438 | 317 |
+| Any colour | 3,542 | 3,559 | 4,798 | 74% | 3,559 | 0 | 0 | 0 | 59 | 1,180 | 0 |
+| Body colour | 2,626 | 2,648 | 4,798 | 55% | 2,352 | 241 | 55 | 492 | 175 | 1,483 | 0 |
+| A second body colour | 1,128 | 1,144 | 3,332 | 34% | 1,144 | 0 | 0 | 596 | 0 | 1,592 | 1,466 |
+| One colour predominates | 2,785 | 2,807 | 4,798 | 59% | 1,663 | 1,144 | 0 | 399 | 0 | 1,592 | 0 |
+| Whether it is one colour all over | 2,039 | 2,044 | 4,481 | 46% | 2,044 | 0 | 0 | 0 | 0 | 2,437 | 317 |
 | Head colour | 486 | 486 | 4,798 | 10% | 416 | 62 | 8 | 0 | 54 | 4,258 | 0 |
 | Face colour | 53 | 53 | 4,798 | 1% | 50 | 2 | 1 | 0 | 7 | 4,738 | 0 |
 | Mouth colour | 123 | 124 | 4,798 | 3% | 114 | 8 | 2 | 0 | 4 | 4,670 | 0 |
 | Snout colour | 87 | 87 | 4,798 | 2% | 76 | 10 | 1 | 0 | 12 | 4,699 | 0 |
-| Eye colour or a marking through it | 528 | 527 | 4,798 | 11% | 453 | 71 | 3 | 0 | 5 | 4,266 | 0 |
-| Back colour | 464 | 467 | 4,798 | 10% | 437 | 24 | 6 | 0 | 51 | 4,280 | 0 |
-| Belly colour | 542 | 542 | 4,798 | 11% | 521 | 16 | 5 | 0 | 58 | 4,198 | 0 |
+| Eye colour or a marking through it | 528 | 527 | 4,798 | 11% | 454 | 70 | 3 | 0 | 5 | 4,266 | 0 |
+| Back colour | 464 | 468 | 4,798 | 10% | 438 | 24 | 6 | 0 | 51 | 4,279 | 0 |
+| Belly colour | 542 | 543 | 4,798 | 11% | 522 | 16 | 5 | 0 | 58 | 4,197 | 0 |
 | Tail colour | 812 | 811 | 4,481 | 18% | 539 | 262 | 10 | 0 | 61 | 3,609 | 317 |
 | Tail base colour | 92 | 92 | 4,481 | 2% | 71 | 20 | 1 | 0 | 8 | 4,381 | 317 |
-| Dorsal fin colour | 829 | 826 | 4,481 | 18% | 642 | 167 | 17 | 0 | 69 | 3,586 | 317 |
+| Dorsal fin colour | 829 | 828 | 4,481 | 18% | 645 | 166 | 17 | 0 | 69 | 3,584 | 317 |
 | Pectoral fin colour | 614 | 613 | 4,481 | 14% | 485 | 122 | 6 | 0 | 40 | 3,828 | 317 |
 | Pelvic fin colour | 668 | 667 | 4,481 | 15% | 560 | 103 | 4 | 0 | 46 | 3,768 | 317 |
-| Anal fin colour | 733 | 731 | 4,481 | 16% | 583 | 139 | 9 | 0 | 68 | 3,682 | 317 |
-| Colour of any fin | 1,066 | 1,064 | 4,481 | 24% | 856 | 187 | 21 | 0 | 79 | 3,338 | 317 |
+| Anal fin colour | 733 | 731 | 4,481 | 16% | 584 | 138 | 9 | 0 | 68 | 3,682 | 317 |
+| Colour of any fin | 1,066 | 1,065 | 4,481 | 24% | 857 | 187 | 21 | 0 | 79 | 3,337 | 317 |
 | Leg or claw colour | 16 | 20 | 133 | 15% | 15 | 4 | 1 | 0 | 2 | 111 | 4,665 |
-| Fin edges or tips | 421 | 421 | 4,481 | 9% | 362 | 59 | 0 | 0 | 0 | 4,060 | 317 |
-| Markings | 3,259 | 3,265 | 4,798 | 68% | 3,265 | 0 | 0 | 0 | 106 | 1,427 | 0 |
-| Stripe colour | 1,750 | 1,753 | 2,275 | 77% | 1,753 | 0 | 0 | 345 | 0 | 177 | 2,523 |
+| Fin edges or tips | 421 | 420 | 4,481 | 9% | 361 | 59 | 0 | 0 | 0 | 4,061 | 317 |
+| Markings | 3,259 | 3,267 | 4,798 | 68% | 3,267 | 0 | 0 | 0 | 106 | 1,425 | 0 |
+| Stripe colour | 1,750 | 1,756 | 2,278 | 77% | 1,756 | 0 | 0 | 345 | 0 | 177 | 2,520 |
 | Vertical bar colour | 379 | 379 | 595 | 64% | 379 | 0 | 0 | 151 | 0 | 65 | 4,203 |
-| Spot colour | 1,655 | 1,659 | 2,121 | 78% | 1,659 | 0 | 0 | 321 | 0 | 141 | 2,677 |
+| Spot colour | 1,655 | 1,658 | 2,120 | 78% | 1,658 | 0 | 0 | 321 | 0 | 141 | 2,678 |
 | Other forms and their colours | 897 | 899 | 4,798 | 19% | 899 | 0 | 0 | 343 | 0 | 3,556 | 0 |
 
 ## What each colour is to the animal
@@ -41,14 +41,14 @@ The part, the edge mark, the pattern and the form a colour is recorded with alre
 
 | Role | Statements |
 |---|---:|
-| Pattern | 8,920 |
-| Accent | 2,048 |
-| Fin | 1,928 |
-| Dominant | 1,736 |
-| Secondary | 1,693 |
-| Transition | 1,422 |
+| Pattern | 8,927 |
+| Accent | 2,053 |
+| Fin | 1,929 |
+| Dominant | 1,730 |
+| Secondary | 1,698 |
+| Transition | 1,424 |
 | Variant-dependent | 1,182 |
-| Localized | 1,098 |
+| Localized | 1,100 |
 | Tail | 1,037 |
 | Margin | 765 |
 | Unspecified | 132 |
@@ -59,10 +59,10 @@ The part, the edge mark, the pattern and the form a colour is recorded with alre
 |---|---:|---:|---:|---:|---:|---:|
 | fish | 3,989 | 54% | 20% | 26% | 12% | 72% |
 | eel | 311 | 55% | 0% | 4% | 6% | 49% |
-| crustacean | 133 | 48% | – | – | 1% | 38% |
+| crustacean | 133 | 49% | – | – | 1% | 40% |
 | mollusk | 93 | 57% | – | – | 0% | 32% |
 | shark | 88 | 90% | 3% | 14% | 1% | 60% |
-| ray | 66 | 74% | 14% | 11% | 2% | 68% |
+| ray | 66 | 76% | 14% | 11% | 2% | 68% |
 | sea cucumber | 37 | 73% | – | – | 0% | 49% |
 | seahorse | 27 | 56% | 0% | 0% | 0% | 81% |
 | squid | 17 | 35% | – | – | 0% | 35% |
@@ -99,7 +99,7 @@ Species with the trait, of those it applies to.
 | Pomacanthidae | 83 | 70/83 | 65/83 | 63/83 | 37/83 | 80/83 |
 | Acanthuridae | 80 | 68/80 | 63/80 | 53/80 | 13/80 | 74/80 |
 | Monacanthidae | 73 | 33/73 | 17/73 | 14/73 | 7/73 | 41/73 |
-| Holocentridae | 71 | 47/71 | 10/71 | 31/71 | 14/71 | 57/71 |
+| Holocentridae | 71 | 47/71 | 10/71 | 32/71 | 14/71 | 57/71 |
 | Tetraodontidae | 70 | 36/70 | 12/70 | 12/70 | 3/70 | 47/70 |
 | Serranidae | 55 | 31/55 | 7/55 | 17/55 | 9/55 | 35/55 |
 | Mullidae | 51 | 34/51 | 20/51 | 14/51 | 8/51 | 43/51 |
