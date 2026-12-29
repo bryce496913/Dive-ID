@@ -12,16 +12,16 @@ with the evidence kept beside it for 4,200 of them ([how](../../Docs/SPECIES_ENR
 |---|---:|---:|---:|
 | Body shape | 4,414 | 4,418 | 92% |
 | Any colour | 2,610 | 3,630 | 76% |
-| Main colour told from the others | 426 | 2,937 | 61% |
-| Any pattern | 2,606 | 3,333 | 69% |
-| A pattern with its colour or place | 583 | 3,098 | 65% |
+| Main colour told from the others | 426 | 2,933 | 61% |
+| Any pattern | 2,606 | 3,332 | 69% |
+| A pattern with its colour or place | 583 | 3,096 | 65% |
 | Tail colour | 200 | 981 | 20% |
-| Fin characteristics beyond ray counts | 2,189 | 2,757 | 57% |
+| Fin characteristics beyond ray counts | 2,189 | 2,756 | 57% |
 | Diagnostic anatomy | 199 | 996 | 21% |
 | Maximum size | 4,622 | 4,622 | 96% |
 | Depth range | 3,797 | 3,797 | 79% |
-| Behaviour | 1,555 | 2,524 | 53% |
-| Habitat beyond reef, shallow or deep | 2,448 | 3,427 | 71% |
+| Behaviour | 1,555 | 2,523 | 53% |
+| Habitat beyond reef, shallow or deep | 2,448 | 3,426 | 71% |
 | Distribution | 4,795 | 4,795 | 100% |
 | A distinguishing feature in words | 1,259 | 1,845 | 38% |
 | Similar species | 349 | 349 | 7% |
@@ -36,13 +36,13 @@ alphabetically and never says which is main.
 
 | | Records alone | With evidence | |
 |---|---:|---:|---|
-| Complete | 1,051 | 2,904 | Colour, pattern, shape and size, and a feature or placed pattern |
-| Partially useful | 2,028 | 934 | Something seen on the animal, but not all of that |
+| Complete | 1,051 | 2,903 | Colour, pattern, shape and size, and a feature or placed pattern |
+| Partially useful | 2,028 | 935 | Something seen on the animal, but not all of that |
 | Generic only | 1,719 | 960 | Nothing seen on the animal: at most its shape, tail, size, depth, habitat and range |
 
 | Group | Species | Complete | Partly useful | Generic only |
 |---|---:|---:|---:|---:|
-| fish | 3,989 | 2,696 | 546 | 747 |
+| fish | 3,989 | 2,695 | 547 | 747 |
 | eel | 311 | 134 | 77 | 100 |
 | crustacean | 133 | 1 | 78 | 54 |
 | mollusk | 93 | 1 | 66 | 26 |

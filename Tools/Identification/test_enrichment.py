@@ -86,6 +86,44 @@ class ReadingTests(unittest.TestCase):
     def test_colours_after_death_and_of_other_things_are_left_out(self):
         self.assertEqual(said("In alcohol, body brown."), set())
 
+    def test_a_section_of_the_body_is_not_the_whole_body(self):
+        self.assertEqual(said("Ventral part of head and body whitish."), {"belly: white"})
+        self.assertEqual(said("Upper surface of disc gray; lower surface of disc white."), {"back: gray", "belly: white"})
+        self.assertEqual(said("Front of body yellow."), {"front: yellow"})
+        self.assertEqual(said("Head and body whitish."), {"head: white", "body: white"})
+
+    def test_what_a_part_is_marked_with_is_not_its_colour(self):
+        """"Finely spotted with black ventrally" once made a parrotfish's belly black."""
+        found = said("Head reddish brown, finely spotted with black ventrally.")
+        self.assertFalse(any("belly" in x for x in found), found)
+        self.assertTrue(any("spots on head" in x for x in found), found)
+        self.assertIn("belly: silver", said("Blue above, silvery ventrally."))
+
+    def test_a_marking_stays_on_the_part_just_named(self):
+        """"Yellow iris, blotched with brown" once put blotches on the whole fish."""
+        for text, place in (("Yellow iris, blotched with dark brown.", "eye"), ("Pelvic fins whitish, blotched with red.", "pelvicFin"), ("Head spotted and banded.", "head"), ("With a spotted caudal fin.", "tail")):
+            patterns = [row for row in enrich.stated({"morphdat": text})[0] if row["kind"] == "pattern"]
+            self.assertTrue(patterns and all(row.get("region") == place for row in patterns), (text, patterns))
+        for text in ("Body brown, mottled with white.", "A distinctive yellow head and striped to mottled body."):
+            patterns = [row for row in enrich.stated({"morphdat": text})[0] if row["kind"] == "pattern"]
+            self.assertTrue(patterns and all(row.get("region") is None for row in patterns), (text, patterns))
+        self.assertEqual(said("Sides of body, excluding cheeks, mottled with cream."), set())
+
+    def test_a_sentence_goes_on_over_a_line_break(self):
+        """A break between "fins" and "black" once made the whole mahi-mahi black."""
+        self.assertEqual(said("Dorsal and anal fins\r\nblack."), {"dorsalFin: black", "analFin: black"})
+        self.assertEqual(said("Body blue\nTail yellow"), {"body: blue", "tail: yellow"})
+
+    def test_beside_a_part_is_not_on_it(self):
+        found = said("Dark spots running below dorsal fin.")
+        self.assertFalse(any("dorsalFin" in x for x in found), found)
+
+    def test_the_depth_ratio_is_quoted_from_its_own_place(self):
+        text = "<i>Testus</i> (Ref. 12345). Body depth 1.9-2.1 in SL."
+        row = next(r for r in enrich.stated({"morphdat.AddChars": text})[0] if r["kind"] == "shape")
+        start, end = row["evidence"][0]["span"]
+        self.assertEqual(text[start:end], "Body depth 1.9-2.1 in SL")
+
     def test_the_place_in_the_text_is_kept(self):
         text = "Body blue. Tail bright yellow."
         for row in enrich.stated({"morphdat": text})[0]:

@@ -122,6 +122,7 @@ def clauses(text):
     plain = traits.TAG_RE.sub(blank, text)
     references = [(m.start(), re.findall(r"\d+", m.group(1) or m.group(2) or "")) for m in REF.finditer(plain)]
     plain = REF.sub(blank, plain)
+    plain = re.sub(r"(?<=[a-z,])\s*\r?\n\s*(?=[a-z])", blank, plain)  # a line that wraps in the middle of a sentence
     while re.search(r"\([^()]*\)", plain):
         plain = re.sub(r"\([^()]*\)", blank, plain)
     at = 0
@@ -361,7 +362,7 @@ def read_clause(words):
     # 1. Patterns: "five narrow black bars", "a white band across the head".
     for i, word in enumerate(w):
         kind = PATTERN.get(word)
-        if not kind or word in ("line", "lines") and i > 0 and w[i - 1] in ("lateral", "midlateral", "scale", "pored"):
+        if not kind or word in ("line", "lines") and i > 0 and w[i - 1] in ("lateral", "midlateral", "scale", "pored", "in"):
             continue
         if word in ("line", "band", "ring", "patch", "series") and i + 1 < len(w) and w[i + 1] == "of" and i + 2 < len(w) and w[i + 2] not in COLOUR and w[i + 2] not in PATTERN and w[i + 2] not in LOOKS:
             continue  # "a line of pores", "a patch of scales"
@@ -391,7 +392,8 @@ def read_clause(words):
                 after = c.place_after(j)
                 if not after and x in BESIDE:
                     break
-                if after and x in BESIDE and not set(after[0]) <= {"eye"}:
+                # "Below the dorsal fin", and "running below the dorsal fin".
+                if after and (x in BESIDE or (BESIDE - {"anterior", "posterior"}) & set(w[j + 1:after[1]])) and not set(after[0]) <= {"eye"}:
                     j = after[1] + c.place_at(after[1])[1]  # beside the part, not on it
                     continue
                 if after:
@@ -465,9 +467,24 @@ def read_clause(words):
             while before > 0 and (w[before - 1] in COLOUR or w[before - 1] in SHADES or w[before - 1] in ("heavily", "finely", "densely", "irregularly", "with")):
                 before -= 1
             start = c.place_ending(before)
+            if start is None and before:
+                # "Yellow iris, blotched with brown", "head spotted and banded": still about that part.
+                k = before
+                while k > 0 and (w[k - 1] in COLOUR or w[k - 1] in SHADES or w[k - 1] in LINKS or w[k - 1] in PATTERN_ADJECTIVES or w[k - 1] in (",", "and", "or", "to", "pigmented")) and w[k - 1] != "with":
+                    k -= 1
+                start = c.place_ending(k)
+                if start is not None and (w[k] in ("and", "or") or start and w[start - 1] in ("except", "excluding")):
+                    start = None  # another thing in a list, or the one part it isn't said of
+                elif start and c.place_at(start)[0] != ("body",) and w[start - 1] in BESIDE:
+                    continue
             place = c.place_at(start)[0] if start is not None else (None,)
             if None in place and start is not None:
                 continue
+            after = i + 1
+            while after < len(w) and (w[after] in PATTERN_ADJECTIVES or w[after] in ("to", "and", "or")):
+                after += 1
+            if after in c.places and None not in c.place_at(after)[0]:
+                place = c.place_at(after)[0]  # "yellow head and striped to mottled body"
             colours, _, first = c.colours_back(i)
             if colours and first < i and not blocked(first, i):
                 pass
@@ -560,6 +577,9 @@ def read_clause(words):
         # "Dorsal profile of head" and "base of pectoral fin black": only a part of the part.
         partial = i >= 2 and w[i - 1] == "of" and w[i - 2] in ("base", "bases", "axil", "tip", "tips", "margin", "edge", "part", "half", "portion", "lobe", "lobes", "profile", "rays", "third", "outer", "inner", "rear", "membranes") or i >= 3 and w[i - 1] == "the" and w[i - 2] == "of" and w[i - 3] in ("base", "axil", "tip", "margin", "edge", "part", "half", "portion")
         after_word = w[end] if end < len(w) else ""
+        section = section_before(w, i) if places == ("body",) else None
+        if section:
+            places = (section,)
         if partial or after_word in ("base", "bases", "axil", "axils", "spine", "spines", "rays", "membrane", "membranes", "profile", "depth", "length", "width", "height", "tip", "margin", "lobes"):
             continue
         # Colour written before: "yellow caudal fin", "pale grey body".
@@ -585,7 +605,7 @@ def read_clause(words):
             continue
         shared = [places]
         j = i - 1
-        while j > 0 and w[j] in ("and", ","):
+        while j > 0 and w[j] in ("and", ",") and not section:
             before = c.place_ending(j)
             if before is None or None in c.place_at(before)[0] or not free(before, j):
                 break
@@ -604,6 +624,8 @@ def read_clause(words):
         side = "back" if word in UPPER else "belly" if word in LOWER else None
         if side and i not in c.places and not (i + 1 < len(w) and (w[i + 1] in ("the", "lateral", "eye", "eyes", "it", "each", "base", "pectoral") or i + 1 in c.places)):
             colours, _, start = c.colours_back(i)
+            if start >= 2 and w[start - 1] == "with" and w[start - 2] in PATTERN_ADJECTIVES:
+                continue  # "spotted with black ventrally": the spots are black, not the belly
             if colours and free(start, i) and not blocked(start, i):
                 for k in range(start, i):
                     c.used[k] = True
@@ -641,6 +663,17 @@ def read_clause(words):
             if colours and free(start, i) and not blocked(start, i) and before is None and not any(o["kind"] == "colour" and o["place"] == "body" for o in out):
                 out.append(dict(kind="colour", colours=colours, place="body", edge=False, at=(start, i)))
     return out
+
+
+# "Ventral part of head and body whitish" is a white belly, not a white fish.
+SECTION = re.compile(r"\b(ventral|lower|under|dorsal|upper|anterior|front|fore|posterior|rear|hind) (?:(?:surface|sides?|half|halves|parts?|portions?|fourth|third|quarter|two thirds) )?(?:(?:of|on) )?(?:(?:head|snout|trunk) and )?$")
+SECTIONS = {"ventral": "belly", "lower": "belly", "under": "belly", "dorsal": "back", "upper": "back", "posterior": "rear", "rear": "rear", "hind": "rear"}
+
+
+def section_before(words, i):
+    """The part of the body that the words before `body` narrow it to, or None."""
+    m = SECTION.search(" ".join(words[:i]) + " ")
+    return SECTIONS.get(m.group(1), "front") if m else None
 
 
 DISC = r"(?:dis[ck]s?|pectoral fin dis[ck])"
@@ -759,7 +792,8 @@ def matches(pattern, words):
 
 def depth_ratio(text):
     """Body length over greatest depth, where the description measures it in standard length."""
-    plain = REF.sub(" ", traits.TAG_RE.sub(" ", str(text or "")))
+    blank = lambda m: " " * len(m.group(0))  # so that the span is the text's own
+    plain = REF.sub(blank, traits.TAG_RE.sub(blank, str(text or "")))
     found = re.search(r"\b(?:greatest |maximum )?(?:body depth|depth of (?:the )?body|greatest depth(?: of body)?|depth)\b[^.;\d]{0,28}?(\d{1,2}(?:\.\d+)?)\s*(?:-|--|–|to)?\s*(\d{1,2}(?:\.\d+)?)?\s*(?:times )?(?:in|into)\s+(?:SL|standard length)\b", plain, re.I)
     if not found:
         return None
