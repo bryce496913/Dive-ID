@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4e11db09-2247-5e62-87b7-628ef5569393",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4e11db09-2247-5e62-87b7-628ef5569393",
+    "assetID": "illus:4e11db09-2247-5e62-87b7-628ef5569393:adult:lateral",
+    "scientificName": "Moolgarda crenilabis",
+    "commonName": "Fringelip mullet",
+    "master": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/native.png",
+    "nativeSHA256": "a496598cc75b816bb30cb68fa3e77ec0e2e4f29887e411f8f1d0293405be79b1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail and spot clear. Check lip detail and scale counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/generation.json",
+    "generationSHA256": "dc9b51b4a6b19213304b41ca5a3118b8ab7295da46e9d28f9c21ee0fd26fdef7",
+    "origin": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/generation.json",
+    "originSHA256": "dc9b51b4a6b19213304b41ca5a3118b8ab7295da46e9d28f9c21ee0fd26fdef7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "def383bd1fc6f58fb1512b06040c3cbe378a871ee5a0cb51a0a3fc5b4487a03e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      39,
+      0,
+      2144,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 413,
+  "path": "display/4e11db09-2247-5e62-87b7-628ef5569393-illus-adult-lateral-r1.webp",
+  "bytes": 83822,
+  "format": "webp",
+  "sha256": "c7f1773b249e4fbe2e5637a7821167222137d761d8bf940809c1319c66cc00cf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          361
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7627118644067796
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          48,
+          976,
+          359
+        ],
+        "margins": [
+          48,
+          48,
+          48,
+          54
+        ],
+        "occupancy": [
+          0.90625,
+          0.7530266343825666
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          50,
+          975,
+          358
+        ],
+        "margins": [
+          48,
+          50,
+          49,
+          55
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.7457627118644068
+        ],
+        "centerOffset": [
+          -0.5,
+          -2.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 55,
+    "outsideLargest": 244,
+    "enclosedTransparent": 2075,
+    "faint": 4767,
+    "possibleMatte": 2497
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8794,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:42.069571+00:00"
+}

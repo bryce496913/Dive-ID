@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "50925f7f-39c3-590c-8a61-76a975847942",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "50925f7f-39c3-590c-8a61-76a975847942",
+    "assetID": "illus:50925f7f-39c3-590c-8a61-76a975847942:adult:lateral",
+    "scientificName": "Acanthostracion polygonium",
+    "commonName": "Honeycomb cowfish",
+    "master": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/native.png",
+    "nativeSHA256": "2c069c937274a71e27a0de8aacecb488ca6191e325f114e86c0d5a7f73d97728",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Honeycomb clear but coarse. Check posterior spines, horn angle and tail pigmentation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/generation.json",
+    "generationSHA256": "16c41d9fe20f642f174b8482b3528757c08e2a1ec01b73e6f7389872025b51fa",
+    "origin": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/generation.json",
+    "originSHA256": "16c41d9fe20f642f174b8482b3528757c08e2a1ec01b73e6f7389872025b51fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a23486c1362fab5af093a1fda90fc04ba5d330669c475604455a887b0aefbd73",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/50925f7f-39c3-590c-8a61-76a975847942-illus-adult-lateral-r1.webp",
+  "bytes": 125638,
+  "format": "webp",
+  "sha256": "0cfc731e154a23d1df84e0018715ac226de0693e1c7e35643a39e4f67cf9390a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          47,
+          974,
+          492
+        ],
+        "margins": [
+          60,
+          47,
+          50,
+          60
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8061594202898551
+        ],
+        "centerOffset": [
+          5.0,
+          -6.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          76,
+          80,
+          956,
+          469
+        ],
+        "margins": [
+          76,
+          80,
+          68,
+          83
+        ],
+        "occupancy": [
+          0.859375,
+          0.7047101449275363
+        ],
+        "centerOffset": [
+          4.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          81,
+          955,
+          468
+        ],
+        "margins": [
+          77,
+          81,
+          69,
+          84
+        ],
+        "occupancy": [
+          0.857421875,
+          0.7010869565217391
+        ],
+        "centerOffset": [
+          4.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 57,
+    "outsideLargest": 188,
+    "enclosedTransparent": 2187,
+    "faint": 4717,
+    "possibleMatte": 737
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2464,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:42.397650+00:00"
+}
