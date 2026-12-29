@@ -396,7 +396,7 @@ final class PilotReviewTests: XCTestCase {
                           app: .init(version: "0.5", build: "3", configuration: "debug"))
     }
 
-    private static func pack(_ folder: URL) -> IllustrationPack { IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot) }
+    private static func pack(_ folder: URL) -> IllustrationPack { IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot) }
 
     private func store(_ decoder: CountingDecoder = CountingDecoder()) -> SpeciesIllustrationStore {
         SpeciesIllustrationStore(packs: { [Self.pack(Self.folder)] }, decoder: decoder, log: { _ in })
@@ -404,7 +404,7 @@ final class PilotReviewTests: XCTestCase {
 
     private func lionfishAsset(_ change: (String) -> String = { $0 }) throws -> SpeciesIllustration {
         let manifest = try String(contentsOf: Self.folder.appendingPathComponent("IllustrationManifest.json"), encoding: .utf8)
-        let library = SpeciesIllustrationLibrary(manifest: Data(change(manifest).utf8), cataloguePackVersion: 26, eligibility: .pilot)
+        let library = SpeciesIllustrationLibrary(manifest: Data(change(manifest).utf8), cataloguePackVersion: 27, eligibility: .pilot)
         return try XCTUnwrap(library.primary(of: lionfish))
     }
 

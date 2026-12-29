@@ -26,7 +26,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 5
+    static let version = 6
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -156,6 +156,13 @@ struct SpeciesProfileIndex: Sendable {
         }.count
     }
 
+    /// "Chocolate chip star", "… sea star" and "… starfish" are one name to a diver. "Blue starfish" describes, so it isn't made from "Blue star".
+    private static func starNames(_ name: String) -> [String] {
+        let endings = [" sea star", " starfish", " star"]
+        guard let ending = endings.first(where: name.hasSuffix) else { return [] }
+        return endings.map { name.dropLast(ending.count) + $0 }.filter { $0 != name && !onlyDescribes($0.split(separator: " ")) }
+    }
+
     private static func onlyDescribes(_ words: [Substring]) -> Bool {
         guard words.count > 1 else { return false }
         return words.enumerated().allSatisfy { offset, word in
@@ -184,7 +191,9 @@ struct SpeciesProfileIndex: Sendable {
         for (index, record) in pack.profiles.enumerated() {
             let isGroupName = { (name: String) in pack.groupNames.contains(LocalObservationParser.normalize(name)) }
             var own = Set<String>(), words = Set<String>()
-            for name in [record.scientificName, record.commonName] + record.aliases {
+            // "Round stingray (Urobatis halleri)" is a round stingray too, as the other species of that name is.
+            let shared = record.commonName.hasSuffix(" (\(record.scientificName))") ? [String(record.commonName.dropLast(record.scientificName.count + 3))] : []
+            for name in [record.scientificName, record.commonName] + shared + record.aliases {
                 let tokens = DescriptionNormalizer.tokens(name).filter(\.isWord).map(\.word), split = tokens.flatMap { MarineObservationParser.compound($0) ?? [$0] }
                 let key = split.joined(separator: " ")
                 known.formUnion(tokens); words.formUnion(split)
@@ -197,6 +206,7 @@ struct SpeciesProfileIndex: Sendable {
                 own.insert(key)
                 if name != record.commonName, Self.onlyDescribes(parts) { describing[key, default: []].insert(index) }
             }
+            if built[index].groups.contains("starfish") { own.formUnion(own.flatMap(Self.starNames)) }
             // Also listed as an alias, in other letters: it is still the name.
             describing[LocalObservationParser.normalize(record.commonName)]?.remove(index)
             let main = DescriptionNormalizer.tokens(record.commonName).filter(\.isWord).flatMap { MarineObservationParser.compound($0.word) ?? [$0.word] }.map { Substring($0) }

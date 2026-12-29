@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "pack": "global:26",
+ "pack": "global:27",
  "note": "Species the search knows too little about, most useful first. Input for research, not progress. Research comes back in the format of Tools/Identification/trait-evidence.schema.json, and only a named human accepts it.",
  "priority": "60 when a development search or guided session failed on this record's data; up to 40 for missing visible traits times familiarity; up to 8 when it looks identical to a relative on record; up to 6 for a contradiction; 10 for damaged text.",
- "speciesWithAReason": 4271,
+ "speciesWithAReason": 4270,
  "species": [
   {
    "rank": 1,
@@ -73,39 +73,6 @@
   },
   {
    "rank": 3,
-   "speciesID": "59e8568d-d79d-5206-92a6-89458dd0c5c2",
-   "commonName": "Atlantic goliath grouper",
-   "scientificName": "Epinephelus itajara",
-   "family": "Epinephelidae",
-   "priority": 67.35,
-   "familiarity": 0.858,
-   "completeness": "complete",
-   "reasons": [
-    "Development search diver-216 failed on its data: Blotches are now recorded for Giant grouper; grey is not.",
-    "Not recorded: tail colour, a distinguishing feature in words."
-   ],
-   "wantedTraits": [
-    {
-     "trait": "tail_colour",
-     "wanted": "Tail fin colour, and whether only its edge is coloured."
-    },
-    {
-     "trait": "distinguishing_feature",
-     "wanted": "One visible feature that separates it from its closest look-alike."
-    },
-    {
-     "trait": "primary_colour",
-     "wanted": "The main body colour, then any other colours, in that order."
-    },
-    {
-     "trait": "pattern_location",
-     "wanted": "Where the recorded pattern is, its colour, direction and number."
-    }
-   ],
-   "sameRecordedAppearanceAs": []
-  },
-  {
-   "rank": 4,
    "speciesID": "3041edc4-3a72-5ade-8f8a-7bc58b966f68",
    "commonName": "Arc-eye hawkfish",
    "scientificName": "Paracirrhites arcatus",
@@ -134,7 +101,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 5,
+   "rank": 4,
    "speciesID": "23ea1ba0-8770-5942-afac-4656fd60440c",
    "commonName": "Guineafowl puffer",
    "scientificName": "Arothron meleagris",
@@ -167,7 +134,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 6,
+   "rank": 5,
    "speciesID": "6f29c049-7ebf-5589-946d-a1463da61175",
    "commonName": "Stonefish",
    "scientificName": "Synanceia verrucosa",
@@ -196,7 +163,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 7,
+   "rank": 6,
    "speciesID": "640ccd61-a7b5-5180-8b51-644dfeb26b8a",
    "commonName": "Potato grouper",
    "scientificName": "Epinephelus tukula",
@@ -225,7 +192,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 8,
+   "rank": 7,
    "speciesID": "03c6c932-4ad2-5848-a410-0872b8c83d65",
    "commonName": "Blackside hawkfish",
    "scientificName": "Paracirrhites forsteri",
@@ -254,7 +221,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 9,
+   "rank": 8,
    "speciesID": "690b118a-38ec-53ff-9890-1e88a85c14cd",
    "commonName": "Peacock hind",
    "scientificName": "Cephalopholis argus",
@@ -279,7 +246,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 10,
+   "rank": 9,
    "speciesID": "0b6c1d9f-3011-5a59-a66b-8e3aa65146b4",
    "commonName": "Giant grouper",
    "scientificName": "Epinephelus lanceolatus",
@@ -308,7 +275,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 11,
+   "rank": 10,
    "speciesID": "ded990cc-3044-5f31-98d4-d388267b0167",
    "commonName": "Black triggerfish",
    "scientificName": "Melichthys niger",
@@ -338,7 +305,7 @@
    "sameRecordedAppearanceAs": []
   },
   {
-   "rank": 12,
+   "rank": 11,
    "speciesID": "5adab4d3-0203-5858-a748-796a215322b7",
    "commonName": "Okinawa goby",
    "scientificName": "Gobiodon okinawae",
@@ -362,6 +329,39 @@
     {
      "trait": "diagnostic_anatomy",
      "wanted": "The outline of the tail fin."
+    }
+   ],
+   "sameRecordedAppearanceAs": []
+  },
+  {
+   "rank": 12,
+   "speciesID": "59e8568d-d79d-5206-92a6-89458dd0c5c2",
+   "commonName": "Atlantic goliath grouper",
+   "scientificName": "Epinephelus itajara",
+   "family": "Epinephelidae",
+   "priority": 64.35,
+   "familiarity": 0.508,
+   "completeness": "complete",
+   "reasons": [
+    "Development search diver-216 failed on its data: Blotches are now recorded for Giant grouper; grey is not.",
+    "Not recorded: tail colour, a distinguishing feature in words."
+   ],
+   "wantedTraits": [
+    {
+     "trait": "tail_colour",
+     "wanted": "Tail fin colour, and whether only its edge is coloured."
+    },
+    {
+     "trait": "distinguishing_feature",
+     "wanted": "One visible feature that separates it from its closest look-alike."
+    },
+    {
+     "trait": "primary_colour",
+     "wanted": "The main body colour, then any other colours, in that order."
+    },
+    {
+     "trait": "pattern_location",
+     "wanted": "Where the recorded pattern is, its colour, direction and number."
     }
    ],
    "sameRecordedAppearanceAs": []

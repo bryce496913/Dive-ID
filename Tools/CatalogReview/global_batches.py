@@ -44,6 +44,8 @@ REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 from catalog_review import PUBLICATION_FIELDS, content_fingerprint  # noqa: E402
 import catalogue_validation  # noqa: E402
+sys.path.append(str(HERE.parent / "Expansion"))
+import staged  # noqa: E402
 
 SCHEMA_VERSION = 1
 SAMPLE_SIZE = 30
@@ -208,7 +210,7 @@ def prepare(batch, seed=None, force_new=False, root=BATCHES, pages=PAGES, pack=P
     records every record is sampled, so the page shows them all."""
     records = json.loads((Path(pack) / "Creatures.json").read_text())
     metadata = json.loads((Path(pack) / "PackManifest.json").read_text())
-    risk = json.loads(Path(risk_path).read_text())["records"]
+    risk = {**json.loads(Path(risk_path).read_text())["records"], **staged.risk(Path(risk_path).resolve().parents[1])}
     member_ids, batch_id, rereview_of = None, batch_name(batch) if batch is not None else None, None
     if members is not None:
         if rereview:
@@ -367,13 +369,19 @@ def record(manifest_sha256, reviewer, decision_text, outcome, review_date=None, 
     return path, overlay
 
 
-def approved_reviews(records, root=BATCHES):
-    """{speciesID: review} for records an approval still covers, and a report of what was withheld."""
+def approved_reviews(records, root=BATCHES, corrected=None):
+    """{speciesID: review} for records an approval still covers, and a report of what was withheld.
+
+    `corrected` (AppliedCorrections.json) is only for reading a published pack: a record whose
+    content is exactly a recorded correction of approved content counts as that content."""
     manifests, overlays = load_manifests(root), load_overlays(root)
     for key, (path, _) in overlays.items():
         if key not in manifests:
             raise ReviewError(f"{path}: decision for an unknown manifest {key}")
     current = {r["id"]: content_fingerprint(r) for r in records}
+    for species_id, item in (corrected or {}).items():
+        if current.get(species_id) == item["corrected"]:
+            current[species_id] = item["approved"]
     reviews, report = {}, {"approvedBatches": [], "pendingBatches": [], "rejectedBatches": [], "supersededBatches": [], "staleRecords": []}
     # Every approval ever recorded, superseded or not: overlays are never removed, so this only rises.
     report["approvalsRecorded"] = sum(overlay["decision"] == "approved" for _, overlay in overlays.values())

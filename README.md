@@ -17,10 +17,10 @@ submitted or published by this repository workflow.
 | --- | ---: | ---: | ---: | ---: | --- |
 | Caribbean | 3 | 8 | 2 | 2 | pass (16/16); retired region, development fixture only |
 | Tropical Pacific (Experimental) | 3 | 1000 | 0 | 0 | pass (18/18); retired region, development fixture only |
-| Global | 26 | 4798 | 4798 | 4798 | pass, opt-in (33/34; one positive case misses the top ten) |
-| Tropical Atlantic Regions | 1 | 1039 | 1039 | 1039 | drawn from Global |
-| Indo-Pacific Regions | 1 | 3592 | 3592 | 3592 | drawn from Global |
-| Pacific Coast Regions | 1 | 566 | 566 | 566 | drawn from Global |
+| Global | 27 | 4798 | 4798 | 4798 | pass, opt-in (33/34; one positive case misses the top ten) |
+| Tropical Atlantic Regions | 1 | 1038 | 1038 | 1038 | drawn from Global |
+| Indo-Pacific Regions | 1 | 3590 | 3590 | 3590 | drawn from Global |
+| Pacific Coast Regions | 1 | 564 | 564 | 564 | drawn from Global |
 | Mediterranean | 1 | 330 | 330 | 330 | drawn from Global |
 
 **Dive regions (owner decision, 2026-10-26).** The app offers Global and four regions
@@ -250,7 +250,7 @@ worksheet. No actual iPhone latency or memory measurement is currently available
 python3 -m pip install -r Tools/TropicalPacificWorkbook/requirements.txt \
   -r Tools/CatalogImport/requirements.txt
 suite_failures=0
-for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract SpeciesExport PilotIllustrations Identification; do
+for suite in TropicalPacificWorkbook CatalogImport CatalogReview GlobalMarineImport FishBaseIntake SpeciesPhotos SemanticSearch/tests CI Evaluation AssetContract SpeciesExport PilotIllustrations Identification Expansion; do
   python3 -m unittest discover -s "Tools/$suite" -p 'test_*.py' -v || suite_failures=1
 done
 test "$suite_failures" = 0

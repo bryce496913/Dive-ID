@@ -7,8 +7,8 @@ import XCTest
 final class IllustrationGalleryTests: XCTestCase {
     private static let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
         .appendingPathComponent("Data/SpeciesIllustrations/Integration/PilotIllustrations", isDirectory: true)
-    private static let pilots = IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot)
-    private static let candidates = IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 26, eligibility: .pilot)
+    private static let pilots = IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot)
+    private static let candidates = IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 27, eligibility: .pilot)
     private let lionfish = UUID(uuidString: "00000000-0000-0000-0000-000000000006")!
     /// Cheilodipterus zonatus, batch 003, and a tang nobody has drawn in an authorised batch.
     private let cardinalfish = UUID(uuidString: "10121d30-981b-5060-b3f1-1d7d1c451251")!, tang = UUID(uuidString: "00000000-0000-0000-0000-000000000003")!
@@ -63,7 +63,7 @@ final class IllustrationGalleryTests: XCTestCase {
         let text = try String(contentsOf: Self.folder.appendingPathComponent("IllustrationManifest.json"), encoding: .utf8)
         try Data(text.replacingOccurrences(of: "adult-lateral-r3", with: "adult-lateral-r4").replacingOccurrences(of: "\"revision\": 3", with: "\"revision\": 4").utf8)
             .write(to: copy.appendingPathComponent("IllustrationManifest.json"))
-        let store = store([Self.pilots, IllustrationPack(directory: copy, cataloguePackVersion: 26, eligibility: .pilot)])
+        let store = store([Self.pilots, IllustrationPack(directory: copy, cataloguePackVersion: 27, eligibility: .pilot)])
         let shown = await store.load(.init(speciesID: lionfish)), listed = await store.pilots()
         XCTAssertEqual(shown.image?.asset.revision, 3)
         XCTAssertEqual(listed.count, 20)
@@ -71,7 +71,7 @@ final class IllustrationGalleryTests: XCTestCase {
     }
 
     func testWithoutTheCandidatesThePilotsStillWorkAndTheRestFallBack() async throws {
-        let store = store([Self.pilots, IllustrationPack(directory: Self.folder.appendingPathComponent("nowhere"), cataloguePackVersion: 26, eligibility: .pilot)])
+        let store = store([Self.pilots, IllustrationPack(directory: Self.folder.appendingPathComponent("nowhere"), cataloguePackVersion: 27, eligibility: .pilot)])
         let pilot = await store.load(.init(speciesID: lionfish)), candidate = await store.load(.init(speciesID: cardinalfish)), undrawn = await store.load(.init(speciesID: tang))
         XCTAssertNotNil(pilot.image)
         XCTAssertEqual([candidate, undrawn], [.unassigned, .unassigned])
@@ -135,7 +135,7 @@ final class IllustrationGalleryTests: XCTestCase {
         let full = Data((lines[0] + "\n" + all.joined(separator: ",\n") + "\n]}").utf8)
         for (name, data, count) in [("today", today, 492), ("whole catalogue", full, 4_798)] {
             var library = SpeciesIllustrationLibrary.empty
-            let time = clock.measure { library = SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: 26, eligibility: .pilot) }
+            let time = clock.measure { library = SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: 27, eligibility: .pilot) }
             print("MANIFEST \(name): \(count) entries, \(data.count) bytes, \(time.milliseconds) ms")
             XCTAssertEqual(library.illustratedSpeciesIDs.count, count)
             XCTAssertEqual(library.diagnostics, [])

@@ -19,7 +19,7 @@ import legacy_images  # noqa: E402
 
 OCELLARIS = "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207"
 # The catalogue on aeb377d, before the images went: every record without its image field.
-RECORDS_WITHOUT_IMAGES = "20cf133d70ade9881eb51f8f13c389ff200070fb7c1746086cd55903c4d1dcd1"
+RECORDS_WITHOUT_IMAGES = "239c78e665595a54081fd5062870baa3c8786bf3ac7d48b5607df286e40f2752"
 SPECIES = 4798
 
 

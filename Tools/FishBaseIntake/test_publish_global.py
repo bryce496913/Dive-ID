@@ -142,10 +142,17 @@ class OutputTests(unittest.TestCase):
             self.assertEqual({k: v for k, v in carried.items() if k not in ignored}, {k: v for k, v in regional.items() if k not in ignored})
             self.assertIsNone(carried["bundledImage"], "species images are retired")
             self.assertEqual(carried["review"]["status"], "verified" if carried["id"] in reviews else "draft")
+        # The corrections are the last layer, over records whose approvals were matched before them.
+        correction_sets = publish_global.corrections.load()
+        before = publish_global.corrections.fingerprints(records)
+        publish_global.corrections.apply(records, correction_sets)
+        self.assertEqual(publish_global.corrections.APPLIED.read_text(),
+                         publish_global.corrections.applied_text(correction_sets, before, publish_global.corrections.fingerprints(records)),
+                         "AppliedCorrections.json is current")
         self.assertEqual((publish_global.PACK / "Creatures.json").read_text(), publish_global.creatures_text(records))
         self.assertFalse((publish_global.PACK / "Images").exists(), "publishing brings no species photo back")
         manifest = json.loads((publish_global.PACK / "PackManifest.json").read_text())
-        self.assertEqual(manifest, publish_global.manifest_for(records, manifest, report["approvalsRecorded"]))
+        self.assertEqual(manifest, publish_global.manifest_for(records, manifest, report["approvalsRecorded"], len(correction_sets)))
         applied = publish_global.global_batches.BATCHES / "AppliedApprovals.json"
         self.assertEqual(applied.read_text(), publish_global.applied_approvals_text(reviews, report), "AppliedApprovals.json is current")
         # A stale record's old approval no longer applies; it is verified only when a current

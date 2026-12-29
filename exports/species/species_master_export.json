@@ -1,16 +1,16 @@
 {
  "exportSchemaVersion": 1,
  "provenance": {
-  "exportDate": "2026-12-26",
-  "sourceRevision": "b09a11e00c7cb12fc991998e3e1add1214af2951",
-  "sourceWorkingTree": "unmodified"
+  "exportDate": "2026-12-29",
+  "sourceRevision": "a9b78086e6ef71037685d88b69277bb8b73bea39",
+  "sourceWorkingTree": "modified"
  },
  "scope": "Every species the app lists. Not included: retired Caribbean and Tropical Pacific packs and other test fixtures, import candidates never added, and names the import could not resolve.",
  "catalogues": [
   {
    "id": "global",
    "name": "Global",
-   "packVersion": 26,
+   "packVersion": 27,
    "entries": 4798,
    "source": "species file"
   },
@@ -18,7 +18,7 @@
    "id": "indo-pacific",
    "name": "Indo-Pacific Regions",
    "packVersion": 1,
-   "entries": 3592,
+   "entries": 3590,
    "source": "drawn from global"
   },
   {
@@ -32,19 +32,19 @@
    "id": "pacific-coast",
    "name": "Pacific Coast Regions",
    "packVersion": 1,
-   "entries": 566,
+   "entries": 564,
    "source": "drawn from global"
   },
   {
    "id": "tropical-atlantic",
    "name": "Tropical Atlantic Regions",
    "packVersion": 1,
-   "entries": 1039,
+   "entries": 1038,
    "source": "drawn from global"
   }
  ],
  "uniqueSpecies": 4798,
- "catalogueEntries": 10325,
+ "catalogueEntries": 10320,
  "inGlobalOnly": 32,
  "speciesPerCategory": {
   "fish": 3989,
@@ -81727,7 +81727,7 @@
     "acceptedScientificName": "Coris julis",
     "sourceScientificName": "Coris julis"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 30 cm standard length. Recorded at depths of 0–120 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 30 cm standard length. Recorded at depths of 0–120 m.",
    "identificationFeatures": [
     "torpedo",
     "truncate",
@@ -81791,24 +81791,20 @@
     "typical": "Reef-associated; coral reefs, seagrass beds and sand; 0–120 m."
    },
    "regions": [
-    "indo-pacific",
     "mediterranean",
     "tropical-atlantic"
    ],
    "distribution": {
-    "range": "Atlantic and Pacific Oceans and the Mediterranean and Black Sea. FAO areas: Northeast Atlantic; Eastern Central Atlantic; Mediterranean and Black Sea; Southwest Atlantic; Western Central Pacific. Recorded from 38 countries and territories.",
+    "range": "Atlantic Ocean and the Mediterranean and Black Sea. FAO areas: Northeast Atlantic; Eastern Central Atlantic; Mediterranean and Black Sea; Southwest Atlantic.",
     "oceans": [
      "atlantic",
-     "indo-pacific",
-     "pacific",
      "western atlantic"
     ],
     "areas": [
      "Northeast Atlantic",
      "Eastern Central Atlantic",
      "Mediterranean and Black Sea",
-     "Southwest Atlantic",
-     "Western Central Pacific"
+     "Southwest Atlantic"
     ],
     "occurrence": "unknown",
     "occurrenceNotes": null
@@ -81863,7 +81859,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R14), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -81884,9 +81880,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "6f1fad30c11c57e190c19bab554bebb8cca34e0660e00483bd0f642841df1e43",
+   "contentSHA256": "37b957be19b956e674950410aedfe31dba7d9fa8a8b90d45c1f81536b1435042",
    "identitySHA256": "04927ca10ca889623774b045112b2810000b533597f7236accb95b89cb59cb14",
-   "appearanceSHA256": "2aaf2a8d03d77d9145b8bd41e5735078a1b5fd9fc60e8fa82ff5eda0e0833c53"
+   "appearanceSHA256": "678ccf1e3ac5e04afd84af17ecbf59fff353929571cfa648f8a89badf3b6a0f7"
   },
   {
    "speciesId": "1a48eab4-5a5e-5dd6-80f6-2683a071ba0b",
@@ -104785,7 +104781,7 @@
     "acceptedScientificName": "Labroides dimidiatus",
     "sourceScientificName": "Labroides dimidiatus"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 0–100 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 0–100 m.",
    "identificationFeatures": [
     "compressed",
     "elongated",
@@ -104851,15 +104847,13 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 68 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 68 countries and territories.",
     "oceans": [
-     "atlantic",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -104925,7 +104919,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R16), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -104946,9 +104940,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "d5a822e41b27afbf0709fe688730d69f1977ca5b1c4dcb6987ce006612f143f5",
+   "contentSHA256": "02247975f991f0720b3a76436b04016e379bed96d5219cc31be4451739d88f59",
    "identitySHA256": "a01883a39230ed68a5be063117a7b98596667f9fd7140674bcc745954863bbef",
-   "appearanceSHA256": "8032756b707e35968d15070c14a352c29eda3fbdac18bba4b5e88cd90f890f03"
+   "appearanceSHA256": "f06b944b761839d50cfd05f3a2a05aaa5965e98cecf77f4d0fffa6bed978f65a"
   },
   {
    "speciesId": "20e5be0e-fe6c-55c6-ab19-09d8f8f8a99f",
@@ -126663,7 +126657,7 @@
     "acceptedScientificName": "Thalassoma amblycephalum",
     "sourceScientificName": "Thalassoma amblycephalum"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 16.5 cm standard length. Recorded at depths of 0–15 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 16.5 cm standard length. Recorded at depths of 0–15 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -126728,15 +126722,13 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 50 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 50 countries and territories.",
     "oceans": [
-     "atlantic",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -126827,7 +126819,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R19), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -126848,9 +126840,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "0687e3378ece10f0f88205a50fa4b222f6eb9c00710b1587b359ca25a9e1aef0",
+   "contentSHA256": "98718aea0937e8e3b1c7c080c60726516b7b64f4c82f11f33719934d7bf6fe93",
    "identitySHA256": "0b743c365b420cecf5adda5856ba73c876a1398913633f03686328bf2c1ecf9c",
-   "appearanceSHA256": "08d9100bdb5fd3bab50aa30fb50fe081313c07a45d3dd142d1cd7dfecbb9ca29"
+   "appearanceSHA256": "31afb4ab1d6f64a997a93cf4d5eafdd86fda20473ef08249a34f6fc548e2c0db"
   },
   {
    "speciesId": "2818c748-96e2-52a3-8b4c-68eaed276473",
@@ -132729,14 +132721,16 @@
     "Anal fin: 3 spines, 17 soft rays"
    ],
    "distinguishingFeatures": [
-    "Colours: yellow.",
+    "Colours: blue and yellow.",
     "Body shape: compressed.",
     "Tail: truncate.",
     "Mouth: terminal.",
     "Dorsal fin: 14 spines, 16–17 soft rays.",
-    "Anal fin: 3 spines, 17 soft rays."
+    "Anal fin: 3 spines, 17 soft rays.",
+    "Broad purplish-blue patch on the back and dorsal fin."
    ],
    "colours": [
+    "blue",
     "yellow"
    ],
    "primaryColours": null,
@@ -132838,7 +132832,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-11 generation 1 (manifest sha256:b593f548d0501f6e9336d89879e3f00248c4056bc6dbdef81922636022990929) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-11 generation 1 (manifest sha256:b593f548d0501f6e9336d89879e3f00248c4056bc6dbdef81922636022990929) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R10), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -132853,9 +132847,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "7db046fd3e7e664c420030c9dd19c478502d2b0a5030d16285828354f00bddf9",
+   "contentSHA256": "8ae96eafa924bfc28e00e3d9a5d8a4f9526e5aae4198a603475c2a0eca9b4851",
    "identitySHA256": "e5d33bb3731db5a8a450df47e375578e5f8d4707b5af755c5f21e9018664c8ab",
-   "appearanceSHA256": "6cf6adda0046e9704f05e9d1ee93f6b0113ad8a5074ab98c72535fa72f70a456"
+   "appearanceSHA256": "5cc7ac58c57a500eee9d6e9fcaefa73723446022d72876916689772de710b93e"
   },
   {
    "speciesId": "29e09f73-04e5-59ea-a2cb-54b4af220527",
@@ -135153,7 +135147,7 @@
     "acceptedScientificName": "Acanthurus triostegus",
     "sourceScientificName": "Acanthurus tniostegus"
    },
-   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 27 cm total length. Recorded at depths of 0–90 m.",
+   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 27 cm total length. Recorded at depths of 0–90 m.",
    "identificationFeatures": [
     "compressed",
     "truncate",
@@ -135222,9 +135216,8 @@
     "pacific-coast"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific; Southeast Pacific. Recorded from 79 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific; Southeast Pacific. Recorded from 79 countries and territories.",
     "oceans": [
-     "atlantic",
      "fiji",
      "hawaii",
      "indian",
@@ -135232,7 +135225,6 @@
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -135302,7 +135294,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R21), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -135323,9 +135315,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "bf461d533a47dff94ee70a5362f5779cfbec1d267df4096a2ae3b65ca365282e",
+   "contentSHA256": "e9e4a5a864c7851f08804f1ac107eae15d6a81cdafc08181e6bf199771d0688b",
    "identitySHA256": "9240f178e4962ffeb47cd4087707cb89aa08331a42bf543a600b5ee991c44eca",
-   "appearanceSHA256": "0a1709f1f01eabd427ddbe6951471eda38c396e60870aef5ec2d967a2e38271f"
+   "appearanceSHA256": "988c8c80790c4b50c6375c872cd3de017163628df442870711445d8210eb5b26"
   },
   {
    "speciesId": "2ac7edd2-e39e-58d3-955e-06da66a73ca8",
@@ -152114,13 +152106,13 @@
    "identificationFeatures": [
     "torpedo",
     "Dorsal fin: 9 spines, 10 soft rays",
-    "Anal fin: 2 spines, 9 soft rays"
+    "Anal fin: 3 spines, 9 soft rays"
    ],
    "distinguishingFeatures": [
     "Colours: blue and yellow.",
     "Body shape: torpedo.",
     "Dorsal fin: 9 spines, 10 soft rays.",
-    "Anal fin: 2 spines, 9 soft rays."
+    "Anal fin: 3 spines, 9 soft rays."
    ],
    "colours": [
     "blue",
@@ -152136,7 +152128,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 9 spines, 10 soft rays",
-    "Anal fin: 2 spines, 9 soft rays"
+    "Anal fin: 3 spines, 9 soft rays"
    ],
    "size": {
     "minimumCentimeters": null,
@@ -152237,7 +152229,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-05 generation 1 (manifest sha256:f3f45fa95e346392fbf21659ddb098a3649809dd83c58a6e1234b97ae8d921eb) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-05 generation 1 (manifest sha256:f3f45fa95e346392fbf21659ddb098a3649809dd83c58a6e1234b97ae8d921eb) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R18), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -152258,9 +152250,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "0800d8c50d085ced2a4a1ba542b94e32265e226569092e3e31b6726566657b3e",
+   "contentSHA256": "87047b156cfe19a1f6afb5173ee1c0a75870ed9a7091129012c9e7a3d90a5b1c",
    "identitySHA256": "691a08bb46c029c566ccb1dad492a379b17b4fd70c856e4bc4bdd37d075a98b9",
-   "appearanceSHA256": "019b8086bf537bb9c48dd5697475aee7d3a5a84f3f3daf9718412cd105920348"
+   "appearanceSHA256": "0a3a7f95fc3c0ab9378764eb0b674f9df4c5fad1dea329530b24a013fe150286"
   },
   {
    "speciesId": "2fabbf86-e6e3-536e-8988-cadd6b8d961d",
@@ -213614,7 +213606,7 @@
   {
    "speciesId": "4255dcd1-4813-5a9d-a1f9-3956eb114acb",
    "scientificName": "Cirrhilabrus joanallenae",
-   "commonName": "Joan's fairy-warsse",
+   "commonName": "Joan's fairy-wrasse",
    "commonNameIsScientificName": false,
    "alternativeNames": [
     "Pulauweh wrasse"
@@ -213797,7 +213789,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-12 generation 1 (manifest sha256:ea8e353b1bcf3550a9f841f99fd184f222068764823fd9d48a1640ebf29ab8ea) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-12 generation 1 (manifest sha256:ea8e353b1bcf3550a9f841f99fd184f222068764823fd9d48a1640ebf29ab8ea) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R13), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -213824,8 +213816,8 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "ad499675752d28e199b6906fd23e3a9d6fa0fe24d3620371c02e698a23025494",
-   "identitySHA256": "9e28b4a1067a04903eecd7eca9294df8f758ef6b73c20c85911bfe6231bf3f17",
+   "contentSHA256": "ad2c82f068e98e60955de932c496afc0bf0a88b8c7854cd48f9829caee26efb3",
+   "identitySHA256": "2a8021050931a4557db75820cb45d5b4320c90760938f0e071bfc959c18ba9b6",
    "appearanceSHA256": "4a6d75fc3e1018a9eab35405cb99dec8d0bbdc975c466b5a4780458794fdedab"
   },
   {
@@ -228106,7 +228098,7 @@
     "compressed",
     "truncate",
     "terminal mouth",
-    "Dorsal fin: 11 spines, 1–24 soft rays",
+    "Dorsal fin: 11 spines, 21–24 soft rays",
     "Anal fin: 3 spines, 16–17 soft rays"
    ],
    "distinguishingFeatures": [
@@ -228114,7 +228106,7 @@
     "Body shape: compressed.",
     "Tail: truncate.",
     "Mouth: terminal.",
-    "Dorsal fin: 11 spines, 1–24 soft rays.",
+    "Dorsal fin: 11 spines, 21–24 soft rays.",
     "Anal fin: 3 spines, 16–17 soft rays."
    ],
    "colours": [],
@@ -228132,7 +228124,7 @@
     "terminal mouth"
    ],
    "finCharacteristics": [
-    "Dorsal fin: 11 spines, 1–24 soft rays",
+    "Dorsal fin: 11 spines, 21–24 soft rays",
     "Anal fin: 3 spines, 16–17 soft rays"
    ],
    "size": {
@@ -228224,7 +228216,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R9), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -228245,9 +228237,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "2655e27eb40d513070d658bcc5af246c4b9f10f9e893f1b70ef2d98a1e0fac83",
+   "contentSHA256": "3b7b64981660b25e777d297b8d1a255631c0e608f98fdfaca15012c15642bcf5",
    "identitySHA256": "7ea75315989b03f6c67b02d110ee10fbcaa7205dd35bc573486d4cd336b29981",
-   "appearanceSHA256": "1405c955f585cc1b77d7ef4ace893c03814e20fe0d1495e6518209e888ab4876"
+   "appearanceSHA256": "fa2ed4eae19b4fffaf4aa7ea90b5af224ef2b5153d2bb5eea03de6263b9e2fe8"
   },
   {
    "speciesId": "47285cf9-8e00-5335-bd11-493da26b9036",
@@ -249959,7 +249951,7 @@
     "acceptedScientificName": "Acanthurus guttatus",
     "sourceScientificName": "Acanthurus guttatus"
    },
-   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 26 cm total length. Recorded at depths of 0–10 m.",
+   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 26 cm total length. Recorded at depths of 0–10 m.",
    "identificationFeatures": [
     "compressed",
     "truncate",
@@ -250020,22 +250012,18 @@
     "typical": "Reef-associated; coral reefs; 0–10 m."
    },
    "regions": [
-    "indo-pacific",
-    "tropical-atlantic"
+    "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Western Central Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 40 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific.",
     "oceans": [
-     "atlantic",
      "fiji",
      "hawaii",
      "indian",
      "indo-pacific",
-     "pacific",
-     "western atlantic"
+     "pacific"
     ],
     "areas": [
-     "Western Central Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -250101,7 +250089,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -250109,9 +250097,9 @@
    "dataQualityWarnings": [],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "0557d3ce3e4663753a031d64be867bab9f4d033ce7ddbf7f75925dfa619b3efd",
+   "contentSHA256": "cec255a090219f69102c1e5e99c75a944849a550bf162efb1a89499c48398091",
    "identitySHA256": "cc9400a51cdadb98ad3c3ebe4660694f228f67e5bef051e98a853837d902539c",
-   "appearanceSHA256": "72275d2b23ca3008263720fa7d9150dd1461ec5944aae0600c5f702fa7349043"
+   "appearanceSHA256": "fbfce40d406464b5b60e926cec6bd512b01669d2cc8daa05943e677fb5b0db0f"
   },
   {
    "speciesId": "4f334292-9663-5032-9529-2210719a0de0",
@@ -264509,7 +264497,7 @@
     "compressed",
     "forked",
     "Dorsal fin: 13 spines, 10–11 soft rays",
-    "Anal fin: 2 spines, 12–2 soft rays",
+    "Anal fin: 2 spines",
     "Black dorsal fin"
    ],
    "distinguishingFeatures": [
@@ -264518,7 +264506,7 @@
     "Body shape: compressed.",
     "Tail: forked.",
     "Dorsal fin: 13 spines, 10–11 soft rays.",
-    "Anal fin: 2 spines, 12–2 soft rays.",
+    "Anal fin: 2 spines.",
     "Black dorsal fin."
    ],
    "colours": [
@@ -264537,7 +264525,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 13 spines, 10–11 soft rays",
-    "Anal fin: 2 spines, 12–2 soft rays",
+    "Anal fin: 2 spines",
     "Black dorsal fin"
    ],
    "size": {
@@ -264646,7 +264634,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R3), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -264667,9 +264655,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "a987e5ee37560f3ed14803ff40a94ce6bf759f2cbe760dedda2a7602bbd6f67b",
+   "contentSHA256": "610819d6a600b4b9949e74c2f84ffcf82d24ac1096464678faea39e40e7ccdee",
    "identitySHA256": "f03579bda83c209834d639084d83a4d1db7fecb315dd3960fdbeabc4b7ce2729",
-   "appearanceSHA256": "8cca3d392989d938d9f978fe84b98f0e4f7b9a8b7e80c3826f71b5a990ebf925"
+   "appearanceSHA256": "4a14c39191ca881d139b563b16ac41c5d7aff15f89be2f5fc3cee45d45f2ceb5"
   },
   {
    "speciesId": "544ba2df-5518-55b5-9fdc-7d6c145e3454",
@@ -282710,7 +282698,7 @@
     "acceptedScientificName": "Epinephelus itajara",
     "sourceScientificName": "Epinephelus itajara"
    },
-   "description": "A reef-associated fish of the family Epinephelidae (groupers), recorded from the Atlantic and Pacific Oceans. Reaches about 250 cm total length. Recorded at depths of 0–100 m.",
+   "description": "A reef-associated fish of the family Epinephelidae (groupers), recorded from the Atlantic Ocean. Reaches about 250 cm total length. Recorded at depths of 0–100 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -282775,11 +282763,10 @@
     "typical": "Reef-associated; coral reefs and mangroves; 0–100 m."
    },
    "regions": [
-    "pacific-coast",
     "tropical-atlantic"
    ],
    "distribution": {
-    "range": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Eastern Central Atlantic; Southwest Atlantic; Southeast Atlantic; Eastern Central Pacific; Southeast Pacific. Recorded from 56 countries and territories.",
+    "range": "Atlantic Ocean. FAO areas: Western Central Atlantic; Eastern Central Atlantic; Southwest Atlantic; Southeast Atlantic.",
     "oceans": [
      "aruba",
      "atlantic",
@@ -282792,7 +282779,6 @@
      "curaçao",
      "dominican republic",
      "jamaica",
-     "pacific",
      "puerto rico",
      "turks and caicos",
      "us virgin islands",
@@ -282802,9 +282788,7 @@
      "Western Central Atlantic",
      "Eastern Central Atlantic",
      "Southwest Atlantic",
-     "Southeast Atlantic",
-     "Eastern Central Pacific",
-     "Southeast Pacific"
+     "Southeast Atlantic"
     ],
     "occurrence": "unknown",
     "occurrenceNotes": null
@@ -282884,7 +282868,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R23), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -282911,9 +282895,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "d4e6861a22f5786c5eb0607afd30847b5fe49ac34387001381ce4fbf5d9efc58",
+   "contentSHA256": "66d2fdb4bee4b5d077628876a253a07331d95c5e745b4031122a1d45e0c397d1",
    "identitySHA256": "274cfdb4665b0ccf1c17204fc41d5a015002445618412092542e0e7b0b5e3de4",
-   "appearanceSHA256": "1263e2aa85fca649309803ed5cbc312e5ecd8f89c1bc5e7f26a378ef742d51a7"
+   "appearanceSHA256": "b7157940e501424fa2e7b7d64eca200a2548f09fdf096c60298a33d01ce805f3"
   },
   {
    "speciesId": "59e858c7-c041-5894-ad99-558d83b163b0",
@@ -298548,7 +298532,7 @@
     "acceptedScientificName": "Acanthurus dussumieri",
     "sourceScientificName": "Acanthurus dussumieri"
    },
-   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 54 cm total length. Recorded at depths of 4–131 m.",
+   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 54 cm total length. Recorded at depths of 4–131 m.",
    "identificationFeatures": [
     "compressed",
     "terminal mouth",
@@ -298613,16 +298597,14 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
     "oceans": [
-     "atlantic",
      "hawaii",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -298688,7 +298670,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -298703,9 +298685,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "3cdda7378211a789b304201b3e2fde8253fa8a70cc1ef39b381c3038e5fbd851",
+   "contentSHA256": "320989721681f3491d8283891bab7eca5449cb02cff201473281cdbddf89eca8",
    "identitySHA256": "f7005774569b672e820ff08e403687f3aebcb7a6f4843a20869f1bb6a5197f07",
-   "appearanceSHA256": "17796ba1d9c327454cc9a5ed07ee8e857d30b2b4a8b4441fe1e584bf438a99db"
+   "appearanceSHA256": "5dd86b14a0b121593997cefa5936a9d7e64776a577b4d7275c57938b519465c5"
   },
   {
    "speciesId": "5e26e5ff-814a-5d41-b3ff-bfc9fd546bff",
@@ -323936,14 +323918,14 @@
    "description": "A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 7.8 cm standard length. Recorded at depths of 0–5 m.",
    "identificationFeatures": [
     "compressed",
-    "Dorsal fin: 8 spines, 14–15 soft rays",
+    "Dorsal fin: 14–15 soft rays",
     "Anal fin: 2 spines, 15 soft rays"
    ],
    "distinguishingFeatures": [
     "Colours: black, blue, brown, orange and yellow.",
     "Markings: spots and stripes.",
     "Body shape: compressed.",
-    "Dorsal fin: 8 spines, 14–15 soft rays.",
+    "Dorsal fin: 14–15 soft rays.",
     "Anal fin: 2 spines, 15 soft rays.",
     "Blue lines."
    ],
@@ -323966,7 +323948,7 @@
    "tailShape": null,
    "mouthAndHeadShape": [],
    "finCharacteristics": [
-    "Dorsal fin: 8 spines, 14–15 soft rays",
+    "Dorsal fin: 14–15 soft rays",
     "Anal fin: 2 spines, 15 soft rays"
    ],
    "size": {
@@ -324049,7 +324031,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R6), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -324070,9 +324052,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "399c231978d8ff570e171fd89e6ca1639e087c3e2ddafd0f98becf57257ebc97",
+   "contentSHA256": "70f4f6c85b48b53ba3c7ed8c8fb9eb806933680b67a9488a539e0b92cae4b281",
    "identitySHA256": "cdf1767e3dffacafabcc77121eac305b18bdd43704b477afc44a7abb30d402e9",
-   "appearanceSHA256": "dac6191adf046341f0f49ab2e167c0ee1e976c8d41ed250fe81a898ce06d5033"
+   "appearanceSHA256": "642f8b017a21f6fbfac50c19b6f4749c73c21f3a64c41dffed5d5e2c906ff84f"
   },
   {
    "speciesId": "65c3fc8f-18d6-57ef-96d2-169c5284563d",
@@ -333363,7 +333345,7 @@
     "terminal mouth",
     "Dorsal fin: 9 spines, 9–10 soft rays",
     "Anal fin: 2 spines, 9–11 soft rays",
-    "Black tail"
+    "Yellow tail"
    ],
    "distinguishingFeatures": [
     "Colours: black and yellow.",
@@ -333372,7 +333354,7 @@
     "Mouth: terminal.",
     "Dorsal fin: 9 spines, 9–10 soft rays.",
     "Anal fin: 2 spines, 9–11 soft rays.",
-    "Black tail."
+    "Yellow tail."
    ],
    "colours": [
     "black",
@@ -333394,7 +333376,7 @@
    "finCharacteristics": [
     "Dorsal fin: 9 spines, 9–10 soft rays",
     "Anal fin: 2 spines, 9–11 soft rays",
-    "Black tail"
+    "Yellow tail"
    ],
    "size": {
     "minimumCentimeters": null,
@@ -333443,7 +333425,7 @@
      "variantKey": "juvenile",
      "lifeStage": "juvenile",
      "sex": null,
-     "description": "Juvenile: black; stripes; black stripes.",
+     "description": "Juvenile: black; stripes; black stripes; black tail.",
      "colours": [
       "black"
      ],
@@ -333452,7 +333434,8 @@
      ],
      "bodyShape": [],
      "distinguishingFeatures": [
-      "Black stripes"
+      "Black stripes",
+      "Black tail"
      ],
      "minimumSizeCentimeters": null,
      "maximumSizeCentimeters": null
@@ -333504,7 +333487,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R14), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -333532,14 +333515,14 @@
      "category": "recorded_variation",
      "field": "lifeStages, sexualDimorphism",
      "basis": "recorded",
-     "description": "Recorded forms: Juvenile: black; stripes; black stripes."
+     "description": "Recorded forms: Juvenile: black; stripes; black stripes; black tail."
     }
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "0fbe0ae4aef92a06b3aba0a5d0a00a35b97de1b783c9ab7f8414e1c46d764f61",
+   "contentSHA256": "b7af7dcfe01ab7634fd70fe2ac0780e2edaf1d3799296c4d8859c683bd8e2db2",
    "identitySHA256": "5297acc738f53c006ffcc59e0290edad3556a302659e6777c997aa46e74deaae",
-   "appearanceSHA256": "2247017f0f44b6c6c9292b0c577bba6a19db8f174949f57464ee48616b4f884a"
+   "appearanceSHA256": "b0010490f6f2fadb7c6cb743f60c7d7d5f00ee1548f441b41c2311c44c9cc886"
   },
   {
    "speciesId": "6857fe5b-767f-55ab-89fc-5adc17dd25de",
@@ -386530,7 +386513,7 @@
    "identificationFeatures": [
     "torpedo",
     "truncate",
-    "Dorsal fin: 9 spines, 10 soft rays",
+    "Dorsal fin: 11–12 spines, 9–11 soft rays",
     "Anal fin: 3 spines, 12 soft rays"
    ],
    "distinguishingFeatures": [
@@ -386538,7 +386521,7 @@
     "Markings: spots and stripes.",
     "Body shape: torpedo.",
     "Tail: truncate.",
-    "Dorsal fin: 9 spines, 10 soft rays.",
+    "Dorsal fin: 11–12 spines, 9–11 soft rays.",
     "Anal fin: 3 spines, 12 soft rays."
    ],
    "colours": [
@@ -386558,7 +386541,7 @@
    "tailShape": "truncate",
    "mouthAndHeadShape": [],
    "finCharacteristics": [
-    "Dorsal fin: 9 spines, 10 soft rays",
+    "Dorsal fin: 11–12 spines, 9–11 soft rays",
     "Anal fin: 3 spines, 12 soft rays"
    ],
    "size": {
@@ -386665,7 +386648,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R12), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -386680,9 +386663,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "e6e25c635b33501f8d3deb7d8b0b07e5d55400563bc79920b4dc83468f2790f9",
+   "contentSHA256": "2e97ee4a63be57f96dde0d8f3306f84a54aa5f5cf43d21ead27a821dfa405672",
    "identitySHA256": "f9611d472029ef63c0d365dc29eea279643c7b5bb83a685d025cbd3780474f0e",
-   "appearanceSHA256": "e29e7a5636b040ab8e4c067648d60d8c3340d317ce01b3fb9fd869ef0842a12e"
+   "appearanceSHA256": "b2ceb4089d9fc3d275755565a1f64d82b0a8ef80a3908cfd9f93329f0e1eea40"
   },
   {
    "speciesId": "7840e747-7bcc-5043-a4c2-e9d2995a356d",
@@ -414753,7 +414736,7 @@
     "torpedo",
     "truncate",
     "superior mouth",
-    "Dorsal fin: 9 spines, 14 soft rays",
+    "Dorsal fin: 11 spines, 14 soft rays",
     "Anal fin: 3 spines, 8 soft rays"
    ],
    "distinguishingFeatures": [
@@ -414761,7 +414744,7 @@
     "Body shape: compressed and torpedo.",
     "Tail: truncate.",
     "Mouth: superior.",
-    "Dorsal fin: 9 spines, 14 soft rays.",
+    "Dorsal fin: 11 spines, 14 soft rays.",
     "Anal fin: 3 spines, 8 soft rays."
    ],
    "colours": [],
@@ -414780,7 +414763,7 @@
     "superior mouth"
    ],
    "finCharacteristics": [
-    "Dorsal fin: 9 spines, 14 soft rays",
+    "Dorsal fin: 11 spines, 14 soft rays",
     "Anal fin: 3 spines, 8 soft rays"
    ],
    "size": {
@@ -414865,7 +414848,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R23), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -414886,9 +414869,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "97e85ad2b9e1a802e5b2460e04618b4c82ebfe97a069c5c2509950e64b39c300",
+   "contentSHA256": "bc293337940b05ca84db1f95d95427a6e04248ba1923679fc65e7fabcee4b972",
    "identitySHA256": "5776a267bf93943bf414a4a2cb0c47197cf9f3ca25221dafd29b7420d68b3f16",
-   "appearanceSHA256": "c36d141bcab267944e1f2403b2bb6d25ba37b4fcc720c3e388dd23d9f326adb2"
+   "appearanceSHA256": "70d567c71fce9a7ac128f7b7a1f453cb997c8f40371f963020c369b28c981da5"
   },
   {
    "speciesId": "80577754-645b-538e-92ee-56f4b4aae375",
@@ -437624,17 +437607,17 @@
    "identificationFeatures": [
     "oval",
     "torpedo",
-    "truncate",
+    "rounded",
     "superior mouth",
-    "Dorsal fin: 9 spines, 8–10 soft rays",
+    "Dorsal fin: 9 spines, 14–15 soft rays",
     "Anal fin: 3 spines, 8–10 soft rays"
    ],
    "distinguishingFeatures": [
     "Markings: spots.",
     "Body shape: oval and torpedo.",
-    "Tail: truncate.",
+    "Tail: rounded.",
     "Mouth: superior.",
-    "Dorsal fin: 9 spines, 8–10 soft rays.",
+    "Dorsal fin: 9 spines, 14–15 soft rays.",
     "Anal fin: 3 spines, 8–10 soft rays."
    ],
    "colours": [],
@@ -437647,12 +437630,12 @@
     "oval",
     "torpedo"
    ],
-   "tailShape": "truncate",
+   "tailShape": "rounded",
    "mouthAndHeadShape": [
     "superior mouth"
    ],
    "finCharacteristics": [
-    "Dorsal fin: 9 spines, 8–10 soft rays",
+    "Dorsal fin: 9 spines, 14–15 soft rays",
     "Anal fin: 3 spines, 8–10 soft rays"
    ],
    "size": {
@@ -437739,7 +437722,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R22), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -437760,9 +437743,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "4bd932a09a44e8e876d095331095eaf8b9e350bc3998f7a9007f822f6631110a",
+   "contentSHA256": "8ba2206fca2b19e90eaa8f511153a2c62cd26c9af6e1508454bfbc3eb190a14d",
    "identitySHA256": "6dc3ea6fdb5e5b9612adfaa3852d9e888e37c768d3383c8f72643101a47eec14",
-   "appearanceSHA256": "6bd3e2c5ab12b367923d5391c260789be1dd8f22e1acd5ccc752fa8bd545b3fe"
+   "appearanceSHA256": "a613c413857f96616384d0ef12f4ac56ce8565f7864e9bcbbb62194e8c12bd3f"
   },
   {
    "speciesId": "879518c3-ee78-5982-81ff-0ecdf5c0fbed",
@@ -458347,14 +458330,12 @@
    "description": "A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 6.5 cm standard length. Recorded at depths of 6–16 m.",
    "identificationFeatures": [
     "compressed",
-    "Anal fin: 14 spines",
     "Orange pectoral fins"
    ],
    "distinguishingFeatures": [
     "Colours: orange.",
     "Markings: spots.",
     "Body shape: compressed.",
-    "Anal fin: 14 spines.",
     "Orange pectoral fins."
    ],
    "colours": [
@@ -458371,7 +458352,6 @@
    "tailShape": null,
    "mouthAndHeadShape": [],
    "finCharacteristics": [
-    "Anal fin: 14 spines",
     "Orange pectoral fins"
    ],
    "size": {
@@ -458474,7 +458454,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R5), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -458495,9 +458475,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "1088474681e08d688555d1902c1aaf06f681b51ae169f9ef98b195b5ab07fc7c",
+   "contentSHA256": "cc2bbcb02a82f1e96dac6d2d6d22c10d018e29c944aacb7a4c13363893aa7deb",
    "identitySHA256": "102650ff2201c486740bfcc1fb0b0343600d24ca1993281aa3334b2d216739cf",
-   "appearanceSHA256": "a2342da227cf74ac3d4ff762389e3ae1092d8e3ba670121b4bd821fac662eb81"
+   "appearanceSHA256": "ddbf9cbf09df6f017b074fc917e98866c1113cfd5c99b9a1f47c6b73290987e5"
   },
   {
    "speciesId": "8ec88095-79f7-5cd4-abda-73f299e7d1be",
@@ -472047,7 +472027,7 @@
     "acceptedScientificName": "Thalassoma trilobatum",
     "sourceScientificName": "Thalassoma trilobatum"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–10 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–10 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -472115,16 +472095,14 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
     "oceans": [
-     "atlantic",
      "hawaii",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -472219,7 +472197,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -472246,9 +472224,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "22c28dbefd2046ad0af8a6f4dfb77a4589dfe94b55b85be0ac8eb6afc042978d",
+   "contentSHA256": "cd9af4b21dff94d142de0530b41b74082da6370021ac8026aede83dada847680",
    "identitySHA256": "bc0ff203109a7c4d30d2cc2248f949388ad7a6c651b93fb88c61dc157db684a7",
-   "appearanceSHA256": "3ca13f8d9f3e54b9094b7e6fc3e87def47136dd78810e3cdf7ea1d820cc80d71"
+   "appearanceSHA256": "18146c381d8419a283edc27bf5ecaf0e3e49758ec64f4520d7514f6c0df622f3"
   },
   {
    "speciesId": "940ce7b5-8587-5fe0-9523-a98ce264346a",
@@ -489279,14 +489257,14 @@
     "compressed",
     "elongated",
     "Dorsal fin: 7 spines, 9 soft rays",
-    "Anal fin: 1–9 spines, 9 soft rays"
+    "Anal fin: 1 spine, 9 soft rays"
    ],
    "distinguishingFeatures": [
     "Colours: black.",
     "Markings: spots.",
     "Body shape: compressed and elongated.",
     "Dorsal fin: 7 spines, 9 soft rays.",
-    "Anal fin: 1–9 spines, 9 soft rays."
+    "Anal fin: 1 spine, 9 soft rays."
    ],
    "colours": [
     "black"
@@ -489304,7 +489282,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 7 spines, 9 soft rays",
-    "Anal fin: 1–9 spines, 9 soft rays"
+    "Anal fin: 1 spine, 9 soft rays"
    ],
    "size": {
     "minimumCentimeters": null,
@@ -489391,7 +489369,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R26), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -489399,9 +489377,9 @@
    "dataQualityWarnings": [],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "9fca1a8f8c53484a8d8de8bab93fc517a65999253704deed471b0845aa8f949f",
+   "contentSHA256": "f0a5bc73d2ffe170ae0bb5b6e0cd149e4d5dc7f72b5cb858a6d486e227f3b231",
    "identitySHA256": "107cfb1dbc39f7ba1333d4d1bcd6be8c8f9d6245b2bc1281da0c2c87d06cb8c6",
-   "appearanceSHA256": "9d124cc1b77462a282408a444fc91583abce205b560bb664b5f663078233b910"
+   "appearanceSHA256": "406ec44f49f8d8a584b2b19c85d9071f31327b238ecda2c2a8ba5fe03abe75cc"
   },
   {
    "speciesId": "98dbd785-4425-595d-a621-a263285036fd",
@@ -514531,7 +514509,7 @@
     "acceptedScientificName": "Stethojulis interrupta",
     "sourceScientificName": "Stethojulis interrupta"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 15.6 cm total length.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 15.6 cm total length.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -514591,15 +514569,13 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 28 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 28 countries and territories.",
     "oceans": [
-     "atlantic",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -514678,7 +514654,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-10 generation 1 (manifest sha256:c945eb857869f22eeb3f3a6019f819190ba7ee5b257113d44aa270ff1eab0400) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-10 generation 1 (manifest sha256:c945eb857869f22eeb3f3a6019f819190ba7ee5b257113d44aa270ff1eab0400) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R19), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -514705,9 +514681,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "e99bddd16cc4b5fac210de0682aaa3219d0c3e5d070fb445d69e5ecd38d0caa9",
+   "contentSHA256": "84098eb72bb94a3f054dc847f4e5b4c93b5895aab37441ec641e4e2d71bddd43",
    "identitySHA256": "12b18592a4a0bfbd637a82e44f71168d8d8e480ae5020d45ee2b170ef9ab91d6",
-   "appearanceSHA256": "00d4a5c38aca8cf54a1620650eb340edc610c284c664702985b5f993ffb1b49d"
+   "appearanceSHA256": "f7cd473825a886e37e1c7c6b64d8ad9595862ec94c00e894df1e7e6eef23678e"
   },
   {
    "speciesId": "a13969e5-6aa5-599a-8110-73fca8272939",
@@ -529985,7 +529961,7 @@
     "acceptedScientificName": "Decodon puellaris",
     "sourceScientificName": "Decodon puellaris"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 18–275 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic Ocean. Reaches about 30 cm total length. Recorded at depths of 18–275 m.",
    "identificationFeatures": [
     "torpedo",
     "truncate"
@@ -530032,11 +530008,10 @@
     "typical": "Reef-associated; coral reefs; 18–275 m."
    },
    "regions": [
-    "pacific-coast",
     "tropical-atlantic"
    ],
    "distribution": {
-    "range": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Southeast Pacific. Recorded from 28 countries and territories.",
+    "range": "Atlantic Ocean. FAO areas: Western Central Atlantic. Recorded from 28 countries and territories.",
     "oceans": [
      "aruba",
      "atlantic",
@@ -530047,15 +530022,13 @@
      "curaçao",
      "dominican republic",
      "jamaica",
-     "pacific",
      "puerto rico",
      "turks and caicos",
      "us virgin islands",
      "western atlantic"
     ],
     "areas": [
-     "Western Central Atlantic",
-     "Southeast Pacific"
+     "Western Central Atlantic"
     ],
     "occurrence": "unknown",
     "occurrenceNotes": null
@@ -530103,7 +530076,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R14), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -530118,9 +530091,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "4b58668e002c096772d94154a66166ef866f2a936a8f0cf9d0b73a25fbae8d8b",
+   "contentSHA256": "5aba051ae1bc6fa3993cfe34c5d18e8bc2b47e7b8206104ae0107b84fb219956",
    "identitySHA256": "f6d81948ac62621725799de0a4c387d5730c2e468e6c4d853441ef4227811abf",
-   "appearanceSHA256": "47ffcde681bc2f4459e28e87813653228207d41b67183a8098d3650fd2141d54"
+   "appearanceSHA256": "4d81e98d66586cb19fd090ce9d7781fa3b88d5880629def95d463db4af63747f"
   },
   {
    "speciesId": "a7253aaa-f40a-55bc-8a9f-c8037aa72a92",
@@ -574765,7 +574738,7 @@
     "acceptedScientificName": "Acanthurus nigrofuscus",
     "sourceScientificName": "Acanthurus nigrofuscus"
    },
-   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 21 cm total length. Recorded at depths of 0–25 m.",
+   "description": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 21 cm total length. Recorded at depths of 0–25 m.",
    "identificationFeatures": [
     "compressed",
     "truncate",
@@ -574840,9 +574813,8 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
     "oceans": [
-     "atlantic",
      "fiji",
      "hawaii",
      "indian",
@@ -574850,7 +574822,6 @@
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -574945,7 +574916,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-08 generation 1 (manifest sha256:d554e72a4c3332df2ff198f7c5550a95a444ed2e458b0ba009a46c2a39c38b58) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-08 generation 1 (manifest sha256:d554e72a4c3332df2ff198f7c5550a95a444ed2e458b0ba009a46c2a39c38b58) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R21), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -574972,9 +574943,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "502e48a2a913bea989fa35506a980c196f81e533ebf1f6ebd5db97b979eb0bdc",
+   "contentSHA256": "79be9050b0663ed99c1d54eb0c02865bc2474f6ff8432563344ff74d3a15188b",
    "identitySHA256": "5b901c26fbb4019d6c669f939c48c472aedd9f67f8780cd94a05867694ac2e8d",
-   "appearanceSHA256": "a9c9f4958d69acebe9483308af16b3201f5e0c67195d3632fc96bb546c33ed28"
+   "appearanceSHA256": "5f6e6654a525137f011440b201caef0f6953a4f3062ae0f51a26b930a6ded711"
   },
   {
    "speciesId": "b6f677a7-4bda-5180-b3c5-c453f75b9df5",
@@ -598230,7 +598201,7 @@
     "compressed",
     "forked",
     "terminal mouth",
-    "Dorsal fin: 2 spines, 17–20 soft rays",
+    "Dorsal fin: 17–20 soft rays",
     "Anal fin: 2 spines, 13–15 soft rays"
    ],
    "distinguishingFeatures": [
@@ -598238,7 +598209,7 @@
     "Body shape: compressed.",
     "Tail: forked.",
     "Mouth: terminal.",
-    "Dorsal fin: 2 spines, 17–20 soft rays.",
+    "Dorsal fin: 17–20 soft rays.",
     "Anal fin: 2 spines, 13–15 soft rays."
    ],
    "colours": [],
@@ -598257,7 +598228,7 @@
     "terminal mouth"
    ],
    "finCharacteristics": [
-    "Dorsal fin: 2 spines, 17–20 soft rays",
+    "Dorsal fin: 17–20 soft rays",
     "Anal fin: 2 spines, 13–15 soft rays"
    ],
    "size": {
@@ -598346,7 +598317,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R4), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -598367,9 +598338,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "f30923e4ab277c00f17f9f6b74fc6f0f67455e6363c0d45bf048ea6a7dbaa1cd",
+   "contentSHA256": "fdcd28ed3148dc20d6a1f379e124d411f6c565d612174f7a91caf50a8d00a05c",
    "identitySHA256": "c60542386c1886f8d15fad5d4f593d8be03922aef121e7d36edaa719b3052741",
-   "appearanceSHA256": "fca71b4f40a32781be3329225cbf8ce339f8e2ec209b6cb0fca6cf02f9d633bd"
+   "appearanceSHA256": "9232eca026a9bee7da6560ca9abe75d6ccc614fb88a327553d9224da1ee1af47"
   },
   {
    "speciesId": "bea4ea3b-4537-508e-a0ce-22cccc8afb15",
@@ -617447,7 +617418,7 @@
     "acceptedScientificName": "Thalassoma hardwicke",
     "sourceScientificName": "Thalassoma hardwicke"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 25 cm total length. Recorded at depths of 0–15 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 25 cm total length. Recorded at depths of 0–15 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -617513,15 +617484,13 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 49 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 49 countries and territories.",
     "oceans": [
-     "atlantic",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -617580,7 +617549,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-08 generation 1 (manifest sha256:d554e72a4c3332df2ff198f7c5550a95a444ed2e458b0ba009a46c2a39c38b58) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-08 generation 1 (manifest sha256:d554e72a4c3332df2ff198f7c5550a95a444ed2e458b0ba009a46c2a39c38b58) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -617595,9 +617564,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "5d28f544b221f0c87b2a342baf1b8d584194cf6a5439061854843ef0d4ed6fbb",
+   "contentSHA256": "bf686e5bc2318bd5daa65f3c18f6b28247674ec4bbf7d14ed23eb6906fe64397",
    "identitySHA256": "c445f149fdd76bc773fed15ca7669186492a7ba4f818c5a177a6c2cdf738de02",
-   "appearanceSHA256": "44c759dfbf98f1f0ed9add4a532723f801f8b38cd109e54f034cd27645b5b4ff"
+   "appearanceSHA256": "1a95252d7f5ce7f6cb03a759b719f9de64625fd63a32b74a4b57e5e1ae97414d"
   },
   {
    "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
@@ -638078,7 +638047,7 @@
     "acceptedScientificName": "Thalassoma lunare",
     "sourceScientificName": "Thalassoma lunare"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 1–20 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 1–20 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -638151,16 +638120,14 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
     "oceans": [
-     "atlantic",
      "hawaii",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -638263,7 +638230,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -638290,9 +638257,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "9dd8c67c63ec24fb8b85f26f407b892d425eca6b12c1aac6ebc15aec8ff54cc9",
+   "contentSHA256": "8c5fa1e4b4f08eeb4e8bae562ddb85feae13bf8a075b3a7a74749a08b4e36d57",
    "identitySHA256": "5c662691a210800ad911e3545f75cc9753eff046046e1d200e99cca303976021",
-   "appearanceSHA256": "78a6c946d164b642b6fded24bb4f280a78da420c6fb215e235aa5f3a8efe5518"
+   "appearanceSHA256": "c38d641afe5261297d9d46d9f2d567b3c97dc84e029057b362f352ea7a29998b"
   },
   {
    "speciesId": "cb694876-d521-538e-aa94-12c39e435442",
@@ -639170,16 +639137,16 @@
    "identificationFeatures": [
     "torpedo",
     "truncate",
-    "Dorsal fin: 21 spines, 12 soft rays",
-    "Anal fin: 15 spines, 12 soft rays"
+    "Dorsal fin: 9 spines, 12 soft rays",
+    "Anal fin: 3 spines, 12 soft rays"
    ],
    "distinguishingFeatures": [
     "Colours: black and white.",
     "Markings: spots and stripes.",
     "Body shape: torpedo.",
     "Tail: truncate.",
-    "Dorsal fin: 21 spines, 12 soft rays.",
-    "Anal fin: 15 spines, 12 soft rays."
+    "Dorsal fin: 9 spines, 12 soft rays.",
+    "Anal fin: 3 spines, 12 soft rays."
    ],
    "colours": [
     "black",
@@ -639197,8 +639164,8 @@
    "tailShape": "truncate",
    "mouthAndHeadShape": [],
    "finCharacteristics": [
-    "Dorsal fin: 21 spines, 12 soft rays",
-    "Anal fin: 15 spines, 12 soft rays"
+    "Dorsal fin: 9 spines, 12 soft rays",
+    "Anal fin: 3 spines, 12 soft rays"
    ],
    "size": {
     "minimumCentimeters": null,
@@ -639284,7 +639251,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-04 generation 1 (manifest sha256:46c41406bc4cde15feada9182fdf936901525412ddfeb7b3d3a43d6c6c5b9bd2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R16), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -639305,9 +639272,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "e78d05c406bbe8b7df4a79a691f667c31cf82b0278da35c6a2d32734b8cf1e5b",
+   "contentSHA256": "86815ce962d3845c38fe9a98454b3dbfc60832d99d8c4d2e6134533290151f9f",
    "identitySHA256": "f714a6bacef9a2f70e8efd0585e495fbbb218f1f5eff26ffe4339c565c8c1650",
-   "appearanceSHA256": "67d0cae4e8dad5e788e0d6d13d3f22f4e69540b85eb5a4b9635c6ece902d51af"
+   "appearanceSHA256": "c6841becf4a85a89c43db7e00c4f4e421c293c9657a7b2994741703e9073a883"
   },
   {
    "speciesId": "cbc6c402-5fc3-5be0-9350-0929b377aec3",
@@ -639640,7 +639607,7 @@
    ],
    "distinguishingFeatures": [
     "Colours: black, blue, red and white.",
-    "Markings: barbels, fin edge and stripes.",
+    "Markings: fin edge and stripes.",
     "Body shape: oval and torpedo.",
     "Tail: truncate.",
     "Mouth: terminal.",
@@ -639657,7 +639624,6 @@
    "primaryColours": null,
    "secondaryColours": null,
    "patterns": [
-    "barbels",
     "fin edge",
     "stripes"
    ],
@@ -639764,7 +639730,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R12), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -639779,9 +639745,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "abc4587e2a26de1e5117b88cbf9ca7753f3dbddee3ead69c6918d5f949811f18",
+   "contentSHA256": "c186000133d6082bfee35470622a83a535421b43fa2ab65ffc3928697ea86c6a",
    "identitySHA256": "3e55a9c35141a9c68150385bc8843bb4a5b576f60b7b18648850c1f364676a16",
-   "appearanceSHA256": "fd9d8cd683dd205e41d9521fa35c59133016d5bf704e2051ef0ec85de4e794d1"
+   "appearanceSHA256": "e59291cec1c65e7f8cc54f6db2dc27c3f9bb73efb9d656a8d5fd8fb59be2d940"
   },
   {
    "speciesId": "cbf42373-7b12-5523-a26e-5437b4c834ee",
@@ -682553,7 +682519,7 @@
     "acceptedScientificName": "Halichoeres nebulosus",
     "sourceScientificName": "Halichoeres nebulosus"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 12 cm total length. Recorded at depths of 1–40 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 12 cm total length. Recorded at depths of 1–40 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -682614,16 +682580,14 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 35 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 35 countries and territories.",
     "oceans": [
-     "atlantic",
      "fiji",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -682718,7 +682682,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-02 generation 1 (manifest sha256:686abe319fbc46410a1f1f3abe31c598a49eb4f9ff852ca727b92fdabc5e7bc0) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R15), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -682745,9 +682709,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "3d3cc0525a04bc1bb0fdcd5f3f70570feddeb4539646e2633e301c70664c6687",
+   "contentSHA256": "9b4993cbe24a120254840c7fba85f279f647d2b268beb4a34bb51dadfa5dfb3d",
    "identitySHA256": "e15b29f5952c2272eb9beb594c1253c6a4f0c80c0fa77f225355671c1451ec59",
-   "appearanceSHA256": "3580f767f62d0bf75067bc1bfb831a0144f2ab8d422c27a23be712424d8131bd"
+   "appearanceSHA256": "17cf4df5981af126dd5f1fd38875dbc72d39246dd5d5e8afa0f6496dab81d427"
   },
   {
    "speciesId": "da4b3738-fc0b-5f51-93e1-4a191ac36c26",
@@ -690732,8 +690696,8 @@
     "terminal mouth",
     "Dorsal fin: 13 spines, 18 soft rays",
     "Anal fin: 3 spines, 18 soft rays",
-    "Yellow pectoral fins and tail",
-    "Black pectoral fins and tail",
+    "Pectoral fins and tail yellow at the base",
+    "Outer half of the pectoral fins and tail black",
     "White pelvic fins"
    ],
    "distinguishingFeatures": [
@@ -690744,8 +690708,8 @@
     "Mouth: terminal.",
     "Dorsal fin: 13 spines, 18 soft rays.",
     "Anal fin: 3 spines, 18 soft rays.",
-    "Yellow pectoral fins and tail.",
-    "Black pectoral fins and tail.",
+    "Pectoral fins and tail yellow at the base.",
+    "Outer half of the pectoral fins and tail black.",
     "White pelvic fins."
    ],
    "colours": [
@@ -690771,8 +690735,8 @@
    "finCharacteristics": [
     "Dorsal fin: 13 spines, 18 soft rays",
     "Anal fin: 3 spines, 18 soft rays",
-    "Yellow pectoral fins and tail",
-    "Black pectoral fins and tail",
+    "Pectoral fins and tail yellow at the base",
+    "Outer half of the pectoral fins and tail black",
     "White pelvic fins"
    ],
    "size": {
@@ -690879,7 +690843,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-01 generation 2 (manifest sha256:9cddefd45f1b4e11fbcbfcb16c543b2ad362669c9c3324511d9b228cd607c896) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R11), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -690894,9 +690858,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "4bfd55f2eddcd11844ea5f6214cebfd685558ab94fe5a9bc39adba27bbf26d8f",
+   "contentSHA256": "2bde54ae69bab99afb87a5a5aff43b0d6f06422d2a03bb765458afa00bc14930",
    "identitySHA256": "f1ac680c9e9183b0acab9f0a37e146f910327fb4538ee03cfc4a5789e2690f4a",
-   "appearanceSHA256": "e1f231ec502912c6eca5eab9a2d434f94edbadb40d72ff121ddbd08a15d7ea42"
+   "appearanceSHA256": "402c36be892d68697c2dad6ca0796abd5a5b64d266973fa89b32944fcecfc0d0"
   },
   {
    "speciesId": "dd571d35-54eb-5e44-a250-0494728a2fb1",
@@ -698433,7 +698397,7 @@
     "torpedo",
     "forked",
     "terminal mouth",
-    "Dorsal fin: 2 spines, 10–11 soft rays",
+    "Dorsal fin: 10–11 soft rays",
     "Anal fin: 2 spines, 10–11 soft rays"
    ],
    "distinguishingFeatures": [
@@ -698442,7 +698406,7 @@
     "Body shape: compressed and torpedo.",
     "Tail: forked.",
     "Mouth: terminal.",
-    "Dorsal fin: 2 spines, 10–11 soft rays.",
+    "Dorsal fin: 10–11 soft rays.",
     "Anal fin: 2 spines, 10–11 soft rays."
    ],
    "colours": [
@@ -698465,7 +698429,7 @@
     "terminal mouth"
    ],
    "finCharacteristics": [
-    "Dorsal fin: 2 spines, 10–11 soft rays",
+    "Dorsal fin: 10–11 soft rays",
     "Anal fin: 2 spines, 10–11 soft rays"
    ],
    "size": {
@@ -698560,7 +698524,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-11 generation 1 (manifest sha256:b593f548d0501f6e9336d89879e3f00248c4056bc6dbdef81922636022990929) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-11 generation 1 (manifest sha256:b593f548d0501f6e9336d89879e3f00248c4056bc6dbdef81922636022990929) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R4), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -698575,9 +698539,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "9c9e8ab28ca6694b94bfe3055dda536f8fb721b2991fb3fdfcc81be41088400b",
+   "contentSHA256": "9412e934b1d24e33c64547253b0dd3db82d4c6021448e0cc66ec9e5d19db9fb2",
    "identitySHA256": "4479ada017b2d58bc7d773157b9097d338190fc2dba777a39fc269522713c01d",
-   "appearanceSHA256": "8cb032a21d760901c299abe07b6be16cc622bfa9c0e524f3c26cd1182e1dd48e"
+   "appearanceSHA256": "3bb55d47fbbb649cb56afa0bbf403789b00507e31cac652bff09b541f6329769"
   },
   {
    "speciesId": "e073dbe8-85dc-573c-bef9-524ee5c56b83",
@@ -705816,7 +705780,7 @@
     "acceptedScientificName": "Centropyge argi",
     "sourceScientificName": "Centropyge argi"
    },
-   "description": "A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Atlantic and Pacific Oceans. Reaches about 8 cm total length. Recorded at depths of 5–80 m.",
+   "description": "A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Atlantic Ocean. Reaches about 8 cm total length. Recorded at depths of 5–80 m.",
    "identificationFeatures": [
     "compressed",
     "truncate",
@@ -705878,11 +705842,10 @@
     "typical": "Reef-associated; coral reefs and rubble; 5–80 m."
    },
    "regions": [
-    "indo-pacific",
     "tropical-atlantic"
    ],
    "distribution": {
-    "range": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Western Central Pacific. Recorded from 36 countries and territories.",
+    "range": "Atlantic Ocean. FAO areas: Western Central Atlantic.",
     "oceans": [
      "aruba",
      "atlantic",
@@ -705895,16 +705858,13 @@
      "curacao",
      "curaçao",
      "dominican republic",
-     "indo-pacific",
      "jamaica",
-     "pacific",
      "puerto rico",
      "us virgin islands",
      "western atlantic"
     ],
     "areas": [
-     "Western Central Atlantic",
-     "Western Central Pacific"
+     "Western Central Atlantic"
     ],
     "occurrence": "unknown",
     "occurrenceNotes": null
@@ -705957,7 +705917,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-12 generation 1 (manifest sha256:ea8e353b1bcf3550a9f841f99fd184f222068764823fd9d48a1640ebf29ab8ea) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-12 generation 1 (manifest sha256:ea8e353b1bcf3550a9f841f99fd184f222068764823fd9d48a1640ebf29ab8ea) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R10), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -705965,9 +705925,9 @@
    "dataQualityWarnings": [],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "51bfcc88c960fc40917adc92cea56fc89579dd43270c32c8e694ad8d8cad94e3",
+   "contentSHA256": "65fd25b40360e14a315b0fe1f11e822df139cfeda205b1cd4e906b3b470eed09",
    "identitySHA256": "8c02c7d52045e89e5a088bc6911607df21f1c09af54aee8b13d642964e25cfc2",
-   "appearanceSHA256": "9bcce4e4c6f13541786bf84fb19b603838ce25dafe881ba97d6d9a4d50c44488"
+   "appearanceSHA256": "2cce629db6898f51f2ffff3bc89f17b94763f77238ab975ca87a8d934d3d7d7e"
   },
   {
    "speciesId": "e2f8be9f-beee-59db-bad8-c63424edd15e",
@@ -719116,14 +719076,14 @@
    "identificationFeatures": [
     "torpedo",
     "Dorsal fin: 9 spines, 10 soft rays",
-    "Anal fin: 2 spines, 9 soft rays"
+    "Anal fin: 3 spines, 9 soft rays"
    ],
    "distinguishingFeatures": [
     "Colours: brown, olive and white.",
     "Markings: stripes.",
     "Body shape: torpedo.",
     "Dorsal fin: 9 spines, 10 soft rays.",
-    "Anal fin: 2 spines, 9 soft rays.",
+    "Anal fin: 3 spines, 9 soft rays.",
     "White stripes."
    ],
    "colours": [
@@ -719143,7 +719103,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 9 spines, 10 soft rays",
-    "Anal fin: 2 spines, 9 soft rays"
+    "Anal fin: 3 spines, 9 soft rays"
    ],
    "size": {
     "minimumCentimeters": null,
@@ -719267,7 +719227,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-07 generation 1 (manifest sha256:c0c6b7a22d7f9201d0818cc6cf06ecdd2a033c23e83d22886f7dab0d19cd03e2) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R19), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -719294,9 +719254,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "ba0a8761fb7e3341f8cd9a19f8c31d94cbe6388d7240095973973d7676acac6d",
+   "contentSHA256": "de116ae8fd59f31b355bb3126f3f88811dd5701ecffdd8faef37fc1d930ca44b",
    "identitySHA256": "5d55c376a506ea7b510f59e4477a92e0519166062f1af04703c6ff8d4474323f",
-   "appearanceSHA256": "3916f10b01191614a678d631613cdc3938efd2f69c090e4803dbad8166dac903"
+   "appearanceSHA256": "59061e6e97b27d4de0e355f4406532013389c90ba4c9d0958ab480f9c65787dc"
   },
   {
    "speciesId": "e7c2980c-221a-5eeb-8a9e-6f75785568e8",
@@ -737718,7 +737678,7 @@
     "acceptedScientificName": "Thalassoma quinquevittatum",
     "sourceScientificName": "Thalassoma quinquevittatum"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 17 cm total length. Recorded at depths of 0–40 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 17 cm total length. Recorded at depths of 0–40 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -737785,16 +737745,14 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 38 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 38 countries and territories.",
     "oceans": [
-     "atlantic",
      "hawaii",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -737883,7 +737841,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R20), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -737904,9 +737862,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "3d1f1dc5d32fb5678461caabf73f5e23eada8cec4d91508d92842b174044572b",
+   "contentSHA256": "7087e2c70689c1795da1d0bcfd5057f6f7abceab318f50a52b16256a7b99a7a1",
    "identitySHA256": "70a63e3f33b510826a26da0d42d0247cda576f9fcd92b85b4deee71824a9a060",
-   "appearanceSHA256": "6580cd6266e1c089b6af8c6ecb6fe262777007f9c51a11840fc298e2dc20c57d"
+   "appearanceSHA256": "5165e1583d2501bb85871d521a6e20e0a154001e5867a1f789191b73dd39070a"
   },
   {
    "speciesId": "ee3de20c-bcb3-5504-bbb4-18d4935e027e",
@@ -738887,7 +738845,7 @@
     "compressed",
     "truncate",
     "Dorsal fin: 9 spines, 24–26 soft rays",
-    "Anal fin: 6 spines, 24–26 soft rays",
+    "Anal fin: 3 spines, 23–26 soft rays",
     "Sharp spine on each side of the tail base"
    ],
    "distinguishingFeatures": [
@@ -738896,7 +738854,7 @@
     "Body shape: compressed.",
     "Tail: truncate.",
     "Dorsal fin: 9 spines, 24–26 soft rays.",
-    "Anal fin: 6 spines, 24–26 soft rays.",
+    "Anal fin: 3 spines, 23–26 soft rays.",
     "Sharp spine on each side of the tail base."
    ],
    "colours": [
@@ -738916,7 +738874,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 9 spines, 24–26 soft rays",
-    "Anal fin: 6 spines, 24–26 soft rays",
+    "Anal fin: 3 spines, 23–26 soft rays",
     "Sharp spine on each side of the tail base"
    ],
    "size": {
@@ -739005,7 +738963,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-06 generation 1 (manifest sha256:70d7e57a7ba60935ac66a1cc2a724e234f777a9c648de0bcfb4539ad2371a2ee) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R21), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -739013,9 +738971,9 @@
    "dataQualityWarnings": [],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "27a4be39c6d8c9a70c4975c3483d3d8531260adb9b279e5f725d419c60e500f8",
+   "contentSHA256": "d21e611b90313b8e9ae4a7c32923296419974e902a0e357304b9e3652304c08b",
    "identitySHA256": "71c53015899ca5a44175f1ed0ed66365df2bc77d7ff0fe9dc4c22b70edbb22ef",
-   "appearanceSHA256": "334aea7c516af7f40c186d9f000ac4fd1fdb6ff55898f7cb71b3c14c167794ce"
+   "appearanceSHA256": "bae222a2d2576deaf962f3083a37c7bf5f23528bf70941af9b1dbb1b15c38239"
   },
   {
    "speciesId": "ee851cca-ee5f-5c06-a6cc-38fa38b319b3",
@@ -740010,7 +739968,7 @@
     "acceptedScientificName": "Stethojulis strigiventer",
     "sourceScientificName": "Stethojulis strigiventer"
    },
-   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 15 cm total length. Recorded at depths of 2–15 m.",
+   "description": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 15 cm total length. Recorded at depths of 2–15 m.",
    "identificationFeatures": [
     "compressed",
     "torpedo",
@@ -740074,15 +740032,13 @@
     "indo-pacific"
    ],
    "distribution": {
-    "range": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 33 countries and territories.",
+    "range": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 33 countries and territories.",
     "oceans": [
-     "atlantic",
      "indian",
      "indo-pacific",
      "pacific"
     ],
     "areas": [
-     "Southeast Atlantic",
      "Western Indian Ocean",
      "Eastern Indian Ocean",
      "Northwest Pacific",
@@ -740142,7 +740098,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-09 generation 1 (manifest sha256:d1b2b6ac9756d65739254ac79887ca4d84257ae002327b4be63d0cb69a949e23) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R19), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -740163,9 +740119,9 @@
    ],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "19c58766f6a3c5180fb935d503372f7336c005267d5c960673fa5ef7f375c53e",
+   "contentSHA256": "f06ae91c9770aa695ff151aab389bdfd1b402922cc9863acd1dae430cb0fd86b",
    "identitySHA256": "7447f24c317a99507e602c9e456c1126418f42e4fff359fb43467876512b876c",
-   "appearanceSHA256": "de91322e5c2da87717a2f107daad894e7c03a760adc089b904ff7ac698e598bd"
+   "appearanceSHA256": "be2bdf75d0b650612fcdba3d3204b3e7f39b79f2ae52a4259f1092e1c57e022b"
   },
   {
    "speciesId": "ef17b305-31da-5dd9-9fc8-824ed434a9be",
@@ -793284,7 +793240,7 @@
     "torpedo",
     "truncate",
     "Dorsal fin: 6 spines, 26–27 soft rays",
-    "Anal fin: 3 spines, 27–29 soft rays",
+    "Anal fin: 2 spines, 27–29 soft rays",
     "Tall front dorsal fin",
     "Long tail lobes"
    ],
@@ -793294,7 +793250,7 @@
     "Body shape: torpedo.",
     "Tail: truncate.",
     "Dorsal fin: 6 spines, 26–27 soft rays.",
-    "Anal fin: 3 spines, 27–29 soft rays.",
+    "Anal fin: 2 spines, 27–29 soft rays.",
     "Tall front dorsal fin.",
     "Long tail lobes.",
     "Blue lines.",
@@ -793317,7 +793273,7 @@
    "mouthAndHeadShape": [],
    "finCharacteristics": [
     "Dorsal fin: 6 spines, 26–27 soft rays",
-    "Anal fin: 3 spines, 27–29 soft rays",
+    "Anal fin: 2 spines, 27–29 soft rays",
     "Tall front dorsal fin",
     "Long tail lobes"
    ],
@@ -793417,7 +793373,7 @@
    ],
    "review": {
     "status": "verified",
-    "reviewerNotes": "Bryce approved Global batch-05 generation 1 (manifest sha256:f3f45fa95e346392fbf21659ddb098a3649809dd83c58a6e1234b97ae8d921eb) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed.",
+    "reviewerNotes": "Bryce approved Global batch-05 generation 1 (manifest sha256:f3f45fa95e346392fbf21659ddb098a3649809dd83c58a6e1234b97ae8d921eb) on 2026-10-23: \"I have reviewed all of the entries and have approved them. All creatures can move into approved.\". This record: individually reviewed. Corrected after that approval in CC-007I on 2026-12-29 (CX-008-R22), on Bryce's authority. Checked against its source by an agent, not by a person.",
     "reviewDate": "2026-10-23T00:00:00Z",
     "verifiedBy": "Bryce",
     "reviewMethod": "individually-reviewed"
@@ -793425,9 +793381,9 @@
    "dataQualityWarnings": [],
    "imageStatus": "unassigned",
    "generationReadiness": "READY_FOR_RESEARCH",
-   "contentSHA256": "c6b5949a3df839ac68b76891f0a5c66be21ae60d83efb351bbdb9f82e0e8aa70",
+   "contentSHA256": "adc00c813a2b99a18bd249a17f3b7ee425f8e016198d13e552aa7fd3293e801c",
    "identitySHA256": "31f2567a497b0625fac215f14d5a7b05aee1ae8f5c06117f7e559ed771f005ee",
-   "appearanceSHA256": "45756e8a6b83ec58ad117008914b1d9079fa42a5ae6f8fae4977d44a67eb9154"
+   "appearanceSHA256": "24bf6e03b5b8b37354f5912b6ea24251194fd5488b1e318240d9117d9516a609"
   },
   {
    "speciesId": "fea86de1-87a1-5721-9ee4-9bccb65287da",

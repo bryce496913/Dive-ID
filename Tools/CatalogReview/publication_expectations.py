@@ -46,12 +46,15 @@ def generate():
 
 def global_approved_ids(root=ROOT):
     """Global approvals come from recorded batch decisions (global_batches.py), bound to
-    each record's current content fingerprint; the pack's verified records must equal them."""
+    each record's current content fingerprint, or to that content with the corrections the owner
+    authorised (AppliedCorrections.json); the pack's verified records must equal them."""
     import global_batches
     pack = root / 'DiveID/Resources/IdentificationPacks/Global'
     records = json.loads((pack / 'Creatures.json').read_text())
     validate_catalogue(records)
-    reviews, _ = global_batches.approved_reviews(records, root / 'Data/CatalogReview/GlobalBatches')
+    batches = root / 'Data/CatalogReview/GlobalBatches'
+    corrected = json.loads((batches / 'AppliedCorrections.json').read_text())
+    reviews, _ = global_batches.approved_reviews(records, batches, corrected)
     expected = {record['id'] for record in records if record['id'] in reviews and record.get('categories')}
     actual = {record['id'] for record in records if record['review']['status'] == 'verified'}
     if actual != expected:

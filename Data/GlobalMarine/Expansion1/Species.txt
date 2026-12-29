@@ -1,0 +1,1588 @@
+# Marine invertebrate expansion, phase 1 (CC-007I): what was read about each species, in our own words.
+# The build turns this file and SourceFacts.json into Records.json and Observations.jsonl. Not in the app.
+#
+# @ accepted name | common name | other names; …
+# z largest size in cm, measurement type [, usual size in cm]        d depth in metres
+# c colours by part: "body:brown,green; arms!:purple" (! is the edge or tips; "body" is the whole look)
+# p markings: kind[:colours][:part][:direction][:count]              f features    h habitats    b behaviour
+# t what tells it apart, a sentence each                             k similar species = how they differ; …
+# v variation    u what is uncertain or missing    n why a value differs from SeaLifeBase or FishBase
+# g FAO areas from the pages read, where SeaLifeBase has none; for a species it lacks also | family | order | class | authority
+# s sources read: w Wikipedia, b SeaLifeBase or FishBase, r Reef Life Survey, m MarLIN, a Australian Museum, f Fishes of Australia,
+#   c Interactive Guide to Caribbean Diving, x Wikipedia in German, French or Spanish
+# A species whose sources give no English name keeps its scientific name, as elsewhere in the catalogue.
+
+== sea anemone
+@ Entacmaea quadricolor | Bubble-tip anemone | Bulb-tentacle anemone; Bulb-tentacle sea anemone
+z 40 discWidth
+c body:brown,green,red,orange,pink; column:brown,red,green
+f longTentacles bubbleTips hostsFish hostsShrimp
+h reef rock
+b hiding
+t Tentacles often end in a swollen bulb like a bubble. | The base sits deep in a crevice, so usually only the tentacles show. | Many kinds of anemonefish live in it.
+k Radianthus crispa = its tentacles end in a rounded, often purple tip without a bulb; Heteractis aurora = its tentacles have rows of swellings like beads, not one bulb at the tip
+v Colour forms include brown, green, rose, orange and red. The bulbs can be missing on the same animal at other times.
+s w b
+@ Radianthus magnifica | Magnificent sea anemone | Ritteri anemone
+z 100 discWidth 50
+c body:brown,white; column:purple,blue,green,red,pink,brown; arms!:white
+f longTentacles hostsFish hostsShrimp
+h reef
+t Finger-like tentacles over 8 cm long, often paler at the tips. | The stalk is brightly coloured: blue, green, red, pink, purple or brown. | The wide top is folded outward and hides the mouth area when tentacles are out.
+k Stichodactyla mertensii = its tentacles are only 1 to 2 cm long and its underside has sticky warts; Radianthus crispa = its stalk is grey with whitish warts
+u The largest size of 1 m is given for single specimens; 20 to 50 cm is usual.
+s w
+@ Radianthus crispa | Sebae anemone | Leathery sea anemone; Purple-tip anemone
+z 50 discWidth
+c body:gray,brown; column:gray; arms!:purple,blue
+p spots:white:column
+f longTentacles hostsFish
+h reef sand
+t Many tentacles 10 to 15 cm long with rounded tips, often marked purple or blue. | The stalk is grey with sticky whitish warts.
+k Radianthus magnifica = its stalk is brightly coloured and has no large warts
+s w
+@ Heteractis aurora | Beaded sea anemone | Beaded anemone
+z 25 discWidth
+c body:brown,purple; arms!:pink
+p stripes:white:disc
+f shortTentacles hostsFish
+h sand reef
+b burrowing
+t Swellings along the tentacles look like beads on a string. | White or brown marks run out from the middle of the disc and up the tentacles. | The disc lies flat on the bottom with the stalk buried.
+k Entacmaea quadricolor = it has one bulb at each tip, not a row of swellings; Phymanthus crucifer = a Caribbean species
+s w b
+@ Radianthus malu | Delicate sea anemone | Malu anemone; White sand anemone
+z 20 discWidth
+c body:brown,purple; column:white,yellow; arms!:pink
+p stripes:white:disc
+f shortTentacles hostsFish
+h sand
+b burrowing
+t Stout, widely spaced tentacles, almost always under 4 cm and of unequal length. | The tentacle tips are often magenta. | It is buried up to the disc, and the stalk is pale cream or yellow, at times with orange patches.
+k Heteractis aurora = its tentacles have rows of bead-like swellings; Radianthus crispa = its tentacles are many and 10 to 15 cm long
+s w
+@ Stichodactyla gigantea | Giant carpet anemone | Gigantic sea anemone
+z 80 discWidth 50
+c body:brown,green,purple,pink,blue
+f shortTentacles carpet hostsFish
+h sand seagrass shallow
+b burrowing
+t A wide, folded disc covered in short tentacles that stick strongly to anything that touches them. | Usually brown or greenish; purple, pink, deep blue or bright green ones are rare. | It lives on sand.
+k Stichodactyla mertensii = it lives on hard reef and has blunt tentacles 1 to 2 cm long; Stichodactyla haddoni = it has a bare area around the mouth and tentacles that alternate short and long at the rim
+s w
+@ Stichodactyla haddoni | Haddon's carpet anemone | Haddon's sea anemone
+z 80 discWidth 50
+c body:brown,yellow; arms!:green,yellow,gray,blue,pink; column:brown
+f shortTentacles carpet hostsFish
+h sand mud
+b burrowing hiding
+t A folded disc covered in very short, round-tipped tentacles, with a bare area around the mouth. | Short and longer tentacles alternate around the rim. | It lives in sand and pulls itself under when disturbed.
+k Stichodactyla gigantea = its tentacles are strongly sticky and it has no alternating rim; Stichodactyla mertensii = it lives on hard reef, not on sand
+s w
+@ Stichodactyla mertensii | Mertens' carpet anemone | Mertens' sea anemone
+z 100 discWidth
+c body:brown,green,white,yellow
+f shortTentacles carpet hostsFish
+h reef rock
+t The largest carpet anemone, often oval, lying over the reef and following its shape. | Blunt or pointed tentacles, all alike and only 1 to 2 cm long. | It grips hard bottom with sticky warts on its underside.
+k Stichodactyla gigantea = it lives on sand; Stichodactyla haddoni = it lives on sand and has a bare area around the mouth; Radianthus magnifica = its tentacles are over 8 cm long
+s w x
+@ Stichodactyla helianthus | Sun anemone | Caribbean sun anemone
+z 20 discWidth
+c body:green,yellow,brown
+f shortTentacles carpet hostsShrimp
+h reef rock seagrass shallow
+t A flat green, yellow or golden-brown disc covered in short, stubby tentacles, like a small carpet. | The only carpet-like anemone of its kind in the Caribbean. | Small shrimps often live on it.
+k Condylactis gigantea = it has long tentacles with coloured tips; Phymanthus crucifer = its tentacles are only around the edge, with a patterned bare middle
+s w b
+@ Cryptodendrum adhaesivum | Pizza anemone | Adhesive anemone; Adhesive sea anemone
+z 30 discWidth
+c body:yellow,green,gray,black,pink; arms!:pink,brown,blue,white
+f shortTentacles carpet hostsFish
+h reef rock
+b hiding
+t A raised rim of tiny round bulbs in another colour runs around the disc, like the crust of a pizza. | In the middle are very short tentacles branched like small gloves. | The surface is extremely sticky.
+k Stichodactyla mertensii = its tentacles are all alike, with no rim of bulbs; Stichodactyla haddoni = its tentacles are not branched
+v Pairs of colours named are yellow and pink, green and brown, grey and blue, and black and white.
+s w b x
+@ Condylactis gigantea | Giant Caribbean anemone | Condy anemone; Pink-tipped anemone; Haitian anemone
+z 40 discWidth
+c body:white,brown,pink,orange,blue; arms!:purple,pink,yellow,green
+f longTentacles hostsShrimp hostsFish
+h reef rock mangrove seagrass shallow
+b hiding
+t Long, smooth, tapering tentacles, many with purple or pink tips. | The body sits in a crevice with the tentacles spread out. | Cleaner shrimps and small fishes often shelter in it.
+k Bartholomea annulata = its tentacles are see-through with pale rings; Stichodactyla helianthus = its tentacles are short and stubby
+s w b c
+@ Condylactis aurantiaca | Golden anemone | Golden delicious anemone
+z 30 discWidth
+d 1 80
+c body:green,yellow,gray; arms!:purple; column:white
+p rings:white:arms
+f longTentacles hostsShrimp
+h sand rubble
+b burrowing
+t Green to yellow or greyish tentacles about 8 cm long with purple tips, often banded with white. | Only the disc and tentacles show; the stalk is buried in sand or gravel. | It lives only in the Mediterranean.
+k Anemonia viridis = it sits on rock or seagrass and is not buried in sand
+n The size is the spread of the tentacles; SeaLifeBase gives the 12 cm disc. Its depth of 1 to 10 m is widened to the 80 m of a second source.
+s w b
+@ Bartholomea annulata | Corkscrew anemone | Ringed anemone
+z 30 discWidth
+d 0 40
+c body:brown,gray; arms:white
+p rings:white:arms
+f longTentacles hostsShrimp transparent
+h reef rubble sand mangrove
+b hiding
+t Long see-through tentacles with pale rings that wind around them like a corkscrew. | Often lives in crevices or empty conch shells. | Cleaner shrimps commonly live close to it.
+k Condylactis gigantea = its tentacles are smooth, without rings, and often have coloured tips
+n The depth is from a source other than SeaLifeBase, which has none.
+s w b
+@ Lebrunia neglecta | Branching anemone | Stinging anemone
+z 20 discWidth
+c body:brown,white
+f feathery hostsShrimp
+h reef rock
+b hiding
+t Six much-branched, frond-like false tentacles spread out of a crevice by day. | They look more like brown seaweed than like an anemone. | It gives a painful sting.
+k Lebrunia coralligens = its false tentacles are hardly branched and end in small bulbs
+s w b
+@ Lebrunia coralligens | Hidden anemone |
+z 6 discWidth
+c body:brown,gray,green; arms!:brown
+p rings:white:arms
+f bubbleTips shortTentacles
+h reef rock
+b hiding
+t Small bulb-tipped false tentacles, some two-lobed, stick out of a narrow crack in coral. | Their stalks have white rings and dark lines.
+k Lebrunia neglecta = its false tentacles are large and branch many times
+s w b
+@ Phymanthus crucifer | Rock flower anemone | Flower anemone; Red-beaded anemone
+z 15 discWidth
+c body:brown,green,purple,yellow,white
+p stripes:brown:disc | spots:red:column
+f shortTentacles
+h sand reef rock
+b burrowing hiding
+t A flat, often brightly patterned disc with about 200 short tentacles only around the edge. | Dark stripes and bumps run outward from the mouth. | The stalk is buried in sand or in a crevice, and it can pull itself in.
+k Stichodactyla helianthus = its whole disc is covered in short tentacles; Heteractis aurora = an Indo-Pacific species
+s w b
+@ Bunodosoma cavernatum | Warty sea anemone | American warty anemone
+z 4 discWidth
+c body:green,red,orange,brown; column:olive,orange,red,brown; arms:olive,orange,red
+p spots:column
+f shortTentacles bumpySkin
+h rock shallow
+t The short, stout stalk is covered in rows of small round warts. | About 96 smooth tapering tentacles.
+k Condylactis gigantea = it is much larger and its stalk is hidden
+s w b
+@ Anemonia viridis | Snakelocks anemone |
+z 18 discWidth
+c body:green,brown,gray; arms!:purple; column:brown,red
+f longTentacles
+h rock seagrass shallow
+t Long, wavy green or grey-brown tentacles with purple tips, about 200 of them. | They are rarely pulled in. | Common on sunlit rock and on seagrass leaves.
+k Actinia equina = it is small and pulls its short tentacles in; Condylactis aurantiaca = it is buried in sand and its tentacles are banded
+s w m
+@ Actinia equina | Beadlet anemone |
+z 8 bodyLength
+d 0 20
+c body:red,brown,green,orange; column:red,brown,green,orange; disc!:blue
+f shortTentacles smoothSkin
+h rock shallow
+t A ring of bright blue beads just below the tentacles. | Out of water it is a smooth blob of red, brown, green or orange jelly. | Common on rocky shores.
+k Actinia fragacea = it is larger and its red stalk has many green spots; Actinia tenebrosa = it lives in Australia and New Zealand
+n SeaLifeBase lists 0 to 1600 m, far below the range of an animal of the shore; its own comments place it at the water line. The deep limit is left at 20 m until the source of 1600 m is checked.
+s w b
+@ Actinia fragacea | Strawberry anemone |
+z 10 discWidth
+d 0 10
+c body:red; column:red; arms:red,purple
+p spots:green:column:many
+f shortTentacles smoothSkin
+h rock shallow
+t A smooth red stalk covered in small green spots, like a strawberry. | Red or purplish tentacles.
+k Actinia equina = it is usually smaller and its stalk has no green spots; Urticina felina = its stalk is warty, with gravel stuck to it
+g 27,34,37
+s w m
+@ Actinia tenebrosa | Waratah anemone |
+z 4 discWidth
+c body:red,brown,green,black; column:red,brown,black
+f shortTentacles smoothSkin
+h rock shallow
+t A dark red to black smooth dome when closed, bright red tentacles when open. | On the rocky shores of Australia and New Zealand.
+k Actinia equina = a species of the north-east Atlantic; Oulactis muscosa = it has shell and gravel stuck to its rows of warts
+s w a
+@ Metridium senile | Plumose anemone | Clonal plumose anemone; Frilled anemone
+z 30 bodyLength
+d 0 100
+c body:white,orange,brown,gray,pink,olive
+f feathery smoothSkin
+h rock wreck
+t A tall smooth stalk topped by a fluffy crown of thousands of fine tentacles. | A collar-like ring sits below the crown. | White, orange or brown, often in dense groups on wrecks and piers.
+k Metridium farcimen = it grows to twice the height or more and lives only in the north Pacific
+n SeaLifeBase gives a 5 cm column width and 20 m; MarLIN gives heights to 30 cm and depths to at least 100 m.
+s w b m
+@ Metridium farcimen | Giant plumose anemone | White-plumed anemone; Gigantic anemone
+z 100 bodyLength 50
+c body:white,orange,brown
+f feathery smoothSkin
+h rock wreck
+t The tallest plumose anemone: a smooth stalk up to 1 m with a lobed, fluffy crown. | Usually plain white.
+k Metridium senile = it is much smaller, up to about 30 cm
+n SeaLifeBase gives the 10 cm width of the stalk; the height is from a second source.
+s w b
+@ Urticina felina | Dahlia anemone | Painted anemone; Northern red anemone
+z 12 discWidth
+d 0 300
+c body:red,brown,purple,pink; column:red,brown
+p stripes:red,white:arms:ring | spots:green:column
+f shortTentacles bumpySkin
+h rock rubble
+t A squat, warty stalk, often with gravel and shell stuck to it. | Up to 160 short, thick, banded tentacles. | Red, brown or purplish with green spots.
+k Actinia fragacea = its stalk is smooth, with green spots and no gravel; Urticina crassicornis = its warts rarely hold sand or shell
+n The shallow limit follows the lower shore given by a second source.
+s w b
+@ Urticina crassicornis | Mottled anemone | Christmas anemone
+z 20 discWidth
+c body:green,red,brown; column:olive,red,brown; arms:green,white
+p patches:red:column | rings:red,white:arms
+f shortTentacles smoothSkin
+h rock
+t An olive-green stalk with red blotches, or plain red, cream or brown. | About 100 thick, blunt tentacles with red and white bands. | Its stalk rarely has sand or shell stuck to it.
+k Urticina piscivora = its stalk is plain red and its tentacles have no bands; Urticina felina = its stalk is warty with gravel stuck to it
+s w b
+@ Urticina columbiana | Crusty red anemone | Sand-rose anemone; Columbia sand anemone
+z 35 discWidth
+c body:red; column:red
+p spots:white:column:many
+f longTentacles bumpySkin
+h sand mud
+b burrowing
+t A large red anemone of sandy bottoms with big, rough white bumps in rings around the stalk. | Long, slender tentacles.
+k Urticina piscivora = its stalk is smooth and velvety and it lives on rock
+u A second source gives a width of 1 m; the smaller figure is used.
+s w b
+@ Urticina piscivora | Fish-eating anemone | Velvety red anemone; Rose anemone
+z 20 discWidth
+c body:red; column:red; arms:white,red
+f shortTentacles smoothSkin
+h rock
+t A bright red, velvety stalk with paler tentacles that have no bands.
+k Urticina crassicornis = its tentacles are banded and its stalk often has green blotches; Urticina columbiana = its stalk has rings of rough white bumps
+s w b
+@ Anthopleura xanthogrammica | Giant green anemone | Green surf anemone
+z 30 discWidth
+c body:green; column:green,brown; arms:green
+f shortTentacles bumpySkin
+h rock shallow
+t Plain bright green all over, with a wide flat disc without stripes. | On surf-washed rock and in tide pools of the north-east Pacific.
+k Anthopleura sola = its disc has stripes and its tentacle tips are pink or blue; Anthopleura elegantissima = it is under 8 cm and lives in dense groups
+s w b
+@ Anthopleura elegantissima | Aggregating anemone | Clonal anemone
+z 8 discWidth
+c body:green,olive; arms!:pink
+f shortTentacles bumpySkin
+h rock shallow
+b schooling
+t Small green anemones packed side by side in dense mats. | The tentacle tips are pink.
+k Anthopleura sola = it lives alone and grows to 25 cm; Anthopleura xanthogrammica = it is larger, plain green and without coloured tips
+s w b
+@ Anthopleura sola | Sunburst anemone | Starburst anemone
+z 25 discWidth 12
+c body:green,white; column:green,white; arms!:pink,blue,purple
+p stripes:disc
+f shortTentacles bumpySkin
+h rock shallow
+b solitary
+t A disc with lines running out from the mouth like a sunburst. | Thick tentacles tipped pink, blue or lavender. | It lives singly, with shell and gravel stuck to its rows of warts.
+k Anthopleura elegantissima = it is much smaller and lives in dense groups; Anthopleura xanthogrammica = its disc has no stripes
+n SeaLifeBase gives the 6 cm width of the stalk; the 25 cm is across the tentacles.
+s w b
+@ Cereus pedunculatus | Daisy anemone |
+z 7 discWidth
+d 0 50
+c body:brown,white,pink,purple,gray; column:white,pink,brown,purple
+p spots:column
+f shortTentacles
+h rock mud
+b burrowing hiding
+t A wide disc fringed by 500 or more very short, often speckled tentacles, like a daisy. | The trumpet-shaped stalk is usually hidden in a crevice or mud.
+k Cylista elegans = it has about 200 longer tentacles and a stalk with white spots; Actinothoe sphyrodeta = it is small, with white tentacles
+s w b m
+@ Cylista elegans | Elegant sea anemone | Sagartia elegans
+z 4 discWidth
+d 0 50
+c body:red,orange,brown,white,green; column:red,orange,brown,white
+p spots:white:column
+h rock
+b hiding
+f shortTentacles
+t White sucker spots on a red, orange, brown or greenish stalk that flares out to the disc. | About 200 tentacles of medium length. | Often under overhangs and in caves.
+k Actinothoe sphyrodeta = it has no white suckers and its stalk has stripes; Cereus pedunculatus = its tentacles are far more numerous and very short
+s m
+@ Actinothoe sphyrodeta | Sandalled anemone |
+z 3 discWidth
+d 0 40
+c body:white; disc:yellow,orange,white; arms:white; column:white,gray
+p stripes:column:vertical
+f shortTentacles
+h rock
+t White tentacles around a bright yellow, orange or white disc, like a small fried egg. | The pale stalk has lengthwise stripes and no suckers.
+k Cylista elegans = its stalk has white sucker spots
+s w m
+@ Exaiptasia diaphana | Pale anemone |
+z 8 discWidth
+c body:brown,gray,white; arms:brown,white
+f longTentacles transparent
+h rock mangrove shallow
+b schooling
+t A small, partly see-through brown or whitish anemone with up to 96 slender tentacles. | It grows in groups on roots, rocks and harbour walls.
+k Bartholomea annulata = it is much larger and its tentacles have pale rings
+s w b
+@ Calliactis parasitica | Parasitic anemone |
+z 10 bodyLength
+d 0 60
+c body:brown,white; column:white,brown,red
+p stripes:brown,red:column:vertical
+f shortTentacles
+h sand
+t A stiff, cream stalk with reddish or grey-brown blotches that form lengthwise stripes. | It sits upright on a shell carried by a hermit crab. | Up to 700 slender tentacles.
+k Calliactis palliata = it wraps around the shell and has pink spots
+s w b m
+@ Calliactis polypus | Outer-hermit sea anemone |
+z 8 bodyLength
+d 0 25
+c body:brown,white; column:brown,white; column!:pink
+p stripes:column:vertical
+f shortTentacles
+h sand reef
+t Sits on a shell with a hermit crab inside, often several on one shell. | The wide, wavy base has pink lines and the stalk has pale brown and white patches.
+n SeaLifeBase lists 638 m; a second source gives 25 m, which is used for a diver.
+s w b
+@ Calliactis palliata | Cloak anemone | Adamsia palliata; Hermit-crab anemone
+z 5 discWidth
+d 0 200
+c body:white,brown; column:white,brown
+p spots:pink:column:many
+h sand rubble
+f shortTentacles
+t Wraps itself around the shell of a hermit crab like a cloak, with its tentacles underneath. | A white or fawn body with pink to crimson spots. | It lives almost only with the hermit crab Pagurus prideaux.
+k Calliactis parasitica = it stands upright on the shell and has stripes, not pink spots
+s w m
+@ Triactis producta | Triactis producta |
+z 1.5 bodyLength
+c body:brown; arms:brown; column!:gray,pink,green
+f shortTentacles
+h reef rubble
+b hiding
+t A tiny, pale brown anemone with a ring of branching outgrowths halfway up, some with grey, pink or green bulbs. | Boxer crabs often carry a small one in each claw.
+k Exaiptasia diaphana = it is larger and has no branching outgrowths
+s w
+@ Phlyctenactis tuberculosa | Swimming anemone |
+z 25 bodyLength
+d 0 35
+c body:brown,orange,gray,purple,red,yellow,blue; column:brown,orange,gray,purple; arms:yellow,gray,brown,orange
+p spots:column:many
+f bumpySkin shortTentacles
+h rock seagrass
+b night
+t The thick stalk is covered in bubble-like sacs. | At night it climbs seagrass and algae; by day its tentacles are usually folded away.
+k Oulactis muscosa = its stalk is covered in gravel and shell, not in blisters
+s w a
+@ Oulactis muscosa | Sand anemone | Speckled anemone
+z 8 discWidth
+c body:gray,white,green; arms:gray,white,brown; disc:red,green,black,white
+p rings:black:arms
+f shortTentacles bumpySkin
+h rock sand shallow
+b hiding
+t Gravel and bits of shell stick to rows of warts and hide the stalk. | Up to 100 short tentacles, pale grey to brownish with dark bands. | In rock pools and cracks of Australia and New Zealand.
+k Actinia tenebrosa = it is plain dark red to black, with nothing stuck to it
+s w a
+== sea star
+@ Acanthaster planci | Crown-of-thorns starfish | Crown-of-thorns; Crown of thorns sea star; COTS
+z 80 discWidth 35
+c body:purple,blue,gray,brown,green,red; body!:red,yellow
+f manyArms longSpines
+h reef
+b feeding
+t Up to 21 arms around a wide disc, all covered in long, sharp thorn-like spines 4 to 5 cm long. | Purple to blue, reddish grey or brown with red spine tips, or green with yellow ones. | It eats living coral and leaves white scars.
+x Venomous spines: do not touch.
+k Coscinasterias muricata = its spines are short and it lives on temperate reefs of Australia and New Zealand
+u Specialists split this animal into several species by ocean; the source tables still use one name.
+s w b r
+@ Linckia laevigata | Blue sea star | Blue linckia; Blue starfish
+z 40 discWidth 30
+c body:blue,purple,orange
+p spots:arms
+f fiveArms longArms smoothSkin
+h reef rubble seagrass shallow
+t Usually plain bright blue, with five smooth, tube-like arms and rounded tips. | It lies in the open in full sunlight.
+k Linckia multifora = it is much smaller, rough and usually blotched brown, pink or grey; Linckia guildingi = it is seldom bright blue and often has arms of unequal length
+v Aqua, purple and orange forms occur; some have lighter or darker spots along the arms.
+s w b
+@ Linckia multifora | Spotted linckia | Multicolor sea star; Dalmatian linckia
+z 13 discWidth
+c body:brown,pink,red,gray
+p spots:red:body:many
+f fiveArms longArms bumpySkin
+h reef lagoon
+b hiding
+t A small, slim star, brown, pink, red or grey with small red spots and a rough, grainy surface. | It drops arms that grow into new stars, so uneven "comet" shapes are common.
+k Linckia laevigata = it is far larger, smooth and usually plain blue; Linckia guildingi = it is larger and plainer
+s w b
+@ Linckia guildingi | Common comet star | Comet starfish; Green linckia; Guilding's sea star
+c body:green,brown,blue,red
+f fiveArms longArms smoothSkin
+h reef rubble
+t A small disc and usually five long, cylindrical arms, often of unequal length. | Dull green, brown, blue or red without a strong pattern.
+k Linckia laevigata = it is usually plain bright blue; Linckia multifora = it is smaller and spotted
+u No measured size in the sources read.
+s w b
+@ Gomophia egyptiaca | Egyptian sea star |
+c body:pink,purple,blue; body!:pink
+p spots:white,black:body:many
+f fiveArms longArms bumpySkin
+h reef
+b hiding
+t Five long, thin, round arms with stout cone-shaped bumps. | Pale discs ringed in black form a mosaic, most clearly near the arm tips. | Usually pink; violet and blue ones occur.
+k Echinaster callosus = its bumps are soft warts in bands of another colour; Linckia multifora = it has no cone-shaped bumps
+u No measured size in the sources read.
+s w b x
+@ Fromia monilis | Necklace sea star | Peppermint sea star; Tiled sea star
+z 30 discWidth
+c body:orange,red,white; arms!:red; disc:red
+p patches:white:arms
+f fiveArms
+h reef wall
+t The middle and the arm tips are bright red, and the parts between are paler and made of large flat plates like tiles.
+k Fromia nodosa = its plates are raised, cream-coloured knobs; Fromia indica = it is red with a fine black mesh
+v Very variable in colour and in its plates.
+u Hard to tell from its close relatives in a picture. The 30 cm diameter comes from one source and seems large.
+s w b
+@ Fromia indica | Indian sea star | Red starfish
+z 10 discWidth
+c body:red; arms!:black
+p net:black:body
+f fiveArms
+h reef shallow
+t Red with a fine black mesh of joined lines. | Young ones are bright red with black arm tips.
+k Fromia milleporella = it has separate black dots instead of a mesh; Fromia monilis = it has pale plates and no black mesh
+s w b
+@ Fromia milleporella | Black-spotted sea star | Black spotted starfish
+z 15 discWidth
+c body:red
+p spots:black:body:many
+f fiveArms smoothSkin
+h reef rubble
+t Plain red, dotted all over with fine black pores.
+k Fromia indica = its black lines join into a mesh; Fromia monilis = it has large pale plates
+s w b
+@ Fromia nodosa | Elegant sea star |
+z 10 discWidth
+c body:red,orange,blue
+p spots:white:body:many
+f fiveArms bumpySkin
+h reef
+t Red to orange with large, raised, cream-coloured knobs that get smaller toward the arm tips. | A five-sided patch in the middle is usually free of knobs.
+k Fromia monilis = its plates are flat, not raised
+g 51 | Goniasteridae | Valvatida | Asteroidea | A.M. Clark, 1967
+s w
+@ Neoferdina cumingi | Cuming's sea star |
+p spots:purple,red:body:many
+f fiveArms
+h reef
+b hiding
+t Rows of neat spots run down the five arms and around the edge, in a regular pattern. | The arm tips curl up.
+k Fromia nodosa = its knobs are raised and cover the disc; Fromia monilis = it has flat pale plates, not separate spots
+v Many colour forms; one described has dark purple spots that turn reddish near the arm tips.
+u The base colour and the size are not given in the sources read.
+s w b
+@ Echinaster callosus | Warty sea star | Warty starfish; Banded bubble star
+z 26 discWidth
+c body:orange,pink,purple
+p rings:white,pink,red,purple:arms
+f fiveArms longArms bumpySkin
+h reef sand rubble
+t Five slender arms covered in swollen warts, white, pink, red or violet, often in bands. | The warts stand out in colour against the orange, pink or violet skin.
+k Gomophia egyptiaca = its bumps are hard cones and it has ringed discs; Echinaster luzonicus = it is plain and usually has six arms
+s w b
+@ Echinaster luzonicus | Luzon sea star |
+c body:red,brown
+f manyArms longArms bumpySkin
+h reef rubble shallow
+t Usually six slender arms, often of unequal length because it sheds them. | Plain red to dark brown.
+k Echinaster callosus = it has five arms with bands of coloured warts; Linckia multifora = it has five arms and small red spots
+u No measured size in the sources read.
+s w b
+@ Protoreaster nodosus | Chocolate chip sea star | Horned sea star; Chocolate chip starfish
+z 30 discWidth
+c body:brown,white,red,orange; arms!:black
+p spots:black,brown:body
+f fiveArms bumpySkin longSpines shortArms
+h seagrass sand shallow
+t Rows of dark, cone-shaped horns on the arms and disc, like chocolate chips on a biscuit. | A stiff star with thick, tapering arms, on seagrass and sand.
+k Protoreaster lincki = its knobs are bright red and joined by red lines; Pentaceraster cumingi = it lives in the eastern Pacific and Hawaii
+s w b
+@ Protoreaster lincki | Red-knobbed starfish | African red knob sea star; Red spine star; Red knob sea star
+z 30 discWidth
+c body:gray; body!:red
+p net:red:body | spots:red:body
+f fiveArms bumpySkin longSpines
+h seagrass sand shallow
+t Bright red knobs stand up along the arms, joined by a net of red lines on a grey body. | It lives only in the Indian Ocean.
+k Protoreaster nodosus = its horns are black or brown and are not joined by red lines
+u The size is taken from general accounts of the genus.
+s w
+@ Pentaceraster cumingi | Panamic cushion star | Panamic cushion sea star
+z 30 discWidth
+c body:white,pink,red; body!:red
+p net:red:body | spots:red:body
+f fiveArms bumpySkin shortArms
+h seagrass sand shallow
+t A thick star with a high, domed middle and short, strong red spines, joined by a net of red lines. | One row of knobs runs down the middle of each arm. | From the Gulf of California to Peru, and Hawaii.
+k Nidorellia armata = it is tan with black spikes; Protoreaster lincki = it lives in the Indian Ocean
+s w b x
+@ Culcita novaeguineae | Cushion star |
+z 40 discWidth 30
+d 0 90
+c body:brown,orange,yellow,green
+p patches:body
+f cushion bumpySkin
+h reef
+b feeding
+t A swollen, five-sided cushion with hardly any arms, like a football that has been pressed flat. | Mottled brown, orange, yellow and green. | Young ones are flat with five short, broad arms.
+k Culcita schmideliana = it has large black cones scattered on a greyish skin; Halityle regularis = its arms are longer and its pattern is more geometric
+s w b
+@ Culcita schmideliana | Spiny cushion star | Pincushion starfish
+c body:gray,brown,pink; body!:black
+p patches:pink:body | spots:black:body
+f cushion bumpySkin
+h reef
+t A swollen, five-sided cushion with small cone-shaped spines scattered over it. | Often greyish with small pink patches next to black cones. | In the Indian Ocean and the Red Sea.
+k Culcita novaeguineae = its surface is mottled and has no large black cones
+u No measured size in the sources read.
+s w b
+@ Choriaster granulatus | Granulated sea star | Doughboy star; Big-plated sea star; Granular sea star
+z 54 discWidth
+c body:pink,gray,yellow,red
+p spots:brown:disc:many
+f fiveArms shortArms smoothSkin
+h reef sand
+t A plump, puffy star with five short arms and rounded tips, like dough. | Usually pale pink, with fine brown pores spreading out from the middle.
+k Culcita novaeguineae = it has hardly any arms; Linckia laevigata = its arms are long and thin
+n The source gives a radius of 27 cm, which is 54 cm across. The depth of "5 to 40 cm" in SeaLifeBase's comments is a slip for metres; its own range of 0 to 40 m is used.
+s w b
+@ Halityle regularis | Mosaic cushion star |
+c body:red,purple
+p net:white,gray:body
+f shortArms cushion fiveArms
+h reef sand
+t A cushion star with short but clear three-cornered arms. | Wine red, with whitish pores in neat geometric patches that form a mosaic.
+k Culcita novaeguineae = it has hardly any arms and an irregular, mottled pattern
+u No measured size in the sources read.
+s w b x
+@ Astropecten polyacanthus | Comb star | Sand sifting starfish; Brown spotted combstar
+z 20 discWidth
+c body:purple,brown,gray
+p diagonal:white,gray,brown:arms
+f fiveArms longSpines
+h sand
+b burrowing night
+t A flat star with a comb of long, sharp spines along the edge of each arm. | Dark purple above, sometimes with a pattern of chevrons, and orange below. | It hides in sand by day and hunts at night.
+k Archaster typicus = its edge spines are flat and blunt and its plates lie in neat rows; Luidia maculata = it has seven to nine arms
+n SeaLifeBase gives 12 cm; a second source gives an arm spread of 20 cm with arms up to 9 cm long.
+s w b r
+@ Archaster typicus | Sand star | Common sea star; Sand sea star
+z 15 discWidth
+c body:gray,brown
+p diagonal:brown,white:arms | patches:body
+f fiveArms longArms
+h sand seagrass mangrove shallow
+b burrowing
+t Five long, pointed arms edged with flat, blunt spines, and rows of small plates like paving. | Grey or brown with darker and paler patches, sometimes in chevrons.
+k Astropecten polyacanthus = the spines on its edge are long and sharp
+s w b
+@ Iconaster longimanus | Icon star | Icon sea star; Double star
+z 30 discWidth
+c body:orange,brown; body!:brown
+p rings:brown:arms
+f fiveArms longArms smoothSkin
+h reef sand
+t A flat orange-brown disc framed by large plates like mosaic tiles, tan with dark brown bands. | Five very thin, tapering arms.
+k Archaster typicus = it has no broad frame of tiles and lives in sand
+s w b
+@ Mithrodia clavigera | Nail sea star | Nail starfish
+c body:brown,pink,white
+p rings:red,brown:arms | patches:red:body
+f fiveArms longArms bumpySkin longSpines
+h reef
+b hiding night
+t Fleshy, round arms, slightly pinched at the base, with blunt club-like spines. | Pale pink or beige with large brick-red patches that can form bands.
+k Echinaster callosus = its arms have soft warts, not club-like spines
+u No measured size in the sources read. It is rarely seen by day.
+s w b x
+@ Asteropsis carinifera | Sheriff-badge sea star |
+p patches:body
+f fiveArms longSpines
+h reef rock
+b hiding
+t A fairly flat star with ridged arms and a row of strong cone-shaped spines down the middle and along the edge of each arm. | Blotched in various colours.
+k Protoreaster nodosus = it is thick, with horns on a high body, and lives on seagrass and sand
+u Its colours are given only as variable. Reef Life Survey lists 7 cm without saying what was measured, so no size is recorded.
+s r b x
+@ Luidia maculata | Eight-armed sea star | Eight-armed starfish
+z 60 discWidth 25
+d 0 90
+c body:brown,green
+p diagonal:orange,brown:arms
+f manyArms longArms
+h sand seagrass
+b burrowing
+t Seven to nine, usually eight, long, thin, pointed arms on a small disc. | Dark brown or greenish brown, sometimes with orange-brown chevrons. | It lies on or in sand.
+k Luidia australiae = it is dull yellow with dark green or black blotches and usually has seven arms; Astropecten polyacanthus = it has five arms
+n SeaLifeBase lists 512 m as the deepest record, and its comments 0 to 90 m, which is used for a diver.
+s w b
+@ Luidia australiae | Southern sand star |
+z 40 discWidth
+c body:yellow,green,gray
+p patches:green,black:body
+f manyArms longArms
+h sand seagrass
+b burrowing
+t Usually seven long, slim arms, dull yellow to grey with dark green or black blotches. | Often half buried in seagrass beds of southern Australia.
+k Luidia maculata = it usually has eight arms and is brown with chevrons
+g 57,81 | Luidiidae | Paxillosida | Asteroidea | Döderlein, 1920
+s w r
+@ Pentagonaster duebeni | Fire-brick star | Pentagonaster dubeni
+z 16 discWidth
+c body:red,orange,yellow
+p net:white,yellow:body
+f fiveArms shortArms smoothSkin
+h rock reef
+t Large smooth plates in red, orange or yellow, each outlined in white or pale yellow. | A flat star with five short, blunt arms.
+k Plectaster decanus = it is soft, with raised yellow ridges, and has no plates; Pentagonaster pulchellus = it lives only in New Zealand
+n The size is worked out from an arm length of up to 8 cm.
+g 57,81 | Goniasteridae | Valvatida | Asteroidea | Gray, 1847
+s w r
+@ Pentagonaster pulchellus | Biscuit star |
+c body:red,orange,brown,purple
+f shortArms smoothSkin fiveArms
+h rock reef
+t A flat star like a five-cornered biscuit, covered in hard, smooth plates that are largest at the edge and arm tips. | Red, orange, brown or silvery purple. | Only in New Zealand.
+k Pentagonaster duebeni = its plates have white or yellow outlines and it lives in Australia
+u No measured size in the sources read.
+g 81 | Goniasteridae | Valvatida | Asteroidea | Gray, 1840
+s w
+@ Petricia vernicina | Velvet sea star |
+c body:red,orange,brown,gray
+d 0 60
+f fiveArms shortArms smoothSkin
+h rock reef
+t A soft, spongy, velvety star with five short, blunt arms and no visible plates. | Usually reddish; also orange, brown or grey.
+k Pentagonaster duebeni = it is hard and covered in outlined plates; Plectaster decanus = it has a net of raised yellow ridges
+u Reef Life Survey lists 18 cm without saying what was measured, so no size is recorded.
+s w b r a
+@ Plectaster decanus | Mosaic sea star |
+c body:red,purple
+d 9 180
+p net:yellow,orange:body
+f fiveArms bumpySkin
+h rock reef
+t A soft red star covered by a net of raised yellow or orange ridges. | Red or purple shows between the ridges, like a mosaic.
+k Pentagonaster duebeni = it is hard, with flat plates; Halityle regularis = it is wine red with pale pores and lives in the tropics
+n The depth is the 30 to 600 ft of the source.
+u Reef Life Survey lists 24 cm without saying what was measured, so no size is recorded.
+g 57,81 | Echinasteridae | Spinulosida | Asteroidea | (Müller & Troschel, 1843)
+s w r a
+@ Meridiastra calcar | Carpet sea star | Cushion sea star
+z 10 discWidth
+c body:red,orange,brown,green,blue,purple,white,yellow
+p patches:body
+f manyArms shortArms
+h rock shallow
+t Usually eight short, three-cornered arms joined for part of their length. | Any mix of red, orange, brown, green and blue. | In rock pools and on shallow reefs of southern Australia.
+k Meridiastra gunnii = it usually has six arms; Parvulastra exigua = it is five-sided and has no clear arms
+s w r a
+@ Meridiastra gunnii | Gunn's six-armed star | Patiriella brevispina
+c body:purple,brown,red,green,blue
+p patches:body
+f manyArms shortArms
+h rock seagrass
+t Usually six short, indistinct, webbed arms. | Dark tan or purple, or mottled, with bright orange tube feet below.
+k Meridiastra calcar = it usually has eight arms
+u Reef Life Survey lists 13 cm without saying what was measured, so no size is recorded.
+g 57,81 | Asterinidae | Valvatida | Asteroidea | (Gray, 1840)
+s w r a
+@ Coscinasterias muricata | Eleven-armed sea star | Eleven-armed starfish
+z 50 discWidth
+c body:orange,brown,blue,green,gray
+p patches:body
+f manyArms longArms longSpines
+h rock sand
+t Seven to fourteen, most often eleven, long arms with rows of short spines. | Orange mottled with blue, green, grey and reddish brown. | The largest sea star of southern Australia; also in New Zealand.
+k Astrostole scabra = it has only seven arms and bright orange tube feet; Acanthaster planci = it has long, sharp thorns and lives on coral
+s w r a
+@ Parvulastra exigua | Dwarf cushion star |
+c body:brown,green,orange,white
+p patches:body
+f cushion
+h rock shallow
+t A tiny five-sided star with no clear arms. | Brown, green, orange and white in a mosaic of small plates. | Between the tides on rock.
+k Meridiastra calcar = it is larger and has eight arms
+u No measured size in the sources read.
+s w a b
+@ Astrostole scabra | Seven-armed sea star |
+z 35 discWidth
+d 0 150
+c body:orange,red,brown,blue,gray
+p spots:white:body:many
+f manyArms longArms longSpines
+h rock
+t Seven long arms with short, stubby white spines. | Orange, dark red, brown, light blue or grey, with bright orange tube feet.
+k Coscinasterias muricata = it usually has eleven arms
+s w r b
+@ Stichaster australis | Reef star | Reef starfish
+z 10 discWidth
+c body:pink,purple,orange
+f manyArms shortArms bumpySkin
+h rock shallow
+t Usually eleven short, stout arms, pink to purple or orange. | On wave-washed rock in New Zealand and nearby coasts.
+k Coscinasterias muricata = it is far larger, mottled, and its arms are long
+s w b
+@ Fromia polypora | Many-spotted sea star | Many-pored sea star
+c body:orange
+p spots:black:body:many
+f fiveArms longArms smoothSkin
+h rock reef
+t Bright orange arms dotted all over with small black pores. | On temperate reefs of Australia.
+k Fromia milleporella = it is red and lives on coral reefs; Plectaster decanus = it has raised ridges
+u Reef Life Survey lists 22 cm without saying what was measured, so no size is recorded.
+s w r a
+@ Nidorellia armata | Chocolate chip star |
+c body:brown; body!:black
+p spots:black:body
+f fiveArms shortArms longSpines bumpySkin
+h rock reef
+t A thick tan star with stubby arms and a regular pattern of black spikes. | From the Gulf of California to Peru.
+k Protoreaster nodosus = it lives in the Indo-West Pacific; Pentaceraster cumingi = its spines are red and joined by red lines
+u Reef Life Survey lists 23 cm without saying what was measured, so no size is recorded.
+s w r b
+@ Phataria unifascialis | Tan sea star |
+c body:gray,brown,blue
+p stripes:brown:arms:2 | spots:blue:arms
+f fiveArms longArms smoothSkin
+h rock reef
+t Five long, tube-like grey arms, each with two brown stripes along it and blue spots between them.
+k Pharia pyramidata = it is covered in yellow-green spots
+u Reef Life Survey lists 18 cm without saying what was measured, so no size is recorded.
+s r b
+@ Pharia pyramidata | Yellow-spotted sea star | Yellow spotted star
+c body:purple,brown
+p spots:yellow,green:body:many
+f fiveArms longArms
+h rock reef
+t Long, tube-like arms, lavender to brown, covered in yellow-green spots that leave a clear line down the middle of each arm.
+k Phataria unifascialis = its arms have two brown stripes and blue spots
+u Reef Life Survey lists 30 cm without saying what was measured, so no size is recorded.
+s r b
+@ Asterias amurensis | Northern Pacific sea star | Japanese sea star; Flatbottom sea star; Purple-orange sea star
+z 50 discWidth
+c body:yellow,orange,purple
+p patches:purple:body
+f fiveArms bumpySkin
+h sand mud rock
+t Five arms with pointed, upturned tips, yellow to orange with purple blotches. | Common in Japan and a pest in southern Australia.
+k Asterias rubens = it lives in the north Atlantic
+s w b r
+@ Asterias rubens | Common starfish | Sugar starfish
+z 52 discWidth 30
+d 0 400
+c body:orange,brown,purple
+p stripes:white:arms:1
+f fiveArms bumpySkin
+h rock sand rubble
+b feeding
+t Usually orange, with a line of short white spines down the middle of each of its five arms. | The most common large starfish of northern Europe, often on mussel beds.
+k Marthasterias glacialis = its spines are large, in three clear rows, and it is greenish or brownish grey; Henricia oculata = it is stiff with no line of white spines
+n SeaLifeBase lists 650 m; the shallower figure of 400 m is what general accounts give and matters nothing to a diver.
+s w b
+@ Marthasterias glacialis | Spiny starfish |
+z 70 discWidth 30
+c body:brown,green,gray,yellow,red; body!:purple
+p spots:white:arms:many
+f fiveArms longArms longSpines
+h rock sand
+t Three rows of strong whitish spines, often with purple tips, run along each arm. | Five long, tapering arms, brownish or greenish grey. | A very large starfish of rocky ground.
+k Asterias rubens = its spines are short and it is usually orange; Coscinasterias tenuispina = it usually has seven arms of unequal length
+s w b
+@ Asterina gibbosa | Cushion starfish | Starlet
+z 5 discWidth
+c body:brown,green,orange
+p patches:body
+f shortArms fiveArms bumpySkin
+h rock shallow
+b hiding
+t A small, puffy, five-sided star with short, blunt arms and groups of tiny blunt spines. | Brown, green or orange, under stones on the shore.
+k Porania pulvillus = it is larger, smooth and bright red; Anseropoda placenta = it is paper-thin and lives deeper on mud
+s w b
+@ Henricia oculata | Bloody Henry | Bloody Henry starfish
+z 12 discWidth
+c body:red,brown,purple,yellow
+f fiveArms longArms
+h rock
+t A stiff star with five smooth-looking, round arms that feel rough. | Dark red to purple, brown or yellowish, sometimes with paler arm ends.
+k Echinaster sepositus = it is a warmer-water species, soft to the touch and dotted with pores; Asterias rubens = it has a line of white spines on each arm
+u It is hard to tell from Henricia sanguinolenta without a close look at the spines.
+s w m
+@ Crossaster papposus | Common sun star | Rose sea star; Snowflake star
+z 30 discWidth
+d 0 300
+c body:red; body!:white
+p rings:white,pink,yellow,red:body
+f manyArms shortArms longSpines
+h rock rubble sand
+t A wide disc with 8 to 16 short, blunt arms, covered in brush-like spines. | Reddish with rings of white, pink, yellow or dark red.
+k Solaster endeca = it is smooth and has 9 or 10 arms without rings of colour
+n SeaLifeBase lists 1200 m; the 300 m of a second source is used for a diver.
+s w b m
+@ Solaster endeca | Purple sun star | Smooth sun star; Northern sun star
+z 40 discWidth 20
+c body:orange,purple,red,yellow,pink
+f manyArms smoothSkin
+h rock mud
+t A large, smooth sun star, usually with 9 or 10 tapering arms. | From orange to purple, without bold rings.
+k Crossaster papposus = it is bristly, with more arms and rings of colour; Solaster stimpsoni = it lives in the north Pacific and has a dark stripe on each arm
+s w b m
+@ Luidia ciliaris | Seven-armed starfish |
+z 40 discWidth
+c body:orange,brown,red; body!:white
+f manyArms longArms
+h sand rock
+t Seven long arms with straight sides and a bold fringe of white spines. | Orange-brown, on sand and gravel; it breaks easily.
+k Luidia sarsii = it has five arms; Coscinasterias tenuispina = it is cream with brown blotches and its arms are unequal
+s w b m
+@ Luidia sarsii | Luidia sarsii |
+z 20 discWidth
+c body:brown; body!:white
+f fiveArms longArms
+h sand mud
+b burrowing
+t Five gently tapering, sand-coloured, velvety arms with bands of long white spines at the edge.
+k Luidia ciliaris = it has seven arms and is orange-brown; Astropecten irregularis = it has a frame of large plates along its arms
+s w b
+@ Astropecten irregularis | Sand star (Astropecten irregularis) |
+z 20 discWidth
+c body:orange,pink,brown,purple; arms!:purple
+f fiveArms longSpines
+h sand mud
+b burrowing
+t A stiff, flat star with a frame of large plates and a fringe of spines. | Often pinkish or orange with purple arm tips. | Partly buried in clean sand.
+k Astropecten aranciacus = it is much larger and has orange spines; Luidia sarsii = it is soft and has no frame of plates
+s w b m
+@ Astropecten aranciacus | Red comb star |
+z 60 discWidth
+c body:red,orange,brown; body!:orange,white
+f fiveArms longSpines
+h sand mud seagrass
+b burrowing
+t The largest comb star of the Mediterranean, with strong pointed spines along the arms, reddish orange at the base and pale at the tip.
+k Astropecten spinulosus = it is under 10 cm and dark brown with blue-purple spines; Echinaster sepositus = its arms are round, without a fringe of spines
+s w b x
+@ Astropecten spinulosus | Slender sea star |
+z 10 discWidth
+c body:brown,red,green; body!:blue,purple
+f fiveArms longArms longSpines
+h sand seagrass shallow
+b burrowing
+t A small, dark comb star, brown to reddish brown, with a fringe of long blue-purple spines.
+k Astropecten aranciacus = it is far larger and has orange spines
+s w b
+@ Echinaster sepositus | Mediterranean red sea star |
+z 30 discWidth 20
+c body:red,orange
+p spots:body:many
+f fiveArms longArms
+h rock sand seagrass
+t Plain bright orange-red with five slender, round arms, dotted with small pores. | Its surface feels soapy, not smooth and hard.
+k Ophidiaster ophidianus = its arms are narrower where they join the disc and may have brown spots; Hacelia attenuata = its arms taper steadily and carry rows of pits
+s w b
+@ Ophidiaster ophidianus | Purple starfish | Purple sea star
+z 40 discWidth
+c body:red,purple,orange
+p spots:brown:body
+f fiveArms longArms smoothSkin
+h rock
+t Round, finger-like arms that are slightly narrower where they meet the tiny disc. | Purple-red to orange, sometimes with brown spots.
+k Echinaster sepositus = it is orange-red with visible pores; Hacelia attenuata = its arms are widest at the base
+s w b
+@ Hacelia attenuata | Smooth starfish | Smooth sea star
+z 20 discWidth
+c body:orange,yellow,red
+p stripes:red,orange:arms
+f fiveArms longArms smoothSkin
+h rock wall
+t Five smooth, cone-shaped arms that taper steadily to a point. | Orange-yellow with rows of small red-orange pits along the arms.
+k Echinaster sepositus = its surface is rough and its arms are slender; Ophidiaster ophidianus = its arms are cylinders, narrowest at the base
+u The one size read is cut off in the source: "from 20" cm. It may grow larger.
+s b x
+@ Coscinasterias tenuispina | Blue spiny starfish | White starfish
+z 20 discWidth
+c body:white,blue,brown
+p patches:brown:body
+f manyArms longSpines
+h rock shallow
+t From 6 to 12 arms, most often seven, usually of unequal length. | Cream to slightly bluish with brown blotches and short spines.
+k Marthasterias glacialis = it has five even arms and larger spines; Luidia ciliaris = it is plain orange-brown and lives on sand
+s w b
+@ Porania pulvillus | Red cushion star | Red cushion starfish
+z 12 discWidth
+d 10 300
+c body:red,purple,orange,yellow
+p stripes:white,yellow:body
+f fiveArms shortArms smoothSkin
+h rock
+t A thick, smooth, greasy-looking star, bright red with pale bands and spots that run out from the middle. | Five short, broad arms.
+k Asterina gibbosa = it is tiny and grainy, on the shore; Hippasteria phrygiana = it is covered in round knobs
+s w
+@ Anseropoda placenta | Goose foot starfish | Goosefoot starfish
+z 20 discWidth
+c body:white,red
+p stripes:red:arms:5
+f cushion fiveArms
+h sand mud
+t A paper-thin, flat star with webbed arms, like a duck's foot. | Whitish with a red line down the middle of each arm.
+k Porania pulvillus = it is thick and swollen
+s w b m
+@ Hippasteria phrygiana | Rigid cushion star | Trojan star
+z 20 discWidth
+c body:red
+f fiveArms shortArms bumpySkin
+h rock sand mud
+t A heavy, stiff red star with a wide body and short arms, covered in rounded knobs.
+k Porania pulvillus = it is smooth; Mediaster aequalis = its plates are flat and it lives in the north Pacific
+s w b m
+@ Pisaster ochraceus | Ochre star | Ochre sea star
+z 35 discWidth
+c body:purple,orange,brown,yellow,red
+p net:white:body
+f fiveArms bumpySkin
+h rock shallow
+b feeding
+t Purple, orange or brown with many small white spines in a net-like pattern. | Stout, stiff arms, on rock between the tides with mussels.
+k Pisaster giganteus = its spines are large, swollen and ringed with blue; Evasterias troschelii = its arms are long and thin with a small disc
+s w b
+@ Pisaster giganteus | Giant spined star | Giant sea star
+z 56 discWidth
+c body:brown,yellow,gray
+p spots:white,blue,pink,purple:body:many
+f fiveArms bumpySkin
+h rock sand
+t Thick, blunt, swollen spines, each bluish with a white, pink or purple tip and a ring of brown fuzz. | Brown to greyish body.
+k Pisaster ochraceus = its spines are small and form a net; Orthasterias koehleri = its arms are slender and it is banded
+s w b
+@ Pisaster brevispinus | Giant pink sea star | Short-spined sea star; Pink sea star
+z 60 discWidth
+c body:pink,gray
+f fiveArms bumpySkin
+h sand mud rock
+t A very large, plain pink star, sometimes shaded grey, with five thick arms and very short spines. | Mostly on sand and mud.
+k Pisaster giganteus = it has large blue-ringed spines; Evasterias troschelii = its arms are long and narrow
+s w b
+@ Pycnopodia helianthoides | Sunflower star | Sunflower sea star
+z 100 discWidth 80
+c body:orange,yellow,red,brown,purple
+f manyArms smoothSkin
+h rock sand
+b crawling
+t Up to 24 arms around a broad, soft disc, reaching 1 m across. | Velvety orange, yellow-red, brown or purple. | It moves fast for a sea star.
+k Solaster stimpsoni = it has about ten stiff arms with a dark stripe on each; Crossaster papposus = it is bristly with rings of colour
+u It has almost disappeared from much of its range since 2013.
+s w b
+@ Patiria miniata | Bat star | Webbed star; Broad-disk star
+z 20 discWidth
+c body:red,orange,yellow,brown,green,purple
+p patches:body
+f fiveArms shortArms
+h rock sand
+t A wide disc with short, three-cornered arms and webbing between them, like bat wings. | Any of many colours, plain or mottled.
+k Dermasterias imbricata = it is smooth and slippery with a grey and red-brown net; Mediaster aequalis = it is plain red with a frame of large plates
+s w b
+@ Dermasterias imbricata | Leather star |
+z 30 discWidth
+c body:gray,blue,red,brown
+p net:red,brown:body | patches:gray,blue:body
+f fiveArms shortArms smoothSkin
+h rock
+t Smooth, velvety and slippery, with a red-brown net over greyish-blue patches. | A broad disc and five plump, short arms.
+k Patiria miniata = its surface is rough with small plates
+s w b
+@ Henricia leviuscula | Pacific blood star | Blood star
+z 20 discWidth 12
+c body:orange,red,brown,purple
+p patches:gray:disc
+f fiveArms longArms smoothSkin
+h rock
+t A slim, smooth star with long, round arms, usually bright orange-red. | The middle can be mottled grey.
+k Mediaster aequalis = it has a broad disc framed by large plates; Orthasterias koehleri = it has sharp spines
+s w b
+@ Mediaster aequalis | Vermilion star | Red sea star
+z 20 discWidth
+c body:red
+f fiveArms
+h rock sand rubble mud
+t Bright red with a large flat disc and a clear frame of big plates along the edge.
+k Henricia leviuscula = its arms are thin and round, without plates; Patiria miniata = it has webbed arms and no frame
+s w b
+@ Orthasterias koehleri | Rainbow star | Red-banded sea star
+z 50 discWidth
+c body:pink,red
+p rings:red,orange,gray:arms | spots:white:body:many
+f fiveArms longArms longSpines
+h rock sand
+t Pink or red with irregular bands of darker red, orange or grey. | Slender arms with sharp white or mauve spines.
+k Evasterias troschelii = it is mottled, not banded, and its spines are tiny; Pisaster giganteus = its arms are thick and its spines blunt and swollen
+s w b
+@ Evasterias troschelii | Mottled star | False ochre star
+z 56 discWidth
+c body:orange,brown,gray,red,blue,green
+p patches:body
+f fiveArms longArms bumpySkin
+h rock sand
+t A small disc and five long, narrow arms, widest a little way out from the disc. | Mottled in orange, brown, grey or blue-green.
+k Pisaster ochraceus = its disc is broad and its arms stout; Orthasterias koehleri = it has clear bands and sharp spines
+n The size is worked out from a radius of up to 28 cm; SeaLifeBase gives 30 cm across.
+s w b
+@ Solaster stimpsoni | Striped sun star | Orange sun star; Stimpson's sun star
+z 51 discWidth
+c body:orange,red
+p stripes:purple,gray:arms:1
+f manyArms longArms
+h rock
+t Usually ten long, slender arms, each with a dark purplish-grey stripe that runs from the middle of the body to the tip. | Red-orange.
+k Solaster dawsoni = it has 11 or 12 arms and no stripes; Pycnopodia helianthoides = it has far more arms and is soft
+s w b
+@ Solaster dawsoni | Morning sun star | Dawson's sun star
+z 51 discWidth 40
+c body:red,orange,gray,brown
+p patches:body
+f manyArms longArms smoothSkin
+h rock
+t Usually 11 or 12 long, tapering arms, often with the tips turned up. | Plain red, orange, grey or pale brown, sometimes with paler patches.
+k Solaster stimpsoni = it has a dark stripe down each arm
+s w b
+@ Oreaster reticulatus | Red cushion sea star | West Indian sea star; Cushioned star
+z 50 discWidth
+c body:orange,red,brown,yellow
+p net:yellow,orange,brown:body
+f fiveArms shortArms bumpySkin
+h seagrass sand
+t A big, hard, thick star with a high middle and blunt knobs that form a net. | Red, orange, yellow or brown; young ones are mottled green and brown.
+k Oreaster clavatus = it is tan with dark brown knobs in lines down the arms
+s w b c
+@ Oreaster clavatus | Oreaster clavatus |
+c body:brown; body!:orange
+p spots:brown:body:many
+f fiveArms bumpySkin
+h sand seagrass
+t Tan with dark brown specks, and dark brown knobs in lines from the middle to each arm tip. | Each knob has small orange dots.
+k Oreaster reticulatus = its knobs form a net and it grows larger
+u No measured size in the sources read.
+s w
+@ Luidia clathrata | Gray sea star | Lined sea star; Slender-armed starfish
+z 30 discWidth
+d 0 175
+c body:gray,brown,red
+p stripes:black,gray:arms:1
+f fiveArms longArms
+h sand mud
+b burrowing
+t A flat grey star with five slender arms and a darker line down the middle of each. | On and in sand from the shore down.
+k Luidia alternata = it has bold dark and pale bands; Astropecten articulatus = it is purple with an orange edge
+s w b
+@ Luidia alternata | Banded sea star | Banded starfish
+z 30 discWidth
+c body:gray,brown,green,purple,black
+p rings:brown,yellow:arms
+f fiveArms longArms longSpines
+h sand mud
+b burrowing
+t Five narrow arms with bold bands of tan or yellow on a dark body, and bristly spines along the edge.
+k Luidia clathrata = it is plain grey with a dark line on each arm; Luidia senegalensis = it has nine arms
+n The size is worked out from arms of up to 15 cm.
+s w b
+@ Luidia senegalensis | Nine-armed sea star |
+z 40 discWidth
+c body:gray,white; body!:white
+p stripes:gray:arms:1
+f manyArms longArms
+h sand mud
+b burrowing
+t Nine long, slim, tapering arms, each grey down the middle and cream along the sides, with a white fringe.
+k Luidia clathrata = it has five arms; Luidia alternata = it has five banded arms
+s w b
+@ Astropecten articulatus | Royal sea star | Royal starfish
+c body:purple; body!:orange
+f fiveArms longSpines
+h sand
+b burrowing
+t Deep purple with a bright orange edge all the way round and white spines on it.
+k Astropecten duplicatus = it is grey to reddish brown without the orange edge
+u No measured size in the sources read.
+s w b
+@ Astropecten duplicatus | Two-spined sea star | Two-spined starfish; Bordered starfish
+z 20 discWidth
+c body:gray,brown,red
+f fiveArms longArms longSpines
+h sand
+b burrowing
+t Pale grey to reddish brown with large plates along the edge; the two plates nearest the disc each carry a small cone-shaped spine.
+k Astropecten articulatus = it is purple with a bright orange edge; Luidia clathrata = it has no frame of large plates
+s w b
+@ Echinaster spinulosus | Small spine sea star |
+c body:orange,red,brown
+f fiveArms longArms bumpySkin
+h sand seagrass rock
+t Five long, round, tapering arms with rows of short, blunt spines. | In shallow water from the south-eastern United States to the Gulf of Mexico.
+k Linckia guildingi = its arms are smoother, with a grainy surface, and often unequal
+u No measured size in the sources read.
+s w b r
+@ Asterias forbesi | Forbes' sea star |
+z 15 discWidth
+c body:brown,red,purple; disc:pink
+f fiveArms bumpySkin
+h rock rubble sand
+t Five plump arms, wide at the base, with a rough, bumpy surface. | Brown, tan or reddish purple, with a small pink dot near the edge of the disc.
+k Asterias rubens = it has a line of white spines down each arm
+s w b
+
+== hermit crab
+@ Dardanus megistos | White-spotted hermit crab | Whitespotted hermit; Spotted hermit crab
+z 20 bodyLength
+c body:red; antennae:white; eye:green,brown
+p spots:white,black:body:many
+f hairy oneBigClaw
+h reef sand seagrass lagoon
+t Bright red, with many small white spots ringed in black. | Covered in long, coarse, dark red hairs. | One of the largest reef hermit crabs; the left claw is the larger.
+k Aniculus maximus = it is golden yellow to red with bristles and has no ringed white spots; Dardanus crassimanus = it has mauve eye stalks and no black-ringed spots
+s w b x
+@ Dardanus pedunculatus | Anemone hermit crab |
+z 10 bodyLength
+c body:brown,white; legs:brown,white
+p rings:red:eye | patches:brown,white:body
+f oneBigClaw carriesAnemone
+h reef sand seagrass
+b night
+t Carries sea anemones on its shell. | The white eye stalks have red bands. | Mottled tan and cream, with the left claw much the larger.
+k Dardanus megistos = it is red with white spots and carries no anemones
+s w b
+@ Dardanus arrosor | Striated hermit crab | Mediterranean hermit crab; Red reef hermit
+z 8 carapaceLength
+d 5 750
+c body:red,orange; claws!:black,yellow; eye:blue
+p rings:red,white:eye
+f oneBigClaw hairy
+h sand mud rock
+t Bright red to orange with rough, scaly-looking claws covered in hair-like spines and warts. | The eye stalks are banded red and white and the eyes are bluish. | It often carries sea anemones.
+k Pagurus prideaux = its right claw is the larger and it lives inside a cloak anemone
+s w b
+@ Dardanus venosus | Stareye hermit crab | Stareye hermit
+z 12 bodyLength
+c claws:purple; eye:green,blue
+f oneBigClaw hairy
+h reef sand rubble seagrass
+t The eyes look like green or blue starbursts with a dark centre. | Small bluish bristles give the claw tips a mauve colour.
+k Paguristes puncticeps = it is dark red with bold white spots and blue eyes
+u The body colour is not given in the sources read.
+s w b
+@ Dardanus crassimanus | Dardanus crassimanus |
+c body:red; eye:purple
+p rings:purple:legs
+f hairy
+h sand seagrass
+b crawling
+t Reddish, with mauve eye stalks that have a thin white band near the eye. | Pale purple bands at the leg joints and white-tipped hairs. | A large, very active crab of soft bottoms.
+k Dardanus megistos = it is bright red with white spots ringed in black
+u No measured size in the sources read.
+s r b
+@ Aniculus maximus | Hairy yellow hermit crab | Large hairy hermit crab
+z 10 bodyLength
+c body:yellow,red; legs:yellow
+f hairy
+h reef wall
+b hiding night
+t Golden yellow to deep red, bristling with stiff pale hairs. | Found under ledges and in caves, usually below 15 m.
+k Dardanus megistos = it has white spots ringed in black
+s w b
+@ Calcinus elegans | Electric blue hermit crab | Elegant hermit crab; Blue line hermit crab
+c body:black; legs:blue,black,brown; claws:green,brown; claws!:white; eye:blue; antennae:orange
+p rings:blue,black:legs
+h reef rock rubble shallow
+b night
+t Legs banded in bright blue and black. | Blue eyes, orange antennae, and dark green to brown claws speckled white at the tips.
+k Clibanarius tricolor = a Caribbean species with small, equal claws; Calcinus seurati = its legs are banded black and white
+v In Hawaii the bands can be orange instead of blue.
+u Its size is not given in the sources read.
+s w b x
+@ Calcinus laevimanus | Left-handed hermit crab | Blue-eyed hermit crab; Zebra hermit crab; Hawaiian hermit
+z 3 bodyLength
+c body:brown,gray; claws:brown,purple; claws!:white; legs:brown; legs!:white; eye:blue,orange; antennae:orange
+f oneBigClaw
+h reef rock shallow
+t One huge, smooth left claw with a white tip that blocks the shell opening. | The eye stalks are blue at the base and orange toward the eye.
+k Calcinus elegans = its claws are about equal and its legs are banded bright blue; Calcinus guamensis = its claws are bluish green
+s w b x
+@ Calcinus tibicen | Orangeclaw hermit crab | Orangeclaw hermit
+z 3 bodyLength
+c body:red,orange,brown; claws:red,orange,brown; claws!:white,yellow; eye:orange; antennae:orange; legs!:white,yellow
+f oneBigClaw
+h reef rock shallow
+t Red, orange or maroon with orange antennae and eye stalks. | The tips of the legs and claws are white or yellow, and one claw is larger.
+k Paguristes cadenati = its eye stalks are yellow and it has no pale tips; Clibanarius tricolor = its legs are blue
+n SeaLifeBase gives 0.8 cm, which is the length of the front shield, not of the animal.
+s b c
+@ Calcinus tubularis | Calcinus tubularis |
+c body:blue,white,brown; eye:white; legs!:white; claws!:white
+p spots:red:body:many
+h rock
+b hiding
+t Bluish with many red spots; the eye stalks and the ends of the legs and claws are white with red spots. | Females often live in worm-snail tubes fixed to the rock.
+k Clibanarius erythropus = its claws are hairy with black tips; Paguristes eremita = it has one purple eye-like spot on each claw
+u No measured size in the sources read.
+g 34,37,47 | Diogenidae | Decapoda | Malacostraca | (Linnaeus, 1767)
+s w
+@ Calcinus seurati | Seurat's hermit crab | Whitebanded hermit
+c body:white,black; legs:black,white; claws:gray
+p rings:black,white:legs
+h rock shallow
+t Legs banded black and white and claws light or dark grey. | In warm, calm pools near the water line.
+k Calcinus elegans = its legs are banded blue; Calcinus laurentae = its legs are red to orange with white rings
+u No measured size in the sources read.
+s w b
+@ Calcinus laurentae | Laurent's hermit crab | Redleg calcinus
+c body:orange,red; legs:red,orange,pink; legs!:black; claws:brown,black; claws!:white; eye:orange; antennae:yellow,orange
+p rings:white:legs
+h reef
+t Red to orange legs that fade to pink, with white rings near the joints and tiny black tips. | Dark brown claws fade to white at the ends. | In branching corals in Hawaii.
+k Calcinus guamensis = its legs are dipped in black and its claws are bluish green
+u No measured size in the sources read.
+s w b
+@ Calcinus guamensis | Guam hermit crab | Guam hermit
+c body:brown,olive,white; legs:black,brown,white; claws:blue,green
+p rings:legs
+f oneBigClaw
+h reef rubble
+t Brown or olive fading to white, with bluish green claws and legs dipped in black. | The left claw is much the larger.
+k Calcinus laevimanus = its claws are brown to purplish with white tips; Calcinus morgani = its eye stalks are bright blue and its claws dark brown
+u The one size given, 6 mm, is of the shell shield, so no size is recorded.
+s w b
+@ Calcinus morgani | Morgan's hermit crab |
+c body:white,blue; claws:brown; claws!:white; legs:brown; legs!:white; eye:blue; antennae:orange
+p rings:white:legs
+f oneBigClaw
+h reef rock shallow
+t A bright blue band on each eye stalk. | Dark brown claws and reddish brown legs, all with white tips.
+k Calcinus elegans = its legs are banded blue and black; Calcinus laevimanus = its eye stalks are orange toward the eye
+u Reef Life Survey lists 3 cm without saying what was measured, so no size is recorded.
+s w r b
+@ Ciliopagurus strigatus | Halloween hermit crab | Striped hermit crab; Orange-legged hermit crab
+c body:red,orange; legs:orange,white; eye:orange; antennae:orange
+p rings:orange,white:legs | rings:orange,white:claws
+h reef rubble
+b night hiding
+t Bright orange and white bands ring its legs and claws. | Its eye stalks and antennae are plain orange.
+k Paguristes erythrops = a Caribbean species with yellow legs and bright yellow eye stalks; Calcinus laurentae = its legs fade to pink with only a few white rings, and its claws are dark
+u No measured size in the sources read.
+s w b
+@ Paguristes cadenati | Scarlet hermit crab |
+z 3 bodyLength
+c body:red; legs:red; claws:red; eye:yellow,green
+f smoothSkin
+h reef
+t Plain bright red legs and claws, smooth and hairless. | Yellow eye stalks.
+k Calcinus tibicen = its legs and claws have white or yellow tips; Paguristes puncticeps = it is dark red, hairy and spotted white
+s w b c
+@ Paguristes puncticeps | White speckled hermit crab |
+z 13 bodyLength
+c body:red,brown; eye:blue; antennae:red
+p spots:white:body:many
+f hairy
+h reef
+t Dark red to rusty brown, hairy and boldly spotted white. | Blue eyes on dark red stalks.
+k Paguristes cadenati = it is small, smooth and plain red; Dardanus venosus = its eyes look like starbursts and it has no white spots
+s w b r
+@ Paguristes erythrops | Red banded hermit |
+z 8 bodyLength
+c body:yellow,brown; legs:yellow,brown; claws:yellow,brown; eye:blue; antennae:yellow
+p rings:red:legs | spots:red:legs
+h reef sand
+t Tan to yellow legs with red bands and red spots. | Blue eyes on bright yellow stalks.
+k Paguristes puncticeps = it is dark red with white spots
+s b c
+@ Paguristes eremita | Eye-spot hermit crab |
+z 2 carapaceLength
+c body:orange,red,brown; eye:gray,blue
+p eyespot:purple:claws
+f hairy
+h sand mud
+t Orange-red to brown with a purplish eye-like spot on each claw, at the base of its moving finger. | Greyish blue eyes.
+k Calcinus tubularis = it is covered in small red spots; Dardanus arrosor = it is far larger, with banded eye stalks
+s w b
+@ Paguristes frontalis | Southern hermit crab |
+c body:orange,red,purple,brown
+f oneBigClaw
+h rock
+t A large hermit crab without hairs, with an enlarged left claw. | Bright orange-red in the south-east of Australia, purple-brown in the south-west.
+k Strigopagurus strigimanus = it is red with many tufts of hair and ridged claws
+u No measured size of the animal; it can carry a shell 15 cm long. Reef Life Survey lists 8 cm without saying what was measured.
+s w r
+@ Clibanarius tricolor | Blue-legged hermit crab | Tricolor hermit crab; Blueleg hermit crab; Equal-handed hermit crab
+z 2 bodyLength
+c body:blue; legs:blue
+p rings:red:legs
+h reef rock shallow
+b schooling
+t Tiny, with bright blue legs and red bands at the joints. | Both claws are small and the same size.
+k Calcinus elegans = an Indo-Pacific species with blue and black bands; Clibanarius vittatus = it is much larger, dark green with pale lines along the legs
+s w b
+@ Clibanarius vittatus | Thinstripe hermit crab | Thinstripe hermit
+c body:green,brown; legs:green,brown
+p stripes:white,gray:legs:horizontal
+h sand mud mangrove shallow
+t Dark green or brown legs with thin white or grey stripes along their length. | Both claws are small, equal and bristly.
+k Clibanarius tricolor = it is tiny with blue legs; Pagurus pollicaris = it is off-white with broad, flat, unequal claws
+u No measured size of the animal; adults use shells of over 10 cm.
+s w b
+@ Clibanarius erythropus | Mediterranean intertidal hermit crab |
+z 1.5 carapaceLength
+d 0 40
+c body:brown; claws!:black
+f hairy
+h rock sand shallow
+b schooling
+t A small crab of rock pools with short, thick, hairy claws of equal size and black tips.
+k Diogenes pugilator = its left claw is much the larger and it lives on sand; Calcinus tubularis = it is bluish with red spots
+s w b m
+@ Pagurus bernhardus | Common hermit crab | Bernhard's hermit crab; Soldier crab; Eupagurus bernhardus
+z 3.5 carapaceLength
+d 0 140
+c body:red; claws:red
+f oneBigClaw
+h rock sand
+t Reddish with a large, rough right claw covered in grains and two rows of bumps. | The common hermit crab of northern Europe; larger ones often carry anemones.
+k Pagurus prideaux = it is smaller, muddy red with pale spots, and lives in a cloak anemone; Pagurus cuanensis = it is very hairy
+n SeaLifeBase lists 500 m; two other sources give 140 m, which is used for a diver.
+s w b m
+@ Pagurus prideaux | Prideaux's hermit crab |
+z 1.4 carapaceLength
+c body:red,brown; claws:red,brown
+p patches:white:body
+f oneBigClaw carriesAnemone
+h sand mud rubble
+t Lives wrapped in a cloak anemone that is white with pink spots. | Muddy red to brownish red with paler patches. | The right claw is the larger.
+k Pagurus bernhardus = it is larger and its right claw is rough with rows of bumps
+s w b m
+@ Pagurus cuanensis | Hairy hermit crab (Pagurus cuanensis) |
+z 1.5 carapaceLength
+c body:red,brown; legs:red
+p spots:white:body
+f oneBigClaw hairy
+h rock sand
+t Very hairy on every part that shows. | Pale red-brown with some white spots and mostly red legs; the right claw is larger and covered in matted fur.
+k Pagurus bernhardus = it is not hairy; Diogenes pugilator = its left claw is the larger
+s b m
+@ Pagurus samuelis | Blueband hermit |
+z 4 bodyLength
+c body:brown,green; legs:brown,green; antennae:red
+p rings:blue:legs
+f hairy oneBigClaw
+h rock shallow
+b night
+t Bright blue bands near the tips of the legs, and red antennae. | Brown or green; usually in a black turban snail's shell.
+k Pagurus hirsutiusculus = its antennae have white bands and it is very hairy; Pagurus granosimanus = its legs have blue dots, not bands
+s w b
+@ Pagurus hirsutiusculus | Hairy hermit crab (Pagurus hirsutiusculus) | Hairy hermit
+z 7 bodyLength
+d 0 110
+c body:olive,brown,black; legs:olive,brown,black; antennae:gray,brown
+p rings:white,blue:legs | rings:white:antennae
+f hairy oneBigClaw
+h rock shallow
+t Very hairy, with white and often blue bands on the legs. | Grey-brown antennae with clear white bands.
+k Pagurus samuelis = its antennae are plain red; Pagurus granosimanus = its antennae are plain orange
+s w b
+@ Pagurus granosimanus | Grainyhand hermit |
+d 0 36
+c body:olive,green; legs:olive,green; antennae:orange
+p spots:blue:legs:many | spots:blue:claws:many
+f oneBigClaw
+h rock shallow
+t Olive green with raised blue dots on its claws and legs. | Plain orange antennae.
+k Pagurus hirsutiusculus = it is hairy with white bands on its antennae; Pagurus samuelis = it has blue bands and red antennae
+u No measured size in the sources read.
+s w b
+@ Pagurus armatus | Armed hermit crab | Black-eyed hermit crab; Armed hermit
+z 4.3 carapaceLength
+c body:red,orange,white; legs:red,orange,white; claws:red,orange,white; eye:black
+p rings:red,orange,white:legs
+f oneBigClaw longSpines bigEyes
+h sand mud
+t A large hermit crab with large black eyes and red, orange and white bands on its legs. | Short spines cover the upper side of the claws. | Often in moon snail shells.
+k Pagurus granosimanus = it is olive green with blue dots
+n SeaLifeBase gives a carapace of 1.9 cm; a second source gives 4.3 cm.
+s w b
+@ Pagurus longicarpus | Long-clawed hermit crab | Longwrist hermit
+c body:gray,green,white; claws:gray,green,white
+p stripes:brown,gray:claws:1
+f oneBigClaw longClaws
+h sand mud seagrass shallow
+b schooling
+t A small grey, green or whitish crab with a long, narrow right claw. | A tan or grey stripe runs down the middle of each claw.
+k Pagurus pollicaris = its claws are broad and flat
+u The one size given is of the shell shield, so no size is recorded.
+s w b
+@ Pagurus pollicaris | Flat-clawed hermit crab | Gray hermit crab; Flatclaw hermit
+z 3.1 carapaceLength
+c body:white,gray; claws:white,gray
+f oneBigClaw
+h sand mud shallow
+t Off-white, with broad, flat, unequal claws that close the shell like a door. | In moon snail and whelk shells.
+k Pagurus longicarpus = it is smaller with a long, narrow claw; Clibanarius vittatus = its legs are striped and its claws equal
+s w b
+@ Pagurus sinuatus | Hairy pink hermit crab |
+z 1.5 carapaceLength
+c body:red,orange,brown,yellow,white; legs:red,brown,yellow,white
+p rings:legs | patches:red,purple:body
+f oneBigClaw hairy
+h rock sand
+t Solid, hairy claws, the right much larger than the left. | Orange and red, mottled with brown, yellow and white, with banded legs.
+k Paguristes frontalis = its left claw is the larger and it has no hairs
+s w b r
+@ Diogenes pugilator | South-claw hermit crab | Small hermit crab; Roux's hermit crab
+z 1.1 carapaceLength
+c body:yellow,green
+f oneBigClaw hairy
+h sand shallow
+b burrowing
+t A small yellowish-green crab of clean sand whose left claw is much larger than the right. | Both claws carry fine hairs.
+k Pagurus bernhardus = its right claw is the larger; Clibanarius erythropus = its claws are equal with black tips
+s w b m
+@ Strigopagurus strigimanus | Rasping hermit crab | Trizopagurus strigimanus
+c body:red
+f hairy
+h rock
+t A large red hermit crab with many tufts of hair. | Ridges on the palms of both claws make a rasping sound.
+k Paguristes frontalis = it has no hairs and its claws are not ridged
+u Reef Life Survey lists 13 cm without saying what was measured, so no size is recorded.
+g 57,81 | Diogenidae | Decapoda | Malacostraca | (White, 1847)
+n SeaLifeBase puts it in Bopyridae, a family of parasitic isopods. Reef Life Survey gives Diogenidae, a family of hermit crabs, which is used.
+s r b
+
+== shark
+@ Heterodontus francisci | Horn shark | California horn shark
+z 122 totalLength 100
+c body:brown,gray
+p spots:black:body:many
+f bluntHead ridges equalDorsals
+h rock sand
+b hiding night solitary resting
+t A short, blunt head with a ridge over each eye. | A strong spine in front of each of the two high back fins. | Brown or grey with many small dark spots.
+k Heterodontus portusjacksoni = it has a dark harness pattern and lives in Australia; Triakis semifasciata = it is slender, with black saddles and no fin spines
+s w b
+@ Heterodontus portusjacksoni | Port Jackson shark |
+z 165 totalLength
+c body:gray,brown
+p stripes:brown,black:body
+f bluntHead ridges equalDorsals
+h rock sand seagrass
+b hiding night resting
+t Dark bands like a harness cross the eyes, back and sides. | A big blunt head with a ridge over each eye, and a spine in front of each back fin.
+k Heterodontus francisci = it has small dark spots and lives in the eastern Pacific
+s w b r f
+@ Orectolobus maculatus | Spotted wobbegong |
+z 320 totalLength 180
+c body:yellow,green,brown
+p spots:white:body:many | saddles:brown,black
+f barbels bigMouth
+h rock reef sand
+b resting night hiding camouflage
+t White O-shaped rings all over a yellowish or greenish-brown back with dark saddles. | A flat, wide head with 6 to 10 skin flaps along each side.
+k Orectolobus ornatus = it has no white rings; Eucrossorhinus dasypogon = its head has a full beard of branched tassels
+s w b r a f
+@ Orectolobus ornatus | Ornate wobbegong | Banded wobbegong
+z 120 totalLength
+c body:brown,yellow; back:blue,gray
+p saddles:brown,black | spots:black:fins
+f barbels bigMouth
+h rock reef
+b resting night hiding camouflage
+t Golden brown with broad dark areas and blue-grey blotches, and dark spots along the fin edges. | A flat head with skin flaps at the edge.
+k Orectolobus maculatus = it has white O-shaped rings; Eucrossorhinus dasypogon = its tassels are many-branched and run under the chin
+n FishBase lists 290 cm, which belongs to the larger Orectolobus halei, once counted as the same species; a second source gives 3.9 ft, about 120 cm.
+s w b r a f
+@ Eucrossorhinus dasypogon | Tasselled wobbegong | Tasseled wobbegong; Bearded wobbegong
+z 366 totalLength 125
+c body:brown,gray,yellow
+p net:brown:body | spots:white:body:many
+f barbels bigMouth
+h reef
+b resting hiding night solitary camouflage
+t A dense fringe of branched skin tassels runs round the head and under the chin like a beard. | A very wide, flat head and a net-like pattern of small dark marks. | It rests curled under ledges and in caves.
+k Orectolobus maculatus = its skin flaps are few and it has white rings; Orectolobus ornatus = it has no beard under the chin
+s w b r f
+@ Carcharias taurus | Sand tiger shark | Grey nurse shark; Spotted ragged-tooth shark
+z 330 totalLength
+c body:gray,brown; belly:white
+p spots:red,brown,black:body
+f bigTeeth equalDorsals pointedHead
+h rock reef sand wreck
+b hovering schooling
+t Rows of long, thin teeth stick out even when the mouth is closed. | Two large back fins of nearly the same size. | Grey to brown, at times with darker spots; it hangs almost still in the water.
+k Odontaspis ferox = its first back fin is larger than the second and it lives deeper; Ginglymostoma cirratum = it has whiskers and a small mouth and rests on the bottom
+s w b r f
+@ Hemiscyllium ocellatum | Epaulette shark | Walking shark
+z 107 totalLength
+c body:brown; belly:white
+p eyespot:black,white:gill:1 | spots:brown,black:body:many
+f longTail
+h reef shallow
+b crawling night hiding
+t A large black spot with a white ring behind the head on each side. | A slender body with many small dark spots; the tail is more than half its length. | It crawls over the reef on its fins, often in very shallow water.
+k Chiloscyllium punctatum = it has no large ringed spot behind the head; Triakis semifasciata = it has black saddles and lives in the eastern Pacific
+s w b r f
+@ Triakis semifasciata | Leopard shark (Triakis semifasciata) |
+z 198 totalLength 150
+c body:gray,silver,brown; belly:white
+p saddles:black:back | spots:black:body
+h sand rock seagrass mud shallow
+b schooling
+t Black saddles and large black spots on a silvery to bronze-grey back. | A slender shark that swims close to the bottom.
+k Stegostoma tigrinum = it is also called leopard shark, but has small spots, ridges on its body and a very long tail; Heterodontus francisci = it has a blunt head and fin spines
+s w b
+
+== ray
+@ Urobatis jamaicensis | Yellow stingray |
+z 36 discWidth
+c body:yellow,brown,green,white
+p net:brown,yellow:body | spots:yellow,white:body:many
+f roundDisc shortTail stinger tailFlap
+h sand reef seagrass
+b burrowing resting
+t A small, nearly round ray with a pattern of yellowish spots and blotches or a net. | A short, stout tail that ends in a small fin. | It can change from light to dark.
+x Venomous tail spine: do not step on or handle.
+k Hypanus americanus = it is diamond-shaped, plain and far larger; Urobatis halleri = it lives in the eastern Pacific
+n FishBase gives 76 cm total length; the width of 36 cm is used so that it compares with other rays.
+s w b
+@ Urobatis halleri | Round stingray (Urobatis halleri) | Haller's round ray; Round ray
+z 31 discWidth
+c body:brown,gray,black; belly:white,yellow
+p spots:yellow,brown:body:many | net:yellow:body
+f roundDisc shortTail stinger
+h sand mud seagrass shallow
+b burrowing resting
+t A small, round, brown or grey-brown ray, plain or with pale yellow spots or a net. | A short, stout tail with a long stinging spine.
+x Venomous tail spine: do not step on or handle.
+k Urobatis jamaicensis = it lives in the western Atlantic
+n FishBase gives 58 cm total length; the width of 31 cm is used so that it compares with other rays.
+s w b r

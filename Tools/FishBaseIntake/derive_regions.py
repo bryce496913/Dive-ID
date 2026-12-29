@@ -44,6 +44,8 @@ REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import distribution  # noqa: E402
 import fetch  # noqa: E402
+sys.path.append(str(HERE.parent / "Expansion"))
+import staged as expansion_sets  # noqa: E402
 
 PACKS = REPO / "DiveID/Resources/IdentificationPacks"
 GLOBAL = PACKS / "Global"
@@ -155,7 +157,7 @@ def source_key(record):
 
 def load_distribution():
     staged = distribution.read_staged(distribution.DEFAULT_OUTPUT, distribution.source_of(fetch.load_manifest()))
-    return staged["species"]
+    return {**staged["species"], **expansion_sets.distribution()}
 
 
 def is_reviewed(record):

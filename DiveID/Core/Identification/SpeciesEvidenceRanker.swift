@@ -258,6 +258,11 @@ struct SpeciesEvidenceRanker: Sendable {
         .shortTail: [(.longTail, 0.7), (.whipTail, 0.5)], .longTail: [(.shortTail, 0.7)], .whipTail: [(.shortTail, 0.5)],
         .equalDorsals: [(.smallSecondDorsal, 0.8)], .smallSecondDorsal: [(.equalDorsals, 0.8)],
         .spiralShell: [(.hingedShell, 2), (.earShell, 1)], .hingedShell: [(.spiralShell, 2), (.earShell, 1.5)], .earShell: [(.spiralShell, 1), (.hingedShell, 1.5)],
+        // A sea star's number of arms is the plainest thing about it, though a few lose or regrow some.
+        .fiveArms: [(.manyArms, 1.5)], .manyArms: [(.fiveArms, 1.5)],
+        .longArms: [(.cushion, 1.5), (.shortArms, 0.9)], .shortArms: [(.longArms, 0.9), (.cushion, 0.4)], .cushion: [(.longArms, 1.5), (.shortArms, 0.6)],
+        .smoothSkin: [(.longSpines, 1.2), (.bumpySkin, 0.9)], .bumpySkin: [(.smoothSkin, 0.9)],
+        .carpet: [(.longTentacles, 1)], .longTentacles: [(.carpet, 1), (.shortTentacles, 0.6)], .shortTentacles: [(.longTentacles, 0.6)], .feathery: [(.carpet, 0.6)],
     ]
     /// An outline that whole families share: right for the animal, and no sign of which of them it is.
     static let outlines = Set(alternatives.keys.map(\.name) + [ShapeClass.flat.name])
@@ -614,7 +619,7 @@ struct SpeciesEvidenceRanker: Sendable {
         while index >= 0, ["a", "an", "the", "some", "large", "small", "big"].contains(words[index]) { index -= 1 }
         guard index >= 0 else { return false }
         let last = words[index], two = index > 0 ? words[index - 1] + " " + last : last
-        return ["near", "following", "eating", "chasing", "riding", "beside", "under", "behind", "than", "cleaning"].contains(last) || ["on to", "next to", "stuck to", "attached to", "clinging to"].contains(two)
+        return ["near", "following", "eating", "chasing", "riding", "beside", "under", "behind", "than", "cleaning"].contains(last) || ["on to", "next to", "stuck to", "attached to", "clinging to", "wrapped in", "covered in", "covered with", "living in"].contains(two)
     }
 
     /// Words no rule used that are part of species' names ("napoleon"): weak, capped evidence.

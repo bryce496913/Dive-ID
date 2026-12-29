@@ -2,19 +2,19 @@
 
 Written by `python3 Tools/SpeciesExport/export_species.py`. Don't edit it by hand.
 
-Exported 2026-12-26 from commit `b09a11e00c7cb12fc991998e3e1add1214af2951`; catalogue files unmodified.
+Exported 2026-12-29 from commit `a9b78086e6ef71037685d88b69277bb8b73bea39`; catalogue files modified.
 
 ## Catalogue
 
-**4,798 species**, each with one ID and one record. 10,325 catalogue entries, because a region lists species that are also in Global.
+**4,798 species**, each with one ID and one record. 10,320 catalogue entries, because a region lists species that are also in Global.
 
 | Catalogue | Entries | Version | Source |
 |---|---:|---:|---:|
-| Global | 4,798 | 26 | species file |
-| Indo-Pacific Regions | 3,592 | 1 | drawn from global |
+| Global | 4,798 | 27 | species file |
+| Indo-Pacific Regions | 3,590 | 1 | drawn from global |
 | Mediterranean | 330 | 1 | drawn from global |
-| Pacific Coast Regions | 566 | 1 | drawn from global |
-| Tropical Atlantic Regions | 1,039 | 1 | drawn from global |
+| Pacific Coast Regions | 564 | 1 | drawn from global |
+| Tropical Atlantic Regions | 1,038 | 1 | drawn from global |
 
 32 species are in Global and no region.
 

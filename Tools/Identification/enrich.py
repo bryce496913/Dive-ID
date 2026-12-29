@@ -46,6 +46,8 @@ import gloss  # noqa: E402
 import idkeys  # noqa: E402
 import trait_evidence  # noqa: E402
 import verification  # noqa: E402
+sys.path.append(str(HERE.parent / "Expansion"))
+import staged  # noqa: E402
 
 CATALOGUE = REPO / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
 RUNTIME = REPO / "DiveID/Resources/IdentificationPacks/Global/Enrichment.json"
@@ -74,7 +76,7 @@ RUNTIME_SCHEMA = 1
 
 COLOURS = {"black", "blue", "brown", "gray", "green", "olive", "orange", "red", "silver", "white", "yellow", "pink", "purple", "dark"}
 REGIONS = {"body", "head", "face", "eye", "mouth", "snout", "forehead", "chin", "cheek", "gill", "back", "belly", "side", "front", "rear", "dorsalFin", "pectoralFin",
-           "pelvicFin", "analFin", "fins", "tail", "tailBase", "claws", "legs", "antennae", "arms", "mantleEdge"}
+           "pelvicFin", "analFin", "fins", "tail", "tailBase", "claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column"}
 FIN_REGIONS = {"dorsalFin", "pectoralFin", "pelvicFin", "analFin", "fins", "tail"}
 KINDS = {"stripes", "spots", "eyespot", "patches", "saddles", "net", "marks"}
 DIRECTIONS = {"vertical", "horizontal", "diagonal", "ring"}
@@ -94,19 +96,23 @@ FIRST_RECORDS = {
 }
 SHAPES = {"serpentine", "elongated", "torpedo", "compressed", "round", "flat", "boxy", "leaflike", "lumpy"}
 FEATURES = {name for name, _ in describe.FEATURES} | {"beak", "longSpines", "bigTeeth", "shell", "flippers", "wings", "claws", "antennae", "arms", "ridges", "sucker", "legs", "smallMouth", "bigMouth",
-            "forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail", "tallDorsal", "smallSecondDorsal", "hammerHead", "saw", "pointedHead", "stinger", "frill", "cheekSpine", "inflates", "upturnedMouth", "eyesOneSide"}
+            "forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail", "tallDorsal", "smallSecondDorsal", "hammerHead", "saw", "pointedHead", "stinger", "frill", "cheekSpine", "inflates", "upturnedMouth", "eyesOneSide",
+            # CC-007I: sea stars, sea anemones and hermit crabs.
+            "fiveArms", "manyArms", "longArms", "shortArms", "cushion", "smoothSkin", "longTentacles", "shortTentacles", "bubbleTips", "carpet", "feathery", "hostsFish", "hostsShrimp",
+            "borrowedShell", "oneBigClaw", "hairy", "carriesAnemone"}
 HABITATS = {value for kind, value, _ in describe.LIVES if kind == "habitat"} | {"reef", "deep", "shallow"}
 BEHAVIOURS = {value for kind, value, _ in describe.LIVES if kind == "behaviour"} | {"swaying", "attacking", "flying", "hunting", "clinging", "swimming", "feeding"}
 FAMILIES = [{"red", "orange", "pink"}, {"brown", "olive", "dark", "black"}, {"gray", "silver", "white"}, {"blue", "green", "purple"}, {"yellow", "orange", "brown"}, {"gray", "dark", "brown", "olive"},
             {"pink", "purple", "red"}, {"brown", "red"}, {"green", "olive", "yellow"}, {"blue", "gray", "silver"}, {"blue", "black", "dark"}, {"dark", "gray", "blue", "purple"}, {"white", "yellow"}]
 # A part a species can't have. Finding one means the text was misread or damaged.
 MISSING_PARTS = {"sea urchin": FIN_REGIONS | {"tail", "tailBase", "snout", "forehead", "gill", "cheek"}, "sea star": FIN_REGIONS | {"tail", "tailBase", "snout", "head", "gill"},
+                 "sea anemone": FIN_REGIONS | {"tail", "tailBase", "snout", "head", "gill"},
                  "sea cucumber": FIN_REGIONS | {"tail", "tailBase", "gill", "cheek"}, "jellyfish": FIN_REGIONS | {"tail", "head", "gill"}, "octopus": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "tail"},
                  "turtle": {"dorsalFin", "analFin", "pelvicFin", "gill"}, "crustacean": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "gill"}}
 # The other way round: parts only these animals have.
-LIMBS = {"claws", "legs", "antennae", "arms", "mantleEdge"}
+LIMBS = {"claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column"}
 LIMBS_OF = {"crustacean": {"claws", "legs", "antennae"}, "horseshoe crab": {"legs"}, "mollusk": {"antennae", "arms", "mantleEdge"}, "octopus": {"arms", "mantleEdge"}, "squid": {"arms"},
-            "jellyfish": {"arms"}, "sea cucumber": {"arms"}, "sea star": {"arms"}, "worm": {"arms"}}
+            "jellyfish": {"arms"}, "sea cucumber": {"arms"}, "sea star": {"arms", "disc"}, "sea anemone": {"arms", "disc", "column"}, "worm": {"arms"}}
 WANTED = {"colour": "Main body colour", "part_colour": "Colour of the tail, a fin or another part", "pattern": "A marking with its colour and place", "shape": "Body shape", "feature": "A feature of the anatomy",
           "life": "Behaviour or habitat beyond the reef"}
 
@@ -879,6 +885,7 @@ def assemble():
     key_rows = {row["id"]: row for row in read_lines(KEYS)}
     translated = {row["id"]: row for row in read_lines(TRANSLATED)}
     photos = {row["id"]: row for row in read_lines(PHOTOS)}
+    expansion = staged.observations()  # of staged species the owner let in; none otherwise
     researched, refused = integrated_research(names)
     waiting = defaultdict(list)
     listed = {row["file"] for row in json.loads(INTEGRATED.read_text())["files"]} if INTEGRATED.exists() else set()
@@ -889,7 +896,7 @@ def assemble():
     for record in sorted(records, key=lambda r: r["scientificName"]):
         own = mined.get(record["id"])
         article = articles.get(record["id"])
-        others = [row for row in (key_rows.get(record["id"]), translated.get(record["id"])) if row]
+        others = [row for row in (key_rows.get(record["id"]), translated.get(record["id"]), expansion.get(record["id"])) if row]
         rows = merged(copy.deepcopy([o for row in (own, article, *others) if row for o in row["observations"]] + researched.get(record["id"], [])))
         rows = [r for r in rows if not row_errors(r, record)]  # one bad observation doesn't cost a species the rest
         rows, aside = set_aside(rows, record)
@@ -1074,7 +1081,7 @@ def row_errors(row, record):
         check(region not in lacking, f"a {record['categories'][0] if record['categories'] else 'animal'} has no {region}")
     if kind == "colour":
         check(bool(row.get("colours")), "it names no colour")
-        check(not row.get("edge") or region in FIN_REGIONS | {"claws"}, f"an edge colour on {region}")
+        check(not row.get("edge") or region in FIN_REGIONS | {"claws", "legs", "arms", "disc", "column"}, f"an edge colour on {region}")
     elif kind == "pattern":
         check(row.get("pattern") in KINDS, f"pattern {row.get('pattern')!r} is unknown")
         check(row.get("direction") in DIRECTIONS | {None}, f"direction {row.get('direction')!r} is unknown")
