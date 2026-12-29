@@ -1,0 +1,185 @@
+{
+  "id": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "16259f66f3291e42b95f84c8b3a4e909a1996f641db472e3e424275ca1ffb421",
+      "usage": "standard candidate",
+      "processingID": "ccb084d9d9e6f77cc5bc40e0d3fd8aced95a61bd98a4e4df70f1c29832c5eeee",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/087/exports/contract/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/ccb084d9d9e6f77c/display/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54-illus-adult-lateral-r1.webp",
+      "bytes": 137444,
+      "size": [
+        1024,
+        559
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "40faf1f0a1ed90f7ddbc5aa2cdfc440fa6ec3bd3224c068d689666d097c069d9",
+      "usage": "standard candidate",
+      "processingID": "642c9bb6517238081f7554e6ea9a174d916e2d954278b73f295eadfdc0ce09f4",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/087/exports/contract/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/642c9bb651723808/thumbnails/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12478,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+      "assetID": "illus:1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54:adult:lateral",
+      "scientificName": "Gymnocranius audleyi",
+      "commonName": "Collared large-eye bream",
+      "master": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/native.png",
+      "nativeSHA256": "1a56bbfb12a9a1674c6eaa9507a5895a3abae03f0e13591c071d454258cdbb98",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check patch height and collar slope against additional adult."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/generation.json",
+      "generationSHA256": "02b8d6af477c45db28999f9ed96ebc008eca265971aeac71b01b828ac0cf7d20",
+      "origin": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/generation.json",
+      "originSHA256": "02b8d6af477c45db28999f9ed96ebc008eca265971aeac71b01b828ac0cf7d20"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2088955,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1772,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "occupancy": [
+            0.9988726042841037,
+            1.0
+          ],
+          "centerOffset": [
+            -1.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            51,
+            31,
+            1748,
+            859
+          ],
+          "margins": [
+            51,
+            31,
+            26,
+            28
+          ],
+          "occupancy": [
+            0.9565952649379932,
+            0.9334836527621195
+          ],
+          "centerOffset": [
+            12.5,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            51,
+            32,
+            1747,
+            858
+          ],
+          "margins": [
+            51,
+            32,
+            27,
+            29
+          ],
+          "occupancy": [
+            0.9560315670800451,
+            0.9312288613303269
+          ],
+          "centerOffset": [
+            12.0,
+            1.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 166,
+      "opaqueEdge": 0,
+      "components": 2831,
+      "outsideLargest": 16341,
+      "enclosedTransparent": 5159,
+      "faint": 49445,
+      "possibleMatte": 25311
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "087",
+  "processed": "2026-12-29",
+  "scientificReview": "Check patch height and collar slope against additional adult.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+    "revision": 1,
+    "text": "Collared large-eye bream with a pale diagonal collar and dark patch above its yellow pectoral fin.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "1a56bbfb12a9a1674c6eaa9507a5895a3abae03f0e13591c071d454258cdbb98",
+    "hashes": [
+      "16259f66f3291e42b95f84c8b3a4e909a1996f641db472e3e424275ca1ffb421",
+      "40faf1f0a1ed90f7ddbc5aa2cdfc440fa6ec3bd3224c068d689666d097c069d9"
+    ]
+  }
+}

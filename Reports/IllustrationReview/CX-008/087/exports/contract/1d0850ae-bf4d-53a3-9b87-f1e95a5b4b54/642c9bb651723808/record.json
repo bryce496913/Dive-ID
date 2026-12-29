@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54",
+    "assetID": "illus:1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54:adult:lateral",
+    "scientificName": "Gymnocranius audleyi",
+    "commonName": "Collared large-eye bream",
+    "master": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/native.png",
+    "nativeSHA256": "1a56bbfb12a9a1674c6eaa9507a5895a3abae03f0e13591c071d454258cdbb98",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check patch height and collar slope against additional adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/generation.json",
+    "generationSHA256": "02b8d6af477c45db28999f9ed96ebc008eca265971aeac71b01b828ac0cf7d20",
+    "origin": "Reports/IllustrationReview/CX-008/087/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54/generation.json",
+    "originSHA256": "02b8d6af477c45db28999f9ed96ebc008eca265971aeac71b01b828ac0cf7d20"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "642c9bb6517238081f7554e6ea9a174d916e2d954278b73f295eadfdc0ce09f4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1772,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/1d0850ae-bf4d-53a3-9b87-f1e95a5b4b54-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12478,
+  "format": "webp",
+  "sha256": "40faf1f0a1ed90f7ddbc5aa2cdfc440fa6ec3bd3224c068d689666d097c069d9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          15,
+          242,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          241,
+          125
+        ],
+        "margins": [
+          18,
+          16,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 176,
+    "enclosedTransparent": 424,
+    "faint": 877,
+    "possibleMatte": 315
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2204,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:35:57.729833+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c52564af-9d38-558a-bd97-fca69cad3942",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c52564af-9d38-558a-bd97-fca69cad3942",
+    "assetID": "illus:c52564af-9d38-558a-bd97-fca69cad3942:adult:lateral",
+    "scientificName": "Gymnocranius elongatus",
+    "commonName": "Forktail large-eye bream",
+    "master": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/native.png",
+    "nativeSHA256": "54c9a4e94b176fe622649791d390ba6df327fe96094c522c1c0bcfdf9dda1383",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify line contrast and fork depth against live individual."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/generation.json",
+    "generationSHA256": "efe9f9573c5f95a153be8dc64e671da218d609412ed465680364f731ff282f4a",
+    "origin": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/generation.json",
+    "originSHA256": "efe9f9573c5f95a153be8dc64e671da218d609412ed465680364f731ff282f4a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f7fb2cd8c7a83f5724c3fb616593718f1f9f57fa7f43c867c4b0c67cf53e7e22",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/c52564af-9d38-558a-bd97-fca69cad3942-illus-adult-lateral-r1.webp",
+  "bytes": 108576,
+  "format": "webp",
+  "sha256": "3b359ca49d5c9f10216c5f19c315c353bacb741ee90e66195a5189a38e793c04",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          49,
+          975,
+          512
+        ],
+        "margins": [
+          46,
+          49,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8297491039426523
+        ],
+        "centerOffset": [
+          -1.5,
+          1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          88,
+          90,
+          961,
+          471
+        ],
+        "margins": [
+          88,
+          90,
+          63,
+          87
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.6827956989247311
+        ],
+        "centerOffset": [
+          12.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          92,
+          959,
+          470
+        ],
+        "margins": [
+          88,
+          92,
+          65,
+          88
+        ],
+        "occupancy": [
+          0.8505859375,
+          0.6774193548387096
+        ],
+        "centerOffset": [
+          11.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 791,
+    "outsideLargest": 4581,
+    "enclosedTransparent": 2187,
+    "faint": 11899,
+    "possibleMatte": 8298
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0608,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:35:58.034302+00:00"
+}

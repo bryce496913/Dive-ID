@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c52564af-9d38-558a-bd97-fca69cad3942",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c52564af-9d38-558a-bd97-fca69cad3942",
+    "assetID": "illus:c52564af-9d38-558a-bd97-fca69cad3942:adult:lateral",
+    "scientificName": "Gymnocranius elongatus",
+    "commonName": "Forktail large-eye bream",
+    "master": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/native.png",
+    "nativeSHA256": "54c9a4e94b176fe622649791d390ba6df327fe96094c522c1c0bcfdf9dda1383",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify line contrast and fork depth against live individual."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/generation.json",
+    "generationSHA256": "efe9f9573c5f95a153be8dc64e671da218d609412ed465680364f731ff282f4a",
+    "origin": "Reports/IllustrationReview/CX-008/087/c52564af-9d38-558a-bd97-fca69cad3942/generation.json",
+    "originSHA256": "efe9f9573c5f95a153be8dc64e671da218d609412ed465680364f731ff282f4a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6fa0780ca721ebbd800536811faf61e187bdcd562470e7f4f8ce45b608152c3c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/c52564af-9d38-558a-bd97-fca69cad3942-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10200,
+  "format": "webp",
+  "sha256": "2d12ce04deda7c96a7c7a9bab1e32f09dbbf7356672c1f3879f418eb8928a683",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          243,
+          125
+        ],
+        "margins": [
+          18,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          22,
+          240,
+          118
+        ],
+        "margins": [
+          22,
+          22,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6906474820143885
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          24,
+          239,
+          117
+        ],
+        "margins": [
+          22,
+          24,
+          17,
+          22
+        ],
+        "occupancy": [
+          0.84765625,
+          0.6690647482014388
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 49,
+    "outsideLargest": 156,
+    "enclosedTransparent": 443,
+    "faint": 825,
+    "possibleMatte": 346
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6251,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:35:58.080650+00:00"
+}
