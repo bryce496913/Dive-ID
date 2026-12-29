@@ -88,7 +88,7 @@ enum MarineVocabulary {
         (.pattern(.net, nil, nil), "honeycomb|net pattern|netted|reticulated|reticulation|mesh|maze|mazelike|checkered|chequered|checked|lattice|scrawled|scribbled"),
         (.edge, "edge|edged|edging|margin|margined|border|bordered|rim|rimmed|tip|tipped|trim|trimmed|fringe|fringed|outline|outlined|bordering"),
         (.orientation(.vertical), "vertical|vertically|up and down|top to bottom"),
-        (.orientation(.horizontal), "horizontal|horizontally|lengthwise|lengthway|along its body|along the body|down the side|down its side|along its side|along the side|head to tail|head to its tail|nose to tail|nose to its tail|nose to the tail|snout to tail|snout to its tail|mouth to tail|mouth to its tail|eye to tail|eye to its tail|gill to its tail"),
+        (.orientation(.horizontal), "horizontal|horizontally|lengthwise|lengthway|along its body|along the body|down the side|down its side|along its side|along the side|head to tail|head to its tail|nose to tail|nose to its tail|nose to the tail|snout to tail|snout to its tail|mouth to tail|mouth to its tail|eye to tail|eye to its tail|gill to its tail|from head to tail|from its head to its tail|from nose to tail|from its nose to its tail|from the nose to the tail|from the head to the tail|from its nose to tail|from its head to tail|from mouth to tail|from its mouth to its tail|from its snout to its tail|from its eye to its tail|from eye to tail|from its gill to its tail"),
         (.orientation(.diagonal), "diagonal|diagonally|slanting|slanted|oblique"),
 
         // Parts of the body.
