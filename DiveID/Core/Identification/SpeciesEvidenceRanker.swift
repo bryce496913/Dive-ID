@@ -95,10 +95,9 @@ struct SpeciesEvidenceRanker: Sendable {
         let prepared = Prepared(query: query, index: index, weights: weights)
         let names = nameMatches(query, index: index)
         let words = wordMatches(query, index: index)
-        var results: [SpeciesEvidence] = []
-        results.reserveCapacity(candidates?.count ?? index.profiles.count)
-        for (offset, position) in (candidates ?? Array(index.profiles.indices)).enumerated() {
-            if offset % 512 == 0 { try Task.checkCancellation() }
+        try Task.checkCancellation()
+        // Each species is compared on its own, so the cores share the catalogue.
+        let results = (candidates ?? Array(index.profiles.indices)).concurrentMap { position -> (SpeciesEvidence, Double) in
             var evidence = score(prepared, profile: index.profiles[position], position: position, index: index)
             if let name = names[position] {
                 evidence.namesSpecies = name.isDecisive
@@ -110,21 +109,20 @@ struct SpeciesEvidenceRanker: Sendable {
             // Exactly its name and nothing more, so far: it leads the others the words fit, and an answer can change that.
             if names[position]?.isShared == true, balance.isEmpty { evidence.nameFirst = Self.sharedNameFirst }
             if !balance.isEmpty { evidence.answerBalance = balance[position] }
-            results.append(evidence)
+            return (evidence, evidence.total)
         }
+        try Task.checkCancellation()
         return results.sorted { a, b in
-            if a.total != b.total { return a.total > b.total }
-            return index.profiles[a.index].id.uuidString < index.profiles[b.index].id.uuidString
-        }
+            if a.1 != b.1 { return a.1 > b.1 }
+            return index.profiles[a.0.index].id.uuidString < index.profiles[b.0.index].id.uuidString
+        }.map(\.0)
     }
 
     /// Every species' evidence and familiarity, by position, without names, wording or order.
     func totals(_ query: ParsedDescription, index: SpeciesProfileIndex) throws -> [Double] {
         let prepared = Prepared(query: query, index: index, weights: weights)
-        return try index.profiles.indices.map { position in
-            if position % 512 == 0 { try Task.checkCancellation() }
-            return score(prepared, profile: index.profiles[position], position: position, index: index).total
-        }
+        try Task.checkCancellation()
+        return Array(index.profiles.indices).concurrentMap { score(prepared, profile: index.profiles[$0], position: $0, index: index).total }
     }
 
     // MARK: One species

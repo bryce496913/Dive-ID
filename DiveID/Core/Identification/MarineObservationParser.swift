@@ -191,7 +191,7 @@ struct MarineObservationParser: Sendable {
             }
             if consumed.contains(index) { index += 1; continue }
             var matched = false
-            var length = min(MarineVocabulary.longestPhrase, words.count - index)
+            var length = min(MarineVocabulary.longestPhraseStarting[token.word] ?? 0, words.count - index)
             while length >= 1 {
                 let span = index..<index + length
                 if span.allSatisfy({ words[$0].token.isWord && !consumed.contains($0) }) {
@@ -218,6 +218,7 @@ struct MarineObservationParser: Sendable {
         let forms = ["long", "short", "big", "large", "small", "thick", "blunt", "sharp", "round", "flat", "high", "many", "half", "ring", "spot", "bar", "band", "stripe"]
         return (colors + numbers + forms).sorted { $0.count > $1.count }
     }()
+    private static let prefixesByLetter = Dictionary(grouping: prefixes) { $0.utf8.first! }
     private static let suffixes: Set<String> = {
         Set(MarineVocabulary.lexicon.compactMap { key, concepts -> String? in
             guard !key.contains(" "), key.count >= 3 else { return nil }
@@ -229,7 +230,7 @@ struct MarineObservationParser: Sendable {
     /// "Yellowtail" → yellow, tail. Nil unless both parts are terms.
     static func compound(_ word: String) -> [String]? {
         guard word.count >= 6, !notCompounds.contains(word) else { return nil }
-        for prefix in prefixes where word.hasPrefix(prefix) {
+        for prefix in prefixesByLetter[word.utf8.first!] ?? [] where word.hasPrefix(prefix) {
             let rest = String(word.dropFirst(prefix.count))
             if suffixes.contains(rest) { return [prefix, rest] }
         }
@@ -815,6 +816,8 @@ struct MarineObservationParser: Sendable {
         (["black", "sea"], ["Mediterranean and Black Sea"]), (["red", "sand"], []),
     ]
 
+    private static let destinationsByWord = Dictionary(grouping: destinations) { $0.words[0] }
+
     private func readLocations(_ words: Words, _ consumed: inout Set<Int>, _ result: inout ParsedDescription, isRecord: Bool) {
         func match(_ phrase: [String], at start: Int) -> Bool {
             start + phrase.count <= words.count && phrase.indices.allSatisfy { words[start + $0].token.word == phrase[$0] && !consumed.contains(start + $0) }
@@ -822,7 +825,7 @@ struct MarineObservationParser: Sendable {
         var places = Set<String>()
         var spans: [Range<Int>] = []
         for start in words.indices {
-            for place in Self.destinations where match(place.words, at: start) {
+            for place in Self.destinationsByWord[words[start].token.word] ?? [] where match(place.words, at: start) {
                 places.formUnion(place.regions.map { "@" + $0 }); spans.append(start..<start + place.words.count)
             }
         }

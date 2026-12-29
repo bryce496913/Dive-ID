@@ -84,6 +84,7 @@ let package = Package(
                 "Core/Services/DescriptionSearchEngine.swift",
                 "Core/Services/SpeciesCandidateRetriever.swift",
                 "Core/Services/SearchIndexStore.swift",
+                "Core/Services/ConcurrentMap.swift",
                 "Core/Services/SearchPerformanceInstrumentation.swift",
                 "Core/Services/SemanticCandidateRetriever.swift",
                 "Core/Services/CoreMLSemanticEmbeddingProvider.swift",

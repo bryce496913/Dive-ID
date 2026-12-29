@@ -241,6 +241,11 @@ enum MarineVocabulary {
 
     /// Longest phrase, in words.
     static let longestPhrase = 6
+    /// The most words of any phrase that starts with a word; none does for a word not here.
+    static let longestPhraseStarting: [String: Int] = lexicon.keys.reduce(into: [:]) { longest, key in
+        let words = key.split(separator: " ")
+        longest[String(words[0]), default: 0] = max(longest[String(words[0])] ?? 0, min(words.count, longestPhrase))
+    }
 
     /// Every phrase, keyed by its normalized, singular words. A phrase can carry two readings
     /// ("small" is a size and describes a mouth), so each key holds a list.
@@ -313,7 +318,8 @@ enum DescriptionNormalizer {
     /// Lowercase words and separators. Accents are folded, hyphens and slashes become spaces,
     /// apostrophes are dropped from possessives and kept in contractions.
     static func tokens(_ text: String) -> [Token] {
-        let folded = text.folding(options: [.diacriticInsensitive, .caseInsensitive, .widthInsensitive], locale: Locale(identifier: "en_US_POSIX")).lowercased()
+        // Plain letters need no folding, and most text is plain.
+        let folded = text.utf8.allSatisfy { $0 < 0x80 } ? text.lowercased() : text.folding(options: [.diacriticInsensitive, .caseInsensitive, .widthInsensitive], locale: Locale(identifier: "en_US_POSIX")).lowercased()
         var result: [Token] = [], current = ""
         let characters = Array(folded.unicodeScalars)
         func flush() {

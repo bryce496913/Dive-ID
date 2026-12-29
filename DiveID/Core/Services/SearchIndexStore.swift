@@ -180,7 +180,7 @@ actor SearchIndexStore {
         let interval = SearchSignposts.begin(.indexBuild, pack.metadata.id.rawValue)
         defer { SearchSignposts.end(interval) }
 #endif
-        return BM25Index(documents: pack.profiles.map { builder.document(from: $0, pack: pack.metadata) })
+        return BM25Index(entries: pack.profiles.concurrentMap { BM25Index.entry(builder.document(from: $0, pack: pack.metadata)) })
     }
 
     /// Written after the index is returned, so the first search never waits for the disk.
