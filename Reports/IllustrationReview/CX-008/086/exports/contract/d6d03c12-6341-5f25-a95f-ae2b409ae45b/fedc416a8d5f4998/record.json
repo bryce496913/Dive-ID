@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d6d03c12-6341-5f25-a95f-ae2b409ae45b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d6d03c12-6341-5f25-a95f-ae2b409ae45b",
+    "assetID": "illus:d6d03c12-6341-5f25-a95f-ae2b409ae45b:adult:lateral",
+    "scientificName": "Kyphosus cinerascens",
+    "commonName": "Blue sea chub",
+    "master": "Reports/IllustrationReview/CX-008/086/d6d03c12-6341-5f25-a95f-ae2b409ae45b/native.png",
+    "nativeSHA256": "fcf506aac788af9bdeded22036ffe99bd7a61f618425e4dc8996cdc2c3d1c911",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check soft dorsal and anal proportions and pelvic visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/d6d03c12-6341-5f25-a95f-ae2b409ae45b/generation.json",
+    "generationSHA256": "743d69a14e18a0e43d3fcdcac8d58c698635b23f96b608437b682865e5244fda",
+    "origin": "Reports/IllustrationReview/CX-008/086/d6d03c12-6341-5f25-a95f-ae2b409ae45b/generation.json",
+    "originSHA256": "743d69a14e18a0e43d3fcdcac8d58c698635b23f96b608437b682865e5244fda"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fedc416a8d5f49982e04699bf44cd1f51bc279a8c4515e80d37eb212ed5a9da1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/d6d03c12-6341-5f25-a95f-ae2b409ae45b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12712,
+  "format": "webp",
+  "sha256": "02eeaaccd1e13c624d7df7c121ee5f0e801b839638d78b8563cb0515e01bd66d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          246,
+          128
+        ],
+        "margins": [
+          15,
+          11,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          244,
+          126
+        ],
+        "margins": [
+          17,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          13,
+          244,
+          126
+        ],
+        "margins": [
+          18,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 26,
+    "enclosedTransparent": 391,
+    "faint": 715,
+    "possibleMatte": 240
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0004,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:58.469331+00:00"
+}

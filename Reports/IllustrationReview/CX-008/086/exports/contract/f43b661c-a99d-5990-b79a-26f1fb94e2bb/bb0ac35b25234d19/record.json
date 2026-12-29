@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f43b661c-a99d-5990-b79a-26f1fb94e2bb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f43b661c-a99d-5990-b79a-26f1fb94e2bb",
+    "assetID": "illus:f43b661c-a99d-5990-b79a-26f1fb94e2bb:adult:lateral",
+    "scientificName": "Kyphosus vaigiensis",
+    "commonName": "Brassy chub",
+    "master": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/native.png",
+    "nativeSHA256": "a1aaeb74846a6435cea7d83d6bdd96bb81a1ac6e353a2e98440572bb3d93d8cf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify stripe intensity and folded pelvic visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/generation.json",
+    "generationSHA256": "f9bd6e2196c5f3f1ac666ae22aa30e0b0ac42dd1d27e37665e00f845f108dd22",
+    "origin": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/generation.json",
+    "originSHA256": "f9bd6e2196c5f3f1ac666ae22aa30e0b0ac42dd1d27e37665e00f845f108dd22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bb0ac35b25234d1959e19a3c022468bc859916bb474d586515388cf74199b282",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1741,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 567,
+  "path": "display/f43b661c-a99d-5990-b79a-26f1fb94e2bb-illus-adult-lateral-r1.webp",
+  "bytes": 132988,
+  "format": "webp",
+  "sha256": "f7a350f5cb56b10446c7c02877df49e2a5b26e7b3d1e52132ea54840b59f8b95",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          521
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8377425044091711
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          81,
+          78,
+          976,
+          487
+        ],
+        "margins": [
+          81,
+          78,
+          48,
+          80
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7213403880070547
+        ],
+        "centerOffset": [
+          16.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          82,
+          79,
+          975,
+          486
+        ],
+        "margins": [
+          82,
+          79,
+          49,
+          81
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7178130511463845
+        ],
+        "centerOffset": [
+          16.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 202,
+    "outsideLargest": 1053,
+    "enclosedTransparent": 1818,
+    "faint": 6664,
+    "possibleMatte": 3871
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3236,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:58.743092+00:00"
+}

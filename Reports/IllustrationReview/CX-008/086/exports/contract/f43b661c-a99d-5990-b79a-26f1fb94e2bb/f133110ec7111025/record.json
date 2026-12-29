@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f43b661c-a99d-5990-b79a-26f1fb94e2bb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f43b661c-a99d-5990-b79a-26f1fb94e2bb",
+    "assetID": "illus:f43b661c-a99d-5990-b79a-26f1fb94e2bb:adult:lateral",
+    "scientificName": "Kyphosus vaigiensis",
+    "commonName": "Brassy chub",
+    "master": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/native.png",
+    "nativeSHA256": "a1aaeb74846a6435cea7d83d6bdd96bb81a1ac6e353a2e98440572bb3d93d8cf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify stripe intensity and folded pelvic visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/generation.json",
+    "generationSHA256": "f9bd6e2196c5f3f1ac666ae22aa30e0b0ac42dd1d27e37665e00f845f108dd22",
+    "origin": "Reports/IllustrationReview/CX-008/086/f43b661c-a99d-5990-b79a-26f1fb94e2bb/generation.json",
+    "originSHA256": "f9bd6e2196c5f3f1ac666ae22aa30e0b0ac42dd1d27e37665e00f845f108dd22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f133110ec71110250184dfa47f6bfed14ee78cf85ae5c66226612416b97ba1ae",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1741,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/f43b661c-a99d-5990-b79a-26f1fb94e2bb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11762,
+  "format": "webp",
+  "sha256": "5e13bb323ceffec8430d748635cb4d9831f9c1e41af2f9921ab2d3356506ad33",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          15,
+          246,
+          127
+        ],
+        "margins": [
+          17,
+          15,
+          10,
+          15
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7887323943661971
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          19,
+          244,
+          122
+        ],
+        "margins": [
+          20,
+          19,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.875,
+          0.7253521126760564
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          20,
+          243,
+          122
+        ],
+        "margins": [
+          21,
+          20,
+          13,
+          20
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7183098591549296
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 40,
+    "enclosedTransparent": 408,
+    "faint": 690,
+    "possibleMatte": 210
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7513,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:58.788552+00:00"
+}
