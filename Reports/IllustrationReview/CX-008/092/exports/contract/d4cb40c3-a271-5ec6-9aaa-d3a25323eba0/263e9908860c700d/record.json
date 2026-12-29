@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+    "assetID": "illus:d4cb40c3-a271-5ec6-9aaa-d3a25323eba0:adult:lateral",
+    "scientificName": "Lactoria cornuta",
+    "commonName": "Longhorn cowfish",
+    "master": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/native.png",
+    "nativeSHA256": "11e2243051475f6f733a9877cec493fc8f6acefee8458c37abc6756f893a6978",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Horns intact. Check posterior spine overlap and caudal length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+    "generationSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380",
+    "origin": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+    "originSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "263e9908860c700d2159e55c19c31e7458df9ca32c4521d854fba628079086d7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0-illus-adult-lateral-r1.webp",
+  "bytes": 112662,
+  "format": "webp",
+  "sha256": "5c36b3928a6f4da0b1d414039fe652efc00d1f067d1391c2176d4af6109ea2c1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          61,
+          965,
+          447
+        ],
+        "margins": [
+          59,
+          61,
+          59,
+          111
+        ],
+        "occupancy": [
+          0.884765625,
+          0.6917562724014337
+        ],
+        "centerOffset": [
+          0.0,
+          -25.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          60,
+          62,
+          964,
+          447
+        ],
+        "margins": [
+          60,
+          62,
+          60,
+          111
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6899641577060932
+        ],
+        "centerOffset": [
+          0.0,
+          -24.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 202,
+    "outsideLargest": 842,
+    "enclosedTransparent": 2467,
+    "faint": 8557,
+    "possibleMatte": 1361
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1332,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:50:48.761320+00:00"
+}

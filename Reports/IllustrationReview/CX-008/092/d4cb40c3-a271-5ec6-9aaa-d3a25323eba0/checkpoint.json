@@ -1,0 +1,185 @@
+{
+  "id": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "5c36b3928a6f4da0b1d414039fe652efc00d1f067d1391c2176d4af6109ea2c1",
+      "usage": "standard candidate",
+      "processingID": "263e9908860c700d2159e55c19c31e7458df9ca32c4521d854fba628079086d7",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/092/exports/contract/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/263e9908860c700d/display/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0-illus-adult-lateral-r1.webp",
+      "bytes": 112662,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "d1c951ffc8f6eeae9baefce01d9cd543af749ad98d836ae429bb74892855aa79",
+      "usage": "standard candidate",
+      "processingID": "877b517f9b8d9a5618bf2f15e0ca189dffc3a3990394a8fd797a67495892f86a",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/092/exports/contract/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/877b517f9b8d9a56/thumbnails/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12148,
+      "size": [
+        256,
+        139
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+      "variant": "adult",
+      "group": "puffer",
+      "view": "lateral",
+      "revision": 1,
+      "id": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+      "assetID": "illus:d4cb40c3-a271-5ec6-9aaa-d3a25323eba0:adult:lateral",
+      "scientificName": "Lactoria cornuta",
+      "commonName": "Longhorn cowfish",
+      "master": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/native.png",
+      "nativeSHA256": "11e2243051475f6f733a9877cec493fc8f6acefee8458c37abc6756f893a6978",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Horns intact. Check posterior spine overlap and caudal length."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+      "generationSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380",
+      "origin": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+      "originSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1598362,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            8,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            8,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            0.9909808342728298
+          ],
+          "centerOffset": [
+            -7.0,
+            4.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            25,
+            37,
+            1737,
+            765
+          ],
+          "margins": [
+            25,
+            37,
+            37,
+            122
+          ],
+          "occupancy": [
+            0.9650507328072153,
+            0.8207440811724915
+          ],
+          "centerOffset": [
+            -6.0,
+            -42.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            26,
+            38,
+            1734,
+            764
+          ],
+          "margins": [
+            26,
+            38,
+            40,
+            123
+          ],
+          "occupancy": [
+            0.9627959413754228,
+            0.818489289740699
+          ],
+          "centerOffset": [
+            -7.0,
+            -42.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 92,
+      "opaqueEdge": 0,
+      "components": 1021,
+      "outsideLargest": 3464,
+      "enclosedTransparent": 4075,
+      "faint": 34340,
+      "possibleMatte": 4945
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "092",
+  "processed": "2026-12-29",
+  "scientificReview": "Horns intact. Check posterior spine overlap and caudal length.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+    "revision": 1,
+    "text": "Longhorn cowfish with two projecting horns, blue spots on yellow and a lower rear spine.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "11e2243051475f6f733a9877cec493fc8f6acefee8458c37abc6756f893a6978",
+    "hashes": [
+      "5c36b3928a6f4da0b1d414039fe652efc00d1f067d1391c2176d4af6109ea2c1",
+      "d1c951ffc8f6eeae9baefce01d9cd543af749ad98d836ae429bb74892855aa79"
+    ]
+  }
+}

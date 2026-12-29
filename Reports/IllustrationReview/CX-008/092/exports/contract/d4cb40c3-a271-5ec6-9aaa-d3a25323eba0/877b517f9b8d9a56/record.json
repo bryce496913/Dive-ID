@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d4cb40c3-a271-5ec6-9aaa-d3a25323eba0",
+    "assetID": "illus:d4cb40c3-a271-5ec6-9aaa-d3a25323eba0:adult:lateral",
+    "scientificName": "Lactoria cornuta",
+    "commonName": "Longhorn cowfish",
+    "master": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/native.png",
+    "nativeSHA256": "11e2243051475f6f733a9877cec493fc8f6acefee8458c37abc6756f893a6978",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Horns intact. Check posterior spine overlap and caudal length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+    "generationSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380",
+    "origin": "Reports/IllustrationReview/CX-008/092/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0/generation.json",
+    "originSHA256": "dd1df43a4645989b30e6bcb613fbc372347089f9e9edc5d6623ab30ed8f5a380"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "877b517f9b8d9a5618bf2f15e0ca189dffc3a3990394a8fd797a67495892f86a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/d4cb40c3-a271-5ec6-9aaa-d3a25323eba0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12148,
+  "format": "webp",
+  "sha256": "d1c951ffc8f6eeae9baefce01d9cd543af749ad98d836ae429bb74892855aa79",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          244,
+          121
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.90625,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          15,
+          242,
+          112
+        ],
+        "margins": [
+          14,
+          15,
+          14,
+          27
+        ],
+        "occupancy": [
+          0.890625,
+          0.697841726618705
+        ],
+        "centerOffset": [
+          0.0,
+          -6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          241,
+          111
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          28
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6906474820143885
+        ],
+        "centerOffset": [
+          0.0,
+          -6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 32,
+    "enclosedTransparent": 558,
+    "faint": 827,
+    "possibleMatte": 123
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.2796,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:50:48.804594+00:00"
+}
