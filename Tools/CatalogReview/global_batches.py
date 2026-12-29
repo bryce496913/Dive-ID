@@ -367,13 +367,19 @@ def record(manifest_sha256, reviewer, decision_text, outcome, review_date=None, 
     return path, overlay
 
 
-def approved_reviews(records, root=BATCHES):
-    """{speciesID: review} for records an approval still covers, and a report of what was withheld."""
+def approved_reviews(records, root=BATCHES, corrected=None):
+    """{speciesID: review} for records an approval still covers, and a report of what was withheld.
+
+    `corrected` (AppliedCorrections.json) is only for reading a published pack: a record whose
+    content is exactly a recorded correction of approved content counts as that content."""
     manifests, overlays = load_manifests(root), load_overlays(root)
     for key, (path, _) in overlays.items():
         if key not in manifests:
             raise ReviewError(f"{path}: decision for an unknown manifest {key}")
     current = {r["id"]: content_fingerprint(r) for r in records}
+    for species_id, item in (corrected or {}).items():
+        if current.get(species_id) == item["corrected"]:
+            current[species_id] = item["approved"]
     reviews, report = {}, {"approvedBatches": [], "pendingBatches": [], "rejectedBatches": [], "supersededBatches": [], "staleRecords": []}
     # Every approval ever recorded, superseded or not: overlays are never removed, so this only rises.
     report["approvalsRecorded"] = sum(overlay["decision"] == "approved" for _, overlay in overlays.values())

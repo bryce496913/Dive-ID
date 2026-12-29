@@ -20,7 +20,7 @@ All 4,798 species, trait by trait. Made by `Tools/Identification/color_coverage.
 | Eye colour or a marking through it | 528 | 530 | 4,798 | 11% | 457 | 70 | 3 | 0 | 5 | 4,263 | 0 |
 | Back colour | 464 | 468 | 4,798 | 10% | 437 | 24 | 7 | 0 | 52 | 4,278 | 0 |
 | Belly colour | 542 | 551 | 4,798 | 11% | 530 | 16 | 5 | 0 | 58 | 4,189 | 0 |
-| Tail colour | 812 | 809 | 4,481 | 18% | 537 | 262 | 10 | 0 | 61 | 3,611 | 317 |
+| Tail colour | 812 | 810 | 4,481 | 18% | 538 | 262 | 10 | 0 | 61 | 3,610 | 317 |
 | Tail base colour | 92 | 92 | 4,481 | 2% | 71 | 20 | 1 | 0 | 8 | 4,381 | 317 |
 | Dorsal fin colour | 829 | 828 | 4,481 | 18% | 645 | 166 | 17 | 0 | 69 | 3,584 | 317 |
 | Pectoral fin colour | 614 | 612 | 4,481 | 14% | 484 | 122 | 6 | 0 | 40 | 3,829 | 317 |
@@ -49,7 +49,7 @@ The part, the edge mark, the pattern and the form a colour is recorded with alre
 | Transition | 1,438 |
 | Variant-dependent | 1,178 |
 | Localized | 1,088 |
-| Tail | 1,035 |
+| Tail | 1,036 |
 | Margin | 764 |
 | Unspecified | 128 |
 
@@ -80,7 +80,7 @@ Species with the trait, of those it applies to.
 
 | Family | Species | Body | Tail | Any fin | Head | Markings |
 |---|---:|---:|---:|---:|---:|---:|
-| Labridae | 546 | 184/546 | 82/546 | 114/546 | 65/546 | 361/546 |
+| Labridae | 546 | 184/546 | 83/546 | 114/546 | 65/546 | 361/546 |
 | Gobiidae | 472 | 208/472 | 17/472 | 49/472 | 21/472 | 306/472 |
 | Pomacentridae | 359 | 216/359 | 91/359 | 106/359 | 54/359 | 285/359 |
 | Blenniidae | 322 | 95/322 | 15/322 | 23/322 | 21/322 | 201/322 |

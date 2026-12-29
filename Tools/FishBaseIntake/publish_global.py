@@ -19,6 +19,9 @@ DiveID/Resources/IdentificationPacks/Global/Creatures.json and its PackManifest.
   builds expose only verified records, and only from packs whose definition is
   `availableInRelease`; Global is not (GlobalRegion.swift), so approvals alone never
   put it in Release.
+- Corrections (Data/GlobalMarine/Corrections.json) are laid over the records last, after the
+  approvals are matched, so the drafts and the approval records stay as they were
+  (corrections.py). Each set raises the pack version by one.
 - No record gets an image: every `bundledImage` is null (owner decision, CC-002A,
   2026-12-26). The approved photos are in archive/legacy-species-images/ and their
   approvals stay on record, but publishing no longer applies them. Illustrations never
@@ -39,7 +42,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
+sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent / "CatalogReview"))
+import corrections  # noqa: E402
 import catalogue_validation  # noqa: E402
 import global_batches  # noqa: E402
 import paired_write  # noqa: E402
@@ -50,7 +55,7 @@ CARIBBEAN = REPO / "DiveIDTests/Fixtures/IdentificationPacks/Caribbean/Creatures
 CARIBBEAN_REVIEW = {"status": "draft", "reviewDate": None, "verifiedBy": None,
                     "reviewerNotes": "Caribbean pack record (field-guide text), carried into Global unchanged; "
                                      "awaiting Global batch review."}
-PACK_VERSION = 3  # 1 was the empty placeholder, 3 removed the species photos; each approved batch adds 1
+PACK_VERSION = 3  # 1 was the empty placeholder, 3 removed the species photos; each approved batch and correction set adds 1
 
 
 def carried_caribbean(drafts, caribbean):
@@ -170,7 +175,7 @@ def require_no_images(records):
         raise SystemExit(f"{len(found)} records have an image, first {found[0]}: species images are retired (CC-002A)")
 
 
-def manifest_for(records, template, approved_batches=0):
+def manifest_for(records, template, approved_batches=0, correction_sets=0):
     """Counts come from the records. The pack is named "Global" even while it holds drafts
     (Bryce, 2026-10-23): Release lists only its approved records, and the description
     gives the approved count until every record is publication-eligible. The version
@@ -180,7 +185,7 @@ def manifest_for(records, template, approved_batches=0):
     eligible = sum(r["review"]["status"] == "verified" and bool(r["categories"]) for r in records)
     complete = bool(records) and eligible == len(records)
     manifest = dict(template)
-    manifest.update({"packVersion": PACK_VERSION + approved_batches, "speciesCount": len(records), "includedRecordCount": len(records),
+    manifest.update({"packVersion": PACK_VERSION + approved_batches + correction_sets, "speciesCount": len(records), "includedRecordCount": len(records),
                      "humanReviewedRecordCount": reviewed, "publicationEligibleRecordCount": eligible,
                      "displayName": "Global",
                      "shortDescription": "Worldwide catalogue from FishBase and SeaLifeBase" if complete else
@@ -208,6 +213,7 @@ def main(argv=None):
     parser.add_argument("--staging", default=REPO / "Data/GlobalMarine/FishBase")
     parser.add_argument("--pack", default=PACK)
     parser.add_argument("--batches", default=global_batches.BATCHES)
+    parser.add_argument("--corrections", default=corrections.CORRECTIONS)
     parser.add_argument("--caribbean", default=CARIBBEAN, help="the bundled Caribbean pack's Creatures.json")
     args = parser.parse_args(argv)
     staging, pack = Path(args.staging), Path(args.pack)
@@ -216,15 +222,23 @@ def main(argv=None):
     risk = json.loads((staging / "RiskReport.json").read_text())["records"]
     records, excluded, dropped = compose(drafts, risk)
     reviews, review_report = apply_reviews(records, Path(args.batches))
+    correction_sets = corrections.load(args.corrections)
+    before = corrections.fingerprints(records)
+    corrected = corrections.apply(records, correction_sets)
     require_no_images(records)
-    manifest = manifest_for(records, json.loads((pack / "PackManifest.json").read_text()), review_report["approvalsRecorded"])
+    manifest = manifest_for(records, json.loads((pack / "PackManifest.json").read_text()), review_report["approvalsRecorded"],
+                            len(correction_sets))
     catalogue_validation.validate_catalogue(records, manifest, pack)  # raises on any error; pack files not written
     action = write_pack(pack, creatures_text(records), json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
     applied = Path(args.batches) / "AppliedApprovals.json"
     if not applied.exists() or applied.read_text() != applied_approvals_text(reviews, review_report):
         applied.write_text(applied_approvals_text(reviews, review_report))
+    applied = Path(args.batches) / "AppliedCorrections.json"
+    text = corrections.applied_text(correction_sets, before, corrections.fingerprints(records))
+    if not applied.exists() or applied.read_text() != text:
+        applied.write_text(text)
     print(json.dumps({"records": len(records), "excludedMissingRequired": excluded, "droppedSimilarSpeciesReferences": dropped,
-                      "verifiedByBatchReview": len(reviews), "batchReview": review_report,
+                      "verifiedByBatchReview": len(reviews), "corrected": len(corrected), "batchReview": review_report,
                       "pack": action}, indent=2))
     return 0
 
