@@ -20,7 +20,7 @@ approved image. Photo identification is off in Release.
 
 ## Codex: visual assets
 
-[CX-005B](handovers/codex/CX-005B.md) presentation closed by D-CX-05. [CX-008](handovers/codex/CX-008-073.md) underway, 492 new candidates through batch 073 with 23 research holds in 073. Release holds remain.
+[CX-005B](handovers/codex/CX-005B.md) presentation closed by D-CX-05. [CX-008](handovers/codex/CX-008-074.md) underway, 498 new candidates through batch 074 with 19 research holds in 074. Release holds remain.
 
 [CX-006](handovers/codex/CX-006.md) offline processing complete. All 20
 processed, 188 trial files verified, none approved. CC-004A device results,

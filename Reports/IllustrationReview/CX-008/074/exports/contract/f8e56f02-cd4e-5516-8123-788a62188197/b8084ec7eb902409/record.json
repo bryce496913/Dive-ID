@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f8e56f02-cd4e-5516-8123-788a62188197",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f8e56f02-cd4e-5516-8123-788a62188197",
+    "assetID": "illus:f8e56f02-cd4e-5516-8123-788a62188197:adult:lateral",
+    "scientificName": "Doryrhamphus janssi",
+    "commonName": "Janss' pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/r2/native.png",
+    "nativeSHA256": "5e28ea018b493dd9d99ff393a4e6c4e3a53ea6374e74247605d698336efe847f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Broader fan now distinct. Check possible oversizing, white patches and posterior fin positions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/r2/generation.json",
+    "generationSHA256": "3e3c80259bee4c6d1e97ecba143cce220260e3222a466faaff38f460887aa187",
+    "origin": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/r2/generation.json",
+    "originSHA256": "3e3c80259bee4c6d1e97ecba143cce220260e3222a466faaff38f460887aa187"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b8084ec7eb9024097324dee29bcdd970c6c092f91e6346b3347591c5b6f8bd26",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      43,
+      37,
+      2140,
+      674
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 375,
+  "path": "display/f8e56f02-cd4e-5516-8123-788a62188197-illus-adult-lateral-r2.webp",
+  "bytes": 30864,
+  "format": "webp",
+  "sha256": "27eef38ec89cced7e12a514d6013ae6eeccde0a6dfdaa6e49fe1e8107013e18c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          70,
+          978,
+          313
+        ],
+        "margins": [
+          45,
+          70,
+          46,
+          62
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.648
+        ],
+        "centerOffset": [
+          -0.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          48,
+          141,
+          975,
+          240
+        ],
+        "margins": [
+          48,
+          141,
+          49,
+          135
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.264
+        ],
+        "centerOffset": [
+          -0.5,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          142,
+          974,
+          239
+        ],
+        "margins": [
+          48,
+          142,
+          50,
+          136
+        ],
+        "occupancy": [
+          0.904296875,
+          0.25866666666666666
+        ],
+        "centerOffset": [
+          -1.0,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 132,
+    "outsideLargest": 805,
+    "enclosedTransparent": 1415,
+    "faint": 3505,
+    "possibleMatte": 1985
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4107,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:23:03.800672+00:00"
+}

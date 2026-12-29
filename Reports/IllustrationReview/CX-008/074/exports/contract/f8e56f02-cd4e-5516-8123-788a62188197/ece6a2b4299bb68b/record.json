@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f8e56f02-cd4e-5516-8123-788a62188197",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f8e56f02-cd4e-5516-8123-788a62188197",
+    "assetID": "illus:f8e56f02-cd4e-5516-8123-788a62188197:adult:lateral",
+    "scientificName": "Doryrhamphus janssi",
+    "commonName": "Janss' pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/native.png",
+    "nativeSHA256": "6031f3d95770211b6ddf6a3822e8cadb39e49c72ab1fd2e402dff1cf42e9f243",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail appears too narrow versus observation. Check dorsal and anal position."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/generation.json",
+    "generationSHA256": "8bbc26bac6d657a81103f5e4529ae44e39fc309d2562274e7501c4214b3d395e",
+    "origin": "Reports/IllustrationReview/CX-008/074/f8e56f02-cd4e-5516-8123-788a62188197/generation.json",
+    "originSHA256": "8bbc26bac6d657a81103f5e4529ae44e39fc309d2562274e7501c4214b3d395e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ece6a2b4299bb68b8bede99ec61850d4efd5b40b8699148f21502d3f741e1d8f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      33,
+      22,
+      2156,
+      692
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 97,
+  "path": "thumbnails/f8e56f02-cd4e-5516-8123-788a62188197-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 4032,
+  "format": "webp",
+  "sha256": "6913f4887d3d59f677149df2c995fa88a4b8799b62c2e732cc8695f6a2cff739",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          22,
+          245,
+          76
+        ],
+        "margins": [
+          10,
+          22,
+          11,
+          21
+        ],
+        "occupancy": [
+          0.91796875,
+          0.5567010309278351
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          39,
+          243,
+          56
+        ],
+        "margins": [
+          12,
+          39,
+          13,
+          41
+        ],
+        "occupancy": [
+          0.90234375,
+          0.17525773195876287
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          40,
+          242,
+          55
+        ],
+        "margins": [
+          13,
+          40,
+          14,
+          42
+        ],
+        "occupancy": [
+          0.89453125,
+          0.15463917525773196
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 194,
+    "enclosedTransparent": 79,
+    "faint": 546,
+    "possibleMatte": 191
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2886,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:21:35.770709+00:00"
+}

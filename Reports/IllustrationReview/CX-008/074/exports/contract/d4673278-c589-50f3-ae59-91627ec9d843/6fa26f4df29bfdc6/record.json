@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d4673278-c589-50f3-ae59-91627ec9d843",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d4673278-c589-50f3-ae59-91627ec9d843",
+    "assetID": "illus:d4673278-c589-50f3-ae59-91627ec9d843:adult:lateral",
+    "scientificName": "Doryrhamphus excisus",
+    "commonName": "Bluestripe pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/d4673278-c589-50f3-ae59-91627ec9d843/native.png",
+    "nativeSHA256": "db51034e903931e6a58198c35edecbd6f558dc5c051fa2d6c89fd481e656ff23",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot count, rounded versus truncate tail and posterior dorsal placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/d4673278-c589-50f3-ae59-91627ec9d843/generation.json",
+    "generationSHA256": "5d6c012ccb43f0700e19bf05064c5e2d5339198a37d18cb02ac5c65b578827f2",
+    "origin": "Reports/IllustrationReview/CX-008/074/d4673278-c589-50f3-ae59-91627ec9d843/generation.json",
+    "originSHA256": "5d6c012ccb43f0700e19bf05064c5e2d5339198a37d18cb02ac5c65b578827f2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6fa26f4df29bfdc6fa7c8a82af543dab9838fd56894978124f74fc0e3024932e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      41,
+      17,
+      2158,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 404,
+  "path": "display/d4673278-c589-50f3-ae59-91627ec9d843-illus-adult-lateral-r1.webp",
+  "bytes": 39190,
+  "format": "webp",
+  "sha256": "b7b07aa48b5ebf77b8f6eac91748c904a37acf4b49cfb043579f68ca17309408",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          336
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          68
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.7178217821782178
+        ],
+        "centerOffset": [
+          -3.5,
+          -11.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          48,
+          142,
+          968,
+          260
+        ],
+        "margins": [
+          48,
+          142,
+          56,
+          144
+        ],
+        "occupancy": [
+          0.8984375,
+          0.29207920792079206
+        ],
+        "centerOffset": [
+          -4.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          142,
+          967,
+          260
+        ],
+        "margins": [
+          48,
+          142,
+          57,
+          144
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.29207920792079206
+        ],
+        "centerOffset": [
+          -4.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 176,
+    "outsideLargest": 909,
+    "enclosedTransparent": 1648,
+    "faint": 4678,
+    "possibleMatte": 1628
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5064,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:21:35.480417+00:00"
+}
