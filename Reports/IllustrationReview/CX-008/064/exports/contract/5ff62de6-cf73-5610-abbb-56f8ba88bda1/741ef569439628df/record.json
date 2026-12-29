@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5ff62de6-cf73-5610-abbb-56f8ba88bda1",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5ff62de6-cf73-5610-abbb-56f8ba88bda1",
+    "assetID": "illus:5ff62de6-cf73-5610-abbb-56f8ba88bda1:adult:lateral",
+    "scientificName": "Amblygobius nocturnus",
+    "commonName": "Nocturn goby",
+    "master": "Reports/IllustrationReview/CX-008/064/5ff62de6-cf73-5610-abbb-56f8ba88bda1/native.png",
+    "nativeSHA256": "7b9335d65fdb0f38824f26f6dd764b358c1d43a01c4b58f8881cc8cb1f62bc80",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Eye stripe and dorsal dots present. Hold for caudal shape reconciliation. Catalogue says pointed but image has concave margin between pointed lobes and archived tail is faint."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/064/5ff62de6-cf73-5610-abbb-56f8ba88bda1/generation.json",
+    "generationSHA256": "250197c7b893ca1f9a4d1114503960b8dc109c9b2c1c6989201bc17f08ca0baf",
+    "origin": "Reports/IllustrationReview/CX-008/064/5ff62de6-cf73-5610-abbb-56f8ba88bda1/generation.json",
+    "originSHA256": "250197c7b893ca1f9a4d1114503960b8dc109c9b2c1c6989201bc17f08ca0baf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "741ef569439628df9da0b838872e2376300d2a0ce0e7b739ceebb56c8390556c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/5ff62de6-cf73-5610-abbb-56f8ba88bda1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8464,
+  "format": "webp",
+  "sha256": "948e54a3673d01d2900168de5664ab7e9799461419c67428a270427327f39778",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          242,
+          80
+        ],
+        "margins": [
+          14,
+          12,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.890625,
+          0.6732673267326733
+        ],
+        "centerOffset": [
+          0.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          19,
+          240,
+          78
+        ],
+        "margins": [
+          18,
+          19,
+          16,
+          23
+        ],
+        "occupancy": [
+          0.8671875,
+          0.5841584158415841
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          20,
+          239,
+          77
+        ],
+        "margins": [
+          19,
+          20,
+          17,
+          24
+        ],
+        "occupancy": [
+          0.859375,
+          0.5643564356435643
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 22,
+    "enclosedTransparent": 375,
+    "faint": 564,
+    "possibleMatte": 209
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5128,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:07:10.080164+00:00"
+}
