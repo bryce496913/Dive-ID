@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7f2c6af2-7990-55a2-9ae9-995aad503f38",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7f2c6af2-7990-55a2-9ae9-995aad503f38",
+    "assetID": "illus:7f2c6af2-7990-55a2-9ae9-995aad503f38:adult:lateral",
+    "scientificName": "Holocentrus adscensionis",
+    "commonName": "Squirrelfish",
+    "master": "Reports/IllustrationReview/CX-008/084/7f2c6af2-7990-55a2-9ae9-995aad503f38/native.png",
+    "nativeSHA256": "a8c249dade2fa5e6df4f576f29a6a93d8aaefed286b17731dc777a47f22a4600",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe count and length of gill and anal spines."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/084/7f2c6af2-7990-55a2-9ae9-995aad503f38/generation.json",
+    "generationSHA256": "21c07ae4c7a0cd0ed7f1470150ef436f5251890c436df2e4c2dae78d0c120876",
+    "origin": "Reports/IllustrationReview/CX-008/084/7f2c6af2-7990-55a2-9ae9-995aad503f38/generation.json",
+    "originSHA256": "21c07ae4c7a0cd0ed7f1470150ef436f5251890c436df2e4c2dae78d0c120876"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7c14b9182ec7226accb9880862c87ef40be3c131460062d2ce1ab2f68de6c68f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/7f2c6af2-7990-55a2-9ae9-995aad503f38-illus-adult-lateral-r1.webp",
+  "bytes": 153056,
+  "format": "webp",
+  "sha256": "09b40d72a29474f855a575f6398738716bae82b6206b302aa2845aa185a2f46f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          52,
+          966,
+          499
+        ],
+        "margins": [
+          60,
+          52,
+          58,
+          59
+        ],
+        "occupancy": [
+          0.884765625,
+          0.8010752688172043
+        ],
+        "centerOffset": [
+          1.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          61,
+          53,
+          965,
+          498
+        ],
+        "margins": [
+          61,
+          53,
+          59,
+          60
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7974910394265233
+        ],
+        "centerOffset": [
+          1.0,
+          -3.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 605,
+    "outsideLargest": 6501,
+    "enclosedTransparent": 2946,
+    "faint": 15902,
+    "possibleMatte": 7397
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7311,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:20:32.200355+00:00"
+}

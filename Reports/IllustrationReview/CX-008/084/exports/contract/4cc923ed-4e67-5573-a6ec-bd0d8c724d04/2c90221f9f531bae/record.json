@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4cc923ed-4e67-5573-a6ec-bd0d8c724d04",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4cc923ed-4e67-5573-a6ec-bd0d8c724d04",
+    "assetID": "illus:4cc923ed-4e67-5573-a6ec-bd0d8c724d04:adult:lateral",
+    "scientificName": "Myripristis adusta",
+    "commonName": "Shadowfin soldierfish",
+    "master": "Reports/IllustrationReview/CX-008/084/4cc923ed-4e67-5573-a6ec-bd0d8c724d04/native.png",
+    "nativeSHA256": "b93909eda6171ad27dcee2d60358b99df8dbf45898364cc137d89f52a80b7d23",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail edge band order and scale contrast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/084/4cc923ed-4e67-5573-a6ec-bd0d8c724d04/generation.json",
+    "generationSHA256": "0f2f81bf27465829cde19763f0aed1f52a77048ec5f354cf41be44abd6b27f1a",
+    "origin": "Reports/IllustrationReview/CX-008/084/4cc923ed-4e67-5573-a6ec-bd0d8c724d04/generation.json",
+    "originSHA256": "0f2f81bf27465829cde19763f0aed1f52a77048ec5f354cf41be44abd6b27f1a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2c90221f9f531bae413595b0a95b9b0a262384eb2a69946575ec9c8515d237b7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/4cc923ed-4e67-5573-a6ec-bd0d8c724d04-illus-adult-lateral-r1.webp",
+  "bytes": 139780,
+  "format": "webp",
+  "sha256": "4ca660cd9b365ddd860f213ab9019cfc96d7e974eb22e2c42b3369b01ee077da",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          50,
+          976,
+          511
+        ],
+        "margins": [
+          70,
+          50,
+          48,
+          52
+        ],
+        "occupancy": [
+          0.884765625,
+          0.8188277087033747
+        ],
+        "centerOffset": [
+          11.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          50,
+          975,
+          511
+        ],
+        "margins": [
+          71,
+          50,
+          49,
+          52
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8188277087033747
+        ],
+        "centerOffset": [
+          11.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 137,
+    "outsideLargest": 386,
+    "enclosedTransparent": 2198,
+    "faint": 5854,
+    "possibleMatte": 2789
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4088,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:20:32.537713+00:00"
+}
