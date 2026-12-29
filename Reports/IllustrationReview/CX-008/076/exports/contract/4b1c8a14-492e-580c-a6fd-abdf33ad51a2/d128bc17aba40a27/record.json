@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4b1c8a14-492e-580c-a6fd-abdf33ad51a2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b1c8a14-492e-580c-a6fd-abdf33ad51a2",
+    "assetID": "illus:4b1c8a14-492e-580c-a6fd-abdf33ad51a2:adult:lateral",
+    "scientificName": "Pseudanthias pleurotaenia",
+    "commonName": "Square-spot fairy basslet",
+    "master": "Reports/IllustrationReview/CX-008/076/4b1c8a14-492e-580c-a6fd-abdf33ad51a2/native.png",
+    "nativeSHA256": "67e63fd19666fa3d60c30c13d0487cfa0cf952a5779e39a84adef8eac51ce060",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check patch height and pelvic filament length in male phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/076/4b1c8a14-492e-580c-a6fd-abdf33ad51a2/generation.json",
+    "generationSHA256": "f9f7cfade21cae58aceb65c91bfc6ff1f2326dd32a47accea2fafafb96d4e836",
+    "origin": "Reports/IllustrationReview/CX-008/076/4b1c8a14-492e-580c-a6fd-abdf33ad51a2/generation.json",
+    "originSHA256": "f9f7cfade21cae58aceb65c91bfc6ff1f2326dd32a47accea2fafafb96d4e836"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d128bc17aba40a2748b47b3d00db6fd63284d249cd32f31c317f9fd0390046f7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      14,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/4b1c8a14-492e-580c-a6fd-abdf33ad51a2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11946,
+  "format": "webp",
+  "sha256": "8570056d28a315b69d0ca82e3bfeab87080287dd9e078900b2cb2010680ad19f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          244,
+          127
+        ],
+        "margins": [
+          18,
+          10,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.841726618705036
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          12,
+          242,
+          126
+        ],
+        "margins": [
+          20,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          13,
+          239,
+          123
+        ],
+        "margins": [
+          20,
+          13,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 144,
+    "enclosedTransparent": 545,
+    "faint": 974,
+    "possibleMatte": 204
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8101,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:44:47.299124+00:00"
+}

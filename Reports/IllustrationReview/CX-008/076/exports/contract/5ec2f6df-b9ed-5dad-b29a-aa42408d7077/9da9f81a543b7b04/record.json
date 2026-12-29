@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5ec2f6df-b9ed-5dad-b29a-aa42408d7077",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5ec2f6df-b9ed-5dad-b29a-aa42408d7077",
+    "assetID": "illus:5ec2f6df-b9ed-5dad-b29a-aa42408d7077:adult:lateral",
+    "scientificName": "Mirolabrichthys evansi",
+    "commonName": "Yellowback anthias",
+    "master": "Reports/IllustrationReview/CX-008/076/5ec2f6df-b9ed-5dad-b29a-aa42408d7077/native.png",
+    "nativeSHA256": "9d21bc8111656d6c9e49cb9bd83a4fbfef75a3702a2dba5356f893f0896bcba7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow boundary and length of caudal tips against unobscured fish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/076/5ec2f6df-b9ed-5dad-b29a-aa42408d7077/generation.json",
+    "generationSHA256": "8c1af6da6d0b4acf9472645a910e6e05f869133e893bd452d746e64e2b8f724a",
+    "origin": "Reports/IllustrationReview/CX-008/076/5ec2f6df-b9ed-5dad-b29a-aa42408d7077/generation.json",
+    "originSHA256": "8c1af6da6d0b4acf9472645a910e6e05f869133e893bd452d746e64e2b8f724a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9da9f81a543b7b043198bf62eeb95b4fddafac3336b2a36ec8406ca038056d6e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/5ec2f6df-b9ed-5dad-b29a-aa42408d7077-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10150,
+  "format": "webp",
+  "sha256": "e24ff666c8a6fc32a06a92a1bb09815fda662bc2965231e2965dcd1f18b56e7b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          244,
+          122
+        ],
+        "margins": [
+          16,
+          14,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.890625,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          22,
+          242,
+          117
+        ],
+        "margins": [
+          18,
+          22,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.875,
+          0.6834532374100719
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          24,
+          239,
+          116
+        ],
+        "margins": [
+          18,
+          24,
+          17,
+          23
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6618705035971223
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 135,
+    "enclosedTransparent": 506,
+    "faint": 845,
+    "possibleMatte": 225
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0069,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:44:46.653753+00:00"
+}
