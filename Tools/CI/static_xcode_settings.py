@@ -70,6 +70,9 @@ def check_pilot(text, owners):
     """The pilot folder is one entry in the app's resources, which every configuration but Debug excludes by name."""
     if len(re.findall(r'isa = PBXFileReference;[^\n]*PilotIllustrations', text)) != 1 or f'name = {PILOT_FOLDER};' not in text:
         raise ValueError(f'expected one reference to the pilot folder, named {PILOT_FOLDER}')
+    # The production records, the working files or one candidate added on its own would reach every build.
+    if len(re.findall(r'SpeciesIllustrations|IllustrationReview', text)) != 1 or text.count('PBXShellScriptBuildPhase'):
+        raise ValueError(f'only {PILOT_FOLDER} may come from the illustration folders, and no build script may copy files')
     for configuration in CONFIGURATIONS:
         excluded = PILOT_FOLDER in resolve(owners, APP_TARGET, configuration).get('EXCLUDED_SOURCE_FILE_NAMES', '').split()
         if excluded == (configuration == 'Debug'):
