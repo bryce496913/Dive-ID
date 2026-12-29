@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d4c7bcc6-3eb1-52ad-ab41-ae92a9598381",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d4c7bcc6-3eb1-52ad-ab41-ae92a9598381",
+    "assetID": "illus:d4c7bcc6-3eb1-52ad-ab41-ae92a9598381:adult:lateral",
+    "scientificName": "Selar boops",
+    "commonName": "Oxeye scad",
+    "master": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/native.png",
+    "nativeSHA256": "68f9c05300ba15cfdddff72ee8fb376f77fb1c72174ff30886d5c964a51c3674",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check eye size and posterior scutes versus bigeye scad."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/generation.json",
+    "generationSHA256": "7bd302877e7ed3917db7635360c5bd98ec1ea8b356ae4f1128e3dc7e18e55bf3",
+    "origin": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/generation.json",
+    "originSHA256": "7bd302877e7ed3917db7635360c5bd98ec1ea8b356ae4f1128e3dc7e18e55bf3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2a07d36cd57112a9c620fc4ab3fb74c58c50796169889a2bde01cf57cb895c7f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1747,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10330,
+  "format": "webp",
+  "sha256": "5527cf68d8b164357f7b29e2b05a17a65a18f03011e2480a124ac48da50bdf62",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          23,
+          246,
+          115
+        ],
+        "margins": [
+          14,
+          23,
+          10,
+          25
+        ],
+        "occupancy": [
+          0.90625,
+          0.6571428571428571
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          25,
+          244,
+          113
+        ],
+        "margins": [
+          16,
+          25,
+          12,
+          27
+        ],
+        "occupancy": [
+          0.890625,
+          0.6285714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          27,
+          244,
+          112
+        ],
+        "margins": [
+          17,
+          27,
+          12,
+          28
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6071428571428571
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 39,
+    "enclosedTransparent": 475,
+    "faint": 671,
+    "possibleMatte": 196
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9139,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:03:54.525105+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+    "assetID": "illus:987b3653-d83f-54a0-afcf-0b48c75c635e:adult:lateral",
+    "scientificName": "Odonus niger",
+    "commonName": "Red-toothed triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/native.png",
+    "nativeSHA256": "1741408f821cad3f38cb9eb10156824ca1d122143d0b5bf5e167eac95ab1eb5e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify tooth colour, cheek lines and soft fin tips at frame edges."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/generation.json",
+    "generationSHA256": "1d52d28da7babd98539c6feb1b4bc5f0fbf0ad2b46f850c048e77313142b5e5c",
+    "origin": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/generation.json",
+    "originSHA256": "1d52d28da7babd98539c6feb1b4bc5f0fbf0ad2b46f850c048e77313142b5e5c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fde3275e0d8b598055a44cae1a773d7c11e62ef12367fc3ee617d43a6d499ce2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/987b3653-d83f-54a0-afcf-0b48c75c635e-illus-adult-lateral-r1.webp",
+  "bytes": 111124,
+  "format": "webp",
+  "sha256": "0d9440e09ed902140189f3fe83165a6e81617c74383f72a682408080ecccd04c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          50,
+          968,
+          508
+        ],
+        "margins": [
+          79,
+          50,
+          56,
+          50
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.8207885304659498
+        ],
+        "centerOffset": [
+          11.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          50,
+          964,
+          507
+        ],
+        "margins": [
+          80,
+          50,
+          60,
+          51
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8189964157706093
+        ],
+        "centerOffset": [
+          10.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 970,
+    "outsideLargest": 14860,
+    "enclosedTransparent": 2992,
+    "faint": 20845,
+    "possibleMatte": 16314
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8346,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:50:00.388725+00:00"
+}

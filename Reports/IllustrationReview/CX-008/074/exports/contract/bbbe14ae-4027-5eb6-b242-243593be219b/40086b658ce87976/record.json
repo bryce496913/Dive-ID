@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "bbbe14ae-4027-5eb6-b242-243593be219b",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bbbe14ae-4027-5eb6-b242-243593be219b",
+    "assetID": "illus:bbbe14ae-4027-5eb6-b242-243593be219b:adult:lateral",
+    "scientificName": "Dunckerocampus multiannulatus",
+    "commonName": "Many-banded pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/bbbe14ae-4027-5eb6-b242-243593be219b/native.png",
+    "nativeSHA256": "836755667db0bc13e136b05f4f9981722ecc7f4ff83e9c83a90ed09de30f5a35",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check count of bands, dorsal origin and rear taper against other ringed species."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/bbbe14ae-4027-5eb6-b242-243593be219b/generation.json",
+    "generationSHA256": "87dac9d09332f4602d21b82a9a59c618923e65f51700e97bcff8a46d0a56856b",
+    "origin": "Reports/IllustrationReview/CX-008/074/bbbe14ae-4027-5eb6-b242-243593be219b/generation.json",
+    "originSHA256": "87dac9d09332f4602d21b82a9a59c618923e65f51700e97bcff8a46d0a56856b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "40086b658ce87976def75032dc041cfb46b355410cbcbf2ff629cca9bb28629e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2142,
+      698
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/bbbe14ae-4027-5eb6-b242-243593be219b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5044,
+  "format": "webp",
+  "sha256": "5f289b44b12bbf0d20f4c53e3761791709557d6d24c5363d94fb68d7e1d689c1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          31,
+          245,
+          76
+        ],
+        "margins": [
+          14,
+          31,
+          11,
+          23
+        ],
+        "occupancy": [
+          0.90234375,
+          0.45454545454545453
+        ],
+        "centerOffset": [
+          1.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          41,
+          243,
+          58
+        ],
+        "margins": [
+          16,
+          41,
+          13,
+          41
+        ],
+        "occupancy": [
+          0.88671875,
+          0.1717171717171717
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          42,
+          243,
+          58
+        ],
+        "margins": [
+          17,
+          42,
+          13,
+          41
+        ],
+        "occupancy": [
+          0.8828125,
+          0.16161616161616163
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 149,
+    "enclosedTransparent": 195,
+    "faint": 506,
+    "possibleMatte": 123
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5212,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:21:36.498129+00:00"
+}

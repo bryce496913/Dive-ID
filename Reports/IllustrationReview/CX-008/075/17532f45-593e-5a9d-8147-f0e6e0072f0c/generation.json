@@ -1,0 +1,77 @@
+{
+  "speciesId": "17532f45-593e-5a9d-8147-f0e6e0072f0c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/f7c796ba-9c90-51d6-b1c3-1553c14b0e8e-illus-adult-lateral-r1.webp",
+      "sha256": "d350f910311db0285c16d565584caeed6097f169995b5624222fa997308a2048"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5402",
+    "inaturalist:photo:708376499"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAbantennarius coccineus (Scarlet frogfish), 17532f45-593e-5a9d-8147-f0e6e0072f0c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Antennariidae (frogfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 10–75 m.\n\nG — Biology\nadult. Compact high-backed ochre and rusty brown mottled frogfish, granular skin, dark lateral blotches, small high eye, upturned mouth. Fine short fishing rod with tiny pale terminal lure above forehead, separate fleshy dorsal spines before scalloped soft dorsal. Elbowed supporting pectoral and forward pelvic, striped amber fan tail with nearly straight edge. Avoid pilot ocellus. Dorsal fin: 3 spines, 12–13 soft rays. Anal fin: 7 soft rays\nCompare against compare gape and limb-like fins. Prevent fabricated lure and added legs. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nsquare, lateral, left, crouched. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "30b61cea01e73b57a49940ff9231315ba8477d2da7e3903a6a43d40ce5b4d58f",
+  "appearanceSHA256": "2aa9deaedc698cabe9dc73df9c8c8071db95ae4c771b7c78c27cbaf67194f552",
+  "identitySHA256": "07a5bca42e287029927b69b30b63a2cac3a22ac9210b80645c8e97cfa5a6ca5f",
+  "promptSHA256": "e0f3e6ab72243f11fe3413899a538452fc7e927f5059e666125441d9cd0f2313",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here.",
+    "updated_scientific_name: First listed as Antennanius coccineus."
+  ],
+  "study": {
+    "speciesId": "17532f45-593e-5a9d-8147-f0e6e0072f0c",
+    "scientificName": "Abantennarius coccineus",
+    "commonName": "Scarlet frogfish",
+    "group": "irregular",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Compact high-backed ochre and rusty brown mottled frogfish, granular skin, dark lateral blotches, small high eye, upturned mouth. Fine short fishing rod with tiny pale terminal lure above forehead, separate fleshy dorsal spines before scalloped soft dorsal. Elbowed supporting pectoral and forward pelvic, striped amber fan tail with nearly straight edge. Avoid pilot ocellus. Dorsal fin: 3 spines, 12–13 soft rays. Anal fin: 7 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5402",
+      "inaturalist:photo:708376499"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/f7c796ba-9c90-51d6-b1c3-1553c14b0e8e-illus-adult-lateral-r1.webp",
+      "sha256": "d350f910311db0285c16d565584caeed6097f169995b5624222fa997308a2048",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "irregular"
+    }
+  },
+  "group": "irregular",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/17532f45-593e-5a9d-8147-f0e6e0072f0c-inat-708376499.jpg",
+  "photoSHA256": "7bc122ef1ac4e69989de88df1f827b11d97fe31c79c1ab3df8b4c11e43f3ac06",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/075/17532f45-593e-5a9d-8147-f0e6e0072f0c/native.png",
+    "sha256": "701e3dc6f89fad44ac28cab04e53a144c3588de7f856e7a17c89dcc499ffd383"
+  }
+}

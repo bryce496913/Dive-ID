@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "72fd34a5-3577-51a4-987e-d99c8c6d8ae5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72fd34a5-3577-51a4-987e-d99c8c6d8ae5",
+    "assetID": "illus:72fd34a5-3577-51a4-987e-d99c8c6d8ae5:adult:lateral",
+    "scientificName": "Pyronotanthias flavoguttatus",
+    "commonName": "Yellow-spotted anthias",
+    "master": "Reports/IllustrationReview/CX-008/076/72fd34a5-3577-51a4-987e-d99c8c6d8ae5/native.png",
+    "nativeSHA256": "2f642352842733aecafab54aa16a38a1feb8ad3d6ccbb9ce3afb606b6739f0a8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check regularity and saturation of spots and saddles against separate adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/076/72fd34a5-3577-51a4-987e-d99c8c6d8ae5/generation.json",
+    "generationSHA256": "3b7d53768884ae3ac0f5a089952bf07b7f6f8b523f1ff955062e7276084e9d4a",
+    "origin": "Reports/IllustrationReview/CX-008/076/72fd34a5-3577-51a4-987e-d99c8c6d8ae5/generation.json",
+    "originSHA256": "3b7d53768884ae3ac0f5a089952bf07b7f6f8b523f1ff955062e7276084e9d4a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d37c150adc0c7de57068beb916692a254bf63ffd90c40f2fdc0b080e41a058ea",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/72fd34a5-3577-51a4-987e-d99c8c6d8ae5-illus-adult-lateral-r1.webp",
+  "bytes": 107186,
+  "format": "webp",
+  "sha256": "5beb7ce825ea7ec162b57516c52be66424dad8feac21b399edf8878d3a328d8c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          509
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8342342342342343
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          86,
+          956,
+          472
+        ],
+        "margins": [
+          69,
+          86,
+          68,
+          83
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.6954954954954955
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          87,
+          952,
+          470
+        ],
+        "margins": [
+          70,
+          87,
+          72,
+          85
+        ],
+        "occupancy": [
+          0.861328125,
+          0.69009009009009
+        ],
+        "centerOffset": [
+          -1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 469,
+    "outsideLargest": 2721,
+    "enclosedTransparent": 2476,
+    "faint": 10289,
+    "possibleMatte": 5361
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8375,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:44:47.580736+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "876e9d4a-f051-5eee-9e89-5019563b020e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "876e9d4a-f051-5eee-9e89-5019563b020e",
+    "assetID": "illus:876e9d4a-f051-5eee-9e89-5019563b020e:adult:lateral",
+    "scientificName": "Oligoplites saurus",
+    "commonName": "Leatherjacket",
+    "master": "Reports/IllustrationReview/CX-008/079/876e9d4a-f051-5eee-9e89-5019563b020e/native.png",
+    "nativeSHA256": "d71cff6aedfa06478f5c9ad6f797044902233061bdc010945f74173aedaa889a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify isolated dorsal spines, pelvic visibility and proportions against adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/079/876e9d4a-f051-5eee-9e89-5019563b020e/generation.json",
+    "generationSHA256": "a9e042f0d12e738f515e554dbde762218e43915a0a271c23078919a10aaf2564",
+    "origin": "Reports/IllustrationReview/CX-008/079/876e9d4a-f051-5eee-9e89-5019563b020e/generation.json",
+    "originSHA256": "a9e042f0d12e738f515e554dbde762218e43915a0a271c23078919a10aaf2564"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b8430c917b277098b3a1e92ff621f2d7376b9c224a42934df3fdf13ddc4da225",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/876e9d4a-f051-5eee-9e89-5019563b020e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8084,
+  "format": "webp",
+  "sha256": "6757159c3ff036987850af24d74a5caf0b9d03abb99d69eb861344975e44b9a5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          16,
+          246,
+          87
+        ],
+        "margins": [
+          14,
+          16,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7171717171717171
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          18,
+          244,
+          78
+        ],
+        "margins": [
+          16,
+          18,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.890625,
+          0.6060606060606061
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          19,
+          243,
+          77
+        ],
+        "margins": [
+          16,
+          19,
+          13,
+          22
+        ],
+        "occupancy": [
+          0.88671875,
+          0.5858585858585859
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 17,
+    "enclosedTransparent": 361,
+    "faint": 570,
+    "possibleMatte": 130
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7008,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:59:32.841639+00:00"
+}

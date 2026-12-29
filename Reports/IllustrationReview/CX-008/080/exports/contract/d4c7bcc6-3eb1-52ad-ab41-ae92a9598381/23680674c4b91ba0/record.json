@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d4c7bcc6-3eb1-52ad-ab41-ae92a9598381",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d4c7bcc6-3eb1-52ad-ab41-ae92a9598381",
+    "assetID": "illus:d4c7bcc6-3eb1-52ad-ab41-ae92a9598381:adult:lateral",
+    "scientificName": "Selar boops",
+    "commonName": "Oxeye scad",
+    "master": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/native.png",
+    "nativeSHA256": "68f9c05300ba15cfdddff72ee8fb376f77fb1c72174ff30886d5c964a51c3674",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check eye size and posterior scutes versus bigeye scad."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/generation.json",
+    "generationSHA256": "7bd302877e7ed3917db7635360c5bd98ec1ea8b356ae4f1128e3dc7e18e55bf3",
+    "origin": "Reports/IllustrationReview/CX-008/080/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381/generation.json",
+    "originSHA256": "7bd302877e7ed3917db7635360c5bd98ec1ea8b356ae4f1128e3dc7e18e55bf3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "23680674c4b91ba0537639e374b0c3286c5f20346466a3f4451b710967fac2e4",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1747,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/d4c7bcc6-3eb1-52ad-ab41-ae92a9598381-illus-adult-lateral-r1.webp",
+  "bytes": 112074,
+  "format": "webp",
+  "sha256": "dfb6cdd0daadaf6f1bf6329294a2c74cdb2f7fb44a143fbc260482a4c9fa5881",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          65,
+          46,
+          979,
+          494
+        ],
+        "margins": [
+          65,
+          46,
+          45,
+          67
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7985739750445633
+        ],
+        "centerOffset": [
+          10.0,
+          -10.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          67,
+          103,
+          977,
+          452
+        ],
+        "margins": [
+          67,
+          103,
+          47,
+          109
+        ],
+        "occupancy": [
+          0.888671875,
+          0.6221033868092691
+        ],
+        "centerOffset": [
+          10.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          104,
+          976,
+          451
+        ],
+        "margins": [
+          67,
+          104,
+          48,
+          110
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.6185383244206774
+        ],
+        "centerOffset": [
+          9.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 147,
+    "outsideLargest": 913,
+    "enclosedTransparent": 2003,
+    "faint": 6283,
+    "possibleMatte": 3579
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1566,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:03:54.480499+00:00"
+}

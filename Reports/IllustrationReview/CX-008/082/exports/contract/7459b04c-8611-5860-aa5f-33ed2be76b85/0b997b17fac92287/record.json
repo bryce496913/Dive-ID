@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7459b04c-8611-5860-aa5f-33ed2be76b85",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7459b04c-8611-5860-aa5f-33ed2be76b85",
+    "assetID": "illus:7459b04c-8611-5860-aa5f-33ed2be76b85:adult:lateral",
+    "scientificName": "Diodon holocanthus",
+    "commonName": "Longspined porcupinefish",
+    "master": "Reports/IllustrationReview/CX-008/082/7459b04c-8611-5860-aa5f-33ed2be76b85/native.png",
+    "nativeSHA256": "2f7727152652cbd6088a873e5502ba9f1f0fe2f573bc51a63d9a0faeb33c8c3f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spine length and saddle shape against resting adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/082/7459b04c-8611-5860-aa5f-33ed2be76b85/generation.json",
+    "generationSHA256": "b323f899fbf6f8f36190d26442e9c2c10cd531a5a1408759617acc85575823d7",
+    "origin": "Reports/IllustrationReview/CX-008/082/7459b04c-8611-5860-aa5f-33ed2be76b85/generation.json",
+    "originSHA256": "b323f899fbf6f8f36190d26442e9c2c10cd531a5a1408759617acc85575823d7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0b997b17fac92287c25307fbd7fbc11b230d9bedac43f10996a0b9660a04a097",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1747,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/7459b04c-8611-5860-aa5f-33ed2be76b85-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14004,
+  "format": "webp",
+  "sha256": "3e2ef94cc5d4ba4cd3f5c8e19cd8917c5ebb065ab1f5d9f939a5f451d8be645a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          246,
+          128
+        ],
+        "margins": [
+          13,
+          12,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          24,
+          244,
+          111
+        ],
+        "margins": [
+          15,
+          24,
+          12,
+          30
+        ],
+        "occupancy": [
+          0.89453125,
+          0.6170212765957447
+        ],
+        "centerOffset": [
+          1.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          25,
+          244,
+          111
+        ],
+        "margins": [
+          16,
+          25,
+          12,
+          30
+        ],
+        "occupancy": [
+          0.890625,
+          0.6099290780141844
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 31,
+    "outsideLargest": 101,
+    "enclosedTransparent": 361,
+    "faint": 720,
+    "possibleMatte": 192
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0582,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:12:53.034027+00:00"
+}

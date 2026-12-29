@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+    "assetID": "illus:6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f:adult:lateral",
+    "scientificName": "Melichthys indicus",
+    "commonName": "Indian triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/native.png",
+    "nativeSHA256": "05c64947ac061f59274ff014288c69272f603af2f06a9f0f07ed2e9d7d057395",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe width and tail corners against black triggerfish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/generation.json",
+    "generationSHA256": "b20cfed275e170bf968a0c95a3f7c6350981bf6830216615c75814d40193bd32",
+    "origin": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/generation.json",
+    "originSHA256": "b20cfed275e170bf968a0c95a3f7c6350981bf6830216615c75814d40193bd32"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "28a38d7f285c7735caa076738546621cf492b952cdef70948e50ff34eb81331d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      37,
+      1508,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 176,
+  "path": "thumbnails/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11560,
+  "format": "webp",
+  "sha256": "5544be0016e6a29b5bd9a64b5c4e089fe36d24f734161bd96a8c61c1dd9d0646",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          246,
+          159
+        ],
+        "margins": [
+          16,
+          11,
+          10,
+          17
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8409090909090909
+        ],
+        "centerOffset": [
+          3.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          244,
+          157
+        ],
+        "margins": [
+          18,
+          13,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          3.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          244,
+          156
+        ],
+        "margins": [
+          18,
+          14,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8068181818181818
+        ],
+        "centerOffset": [
+          3.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 37,
+    "enclosedTransparent": 442,
+    "faint": 706,
+    "possibleMatte": 305
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.5877,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:50:00.105621+00:00"
+}

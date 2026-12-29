@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c16a34c5-46df-52fe-8115-c8311dc6e7aa",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c16a34c5-46df-52fe-8115-c8311dc6e7aa",
+    "assetID": "illus:c16a34c5-46df-52fe-8115-c8311dc6e7aa:adult:lateral",
+    "scientificName": "Carangichthys oblongus",
+    "commonName": "Coachwhip trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/c16a34c5-46df-52fe-8115-c8311dc6e7aa/native.png",
+    "nativeSHA256": "1f9b991b5d42f2a171523b6f7e5954a60301f69e2b24db0b3b4c1b54c4ee4d53",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify body depth and filament visibility at thumbnail scale."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/c16a34c5-46df-52fe-8115-c8311dc6e7aa/generation.json",
+    "generationSHA256": "37df72b5cd7fca7e2cd50afe53dc23d328daa998b36a406c12a24522878882b0",
+    "origin": "Reports/IllustrationReview/CX-008/078/c16a34c5-46df-52fe-8115-c8311dc6e7aa/generation.json",
+    "originSHA256": "37df72b5cd7fca7e2cd50afe53dc23d328daa998b36a406c12a24522878882b0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "51658381929c37b8d39a0a4b3377e62e77370bf7da2edb7e70fe47ef483cfcec",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/c16a34c5-46df-52fe-8115-c8311dc6e7aa-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12698,
+  "format": "webp",
+  "sha256": "b4ef87fa576bfe8f15adef96b17469a94ba9de9472aefe685b34461cbfe0e279",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.90625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          25,
+          242,
+          114
+        ],
+        "margins": [
+          15,
+          25,
+          14,
+          26
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6357142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          26,
+          241,
+          113
+        ],
+        "margins": [
+          16,
+          26,
+          15,
+          27
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6214285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 136,
+    "outsideLargest": 788,
+    "enclosedTransparent": 704,
+    "faint": 2732,
+    "possibleMatte": 1841
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0312,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:30.830146+00:00"
+}

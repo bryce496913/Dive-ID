@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7ee393f3-f8db-5a49-803c-ae6171cfe3d4",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7ee393f3-f8db-5a49-803c-ae6171cfe3d4",
+    "assetID": "illus:7ee393f3-f8db-5a49-803c-ae6171cfe3d4:adult:lateral",
+    "scientificName": "Dunckerocampus boylei",
+    "commonName": "Broad-banded Pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/7ee393f3-f8db-5a49-803c-ae6171cfe3d4/native.png",
+    "nativeSHA256": "b7fae28fc09081832753f5ebb1eb61c05f25fc439587a6592e18e4e325c9c856",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Too few red rings compared with archive. Verify tail edge and dorsal placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/7ee393f3-f8db-5a49-803c-ae6171cfe3d4/generation.json",
+    "generationSHA256": "b0db18a82ab04b792209a8103d83d714a20a3536642829122cb3e2f8795d704d",
+    "origin": "Reports/IllustrationReview/CX-008/074/7ee393f3-f8db-5a49-803c-ae6171cfe3d4/generation.json",
+    "originSHA256": "b0db18a82ab04b792209a8103d83d714a20a3536642829122cb3e2f8795d704d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b91129efa5ece3dd2ab62416ac573eba62359aed3e6b844c0d7a50aeba7ef7c3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      32,
+      28,
+      2154,
+      686
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 95,
+  "path": "thumbnails/7ee393f3-f8db-5a49-803c-ae6171cfe3d4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 4680,
+  "format": "webp",
+  "sha256": "f2aac17a00ada3a18dec2b900454f1edaa316d52755c98e5ddedb556b29ac352",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          21,
+          246,
+          77
+        ],
+        "margins": [
+          9,
+          21,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.92578125,
+          0.5894736842105263
+        ],
+        "centerOffset": [
+          -0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          38,
+          244,
+          57
+        ],
+        "margins": [
+          11,
+          38,
+          12,
+          38
+        ],
+        "occupancy": [
+          0.91015625,
+          0.2
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          39,
+          243,
+          56
+        ],
+        "margins": [
+          12,
+          39,
+          13,
+          39
+        ],
+        "occupancy": [
+          0.90234375,
+          0.17894736842105263
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 37,
+    "enclosedTransparent": 186,
+    "faint": 504,
+    "possibleMatte": 112
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6066,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T13:21:36.261181+00:00"
+}

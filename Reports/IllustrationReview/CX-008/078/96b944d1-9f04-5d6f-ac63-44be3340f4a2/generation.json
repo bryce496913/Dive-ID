@@ -1,0 +1,74 @@
+{
+  "speciesId": "96b944d1-9f04-5d6f-ac63-44be3340f4a2",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1895",
+    "inaturalist:photo:11911542"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCaranx ignobilis (Giant trevally), 96b944d1-9f04-5d6f-ac63-44be3340f4a2. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 170 cm total length. Recorded at depths of 10–188 m.\n\nG — Biology\nadult. Large heavy adult giant trevally, deep steel gray body with steep convex forehead, relatively small high-set dark eye, thick lips and blunt powerful jaw. Silvery gray lower flank. Long swept sickle pectoral, folded low spiny first dorsal, raised pale-tipped leading soft dorsal and anal lobes. Curved lateral line straightens into prominent scutes before deeply forked dark silver tail. Dorsal fin: 9 spines, 18–21 soft rays. Anal fin: 3 spines, 15–17 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "8f073cce5f29f501861dcbbe1c235d4eec5af947db2b8d54c05ec18cb24f784c",
+  "appearanceSHA256": "1e2a92698aaf1eb8311bb11cf2ec699f123cd57a9c4398df8cb39de845b570b9",
+  "identitySHA256": "320e627299d9f9368536d33873545ca62812ef6a26d966ab285dd424272f75f9",
+  "promptSHA256": "25f4bc6b1fb87ef2826fa2d9b159972bd22092ecb2dc1a098a09baed941dd871",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "96b944d1-9f04-5d6f-ac63-44be3340f4a2",
+    "scientificName": "Caranx ignobilis",
+    "commonName": "Giant trevally",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Large heavy adult giant trevally, deep steel gray body with steep convex forehead, relatively small high-set dark eye, thick lips and blunt powerful jaw. Silvery gray lower flank. Long swept sickle pectoral, folded low spiny first dorsal, raised pale-tipped leading soft dorsal and anal lobes. Curved lateral line straightens into prominent scutes before deeply forked dark silver tail. Dorsal fin: 9 spines, 18–21 soft rays. Anal fin: 3 spines, 15–17 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:1895",
+      "inaturalist:photo:11911542"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/96b944d1-9f04-5d6f-ac63-44be3340f4a2-inat-11911542.jpg",
+  "photoSHA256": "e04edd8a9ce84812f2acd75fd1477ae1106c835f791cf0924593dc65248ba4b8",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/078/96b944d1-9f04-5d6f-ac63-44be3340f4a2/native.png",
+    "sha256": "d97e1ddd18e3f299241ed94b2bc9ea035e47bd311a881494a142a2070959964e"
+  }
+}

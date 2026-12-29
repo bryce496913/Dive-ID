@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5",
+    "assetID": "illus:d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5:adult:lateral",
+    "scientificName": "Pyronotanthias smithvanizi",
+    "commonName": "Princess anthias",
+    "master": "Reports/IllustrationReview/CX-008/076/d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5/native.png",
+    "nativeSHA256": "781a18f703386b137479eb1ff427af163737ad39413093b4ca8e949ff6004c73",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check streamer curvature and lower lobe length. Reference lower tip meets frame."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/076/d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5/generation.json",
+    "generationSHA256": "28d14191020894ab4d1e02a1c8041200499f9312dd33460755d6f28dbd09ba8b",
+    "origin": "Reports/IllustrationReview/CX-008/076/d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5/generation.json",
+    "originSHA256": "28d14191020894ab4d1e02a1c8041200499f9312dd33460755d6f28dbd09ba8b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "64f5f765af8ba1d34ca494cdd02fc71166dbbdcaf8bc7bc59ea6e959f0247671",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/d3243eb5-2b1c-584f-bf5d-7f6d98dec0a5-illus-adult-lateral-r1.webp",
+  "bytes": 112982,
+  "format": "webp",
+  "sha256": "25678c43bb3b61e2e4590241b46935e5f950b9025b6286230303020aeb1ed40a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          93,
+          973,
+          458
+        ],
+        "margins": [
+          61,
+          93,
+          51,
+          100
+        ],
+        "occupancy": [
+          0.890625,
+          0.6541218637992832
+        ],
+        "centerOffset": [
+          5.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          62,
+          94,
+          970,
+          457
+        ],
+        "margins": [
+          62,
+          94,
+          54,
+          101
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6505376344086021
+        ],
+        "centerOffset": [
+          4.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1360,
+    "outsideLargest": 27664,
+    "enclosedTransparent": 4486,
+    "faint": 35088,
+    "possibleMatte": 28432
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5896,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:44:47.927407+00:00"
+}

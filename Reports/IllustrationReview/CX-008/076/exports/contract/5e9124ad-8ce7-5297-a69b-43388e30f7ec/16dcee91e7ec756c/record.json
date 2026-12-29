@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5e9124ad-8ce7-5297-a69b-43388e30f7ec",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e9124ad-8ce7-5297-a69b-43388e30f7ec",
+    "assetID": "illus:5e9124ad-8ce7-5297-a69b-43388e30f7ec:adult:lateral",
+    "scientificName": "Xenanthias inermis",
+    "commonName": "Chequered perchlet",
+    "master": "Reports/IllustrationReview/CX-008/076/5e9124ad-8ce7-5297-a69b-43388e30f7ec/native.png",
+    "nativeSHA256": "07ae664bf75b3cb4b6fa44dac0706170e551877d49ee574edd84037de601b39b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check unusually regular pale patches and tail base shading against additional evidence."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/076/5e9124ad-8ce7-5297-a69b-43388e30f7ec/generation.json",
+    "generationSHA256": "f2ae1123e7d7c60b6439521a9b29d75fabb8f4314fe4c692daf7ec835d78ca16",
+    "origin": "Reports/IllustrationReview/CX-008/076/5e9124ad-8ce7-5297-a69b-43388e30f7ec/generation.json",
+    "originSHA256": "f2ae1123e7d7c60b6439521a9b29d75fabb8f4314fe4c692daf7ec835d78ca16"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "16dcee91e7ec756c48d6b1f4d0cc5750ec962b29b4da794b361d3f18c54453ab",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/5e9124ad-8ce7-5297-a69b-43388e30f7ec-illus-adult-lateral-r1.webp",
+  "bytes": 125776,
+  "format": "webp",
+  "sha256": "e2d36e1c53a08e80b78e58e8f1cd5b07ecac738da7618eeebfbb8fe4eb639d5c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          49,
+          975,
+          499
+        ],
+        "margins": [
+          46,
+          49,
+          49,
+          54
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8137432188065099
+        ],
+        "centerOffset": [
+          -1.5,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          82,
+          963,
+          472
+        ],
+        "margins": [
+          69,
+          82,
+          61,
+          81
+        ],
+        "occupancy": [
+          0.873046875,
+          0.705244122965642
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          83,
+          962,
+          471
+        ],
+        "margins": [
+          70,
+          83,
+          62,
+          82
+        ],
+        "occupancy": [
+          0.87109375,
+          0.701627486437613
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 422,
+    "outsideLargest": 1490,
+    "enclosedTransparent": 2103,
+    "faint": 7899,
+    "possibleMatte": 4228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9598,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:44:48.265829+00:00"
+}
