@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a99051d6-f323-51d0-99e7-f92b820cedd8",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a99051d6-f323-51d0-99e7-f92b820cedd8",
+    "assetID": "illus:a99051d6-f323-51d0-99e7-f92b820cedd8:adult:lateral",
+    "scientificName": "Meuschenia venusta",
+    "commonName": "Stars and stripes leatherjacket",
+    "master": "Reports/IllustrationReview/CX-008/090/a99051d6-f323-51d0-99e7-f92b820cedd8/native.png",
+    "nativeSHA256": "8cd639efab04da7101258fb6fd9863c94d33edb030eb566dad0794524e24405a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe clear. Check excess gold, spine visibility and possible missing folded spine."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/a99051d6-f323-51d0-99e7-f92b820cedd8/generation.json",
+    "generationSHA256": "235ae7f64a11a0333f600a3514778d448d9b71c35e0b801a449b34fed6280ae8",
+    "origin": "Reports/IllustrationReview/CX-008/090/a99051d6-f323-51d0-99e7-f92b820cedd8/generation.json",
+    "originSHA256": "235ae7f64a11a0333f600a3514778d448d9b71c35e0b801a449b34fed6280ae8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a8333a1d0e8ddeb14bfde016fc608bc617b119c570b02d482ac72cd151e0bf41",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/a99051d6-f323-51d0-99e7-f92b820cedd8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15368,
+  "format": "webp",
+  "sha256": "45e4e72a06a17c99a9911587b6d6d1ae4268644eea41bc2060455765722e6b6a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          243,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          15,
+          241,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          240,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 22,
+    "enclosedTransparent": 437,
+    "faint": 619,
+    "possibleMatte": 153
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.319,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:38.352626+00:00"
+}

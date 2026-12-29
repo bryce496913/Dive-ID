@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "aa3c9174-b2aa-58b7-bb21-200a781a3cac",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "aa3c9174-b2aa-58b7-bb21-200a781a3cac",
+    "assetID": "illus:aa3c9174-b2aa-58b7-bb21-200a781a3cac:adult:lateral",
+    "scientificName": "Pervagor alternans",
+    "commonName": "Yelloweye filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/aa3c9174-b2aa-58b7-bb21-200a781a3cac/native.png",
+    "nativeSHA256": "f12c85e10d4fe599e1328d179f6e5a598718c35f8b97db8c9695c748351e4274",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Eye marking clear. Check dark tail contrast and snout length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/aa3c9174-b2aa-58b7-bb21-200a781a3cac/generation.json",
+    "generationSHA256": "7b08e281c2af160331424b5b7230955bafda5cf41a1a93cff07c74f58817149c",
+    "origin": "Reports/IllustrationReview/CX-008/090/aa3c9174-b2aa-58b7-bb21-200a781a3cac/generation.json",
+    "originSHA256": "7b08e281c2af160331424b5b7230955bafda5cf41a1a93cff07c74f58817149c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "15dbd97879ec8848ea4f9a0c43d669557644813474ebc1625556d402212eca54",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      39,
+      9,
+      1758,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/aa3c9174-b2aa-58b7-bb21-200a781a3cac-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10806,
+  "format": "webp",
+  "sha256": "fc5f26bd4bbc7aa1c2b95952f9c474a83d88701fb683d7f074c69ff6b389d770",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          15,
+          244,
+          124
+        ],
+        "margins": [
+          9,
+          15,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.91796875,
+          0.7676056338028169
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          23,
+          242,
+          117
+        ],
+        "margins": [
+          12,
+          23,
+          14,
+          25
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6619718309859155
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          24,
+          241,
+          116
+        ],
+        "margins": [
+          12,
+          24,
+          15,
+          26
+        ],
+        "occupancy": [
+          0.89453125,
+          0.647887323943662
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 41,
+    "enclosedTransparent": 386,
+    "faint": 598,
+    "possibleMatte": 189
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.052,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:39.001274+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "speciesId": "47285cf9-8e00-5335-bd11-493da26b9036",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4367",
+    "inaturalist:photo:179580681"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPervagor aspricaudus (Orangetail filefish), 47285cf9-8e00-5335-bd11-493da26b9036. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Monacanthidae (filefishes), recorded from the Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 1–25 m.\n\nG — Biology\nadult. Deep compressed diamond body, small pointed mouth, pale blue grey sides and fine stippling. Dark curved streak by pectoral base, raised slender grey spine above eye and low clear opposing rear fins. Strong yellow caudal peduncle and yellow fan with straight distal edge. Dorsal fin: 1–2 spines, 31–35 soft rays. Anal fin: 28–32 soft rays. Yellow tail\nCompare against compare spine posture. Prevent upright trigger assumed and duplicate trigger. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "8a1161635ae05749946d57075a1caeee88d0cdfebd09e1414399b4ab571a0f99",
+  "appearanceSHA256": "5f3548092d9659047d1b41bee55fd317664d7cf8bb5df81f96d12753671ea2f5",
+  "identitySHA256": "5d92bbaca751ad003245bfe7356547be89a97cf224d7df14523715321f7de98b",
+  "promptSHA256": "57ea0610056286d72572176c76afc16c692b697ac057d85e2e341ebf29e5d7ce",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Male: spots and stripes."
+  ],
+  "study": {
+    "speciesId": "47285cf9-8e00-5335-bd11-493da26b9036",
+    "scientificName": "Pervagor aspricaudus",
+    "commonName": "Orangetail filefish",
+    "group": "trigger",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Deep compressed diamond body, small pointed mouth, pale blue grey sides and fine stippling. Dark curved streak by pectoral base, raised slender grey spine above eye and low clear opposing rear fins. Strong yellow caudal peduncle and yellow fan with straight distal edge. Dorsal fin: 1–2 spines, 31–35 soft rays. Anal fin: 28–32 soft rays. Yellow tail",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:4367",
+      "inaturalist:photo:179580681"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "trigger"
+    }
+  },
+  "group": "trigger",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/47285cf9-8e00-5335-bd11-493da26b9036-inat-179580681.jpg",
+  "photoSHA256": "568dfdf21c578ec8796c8a991e603ccfd2ed229ce928405e678c5bd5682788ea",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "47285cf9-8e00-5335-bd11-493da26b9036",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "47285cf9-8e00-5335-bd11-493da26b9036",
+    "assetID": "illus:47285cf9-8e00-5335-bd11-493da26b9036:adult:lateral",
+    "scientificName": "Pervagor aspricaudus",
+    "commonName": "Orangetail filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/native.png",
+    "nativeSHA256": "da39d179e32702e445bb012d8644da6cbcb5f2a9b726e56680153ab8edcd46b7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow phase reflected. Check extent of dark mark and dorsal spine angle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/generation.json",
+    "generationSHA256": "bd4d1ccfe3ab8f7639ca5e064cd07905f51f1270e053f3388d8b5d2f161e319e",
+    "origin": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/generation.json",
+    "originSHA256": "bd4d1ccfe3ab8f7639ca5e064cd07905f51f1270e053f3388d8b5d2f161e319e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "be7a8e2a632e79c6792e567f7980bb6e9c678b1c393df3c52ddd079072685c8c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1736,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/47285cf9-8e00-5335-bd11-493da26b9036-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10930,
+  "format": "webp",
+  "sha256": "5a572fb31ce65977c03a1a17b9eee0b0ce04e08f974dc3f2780544a1376124c1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          16,
+          245,
+          122
+        ],
+        "margins": [
+          17,
+          16,
+          11,
+          17
+        ],
+        "occupancy": [
+          0.890625,
+          0.762589928057554
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          18,
+          243,
+          120
+        ],
+        "margins": [
+          19,
+          18,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7338129496402878
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          18,
+          243,
+          120
+        ],
+        "margins": [
+          19,
+          18,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7338129496402878
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 70,
+    "enclosedTransparent": 426,
+    "faint": 615,
+    "possibleMatte": 157
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3441,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:39.311633+00:00"
+}
