@@ -10,7 +10,7 @@ _Updated 2026-12-29 by CC-007I._
 
 | | |
 |---|---|
-| Current pass | CC-005 to CC-007H are merged. [CC-007I](../Reports/Identification/CC-007I.md) corrects 37 species records and stages 165 new species outside the app. In @@PR@@, not merged |
+| Current pass | CC-005 to CC-007H are merged. [CC-007I](../Reports/Identification/CC-007I.md) corrects 37 species records and stages 165 new species outside the app. In [PR 215](https://github.com/bryce496913/Dive-ID/pull/215), not merged |
 | Staged species | 40 sea anemones, 80 sea stars, 35 hermit crabs, 8 sharks, 2 rays. **Drafts, none active.** [How they would come in](../Reports/Identification/CC-007I/ActivationPlan.md) |
 | Illustrations | Debug shows 512 of 4,798 species: 20 pilots and 492 candidates from batches 001 to 073. **None approved, none in Release or Internal.** Batches 074 to 082 are merged but not authorized for Debug |
 | Waiting for the owner | The Mac check and the [15-step phone test](../Reports/Identification/CC-007H/QuickDeviceAcceptance.md). Then the [165 species and a few questions](../Reports/Identification/CC-007I.md#what-needs-you) |
