@@ -159,31 +159,31 @@ The screen gives the reason in one line. It never says the animal has been ident
 The first 80 sessions, 76 with a known species, are the ones every pass has been measured on. The other sets are new since CC-007B.
 In the `check` sets only totals were ever read.
 
-| | Description only | CC-007D | Now |
+| | Description only | CC-007E | Now |
 |---|---:|---:|---:|
-| **First 80:** species first | 14 (18%) | 33 (43%) | 34 (45%) |
+| **First 80:** species first | 14 (18%) | 34 (45%) | 34 (45%) |
 | … in the first three | 25 (33%) | 51 (67%) | 51 (67%) |
-| … in the first five | 27 (36%) | 59 (78%) | 59 (78%) |
+| … in the first five | 27 (36%) | 59 (78%) | 60 (79%) |
 | … in the first ten | 34 (45%) | 65 (86%) | 65 (86%) |
 | … wrong, and shown as a good or strong match | 0 | 0 | 0 |
-| **Development**, 131: first / first three / first ten | 33 / 60 / 90 | 59 / 87 / 108 | 60 / 88 / 109 |
-| **Check**, 118: first / first three / first ten | 37 / 59 / 75 | 45 / 71 / 88 | 46 / 73 / 90 |
-| … wrong, and shown as a good or strong match | 3 | 4 | 3 |
-| **Sharks, rays, invertebrates**, 103 | 48 / 73 / 88 | 47 / 72 / 94 | 57 / 89 / 98 |
-| … wrong, and shown as a good or strong match | 1 | 2 | 1 |
-| **The same animals, check**, 77 | 26 / 42 / 56 | 18 / 41 / 60 | 31 / 48 / 63 |
-| … wrong, and shown as a good or strong match | 3 | 2 | **4** |
+| **Development**, 131: first / first three / first ten | 32 / 61 / 90 | 60 / 88 / 109 | 61 / 88 / 109 |
+| **Check**, 118: first / first three / first ten | 37 / 59 / 75 | 46 / 73 / 90 | 45 / 71 / 90 |
+| … wrong, and shown as a good or strong match | 1 | 3 | **1** |
+| **Sharks, rays, invertebrates**, 103 | 48 / 73 / 88 | 57 / 89 / 98 | 56 / 89 / 98 |
+| … wrong, and shown as a good or strong match | 0 | 1 | 1 |
+| **The same animals, check**, 77 | 26 / 42 / 56 | 31 / 48 / 63 | 30 / 50 / 63 |
+| … wrong, and shown as a good or strong match | 2 | 4 | 4 |
 
-- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 39%, 62% and 76%.
+- **The goals of 40% first, 65% in the first three and 80% in the first ten are met,** on sessions this engine was developed against. The check set is at 38%, 60% and 76%.
 - **4.6 questions** on average on the first 80, of at most five. 47 sessions ended higher in the ten shown, 3 lower.
-- Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007E/GuidedComparison.md). What each question is worth:
-  [QuestionEffectiveness.md](../Reports/Identification/CC-007E/QuestionEffectiveness.md). Every session that got worse:
-  [GuidedRegressions.md](../Reports/Identification/CC-007E/GuidedRegressions.md). Reasons and what was tried: [CC-007E.md](../Reports/Identification/CC-007E.md).
-  The same reports for [CC-007B](../Reports/Identification/CC-007B.md) and [CC-007D](../Reports/Identification/CC-007D.md) are kept.
+- Full comparison: [GuidedComparison.md](../Reports/Identification/CC-007F/GuidedComparison.md). What each question is worth:
+  [QuestionEffectiveness.md](../Reports/Identification/CC-007F/QuestionEffectiveness.md). Every session that got worse:
+  [GuidedRegressions.md](../Reports/Identification/CC-007F/GuidedRegressions.md). Reasons and what was tried: [CC-007F.md](../Reports/Identification/CC-007F.md).
+  The same reports for [CC-007B](../Reports/Identification/CC-007B.md), [CC-007D](../Reports/Identification/CC-007D.md) and [CC-007E](../Reports/Identification/CC-007E.md) are kept.
 
 ### Speed
 
-From an answer to the new list and the next question: median 79 ms, 95% within 162 ms, longest 209 ms (69, 129 and 221 for CC-007C, measured in
+From an answer to the new list and the next question: median 65 ms, 95% within 108 ms, longest 148 ms (62, 107 and 130 for CC-007E, measured in
 the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 

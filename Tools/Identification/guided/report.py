@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Compare two ways of choosing and weighing follow-up questions, from the measured sessions.
 
-    python3 Tools/Identification/guided/report.py Reports/Identification/CC-007E/GuidedComparison.json \
-        --before CC-007D --after CC-007E --out Reports/Identification/CC-007E
+    python3 Tools/Identification/guided/report.py Reports/Identification/CC-007F/GuidedComparison.json \
+        --before CC-007E --after CC-007F --out Reports/Identification/CC-007F
 
-The files of CC-007B, in Reports/Identification itself, and of CC-007D stay as those passes wrote them.
+The files of CC-007B, in Reports/Identification itself, and of CC-007D and CC-007E stay as those passes wrote them.
 
 Reads what `GuidedPolicyComparisonTests` wrote and writes `GuidedComparison.md` (every policy on every
 suite), `QuestionEffectiveness.md` (each question topic) and `GuidedRegressions.md` (each session that
@@ -123,8 +123,8 @@ def still_open(session):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("report", type=Path)
-    parser.add_argument("--before", default="CC-007D")
-    parser.add_argument("--after", default="CC-007E")
+    parser.add_argument("--before", default="CC-007E")
+    parser.add_argument("--after", default="CC-007F")
     parser.add_argument("--out", type=Path, required=True)
     options = parser.parse_args()
     report = json.loads(options.report.read_text())
@@ -136,7 +136,7 @@ def main():
     note = "Synthetic sessions with a simulated diver: they compare methods, and don't show how real divers will fare."
 
     (options.out / "GuidedComparison.md").write_text("\n".join(["# Guided questions, compared", "", generated, "", note,
-        "[What each one is](../CC-007E.md#what-each-step-did). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
+        f"[What each one is](../{options.report.resolve().parent.name}.md). Check suites give totals only.", ""] + comparison(report, options.before, options.after)) + "\n")
 
     (options.out / "QuestionEffectiveness.md").write_text("\n".join(["# What each question is worth", "", generated, "", note, "",
         f"Sessions `known`, `development`, `fins` and `others`, {options.before} against {options.after}. **On record** is the share of the species it applies to; **known among likely species** "

@@ -69,7 +69,6 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             // Match strengths alone: "e=1" for the rules before CC-007F, then one at a time.
             case "e": if value > 0 { rules = .cc007E; weights.sharedNamesDescribe = false }
             case "shared": weights.sharedNamesDescribe = value > 0
-            case "words": rules.ignoresNameWords = value > 0
             case "lead": rules.lead = value
             case "names": rules.ignoresNames = value > 0
             case "checked": rules.ignoresUnconfirmed = value > 0

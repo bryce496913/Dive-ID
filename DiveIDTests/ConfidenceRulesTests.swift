@@ -66,6 +66,8 @@ final class ConfidenceRulesTests: XCTestCase {
         func trace(_ text: String, _ pack: OfflineIdentificationPack) async throws -> EvidenceIdentificationEngine.Trace { try await EvidenceIdentificationEngine(store: SpeciesProfileIndexStore()).guidedTrace(description: text, refinement: nil, pack: pack).trace }
         let many = try await trace("brown ray", Self.pack([ray(1, "Brown ray", "brown"), ray(2, "Alpha ray", "brown"), ray(3, "Beta ray", "brown"), ray(4, "Gamma ray", "brown"), ray(5, "Delta ray", "red")]))
         XCTAssertFalse(many.isNamed); XCTAssertEqual(many.result.candidates.first?.profile.commonName, "Brown ray", "still first"); XCTAssertLessThan(many.result.candidates[0].score, 0.65); XCTAssertGreaterThan(many.result.candidates.count, 1)
+        let brown = try await EvidenceIdentificationEngine().guidedTrace(description: "brown ray", refinement: nil, pack: TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global))
+        XCTAssertNotNil(brown.guidance.question, "and it asks")
         let few = try await trace("brown ray", Self.pack([ray(1, "Brown ray", "brown"), ray(2, "Alpha ray", "brown"), ray(3, "Beta ray", "red"), ray(4, "Gamma ray", "red"), ray(5, "Delta ray", "red")]))
         XCTAssertTrue(few.isNamed, "only one other could be called that"); XCTAssertEqual(few.result.candidates.first?.score ?? 0, 0.95, accuracy: 1e-9)
     }

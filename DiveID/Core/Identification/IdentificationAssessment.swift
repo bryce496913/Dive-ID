@@ -156,7 +156,6 @@ struct ConfidenceRules: Sendable, Equatable {
     /// were already compared as traits. Nor does a trait only its name gives ("pointed-nose stingray"),
     /// against a species whose record is silent on it: that one may have it as well.
     var ignoresNames = true
-    var ignoresNameWords = false
     /// Statements nobody could check with their source help to rank, and never make a match look sure.
     var ignoresUnconfirmed = true
 
@@ -170,7 +169,7 @@ struct ConfidenceRules: Sendable, Equatable {
     func standing(_ leader: SpeciesEvidence, among shown: [SpeciesEvidence], _ query: ParsedDescription, _ ranker: SpeciesEvidenceRanker, _ index: SpeciesProfileIndex) -> LeaderStanding? {
         let others = shown.filter { $0.index != leader.index }.prefix(rivals)
         guard !others.isEmpty, lead > -.infinity else { return nil }
-        func names(_ item: SpeciesEvidence) -> Double { ignoresNames ? item.contributions.filter { $0.kind == .name || ignoresNameWords && $0.kind == .words }.reduce(0) { $0 + max(0, $1.value) } : 0 }
+        func names(_ item: SpeciesEvidence) -> Double { ignoresNames ? item.contributions.filter { $0.kind == .name }.reduce(0) { $0 + max(0, $1.value) } : 0 }
         func unconfirmed(_ item: SpeciesEvidence, _ part: (Double) -> Double) -> Double { item.contributions.filter { !isDecisive($0) }.reduce(0) { $0 + part($1.value) } }
         let own = leader.evidence - names(leader) - unconfirmed(leader) { max(0, $0) }
         let named = ignoresNames && leader.contributions.contains { $0.source == .nameDerived && $0.value > 0 } ? ranker.clues(query, leader, index).map { $0?.isFromName == true ? max(0, $0!.value) : 0 } : []

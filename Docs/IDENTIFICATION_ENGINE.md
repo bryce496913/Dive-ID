@@ -221,7 +221,7 @@ The engine before this one, kept as the fallback, doesn't read choices, and noth
 
 ## Results
 
-**Newest figures: [CC-007E](../Reports/Identification/CC-007E.md)**, with sharks, rays and invertebrates; [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
+**Newest figures: [CC-007F](../Reports/Identification/CC-007F.md)**, with checked evidence and stricter matches; [CC-007E](../Reports/Identification/CC-007E.md) added sharks, rays and invertebrates, and [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
 development, 96 of 125 tuning and 53 of 68 check descriptions, and in the first ten in 88, 116 and 65. The sections below are the earlier passes.
 
 ### CC-006: the same engine with evidence beside the records

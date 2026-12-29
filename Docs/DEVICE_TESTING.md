@@ -81,7 +81,7 @@ Tools/CI/local_xcode_checks.sh
 |---|---|---|
 | **T31** | Search "Long brown snake thing sticking out of the rocks" | Eels and other snake-shaped fish, each with what matched |
 | **T32** | Search "a green frog sitting on a leaf" | "No match in this catalogue" |
-| **T33** | Search "yelow fish with blak strips" (typed so) | Yellow fish with black stripes are understood |
+| **T33** | Search "yelow fish with blak stripes" (typed so) | Yellow fish with black stripes are understood |
 | **T34** | Search "not a shark, grey, flat, lying on the sand" | No sharks in the lead |
 | **T35** | **Add Details** on any result: choose a place and a depth, **Search Again**, then Back | The new list uses them. Back shows the first list |
 | **T36** | Describe five animals from your own dives. Write down what you typed, what it was, and its place in the list | No crash and no wrong good or strong match. Your own words are the best test there is |

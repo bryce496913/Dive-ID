@@ -22,13 +22,16 @@ struct SpeciesEvidence: Sendable {
     var familiarity = 0.0
     /// How closely the record's own wording matches; orders near-equal species and is never evidence.
     var wording = 0.0
+    /// What puts "Brown ray" first for "brown ray", though the words fit others as well. Only for the
+    /// order: which question is worth asking doesn't depend on it.
+    var nameFirst = 0.0
     /// What the follow-up answers count for once compared with the other likely species
     /// (`AnswerWeighing`), less what they count for on their own. 0 without answers.
     var answerBalance = 0.0
     /// An answer that most likely species share never makes one look surer than its own traits do.
     var evidence: Double { contributions.reduce(0) { $0 + $1.value } + min(0, answerBalance) }
     /// What the order uses.
-    var total: Double { evidence + max(0, answerBalance) + familiarity + wording + (namesSpecies ? 100 : 0) }
+    var total: Double { evidence + max(0, answerBalance) + familiarity + wording + nameFirst + (namesSpecies ? 100 : 0) }
 }
 
 /// The constants of the evidence model. Each is a stated belief about descriptions, not a
@@ -105,7 +108,7 @@ struct SpeciesEvidenceRanker: Sendable {
             }
             evidence.wording = (wording[position] ?? 0) * weights.wording
             // Exactly its name and nothing more, so far: it leads the others the words fit, and an answer can change that.
-            if names[position]?.isShared == true, balance.isEmpty { evidence.wording += Self.sharedNameFirst }
+            if names[position]?.isShared == true, balance.isEmpty { evidence.nameFirst = Self.sharedNameFirst }
             if !balance.isEmpty { evidence.answerBalance = balance[position] }
             results.append(evidence)
         }
