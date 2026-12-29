@@ -11,7 +11,7 @@ final class AppHealthReportTests: XCTestCase {
     private let app = AppInfo(version: "0.5", build: "3", channel: "debug")
 
     private func store(_ folder: URL = art) -> SpeciesIllustrationStore {
-        SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
+        SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
     }
 
     func testItDescribesTheAppAndPassesItsChecks() async throws {
