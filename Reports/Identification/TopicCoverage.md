@@ -61,12 +61,12 @@ Species with a research file nobody has listed for use yet: 0.
 
 | Question | Divides | Look-alikes told apart | Asked | Answered | Moved up | Moved down |
 |---|---:|---:|---:|---:|---:|---:|
-| What markings did it have? | 20% | 82 of 2,815 | 48 | 42 | 18 | 2 |
+| What markings did it have? | 20% | 82 of 2,815 | 49 | 43 | 18 | 2 |
 | What was the main colour of its body? | 63% | 1,511 of 2,969 | 43 | 43 | 21 | 13 |
 | What colour was its tail? | 75% | 570 of 897 | 38 | 21 | 11 | 5 |
 | About how long was it? | 1% | 0 of 2,918 | 37 | 35 | 15 | 2 |
 | What shape was its body? | 45% | 100 of 2,941 | 36 | 32 | 11 | 7 |
-| Where was it? | 27% | 93 of 2,815 | 23 | 23 | 8 | 1 |
+| Where was it? | 27% | 93 of 2,815 | 24 | 24 | 9 | 1 |
 | What colour were the spots? | 51% | 535 of 1,307 | 13 | 13 | 10 | 0 |
 | Which was it most like? | 29% | 0 of 2,974 | 12 | 12 | 9 | 0 |
 | What colour were the stripes? | 53% | 511 of 1,864 | 12 | 12 | 8 | 0 |
@@ -77,8 +77,8 @@ Species with a research file nobody has listed for use yet: 0.
 | Did its fins have tips or edges in another colour? | 61% | 113 of 279 | 8 | 0 | 0 | 0 |
 | About how many stripes were there? | 64% | 609 of 1,227 | 7 | 7 | 3 | 2 |
 | Where were the spots? | 59% | 210 of 630 | 7 | 5 | 3 | 0 |
-| What was its nose like? | 38% | 3 of 90 | 7 | 2 | 1 | 0 |
-| What did you notice about its body? | 62% | 0 of 33 | 5 | 5 | 2 | 0 |
+| What was its nose like? | 38% | 3 of 90 | 7 | 2 | 2 | 0 |
+| What did you notice about its body? | 62% | 0 of 33 | 4 | 4 | 2 | 0 |
 | What colour was its head? | 78% | 183 of 287 | 4 | 4 | 1 | 0 |
 | What shape was its body from above? | 52% | 3 of 12 | 3 | 0 | 0 | 0 |
 | Was there anything on its head? | 21% | 5 of 154 | 2 | 0 | 0 | 0 |
