@@ -1,0 +1,184 @@
+{
+  "id": "7e049e3e-8935-5d83-8720-57c2b3e969ed",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "8e2fef3de7137727751779ed0a985354fa7a95056d45799d8844881870874455",
+      "usage": "standard candidate",
+      "processingID": "c8b7312a2116ffb2ad27546131408798df9b09c7f9f3391124772acff23be5e9",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/066/exports/contract/7e049e3e-8935-5d83-8720-57c2b3e969ed/c8b7312a2116ffb2/display/7e049e3e-8935-5d83-8720-57c2b3e969ed-illus-adult-lateral-r1.webp",
+      "bytes": 73670,
+      "size": [
+        1024,
+        404
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "3fa30c2c0ea3cb804a8e162ebb02c6c704b209700addc9ddfaec242737d095f5",
+      "usage": "standard candidate",
+      "processingID": "d637bbb346798e0e1ac7c4dbc0924a13a35ea9c90d62094ace0703501726991f",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/066/exports/contract/7e049e3e-8935-5d83-8720-57c2b3e969ed/d637bbb346798e0e/thumbnails/7e049e3e-8935-5d83-8720-57c2b3e969ed-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 8348,
+      "size": [
+        256,
+        101
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "7e049e3e-8935-5d83-8720-57c2b3e969ed",
+      "variant": "adult",
+      "group": "benthic",
+      "view": "lateral",
+      "revision": 1,
+      "id": "7e049e3e-8935-5d83-8720-57c2b3e969ed",
+      "assetID": "illus:7e049e3e-8935-5d83-8720-57c2b3e969ed:adult:lateral",
+      "scientificName": "Elacatinus evelynae",
+      "commonName": "Sharknose goby",
+      "master": "Reports/IllustrationReview/CX-008/066/7e049e3e-8935-5d83-8720-57c2b3e969ed/native.png",
+      "nativeSHA256": "3cf0df7732150e7413c4350a7a079f09d179c87efe235b165a7759b03c32bbfc",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Yellow transition distinct from neon. Check snout projection and stripe transition position. V shape limited by side view."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/066/7e049e3e-8935-5d83-8720-57c2b3e969ed/generation.json",
+      "generationSHA256": "e7ae5c7a6a3e35695c2b6b83a520d9bc547a79950dc66d092bd2fdf72199548a",
+      "origin": "Reports/IllustrationReview/CX-008/066/7e049e3e-8935-5d83-8720-57c2b3e969ed/generation.json",
+      "originSHA256": "e7ae5c7a6a3e35695c2b6b83a520d9bc547a79950dc66d092bd2fdf72199548a"
+    },
+    "size": [
+      2172,
+      724
+    ],
+    "bytes": 1642113,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            2166,
+            724
+          ],
+          "margins": [
+            0,
+            0,
+            6,
+            0
+          ],
+          "occupancy": [
+            0.9972375690607734,
+            1.0
+          ],
+          "centerOffset": [
+            -3.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            65,
+            66,
+            2106,
+            629
+          ],
+          "margins": [
+            65,
+            66,
+            66,
+            95
+          ],
+          "occupancy": [
+            0.9396869244935543,
+            0.7776243093922652
+          ],
+          "centerOffset": [
+            -0.5,
+            -14.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            66,
+            68,
+            2105,
+            628
+          ],
+          "margins": [
+            66,
+            68,
+            67,
+            96
+          ],
+          "occupancy": [
+            0.9387661141804788,
+            0.7734806629834254
+          ],
+          "centerOffset": [
+            -0.5,
+            -14.0
+          ],
+          "safe": true
+        }
+      },
+      "edgePixels": 65,
+      "opaqueEdge": 0,
+      "components": 1035,
+      "outsideLargest": 3046,
+      "enclosedTransparent": 2883,
+      "faint": 31390,
+      "possibleMatte": 21538
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "meets preference",
+  "batch": "066",
+  "processed": "2026-12-29",
+  "scientificReview": "Yellow transition distinct from neon. Check snout projection and stripe transition position. V shape limited by side view.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "7e049e3e-8935-5d83-8720-57c2b3e969ed",
+    "revision": 1,
+    "text": "Sharknose goby with a pointed yellow snout and a yellow stripe turning blue above a black band.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "3cf0df7732150e7413c4350a7a079f09d179c87efe235b165a7759b03c32bbfc",
+    "hashes": [
+      "8e2fef3de7137727751779ed0a985354fa7a95056d45799d8844881870874455",
+      "3fa30c2c0ea3cb804a8e162ebb02c6c704b209700addc9ddfaec242737d095f5"
+    ]
+  }
+}

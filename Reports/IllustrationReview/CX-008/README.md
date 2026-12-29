@@ -1,19 +1,19 @@
 # CX-008 · Catalogue checkpoint
 
-[Batch 001](001/) · [Batch 002](002/) · [Batch 003](003/) · [Batch 004](004/) · [Batch 005](005/) · [Batch 006](006/) · [Batch 007](007/) · [Batch 008](008/) · [Batch 009](009/) · [Batch 010](010/) · [Batch 011](011/) · [Batch 012](012/) · [Batch 013](013/) · [Batch 014](014/) · [Batch 015](015/) · [Batch 016](016/) · [Batch 017](017/) · [Batch 018](018/) · [Batch 019](019/) · [Batch 020](020/) · [Batch 021](021/) · [Batch 022](022/) · [Batch 023](023/) · [Batch 024](024/) · [Batch 025](025/) · [Batch 026](026/) · [Batch 027](027/) · [Batch 028](028/) · [Batch 029](029/) · [Batch 030](030/) · [Batch 031](031/) · [Batch 032](032/) · [Batch 033](033/) · [Batch 034](034/) · [Batch 035](035/) · [Batch 036](036/) · [Batch 037](037/) · [Batch 038](038/) · [Batch 039](039/) · [Batch 040](040/) · [Batch 041](041/) · [Batch 042](042/) · [Batch 043](043/) · [Batch 044](044/) · [Batch 045](045/) · [Batch 046](046/) · [Batch 047](047/) · [Batch 048](048/) · [Batch 049](049/) · [Batch 050](050/) · [Batch 051](051/) · [Batch 052](052/) · [Batch 053](053/) · [Batch 054](054/) · [Batch 055](055/) · [Batch 056](056/) · [Batch 057](057/) · [Batch 058](058/) · [Batch 059](059/) · [Batch 060](060/) · [Batch 061](061/) · [Batch 062](062/) · [Batch 063](063/) · [Batch 064](064/) · [Batch 065](065/)
+[Batch 001](001/) · [Batch 002](002/) · [Batch 003](003/) · [Batch 004](004/) · [Batch 005](005/) · [Batch 006](006/) · [Batch 007](007/) · [Batch 008](008/) · [Batch 009](009/) · [Batch 010](010/) · [Batch 011](011/) · [Batch 012](012/) · [Batch 013](013/) · [Batch 014](014/) · [Batch 015](015/) · [Batch 016](016/) · [Batch 017](017/) · [Batch 018](018/) · [Batch 019](019/) · [Batch 020](020/) · [Batch 021](021/) · [Batch 022](022/) · [Batch 023](023/) · [Batch 024](024/) · [Batch 025](025/) · [Batch 026](026/) · [Batch 027](027/) · [Batch 028](028/) · [Batch 029](029/) · [Batch 030](030/) · [Batch 031](031/) · [Batch 032](032/) · [Batch 033](033/) · [Batch 034](034/) · [Batch 035](035/) · [Batch 036](036/) · [Batch 037](037/) · [Batch 038](038/) · [Batch 039](039/) · [Batch 040](040/) · [Batch 041](041/) · [Batch 042](042/) · [Batch 043](043/) · [Batch 044](044/) · [Batch 045](045/) · [Batch 046](046/) · [Batch 047](047/) · [Batch 048](048/) · [Batch 049](049/) · [Batch 050](050/) · [Batch 051](051/) · [Batch 052](052/) · [Batch 053](053/) · [Batch 054](054/) · [Batch 055](055/) · [Batch 056](056/) · [Batch 057](057/) · [Batch 058](058/) · [Batch 059](059/) · [Batch 060](060/) · [Batch 061](061/) · [Batch 062](062/) · [Batch 063](063/) · [Batch 064](064/) · [Batch 065](065/) · [Batch 066](066/)
 
 [Coverage by batch, family, group and region](coverage.csv) · [Pilot acceptance](D-CX-05.json) · [Progress](../../../Data/SpeciesIllustrations/Progress/primary.csv)
 
-**468 of 4798 generated (9.75%). 4330 primary images remaining.**
+**473 of 4798 generated (9.86%). 4325 primary images remaining.**
 
-20 accepted pilots in Debug. 448 new primary candidates, 448 Q90 pairs structurally validated. All 448 await human review. No production approvals or production integrations (0%).
+20 accepted pilots in Debug. 453 new primary candidates, 453 Q90 pairs structurally validated. All 453 await human review. No production approvals or production integrations (0%).
 
-468 have independent scientific and technical review holds. 3370 additional requests await description or photo evidence. Unassigned groups need anatomical classification. Approval counts refer to the current empty production inventory.
+473 have independent scientific and technical review holds. 3390 additional requests await description or photo evidence. Unassigned groups need anatomical classification. Approval counts refer to the current empty production inventory.
 
-Mean new attempts 1.14. New archived PNGs including revisions 1,015,413,697 bytes. Existing pilot masters 40,922,861 bytes. Selected new Q90 pairs 59,903,434 bytes, mean 133,713.
+Mean new attempts 1.13. New archived PNGs including revisions 1,024,620,588 bytes. Existing pilot masters 40,922,861 bytes. Selected new Q90 pairs 60,386,628 bytes, mean 133,304.
 
-Remaining estimate at this sample mix, excluding corrections and variants, 8.62 GB masters and 579.0 MB pairs.
+Remaining estimate at this sample mix, excluding corrections and variants, 8.61 GB masters and 576.5 MB pairs.
 
-Next actionable row 066 / Cryptocentrus cebuanus / 8a5f4d1b-4545-5653-b0c3-81a46cdbed90.
+Next actionable row 067 / Elacatinus phthirophagus / c61feb2d-990d-542f-8d82-d0359e57fd60.
 
 Run `python3 -B Tools/SpeciesIllustrations/production_report.py` from the repository root to verify and resume. See [operator notes](../../../Docs/assets/CX-008.md).
