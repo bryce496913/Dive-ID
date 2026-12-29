@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6a1baa48-3855-5caf-818d-f0b826ce5cf4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6a1baa48-3855-5caf-818d-f0b826ce5cf4",
+    "assetID": "illus:6a1baa48-3855-5caf-818d-f0b826ce5cf4:adult:lateral",
+    "scientificName": "Lutjanus argentimaculatus",
+    "commonName": "Mangrove red snapper",
+    "master": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/native.png",
+    "nativeSHA256": "0583114597c50b2ff77db190300c795efca4ceb4b98f0f2c6f8f87d2d7555b8c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail concavity against truncate field and prominence of scale centres."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/generation.json",
+    "generationSHA256": "121f14662df79f29d8653f373cd8561da6a8f7bf7f1c5e034a923a666525694a",
+    "origin": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/generation.json",
+    "originSHA256": "121f14662df79f29d8653f373cd8561da6a8f7bf7f1c5e034a923a666525694a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6651905cc7e7b7543d770d88ee6c5a78d5c2d6f4aef2d3d401a267bcda04c527",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/6a1baa48-3855-5caf-818d-f0b826ce5cf4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14142,
+  "format": "webp",
+  "sha256": "5916bc7e01f8691c9bcda5a0ee2f50452febc7185be74335a232d2865990e78a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          246,
+          130
+        ],
+        "margins": [
+          12,
+          11,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8439716312056738
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          244,
+          128
+        ],
+        "margins": [
+          14,
+          14,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          243,
+          127
+        ],
+        "margins": [
+          15,
+          15,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 58,
+    "enclosedTransparent": 488,
+    "faint": 764,
+    "possibleMatte": 161
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5011,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:57:23.323315+00:00"
+}

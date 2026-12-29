@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "71fd16ec-e71e-54fb-9780-8c7a57667103",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "71fd16ec-e71e-54fb-9780-8c7a57667103",
+    "assetID": "illus:71fd16ec-e71e-54fb-9780-8c7a57667103:adult:lateral",
+    "scientificName": "Apolemichthys arcuatus",
+    "commonName": "Bandit angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/71fd16ec-e71e-54fb-9780-8c7a57667103/native.png",
+    "nativeSHA256": "a9289e7bedb64f9e872ba389293e4617408b0848ab0fa8ae9f7c86f22d420478",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extent of black onto tail, depth of dorsal spines and band width given tilted photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/71fd16ec-e71e-54fb-9780-8c7a57667103/generation.json",
+    "generationSHA256": "a0608d1e10153c9a2be8483e6bd319e40a094a0317130cc3a2c7b7fb0a286a9f",
+    "origin": "Reports/IllustrationReview/CX-008/033/71fd16ec-e71e-54fb-9780-8c7a57667103/generation.json",
+    "originSHA256": "a0608d1e10153c9a2be8483e6bd319e40a094a0317130cc3a2c7b7fb0a286a9f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c42642e970c698d903304255499f39cf5bdb51c726e68f247af0acc0ec44f157",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1514,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 181,
+  "path": "thumbnails/71fd16ec-e71e-54fb-9780-8c7a57667103-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14206,
+  "format": "webp",
+  "sha256": "c547c3d4e020ec43b8d9c8d905df594558990fbfc488859bed788f46237607b7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          12,
+          240,
+          163
+        ],
+        "margins": [
+          20,
+          12,
+          16,
+          18
+        ],
+        "occupancy": [
+          0.859375,
+          0.8342541436464088
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          19,
+          238,
+          161
+        ],
+        "margins": [
+          22,
+          19,
+          18,
+          20
+        ],
+        "occupancy": [
+          0.84375,
+          0.7845303867403315
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          20,
+          238,
+          160
+        ],
+        "margins": [
+          23,
+          20,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7734806629834254
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 210,
+    "enclosedTransparent": 558,
+    "faint": 979,
+    "possibleMatte": 519
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.904,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:03:00.485910+00:00"
+}

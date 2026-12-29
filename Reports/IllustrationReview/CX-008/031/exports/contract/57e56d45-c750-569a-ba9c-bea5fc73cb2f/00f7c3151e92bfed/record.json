@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "57e56d45-c750-569a-ba9c-bea5fc73cb2f",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "57e56d45-c750-569a-ba9c-bea5fc73cb2f",
+    "assetID": "illus:57e56d45-c750-569a-ba9c-bea5fc73cb2f:adult:lateral",
+    "scientificName": "Chaetodon reticulatus",
+    "commonName": "Mailed butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/57e56d45-c750-569a-ba9c-bea5fc73cb2f/native.png",
+    "nativeSHA256": "0694c7bafdbe7039efebad53773ce8e6c190a89e4d60defbb7cc5275e3d726df",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pale scale field and tail band width. Verify lower orange accent under neutral light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/57e56d45-c750-569a-ba9c-bea5fc73cb2f/generation.json",
+    "generationSHA256": "17bd167bb70130772f77b335973ff1cd56f22cbde5e9fa98f0e1318c2f8ecc56",
+    "origin": "Reports/IllustrationReview/CX-008/031/57e56d45-c750-569a-ba9c-bea5fc73cb2f/generation.json",
+    "originSHA256": "17bd167bb70130772f77b335973ff1cd56f22cbde5e9fa98f0e1318c2f8ecc56"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "00f7c3151e92bfed387a0048b72c6a22fb966f6aa642b2513bfbc04e1ec357b2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/57e56d45-c750-569a-ba9c-bea5fc73cb2f-illus-adult-lateral-r1.webp",
+  "bytes": 165048,
+  "format": "webp",
+  "sha256": "1d669717417bdbc084c664a29d23dffe3bb9ef8b0e445804b84048de182dd1e2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          90,
+          78,
+          944,
+          637
+        ],
+        "margins": [
+          90,
+          78,
+          80,
+          77
+        ],
+        "occupancy": [
+          0.833984375,
+          0.7829131652661064
+        ],
+        "centerOffset": [
+          5.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          91,
+          79,
+          943,
+          636
+        ],
+        "margins": [
+          91,
+          79,
+          81,
+          78
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7801120448179272
+        ],
+        "centerOffset": [
+          5.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 773,
+    "outsideLargest": 9327,
+    "enclosedTransparent": 3291,
+    "faint": 19007,
+    "possibleMatte": 10152
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4636,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:46:36.719915+00:00"
+}

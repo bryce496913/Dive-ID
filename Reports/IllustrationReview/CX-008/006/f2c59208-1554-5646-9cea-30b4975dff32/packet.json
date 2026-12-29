@@ -1,0 +1,72 @@
+{
+  "speciesId": "f2c59208-1554-5646-9cea-30b4975dff32",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:13707",
+    "inaturalist:photo:105146404"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHaemulon flaviguttatum (Yellowspotted grunt), f2c59208-1554-5646-9cea-30b4975dff32. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Haemulidae (grunts), recorded from the Pacific Ocean. Reaches about 42 cm total length.\n\nG — Biology\nadult. Silver grunt with arched back, many fine dark horizontal rows of golden brown dots, blue silver face, conspicuous rounded black blotch at tail base, pale yellow lower fins and translucent forked tail. Single continuous dorsal, mouth closed. \nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "2318851768c4f0d7cd3707c97de8b1a31d22c460494edab192a4e7c84291d4f3",
+  "appearanceSHA256": "b5711c9f72696951f8c3398e280fb12ebc2c629f4d0d691cbafd6aa03da0e4b3",
+  "identitySHA256": "0f95a069e2b9bc406364fe5e70898595bbaf166915538ca3714fd893d79cbb72",
+  "promptSHA256": "d34c844e3922f9c51c765339137daa4a37a3330d3a1c695093bc673862a2736c",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "f2c59208-1554-5646-9cea-30b4975dff32",
+    "scientificName": "Haemulon flaviguttatum",
+    "commonName": "Yellowspotted grunt",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Silver grunt with arched back, many fine dark horizontal rows of golden brown dots, blue silver face, conspicuous rounded black blotch at tail base, pale yellow lower fins and translucent forked tail. Single continuous dorsal, mouth closed. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:13707",
+      "inaturalist:photo:105146404"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/f2c59208-1554-5646-9cea-30b4975dff32-inat-105146404.jpg",
+  "photoSHA256": "cbb98756a32e3ed6ad0ef0973cb245ba4abe53da86ed28d3fa8df7bccb24c3ae",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "26d2c51d-2b67-5d71-9d23-0b1ce1136f61",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "26d2c51d-2b67-5d71-9d23-0b1ce1136f61",
+    "assetID": "illus:26d2c51d-2b67-5d71-9d23-0b1ce1136f61:adult:lateral",
+    "scientificName": "Pseudamia zonata",
+    "commonName": "Paddlefish cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/005/26d2c51d-2b67-5d71-9d23-0b1ce1136f61/native.png",
+    "nativeSHA256": "f4661b823fda602a38e772594f2abc419e956aef492c54d078bb52bb9d4f92af",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Paddle outline visible but extra regular red and white bars and position of dorsal fins differ from single observation. Require specialist review before use."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/26d2c51d-2b67-5d71-9d23-0b1ce1136f61/generation.json",
+    "generationSHA256": "f8530d0ef2df31979bfb1e0c5b2efe087ada76a7e5ee71e28c4bd5da6fc4acef",
+    "origin": "Reports/IllustrationReview/CX-008/005/26d2c51d-2b67-5d71-9d23-0b1ce1136f61/generation.json",
+    "originSHA256": "f8530d0ef2df31979bfb1e0c5b2efe087ada76a7e5ee71e28c4bd5da6fc4acef"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1194f558c7b746f844005fc4dd69ce76b49c11a0d33c454d62c99008e0defb9a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/26d2c51d-2b67-5d71-9d23-0b1ce1136f61-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9660,
+  "format": "webp",
+  "sha256": "c0f1d6140e698fa52918d87a72bd768f44ace638e1e3fa87f11a2016ad116647",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          246,
+          89
+        ],
+        "margins": [
+          12,
+          12,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          244,
+          87
+        ],
+        "margins": [
+          14,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7227722772277227
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          16,
+          243,
+          86
+        ],
+        "margins": [
+          15,
+          16,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.693069306930693
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 23,
+    "enclosedTransparent": 435,
+    "faint": 680,
+    "possibleMatte": 114
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7785,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:59:18.248170+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "0933c4a0-4250-5f3d-a562-a359ecbd0072",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0933c4a0-4250-5f3d-a562-a359ecbd0072",
+    "assetID": "illus:0933c4a0-4250-5f3d-a562-a359ecbd0072:adult:lateral",
+    "scientificName": "Suezichthys aylingi",
+    "commonName": "Crimson cleaner fish",
+    "master": "Reports/IllustrationReview/CX-008/044/0933c4a0-4250-5f3d-a562-a359ecbd0072/native.png",
+    "nativeSHA256": "2a569e9f752ba50f4cc42c4083b119fd1ed6b4e0345917e2fd3e9bf6f959b465",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White streak prominent. Verify red phase maturity and width of translucent lower fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/0933c4a0-4250-5f3d-a562-a359ecbd0072/generation.json",
+    "generationSHA256": "6436c01a14d0486085e3c48728424282117e978a5224ccf6cf1c8f18300cbcf6",
+    "origin": "Reports/IllustrationReview/CX-008/044/0933c4a0-4250-5f3d-a562-a359ecbd0072/generation.json",
+    "originSHA256": "6436c01a14d0486085e3c48728424282117e978a5224ccf6cf1c8f18300cbcf6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "356b899016c31d3ed4051253b4a58e3570fbae05aae608d8d5069f35039965d1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/0933c4a0-4250-5f3d-a562-a359ecbd0072-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9318,
+  "format": "webp",
+  "sha256": "c7763ec46e3a1b9b4bd6eb7f32c218a2fbfdf6bc958c5a4f7dbb8018cca01f84",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          15,
+          238,
+          87
+        ],
+        "margins": [
+          19,
+          15,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          17,
+          236,
+          85
+        ],
+        "margins": [
+          21,
+          17,
+          20,
+          16
+        ],
+        "occupancy": [
+          0.83984375,
+          0.6732673267326733
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          18,
+          236,
+          85
+        ],
+        "margins": [
+          22,
+          18,
+          20,
+          16
+        ],
+        "occupancy": [
+          0.8359375,
+          0.6633663366336634
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 29,
+    "enclosedTransparent": 339,
+    "faint": 535,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1913,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:04.743715+00:00"
+}

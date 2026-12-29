@@ -3,7 +3,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import mean
 from PIL import Image,ImageDraw,ImageFont
-from catalogue_progress import queue, csv_write, BASE, PROGRESS, ROOT, load, verified
+from catalogue_progress import rejected_original, queue, csv_write, BASE, PROGRESS, ROOT, load, verified
 from processing_report import composite
 from reference_prompt import DEFAULT
 
@@ -52,8 +52,13 @@ def batch_report(batch, rows, pilots):
         if notes:
             issues.append((name,notes,ROOT/r['thumbnail'],'thumb'))
         if int(r['revision'])>1:
-            first=load(folder/sid/'checkpoint.json')
-            revisions.extend([(name+' r1','Previous',ROOT/first['outputs'][0]['path'],'plate'),
+            if (folder/sid/'rejected.json').exists():
+                previous=rejected_original(folder/sid)
+                label='Rejected native · failed processing'
+            else:
+                previous=ROOT/load(folder/sid/'checkpoint.json')['outputs'][0]['path']
+                label='Previous'
+            revisions.extend([(name+' r1',label,previous,'plate'),
                               (title,'New review required',ROOT/r['display'],'plate')])
         reviews.append(dict(batch=batch,speciesId=sid,commonName=r['commonName'],scientificName=name,
                             revision=r['revision'],masterSHA256=rec['accessibility']['nativeSHA256'],

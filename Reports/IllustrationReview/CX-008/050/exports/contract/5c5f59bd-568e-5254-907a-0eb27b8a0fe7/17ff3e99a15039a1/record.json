@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5c5f59bd-568e-5254-907a-0eb27b8a0fe7",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5c5f59bd-568e-5254-907a-0eb27b8a0fe7",
+    "assetID": "illus:5c5f59bd-568e-5254-907a-0eb27b8a0fe7:adult:lateral",
+    "scientificName": "Epinephelus polyphekadion",
+    "commonName": "Camouflage grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/5c5f59bd-568e-5254-907a-0eb27b8a0fe7/native.png",
+    "nativeSHA256": "c89005ea8321a7f96e7125dbd86f9546652d342ed00fe3ad048503097d039cbf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify cheek dot density and near-regular spacing of tail flecks against irregular photo markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/5c5f59bd-568e-5254-907a-0eb27b8a0fe7/generation.json",
+    "generationSHA256": "9e8ca50f75c3890fc2f03fe852709a45e42d44b4eebb22ebb8c18b0326366f1b",
+    "origin": "Reports/IllustrationReview/CX-008/050/5c5f59bd-568e-5254-907a-0eb27b8a0fe7/generation.json",
+    "originSHA256": "9e8ca50f75c3890fc2f03fe852709a45e42d44b4eebb22ebb8c18b0326366f1b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "17ff3e99a15039a1c119164e22805ec6d22dfa14385f834691e05b8827b41557",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      33,
+      9,
+      1745,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/5c5f59bd-568e-5254-907a-0eb27b8a0fe7-illus-adult-lateral-r1.webp",
+  "bytes": 165136,
+  "format": "webp",
+  "sha256": "4cf87fe00026db09c05db1feb48a292ba92587a90f8d4e28ea84c971359a1927",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          47,
+          978,
+          514
+        ],
+        "margins": [
+          45,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8339285714285715
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          60,
+          976,
+          509
+        ],
+        "margins": [
+          47,
+          60,
+          48,
+          51
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8017857142857143
+        ],
+        "centerOffset": [
+          -0.5,
+          4.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          61,
+          976,
+          508
+        ],
+        "margins": [
+          48,
+          61,
+          48,
+          52
+        ],
+        "occupancy": [
+          0.90625,
+          0.7982142857142858
+        ],
+        "centerOffset": [
+          0.0,
+          4.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 66,
+    "outsideLargest": 206,
+    "enclosedTransparent": 2132,
+    "faint": 4725,
+    "possibleMatte": 2408
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7308,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:39:13.518994+00:00"
+}

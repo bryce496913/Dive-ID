@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ce3878f4-d52a-5bf0-be64-685966442643",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ce3878f4-d52a-5bf0-be64-685966442643",
+    "assetID": "illus:ce3878f4-d52a-5bf0-be64-685966442643:adult:lateral",
+    "scientificName": "Chrysiptera starcki",
+    "commonName": "Starck's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/ce3878f4-d52a-5bf0-be64-685966442643/native.png",
+    "nativeSHA256": "385b31dc3ce9bb027c69fcc68694c9502edbd554bcf47258bd66c8ece8bd229f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal hue and blue peduncle length against regional alternatives."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/ce3878f4-d52a-5bf0-be64-685966442643/generation.json",
+    "generationSHA256": "ec3a9acf23d61b405b530debdaecf1179644165196da3b157aa35be4b49d4850",
+    "origin": "Reports/IllustrationReview/CX-008/014/ce3878f4-d52a-5bf0-be64-685966442643/generation.json",
+    "originSHA256": "ec3a9acf23d61b405b530debdaecf1179644165196da3b157aa35be4b49d4850"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fc8e2959f94d84dfd7c3397efa0227dff14352b62335a549442b6021f0768be9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/ce3878f4-d52a-5bf0-be64-685966442643-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12818,
+  "format": "webp",
+  "sha256": "343bb337da21920b4f1e1875b2e455cf71159df17608d58ad9bc1db2e88ee38b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          129
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          13,
+          240,
+          127
+        ],
+        "margins": [
+          21,
+          13,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          14,
+          239,
+          126
+        ],
+        "margins": [
+          22,
+          14,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 196,
+    "enclosedTransparent": 494,
+    "faint": 938,
+    "possibleMatte": 247
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.2882,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:16.296140+00:00"
+}

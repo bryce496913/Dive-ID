@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c95d42dc-fe74-565e-9b01-bef6e78f4f57",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c95d42dc-fe74-565e-9b01-bef6e78f4f57",
+    "assetID": "illus:c95d42dc-fe74-565e-9b01-bef6e78f4f57:adult:lateral",
+    "scientificName": "Plectropomus oligacanthus",
+    "commonName": "Highfin coralgrouper",
+    "master": "Reports/IllustrationReview/CX-008/052/c95d42dc-fe74-565e-9b01-bef6e78f4f57/native.png",
+    "nativeSHA256": "10834ed68f430df22cf0ed37734a19c73817fa8e1e70ea06143826b5e14216ea",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check soft dorsal height and rearward sweep against less extended photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/c95d42dc-fe74-565e-9b01-bef6e78f4f57/generation.json",
+    "generationSHA256": "90313fd9a9692ea4f5ec4f22e2625eb9aad8b70be2d7900578f11d0508f5dec0",
+    "origin": "Reports/IllustrationReview/CX-008/052/c95d42dc-fe74-565e-9b01-bef6e78f4f57/generation.json",
+    "originSHA256": "90313fd9a9692ea4f5ec4f22e2625eb9aad8b70be2d7900578f11d0508f5dec0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8f784b1905c19e839e2ecb207c6ce10b904186b48d17811ada8e5f3556e331ba",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/c95d42dc-fe74-565e-9b01-bef6e78f4f57-illus-adult-lateral-r1.webp",
+  "bytes": 134946,
+  "format": "webp",
+  "sha256": "a1baa5ddb721510e88b298f76310a199689f42bf25ba07fbeb4ba16c10c7c841",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          51,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8261648745519713
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          76,
+          960,
+          491
+        ],
+        "margins": [
+          69,
+          76,
+          64,
+          67
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7437275985663082
+        ],
+        "centerOffset": [
+          2.5,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          76,
+          959,
+          491
+        ],
+        "margins": [
+          69,
+          76,
+          65,
+          67
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7437275985663082
+        ],
+        "centerOffset": [
+          2.0,
+          4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 642,
+    "outsideLargest": 3840,
+    "enclosedTransparent": 2290,
+    "faint": 8719,
+    "possibleMatte": 4095
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 8.2807,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:47.696347+00:00"
+}

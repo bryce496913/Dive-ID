@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "12bf6758-aa79-5211-8d9b-dba6f021b6cb",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "12bf6758-aa79-5211-8d9b-dba6f021b6cb",
+    "assetID": "illus:12bf6758-aa79-5211-8d9b-dba6f021b6cb:adult:lateral",
+    "scientificName": "Macropharyngodon kuiteri",
+    "commonName": "Black leopard wrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/12bf6758-aa79-5211-8d9b-dba6f021b6cb/native.png",
+    "nativeSHA256": "b0a410e0477885e98495e981de3ff390e428dc0370d741e1370bc70f65bcee4c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check shoulder spot position, tail transparency and fin speckling."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/12bf6758-aa79-5211-8d9b-dba6f021b6cb/generation.json",
+    "generationSHA256": "a4a0b25a25f4aac0348a2ad97a71ca8c3bb7be4b73ca000b46a71db33ac97acf",
+    "origin": "Reports/IllustrationReview/CX-008/042/12bf6758-aa79-5211-8d9b-dba6f021b6cb/generation.json",
+    "originSHA256": "a4a0b25a25f4aac0348a2ad97a71ca8c3bb7be4b73ca000b46a71db33ac97acf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "37857723ef16f1f78367177663ef5f6224cd5567fc338efe55f16bb387ebad16",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/12bf6758-aa79-5211-8d9b-dba6f021b6cb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12980,
+  "format": "webp",
+  "sha256": "adb2e71f442c5d0fc9a42516ee0d0c92f2ed50c165740adf9c4d7562d9f29b0a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          15,
+          240,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          17,
+          238,
+          124
+        ],
+        "margins": [
+          20,
+          17,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          18,
+          237,
+          123
+        ],
+        "margins": [
+          21,
+          18,
+          19,
+          17
+        ],
+        "occupancy": [
+          0.84375,
+          0.75
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 429,
+    "faint": 574,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 10.5096,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:24.548015+00:00"
+}

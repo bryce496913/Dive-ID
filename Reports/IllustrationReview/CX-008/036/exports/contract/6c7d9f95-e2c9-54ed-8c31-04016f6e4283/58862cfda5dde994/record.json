@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6c7d9f95-e2c9-54ed-8c31-04016f6e4283",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c7d9f95-e2c9-54ed-8c31-04016f6e4283",
+    "assetID": "illus:6c7d9f95-e2c9-54ed-8c31-04016f6e4283:adult:lateral",
+    "scientificName": "Bodianus loxozonus",
+    "commonName": "Blackfin hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/native.png",
+    "nativeSHA256": "b30484c906a8a4ea80414ac424bb7c4b15b08196d763cd5ba62c777290e38502",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check whether band should extend onto soft dorsal and confirm tail fork depth against angled photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/generation.json",
+    "generationSHA256": "f7066dbdccdf9d7e1e37efa29944750005ca4e877265fda6ba08f217a443dd2c",
+    "origin": "Reports/IllustrationReview/CX-008/036/6c7d9f95-e2c9-54ed-8c31-04016f6e4283/generation.json",
+    "originSHA256": "f7066dbdccdf9d7e1e37efa29944750005ca4e877265fda6ba08f217a443dd2c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "58862cfda5dde994a6e20d26e704e03cbe22c835785b8bf13cd53a2ba7e489e3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/6c7d9f95-e2c9-54ed-8c31-04016f6e4283-illus-adult-lateral-r1.webp",
+  "bytes": 112470,
+  "format": "webp",
+  "sha256": "8bea8e0f4ca639b83c3614d5f9c3977696dd5f51023f2d622d3e92858ed9d759",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          976,
+          513
+        ],
+        "margins": [
+          46,
+          47,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8336314847942755
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          84,
+          89,
+          963,
+          483
+        ],
+        "margins": [
+          84,
+          89,
+          61,
+          76
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7048300536672629
+        ],
+        "centerOffset": [
+          11.5,
+          6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          90,
+          962,
+          483
+        ],
+        "margins": [
+          85,
+          90,
+          62,
+          76
+        ],
+        "occupancy": [
+          0.8564453125,
+          0.7030411449016101
+        ],
+        "centerOffset": [
+          11.5,
+          7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 385,
+    "outsideLargest": 3281,
+    "enclosedTransparent": 2203,
+    "faint": 8415,
+    "possibleMatte": 5816
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7797,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:24:57.320404+00:00"
+}

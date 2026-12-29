@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de",
+    "assetID": "illus:b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de:adult:lateral",
+    "scientificName": "Omobranchus fasciolatoceps",
+    "commonName": "Omobranchus fasciolatoceps",
+    "master": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/r2/native.png",
+    "nativeSHA256": "942ce56b53b32d65ba9e31158f433de8b13261ee93c7c09328d088c3fa604c33",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Smooth flank restored. Check crest size, bar angles and sex-specific variation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/r2/generation.json",
+    "generationSHA256": "4c37d52336285afa9ffaa1cc59deb2d41f6542f6661858f4bffc5ae6b59795d5",
+    "origin": "Reports/IllustrationReview/CX-008/061/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de/r2/generation.json",
+    "originSHA256": "4c37d52336285afa9ffaa1cc59deb2d41f6542f6661858f4bffc5ae6b59795d5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "201dae63039f5e90b3c61efc9c4fb413a7eb77e25665e9592a07bddee2edfbcd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      39,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 135,
+  "path": "thumbnails/b4c6a6f8-dd7d-55bb-b7d8-acf75bbfd2de-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10308,
+  "format": "webp",
+  "sha256": "b06cfa56de793e821a7cc39b5cd44d50f9f2191ce914411f81488be5de78a684",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          14,
+          244,
+          109
+        ],
+        "margins": [
+          13,
+          14,
+          12,
+          26
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7037037037037037
+        ],
+        "centerOffset": [
+          0.5,
+          -6.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          22,
+          242,
+          107
+        ],
+        "margins": [
+          16,
+          22,
+          14,
+          28
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6296296296296297
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          23,
+          242,
+          106
+        ],
+        "margins": [
+          17,
+          23,
+          14,
+          29
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6148148148148148
+        ],
+        "centerOffset": [
+          1.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 84,
+    "enclosedTransparent": 410,
+    "faint": 770,
+    "possibleMatte": 218
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1646,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:41:00.091078+00:00"
+}

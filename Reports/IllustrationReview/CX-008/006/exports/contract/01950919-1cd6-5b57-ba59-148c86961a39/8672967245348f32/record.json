@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "01950919-1cd6-5b57-ba59-148c86961a39",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "01950919-1cd6-5b57-ba59-148c86961a39",
+    "assetID": "illus:01950919-1cd6-5b57-ba59-148c86961a39:adult:lateral",
+    "scientificName": "Orthopristis rubra",
+    "commonName": "Corocoro grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/01950919-1cd6-5b57-ba59-148c86961a39/native.png",
+    "nativeSHA256": "c60287b387c91a531e5ed799d4d0a3a48120692ec1ac8804f84b1da180c25bcd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mottling retained. Lower fins clearer than source permits. Confirm orange and tail markings independently."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/01950919-1cd6-5b57-ba59-148c86961a39/generation.json",
+    "generationSHA256": "bca15ffe1dcbcb8d9c20a40b559d025e842d54a16e317487300bf8579280b5ed",
+    "origin": "Reports/IllustrationReview/CX-008/006/01950919-1cd6-5b57-ba59-148c86961a39/generation.json",
+    "originSHA256": "bca15ffe1dcbcb8d9c20a40b559d025e842d54a16e317487300bf8579280b5ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8672967245348f32752f27a5150b091132fcd85f2b4b9b1077c286946107b7af",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/01950919-1cd6-5b57-ba59-148c86961a39-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13144,
+  "format": "webp",
+  "sha256": "7a1f3034f3150c73860016b67a20754f3b55b1a6da3994f152325cf1249ddbd4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          245,
+          129
+        ],
+        "margins": [
+          16,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8368794326241135
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          243,
+          127
+        ],
+        "margins": [
+          18,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          242,
+          126
+        ],
+        "margins": [
+          19,
+          15,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 21,
+    "outsideLargest": 80,
+    "enclosedTransparent": 465,
+    "faint": 773,
+    "possibleMatte": 217
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.5353,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:57.170033+00:00"
+}

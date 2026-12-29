@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c9f15f09-c51e-5c76-b9a1-807cba7c9482",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "c9f15f09-c51e-5c76-b9a1-807cba7c9482",
+    "assetID": "illus:c9f15f09-c51e-5c76-b9a1-807cba7c9482:adult:lateral",
+    "scientificName": "Ocyurus chrysurus",
+    "commonName": "Yellowtail snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/r2/native.png",
+    "nativeSHA256": "542f4cf3a3474e55ea8bce10d3dd758d00684fba5305d821cb09f8801222ef8c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal haze removed. Review yellow spot density and stripe width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/r2/generation.json",
+    "generationSHA256": "3479251ae1a60f45a0462115f84b54c72cb21553558537b0650256e7a2156736",
+    "origin": "Reports/IllustrationReview/CX-008/055/c9f15f09-c51e-5c76-b9a1-807cba7c9482/r2/generation.json",
+    "originSHA256": "3479251ae1a60f45a0462115f84b54c72cb21553558537b0650256e7a2156736"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ff72108b5ecaadd1687e53d859cb8b93075ae199bf33bdad26529089ac8aa215",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      45,
+      27,
+      1755,
+      841
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 536,
+  "path": "display/c9f15f09-c51e-5c76-b9a1-807cba7c9482-illus-adult-lateral-r2.webp",
+  "bytes": 97476,
+  "format": "webp",
+  "sha256": "694f9f687395cb4305ea84fa42c3469f75a82b8b6ee1fb71877760d11f0fa5b7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          46,
+          972,
+          490
+        ],
+        "margins": [
+          45,
+          46,
+          52,
+          46
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.8283582089552238
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          67,
+          970,
+          475
+        ],
+        "margins": [
+          47,
+          67,
+          54,
+          61
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.7611940298507462
+        ],
+        "centerOffset": [
+          -3.5,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          68,
+          969,
+          475
+        ],
+        "margins": [
+          48,
+          68,
+          55,
+          61
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.7593283582089553
+        ],
+        "centerOffset": [
+          -3.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 374,
+    "enclosedTransparent": 2244,
+    "faint": 5628,
+    "possibleMatte": 1445
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.098,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:15:23.464227+00:00"
+}

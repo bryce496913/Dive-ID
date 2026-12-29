@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e72de321-e8a2-5733-a22d-c1f2ecde31eb",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e72de321-e8a2-5733-a22d-c1f2ecde31eb",
+    "assetID": "illus:e72de321-e8a2-5733-a22d-c1f2ecde31eb:adult:lateral",
+    "scientificName": "Paracaesio sordida",
+    "commonName": "Sordid snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/native.png",
+    "nativeSHA256": "5ee0fbf579ef5800434fef57b23dec0284b8a8af282eb9fb9be04739227ac2b9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Scale rows visible. Verify contrast and caudal lobe length in live fish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/generation.json",
+    "generationSHA256": "1048574bcde4a045eb2ec624dc3834a9a1b6038a4018299bbb6e4a9db631c435",
+    "origin": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/generation.json",
+    "originSHA256": "1048574bcde4a045eb2ec624dc3834a9a1b6038a4018299bbb6e4a9db631c435"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "189c41e10af8a0bdb07d1a0812d270bc3d6b3fc42b29f306b0470eb18c2956c8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/e72de321-e8a2-5733-a22d-c1f2ecde31eb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11560,
+  "format": "webp",
+  "sha256": "0ee34e5a7d1a6f0e776573d3037acd2c9f826582901f60f00b738fee2ba52492",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          15,
+          246,
+          124
+        ],
+        "margins": [
+          14,
+          15,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.90625,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          19,
+          244,
+          119
+        ],
+        "margins": [
+          16,
+          19,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.890625,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          243,
+          119
+        ],
+        "margins": [
+          17,
+          20,
+          13,
+          21
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7071428571428572
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 54,
+    "outsideLargest": 204,
+    "enclosedTransparent": 437,
+    "faint": 834,
+    "possibleMatte": 324
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3212,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:01.891148+00:00"
+}

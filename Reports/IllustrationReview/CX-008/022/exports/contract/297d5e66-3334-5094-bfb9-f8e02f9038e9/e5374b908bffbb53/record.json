@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+    "assetID": "illus:297d5e66-3334-5094-bfb9-f8e02f9038e9:adult:lateral",
+    "scientificName": "Heptranchias perlo",
+    "commonName": "Sharpnose sevengill shark",
+    "master": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/native.png",
+    "nativeSHA256": "51073ca07152ecacf218b33a5cb1a394fab2f7405557e03a5ebad0c9cb371136",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing distinct pelvic silhouette ahead of anal. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/generation.json",
+    "generationSHA256": "5b3bb26e8def51e12b1bfde4e90c84617e7c9369adf60f3914784059bb785e56",
+    "origin": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/generation.json",
+    "originSHA256": "5b3bb26e8def51e12b1bfde4e90c84617e7c9369adf60f3914784059bb785e56"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e5374b908bffbb53f0941d19db5502060f2b5ecb99056fa583e1b1bf3b3694eb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      46,
+      21,
+      2158,
+      684
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 384,
+  "path": "display/297d5e66-3334-5094-bfb9-f8e02f9038e9-illus-adult-lateral-r1.webp",
+  "bytes": 36560,
+  "format": "webp",
+  "sha256": "b8e523fdac24ffd527eb8cb5f26693bc2bc35f9ba2cf8489ce0c85c648b3079f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          56,
+          965,
+          338
+        ],
+        "margins": [
+          45,
+          56,
+          59,
+          46
+        ],
+        "occupancy": [
+          0.8984375,
+          0.734375
+        ],
+        "centerOffset": [
+          -7.0,
+          5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          105,
+          963,
+          315
+        ],
+        "margins": [
+          47,
+          105,
+          61,
+          69
+        ],
+        "occupancy": [
+          0.89453125,
+          0.546875
+        ],
+        "centerOffset": [
+          -7.0,
+          18.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          47,
+          106,
+          963,
+          314
+        ],
+        "margins": [
+          47,
+          106,
+          61,
+          70
+        ],
+        "occupancy": [
+          0.89453125,
+          0.5416666666666666
+        ],
+        "centerOffset": [
+          -7.0,
+          18.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 40,
+    "outsideLargest": 110,
+    "enclosedTransparent": 1551,
+    "faint": 2556,
+    "possibleMatte": 834
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1421,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:28:11.898481+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "ca6c504334e4202222490f62ac43be2f11716ca0de1e5c3607fb5c06ae26848b",
+      "usage": "standard candidate",
+      "processingID": "a9e7ebcf8aa27f8e77afcf657feacb7c211be29583aacf95270f7ba1b82faa43",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/044/exports/contract/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/a9e7ebcf8aa27f8e/display/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f-illus-adult-lateral-r1.webp",
+      "bytes": 128466,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "fe1247503e9c9be41e02ebdab1ad0d57f2c812873c57ed22be7804cc282b3b14",
+      "usage": "standard candidate",
+      "processingID": "6a7e6fafa5871a8ee909fd6f8ccf5a4d649a325c196bb43b6652fefbcb1d9491",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/044/exports/contract/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/6a7e6fafa5871a8e/thumbnails/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12464,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+      "variant": "adult",
+      "group": "labroid",
+      "view": "lateral",
+      "revision": 1,
+      "id": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+      "assetID": "illus:403488eb-ab56-5c2e-b69e-bd7e4daf3f8f:adult:lateral",
+      "scientificName": "Scarus schlegeli",
+      "commonName": "Yellowband parrotfish",
+      "master": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/native.png",
+      "nativeSHA256": "9849f5d64c8f134a8905e9a5a2c160c243f3eeccd8e5f82d309fc993b411c2bb",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Band and split colour fields visible. Check beak edge and extent of cheek stripes."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+      "generationSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c",
+      "origin": "Reports/IllustrationReview/CX-008/044/403488eb-ab56-5c2e-b69e-bd7e4daf3f8f/generation.json",
+      "originSHA256": "609888c420a13e7800e9991e8dbe6477c3d3a96d33026abcb78fda674884061c"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2026568,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            1.0
+          ],
+          "centerOffset": [
+            -7.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            64,
+            52,
+            1727,
+            846
+          ],
+          "margins": [
+            64,
+            52,
+            47,
+            41
+          ],
+          "occupancy": [
+            0.9374295377677565,
+            0.895152198421646
+          ],
+          "centerOffset": [
+            8.5,
+            5.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            65,
+            53,
+            1725,
+            843
+          ],
+          "margins": [
+            65,
+            53,
+            49,
+            44
+          ],
+          "occupancy": [
+            0.9357384441939121,
+            0.8906426155580609
+          ],
+          "centerOffset": [
+            8.0,
+            4.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 129,
+      "opaqueEdge": 0,
+      "components": 1764,
+      "outsideLargest": 10632,
+      "enclosedTransparent": 4444,
+      "faint": 31931,
+      "possibleMatte": 15295
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "044",
+  "processed": "2026-12-28",
+  "scientificReview": "Band and split colour fields visible. Check beak edge and extent of cheek stripes.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "403488eb-ab56-5c2e-b69e-bd7e4daf3f8f",
+    "revision": 1,
+    "text": "Yellowband parrotfish with a green back, plum belly and short yellow band before a dark blue tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "9849f5d64c8f134a8905e9a5a2c160c243f3eeccd8e5f82d309fc993b411c2bb",
+    "hashes": [
+      "ca6c504334e4202222490f62ac43be2f11716ca0de1e5c3607fb5c06ae26848b",
+      "fe1247503e9c9be41e02ebdab1ad0d57f2c812873c57ed22be7804cc282b3b14"
+    ]
+  }
+}

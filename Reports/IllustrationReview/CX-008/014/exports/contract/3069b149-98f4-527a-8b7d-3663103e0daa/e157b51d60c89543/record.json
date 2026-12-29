@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3069b149-98f4-527a-8b7d-3663103e0daa",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3069b149-98f4-527a-8b7d-3663103e0daa",
+    "assetID": "illus:3069b149-98f4-527a-8b7d-3663103e0daa:adult:lateral",
+    "scientificName": "Chrysiptera talboti",
+    "commonName": "Talbot's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/3069b149-98f4-527a-8b7d-3663103e0daa/native.png",
+    "nativeSHA256": "223663c915ddb49f3e09ff012862c376ed99b61181d425004472e5f1f48ad416",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Black spot visible. Verify angle and placement relative to soft dorsal and saturation of pink."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/3069b149-98f4-527a-8b7d-3663103e0daa/generation.json",
+    "generationSHA256": "8d4d8b2bfd334ab051c7190a2d7983d45836f4148afa08ef18b0cfe5d2a0603a",
+    "origin": "Reports/IllustrationReview/CX-008/014/3069b149-98f4-527a-8b7d-3663103e0daa/generation.json",
+    "originSHA256": "8d4d8b2bfd334ab051c7190a2d7983d45836f4148afa08ef18b0cfe5d2a0603a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e157b51d60c895437da57a78af555febf3973daa25bf896c76ae9c85e4664295",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/3069b149-98f4-527a-8b7d-3663103e0daa-illus-adult-lateral-r1.webp",
+  "bytes": 127840,
+  "format": "webp",
+  "sha256": "67bc78c714e7698925e868fb9033bee958d9bb70d5c21e385c8ee040a4c9e5d1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          976,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          85,
+          57,
+          959,
+          506
+        ],
+        "margins": [
+          85,
+          57,
+          65,
+          56
+        ],
+        "occupancy": [
+          0.853515625,
+          0.798932384341637
+        ],
+        "centerOffset": [
+          10.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          58,
+          958,
+          505
+        ],
+        "margins": [
+          85,
+          58,
+          66,
+          57
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.7953736654804271
+        ],
+        "centerOffset": [
+          9.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 327,
+    "outsideLargest": 3543,
+    "enclosedTransparent": 2264,
+    "faint": 9998,
+    "possibleMatte": 5537
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3623,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:16.839673+00:00"
+}

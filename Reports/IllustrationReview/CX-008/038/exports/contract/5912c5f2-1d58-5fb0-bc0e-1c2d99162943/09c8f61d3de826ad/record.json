@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5912c5f2-1d58-5fb0-bc0e-1c2d99162943",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5912c5f2-1d58-5fb0-bc0e-1c2d99162943",
+    "assetID": "illus:5912c5f2-1d58-5fb0-bc0e-1c2d99162943:adult:lateral",
+    "scientificName": "Choerodon zamboangae",
+    "commonName": "Purple eyebrowed tuskfish",
+    "master": "Reports/IllustrationReview/CX-008/038/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/native.png",
+    "nativeSHA256": "3701e4fd8e534fafd5d98c12a97b86bbd4d856c567c1151eb37a62fd71722bcb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check canine visibility, cream wedge shape and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/generation.json",
+    "generationSHA256": "1d013192df1613a3e301547bcc0ac5ddcf24fad79da30dd38197b653c56d1840",
+    "origin": "Reports/IllustrationReview/CX-008/038/5912c5f2-1d58-5fb0-bc0e-1c2d99162943/generation.json",
+    "originSHA256": "1d013192df1613a3e301547bcc0ac5ddcf24fad79da30dd38197b653c56d1840"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "09c8f61d3de826ad8b3c62ed8d8ba7052b8ea533b96b42ba0f0ae87d447c72ea",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/5912c5f2-1d58-5fb0-bc0e-1c2d99162943-illus-adult-lateral-r1.webp",
+  "bytes": 152036,
+  "format": "webp",
+  "sha256": "203940b77e850d990e02221a700c01a1b9cd971f02b0fcd079cfd63e47e7f54c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          65,
+          954,
+          498
+        ],
+        "margins": [
+          71,
+          65,
+          70,
+          60
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.7759856630824373
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          66,
+          953,
+          497
+        ],
+        "margins": [
+          71,
+          66,
+          71,
+          61
+        ],
+        "occupancy": [
+          0.861328125,
+          0.7724014336917563
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 600,
+    "outsideLargest": 4915,
+    "enclosedTransparent": 4543,
+    "faint": 46126,
+    "possibleMatte": 28915
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7511,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:46.540759+00:00"
+}

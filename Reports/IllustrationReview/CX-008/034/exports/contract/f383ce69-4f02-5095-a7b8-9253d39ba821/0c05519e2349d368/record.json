@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f383ce69-4f02-5095-a7b8-9253d39ba821",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f383ce69-4f02-5095-a7b8-9253d39ba821",
+    "assetID": "illus:f383ce69-4f02-5095-a7b8-9253d39ba821:adult:lateral",
+    "scientificName": "Chaetodontoplus duboulayi",
+    "commonName": "Scribbled angelfish",
+    "master": "Reports/IllustrationReview/CX-008/034/f383ce69-4f02-5095-a7b8-9253d39ba821/r2/native.png",
+    "nativeSHA256": "1e801fbc95d8de5469eebf7286521240df6ba66238ead24ada7e01f9d428582b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Clear gap restored between collar and wedge. Check wedge height and angle, sex-linked striping and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/034/f383ce69-4f02-5095-a7b8-9253d39ba821/r2/generation.json",
+    "generationSHA256": "85d5d226fe51d05982087b8c8ba6ebd3e9cfb89698ca5b1b9e82d0c37c98f350",
+    "origin": "Reports/IllustrationReview/CX-008/034/f383ce69-4f02-5095-a7b8-9253d39ba821/r2/generation.json",
+    "originSHA256": "85d5d226fe51d05982087b8c8ba6ebd3e9cfb89698ca5b1b9e82d0c37c98f350"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0c05519e2349d36829c84779318e05469c6396f518ede037fdc30fe6deb2594e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      1524,
+      1008
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 174,
+  "path": "thumbnails/f383ce69-4f02-5095-a7b8-9253d39ba821-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 14758,
+  "format": "webp",
+  "sha256": "92490d11c62bfd5755389cad419b269f08c59b9fdbfc3ca8047d425b8a2bffd7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          16,
+          241,
+          160
+        ],
+        "margins": [
+          19,
+          16,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8275862068965517
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          18,
+          239,
+          157
+        ],
+        "margins": [
+          21,
+          18,
+          17,
+          17
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7988505747126436
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          19,
+          239,
+          156
+        ],
+        "margins": [
+          21,
+          19,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7873563218390804
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 23,
+    "enclosedTransparent": 536,
+    "faint": 742,
+    "possibleMatte": 145
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 10.0347,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:11:13.051941+00:00"
+}

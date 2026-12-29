@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4548b6d8-3f39-5d50-bf44-4a30b39c70ce",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4548b6d8-3f39-5d50-bf44-4a30b39c70ce",
+    "assetID": "illus:4548b6d8-3f39-5d50-bf44-4a30b39c70ce:adult:lateral",
+    "scientificName": "Hypoplectrus puella",
+    "commonName": "Barred hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/native.png",
+    "nativeSHA256": "a861b35550c3d33ce84ed7f57c45410876129e4e843a62b989d889b31a4f39c8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check angle of head bars and reach of central band."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/generation.json",
+    "generationSHA256": "e6a4adf815bf26cdfe27ce7a2794a6d54651a734b42e99ac5d7606cb0adfc1c9",
+    "origin": "Reports/IllustrationReview/CX-008/056/4548b6d8-3f39-5d50-bf44-4a30b39c70ce/generation.json",
+    "originSHA256": "e6a4adf815bf26cdfe27ce7a2794a6d54651a734b42e99ac5d7606cb0adfc1c9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "55caab18b40881e683a99f2d6493470b937dd35ce457fac8b36e1886dfff4ad6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4548b6d8-3f39-5d50-bf44-4a30b39c70ce-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12658,
+  "format": "webp",
+  "sha256": "a5191683e8344692de2274825ddbc47acbcbe78e8c1dfefcb464756a3bfb6081",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          241,
+          130
+        ],
+        "margins": [
+          17,
+          11,
+          15,
+          10
+        ],
+        "occupancy": [
+          0.875,
+          0.85
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          239,
+          128
+        ],
+        "margins": [
+          19,
+          13,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.859375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          238,
+          127
+        ],
+        "margins": [
+          19,
+          13,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 28,
+    "enclosedTransparent": 511,
+    "faint": 706,
+    "possibleMatte": 204
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6142,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:07.240453+00:00"
+}

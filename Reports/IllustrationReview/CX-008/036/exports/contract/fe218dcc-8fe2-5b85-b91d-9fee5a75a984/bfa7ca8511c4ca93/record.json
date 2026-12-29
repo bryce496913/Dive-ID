@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fe218dcc-8fe2-5b85-b91d-9fee5a75a984",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fe218dcc-8fe2-5b85-b91d-9fee5a75a984",
+    "assetID": "illus:fe218dcc-8fe2-5b85-b91d-9fee5a75a984:adult:lateral",
+    "scientificName": "Anampses meleagrides",
+    "commonName": "Spotted wrasse",
+    "master": "Reports/IllustrationReview/CX-008/036/fe218dcc-8fe2-5b85-b91d-9fee5a75a984/native.png",
+    "nativeSHA256": "825f78dd863fc981c667da9a5664d18e524bbe4ad7f38450aeb09e83a9217231",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Initial phase only. Check spot density and dorsal spine count. Closed lips conceal dentition."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/fe218dcc-8fe2-5b85-b91d-9fee5a75a984/generation.json",
+    "generationSHA256": "d595fabedb76689751e6da5cdb836c5ef7167579ed72bb04051a4caf67699dd2",
+    "origin": "Reports/IllustrationReview/CX-008/036/fe218dcc-8fe2-5b85-b91d-9fee5a75a984/generation.json",
+    "originSHA256": "d595fabedb76689751e6da5cdb836c5ef7167579ed72bb04051a4caf67699dd2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bfa7ca8511c4ca935316af5cb3e8d6fd2cd248d5447aeb90070a74f97ec4327c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      56,
+      37,
+      1738,
+      887
+    ],
+    "pad": 83
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/fe218dcc-8fe2-5b85-b91d-9fee5a75a984-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13976,
+  "format": "webp",
+  "sha256": "ca16f5a32c924632283280a4484b849fc83509c9b8c3491802f456abb419bee1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          17,
+          244,
+          121
+        ],
+        "margins": [
+          9,
+          17,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.91796875,
+          0.7375886524822695
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          19,
+          242,
+          119
+        ],
+        "margins": [
+          11,
+          19,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7092198581560284
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          20,
+          241,
+          119
+        ],
+        "margins": [
+          12,
+          20,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7021276595744681
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 4,
+    "enclosedTransparent": 426,
+    "faint": 579,
+    "possibleMatte": 114
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.389,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:24:56.091131+00:00"
+}

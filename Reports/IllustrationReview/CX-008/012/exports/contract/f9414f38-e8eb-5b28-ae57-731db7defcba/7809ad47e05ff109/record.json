@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f9414f38-e8eb-5b28-ae57-731db7defcba",
+    "assetID": "illus:f9414f38-e8eb-5b28-ae57-731db7defcba:adult:lateral",
+    "scientificName": "Chromis alpha",
+    "commonName": "Yellow-speckled chromis",
+    "master": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/native.png",
+    "nativeSHA256": "e332b5217b5f48fc1db0357d3c8ea587e997e3e701a965cfce022b933fe5c472",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check blue intensity and extent of yellow on caudal peduncle in daylight."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/generation.json",
+    "generationSHA256": "d0ae518cfa2e6da8c730127c29b5a6470ca5e6faa850a25005b1c524ba22d12c",
+    "origin": "Reports/IllustrationReview/CX-008/012/f9414f38-e8eb-5b28-ae57-731db7defcba/generation.json",
+    "originSHA256": "d0ae518cfa2e6da8c730127c29b5a6470ca5e6faa850a25005b1c524ba22d12c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7809ad47e05ff109bda2a202a89c5e47d0d72c08456ec56ec0e03dcf37b8a9c3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1511,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/f9414f38-e8eb-5b28-ae57-731db7defcba-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12990,
+  "format": "webp",
+  "sha256": "a63868e40139835eb96a41adcfd3340392b8131632e05ecced9baba15c072450",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          15,
+          246,
+          167
+        ],
+        "margins": [
+          16,
+          15,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8444444444444444
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          29,
+          244,
+          138
+        ],
+        "margins": [
+          18,
+          29,
+          12,
+          42
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6055555555555555
+        ],
+        "centerOffset": [
+          3.0,
+          -6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          30,
+          243,
+          138
+        ],
+        "margins": [
+          19,
+          30,
+          13,
+          42
+        ],
+        "occupancy": [
+          0.875,
+          0.6
+        ],
+        "centerOffset": [
+          3.0,
+          -6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 154,
+    "enclosedTransparent": 451,
+    "faint": 797,
+    "possibleMatte": 279
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.0432,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:59:41.109381+00:00"
+}

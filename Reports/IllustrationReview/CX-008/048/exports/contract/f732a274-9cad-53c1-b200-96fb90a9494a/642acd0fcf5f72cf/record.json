@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "assetID": "illus:f732a274-9cad-53c1-b200-96fb90a9494a:adult:lateral",
+    "scientificName": "Cephalopholis miniata",
+    "commonName": "Coral hind",
+    "master": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/native.png",
+    "nativeSHA256": "3dee7e98b72f05e3250997b9888a315e0954e35818804ca90de605464b5e36ff",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Jaw falls short of rear eye margin. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/generation.json",
+    "generationSHA256": "03769089cf39773ba7390e4af7754fafd127c2f333782495a0780ab702d767ee",
+    "origin": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/generation.json",
+    "originSHA256": "03769089cf39773ba7390e4af7754fafd127c2f333782495a0780ab702d767ee"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "642acd0fcf5f72cfc8f77f7ac6ebe2c9da5e78b860c59e067145c80b80488ea5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f732a274-9cad-53c1-b200-96fb90a9494a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13116,
+  "format": "webp",
+  "sha256": "e1ef1d6b83e9de29975993d5377e9834e924a3cb9cdd2f48f7a06f3d5d28391f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          14,
+          242,
+          124
+        ],
+        "margins": [
+          16,
+          14,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          15,
+          242,
+          123
+        ],
+        "margins": [
+          16,
+          15,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 22,
+    "enclosedTransparent": 408,
+    "faint": 649,
+    "possibleMatte": 65
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 11.4134,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:23:52.226527+00:00"
+}

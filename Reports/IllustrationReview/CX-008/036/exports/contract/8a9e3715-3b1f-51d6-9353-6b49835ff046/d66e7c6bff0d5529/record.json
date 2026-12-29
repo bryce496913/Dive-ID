@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8a9e3715-3b1f-51d6-9353-6b49835ff046",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8a9e3715-3b1f-51d6-9353-6b49835ff046",
+    "assetID": "illus:8a9e3715-3b1f-51d6-9353-6b49835ff046:adult:lateral",
+    "scientificName": "Bodianus paraleucosticticus",
+    "commonName": "Bodianus paraleucosticticus",
+    "master": "Reports/IllustrationReview/CX-008/036/8a9e3715-3b1f-51d6-9353-6b49835ff046/native.png",
+    "nativeSHA256": "073ac8375d3339709930363b14e12b958702fc06ff575d7d42bec4e3f36d3304",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check black mark relative to yellow pectoral base and anterior dorsal spine count. Dotted lines short versus photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/8a9e3715-3b1f-51d6-9353-6b49835ff046/generation.json",
+    "generationSHA256": "f5574ed0e47581bf25a1ed78630686e0e89351bb12af279bfc8e70acba280137",
+    "origin": "Reports/IllustrationReview/CX-008/036/8a9e3715-3b1f-51d6-9353-6b49835ff046/generation.json",
+    "originSHA256": "f5574ed0e47581bf25a1ed78630686e0e89351bb12af279bfc8e70acba280137"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d66e7c6bff0d5529dad3da374f11f9c331fb6933b8481ebe5e1f773fe55f6f48",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/8a9e3715-3b1f-51d6-9353-6b49835ff046-illus-adult-lateral-r1.webp",
+  "bytes": 116796,
+  "format": "webp",
+  "sha256": "1c9ed046d2d58218cf4fef533017a568a06f9eea43cc5c1a875f67f59e7645af",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          72,
+          93,
+          952,
+          477
+        ],
+        "margins": [
+          72,
+          93,
+          72,
+          81
+        ],
+        "occupancy": [
+          0.859375,
+          0.6881720430107527
+        ],
+        "centerOffset": [
+          0.0,
+          6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          73,
+          94,
+          951,
+          476
+        ],
+        "margins": [
+          73,
+          94,
+          73,
+          82
+        ],
+        "occupancy": [
+          0.857421875,
+          0.6845878136200717
+        ],
+        "centerOffset": [
+          0.0,
+          6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 809,
+    "outsideLargest": 7454,
+    "enclosedTransparent": 2359,
+    "faint": 15242,
+    "possibleMatte": 9275
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9185,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:24:58.096949+00:00"
+}

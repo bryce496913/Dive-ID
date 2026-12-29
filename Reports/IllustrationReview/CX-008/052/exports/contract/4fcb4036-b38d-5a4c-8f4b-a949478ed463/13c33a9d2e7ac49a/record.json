@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4fcb4036-b38d-5a4c-8f4b-a949478ed463",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4fcb4036-b38d-5a4c-8f4b-a949478ed463",
+    "assetID": "illus:4fcb4036-b38d-5a4c-8f4b-a949478ed463:adult:lateral",
+    "scientificName": "Plectropomus leopardus",
+    "commonName": "Leopard coralgrouper",
+    "master": "Reports/IllustrationReview/CX-008/052/4fcb4036-b38d-5a4c-8f4b-a949478ed463/native.png",
+    "nativeSHA256": "e1ea2ee5367ee72805f146c9aaecc7cd98a738e06de0c9eefe1be49bc9a1b3ce",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify tooth visibility and rim width. Spots fade toward tail unlike squaretail pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/4fcb4036-b38d-5a4c-8f4b-a949478ed463/generation.json",
+    "generationSHA256": "4a943f3516c35f8a9b81f21573345008d2fea5012d7ca4b7f2b52d4b7b3e3ae6",
+    "origin": "Reports/IllustrationReview/CX-008/052/4fcb4036-b38d-5a4c-8f4b-a949478ed463/generation.json",
+    "originSHA256": "4a943f3516c35f8a9b81f21573345008d2fea5012d7ca4b7f2b52d4b7b3e3ae6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "13c33a9d2e7ac49afea6158ba52e08dbe6181dd62ff769c627ab4e8c54a1d545",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/4fcb4036-b38d-5a4c-8f4b-a949478ed463-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12232,
+  "format": "webp",
+  "sha256": "f29f239c78a80520b3d0109e0b66b5abaae06afbbcc5942abcb9cfac4f9698ee",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          17,
+          243,
+          125
+        ],
+        "margins": [
+          14,
+          17,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          20,
+          241,
+          118
+        ],
+        "margins": [
+          16,
+          20,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7050359712230215
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          21,
+          240,
+          118
+        ],
+        "margins": [
+          16,
+          21,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.697841726618705
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 26,
+    "enclosedTransparent": 451,
+    "faint": 683,
+    "possibleMatte": 252
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.898,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:47.272143+00:00"
+}

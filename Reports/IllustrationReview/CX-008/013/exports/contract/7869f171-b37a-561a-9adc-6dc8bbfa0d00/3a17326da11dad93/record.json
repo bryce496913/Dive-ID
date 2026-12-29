@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7869f171-b37a-561a-9adc-6dc8bbfa0d00",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7869f171-b37a-561a-9adc-6dc8bbfa0d00",
+    "assetID": "illus:7869f171-b37a-561a-9adc-6dc8bbfa0d00:adult:lateral",
+    "scientificName": "Chromis trialpha",
+    "commonName": "Trispot chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/7869f171-b37a-561a-9adc-6dc8bbfa0d00/native.png",
+    "nativeSHA256": "ba5a20356847cf777b9641da350cca88ab204b3572959c04a5798a92a1ba5358",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Three spots distinct. Check placement near dorsal and anal edges and brightness."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/7869f171-b37a-561a-9adc-6dc8bbfa0d00/generation.json",
+    "generationSHA256": "c519ef7cf318fce8d541412aeb83e978ccc1a73d9872233f81662b6a729ffaa8",
+    "origin": "Reports/IllustrationReview/CX-008/013/7869f171-b37a-561a-9adc-6dc8bbfa0d00/generation.json",
+    "originSHA256": "c519ef7cf318fce8d541412aeb83e978ccc1a73d9872233f81662b6a729ffaa8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3a17326da11dad93013db69964b928518228e7f854a0c42aeb8be9ccc0fc3d3e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1758,
+      863
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 539,
+  "path": "display/7869f171-b37a-561a-9adc-6dc8bbfa0d00-illus-adult-lateral-r1.webp",
+  "bytes": 114408,
+  "format": "webp",
+  "sha256": "c2d652c8e573583a9c2b7f426b78c5a269e0f1ae831d197564cf250de738c91d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          970,
+          493
+        ],
+        "margins": [
+          46,
+          46,
+          54,
+          46
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8293135435992579
+        ],
+        "centerOffset": [
+          -4.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          86,
+          70,
+          968,
+          483
+        ],
+        "margins": [
+          86,
+          70,
+          56,
+          56
+        ],
+        "occupancy": [
+          0.861328125,
+          0.7662337662337663
+        ],
+        "centerOffset": [
+          15.0,
+          7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          87,
+          71,
+          966,
+          482
+        ],
+        "margins": [
+          87,
+          71,
+          58,
+          57
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7625231910946196
+        ],
+        "centerOffset": [
+          14.5,
+          7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 152,
+    "outsideLargest": 414,
+    "enclosedTransparent": 2157,
+    "faint": 6012,
+    "possibleMatte": 2884
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.233,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:28.047479+00:00"
+}

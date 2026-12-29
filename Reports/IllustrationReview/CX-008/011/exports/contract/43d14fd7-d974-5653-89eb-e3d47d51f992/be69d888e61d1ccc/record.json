@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "43d14fd7-d974-5653-89eb-e3d47d51f992",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "43d14fd7-d974-5653-89eb-e3d47d51f992",
+    "assetID": "illus:43d14fd7-d974-5653-89eb-e3d47d51f992:adult:lateral",
+    "scientificName": "Amphiprion chagosensis",
+    "commonName": "Chagos anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/43d14fd7-d974-5653-89eb-e3d47d51f992/native.png",
+    "nativeSHA256": "9952e8c307c7b2a4daa2c680cf5e7fb430a025b60cb3de81f3bb1f48c13ff266",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check snout paleness, head bar width and tail outline where host overlaps in reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/43d14fd7-d974-5653-89eb-e3d47d51f992/generation.json",
+    "generationSHA256": "cad6c79a63bf458add443605a39ef3999e7048889035aa740d0804f275965b56",
+    "origin": "Reports/IllustrationReview/CX-008/011/43d14fd7-d974-5653-89eb-e3d47d51f992/generation.json",
+    "originSHA256": "cad6c79a63bf458add443605a39ef3999e7048889035aa740d0804f275965b56"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "be69d888e61d1ccc31026ac81f1a8089e674a2dc7b6bfa3cb6b8137797cbad95",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/43d14fd7-d974-5653-89eb-e3d47d51f992-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11282,
+  "format": "webp",
+  "sha256": "7d88fa0ff4350f249c0a531bf48576fa3709336f6e891b122dd75646bcc004d5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          243,
+          129
+        ],
+        "margins": [
+          16,
+          11,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          241,
+          127
+        ],
+        "margins": [
+          18,
+          13,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          240,
+          127
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 26,
+    "enclosedTransparent": 424,
+    "faint": 638,
+    "possibleMatte": 147
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1839,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:55:02.694249+00:00"
+}

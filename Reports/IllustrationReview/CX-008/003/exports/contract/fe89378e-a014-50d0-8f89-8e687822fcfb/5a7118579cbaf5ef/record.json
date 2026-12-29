@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fe89378e-a014-50d0-8f89-8e687822fcfb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fe89378e-a014-50d0-8f89-8e687822fcfb",
+    "assetID": "illus:fe89378e-a014-50d0-8f89-8e687822fcfb:adult:lateral",
+    "scientificName": "Ostorhinchus fleurieu",
+    "commonName": "Flower cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/native.png",
+    "nativeSHA256": "5a108217fbad11486b2c0b76293306938355e435907b75c425e91e83b43e0c8f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check oversized blotch approaching a full ring against aureus and confirm intensity of orange."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/generation.json",
+    "generationSHA256": "67e8fe896aff5503a8f345baa26b4ab00575aa435ccf1c5e558e547654f045dd",
+    "origin": "Reports/IllustrationReview/CX-008/003/fe89378e-a014-50d0-8f89-8e687822fcfb/generation.json",
+    "originSHA256": "67e8fe896aff5503a8f345baa26b4ab00575aa435ccf1c5e558e547654f045dd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5a7118579cbaf5efcf1422c0b0e3fb05adf13a0bd6d5695925e40d37d00aab59",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fe89378e-a014-50d0-8f89-8e687822fcfb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12596,
+  "format": "webp",
+  "sha256": "5e66f1c338bfa8da8566601be2f7f7046b64c58fa6967db71b45efbe659dc876",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          240,
+          128
+        ],
+        "margins": [
+          17,
+          11,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          238,
+          126
+        ],
+        "margins": [
+          19,
+          14,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          237,
+          125
+        ],
+        "margins": [
+          20,
+          15,
+          19,
+          15
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 21,
+    "outsideLargest": 45,
+    "enclosedTransparent": 491,
+    "faint": 829,
+    "possibleMatte": 175
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.0474,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:51.119575+00:00"
+}

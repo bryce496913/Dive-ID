@@ -1,0 +1,185 @@
+{
+  "id": "35a2f700-56df-5390-a3e2-5e83f306798e",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "66158746b43c40d107f80217978fb6dd9855a7f306e40d4ae39f0ae64425d6fd",
+      "usage": "standard candidate",
+      "processingID": "2d0b52986a5fc92c57cb38d5dc3d9cc2a679b7d98270452eab14faf6b08ca779",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/035/exports/contract/35a2f700-56df-5390-a3e2-5e83f306798e/2d0b52986a5fc92c/display/35a2f700-56df-5390-a3e2-5e83f306798e-illus-adult-lateral-r2.webp",
+      "bytes": 178264,
+      "size": [
+        1024,
+        702
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "bb880bbb8c77a43e23ed285b9a3049caae4cbc63e0a64954e2da07ba39864a24",
+      "usage": "standard candidate",
+      "processingID": "4637c1efa106ffaccaaa358e69596909aaec6f8347cd9d17ab77496c332f284b",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/035/exports/contract/35a2f700-56df-5390-a3e2-5e83f306798e/4637c1efa106ffac/thumbnails/35a2f700-56df-5390-a3e2-5e83f306798e-illus-adult-lateral-r2-thumb.webp",
+      "bytes": 18298,
+      "size": [
+        256,
+        175
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "35a2f700-56df-5390-a3e2-5e83f306798e",
+      "variant": "adult",
+      "group": "ornate",
+      "view": "lateral",
+      "revision": 2,
+      "id": "35a2f700-56df-5390-a3e2-5e83f306798e",
+      "assetID": "illus:35a2f700-56df-5390-a3e2-5e83f306798e:adult:lateral",
+      "scientificName": "Pomacanthus sexstriatus",
+      "commonName": "Sixbar angelfish",
+      "master": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/native.png",
+      "nativeSHA256": "44c09464aeb7664fe67a7c382f282e48e68a446b095d192b95a337d5b45385c6",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Improved scale centres, pelvic length and dorsal spots. Check rounded dorsal versus swept photo, bar spacing and pelvic attachment."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/generation.json",
+      "generationSHA256": "0bbefff0863fdcea303836b3027a49012a78d529445cf1dc0f4d2e3c18661b89",
+      "origin": "Reports/IllustrationReview/CX-008/035/35a2f700-56df-5390-a3e2-5e83f306798e/r2/generation.json",
+      "originSHA256": "0bbefff0863fdcea303836b3027a49012a78d529445cf1dc0f4d2e3c18661b89"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2704670,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            14,
+            1522,
+            1010
+          ],
+          "margins": [
+            0,
+            14,
+            14,
+            14
+          ],
+          "occupancy": [
+            0.9908854166666666,
+            0.97265625
+          ],
+          "centerOffset": [
+            -7.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            56,
+            16,
+            1513,
+            1008
+          ],
+          "margins": [
+            56,
+            16,
+            23,
+            16
+          ],
+          "occupancy": [
+            0.9485677083333334,
+            0.96875
+          ],
+          "centerOffset": [
+            16.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            57,
+            17,
+            1512,
+            1007
+          ],
+          "margins": [
+            57,
+            17,
+            24,
+            17
+          ],
+          "occupancy": [
+            0.947265625,
+            0.966796875
+          ],
+          "centerOffset": [
+            16.5,
+            0.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 1,
+      "opaqueEdge": 0,
+      "components": 216,
+      "outsideLargest": 323,
+      "enclosedTransparent": 1515,
+      "faint": 30855,
+      "possibleMatte": 74
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "035",
+  "processed": "2026-12-28",
+  "scientificReview": "Improved scale centres, pelvic length and dorsal spots. Check rounded dorsal versus swept photo, bar spacing and pelvic attachment.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "35a2f700-56df-5390-a3e2-5e83f306798e",
+    "revision": 2,
+    "text": "Sixbar angelfish with dark bars over dotted tan scales, elongated pelvic fins and blue spots on dark fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "44c09464aeb7664fe67a7c382f282e48e68a446b095d192b95a337d5b45385c6",
+    "hashes": [
+      "66158746b43c40d107f80217978fb6dd9855a7f306e40d4ae39f0ae64425d6fd",
+      "bb880bbb8c77a43e23ed285b9a3049caae4cbc63e0a64954e2da07ba39864a24"
+    ]
+  }
+}

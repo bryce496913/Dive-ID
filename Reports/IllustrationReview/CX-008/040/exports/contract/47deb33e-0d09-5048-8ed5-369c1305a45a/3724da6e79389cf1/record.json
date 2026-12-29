@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "47deb33e-0d09-5048-8ed5-369c1305a45a",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "47deb33e-0d09-5048-8ed5-369c1305a45a",
+    "assetID": "illus:47deb33e-0d09-5048-8ed5-369c1305a45a:adult:lateral",
+    "scientificName": "Halichoeres maculipinna",
+    "commonName": "Clown wrasse",
+    "master": "Reports/IllustrationReview/CX-008/040/47deb33e-0d09-5048-8ed5-369c1305a45a/native.png",
+    "nativeSHA256": "65fd5cce1fdc2c84bc17dd5d4692e7346cd50ad40669f2314627f619549c3f3e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot contrast and regularity of rear markings against live terminal phase. Handled fish has greener flanks."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/040/47deb33e-0d09-5048-8ed5-369c1305a45a/generation.json",
+    "generationSHA256": "cd30fd52317f6608ab0ca61e14fb1fec06c9d11769423c41d9999003c6934f60",
+    "origin": "Reports/IllustrationReview/CX-008/040/47deb33e-0d09-5048-8ed5-369c1305a45a/generation.json",
+    "originSHA256": "cd30fd52317f6608ab0ca61e14fb1fec06c9d11769423c41d9999003c6934f60"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3724da6e79389cf16e61417529a03ba1a9e1430032e4ac48445b07eb8959652d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/47deb33e-0d09-5048-8ed5-369c1305a45a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12466,
+  "format": "webp",
+  "sha256": "bf61047ca7af3101d6170e5e8ff1d07cfbf5fb54a30bd796985b00b5254d2ca7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          19,
+          244,
+          120
+        ],
+        "margins": [
+          14,
+          19,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7266187050359713
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          21,
+          242,
+          118
+        ],
+        "margins": [
+          16,
+          21,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.8828125,
+          0.697841726618705
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          22,
+          242,
+          117
+        ],
+        "margins": [
+          17,
+          22,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6834532374100719
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 68,
+    "enclosedTransparent": 385,
+    "faint": 616,
+    "possibleMatte": 110
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.6498,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:17:52.586710+00:00"
+}

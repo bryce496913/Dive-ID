@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "55708cd7-9ccd-5f14-b317-0ec47ebea95b",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "55708cd7-9ccd-5f14-b317-0ec47ebea95b",
+    "assetID": "illus:55708cd7-9ccd-5f14-b317-0ec47ebea95b:adult:lateral",
+    "scientificName": "Uropterygius macrocephalus",
+    "commonName": "Needle-tooth moray",
+    "master": "Reports/IllustrationReview/CX-008/027/55708cd7-9ccd-5f14-b317-0ec47ebea95b/native.png",
+    "nativeSHA256": "b1e2630ebb150262485f687e7f5d970cfc094d4745a013ba597975f7de0f7bf9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Smooth dorsal outline retained. Verify depth and pale patch density."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/55708cd7-9ccd-5f14-b317-0ec47ebea95b/generation.json",
+    "generationSHA256": "c5d49dcc8dbe4f3830e931c55677cbbd3d1ceda28fa912d94a40439b6852791c",
+    "origin": "Reports/IllustrationReview/CX-008/027/55708cd7-9ccd-5f14-b317-0ec47ebea95b/generation.json",
+    "originSHA256": "c5d49dcc8dbe4f3830e931c55677cbbd3d1ceda28fa912d94a40439b6852791c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b43d43686c9fcec725b9e77af011809329b2168c2999b6e82d9436f3773310be",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/55708cd7-9ccd-5f14-b317-0ec47ebea95b-illus-adult-lateral-r1.webp",
+  "bytes": 48486,
+  "format": "webp",
+  "sha256": "c7439f9342d5fe5e842c79611ba7b8f8f08d57770abf242cae921c115f33e634",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          357
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7617866004962779
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          92,
+          961,
+          282
+        ],
+        "margins": [
+          64,
+          92,
+          63,
+          121
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.47146401985111663
+        ],
+        "centerOffset": [
+          0.5,
+          -14.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          93,
+          960,
+          282
+        ],
+        "margins": [
+          64,
+          93,
+          64,
+          121
+        ],
+        "occupancy": [
+          0.875,
+          0.46898263027295284
+        ],
+        "centerOffset": [
+          0.0,
+          -14.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 354,
+    "outsideLargest": 8127,
+    "enclosedTransparent": 1854,
+    "faint": 10838,
+    "possibleMatte": 9584
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3045,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:30.954793+00:00"
+}

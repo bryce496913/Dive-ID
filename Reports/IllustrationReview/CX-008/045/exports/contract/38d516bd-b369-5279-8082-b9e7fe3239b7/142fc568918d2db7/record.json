@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "38d516bd-b369-5279-8082-b9e7fe3239b7",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "38d516bd-b369-5279-8082-b9e7fe3239b7",
+    "assetID": "illus:38d516bd-b369-5279-8082-b9e7fe3239b7:adult:lateral",
+    "scientificName": "Thalassoma bifasciatum",
+    "commonName": "Bluehead",
+    "master": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/native.png",
+    "nativeSHA256": "5364d6a1da3c59f3a751176ecafca92f4042be1dba713d306eb7439ce90dd336",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Terminal pattern present. Check tail tips and bar width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/generation.json",
+    "generationSHA256": "bb0cf06e7fbb376f2b5fcc9bfd6b37a52855a100d2500a8a62ba153f8e2fe8b3",
+    "origin": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/generation.json",
+    "originSHA256": "bb0cf06e7fbb376f2b5fcc9bfd6b37a52855a100d2500a8a62ba153f8e2fe8b3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "142fc568918d2db7abba3a7e004e069ae0a01e581f4f1d513a4039a2d5f24f2b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1973,
+      793
+    ],
+    "pad": 98
+  },
+  "width": 256,
+  "height": 115,
+  "path": "thumbnails/38d516bd-b369-5279-8082-b9e7fe3239b7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11602,
+  "format": "webp",
+  "sha256": "db13007756400e31f39ef19cf9490d8e42dcd79573e66037b5d4172f145e4033",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          244,
+          101
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7739130434782608
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          14,
+          242,
+          99
+        ],
+        "margins": [
+          17,
+          14,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7391304347826086
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          241,
+          98
+        ],
+        "margins": [
+          18,
+          16,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7130434782608696
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 50,
+    "enclosedTransparent": 408,
+    "faint": 634,
+    "possibleMatte": 124
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7124,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:38.270527+00:00"
+}

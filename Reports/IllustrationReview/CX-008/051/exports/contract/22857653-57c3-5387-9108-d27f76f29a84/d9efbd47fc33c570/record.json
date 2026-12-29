@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "22857653-57c3-5387-9108-d27f76f29a84",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "22857653-57c3-5387-9108-d27f76f29a84",
+    "assetID": "illus:22857653-57c3-5387-9108-d27f76f29a84:adult:lateral",
+    "scientificName": "Mycteroperca olfax",
+    "commonName": "Sailfin grouper",
+    "master": "Reports/IllustrationReview/CX-008/051/22857653-57c3-5387-9108-d27f76f29a84/native.png",
+    "nativeSHA256": "6eff146b59f0ba25067b670ca5c273d9bb12ce8eb9d41bf54a38722d0abdc5eb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review adult yellow morph selection and dorsal height with a lateral specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/051/22857653-57c3-5387-9108-d27f76f29a84/generation.json",
+    "generationSHA256": "7ddd46ee2f086045bc3955c1e4477f28607ec2e8fa712a6ae52a9a8016eb866c",
+    "origin": "Reports/IllustrationReview/CX-008/051/22857653-57c3-5387-9108-d27f76f29a84/generation.json",
+    "originSHA256": "7ddd46ee2f086045bc3955c1e4477f28607ec2e8fa712a6ae52a9a8016eb866c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9efbd47fc33c570a89b44a763771ca1a0c9c7bd477960f55bb55f7f94958efb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/22857653-57c3-5387-9108-d27f76f29a84-illus-adult-lateral-r1.webp",
+  "bytes": 130900,
+  "format": "webp",
+  "sha256": "5058aa599e1343924dbcbfd55199ce9fec3cf21985d506b6068b463a643d7dad",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          58,
+          965,
+          497
+        ],
+        "margins": [
+          61,
+          58,
+          59,
+          61
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7867383512544803
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          62,
+          59,
+          965,
+          496
+        ],
+        "margins": [
+          62,
+          59,
+          59,
+          62
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7831541218637993
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 640,
+    "outsideLargest": 4998,
+    "enclosedTransparent": 2331,
+    "faint": 11059,
+    "possibleMatte": 4725
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5824,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:45:03.560072+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "252dce43-9ca1-5513-aa25-5c46c1de76cc",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "252dce43-9ca1-5513-aa25-5c46c1de76cc",
+    "assetID": "illus:252dce43-9ca1-5513-aa25-5c46c1de76cc:adult:lateral",
+    "scientificName": "Halichoeres chrysus",
+    "commonName": "Canary wrasse",
+    "master": "Reports/IllustrationReview/CX-008/039/252dce43-9ca1-5513-aa25-5c46c1de76cc/native.png",
+    "nativeSHA256": "7a70f5972a6219c9a5e3017c925ee157967cdce09ecca71d2ea9f1ab7b477838",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail hue and absence of dorsal spots in the lined phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/039/252dce43-9ca1-5513-aa25-5c46c1de76cc/generation.json",
+    "generationSHA256": "8640ec8e6672c875e8e952bce2252931b9a893a05baf76d9b227792d9ae91bdb",
+    "origin": "Reports/IllustrationReview/CX-008/039/252dce43-9ca1-5513-aa25-5c46c1de76cc/generation.json",
+    "originSHA256": "8640ec8e6672c875e8e952bce2252931b9a893a05baf76d9b227792d9ae91bdb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fc01065b989a775411419541371e7f8df11211270361805d3fc3d453271468e7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/252dce43-9ca1-5513-aa25-5c46c1de76cc-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9212,
+  "format": "webp",
+  "sha256": "1e679cc4800cd7b43552c13b1cb50f35f71d62930e5185c735ae24c2d00555f1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          16,
+          242,
+          121
+        ],
+        "margins": [
+          16,
+          16,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          30,
+          240,
+          109
+        ],
+        "margins": [
+          18,
+          30,
+          16,
+          30
+        ],
+        "occupancy": [
+          0.8671875,
+          0.5683453237410072
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          31,
+          239,
+          109
+        ],
+        "margins": [
+          19,
+          31,
+          17,
+          30
+        ],
+        "occupancy": [
+          0.859375,
+          0.5611510791366906
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 21,
+    "outsideLargest": 36,
+    "enclosedTransparent": 374,
+    "faint": 585,
+    "possibleMatte": 89
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5458,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:12:07.054884+00:00"
+}

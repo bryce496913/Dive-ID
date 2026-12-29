@@ -1,0 +1,185 @@
+{
+  "id": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "75f9a2c08b523a4d5d6a0eec5f414e02c05427d8cf2f19f3ffeb1a8d977f0896",
+      "usage": "standard candidate",
+      "processingID": "45b2aa7bb41f484b1c7ff1b65c324ff9bd7d4c6276c2ed3538f106c61676cf4e",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/018/exports/contract/5f6ab60c-f588-5974-ae05-e7f152a99746/45b2aa7bb41f484b/display/5f6ab60c-f588-5974-ae05-e7f152a99746-illus-adult-lateral-r1.webp",
+      "bytes": 149428,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "31d9b475680f5fa52e771f367190053319ef89ff4c4b848688ab50afe89a3985",
+      "usage": "standard candidate",
+      "processingID": "d70cf765dd1da37f0350d7e389d43ba0c9f11ab5ec52dccc62bd0ced0cc094a8",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/018/exports/contract/5f6ab60c-f588-5974-ae05-e7f152a99746/d70cf765dd1da37f/thumbnails/5f6ab60c-f588-5974-ae05-e7f152a99746-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13240,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+      "assetID": "illus:5f6ab60c-f588-5974-ae05-e7f152a99746:adult:lateral",
+      "scientificName": "Pomacentrus pavo",
+      "commonName": "Sapphire damsel",
+      "master": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/native.png",
+      "nativeSHA256": "0bf3d77e9d2c3a45618b3373dcc912971ed12372c299dcbf3e57ede75d886b57",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Blue flank and yellow lobes retained. Verify yellow coverage and fin edging."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/generation.json",
+      "generationSHA256": "5894e186a5a2d85e6310429edccfb3c2e3e81fc5132cdabd1839a04f2a0ddbf7",
+      "origin": "Reports/IllustrationReview/CX-008/018/5f6ab60c-f588-5974-ae05-e7f152a99746/generation.json",
+      "originSHA256": "5894e186a5a2d85e6310429edccfb3c2e3e81fc5132cdabd1839a04f2a0ddbf7"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2037446,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1764,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "occupancy": [
+            0.9943630214205186,
+            1.0
+          ],
+          "centerOffset": [
+            -5.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            59,
+            38,
+            1743,
+            860
+          ],
+          "margins": [
+            59,
+            38,
+            31,
+            27
+          ],
+          "occupancy": [
+            0.9492671927846674,
+            0.9267192784667418
+          ],
+          "centerOffset": [
+            14.0,
+            5.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            60,
+            39,
+            1741,
+            858
+          ],
+          "margins": [
+            60,
+            39,
+            33,
+            29
+          ],
+          "occupancy": [
+            0.947576099210823,
+            0.923337091319053
+          ],
+          "centerOffset": [
+            13.5,
+            5.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 146,
+      "opaqueEdge": 0,
+      "components": 3062,
+      "outsideLargest": 29243,
+      "enclosedTransparent": 6369,
+      "faint": 72656,
+      "possibleMatte": 35712
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "018",
+  "processed": "2026-12-27",
+  "scientificReview": "Blue flank and yellow lobes retained. Verify yellow coverage and fin edging.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "5f6ab60c-f588-5974-ae05-e7f152a99746",
+    "revision": 1,
+    "text": "Sapphire damsel with blue cheek lines, rows of bright flecks and a yellow forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "0bf3d77e9d2c3a45618b3373dcc912971ed12372c299dcbf3e57ede75d886b57",
+    "hashes": [
+      "75f9a2c08b523a4d5d6a0eec5f414e02c05427d8cf2f19f3ffeb1a8d977f0896",
+      "31d9b475680f5fa52e771f367190053319ef89ff4c4b848688ab50afe89a3985"
+    ]
+  }
+}

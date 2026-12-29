@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2621f460-1314-524a-8fa8-b0626b2447f6",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2621f460-1314-524a-8fa8-b0626b2447f6",
+    "assetID": "illus:2621f460-1314-524a-8fa8-b0626b2447f6:adult:lateral",
+    "scientificName": "Wetmorella tanakai",
+    "commonName": "Tanaka's wrasse",
+    "master": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/native.png",
+    "nativeSHA256": "bc0dcbcfbaf144547ef6a2c785335f15b793feb07452fa8681d63bedfaee9408",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White pelvic fins follow catalogue but photograph suggests dark centre. Resolve before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/generation.json",
+    "generationSHA256": "a20ccdf11863951c7bc68822b787c7a3f9ab67a2eb0423e877c40baac88ca9a1",
+    "origin": "Reports/IllustrationReview/CX-008/045/2621f460-1314-524a-8fa8-b0626b2447f6/generation.json",
+    "originSHA256": "a20ccdf11863951c7bc68822b787c7a3f9ab67a2eb0423e877c40baac88ca9a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a5bdc6e4226579fac25031e5f7663530206a2f2715dd8f7549e5a88064d25a24",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1742,
+      869
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/2621f460-1314-524a-8fa8-b0626b2447f6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12118,
+  "format": "webp",
+  "sha256": "a9d22a5e813f32990bd4a3a8db6d0737ff01171bfea016b650539fbbaf7df9da",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          247,
+          126
+        ],
+        "margins": [
+          16,
+          13,
+          9,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          3.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          14,
+          244,
+          124
+        ],
+        "margins": [
+          18,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          16,
+          244,
+          123
+        ],
+        "margins": [
+          19,
+          16,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7753623188405797
+        ],
+        "centerOffset": [
+          3.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 495,
+    "faint": 678,
+    "possibleMatte": 148
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7988,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:40.077970+00:00"
+}

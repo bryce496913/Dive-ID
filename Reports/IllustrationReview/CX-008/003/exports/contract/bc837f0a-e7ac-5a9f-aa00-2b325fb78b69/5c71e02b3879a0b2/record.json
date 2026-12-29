@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "bc837f0a-e7ac-5a9f-aa00-2b325fb78b69",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bc837f0a-e7ac-5a9f-aa00-2b325fb78b69",
+    "assetID": "illus:bc837f0a-e7ac-5a9f-aa00-2b325fb78b69:adult:lateral",
+    "scientificName": "Ostorhinchus cavitensis",
+    "commonName": "Whiteline cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/bc837f0a-e7ac-5a9f-aa00-2b325fb78b69/native.png",
+    "nativeSHA256": "0f7b0eb9bc42e76379742ccdbce3d82114e4b4e07263aaed856e672c6c662161",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot and stripe visible. Check dot size and placement of white facial line."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/bc837f0a-e7ac-5a9f-aa00-2b325fb78b69/generation.json",
+    "generationSHA256": "d43301f075c270bdcc00c87987abcd3c750a2bfdb58f8c0866a150c8f6ace7a5",
+    "origin": "Reports/IllustrationReview/CX-008/003/bc837f0a-e7ac-5a9f-aa00-2b325fb78b69/generation.json",
+    "originSHA256": "d43301f075c270bdcc00c87987abcd3c750a2bfdb58f8c0866a150c8f6ace7a5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5c71e02b3879a0b29d85db0934e0157fb7c80232b26f4f75d70ebb2c3fbe230d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1982,
+      793
+    ],
+    "pad": 98
+  },
+  "width": 256,
+  "height": 116,
+  "path": "thumbnails/bc837f0a-e7ac-5a9f-aa00-2b325fb78b69-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10570,
+  "format": "webp",
+  "sha256": "a0e42c268aeeab79c6bf8dcc7fb0cc95f3b52859938d9156310053fea463cba0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          246,
+          106
+        ],
+        "margins": [
+          14,
+          10,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.8275862068965517
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          244,
+          104
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.7931034482758621
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          14,
+          243,
+          103
+        ],
+        "margins": [
+          16,
+          14,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7672413793103449
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 27,
+    "enclosedTransparent": 420,
+    "faint": 688,
+    "possibleMatte": 214
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.2132,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:36:57.280209+00:00"
+}

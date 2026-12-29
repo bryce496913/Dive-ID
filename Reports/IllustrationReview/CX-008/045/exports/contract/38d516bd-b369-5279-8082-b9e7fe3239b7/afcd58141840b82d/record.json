@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "38d516bd-b369-5279-8082-b9e7fe3239b7",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "38d516bd-b369-5279-8082-b9e7fe3239b7",
+    "assetID": "illus:38d516bd-b369-5279-8082-b9e7fe3239b7:adult:lateral",
+    "scientificName": "Thalassoma bifasciatum",
+    "commonName": "Bluehead",
+    "master": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/native.png",
+    "nativeSHA256": "5364d6a1da3c59f3a751176ecafca92f4042be1dba713d306eb7439ce90dd336",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Terminal pattern present. Check tail tips and bar width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/generation.json",
+    "generationSHA256": "bb0cf06e7fbb376f2b5fcc9bfd6b37a52855a100d2500a8a62ba153f8e2fe8b3",
+    "origin": "Reports/IllustrationReview/CX-008/045/38d516bd-b369-5279-8082-b9e7fe3239b7/generation.json",
+    "originSHA256": "bb0cf06e7fbb376f2b5fcc9bfd6b37a52855a100d2500a8a62ba153f8e2fe8b3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "afcd58141840b82de7921f2afbfc33881e002a4bb49632bd050c01f16b6d0f12",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1973,
+      793
+    ],
+    "pad": 98
+  },
+  "width": 1024,
+  "height": 459,
+  "path": "display/38d516bd-b369-5279-8082-b9e7fe3239b7-illus-adult-lateral-r1.webp",
+  "bytes": 112078,
+  "format": "webp",
+  "sha256": "a41253f5468055b8b66b06bf86ef96aff813cd78b24417ca6d16e49700a514ac",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          46,
+          977,
+          405
+        ],
+        "margins": [
+          63,
+          46,
+          47,
+          54
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7821350762527233
+        ],
+        "centerOffset": [
+          8.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          70,
+          59,
+          967,
+          394
+        ],
+        "margins": [
+          70,
+          59,
+          57,
+          65
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7298474945533769
+        ],
+        "centerOffset": [
+          6.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          60,
+          966,
+          393
+        ],
+        "margins": [
+          70,
+          60,
+          58,
+          66
+        ],
+        "occupancy": [
+          0.875,
+          0.7254901960784313
+        ],
+        "centerOffset": [
+          6.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 88,
+    "outsideLargest": 875,
+    "enclosedTransparent": 1891,
+    "faint": 5456,
+    "possibleMatte": 1424
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8776,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:38.208852+00:00"
+}

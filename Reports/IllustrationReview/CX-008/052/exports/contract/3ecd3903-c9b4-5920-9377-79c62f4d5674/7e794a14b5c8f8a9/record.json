@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+    "assetID": "illus:3ecd3903-c9b4-5920-9377-79c62f4d5674:adult:lateral",
+    "scientificName": "Caesio xanthonota",
+    "commonName": "Yellowback fusilier",
+    "master": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/native.png",
+    "nativeSHA256": "061905788738549c04f21f8356eee394a5935f553017e63f1a35747bb0217f35",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of yellow against oblique view and pectoral spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/generation.json",
+    "generationSHA256": "f823d1a7ca9757185d8a36a5d21e95cef6d0e89aa0491d94de889200524f0fe7",
+    "origin": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/generation.json",
+    "originSHA256": "f823d1a7ca9757185d8a36a5d21e95cef6d0e89aa0491d94de889200524f0fe7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7e794a14b5c8f8a9e51822c3e299c1ef8fa79bd054f0bf2f14559f27d1c6840d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/3ecd3903-c9b4-5920-9377-79c62f4d5674-illus-adult-lateral-r1.webp",
+  "bytes": 95504,
+  "format": "webp",
+  "sha256": "17ce642a5f9ef08f1ac367c0ac22117ef2b02d8c43930c32ea08332e753dd163",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          968,
+          507
+        ],
+        "margins": [
+          46,
+          47,
+          56,
+          46
+        ],
+        "occupancy": [
+          0.900390625,
+          0.8318264014466547
+        ],
+        "centerOffset": [
+          -5.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          75,
+          94,
+          963,
+          449
+        ],
+        "margins": [
+          75,
+          94,
+          61,
+          104
+        ],
+        "occupancy": [
+          0.8671875,
+          0.6419529837251357
+        ],
+        "centerOffset": [
+          7.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          95,
+          963,
+          448
+        ],
+        "margins": [
+          76,
+          95,
+          61,
+          105
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.6383363471971067
+        ],
+        "centerOffset": [
+          7.5,
+          -5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 214,
+    "outsideLargest": 643,
+    "enclosedTransparent": 1981,
+    "faint": 6765,
+    "possibleMatte": 1723
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4823,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:50.059223+00:00"
+}

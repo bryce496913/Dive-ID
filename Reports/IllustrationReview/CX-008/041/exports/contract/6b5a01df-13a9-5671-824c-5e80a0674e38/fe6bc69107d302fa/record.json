@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6b5a01df-13a9-5671-824c-5e80a0674e38",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6b5a01df-13a9-5671-824c-5e80a0674e38",
+    "assetID": "illus:6b5a01df-13a9-5671-824c-5e80a0674e38:adult:lateral",
+    "scientificName": "Labropsis manabei",
+    "commonName": "Northern tubelip",
+    "master": "Reports/IllustrationReview/CX-008/041/6b5a01df-13a9-5671-824c-5e80a0674e38/native.png",
+    "nativeSHA256": "12e5d2ab17838dbc068b6f0e1c6f3b8d42a27836c9c5461727b0d34d0bdec821",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check prominence of gold patch, lip projection and posterior dorsal point."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/6b5a01df-13a9-5671-824c-5e80a0674e38/generation.json",
+    "generationSHA256": "18eb6bbf8163c12a03f3ab98c6f9f85149e99bdac1700e45a8b761fffba3d52f",
+    "origin": "Reports/IllustrationReview/CX-008/041/6b5a01df-13a9-5671-824c-5e80a0674e38/generation.json",
+    "originSHA256": "18eb6bbf8163c12a03f3ab98c6f9f85149e99bdac1700e45a8b761fffba3d52f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fe6bc69107d302fade2a4e464f87fef42a3d280a4e2f5a93cf29be9b8de70a6b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1763,
+      879
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/6b5a01df-13a9-5671-824c-5e80a0674e38-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13136,
+  "format": "webp",
+  "sha256": "cb85321f9a171b9c3950da23ca692b8803c405c4326cb8080dbd1da30a4e3210",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          247,
+          128
+        ],
+        "margins": [
+          12,
+          11,
+          9,
+          11
+        ],
+        "occupancy": [
+          0.91796875,
+          0.841726618705036
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          14,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          244,
+          125
+        ],
+        "margins": [
+          15,
+          15,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 83,
+    "enclosedTransparent": 498,
+    "faint": 758,
+    "possibleMatte": 204
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6401,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:25:00.664773+00:00"
+}

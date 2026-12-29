@@ -1,0 +1,77 @@
+{
+  "speciesId": "37d27ff0-d026-5d15-ac64-6a6178325368",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:914",
+    "inaturalist:photo:622664416"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSphyrna mokarran (Great hammerhead), 37d27ff0-d026-5d15-ac64-6a6178325368. Draw only this form: adult.\nCatalogue context only, never draw a habitat: An open-ocean shark of the family Sphyrnidae (hammerhead, bonnethead, or scoophead sharks), recorded from the Atlantic, Indian and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 610 cm total length. Recorded at depths of 1–300 m.\n\nG — Biology\nadult. Great hammerhead with very wide transverse hammer head, eye on lateral end, flat nearly straight leading margin with slight median indentation seen in slight perspective, five gill slits. Grey brown back over white belly. Extremely tall strongly falcate first dorsal, swept pectorals and curved pelvic fins, prominent second dorsal and anal, long asymmetric notched upper tail. Tall front dorsal fin\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "20aff714dc7966e42948df174a57e3a755bf14fe8ea0a4fb24087fd0c93ec87e",
+  "appearanceSHA256": "5dd67d2c794c66330034df837544767c08202321e3d2c2729eab19c69fa6046c",
+  "identitySHA256": "a870ac53c52f1649283110272760240e21b1733c0b7e2a4ad9570db044f4ea3e",
+  "promptSHA256": "b89570bdc970a30c02f38c33f426f1f9f582cc6c9337eaf1289544d92a4a8e69",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "updated_scientific_name: First listed as Sphyma mokarran."
+  ],
+  "study": {
+    "speciesId": "37d27ff0-d026-5d15-ac64-6a6178325368",
+    "scientificName": "Sphyrna mokarran",
+    "commonName": "Great hammerhead",
+    "group": "shark",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Great hammerhead with very wide transverse hammer head, eye on lateral end, flat nearly straight leading margin with slight median indentation seen in slight perspective, five gill slits. Grey brown back over white belly. Extremely tall strongly falcate first dorsal, swept pectorals and curved pelvic fins, prominent second dorsal and anal, long asymmetric notched upper tail. Tall front dorsal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:914",
+      "inaturalist:photo:622664416"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    }
+  },
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/37d27ff0-d026-5d15-ac64-6a6178325368-inat-622664416.jpg",
+  "photoSHA256": "222342b358ca2fde944033333a0cde94b17e9c87a1d41696a0607d47bcedce06",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/023/37d27ff0-d026-5d15-ac64-6a6178325368/native.png",
+    "sha256": "0c18644f70017e6f05a84ec69661ef4ef96ece1f18b31eddfda5ba4a5744ba35"
+  }
+}

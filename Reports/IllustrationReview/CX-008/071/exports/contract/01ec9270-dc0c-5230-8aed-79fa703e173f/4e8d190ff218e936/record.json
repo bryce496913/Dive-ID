@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "01ec9270-dc0c-5230-8aed-79fa703e173f",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "01ec9270-dc0c-5230-8aed-79fa703e173f",
+    "assetID": "illus:01ec9270-dc0c-5230-8aed-79fa703e173f:adult:lateral",
+    "scientificName": "Tomiyamichthys tanyspilus",
+    "commonName": "Longspot shrimpgoby",
+    "master": "Reports/IllustrationReview/CX-008/071/01ec9270-dc0c-5230-8aed-79fa703e173f/native.png",
+    "nativeSHA256": "ef222a2791c3ecb52f3fed7044ffc259771ff3532342e556b669644ccfe5e744",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check flank spot spacing, caudal length and first dorsal patch."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/071/01ec9270-dc0c-5230-8aed-79fa703e173f/generation.json",
+    "generationSHA256": "7f8dc78e41d93299cbc5398b6b60d4d73a7192800559e6587e3b07bfe4edce0e",
+    "origin": "Reports/IllustrationReview/CX-008/071/01ec9270-dc0c-5230-8aed-79fa703e173f/generation.json",
+    "originSHA256": "7f8dc78e41d93299cbc5398b6b60d4d73a7192800559e6587e3b07bfe4edce0e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4e8d190ff218e936de6a41125cf8724efa21a6b4614b2b46c89dc25789627783",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2168,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/01ec9270-dc0c-5230-8aed-79fa703e173f-illus-adult-lateral-r1.webp",
+  "bytes": 96498,
+  "format": "webp",
+  "sha256": "823841619dd8dc5d5c1df71b460765c66e707e426961ea2a721ddc8048139825",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          46,
+          960,
+          353
+        ],
+        "margins": [
+          60,
+          46,
+          64,
+          50
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7617866004962779
+        ],
+        "centerOffset": [
+          -2.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          69,
+          49,
+          957,
+          348
+        ],
+        "margins": [
+          69,
+          49,
+          67,
+          55
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7419354838709677
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          49,
+          956,
+          348
+        ],
+        "margins": [
+          70,
+          49,
+          68,
+          55
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7419354838709677
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 215,
+    "outsideLargest": 1249,
+    "enclosedTransparent": 1992,
+    "faint": 8284,
+    "possibleMatte": 5103
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1868,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:56:22.243854+00:00"
+}

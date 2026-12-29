@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "13682b9b-9963-5720-ba3a-8760ad20d839",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "13682b9b-9963-5720-ba3a-8760ad20d839",
+    "assetID": "illus:13682b9b-9963-5720-ba3a-8760ad20d839:adult:lateral",
+    "scientificName": "Hypoplectrus unicolor",
+    "commonName": "Butter hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/native.png",
+    "nativeSHA256": "e92b7c3f3b9c22ddf08e75d60f7db672964651e395c3275cd0a7850d3ab39a40",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Black mark extends too low relative to reference. Reduce to upper saddle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/generation.json",
+    "generationSHA256": "27f0954ca773d104539997ee17989c5dc77a5b4c90ed7c2362acbf01dca53608",
+    "origin": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/generation.json",
+    "originSHA256": "27f0954ca773d104539997ee17989c5dc77a5b4c90ed7c2362acbf01dca53608"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ed695f49eecae6feccfeac5f79c93c056caf7cdf648178ad3ee56ba0810e4679",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/13682b9b-9963-5720-ba3a-8760ad20d839-illus-adult-lateral-r1.webp",
+  "bytes": 123790,
+  "format": "webp",
+  "sha256": "3e3601626d5f32115c1a2272e59995691937a3da8aeb3f3fffb3b0233f51cd8d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          65,
+          958,
+          501
+        ],
+        "margins": [
+          79,
+          65,
+          66,
+          61
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7758007117437722
+        ],
+        "centerOffset": [
+          6.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          66,
+          957,
+          500
+        ],
+        "margins": [
+          80,
+          66,
+          67,
+          62
+        ],
+        "occupancy": [
+          0.8564453125,
+          0.7722419928825622
+        ],
+        "centerOffset": [
+          6.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 397,
+    "outsideLargest": 3169,
+    "enclosedTransparent": 2214,
+    "faint": 11051,
+    "possibleMatte": 5200
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1151,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:07.729832+00:00"
+}

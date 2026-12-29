@@ -1,0 +1,74 @@
+{
+  "speciesId": "473a7138-e98d-56fd-be2b-3e9d42b78a9f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1126",
+    "inaturalist:photo:147468412"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHaemulon album (White margate), 473a7138-e98d-56fd-be2b-3e9d42b78a9f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Haemulidae (grunts), recorded from the Atlantic Ocean. Reaches about 79 cm total length. Recorded at depths of 20–60 m.\n\nG — Biology\nAdult in ordinary coloration. Single continuous dorsal fin, spiny anterior and soft posterior, no separate cardinalfish fins. Large deep oblong white margate with high arched back tapering to forked tail. Silvery grey flanks with fine grey scale edging across upper half, silver belly, dark grey dorsal and caudal, paler pectoral. Sloped face with moderate thick lipped mouth and small dark eye with pale rim. No strong bright longitudinal lines like carbonarium. Dorsal fin: 12 spines, 15–17 soft rays. Anal fin: 3 spines, 7–8 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "328beb4a807368d2fcea85cfe70472a6c0f64274cb633e25fabb01887cecca1e",
+  "appearanceSHA256": "67b2340a6e6ca205970cf568624ffc92ef83f1ad76e8b295e5f6c3614d13b1d2",
+  "identitySHA256": "6153fc1f37a48d8d5b0231c42e5dce60339243215a929333b3772ab65779e706",
+  "promptSHA256": "98668fa187228e351cff08ed00cf8737f29cedc37d7639e1489270ed3166e1a5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: black."
+  ],
+  "study": {
+    "speciesId": "473a7138-e98d-56fd-be2b-3e9d42b78a9f",
+    "scientificName": "Haemulon album",
+    "commonName": "White margate",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "Adult in ordinary coloration. Single continuous dorsal fin, spiny anterior and soft posterior, no separate cardinalfish fins. Large deep oblong white margate with high arched back tapering to forked tail. Silvery grey flanks with fine grey scale edging across upper half, silver belly, dark grey dorsal and caudal, paler pectoral. Sloped face with moderate thick lipped mouth and small dark eye with pale rim. No strong bright longitudinal lines like carbonarium. Dorsal fin: 12 spines, 15–17 soft rays. Anal fin: 3 spines, 7–8 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:1126",
+      "inaturalist:photo:147468412"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/473a7138-e98d-56fd-be2b-3e9d42b78a9f-inat-147468412.jpg",
+  "photoSHA256": "81850bdeb73d2ceb1bad339a2fe9d955af2996ef0bdc185ae4d5d7816ed9c11e",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

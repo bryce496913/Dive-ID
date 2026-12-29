@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "30f6dfcd-621e-5b15-a8e3-435c6c749d92",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "30f6dfcd-621e-5b15-a8e3-435c6c749d92",
+    "assetID": "illus:30f6dfcd-621e-5b15-a8e3-435c6c749d92:adult:lateral",
+    "scientificName": "Neopomacentrus sororius",
+    "commonName": "Twin demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/30f6dfcd-621e-5b15-a8e3-435c6c749d92/native.png",
+    "nativeSHA256": "9b296bef483ab6f9e5f1b687ae575f9d3b3b38282f41243649bb8a87fcd2cca5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check lengths of tail streamers versus dorsal and anal extensions. Verify fin attachment independently."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/30f6dfcd-621e-5b15-a8e3-435c6c749d92/generation.json",
+    "generationSHA256": "ebd5053e81a4660551ca9f8d9b9e32ad6959930caad0e3fdb988525b832ad075",
+    "origin": "Reports/IllustrationReview/CX-008/016/30f6dfcd-621e-5b15-a8e3-435c6c749d92/generation.json",
+    "originSHA256": "ebd5053e81a4660551ca9f8d9b9e32ad6959930caad0e3fdb988525b832ad075"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "09b29630dd8b4c9e9650d563b58a9d4800dbc18070612ada94e9dfb221e90198",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/30f6dfcd-621e-5b15-a8e3-435c6c749d92-illus-adult-lateral-r1.webp",
+  "bytes": 120062,
+  "format": "webp",
+  "sha256": "6628ea65e83a81929bf7a0d728abd77313c80104b14ff23549064856c538da43",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          76,
+          962,
+          490
+        ],
+        "margins": [
+          69,
+          76,
+          62,
+          68
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7419354838709677
+        ],
+        "centerOffset": [
+          3.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          77,
+          960,
+          488
+        ],
+        "margins": [
+          70,
+          77,
+          64,
+          70
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7365591397849462
+        ],
+        "centerOffset": [
+          3.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 584,
+    "outsideLargest": 4134,
+    "enclosedTransparent": 2638,
+    "faint": 14476,
+    "possibleMatte": 6288
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2662,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:20.374826+00:00"
+}

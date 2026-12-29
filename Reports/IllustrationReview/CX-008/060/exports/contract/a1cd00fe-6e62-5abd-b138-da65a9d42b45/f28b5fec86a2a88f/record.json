@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a1cd00fe-6e62-5abd-b138-da65a9d42b45",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a1cd00fe-6e62-5abd-b138-da65a9d42b45",
+    "assetID": "illus:a1cd00fe-6e62-5abd-b138-da65a9d42b45:adult:lateral",
+    "scientificName": "Meiacanthus grammistes",
+    "commonName": "Striped poison-fang blenny",
+    "master": "Reports/IllustrationReview/CX-008/060/a1cd00fe-6e62-5abd-b138-da65a9d42b45/native.png",
+    "nativeSHA256": "8f0fdf66ac8e2bca115c067caac5820443aa04a613005cbfbe783bffd81f4ca4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check posterior extent of yellow, three prominent dorsal tips versus four spines expected and tail fork depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/060/a1cd00fe-6e62-5abd-b138-da65a9d42b45/generation.json",
+    "generationSHA256": "34889820aabed84375591df61c6352740fe4a9aca24de8034ca423014a1536da",
+    "origin": "Reports/IllustrationReview/CX-008/060/a1cd00fe-6e62-5abd-b138-da65a9d42b45/generation.json",
+    "originSHA256": "34889820aabed84375591df61c6352740fe4a9aca24de8034ca423014a1536da"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f28b5fec86a2a88fe732a2e66c79a3561196f5b602f2f2c509afc5fbd50a8e3d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/a1cd00fe-6e62-5abd-b138-da65a9d42b45-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9952,
+  "format": "webp",
+  "sha256": "f42170fed08a1f576470a961802c47ef2d60957e36f07f8234c673cbddfdf317",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          126
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          33,
+          240,
+          108
+        ],
+        "margins": [
+          18,
+          33,
+          16,
+          32
+        ],
+        "occupancy": [
+          0.8671875,
+          0.5357142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          34,
+          239,
+          107
+        ],
+        "margins": [
+          18,
+          34,
+          17,
+          33
+        ],
+        "occupancy": [
+          0.86328125,
+          0.5214285714285715
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 74,
+    "enclosedTransparent": 403,
+    "faint": 692,
+    "possibleMatte": 252
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6628,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:32:06.429890+00:00"
+}

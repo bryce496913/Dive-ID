@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7cd9818f-540b-59de-ae59-45c0527414e3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7cd9818f-540b-59de-ae59-45c0527414e3",
+    "assetID": "illus:7cd9818f-540b-59de-ae59-45c0527414e3:adult:lateral",
+    "scientificName": "Neopomacentrus filamentosus",
+    "commonName": "Brown demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/native.png",
+    "nativeSHA256": "640509502737eb37cf4890310aa18dbf6a930a68b74ec3efbd53340549862aa8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal extension and pale tail centre against adult profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/generation.json",
+    "generationSHA256": "a9df62b7805b13cce821106428cce69a8d651b6c5adfe01136cc50e1e0aa82a3",
+    "origin": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/generation.json",
+    "originSHA256": "a9df62b7805b13cce821106428cce69a8d651b6c5adfe01136cc50e1e0aa82a3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bb6c17d6fd1f2f5550011fd217d593dc37e2326832702866c7d2bd99f5cf5c0f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/7cd9818f-540b-59de-ae59-45c0527414e3-illus-adult-lateral-r1.webp",
+  "bytes": 108134,
+  "format": "webp",
+  "sha256": "a39ea889d40969026f32e62fe2903e9b455bbf83ae3cd0b03c452c3663ac66d5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          82,
+          95,
+          954,
+          482
+        ],
+        "margins": [
+          82,
+          95,
+          70,
+          76
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6935483870967742
+        ],
+        "centerOffset": [
+          6.0,
+          9.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          83,
+          97,
+          947,
+          480
+        ],
+        "margins": [
+          83,
+          97,
+          77,
+          78
+        ],
+        "occupancy": [
+          0.84375,
+          0.6863799283154122
+        ],
+        "centerOffset": [
+          3.0,
+          9.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 721,
+    "outsideLargest": 5955,
+    "enclosedTransparent": 2725,
+    "faint": 20831,
+    "possibleMatte": 16093
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8806,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:18.371951+00:00"
+}

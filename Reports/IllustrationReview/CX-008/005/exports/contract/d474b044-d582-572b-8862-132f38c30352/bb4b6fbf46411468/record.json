@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d474b044-d582-572b-8862-132f38c30352",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d474b044-d582-572b-8862-132f38c30352",
+    "assetID": "illus:d474b044-d582-572b-8862-132f38c30352:adult:lateral",
+    "scientificName": "Zoramia perlita",
+    "commonName": "Pearly cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/005/d474b044-d582-572b-8862-132f38c30352/native.png",
+    "nativeSHA256": "10a9487ea44323f9085308252d000946a6b4007a3878c89c6a48ec53867aa04f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "No long thread as in leptacanthus. Check body transparency and spot size against additional observations."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/d474b044-d582-572b-8862-132f38c30352/generation.json",
+    "generationSHA256": "d8a9b61263dc140694a8d08cd09a5eb63dce8ea702f20128ea682ea1a26e6b7b",
+    "origin": "Reports/IllustrationReview/CX-008/005/d474b044-d582-572b-8862-132f38c30352/generation.json",
+    "originSHA256": "d8a9b61263dc140694a8d08cd09a5eb63dce8ea702f20128ea682ea1a26e6b7b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bb4b6fbf46411468d679d71fe5b8a923b7610e9089c1ad123b6f00b41430a766",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1750,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/d474b044-d582-572b-8862-132f38c30352-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11570,
+  "format": "webp",
+  "sha256": "874e72fbdaf3812d1e49a78cc0cceb23f987a656022b6fac98ddb3b280d43815",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          242,
+          124
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          16,
+          240,
+          122
+        ],
+        "margins": [
+          21,
+          16,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.85546875,
+          0.762589928057554
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          18,
+          239,
+          122
+        ],
+        "margins": [
+          22,
+          18,
+          17,
+          17
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 24,
+    "outsideLargest": 55,
+    "enclosedTransparent": 490,
+    "faint": 805,
+    "possibleMatte": 372
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.312,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:59:19.923768+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "69a95baa-cf5f-5268-bba9-9bf5af3f98db",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "69a95baa-cf5f-5268-bba9-9bf5af3f98db",
+    "assetID": "illus:69a95baa-cf5f-5268-bba9-9bf5af3f98db:adult:lateral",
+    "scientificName": "Abudefduf whitleyi",
+    "commonName": "Whitley's sergeant",
+    "master": "Reports/IllustrationReview/CX-008/010/69a95baa-cf5f-5268-bba9-9bf5af3f98db/native.png",
+    "nativeSHA256": "ad84645a1fb3ce5e0e4f10925ad68cc70e5ae27824bb83f477cf363414bac170",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Extra narrow bar across tail stalk compared with five bars in archived photo. Remove for review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/69a95baa-cf5f-5268-bba9-9bf5af3f98db/generation.json",
+    "generationSHA256": "cc739f59c86bfe4cfe42689e398fba0ef71e980d43741e8de318c303c2c2a794",
+    "origin": "Reports/IllustrationReview/CX-008/010/69a95baa-cf5f-5268-bba9-9bf5af3f98db/generation.json",
+    "originSHA256": "cc739f59c86bfe4cfe42689e398fba0ef71e980d43741e8de318c303c2c2a794"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "06d0aae9de964b18331890b0f97084ef2510f85c1686b12198ecff6702a063f4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/69a95baa-cf5f-5268-bba9-9bf5af3f98db-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12318,
+  "format": "webp",
+  "sha256": "e255e6368cf8c958b4da3afcd1fe9b71b6b2c66d51909d613dc540be7ca17a5d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          244,
+          129
+        ],
+        "margins": [
+          16,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          15,
+          243,
+          127
+        ],
+        "margins": [
+          18,
+          15,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          235,
+          125
+        ],
+        "margins": [
+          18,
+          16,
+          21,
+          16
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7730496453900709
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 36,
+    "enclosedTransparent": 462,
+    "faint": 733,
+    "possibleMatte": 260
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0564,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:18.007911+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4413983f-52ac-55e9-ae2a-b44ae241c8fb",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4413983f-52ac-55e9-ae2a-b44ae241c8fb",
+    "assetID": "illus:4413983f-52ac-55e9-ae2a-b44ae241c8fb:adult:lateral",
+    "scientificName": "Epinephelus poecilonotus",
+    "commonName": "Dot-dash grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/4413983f-52ac-55e9-ae2a-b44ae241c8fb/native.png",
+    "nativeSHA256": "d5ec78e62b6d97adf994143f536098c0eed2cc4bc82dda8c65c28bc4cd2e4d27",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of white trim and alignment of cheek strokes with dotted rows. Tail saddle visible."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/4413983f-52ac-55e9-ae2a-b44ae241c8fb/generation.json",
+    "generationSHA256": "37320e73df87b4add1b1433fb8144976f2d4b01788fb220a08a70605af16c02a",
+    "origin": "Reports/IllustrationReview/CX-008/050/4413983f-52ac-55e9-ae2a-b44ae241c8fb/generation.json",
+    "originSHA256": "37320e73df87b4add1b1433fb8144976f2d4b01788fb220a08a70605af16c02a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9af70b30703789c81a6be6a3c6e5070ba69195c4ba695233cd11b62157c3d9e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/4413983f-52ac-55e9-ae2a-b44ae241c8fb-illus-adult-lateral-r1.webp",
+  "bytes": 138014,
+  "format": "webp",
+  "sha256": "6ac3e6b6b775f1953d70177a24b01d06f4a19cdca8c88abc494e06b955b8cf5d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          67,
+          969,
+          497
+        ],
+        "margins": [
+          64,
+          67,
+          55,
+          61
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7706093189964157
+        ],
+        "centerOffset": [
+          4.5,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          65,
+          68,
+          969,
+          496
+        ],
+        "margins": [
+          65,
+          68,
+          55,
+          62
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7670250896057348
+        ],
+        "centerOffset": [
+          5.0,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 140,
+    "outsideLargest": 457,
+    "enclosedTransparent": 2317,
+    "faint": 10113,
+    "possibleMatte": 6326
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7107,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:39:12.984128+00:00"
+}

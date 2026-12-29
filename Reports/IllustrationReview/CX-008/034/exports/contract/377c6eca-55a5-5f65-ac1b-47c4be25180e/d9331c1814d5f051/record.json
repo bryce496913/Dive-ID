@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "377c6eca-55a5-5f65-ac1b-47c4be25180e",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "377c6eca-55a5-5f65-ac1b-47c4be25180e",
+    "assetID": "illus:377c6eca-55a5-5f65-ac1b-47c4be25180e:adult:lateral",
+    "scientificName": "Centropyge interrupta",
+    "commonName": "Japanese angelfish",
+    "master": "Reports/IllustrationReview/CX-008/034/377c6eca-55a5-5f65-ac1b-47c4be25180e/native.png",
+    "nativeSHA256": "ac1fdf1d90aa9caa0fff5f9af7f19b2c03b6d042cdfeb016a095a1546aaae31d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm sex and extent of facial spotting, blue more intense than in reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/034/377c6eca-55a5-5f65-ac1b-47c4be25180e/generation.json",
+    "generationSHA256": "32d9997b97e84442ec1b4ac49b45d439a5e6ce0fb4a3461c0c0e95b0bca37916",
+    "origin": "Reports/IllustrationReview/CX-008/034/377c6eca-55a5-5f65-ac1b-47c4be25180e/generation.json",
+    "originSHA256": "32d9997b97e84442ec1b4ac49b45d439a5e6ce0fb4a3461c0c0e95b0bca37916"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9331c1814d5f051fc6883a91641545bac29de538ac2dba4c82dc9473d914ee6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1518,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 174,
+  "path": "thumbnails/377c6eca-55a5-5f65-ac1b-47c4be25180e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15104,
+  "format": "webp",
+  "sha256": "b0f9ad1beee5c6980f7fa01a91cb1f8cf2833189691160ae1b142560c4a9e2ee",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          16,
+          243,
+          156
+        ],
+        "margins": [
+          21,
+          16,
+          13,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8045977011494253
+        ],
+        "centerOffset": [
+          4.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          20,
+          241,
+          155
+        ],
+        "margins": [
+          23,
+          20,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7758620689655172
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          21,
+          241,
+          153
+        ],
+        "margins": [
+          24,
+          21,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7586206896551724
+        ],
+        "centerOffset": [
+          4.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 11,
+    "enclosedTransparent": 482,
+    "faint": 729,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.5199,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:10:02.731323+00:00"
+}

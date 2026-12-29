@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a11ccc43-5eb8-5a34-b9d8-a4b4864b3423",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a11ccc43-5eb8-5a34-b9d8-a4b4864b3423",
+    "assetID": "illus:a11ccc43-5eb8-5a34-b9d8-a4b4864b3423:adult:lateral",
+    "scientificName": "Epinephelus longispinis",
+    "commonName": "Longspine grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/a11ccc43-5eb8-5a34-b9d8-a4b4864b3423/native.png",
+    "nativeSHA256": "2616f790658ab47c24c82b550af5a69a6bf21a5f1fb4a1889251c3ea713b4372",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify whether flank spots are too elongated and regular. Check longest spine position."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/a11ccc43-5eb8-5a34-b9d8-a4b4864b3423/generation.json",
+    "generationSHA256": "4ea198c4fe5ae32f469d16c427e2200d63330b3b48fdd6b20465c89af552be2f",
+    "origin": "Reports/IllustrationReview/CX-008/050/a11ccc43-5eb8-5a34-b9d8-a4b4864b3423/generation.json",
+    "originSHA256": "4ea198c4fe5ae32f469d16c427e2200d63330b3b48fdd6b20465c89af552be2f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f549d91e5d7b02b906f3bc3140e213e4277dd8ae30f7dbfaa2c56395ccaf8753",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/a11ccc43-5eb8-5a34-b9d8-a4b4864b3423-illus-adult-lateral-r1.webp",
+  "bytes": 134838,
+  "format": "webp",
+  "sha256": "fb953bffe6a7e3c30d99ac53679ec0e0e929d33dd2ec1abf67fa932a83e6b4f5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          506
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8315217391304348
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          50,
+          975,
+          492
+        ],
+        "margins": [
+          59,
+          50,
+          49,
+          60
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8007246376811594
+        ],
+        "centerOffset": [
+          5.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          60,
+          51,
+          974,
+          491
+        ],
+        "margins": [
+          60,
+          51,
+          50,
+          61
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          5.0,
+          -5.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 136,
+    "outsideLargest": 666,
+    "enclosedTransparent": 2184,
+    "faint": 5798,
+    "possibleMatte": 2773
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.666,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:39:11.966524+00:00"
+}

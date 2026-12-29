@@ -1,0 +1,80 @@
+{
+  "speciesId": "a594daf3-e535-556b-a524-b785f8cf2820",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/062/a594daf3-e535-556b-a524-b785f8cf2820/native.png",
+      "sha256": "a6ed65c75d416e88f224753cd2c901778223de43c30687a3c48eb01bb1ba8ee4",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:22515",
+    "inaturalist:photo:718245"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSalarias segmentatus (Segmented blenny), a594daf3-e535-556b-a524-b785f8cf2820. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Blenniidae (combtooth blennies), recorded from the Pacific Ocean. Reaches about 11 cm total length. Recorded at depths of 0–12 m.\n\nG — Biology\nadult. Compact smooth blenny, steep blunt mauve grey head with tiny pale dots and prominent pale ringed high eye. Distinct pale circular spot with dark rim at shoulder above pectoral. Deep brown flank grading to brick red posteriorly, divided into two rows of polygonal blocks by thin cream vertical lines joined by irregular horizontal line. Long low translucent olive dorsal, pale truncate tail and clear fan pectoral. Dorsal fin: 12 spines, 17–19 soft rays. Anal fin: 2 spines, 17–20 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n EDIT last reference only. Make edges between colour blocks finer and more irregular, especially behind the shoulder. Add tiny pale speckles scattered over cheek. Show twelve small anterior dorsal tips. Keep other details unchanged. Fully transparent exterior without glow.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "4093b1dd89f5aed9f3a2ca045e509573cf5c8ef85ec6120c568d6b9ae1de7587",
+  "appearanceSHA256": "9025138f9f1a7293b762c23385466c42b2d09fe882ac58eee018e65d2d2a73e4",
+  "identitySHA256": "f485668c9be55317bf1d5a852e481cb4d9faaf4c3371306075bd4599f1aef299",
+  "promptSHA256": "564060bb80a5c9f3f197ab1d8ae4a5ecf056d34bda0ca9911b8f27354f54636b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "a594daf3-e535-556b-a524-b785f8cf2820",
+    "scientificName": "Salarias segmentatus",
+    "commonName": "Segmented blenny",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Compact smooth blenny, steep blunt mauve grey head with tiny pale dots and prominent pale ringed high eye. Distinct pale circular spot with dark rim at shoulder above pectoral. Deep brown flank grading to brick red posteriorly, divided into two rows of polygonal blocks by thin cream vertical lines joined by irregular horizontal line. Long low translucent olive dorsal, pale truncate tail and clear fan pectoral. Dorsal fin: 12 spines, 17–19 soft rays. Anal fin: 2 spines, 17–20 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:22515",
+      "inaturalist:photo:718245"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/a594daf3-e535-556b-a524-b785f8cf2820-inat-718245.jpg",
+  "photoSHA256": "6af9da3fe4290f5deab6ef31545560fe3c7badfa4ec1b86afeea45f48b75ce67",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Overly regular blocks",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/062/a594daf3-e535-556b-a524-b785f8cf2820/r2/native.png",
+    "sha256": "22877c40c11f419ddac02b16ebef3b4781d1d474fc596a19f2f74a25d2efa972"
+  }
+}

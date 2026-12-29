@@ -1,0 +1,76 @@
+{
+  "speciesId": "b9b032aa-4122-5b75-a7bc-90f06a562b0d",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12728",
+    "inaturalist:photo:616874014"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCirrhilabrus scottorum (Scott's wrasse), b9b032aa-4122-5b75-a7bc-90f06a562b0d. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Pacific Ocean. Reaches about 13 cm total length. Recorded at depths of 3–40 m.\n\nG — Biology\nadult. Elongate fairy wrasse with blue green cheek, yellow green snout, very dark teal central flank fading to pinkish tail base. Vivid narrow orange band along back just under dark blue dorsal. Orange red band above dark navy anal, pale belly, translucent reddish shallowly indented tail. Keep this observed colour form. Dorsal fin: 11 spines, 9 soft rays. Anal fin: 3 spines, 9 soft rays\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "7983622472556114ba5a1171be2e54420f2fede21ad3017ff418e3da323b2cd3",
+  "appearanceSHA256": "4c134cd13cb0e919033e9089663e75d7050bb11f4c655e5d513f14bad0380a47",
+  "identitySHA256": "f1cff22f301cd4dd55a9b51be86b20e296330c09bbd9ddab95e19cb1b40d87e3",
+  "promptSHA256": "e6c561400a8cf7e2b16dda3e878f1b9a316a723d47262f95e5d5966772ab4848",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "b9b032aa-4122-5b75-a7bc-90f06a562b0d",
+    "scientificName": "Cirrhilabrus scottorum",
+    "commonName": "Scott's wrasse",
+    "group": "labroid",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Elongate fairy wrasse with blue green cheek, yellow green snout, very dark teal central flank fading to pinkish tail base. Vivid narrow orange band along back just under dark blue dorsal. Orange red band above dark navy anal, pale belly, translucent reddish shallowly indented tail. Keep this observed colour form. Dorsal fin: 11 spines, 9 soft rays. Anal fin: 3 spines, 9 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:12728",
+      "inaturalist:photo:616874014"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    }
+  },
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/b9b032aa-4122-5b75-a7bc-90f06a562b0d-inat-616874014.jpg",
+  "photoSHA256": "780735806d54c8eea74e9e6cfe7fd47242fce6f6264595edca33dab4b837cc1f",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/038/b9b032aa-4122-5b75-a7bc-90f06a562b0d/native.png",
+    "sha256": "0f3365e464ac1f8582761dc57c31bc7a1416ef79f0c5a2b60498d2b75f607ec5"
+  }
+}

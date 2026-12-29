@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "895b58a3-6d87-56e2-928c-5055b8865493",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "895b58a3-6d87-56e2-928c-5055b8865493",
+    "assetID": "illus:895b58a3-6d87-56e2-928c-5055b8865493:adult:lateral",
+    "scientificName": "Epinephelus merra",
+    "commonName": "Honeycomb grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/895b58a3-6d87-56e2-928c-5055b8865493/native.png",
+    "nativeSHA256": "2a640fb0b5ccaaa08b2ceb8fa6933a6bff1569455d2e8d005f8d5a4e3c775219",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check unusually regular bars and large tail cells against finer spotted tail in reef photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/895b58a3-6d87-56e2-928c-5055b8865493/generation.json",
+    "generationSHA256": "a15fab8e3f4fcfe1ac8bdf497ff1e2659874c71b11897e2f5ca02a1b1cbf9c9c",
+    "origin": "Reports/IllustrationReview/CX-008/050/895b58a3-6d87-56e2-928c-5055b8865493/generation.json",
+    "originSHA256": "a15fab8e3f4fcfe1ac8bdf497ff1e2659874c71b11897e2f5ca02a1b1cbf9c9c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2fe1ad8892f3f264bee1fab70c68786a46a02504981f6726dad2263f41641f17",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 550,
+  "path": "display/895b58a3-6d87-56e2-928c-5055b8865493-illus-adult-lateral-r1.webp",
+  "bytes": 146730,
+  "format": "webp",
+  "sha256": "64fc3c5687bf2fcfb6428f6b5d9ac0f2740c42ed8acb0be1db1198c5495a6afb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          504
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8327272727272728
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          65,
+          70,
+          968,
+          475
+        ],
+        "margins": [
+          65,
+          70,
+          56,
+          75
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7363636363636363
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          65,
+          71,
+          968,
+          474
+        ],
+        "margins": [
+          65,
+          71,
+          56,
+          76
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7327272727272728
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 193,
+    "enclosedTransparent": 2011,
+    "faint": 4780,
+    "possibleMatte": 1410
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3189,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:39:12.467978+00:00"
+}

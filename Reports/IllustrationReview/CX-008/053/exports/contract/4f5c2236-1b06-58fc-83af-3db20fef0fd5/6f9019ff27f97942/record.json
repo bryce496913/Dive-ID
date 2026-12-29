@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4f5c2236-1b06-58fc-83af-3db20fef0fd5",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4f5c2236-1b06-58fc-83af-3db20fef0fd5",
+    "assetID": "illus:4f5c2236-1b06-58fc-83af-3db20fef0fd5:adult:lateral",
+    "scientificName": "Lutjanus biguttatus",
+    "commonName": "Two-spot banded snapper",
+    "master": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/native.png",
+    "nativeSHA256": "a37ee5223bbdb1a4cbb127881026e82dc9abdb1430459d19ba500bd84fd6423b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Both spots present but tail notch much deeper than reference. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/generation.json",
+    "generationSHA256": "e8719cf8564cdf233fce7bce8d0a819038e016aedd2349e84539b8be84482ff5",
+    "origin": "Reports/IllustrationReview/CX-008/053/4f5c2236-1b06-58fc-83af-3db20fef0fd5/generation.json",
+    "originSHA256": "e8719cf8564cdf233fce7bce8d0a819038e016aedd2349e84539b8be84482ff5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6f9019ff27f9794257cbdcb9ca58fb3fdf528e0191a23d7a6c34cbd9e81a3915",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4f5c2236-1b06-58fc-83af-3db20fef0fd5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11986,
+  "format": "webp",
+  "sha256": "1a223a9f5decf3555b1017961a9f0b59ba3ab3616687d2de220ef226c15fc798",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          242,
+          126
+        ],
+        "margins": [
+          14,
+          12,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          17,
+          240,
+          125
+        ],
+        "margins": [
+          16,
+          17,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          18,
+          240,
+          124
+        ],
+        "margins": [
+          17,
+          18,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 50,
+    "outsideLargest": 249,
+    "enclosedTransparent": 453,
+    "faint": 977,
+    "possibleMatte": 297
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4306,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:57:23.893525+00:00"
+}

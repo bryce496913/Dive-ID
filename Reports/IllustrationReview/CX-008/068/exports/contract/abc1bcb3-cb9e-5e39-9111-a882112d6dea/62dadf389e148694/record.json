@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "abc1bcb3-cb9e-5e39-9111-a882112d6dea",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "abc1bcb3-cb9e-5e39-9111-a882112d6dea",
+    "assetID": "illus:abc1bcb3-cb9e-5e39-9111-a882112d6dea:adult:lateral",
+    "scientificName": "Fusigobius signipinnis",
+    "commonName": "Signalfin goby",
+    "master": "Reports/IllustrationReview/CX-008/068/abc1bcb3-cb9e-5e39-9111-a882112d6dea/native.png",
+    "nativeSHA256": "67598792f961b91b8c25b54cae9c71fdb5dce3573f3a5700fe7713073962e447",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review size of dorsal patches and tail spot, opaque fin membranes and pelvic shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/068/abc1bcb3-cb9e-5e39-9111-a882112d6dea/generation.json",
+    "generationSHA256": "18d850b82aef3007daa73ea218b45d6d34752a3a72be366839d9be9c39d57480",
+    "origin": "Reports/IllustrationReview/CX-008/068/abc1bcb3-cb9e-5e39-9111-a882112d6dea/generation.json",
+    "originSHA256": "18d850b82aef3007daa73ea218b45d6d34752a3a72be366839d9be9c39d57480"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "62dadf389e14869410ce3f4f99410022801d4ffc109e55f714e6d2dc634fcf33",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/abc1bcb3-cb9e-5e39-9111-a882112d6dea-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10450,
+  "format": "webp",
+  "sha256": "158b8a68b790b5a2c2f86da56cf9a0d1c598da6ad408cd1082b3259714c8ba16",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          10,
+          243,
+          90
+        ],
+        "margins": [
+          16,
+          10,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7920792079207921
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          241,
+          88
+        ],
+        "margins": [
+          18,
+          12,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          240,
+          88
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7326732673267327
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 26,
+    "enclosedTransparent": 436,
+    "faint": 673,
+    "possibleMatte": 223
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3782,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:33:18.676720+00:00"
+}

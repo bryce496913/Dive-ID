@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1a960ee5-17b9-58a4-8652-32a2e3881706",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1a960ee5-17b9-58a4-8652-32a2e3881706",
+    "assetID": "illus:1a960ee5-17b9-58a4-8652-32a2e3881706:adult:lateral",
+    "scientificName": "Halichoeres bivittatus",
+    "commonName": "Slippery dick",
+    "master": "Reports/IllustrationReview/CX-008/039/1a960ee5-17b9-58a4-8652-32a2e3881706/native.png",
+    "nativeSHA256": "ee01f78e17b03aad68563aa0e80d56b5a5c92eec671392bd8be13d14d46a67b1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check regularity of rows, dorsal spine visibility and spot contrast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/039/1a960ee5-17b9-58a4-8652-32a2e3881706/generation.json",
+    "generationSHA256": "b8b366f4510b7d914ef2074532a92884743d2a73023ffa7056ba73161e737551",
+    "origin": "Reports/IllustrationReview/CX-008/039/1a960ee5-17b9-58a4-8652-32a2e3881706/generation.json",
+    "originSHA256": "b8b366f4510b7d914ef2074532a92884743d2a73023ffa7056ba73161e737551"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c780dce3cd42390fb9db557be7f60471acc3434f4e62e23328ca12647984cf49",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/1a960ee5-17b9-58a4-8652-32a2e3881706-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10996,
+  "format": "webp",
+  "sha256": "126c5e0f74a6973256564d29a8b9a8045260e016b5a2e5dde87c7c221054c237",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          245,
+          91
+        ],
+        "margins": [
+          13,
+          12,
+          11,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.7821782178217822
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          14,
+          243,
+          89
+        ],
+        "margins": [
+          16,
+          14,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          15,
+          242,
+          88
+        ],
+        "margins": [
+          16,
+          15,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7227722772277227
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 27,
+    "enclosedTransparent": 375,
+    "faint": 572,
+    "possibleMatte": 143
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0915,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:12:06.556453+00:00"
+}

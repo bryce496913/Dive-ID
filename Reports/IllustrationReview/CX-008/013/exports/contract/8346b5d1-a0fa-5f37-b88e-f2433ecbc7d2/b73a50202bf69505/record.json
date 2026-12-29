@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2",
+    "assetID": "illus:8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2:adult:lateral",
+    "scientificName": "Chromis nigroanalis",
+    "commonName": "Kenyan chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2/native.png",
+    "nativeSHA256": "45305efaa87f15aed7f994cfd463f9d1036d4b3ebcc6cb4d3b54dc8105428020",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify position of pectoral mark and anal contrast with natural lighting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2/generation.json",
+    "generationSHA256": "a167e2db107bdae00a81251e7c7a819e7a94883b02550965910c3c7e279f676e",
+    "origin": "Reports/IllustrationReview/CX-008/013/8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2/generation.json",
+    "originSHA256": "a167e2db107bdae00a81251e7c7a819e7a94883b02550965910c3c7e279f676e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b73a50202bf6950517693a096389bc5af5f1d6a563fdb765577dd33f00d84ee9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/8346b5d1-a0fa-5f37-b88e-f2433ecbc7d2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11800,
+  "format": "webp",
+  "sha256": "2a9b1faee844a76e9a2bf622954f87e3efb54c518ee91ee9dde2b8d1a66c7835",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          244,
+          130
+        ],
+        "margins": [
+          15,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8439716312056738
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          242,
+          128
+        ],
+        "margins": [
+          17,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          18,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 31,
+    "outsideLargest": 178,
+    "enclosedTransparent": 495,
+    "faint": 852,
+    "possibleMatte": 334
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9835,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:26.499328+00:00"
+}

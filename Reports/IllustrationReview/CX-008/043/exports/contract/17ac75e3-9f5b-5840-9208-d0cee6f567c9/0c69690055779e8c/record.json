@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "17ac75e3-9f5b-5840-9208-d0cee6f567c9",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "17ac75e3-9f5b-5840-9208-d0cee6f567c9",
+    "assetID": "illus:17ac75e3-9f5b-5840-9208-d0cee6f567c9:adult:lateral",
+    "scientificName": "Scarus festivus",
+    "commonName": "Festive parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/043/17ac75e3-9f5b-5840-9208-d0cee6f567c9/native.png",
+    "nativeSHA256": "4fabba21f8f48c539c54bd2d3bedca1b7434e63d2fe578c59983c28dc03178f6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check body depth, caudal indentation and beak profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/17ac75e3-9f5b-5840-9208-d0cee6f567c9/generation.json",
+    "generationSHA256": "25b0e5fc7e12ac23bdbd7d9185f3de3fe55aa2b70c500842800c483488c78d27",
+    "origin": "Reports/IllustrationReview/CX-008/043/17ac75e3-9f5b-5840-9208-d0cee6f567c9/generation.json",
+    "originSHA256": "25b0e5fc7e12ac23bdbd7d9185f3de3fe55aa2b70c500842800c483488c78d27"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0c69690055779e8c643b75f0436722e5140ce524f3fbd14e6f177be615287082",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/17ac75e3-9f5b-5840-9208-d0cee6f567c9-illus-adult-lateral-r1.webp",
+  "bytes": 129174,
+  "format": "webp",
+  "sha256": "e9621c3ea6fd7d5c6dd6cadeb0136c017d4cb0626f03e3ddfa611345f7d30abc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          515
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8360071301247772
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          63,
+          959,
+          499
+        ],
+        "margins": [
+          79,
+          63,
+          65,
+          62
+        ],
+        "occupancy": [
+          0.859375,
+          0.7771836007130125
+        ],
+        "centerOffset": [
+          7.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          64,
+          959,
+          498
+        ],
+        "margins": [
+          79,
+          64,
+          65,
+          63
+        ],
+        "occupancy": [
+          0.859375,
+          0.7736185383244206
+        ],
+        "centerOffset": [
+          7.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 646,
+    "outsideLargest": 11491,
+    "enclosedTransparent": 2927,
+    "faint": 19969,
+    "possibleMatte": 13333
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3792,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:40:29.716823+00:00"
+}

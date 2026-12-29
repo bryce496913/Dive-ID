@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f2d70d23-a7f7-5fa6-8afd-e112a7785a04",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f2d70d23-a7f7-5fa6-8afd-e112a7785a04",
+    "assetID": "illus:f2d70d23-a7f7-5fa6-8afd-e112a7785a04:adult:lateral",
+    "scientificName": "Chelmon marginalis",
+    "commonName": "Margined coralfish",
+    "master": "Reports/IllustrationReview/CX-008/032/f2d70d23-a7f7-5fa6-8afd-e112a7785a04/native.png",
+    "nativeSHA256": "308dea94f462d8c9c81644d748435bf082cef771f33c7ad710911c5d0b151b6a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Open white middle and lack of dorsal spot distinguish from copperband. Confirm width of rear band and fin tips."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/f2d70d23-a7f7-5fa6-8afd-e112a7785a04/generation.json",
+    "generationSHA256": "dc04d6c906c71d7a3d3b895268699eaa70e76e18956891d95ac36414d6d2ac4e",
+    "origin": "Reports/IllustrationReview/CX-008/032/f2d70d23-a7f7-5fa6-8afd-e112a7785a04/generation.json",
+    "originSHA256": "dc04d6c906c71d7a3d3b895268699eaa70e76e18956891d95ac36414d6d2ac4e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e4ee3d96c6c0fc6c928b82e48e2700b61d6ccd408090aef9f4d981332bb6c6d8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1524,
+      1008
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 174,
+  "path": "thumbnails/f2d70d23-a7f7-5fa6-8afd-e112a7785a04-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12796,
+  "format": "webp",
+  "sha256": "ac3cf3879713cfc14dcc543ee3411665394051d37dc4d74812f644e5f8ac1cfe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          241,
+          160
+        ],
+        "margins": [
+          16,
+          12,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8505747126436781
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          15,
+          239,
+          151
+        ],
+        "margins": [
+          18,
+          15,
+          17,
+          23
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7816091954022989
+        ],
+        "centerOffset": [
+          0.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          238,
+          150
+        ],
+        "margins": [
+          18,
+          16,
+          18,
+          24
+        ],
+        "occupancy": [
+          0.859375,
+          0.7701149425287356
+        ],
+        "centerOffset": [
+          0.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 42,
+    "enclosedTransparent": 543,
+    "faint": 820,
+    "possibleMatte": 246
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5732,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:55:53.423607+00:00"
+}

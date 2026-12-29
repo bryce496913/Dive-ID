@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "976fb875-61d8-5468-8966-dee269e636f1",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "976fb875-61d8-5468-8966-dee269e636f1",
+    "assetID": "illus:976fb875-61d8-5468-8966-dee269e636f1:adult:lateral",
+    "scientificName": "Petroscirtes springeri",
+    "commonName": "Petroscirtes springeri",
+    "master": "Reports/IllustrationReview/CX-008/061/976fb875-61d8-5468-8966-dee269e636f1/native.png",
+    "nativeSHA256": "65161a6b8738723fe2757d1fdb76ace94002a7c778a8a6e47b087c4930ea2e8f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "About nine anterior dorsal tips resolved. Verify against twelve expected."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/061/976fb875-61d8-5468-8966-dee269e636f1/generation.json",
+    "generationSHA256": "f7e666713c0785e7ef15942ab6fa06b67ba481f21cc0537ed4a035d32b6cd202",
+    "origin": "Reports/IllustrationReview/CX-008/061/976fb875-61d8-5468-8966-dee269e636f1/generation.json",
+    "originSHA256": "f7e666713c0785e7ef15942ab6fa06b67ba481f21cc0537ed4a035d32b6cd202"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "47139124c3da9461d551bccb4424b70bc7e63463c33b8f3512802b0d3c75bfee",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2144,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/976fb875-61d8-5468-8966-dee269e636f1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8968,
+  "format": "webp",
+  "sha256": "2cb7a39377f2d58061f80ceb66d3a9f756d3ff54a5cd071876f3a2bc7fbc57ec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          15,
+          244,
+          86
+        ],
+        "margins": [
+          14,
+          15,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.8984375,
+          0.696078431372549
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          18,
+          242,
+          84
+        ],
+        "margins": [
+          17,
+          18,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6470588235294118
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          242,
+          82
+        ],
+        "margins": [
+          17,
+          20,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6078431372549019
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 12,
+    "enclosedTransparent": 407,
+    "faint": 588,
+    "possibleMatte": 196
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0863,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:39:50.038357+00:00"
+}

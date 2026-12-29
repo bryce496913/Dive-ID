@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b7e9eb16-3191-5785-8c5d-045a5d30b5b8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b7e9eb16-3191-5785-8c5d-045a5d30b5b8",
+    "assetID": "illus:b7e9eb16-3191-5785-8c5d-045a5d30b5b8:adult:lateral",
+    "scientificName": "Ostorhinchus ocellicaudus",
+    "commonName": "Tail-eye cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/b7e9eb16-3191-5785-8c5d-045a5d30b5b8/native.png",
+    "nativeSHA256": "ba2c2e576e133fe2724fb97eb3ba088af46d78ec4cd7a7827de059fd6c4d7d92",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Large eyespot present. Verify diameter, pale rim and profile against selas."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/b7e9eb16-3191-5785-8c5d-045a5d30b5b8/generation.json",
+    "generationSHA256": "67a0ac760f52addb1ceafdb8282df44d119e20de0509f08c92ad3f9d8813d957",
+    "origin": "Reports/IllustrationReview/CX-008/004/b7e9eb16-3191-5785-8c5d-045a5d30b5b8/generation.json",
+    "originSHA256": "67a0ac760f52addb1ceafdb8282df44d119e20de0509f08c92ad3f9d8813d957"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b886ec20047a29fb3520977ecee4ed518ae851c9f477bffbda802b09766846cf",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/b7e9eb16-3191-5785-8c5d-045a5d30b5b8-illus-adult-lateral-r1.webp",
+  "bytes": 193024,
+  "format": "webp",
+  "sha256": "61c329f0dcc946a5cc7838000ab13123c6ebe83dd93e53eecff72108cbdaa180",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          59,
+          978,
+          490
+        ],
+        "margins": [
+          66,
+          59,
+          46,
+          68
+        ],
+        "occupancy": [
+          0.890625,
+          0.7724014336917563
+        ],
+        "centerOffset": [
+          10.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          85,
+          946,
+          477
+        ],
+        "margins": [
+          77,
+          85,
+          78,
+          81
+        ],
+        "occupancy": [
+          0.8486328125,
+          0.7025089605734767
+        ],
+        "centerOffset": [
+          -0.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 616,
+    "outsideLargest": 6117,
+    "enclosedTransparent": 5105,
+    "faint": 141798,
+    "possibleMatte": 72244
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1448,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:45:00.410728+00:00"
+}

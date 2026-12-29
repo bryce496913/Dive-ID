@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e0c5eb23-ffee-5f85-950f-d2f3afa9e43e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e0c5eb23-ffee-5f85-950f-d2f3afa9e43e",
+    "assetID": "illus:e0c5eb23-ffee-5f85-950f-d2f3afa9e43e:adult:lateral",
+    "scientificName": "Chromis weberi",
+    "commonName": "Weber's chromis",
+    "master": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/native.png",
+    "nativeSHA256": "c6ac3bec7508540b7c11054f774568f0c9c3929a023ab7ef57241c61c7bbcaea",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek marks against eye position and relative length of tail tips."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/generation.json",
+    "generationSHA256": "6123df4c99a1b58b52fcf066c63214555a131574c35d106d6979281922fe91a1",
+    "origin": "Reports/IllustrationReview/CX-008/013/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e/generation.json",
+    "originSHA256": "6123df4c99a1b58b52fcf066c63214555a131574c35d106d6979281922fe91a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "01a07b4a4a68e07e911864a7de8586d808dc9eb1baafe6db1fc889c83ec05552",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/e0c5eb23-ffee-5f85-950f-d2f3afa9e43e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12182,
+  "format": "webp",
+  "sha256": "5924d56a759bf244a063cf04d84283d10fadc44feb3bc1e20aad25283c2f9e33",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          13,
+          243,
+          128
+        ],
+        "margins": [
+          14,
+          13,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          19,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          19,
+          15,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          16,
+          239,
+          125
+        ],
+        "margins": [
+          20,
+          16,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 75,
+    "outsideLargest": 578,
+    "enclosedTransparent": 549,
+    "faint": 1762,
+    "possibleMatte": 1249
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3532,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:06:28.750722+00:00"
+}

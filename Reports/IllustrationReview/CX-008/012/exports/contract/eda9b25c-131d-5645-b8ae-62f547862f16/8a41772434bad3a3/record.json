@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "eda9b25c-131d-5645-b8ae-62f547862f16",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "eda9b25c-131d-5645-b8ae-62f547862f16",
+    "assetID": "illus:eda9b25c-131d-5645-b8ae-62f547862f16:adult:lateral",
+    "scientificName": "Chromis analis",
+    "commonName": "Yellow chromis",
+    "master": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/native.png",
+    "nativeSHA256": "e8d0e9bd6d0d5cd8e4599506c79f48bce934fc2d0f62f6f3b4e1178b0bf76448",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow dorsal coverage, eye ring and lower fin shape against source."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/generation.json",
+    "generationSHA256": "0d81f824183851bcc41a9d3e83a71c35903820479504c3f0a53a5d537da6dc1f",
+    "origin": "Reports/IllustrationReview/CX-008/012/eda9b25c-131d-5645-b8ae-62f547862f16/generation.json",
+    "originSHA256": "0d81f824183851bcc41a9d3e83a71c35903820479504c3f0a53a5d537da6dc1f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8a41772434bad3a304c2a6a6d610fefb3597413ce7caa4a05c23079809b7a91c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/eda9b25c-131d-5645-b8ae-62f547862f16-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11440,
+  "format": "webp",
+  "sha256": "3eef4ddad17df923947ca7a12086c02a4ee7b5f88c65d410ea5855ab62f1d61a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          11,
+          244,
+          127
+        ],
+        "margins": [
+          19,
+          11,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          15,
+          240,
+          125
+        ],
+        "margins": [
+          21,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          16,
+          239,
+          124
+        ],
+        "margins": [
+          22,
+          16,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 284,
+    "enclosedTransparent": 477,
+    "faint": 1045,
+    "possibleMatte": 240
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7927,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:59:41.760438+00:00"
+}

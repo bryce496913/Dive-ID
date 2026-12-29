@@ -27,3 +27,14 @@ class CatalogueProgressTests(unittest.TestCase):
             self.assertEqual(row['eligible'],'False')
             self.assertEqual(row['human'],'pending')
             self.assertFalse(checkpoint['productionEligible'])
+
+    def test_rejected_original_counts_without_export(self):
+        from catalogue_progress import rejected_original
+        folder=next((BASE/'009').glob('*/rejected.json')).parent
+        self.assertEqual(rejected_original(folder),folder/'native.png')
+        self.assertFalse((folder/'checkpoint.json').exists())
+        with (PROGRESS/'primary.csv').open() as f:
+            row=unique(list(csv.DictReader(f)))[folder.name]
+        self.assertGreaterEqual(int(row['attempts']),2)
+        self.assertNotEqual(row['revision'],'1')
+        self.assertEqual(row['eligible'],'False')

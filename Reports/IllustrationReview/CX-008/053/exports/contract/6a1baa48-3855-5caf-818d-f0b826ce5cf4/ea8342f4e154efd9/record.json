@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6a1baa48-3855-5caf-818d-f0b826ce5cf4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6a1baa48-3855-5caf-818d-f0b826ce5cf4",
+    "assetID": "illus:6a1baa48-3855-5caf-818d-f0b826ce5cf4:adult:lateral",
+    "scientificName": "Lutjanus argentimaculatus",
+    "commonName": "Mangrove red snapper",
+    "master": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/native.png",
+    "nativeSHA256": "0583114597c50b2ff77db190300c795efca4ceb4b98f0f2c6f8f87d2d7555b8c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail concavity against truncate field and prominence of scale centres."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/generation.json",
+    "generationSHA256": "121f14662df79f29d8653f373cd8561da6a8f7bf7f1c5e034a923a666525694a",
+    "origin": "Reports/IllustrationReview/CX-008/053/6a1baa48-3855-5caf-818d-f0b826ce5cf4/generation.json",
+    "originSHA256": "121f14662df79f29d8653f373cd8561da6a8f7bf7f1c5e034a923a666525694a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ea8342f4e154efd90acd8aef09c8564aa254e2ef987f9f050aad435b41a28cb0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/6a1baa48-3855-5caf-818d-f0b826ce5cf4-illus-adult-lateral-r1.webp",
+  "bytes": 152816,
+  "format": "webp",
+  "sha256": "883272da18eeefce46dacf0af6a091d9766dc11e4ad146455b609a3c2beaddb9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          57,
+          55,
+          975,
+          508
+        ],
+        "margins": [
+          57,
+          55,
+          49,
+          54
+        ],
+        "occupancy": [
+          0.896484375,
+          0.806049822064057
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          58,
+          56,
+          974,
+          507
+        ],
+        "margins": [
+          58,
+          56,
+          50,
+          55
+        ],
+        "occupancy": [
+          0.89453125,
+          0.802491103202847
+        ],
+        "centerOffset": [
+          4.0,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 207,
+    "outsideLargest": 1339,
+    "enclosedTransparent": 2214,
+    "faint": 6905,
+    "possibleMatte": 2115
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8366,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:57:23.253575+00:00"
+}

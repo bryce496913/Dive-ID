@@ -1,0 +1,70 @@
+{
+  "speciesId": "368ce0a4-9c3f-59e7-96e0-7fce888df4a6",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:47046",
+    "inaturalist:photo:258062750"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmblyeleotris latifasciata (Wide-barred shrimpgoby), 368ce0a4-9c3f-59e7-96e0-7fce888df4a6. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 13 cm standard length. Recorded at depths of 5–40 m.\n\nG — Biology\nadult. Bright shrimp goby with broad rusty red brown bars on golden olive sides, dark red head with abundant tiny turquoise dots extending over back. High red rimmed eye. Two separate dorsal fins, first rounded with red ovals edged turquoise, long gold second with turquoise spots along edge. Gold anal with diagonal turquoise strokes and thin red edge. Rounded orange red tail with gold rays. Single animal only. Dorsal fin: 7 spines, 13 soft rays. Anal fin: 1 spines, 13 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "b8ca4bf1224ce216dfaeb18e651f0833f8006027183ee723d34542ed6d377cc2",
+  "appearanceSHA256": "2c727a60e525ccc411221722b7c2ebc2baca091379ccaba0d05ad6a028efb7bc",
+  "identitySHA256": "8002fa8ff6b2d78999f282266c3af75c580d8fdbab33606361938d32e6488484",
+  "promptSHA256": "2c8b4a62aa555a26b5515342831b9538e272b2571c989e71ccdddac406ee7958",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "368ce0a4-9c3f-59e7-96e0-7fce888df4a6",
+    "scientificName": "Amblyeleotris latifasciata",
+    "commonName": "Wide-barred shrimpgoby",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Bright shrimp goby with broad rusty red brown bars on golden olive sides, dark red head with abundant tiny turquoise dots extending over back. High red rimmed eye. Two separate dorsal fins, first rounded with red ovals edged turquoise, long gold second with turquoise spots along edge. Gold anal with diagonal turquoise strokes and thin red edge. Rounded orange red tail with gold rays. Single animal only. Dorsal fin: 7 spines, 13 soft rays. Anal fin: 1 spines, 13 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:47046",
+      "inaturalist:photo:258062750"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/368ce0a4-9c3f-59e7-96e0-7fce888df4a6-inat-258062750.jpg",
+  "photoSHA256": "532647d33d6e6c720af87805c96ae64bd8a15042434a57737eb1d889862eb8f1",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

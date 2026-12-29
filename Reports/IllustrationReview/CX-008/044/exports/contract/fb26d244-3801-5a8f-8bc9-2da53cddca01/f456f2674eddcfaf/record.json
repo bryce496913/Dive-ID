@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fb26d244-3801-5a8f-8bc9-2da53cddca01",
+    "assetID": "illus:fb26d244-3801-5a8f-8bc9-2da53cddca01:adult:lateral",
+    "scientificName": "Scarus iseri",
+    "commonName": "Striped parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/native.png",
+    "nativeSHA256": "86b489eb72f1f246018ef0c0eda682bcb44e515130131d47d497273cadfc1740",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Broad bars overstate scale pattern. Revise flank."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/generation.json",
+    "generationSHA256": "7fccd66a1d6fca8114466706b4a3a38de33dc9c68fd22e793a28281c14da915c",
+    "origin": "Reports/IllustrationReview/CX-008/044/fb26d244-3801-5a8f-8bc9-2da53cddca01/generation.json",
+    "originSHA256": "7fccd66a1d6fca8114466706b4a3a38de33dc9c68fd22e793a28281c14da915c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f456f2674eddcfaf92a13a2347e23a29324fa5f2d95d1ec10d2983b2d44e4d56",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      13,
+      1754,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/fb26d244-3801-5a8f-8bc9-2da53cddca01-illus-adult-lateral-r1.webp",
+  "bytes": 134708,
+  "format": "webp",
+  "sha256": "3a7b057b96963232313e4b78554bd8d5660d626a6b80358348a43c2eaaa9017c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          56,
+          978,
+          509
+        ],
+        "margins": [
+          45,
+          56,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8162162162162162
+        ],
+        "centerOffset": [
+          -0.5,
+          5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          60,
+          975,
+          504
+        ],
+        "margins": [
+          47,
+          60,
+          49,
+          51
+        ],
+        "occupancy": [
+          0.90625,
+          0.8
+        ],
+        "centerOffset": [
+          -1.0,
+          4.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          61,
+          974,
+          504
+        ],
+        "margins": [
+          48,
+          61,
+          50,
+          51
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7981981981981981
+        ],
+        "centerOffset": [
+          -1.0,
+          5.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 36,
+    "outsideLargest": 79,
+    "enclosedTransparent": 2090,
+    "faint": 4469,
+    "possibleMatte": 733
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9512,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:49:02.083640+00:00"
+}

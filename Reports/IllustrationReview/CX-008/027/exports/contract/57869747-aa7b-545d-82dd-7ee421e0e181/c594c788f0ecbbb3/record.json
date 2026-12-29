@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "57869747-aa7b-545d-82dd-7ee421e0e181",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "57869747-aa7b-545d-82dd-7ee421e0e181",
+    "assetID": "illus:57869747-aa7b-545d-82dd-7ee421e0e181:adult:lateral",
+    "scientificName": "Pseudechidna brummeri",
+    "commonName": "White ribbon eel",
+    "master": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/native.png",
+    "nativeSHA256": "367ea4f52cbe3429d505bc1aedab7dc4704192bb048991ef01fec1da95c6ec87",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Fine flecks present. Check elongation and fin visibility on white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/generation.json",
+    "generationSHA256": "b2bde8da9b463bdc08a0910ead297c0b8b9781b74a101e0b114e5b2f63c84723",
+    "origin": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/generation.json",
+    "originSHA256": "b2bde8da9b463bdc08a0910ead297c0b8b9781b74a101e0b114e5b2f63c84723"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c594c788f0ecbbb38e064a7254b31e5a58139a33fb2845ff2ecafd1225d3fc2b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      11,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/57869747-aa7b-545d-82dd-7ee421e0e181-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5016,
+  "format": "webp",
+  "sha256": "bf997fb4d0cce7e3e8906f4a461e89ff588be295da56e4bf1ca3654136850498",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          19,
+          246,
+          67
+        ],
+        "margins": [
+          14,
+          19,
+          10,
+          33
+        ],
+        "occupancy": [
+          0.90625,
+          0.48
+        ],
+        "centerOffset": [
+          2.0,
+          -7.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          29,
+          244,
+          65
+        ],
+        "margins": [
+          16,
+          29,
+          12,
+          35
+        ],
+        "occupancy": [
+          0.890625,
+          0.36
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          30,
+          242,
+          64
+        ],
+        "margins": [
+          16,
+          30,
+          14,
+          36
+        ],
+        "occupancy": [
+          0.8828125,
+          0.34
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 23,
+    "outsideLargest": 71,
+    "enclosedTransparent": 302,
+    "faint": 526,
+    "possibleMatte": 261
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 0.9504,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:30.235491+00:00"
+}

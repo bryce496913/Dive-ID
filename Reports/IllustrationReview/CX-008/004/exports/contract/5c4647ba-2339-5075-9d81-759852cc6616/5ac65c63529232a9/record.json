@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5c4647ba-2339-5075-9d81-759852cc6616",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5c4647ba-2339-5075-9d81-759852cc6616",
+    "assetID": "illus:5c4647ba-2339-5075-9d81-759852cc6616:adult:lateral",
+    "scientificName": "Ostorhinchus properuptus",
+    "commonName": "Southern orange-lined cardinal fish",
+    "master": "Reports/IllustrationReview/CX-008/004/5c4647ba-2339-5075-9d81-759852cc6616/native.png",
+    "nativeSHA256": "c2118a4eccb9cff4eecfd3c816852b4a8ced6d45ff5c6b8377b7c63e0e286e27",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation, facial line paths and tail shape against wassinki."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/5c4647ba-2339-5075-9d81-759852cc6616/generation.json",
+    "generationSHA256": "7cb7b571b9f09ee4946d64402e0a22b1f7803a31b449bc29c799ad496ac944e2",
+    "origin": "Reports/IllustrationReview/CX-008/004/5c4647ba-2339-5075-9d81-759852cc6616/generation.json",
+    "originSHA256": "7cb7b571b9f09ee4946d64402e0a22b1f7803a31b449bc29c799ad496ac944e2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5ac65c63529232a97b619fc272ed8f99a1d5f4db2f2fcab3cd3cb067014ca032",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5c4647ba-2339-5075-9d81-759852cc6616-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12402,
+  "format": "webp",
+  "sha256": "d77b85ce39314e939a3aa5749db625ccc3cf64081346abf51dc01be9b52ecec0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          242,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          240,
+          124
+        ],
+        "margins": [
+          18,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          18,
+          240,
+          123
+        ],
+        "margins": [
+          19,
+          18,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.86328125,
+          0.75
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 120,
+    "enclosedTransparent": 504,
+    "faint": 859,
+    "possibleMatte": 244
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.4406,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:49:27.063148+00:00"
+}

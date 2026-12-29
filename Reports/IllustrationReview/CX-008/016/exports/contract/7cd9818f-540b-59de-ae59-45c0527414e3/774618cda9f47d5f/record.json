@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7cd9818f-540b-59de-ae59-45c0527414e3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7cd9818f-540b-59de-ae59-45c0527414e3",
+    "assetID": "illus:7cd9818f-540b-59de-ae59-45c0527414e3:adult:lateral",
+    "scientificName": "Neopomacentrus filamentosus",
+    "commonName": "Brown demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/native.png",
+    "nativeSHA256": "640509502737eb37cf4890310aa18dbf6a930a68b74ec3efbd53340549862aa8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal extension and pale tail centre against adult profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/generation.json",
+    "generationSHA256": "a9df62b7805b13cce821106428cce69a8d651b6c5adfe01136cc50e1e0aa82a3",
+    "origin": "Reports/IllustrationReview/CX-008/016/7cd9818f-540b-59de-ae59-45c0527414e3/generation.json",
+    "originSHA256": "a9df62b7805b13cce821106428cce69a8d651b6c5adfe01136cc50e1e0aa82a3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "774618cda9f47d5f561e94852bcf975cc9fcd1da57d3a125a743cfb4685cdac2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/7cd9818f-540b-59de-ae59-45c0527414e3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10740,
+  "format": "webp",
+  "sha256": "dcc7283dd615dc74dad72a38befab647e4ec977407b970dca0fe8798b9966aaf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          239,
+          127
+        ],
+        "margins": [
+          14,
+          12,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          24,
+          238,
+          121
+        ],
+        "margins": [
+          20,
+          24,
+          18,
+          19
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6928571428571428
+        ],
+        "centerOffset": [
+          1.0,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          25,
+          227,
+          120
+        ],
+        "margins": [
+          21,
+          25,
+          29,
+          20
+        ],
+        "occupancy": [
+          0.8046875,
+          0.6785714285714286
+        ],
+        "centerOffset": [
+          -4.0,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 56,
+    "outsideLargest": 279,
+    "enclosedTransparent": 483,
+    "faint": 1123,
+    "possibleMatte": 627
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1211,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:18.427910+00:00"
+}

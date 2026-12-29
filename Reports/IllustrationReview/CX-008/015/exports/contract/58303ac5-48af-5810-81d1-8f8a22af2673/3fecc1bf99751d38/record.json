@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "58303ac5-48af-5810-81d1-8f8a22af2673",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "58303ac5-48af-5810-81d1-8f8a22af2673",
+    "assetID": "illus:58303ac5-48af-5810-81d1-8f8a22af2673:adult:lateral",
+    "scientificName": "Dascyllus carneus",
+    "commonName": "Cloudy dascyllus",
+    "master": "Reports/IllustrationReview/CX-008/015/58303ac5-48af-5810-81d1-8f8a22af2673/native.png",
+    "nativeSHA256": "c30063c5d6c84fff75c8009428624a317775f94d97aa0325196a0af290c81206",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Shoulder band appears too complete towards belly. Verify taper and tail fork."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/58303ac5-48af-5810-81d1-8f8a22af2673/generation.json",
+    "generationSHA256": "031e2d7d08ce8f3a687f64a42331dd3fffa345ed08f1f0c22e584db6afdcbed1",
+    "origin": "Reports/IllustrationReview/CX-008/015/58303ac5-48af-5810-81d1-8f8a22af2673/generation.json",
+    "originSHA256": "031e2d7d08ce8f3a687f64a42331dd3fffa345ed08f1f0c22e584db6afdcbed1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3fecc1bf99751d38cd1e39659542512defe6fabead25de3ae93e4626b642e6ff",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1526,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/58303ac5-48af-5810-81d1-8f8a22af2673-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11502,
+  "format": "webp",
+  "sha256": "2fa207d3664951794c765f0d574c8403d88393589beaec50c1abf3a69268f02b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          15,
+          240,
+          164
+        ],
+        "margins": [
+          16,
+          15,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8370786516853933
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          25,
+          20,
+          236,
+          161
+        ],
+        "margins": [
+          25,
+          20,
+          20,
+          17
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7921348314606742
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          21,
+          235,
+          160
+        ],
+        "margins": [
+          26,
+          21,
+          21,
+          18
+        ],
+        "occupancy": [
+          0.81640625,
+          0.7808988764044944
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 238,
+    "enclosedTransparent": 498,
+    "faint": 1014,
+    "possibleMatte": 601
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6327,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:20:38.781846+00:00"
+}

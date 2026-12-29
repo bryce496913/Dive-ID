@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a281e1c1-5acc-5a3f-9783-95aa9a669945",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a281e1c1-5acc-5a3f-9783-95aa9a669945",
+    "assetID": "illus:a281e1c1-5acc-5a3f-9783-95aa9a669945:adult:lateral",
+    "scientificName": "Parupeneus biaculeatus",
+    "commonName": "Pointed goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/a281e1c1-5acc-5a3f-9783-95aa9a669945/native.png",
+    "nativeSHA256": "de0e5e36b0f5e78b443a293bbc27e6809d2bc8822954e7936401d1fc69083f8f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pointed snout and raised dorsal read clearly. Verify tail darkness and stripe convergence."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/a281e1c1-5acc-5a3f-9783-95aa9a669945/generation.json",
+    "generationSHA256": "6c1b071f71f32ba5696663cc35237a1638a1bbb5ccda6b1475bc6f9e36f01366",
+    "origin": "Reports/IllustrationReview/CX-008/008/a281e1c1-5acc-5a3f-9783-95aa9a669945/generation.json",
+    "originSHA256": "6c1b071f71f32ba5696663cc35237a1638a1bbb5ccda6b1475bc6f9e36f01366"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2b063244d69e7e1aaf90643377604a3af5f9f7762f7c4acab551c6958a18bd46",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2160,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/a281e1c1-5acc-5a3f-9783-95aa9a669945-illus-adult-lateral-r1.webp",
+  "bytes": 76360,
+  "format": "webp",
+  "sha256": "2656bb8f1dcdfe28436b97381d9595e6d37ceb4137f7b546ed195da5fb3e41e3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          974,
+          359
+        ],
+        "margins": [
+          46,
+          46,
+          50,
+          46
+        ],
+        "occupancy": [
+          0.90625,
+          0.7728395061728395
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          126,
+          50,
+          915,
+          355
+        ],
+        "margins": [
+          126,
+          50,
+          109,
+          50
+        ],
+        "occupancy": [
+          0.7705078125,
+          0.7530864197530864
+        ],
+        "centerOffset": [
+          8.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          127,
+          51,
+          914,
+          354
+        ],
+        "margins": [
+          127,
+          51,
+          110,
+          51
+        ],
+        "occupancy": [
+          0.7685546875,
+          0.7481481481481481
+        ],
+        "centerOffset": [
+          8.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 122,
+    "outsideLargest": 490,
+    "enclosedTransparent": 1815,
+    "faint": 4787,
+    "possibleMatte": 1785
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7874,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:35:52.955079+00:00"
+}

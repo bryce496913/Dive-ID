@@ -1,0 +1,76 @@
+{
+  "speciesId": "b73fc48b-1014-5780-8198-d5cc8a5cb9c1",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+      "sha256": "4c25b4082178dc9c7fff5ed17a079111df8633a7fa4d4fbd76478eed63c54c84"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5965",
+    "inaturalist:photo:209253299"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nFollow documented bony rings, ridges and appendages. Do not substitute ordinary scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCorythoichthys schultzi (Schultz's pipefish), b73fc48b-1014-5780-8198-d5cc8a5cb9c1. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Syngnathidae (pipefishes and seahorses), recorded from the Indian and Pacific Oceans. Reaches about 16 cm total length. Recorded at depths of 2–30 m.\n\nG — Biology\nadult. Use seahorse pilot ONLY for material finish. Extremely long slim horizontal pipefish, straight in lateral view with subtle bend, tiny head aligned with trunk and long fine tubular silver snout. Pearly translucent pink segmented body with fine reddish dots and short dashes in longitudinal rows. Small clear soft dorsal near midbody. Long tapering tail ending in tiny pink translucent paddle with pale blue-white rim. No curled tail or coronet. Dorsal fin: 25–31 soft rays\nCompare against check tail and pouch. Prevent invented tail fan and horse-like curl. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "12143db8ba99621c91550d6aba2e38691682b0a97f53ab619734b439050a7f9e",
+  "appearanceSHA256": "aa661b6ef34ebfff006b3c4e9a776b63fe15afbc1cc1c3bcdfdec1d1289a92ec",
+  "identitySHA256": "0f493cc56c3e4a297df725d865f8d28bf3cc9fefc07fa86de9dcf25e9da65a33",
+  "promptSHA256": "2a908fb0727644d700f7f009b182a1cb9f818fd16244ee72f4b94f7267b0607a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded."
+  ],
+  "study": {
+    "speciesId": "b73fc48b-1014-5780-8198-d5cc8a5cb9c1",
+    "scientificName": "Corythoichthys schultzi",
+    "commonName": "Schultz's pipefish",
+    "group": "pipe",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Use seahorse pilot ONLY for material finish. Extremely long slim horizontal pipefish, straight in lateral view with subtle bend, tiny head aligned with trunk and long fine tubular silver snout. Pearly translucent pink segmented body with fine reddish dots and short dashes in longitudinal rows. Small clear soft dorsal near midbody. Long tapering tail ending in tiny pink translucent paddle with pale blue-white rim. No curled tail or coronet. Dorsal fin: 25–31 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5965",
+      "inaturalist:photo:209253299"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+      "sha256": "4c25b4082178dc9c7fff5ed17a079111df8633a7fa4d4fbd76478eed63c54c84",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "pipe"
+    }
+  },
+  "group": "pipe",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/b73fc48b-1014-5780-8198-d5cc8a5cb9c1-inat-209253299.jpg",
+  "photoSHA256": "4ab8968ca312b7ffd209f716028e782563ec6bf072c7f2611e7d5e3e11d0dd0d",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/073/b73fc48b-1014-5780-8198-d5cc8a5cb9c1/native.png",
+    "sha256": "33953997db70985bdc0cce618e34dd4e250787847d599fc33485215f50da0411"
+  }
+}

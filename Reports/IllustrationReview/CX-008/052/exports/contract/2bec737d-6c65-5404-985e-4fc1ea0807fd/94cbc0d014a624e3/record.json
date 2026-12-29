@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2bec737d-6c65-5404-985e-4fc1ea0807fd",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2bec737d-6c65-5404-985e-4fc1ea0807fd",
+    "assetID": "illus:2bec737d-6c65-5404-985e-4fc1ea0807fd:adult:lateral",
+    "scientificName": "Mycteroperca xenarcha",
+    "commonName": "Broomtail grouper",
+    "master": "Reports/IllustrationReview/CX-008/052/2bec737d-6c65-5404-985e-4fc1ea0807fd/native.png",
+    "nativeSHA256": "43657ec1ab4149c0bf9d5ac25899ccf759d598f31c2a0d52864f6300ef2eb425",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check line width and length of projecting tail rays against dim profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/2bec737d-6c65-5404-985e-4fc1ea0807fd/generation.json",
+    "generationSHA256": "49787f60b9ccac144a4d8dfd097a2b67c0e69e5e1defd38b0744b659bdecf52f",
+    "origin": "Reports/IllustrationReview/CX-008/052/2bec737d-6c65-5404-985e-4fc1ea0807fd/generation.json",
+    "originSHA256": "49787f60b9ccac144a4d8dfd097a2b67c0e69e5e1defd38b0744b659bdecf52f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "94cbc0d014a624e317b27b2326ddd46dd8a313bbfb49a111abd0e187a73064e6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      25,
+      1750,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/2bec737d-6c65-5404-985e-4fc1ea0807fd-illus-adult-lateral-r1.webp",
+  "bytes": 121102,
+  "format": "webp",
+  "sha256": "c87f0594eddfb1dee7b1e85d72769bd2abd4222ce82587865d388e2ec163be43",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          505
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8330308529945554
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          55,
+          975,
+          482
+        ],
+        "margins": [
+          61,
+          55,
+          49,
+          69
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7749546279491834
+        ],
+        "centerOffset": [
+          6.0,
+          -7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          62,
+          56,
+          974,
+          481
+        ],
+        "margins": [
+          62,
+          56,
+          50,
+          70
+        ],
+        "occupancy": [
+          0.890625,
+          0.7713248638838476
+        ],
+        "centerOffset": [
+          6.0,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 159,
+    "outsideLargest": 484,
+    "enclosedTransparent": 2520,
+    "faint": 6545,
+    "possibleMatte": 3660
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8059,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:52:46.275472+00:00"
+}

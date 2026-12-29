@@ -1,0 +1,76 @@
+{
+  "speciesId": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1092",
+    "inaturalist:photo:413470859"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMulloidichthys martinicus (Yellow goatfish), 04860d3c-3926-541d-90b3-16bb6a8d4b82. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Mullidae (goatfishes), recorded from the Atlantic Ocean. Reaches about 44.8 cm total length. Recorded at depths of 0–49 m.\n\nG — Biology\nadult. Slender cylindrical goatfish with rounded sloping snout and small low mouth. Paired chin barbels folded back under chin. Pale pinkish silver scales with yellow stripe running from eye along mid flank to base of deeply forked yellow tail. Two well separated yellowish dorsal fins, pale lower fins. Keep belly unspotted. Dorsal fin: 9 spines, 8 soft rays. Anal fin: 2 spines, 6 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "aced633e0dd1a2fcca38808005cba4d68184ac10df0be9510866b82ad72850dc",
+  "appearanceSHA256": "8da01bcade484eaa26cef3b6ac994d683a82c119121ca6c2e630ef0170e98691",
+  "identitySHA256": "e6426c335cebacf5361dcd0d1ff179f9537fffdd4e1bbef0787eb1e9b07d5fa4",
+  "promptSHA256": "43220fad0c0fd7609a5321637e6142668fcf42a1b269faba032a1444f0f7a85d",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: found in seagrass."
+  ],
+  "study": {
+    "speciesId": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+    "scientificName": "Mulloidichthys martinicus",
+    "commonName": "Yellow goatfish",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender cylindrical goatfish with rounded sloping snout and small low mouth. Paired chin barbels folded back under chin. Pale pinkish silver scales with yellow stripe running from eye along mid flank to base of deeply forked yellow tail. Two well separated yellowish dorsal fins, pale lower fins. Keep belly unspotted. Dorsal fin: 9 spines, 8 soft rays. Anal fin: 2 spines, 6 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:1092",
+      "inaturalist:photo:413470859"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/04860d3c-3926-541d-90b3-16bb6a8d4b82-inat-413470859.jpg",
+  "photoSHA256": "e88aba6f59ecfa6b9be7146dd31d440078f392cc26a9ca1291fc95ff3c488b10",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/native.png",
+    "sha256": "d3ffb5e3e7c2757e86bb2bb92cf561bd6ad0889f012cdd28f8f80d3d4d26d0e8"
+  }
+}

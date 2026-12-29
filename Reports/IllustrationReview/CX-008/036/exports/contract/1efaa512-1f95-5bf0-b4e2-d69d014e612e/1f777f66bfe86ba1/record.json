@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1efaa512-1f95-5bf0-b4e2-d69d014e612e",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "1efaa512-1f95-5bf0-b4e2-d69d014e612e",
+    "assetID": "illus:1efaa512-1f95-5bf0-b4e2-d69d014e612e:adult:lateral",
+    "scientificName": "Bodianus leucosticticus",
+    "commonName": "Lined hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/r2/native.png",
+    "nativeSHA256": "f51672455609c214fcb9ef96c1ddba07269104eef8323d5b970e488af1feb2a3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dash closer to insertion. Check slope, bright belly, stripe count and lobe lengths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/r2/generation.json",
+    "generationSHA256": "05fb1e4bfac675ccdcfb536b4f6c879088eeccdeebf18ecd1a8d35ddbc7626da",
+    "origin": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/r2/generation.json",
+    "originSHA256": "05fb1e4bfac675ccdcfb536b4f6c879088eeccdeebf18ecd1a8d35ddbc7626da"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1f777f66bfe86ba1d9270a21d22a26b9591ac1f42de4a6af954e4f05ed1245fb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/1efaa512-1f95-5bf0-b4e2-d69d014e612e-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11528,
+  "format": "webp",
+  "sha256": "37a154e197e440b92f6621d7e068651a04e7a8dd6bf999064a21300d88307e70",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          15,
+          246,
+          126
+        ],
+        "margins": [
+          18,
+          15,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.7816901408450704
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          17,
+          244,
+          124
+        ],
+        "margins": [
+          20,
+          17,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.7535211267605634
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          18,
+          243,
+          123
+        ],
+        "margins": [
+          21,
+          18,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7394366197183099
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 2,
+    "enclosedTransparent": 519,
+    "faint": 741,
+    "possibleMatte": 80
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.504,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:27:23.937229+00:00"
+}

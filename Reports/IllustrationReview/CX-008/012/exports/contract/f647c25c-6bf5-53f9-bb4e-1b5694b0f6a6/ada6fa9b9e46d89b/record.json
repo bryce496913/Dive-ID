@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6",
+    "assetID": "illus:f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6:adult:lateral",
+    "scientificName": "Amphiprion rubrocinctus",
+    "commonName": "Red Anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6/native.png",
+    "nativeSHA256": "7ccc0be519d26e59bccad40ac192dbd2e568f747719209a960ccdf284e93639b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Single band clear. Check patch position relative to pectoral and white band width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6/generation.json",
+    "generationSHA256": "12555d3c4aa6f507436dacd26f6e5c84895a95da20862049fbdb425e3ab5d391",
+    "origin": "Reports/IllustrationReview/CX-008/012/f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6/generation.json",
+    "originSHA256": "12555d3c4aa6f507436dacd26f6e5c84895a95da20862049fbdb425e3ab5d391"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ada6fa9b9e46d89b7a33d93ab68f1e5885f71c67cbddaa2ab86b225237ff54e3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/f647c25c-6bf5-53f9-bb4e-1b5694b0f6a6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11646,
+  "format": "webp",
+  "sha256": "c01d750e334ed5648b75dd2186a5ea8e939726e7954dd73ab0ad35c6b136b114",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          243,
+          130
+        ],
+        "margins": [
+          18,
+          11,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8439716312056738
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          13,
+          241,
+          128
+        ],
+        "margins": [
+          20,
+          13,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          21,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 2,
+    "enclosedTransparent": 432,
+    "faint": 627,
+    "possibleMatte": 42
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7811,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:59:39.602034+00:00"
+}

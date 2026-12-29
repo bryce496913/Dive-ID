@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "22156798-7e62-580e-848d-857612f4e85e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "22156798-7e62-580e-848d-857612f4e85e",
+    "assetID": "illus:22156798-7e62-580e-848d-857612f4e85e:adult:lateral",
+    "scientificName": "Chrysiptera oxycephala",
+    "commonName": "Bluespot demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/22156798-7e62-580e-848d-857612f4e85e/native.png",
+    "nativeSHA256": "6cd211b7e9e440ad7724a91cc59a069732e3b00a1a40740ecdb8e1a522ab1f01",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot rows look regular. Verify density and yellow extent against live adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/22156798-7e62-580e-848d-857612f4e85e/generation.json",
+    "generationSHA256": "10a38b44db82ac6b1e8d2feec88594b3a481b79900ee214fdd5e697b46a0ac86",
+    "origin": "Reports/IllustrationReview/CX-008/014/22156798-7e62-580e-848d-857612f4e85e/generation.json",
+    "originSHA256": "10a38b44db82ac6b1e8d2feec88594b3a481b79900ee214fdd5e697b46a0ac86"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "55a4862b306d07ceca3f352c0edf46506a243c7e1cc08878cf93804dd76fc547",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/22156798-7e62-580e-848d-857612f4e85e-illus-adult-lateral-r1.webp",
+  "bytes": 131650,
+  "format": "webp",
+  "sha256": "ddc05e86566a793dd1a2047287b5ad06487c15cf23e1b1caf7971d36e7a0dfc0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          513
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8354203935599285
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          64,
+          960,
+          504
+        ],
+        "margins": [
+          80,
+          64,
+          64,
+          55
+        ],
+        "occupancy": [
+          0.859375,
+          0.7871198568872988
+        ],
+        "centerOffset": [
+          8.0,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          81,
+          64,
+          959,
+          503
+        ],
+        "margins": [
+          81,
+          64,
+          65,
+          56
+        ],
+        "occupancy": [
+          0.857421875,
+          0.7853309481216458
+        ],
+        "centerOffset": [
+          8.0,
+          4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 86,
+    "outsideLargest": 732,
+    "enclosedTransparent": 1825,
+    "faint": 7881,
+    "possibleMatte": 1865
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2502,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:15.146302+00:00"
+}

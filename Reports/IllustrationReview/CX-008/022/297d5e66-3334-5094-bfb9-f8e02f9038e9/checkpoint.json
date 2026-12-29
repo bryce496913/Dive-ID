@@ -1,0 +1,184 @@
+{
+  "id": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "b8e523fdac24ffd527eb8cb5f26693bc2bc35f9ba2cf8489ce0c85c648b3079f",
+      "usage": "standard candidate",
+      "processingID": "e5374b908bffbb53f0941d19db5502060f2b5ecb99056fa583e1b1bf3b3694eb",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/022/exports/contract/297d5e66-3334-5094-bfb9-f8e02f9038e9/e5374b908bffbb53/display/297d5e66-3334-5094-bfb9-f8e02f9038e9-illus-adult-lateral-r1.webp",
+      "bytes": 36560,
+      "size": [
+        1024,
+        384
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "d97c785d47db2d459c2ee5602e5ed914b5c4be48e03d6109f4f71524ecb01bd0",
+      "usage": "standard candidate",
+      "processingID": "d9e6622426bc680c8508555a32f423bfe5443ad756d5e81c3e09683b8fa79c12",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/022/exports/contract/297d5e66-3334-5094-bfb9-f8e02f9038e9/d9e6622426bc680c/thumbnails/297d5e66-3334-5094-bfb9-f8e02f9038e9-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 5408,
+      "size": [
+        256,
+        96
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+      "variant": "adult",
+      "group": "shark",
+      "view": "lateral",
+      "revision": 1,
+      "id": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+      "assetID": "illus:297d5e66-3334-5094-bfb9-f8e02f9038e9:adult:lateral",
+      "scientificName": "Heptranchias perlo",
+      "commonName": "Sharpnose sevengill shark",
+      "master": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/native.png",
+      "nativeSHA256": "51073ca07152ecacf218b33a5cb1a394fab2f7405557e03a5ebad0c9cb371136",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Missing distinct pelvic silhouette ahead of anal. Revise."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/generation.json",
+      "generationSHA256": "5b3bb26e8def51e12b1bfde4e90c84617e7c9369adf60f3914784059bb785e56",
+      "origin": "Reports/IllustrationReview/CX-008/022/297d5e66-3334-5094-bfb9-f8e02f9038e9/generation.json",
+      "originSHA256": "5b3bb26e8def51e12b1bfde4e90c84617e7c9369adf60f3914784059bb785e56"
+    },
+    "size": [
+      2172,
+      724
+    ],
+    "bytes": 1039883,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            46,
+            21,
+            2158,
+            684
+          ],
+          "margins": [
+            46,
+            21,
+            14,
+            40
+          ],
+          "occupancy": [
+            0.9723756906077348,
+            0.9157458563535912
+          ],
+          "centerOffset": [
+            16.0,
+            -9.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            48,
+            156,
+            2124,
+            631
+          ],
+          "margins": [
+            48,
+            156,
+            48,
+            93
+          ],
+          "occupancy": [
+            0.9558011049723757,
+            0.6560773480662984
+          ],
+          "centerOffset": [
+            0.0,
+            31.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            49,
+            157,
+            2123,
+            630
+          ],
+          "margins": [
+            49,
+            157,
+            49,
+            94
+          ],
+          "occupancy": [
+            0.9548802946593001,
+            0.6533149171270718
+          ],
+          "centerOffset": [
+            0.0,
+            31.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 0,
+      "opaqueEdge": 0,
+      "components": 519,
+      "outsideLargest": 1152,
+      "enclosedTransparent": 3435,
+      "faint": 12743,
+      "possibleMatte": 6142
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "meets preference",
+  "batch": "022",
+  "processed": "2026-12-27",
+  "scientificReview": "Missing distinct pelvic silhouette ahead of anal. Revise.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "297d5e66-3334-5094-bfb9-f8e02f9038e9",
+    "revision": 1,
+    "text": "Sharpnose sevengill shark with seven gill slits and one small dorsal far back.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "51073ca07152ecacf218b33a5cb1a394fab2f7405557e03a5ebad0c9cb371136",
+    "hashes": [
+      "b8e523fdac24ffd527eb8cb5f26693bc2bc35f9ba2cf8489ce0c85c648b3079f",
+      "d97c785d47db2d459c2ee5602e5ed914b5c4be48e03d6109f4f71524ecb01bd0"
+    ]
+  }
+}

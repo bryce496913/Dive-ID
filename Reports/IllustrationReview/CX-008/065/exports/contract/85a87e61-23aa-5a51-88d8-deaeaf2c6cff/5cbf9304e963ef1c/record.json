@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "85a87e61-23aa-5a51-88d8-deaeaf2c6cff",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "85a87e61-23aa-5a51-88d8-deaeaf2c6cff",
+    "assetID": "illus:85a87e61-23aa-5a51-88d8-deaeaf2c6cff:adult:lateral",
+    "scientificName": "Coryphopterus eidolon",
+    "commonName": "Pallid goby",
+    "master": "Reports/IllustrationReview/CX-008/065/85a87e61-23aa-5a51-88d8-deaeaf2c6cff/native.png",
+    "nativeSHA256": "c501537b937dabbc4bcaf1ba6f4b5583c874bc54b35db0993f5a646a2b31f007",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow streak visible. Check opacity and tail margin against better lit specimen."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/065/85a87e61-23aa-5a51-88d8-deaeaf2c6cff/generation.json",
+    "generationSHA256": "b4ba64e309d00af129e18cf98c9bfac35793effb95d5a9c7083e146407c8e64b",
+    "origin": "Reports/IllustrationReview/CX-008/065/85a87e61-23aa-5a51-88d8-deaeaf2c6cff/generation.json",
+    "originSHA256": "b4ba64e309d00af129e18cf98c9bfac35793effb95d5a9c7083e146407c8e64b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5cbf9304e963ef1cd2531a5da150c4196c89f4ed0f2fe227153dae5506d2f5db",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/85a87e61-23aa-5a51-88d8-deaeaf2c6cff-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9852,
+  "format": "webp",
+  "sha256": "5ab41cf48c999a34672b14c0195f2f49da6f93a7608bed1c46907cbc9779b541",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          244,
+          84
+        ],
+        "margins": [
+          12,
+          11,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.90625,
+          0.7227722772277227
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          13,
+          242,
+          79
+        ],
+        "margins": [
+          14,
+          13,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.890625,
+          0.6534653465346535
+        ],
+        "centerOffset": [
+          0.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          241,
+          79
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6336633663366337
+        ],
+        "centerOffset": [
+          0.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 83,
+    "enclosedTransparent": 454,
+    "faint": 809,
+    "possibleMatte": 470
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5339,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:13:22.970113+00:00"
+}

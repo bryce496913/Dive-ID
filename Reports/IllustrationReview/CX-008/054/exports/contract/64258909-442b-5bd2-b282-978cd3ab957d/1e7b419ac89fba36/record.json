@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "64258909-442b-5bd2-b282-978cd3ab957d",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "64258909-442b-5bd2-b282-978cd3ab957d",
+    "assetID": "illus:64258909-442b-5bd2-b282-978cd3ab957d:adult:lateral",
+    "scientificName": "Lutjanus lunulatus",
+    "commonName": "Lunartail snapper",
+    "master": "Reports/IllustrationReview/CX-008/054/64258909-442b-5bd2-b282-978cd3ab957d/native.png",
+    "nativeSHA256": "3c71d99a5d3a4590536e63b33c32455f3f2e68282b3742ae3d8bf897669045d4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Crescent legible. Review pale margin width, adult colour phase and extent of tail concavity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/054/64258909-442b-5bd2-b282-978cd3ab957d/generation.json",
+    "generationSHA256": "025440c044c021853d31d656ff642df71be5f2c1adc0e52a17b21f5bf8f1c9dc",
+    "origin": "Reports/IllustrationReview/CX-008/054/64258909-442b-5bd2-b282-978cd3ab957d/generation.json",
+    "originSHA256": "025440c044c021853d31d656ff642df71be5f2c1adc0e52a17b21f5bf8f1c9dc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1e7b419ac89fba36fd7194f51fc454b3720a626a6a6bbb84e34811d4eedf288b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/64258909-442b-5bd2-b282-978cd3ab957d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12904,
+  "format": "webp",
+  "sha256": "0513e20dc581b97556f9eefcfb92d08bd7b2d63174a4e0a9a58cbdb9795ff8ae",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          242,
+          127
+        ],
+        "margins": [
+          14,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          16,
+          240,
+          123
+        ],
+        "margins": [
+          16,
+          16,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          18,
+          239,
+          122
+        ],
+        "margins": [
+          17,
+          18,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 230,
+    "enclosedTransparent": 481,
+    "faint": 1575,
+    "possibleMatte": 1015
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6437,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:06:36.330603+00:00"
+}

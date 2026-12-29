@@ -1,0 +1,76 @@
+{
+  "speciesId": "f1d27560-ef10-5d6b-9c75-268e736a8e5f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7222",
+    "inaturalist:photo:143096882"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nTrimma okinawae (Orange-red pygmygoby), f1d27560-ef10-5d6b-9c75-268e736a8e5f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 3.5 cm standard length. Recorded at depths of 8–35 m.\n\nG — Biology\nadult. Small pygmygoby with large high black eye ringed red and blue-white, short blunt pink snout. Irregular bright orange-red bars on lavender-grey cheeks and front flank breaking into fine orange net pattern on tapering tail stock. Two separate low translucent dorsals with fine orange rays, clear lower fins, broad translucent gold tinted rounded tail. Dorsal fin: 7 spines, 9–10 soft rays. Anal fin: 1 spines, 8–9 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "edf9f6be77c0420c9d8bb55fc3d9e21dd55d29975f0ddc5c0b666304671415ea",
+  "appearanceSHA256": "a42aff8e93dfdecc738084fbf1379b748dbe68fb0aec7d39545c211835eaea0a",
+  "identitySHA256": "1d787584961650321df0de760b19a730a1aeee69f9b242255e6b9f90f0021d37",
+  "promptSHA256": "8efd943817bf791b013b078ace4468125099e4c19090a45de88f713d95b05f62",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded."
+  ],
+  "study": {
+    "speciesId": "f1d27560-ef10-5d6b-9c75-268e736a8e5f",
+    "scientificName": "Trimma okinawae",
+    "commonName": "Orange-red pygmygoby",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Small pygmygoby with large high black eye ringed red and blue-white, short blunt pink snout. Irregular bright orange-red bars on lavender-grey cheeks and front flank breaking into fine orange net pattern on tapering tail stock. Two separate low translucent dorsals with fine orange rays, clear lower fins, broad translucent gold tinted rounded tail. Dorsal fin: 7 spines, 9–10 soft rays. Anal fin: 1 spines, 8–9 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:7222",
+      "inaturalist:photo:143096882"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/f1d27560-ef10-5d6b-9c75-268e736a8e5f-inat-143096882.jpg",
+  "photoSHA256": "8ca755fbe5b76969909eecdb327272d4238dd908821edd47a96517a36af41570",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/071/f1d27560-ef10-5d6b-9c75-268e736a8e5f/native.png",
+    "sha256": "7b8118698b78192a4a95b20904b99c0dab68e5ba3f065253721a2cea1e1cea94"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "be0798d4-149a-5818-a594-e91b98fa6b68",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "be0798d4-149a-5818-a594-e91b98fa6b68",
+    "assetID": "illus:be0798d4-149a-5818-a594-e91b98fa6b68:adult:lateral",
+    "scientificName": "Pomadasys jubelini",
+    "commonName": "Sompat grunt",
+    "master": "Reports/IllustrationReview/CX-008/007/be0798d4-149a-5818-a594-e91b98fa6b68/native.png",
+    "nativeSHA256": "438da1c2fbe14a5f1f0e0e89c16e5a16b8803d8e1dba647c477fc34f9cd4386f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Grey tail reads well. Verify speckling intensity and dorsal height as photo is hazy."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/be0798d4-149a-5818-a594-e91b98fa6b68/generation.json",
+    "generationSHA256": "044cf644ae1c517eaba751a9e79f85546786d2e94db750e3914ac354e43584b6",
+    "origin": "Reports/IllustrationReview/CX-008/007/be0798d4-149a-5818-a594-e91b98fa6b68/generation.json",
+    "originSHA256": "044cf644ae1c517eaba751a9e79f85546786d2e94db750e3914ac354e43584b6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "db930be6be79eafcacb860b9c21376d14d429414c1623504c0bdb46d84d97aa7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1761,
+      868
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/be0798d4-149a-5818-a594-e91b98fa6b68-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11508,
+  "format": "webp",
+  "sha256": "e0ff21855ffd1a7fe8011966b6a375557c7bbb24865cda068e0d2801d11fabf6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          247,
+          127
+        ],
+        "margins": [
+          14,
+          11,
+          9,
+          9
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8529411764705882
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          245,
+          125
+        ],
+        "margins": [
+          16,
+          13,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          14,
+          244,
+          124
+        ],
+        "margins": [
+          17,
+          14,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8088235294117647
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 3,
+    "enclosedTransparent": 459,
+    "faint": 706,
+    "possibleMatte": 190
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.117,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:07.376972+00:00"
+}

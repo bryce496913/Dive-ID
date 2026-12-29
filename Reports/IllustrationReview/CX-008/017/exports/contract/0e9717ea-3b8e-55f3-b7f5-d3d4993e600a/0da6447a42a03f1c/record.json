@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+    "assetID": "illus:0e9717ea-3b8e-55f3-b7f5-d3d4993e600a:adult:lateral",
+    "scientificName": "Pomacentrus albimaculus",
+    "commonName": "Whitespot damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/native.png",
+    "nativeSHA256": "c8c389a1bedfd803509f775ea0d833cf11886959b94299625494697c224e4558",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check white patch height and dark spot position at dorsal base."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/generation.json",
+    "generationSHA256": "49d76a21093d6ebe0d34973cc2cee521cc27837efb515dc4b961e5dd673aff09",
+    "origin": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/generation.json",
+    "originSHA256": "49d76a21093d6ebe0d34973cc2cee521cc27837efb515dc4b961e5dd673aff09"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0da6447a42a03f1c4f1c5d5f86f27333f91a648578c14bbd8735f5a3cc287360",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a-illus-adult-lateral-r1.webp",
+  "bytes": 128826,
+  "format": "webp",
+  "sha256": "0795ca73f8f7aa104791458b09fd6f1205048c30ae1957b514d1542e643d49ad",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          50,
+          956,
+          509
+        ],
+        "margins": [
+          79,
+          50,
+          68,
+          49
+        ],
+        "occupancy": [
+          0.8564453125,
+          0.8225806451612904
+        ],
+        "centerOffset": [
+          5.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          51,
+          955,
+          508
+        ],
+        "margins": [
+          79,
+          51,
+          69,
+          50
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8189964157706093
+        ],
+        "centerOffset": [
+          5.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 573,
+    "outsideLargest": 4837,
+    "enclosedTransparent": 2419,
+    "faint": 11417,
+    "possibleMatte": 7651
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3894,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:47.434938+00:00"
+}

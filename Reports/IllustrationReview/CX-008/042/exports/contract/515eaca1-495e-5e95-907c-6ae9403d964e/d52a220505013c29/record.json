@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "515eaca1-495e-5e95-907c-6ae9403d964e",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "515eaca1-495e-5e95-907c-6ae9403d964e",
+    "assetID": "illus:515eaca1-495e-5e95-907c-6ae9403d964e:adult:lateral",
+    "scientificName": "Novaculoides macrolepidotus",
+    "commonName": "Seagrass wrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/515eaca1-495e-5e95-907c-6ae9403d964e/native.png",
+    "nativeSHA256": "3e7d700e146ddac4f22ab95fce8d34d556855cc5e8145f8fe845d0d716961590",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm density of bars, cheek pattern and belly colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/515eaca1-495e-5e95-907c-6ae9403d964e/generation.json",
+    "generationSHA256": "b80a8a82bb5b77b8286d8febd3dfe7f7bdbed80cc49d69a23c65ed5be7b21092",
+    "origin": "Reports/IllustrationReview/CX-008/042/515eaca1-495e-5e95-907c-6ae9403d964e/generation.json",
+    "originSHA256": "b80a8a82bb5b77b8286d8febd3dfe7f7bdbed80cc49d69a23c65ed5be7b21092"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d52a220505013c293d47f2734c51ec0a33173c9bb723e1cf6435fbe01d54d23d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/515eaca1-495e-5e95-907c-6ae9403d964e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11434,
+  "format": "webp",
+  "sha256": "27363af8e02e69aa82ee28b5132fab08350b6aaf029d9bd69905db51d0e7a02c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          19,
+          241,
+          119
+        ],
+        "margins": [
+          16,
+          19,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7246376811594203
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          21,
+          239,
+          117
+        ],
+        "margins": [
+          18,
+          21,
+          17,
+          21
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6956521739130435
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          22,
+          238,
+          117
+        ],
+        "margins": [
+          19,
+          22,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6884057971014492
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 5,
+    "enclosedTransparent": 401,
+    "faint": 594,
+    "possibleMatte": 125
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4549,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:25.743480+00:00"
+}

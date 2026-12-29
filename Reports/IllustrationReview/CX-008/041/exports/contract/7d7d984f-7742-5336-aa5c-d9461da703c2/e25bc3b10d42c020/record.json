@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7d7d984f-7742-5336-aa5c-d9461da703c2",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7d7d984f-7742-5336-aa5c-d9461da703c2",
+    "assetID": "illus:7d7d984f-7742-5336-aa5c-d9461da703c2:adult:lateral",
+    "scientificName": "Hologymnosus annulatus",
+    "commonName": "Ring wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/7d7d984f-7742-5336-aa5c-d9461da703c2/native.png",
+    "nativeSHA256": "e0b612788083a3ed01fec6e21711f5b0966e8ab601c99e2dd9bcbb49fd25933a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check depth of tail fork and contrast of bars against live adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/7d7d984f-7742-5336-aa5c-d9461da703c2/generation.json",
+    "generationSHA256": "50f22f96473e858779c388078ed922cc3673c518916c81c8fa6de6049ef46e8f",
+    "origin": "Reports/IllustrationReview/CX-008/041/7d7d984f-7742-5336-aa5c-d9461da703c2/generation.json",
+    "originSHA256": "50f22f96473e858779c388078ed922cc3673c518916c81c8fa6de6049ef46e8f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e25bc3b10d42c02010c3b0a362ec22a3ba289a646f7ef57f46ea359f08aaf89a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2145,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/7d7d984f-7742-5336-aa5c-d9461da703c2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9930,
+  "format": "webp",
+  "sha256": "ef26ecd93964310a5f57e842d3242a090d3fa9183577be8229ad8d16d03b69d3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          247,
+          89
+        ],
+        "margins": [
+          14,
+          11,
+          9,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          244,
+          87
+        ],
+        "margins": [
+          16,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7326732673267327
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          15,
+          244,
+          86
+        ],
+        "margins": [
+          16,
+          15,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 54,
+    "enclosedTransparent": 377,
+    "faint": 609,
+    "possibleMatte": 151
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4565,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:24:58.577218+00:00"
+}

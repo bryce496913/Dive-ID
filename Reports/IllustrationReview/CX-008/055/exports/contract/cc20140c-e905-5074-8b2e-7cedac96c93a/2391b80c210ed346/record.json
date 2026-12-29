@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "cc20140c-e905-5074-8b2e-7cedac96c93a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cc20140c-e905-5074-8b2e-7cedac96c93a",
+    "assetID": "illus:cc20140c-e905-5074-8b2e-7cedac96c93a:adult:lateral",
+    "scientificName": "Paracaesio xanthurus",
+    "commonName": "Yellowtail blue snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/cc20140c-e905-5074-8b2e-7cedac96c93a/native.png",
+    "nativeSHA256": "ef176cff5301fc6bf9ee93d2956afe9802be78604ba9146ec4bc15dea2142c39",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check blue saturation and anterior extent of yellow band against oblique reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/cc20140c-e905-5074-8b2e-7cedac96c93a/generation.json",
+    "generationSHA256": "0fbf92f27cdbdea5bb3ecd3612629f3a0fde23e8564343864d3b46e5078aeef1",
+    "origin": "Reports/IllustrationReview/CX-008/055/cc20140c-e905-5074-8b2e-7cedac96c93a/generation.json",
+    "originSHA256": "0fbf92f27cdbdea5bb3ecd3612629f3a0fde23e8564343864d3b46e5078aeef1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2391b80c210ed346d07ba307d961e4a8ba3d0619196b52724ea2e77edfa6fd53",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/cc20140c-e905-5074-8b2e-7cedac96c93a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11888,
+  "format": "webp",
+  "sha256": "62d063b8d9e719f8f9af7d708219d945414f831726adaa856612b5c3c406ed86",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          244,
+          124
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          20,
+          241,
+          122
+        ],
+        "margins": [
+          15,
+          20,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          21,
+          240,
+          121
+        ],
+        "margins": [
+          16,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 81,
+    "outsideLargest": 879,
+    "enclosedTransparent": 508,
+    "faint": 1608,
+    "possibleMatte": 1010
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8378,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:02.411565+00:00"
+}

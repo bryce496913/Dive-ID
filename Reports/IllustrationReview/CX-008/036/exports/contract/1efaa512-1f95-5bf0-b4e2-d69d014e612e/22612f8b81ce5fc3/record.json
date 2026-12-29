@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1efaa512-1f95-5bf0-b4e2-d69d014e612e",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1efaa512-1f95-5bf0-b4e2-d69d014e612e",
+    "assetID": "illus:1efaa512-1f95-5bf0-b4e2-d69d014e612e:adult:lateral",
+    "scientificName": "Bodianus leucosticticus",
+    "commonName": "Lined hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/native.png",
+    "nativeSHA256": "fe6fd66716d4024bd7849ebb477a49bcde21c5238354e39353484de6c6421dd3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check shoulder spot size and position, strong yellow belly and relative tail lobe lengths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/generation.json",
+    "generationSHA256": "e6b0ba05ddfa0aa49b346bd42e16c295f84386c0580db4542c6e7b8522471dcf",
+    "origin": "Reports/IllustrationReview/CX-008/036/1efaa512-1f95-5bf0-b4e2-d69d014e612e/generation.json",
+    "originSHA256": "e6b0ba05ddfa0aa49b346bd42e16c295f84386c0580db4542c6e7b8522471dcf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "22612f8b81ce5fc3605b4396224bd4c16ddf8623ed56b0057c8f35bfa22a9443",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/1efaa512-1f95-5bf0-b4e2-d69d014e612e-illus-adult-lateral-r1.webp",
+  "bytes": 121532,
+  "format": "webp",
+  "sha256": "3e41e8d8258b9e74e591f197bfbba9b9e4226ddd041582f9e1f62693e39d471f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          74,
+          961,
+          484
+        ],
+        "margins": [
+          78,
+          74,
+          63,
+          74
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.7347670250896058
+        ],
+        "centerOffset": [
+          7.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          75,
+          960,
+          484
+        ],
+        "margins": [
+          79,
+          75,
+          64,
+          74
+        ],
+        "occupancy": [
+          0.8603515625,
+          0.7329749103942652
+        ],
+        "centerOffset": [
+          7.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 634,
+    "outsideLargest": 13050,
+    "enclosedTransparent": 3331,
+    "faint": 18812,
+    "possibleMatte": 12518
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8812,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:24:56.665197+00:00"
+}

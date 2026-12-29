@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f7401d6c-f830-53aa-82d0-de96113dd8e4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f7401d6c-f830-53aa-82d0-de96113dd8e4",
+    "assetID": "illus:f7401d6c-f830-53aa-82d0-de96113dd8e4:adult:lateral",
+    "scientificName": "Serranus tabacarius",
+    "commonName": "Tobaccofish",
+    "master": "Reports/IllustrationReview/CX-008/056/f7401d6c-f830-53aa-82d0-de96113dd8e4/native.png",
+    "nativeSHA256": "c457ce20049ba5f9acbc1b41dd1753adae9776e994f5c77ee783ece052920400",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cream saddle outlines and fork depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/f7401d6c-f830-53aa-82d0-de96113dd8e4/generation.json",
+    "generationSHA256": "ba358b3a7bbc8ec716fbea713fbfed2a557495150c8660230ba40b4d9e47f6df",
+    "origin": "Reports/IllustrationReview/CX-008/056/f7401d6c-f830-53aa-82d0-de96113dd8e4/generation.json",
+    "originSHA256": "ba358b3a7bbc8ec716fbea713fbfed2a557495150c8660230ba40b4d9e47f6df"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0e30959ab1079b565e0ec7c05fca5a08ae31f016502c006b3716a6f5317e661c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f7401d6c-f830-53aa-82d0-de96113dd8e4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11828,
+  "format": "webp",
+  "sha256": "ad709fe7cfbfe0c3cb96f8e6d625b8f9e450b13478fa0cc8e1e292529320437d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          16,
+          244,
+          123
+        ],
+        "margins": [
+          15,
+          16,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          17,
+          242,
+          121
+        ],
+        "margins": [
+          17,
+          17,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          19,
+          241,
+          120
+        ],
+        "margins": [
+          18,
+          19,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7266187050359713
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 69,
+    "enclosedTransparent": 437,
+    "faint": 773,
+    "possibleMatte": 185
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9599,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:08.883157+00:00"
+}

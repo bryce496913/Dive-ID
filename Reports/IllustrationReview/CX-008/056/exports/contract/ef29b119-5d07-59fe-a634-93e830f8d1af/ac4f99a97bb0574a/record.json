@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ef29b119-5d07-59fe-a634-93e830f8d1af",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ef29b119-5d07-59fe-a634-93e830f8d1af",
+    "assetID": "illus:ef29b119-5d07-59fe-a634-93e830f8d1af:adult:lateral",
+    "scientificName": "Serranus baldwini",
+    "commonName": "Lantern bass",
+    "master": "Reports/IllustrationReview/CX-008/056/ef29b119-5d07-59fe-a634-93e830f8d1af/native.png",
+    "nativeSHA256": "b849c26b6bd70008fdfe4d643b23ea30300da38d5306c9f228d8aa40cd3e77c1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review regularity of blotches and excess spotting toward tail edge."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/ef29b119-5d07-59fe-a634-93e830f8d1af/generation.json",
+    "generationSHA256": "284ac486efa6c8d623d5f906174ec1c42e41df8c1f69af8bc137d4ab91efc09a",
+    "origin": "Reports/IllustrationReview/CX-008/056/ef29b119-5d07-59fe-a634-93e830f8d1af/generation.json",
+    "originSHA256": "284ac486efa6c8d623d5f906174ec1c42e41df8c1f69af8bc137d4ab91efc09a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ac4f99a97bb0574a399fff838cba5e90a000f40d59ad87dfcc1419101f7a0cec",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/ef29b119-5d07-59fe-a634-93e830f8d1af-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14296,
+  "format": "webp",
+  "sha256": "838ade786bcd837caceb30d8f7e5c068b7872ae6af9a595157014b4e290d4c53",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          16,
+          245,
+          124
+        ],
+        "margins": [
+          11,
+          16,
+          11,
+          15
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          20,
+          243,
+          120
+        ],
+        "margins": [
+          13,
+          20,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7194244604316546
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          21,
+          242,
+          119
+        ],
+        "margins": [
+          14,
+          21,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.890625,
+          0.7050359712230215
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 48,
+    "outsideLargest": 175,
+    "enclosedTransparent": 472,
+    "faint": 842,
+    "possibleMatte": 431
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1575,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:08.372725+00:00"
+}

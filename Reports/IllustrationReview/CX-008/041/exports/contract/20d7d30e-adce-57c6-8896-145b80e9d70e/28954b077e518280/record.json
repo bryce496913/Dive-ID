@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "20d7d30e-adce-57c6-8896-145b80e9d70e",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "20d7d30e-adce-57c6-8896-145b80e9d70e",
+    "assetID": "illus:20d7d30e-adce-57c6-8896-145b80e9d70e:adult:lateral",
+    "scientificName": "Labroides dimidiatus",
+    "commonName": "Bluestreak cleaner wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/20d7d30e-adce-57c6-8896-145b80e9d70e/native.png",
+    "nativeSHA256": "3b781422378cec54607daaef44cffb6c92a5d5d7d2d778a91b11713ac64ea37c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of black band and caudal rounding. Range query R16 remains open."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/20d7d30e-adce-57c6-8896-145b80e9d70e/generation.json",
+    "generationSHA256": "4be1f3f2c1cde94df32700943ab3329269740933ccd2b01e9a12931ebb093541",
+    "origin": "Reports/IllustrationReview/CX-008/041/20d7d30e-adce-57c6-8896-145b80e9d70e/generation.json",
+    "originSHA256": "4be1f3f2c1cde94df32700943ab3329269740933ccd2b01e9a12931ebb093541"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "28954b077e518280dc88f3753a02b9cf786126181fd05e3e0c9ce3846db5bf81",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2141,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/20d7d30e-adce-57c6-8896-145b80e9d70e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8300,
+  "format": "webp",
+  "sha256": "a11dae78f1abdc584c1c491b631455f3de1014600c8a5850037b213dca7e4d82",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          246,
+          88
+        ],
+        "margins": [
+          15,
+          12,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7450980392156863
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          24,
+          244,
+          81
+        ],
+        "margins": [
+          17,
+          24,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.88671875,
+          0.5588235294117647
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          25,
+          243,
+          80
+        ],
+        "margins": [
+          18,
+          25,
+          13,
+          22
+        ],
+        "occupancy": [
+          0.87890625,
+          0.5392156862745098
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 27,
+    "enclosedTransparent": 356,
+    "faint": 544,
+    "possibleMatte": 119
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7048,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:24:59.778782+00:00"
+}

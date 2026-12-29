@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "assetID": "illus:9bfa168b-1fd9-59f0-beb5-563b0e88cdd0:adult:lateral",
+    "scientificName": "Squalus mitsukurii",
+    "commonName": "Shortspine spurdog",
+    "master": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/native.png",
+    "nativeSHA256": "427a13cc52b21e8d0c94ab4e6dda7c05c15bb6c6b1927b33f693869461049649",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spurious anal fin under second dorsal. Remove."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/generation.json",
+    "generationSHA256": "c85f4f8a3c3f8e00fbc6ad5ca7ec89bb7f280971782a31376e87c909d457119a",
+    "origin": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/generation.json",
+    "originSHA256": "c85f4f8a3c3f8e00fbc6ad5ca7ec89bb7f280971782a31376e87c909d457119a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2b4c7f35635bd07b694ff36688126de23839926d5bddb512c0a8fd76587b6603",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      27,
+      17,
+      2158,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 401,
+  "path": "display/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0-illus-adult-lateral-r1.webp",
+  "bytes": 48198,
+  "format": "webp",
+  "sha256": "230e61a2137278925462a735c9a458871203c6727659e39a1f07d2657bb30813",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          48,
+          44,
+          979,
+          346
+        ],
+        "margins": [
+          48,
+          44,
+          45,
+          55
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.7531172069825436
+        ],
+        "centerOffset": [
+          1.5,
+          -5.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          50,
+          46,
+          977,
+          341
+        ],
+        "margins": [
+          50,
+          46,
+          47,
+          60
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.7356608478802993
+        ],
+        "centerOffset": [
+          1.5,
+          -7.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          50,
+          47,
+          976,
+          340
+        ],
+        "margins": [
+          50,
+          47,
+          48,
+          61
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7306733167082294
+        ],
+        "centerOffset": [
+          1.0,
+          -7.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 160,
+    "outsideLargest": 810,
+    "enclosedTransparent": 1782,
+    "faint": 3973,
+    "possibleMatte": 1717
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2648,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:33:18.897536+00:00"
+}

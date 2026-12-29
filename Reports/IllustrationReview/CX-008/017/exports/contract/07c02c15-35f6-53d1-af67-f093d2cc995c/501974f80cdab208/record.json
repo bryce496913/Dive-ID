@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "07c02c15-35f6-53d1-af67-f093d2cc995c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "07c02c15-35f6-53d1-af67-f093d2cc995c",
+    "assetID": "illus:07c02c15-35f6-53d1-af67-f093d2cc995c:adult:lateral",
+    "scientificName": "Plectroglyphidodon dickii",
+    "commonName": "Blackbar devil",
+    "master": "Reports/IllustrationReview/CX-008/017/07c02c15-35f6-53d1-af67-f093d2cc995c/native.png",
+    "nativeSHA256": "b32b5deb870e33c35ac98a05c79d7a2e823d00aea05ed7b4f2d9927b434be3ba",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal translucency, bar width and dark dorsal fleck."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/07c02c15-35f6-53d1-af67-f093d2cc995c/generation.json",
+    "generationSHA256": "3feae0681c74878a918a11bb1089fd382530e9bd008da04ee34d42855813ba9d",
+    "origin": "Reports/IllustrationReview/CX-008/017/07c02c15-35f6-53d1-af67-f093d2cc995c/generation.json",
+    "originSHA256": "3feae0681c74878a918a11bb1089fd382530e9bd008da04ee34d42855813ba9d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "501974f80cdab20804e3a338bef51d1e1279b68df0b0090a9efc8a7a9b66b69d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/07c02c15-35f6-53d1-af67-f093d2cc995c-illus-adult-lateral-r1.webp",
+  "bytes": 137776,
+  "format": "webp",
+  "sha256": "92b171ac5b9bdcff281c8b2976df866b0e0bea8c09827cc1f222f538716d08f1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          57,
+          49,
+          976,
+          508
+        ],
+        "margins": [
+          57,
+          49,
+          48,
+          53
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          4.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          59,
+          961,
+          504
+        ],
+        "margins": [
+          74,
+          59,
+          63,
+          57
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7932263814616756
+        ],
+        "centerOffset": [
+          5.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          60,
+          960,
+          503
+        ],
+        "margins": [
+          75,
+          60,
+          64,
+          58
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.7896613190730838
+        ],
+        "centerOffset": [
+          5.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 485,
+    "outsideLargest": 4534,
+    "enclosedTransparent": 2267,
+    "faint": 12748,
+    "possibleMatte": 7550
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6375,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:44.519613+00:00"
+}

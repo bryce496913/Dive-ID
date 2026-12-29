@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "assetID": "illus:9bfa168b-1fd9-59f0-beb5-563b0e88cdd0:adult:lateral",
+    "scientificName": "Squalus mitsukurii",
+    "commonName": "Shortspine spurdog",
+    "master": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/r2/native.png",
+    "nativeSHA256": "add6909fabef2886d352b781a6f75dd40b3fac34418287f135b73d2fe4d939cb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Anal absent, pelvic and two dorsal spines retained. Check fin heights and five gill positions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/r2/generation.json",
+    "generationSHA256": "764a1f2feae455b14da463623c18c4430eb18cba785e4469f4ce1f9872fd095c",
+    "origin": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/r2/generation.json",
+    "originSHA256": "764a1f2feae455b14da463623c18c4430eb18cba785e4469f4ce1f9872fd095c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9b437754d2ed229af18465d76e8d0bc58f60b011eaabe80031c39abdc1c757f6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      2162,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0-illus-adult-lateral-r2.webp",
+  "bytes": 45298,
+  "format": "webp",
+  "sha256": "9d38ef5d1b3e8dd46cf09b35a685a8a2b281c749d45654d70f40d494a028d920",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          349
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          54
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.7518610421836228
+        ],
+        "centerOffset": [
+          -0.5,
+          -4.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          49,
+          974,
+          345
+        ],
+        "margins": [
+          63,
+          49,
+          50,
+          58
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7344913151364765
+        ],
+        "centerOffset": [
+          6.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          50,
+          973,
+          344
+        ],
+        "margins": [
+          63,
+          50,
+          51,
+          59
+        ],
+        "occupancy": [
+          0.888671875,
+          0.7295285359801489
+        ],
+        "centerOffset": [
+          6.0,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 210,
+    "outsideLargest": 1319,
+    "enclosedTransparent": 1836,
+    "faint": 5567,
+    "possibleMatte": 3326
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2236,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:34:32.382184+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "00000000-0000-0000-0000-000000000010",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "4374c3c64fb9ba1f980c1a2bc0f4937dfc782bc8f24d44813bea3a3919462179",
+      "usage": "standard candidate",
+      "processingID": "00e7e0054a62db2fcf7271697e94d97aabc5618bf7cb0b4717696982321a6456",
+      "historicalIssues": [],
+      "presentationGroup": "dorsal",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/023/exports/contract/00000000-0000-0000-0000-000000000010/00e7e0054a62db2f/display/00000000-0000-0000-0000-000000000010-illus-adult-dorsal-r1.webp",
+      "bytes": 67100,
+      "size": [
+        1024,
+        730
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "abfc7dffa3a48af5f9cf496fd19bf1965fd5290721cb7b72efd203e0134d55bd",
+      "usage": "standard candidate",
+      "processingID": "f7964067a8e5a3e87bf498cd4901dd79aefe145030e61ce7ac9a1019d5fd3861",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "dorsal",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/023/exports/contract/00000000-0000-0000-0000-000000000010/f7964067a8e5a3e8/thumbnails/00000000-0000-0000-0000-000000000010-illus-adult-dorsal-r1-thumb.webp",
+      "bytes": 9310,
+      "size": [
+        256,
+        183
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "00000000-0000-0000-0000-000000000010",
+      "variant": "adult",
+      "group": "ray",
+      "view": "dorsal",
+      "revision": 1,
+      "id": "00000000-0000-0000-0000-000000000010",
+      "assetID": "illus:00000000-0000-0000-0000-000000000010:adult:dorsal",
+      "scientificName": "Aetobatus narinari",
+      "commonName": "Spotted Eagle Ray",
+      "master": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/native.png",
+      "nativeSHA256": "884b173f178dae9c66176afe78cd35b78d0a22a714a42a8fd7b43bbbbd1de5e6",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Whip shorter than disc length. Extend for intact adult presentation."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/generation.json",
+      "generationSHA256": "94c84e0959a71a323b29f6cb4dc05f27480502b824ccb4475e1dfed7966119bf",
+      "origin": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/generation.json",
+      "originSHA256": "94c84e0959a71a323b29f6cb4dc05f27480502b824ccb4475e1dfed7966119bf"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 1571157,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1496,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            40,
+            0
+          ],
+          "occupancy": [
+            0.9739583333333334,
+            1.0
+          ],
+          "centerOffset": [
+            -20.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            166,
+            7,
+            1359,
+            1019
+          ],
+          "margins": [
+            166,
+            7,
+            177,
+            5
+          ],
+          "occupancy": [
+            0.7766927083333334,
+            0.98828125
+          ],
+          "centerOffset": [
+            -5.5,
+            1.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            167,
+            8,
+            1358,
+            1018
+          ],
+          "margins": [
+            167,
+            8,
+            178,
+            6
+          ],
+          "occupancy": [
+            0.775390625,
+            0.986328125
+          ],
+          "centerOffset": [
+            -5.5,
+            1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 57,
+      "opaqueEdge": 0,
+      "components": 167,
+      "outsideLargest": 468,
+      "enclosedTransparent": 1396,
+      "faint": 9361,
+      "possibleMatte": 249
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "023",
+  "processed": "2026-12-27",
+  "scientificReview": "Whip shorter than disc length. Extend for intact adult presentation.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "00000000-0000-0000-0000-000000000010",
+    "revision": 1,
+    "text": "Spotted eagle ray with a projecting snout, pointed dark wings covered in white spots and a slender tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "884b173f178dae9c66176afe78cd35b78d0a22a714a42a8fd7b43bbbbd1de5e6",
+    "hashes": [
+      "4374c3c64fb9ba1f980c1a2bc0f4937dfc782bc8f24d44813bea3a3919462179",
+      "abfc7dffa3a48af5f9cf496fd19bf1965fd5290721cb7b72efd203e0134d55bd"
+    ]
+  }
+}

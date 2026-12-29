@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7d3609ed-a299-5fb5-b7ec-2166e45afec7",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7d3609ed-a299-5fb5-b7ec-2166e45afec7",
+    "assetID": "illus:7d3609ed-a299-5fb5-b7ec-2166e45afec7:adult:lateral",
+    "scientificName": "Chaetodon flavirostris",
+    "commonName": "Black butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/7d3609ed-a299-5fb5-b7ec-2166e45afec7/native.png",
+    "nativeSHA256": "a9b1e3ebfef0f050828d89d08657e2c6979aa78168261c7743bdedab57a3be4c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pale lip extent and dark flank visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/7d3609ed-a299-5fb5-b7ec-2166e45afec7/generation.json",
+    "generationSHA256": "42442af8488d86b1630d0df3cfe9ccde7f3dade70b0209c93ee186265519b171",
+    "origin": "Reports/IllustrationReview/CX-008/030/7d3609ed-a299-5fb5-b7ec-2166e45afec7/generation.json",
+    "originSHA256": "42442af8488d86b1630d0df3cfe9ccde7f3dade70b0209c93ee186265519b171"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "101d51b7ff1927ee8a06ef8405d03701fa5d336d3b7ac25bd29039801cb54e20",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 715,
+  "path": "display/7d3609ed-a299-5fb5-b7ec-2166e45afec7-illus-adult-lateral-r1.webp",
+  "bytes": 135326,
+  "format": "webp",
+  "sha256": "70517f2d4922483e146e6f813937053c92dbdc42466b0d2d45bf3ff9621bffd3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          669
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8713286713286713
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          117,
+          68,
+          927,
+          647
+        ],
+        "margins": [
+          117,
+          68,
+          97,
+          68
+        ],
+        "occupancy": [
+          0.791015625,
+          0.8097902097902098
+        ],
+        "centerOffset": [
+          10.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          117,
+          69,
+          926,
+          646
+        ],
+        "margins": [
+          117,
+          69,
+          98,
+          69
+        ],
+        "occupancy": [
+          0.7900390625,
+          0.806993006993007
+        ],
+        "centerOffset": [
+          9.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 157,
+    "outsideLargest": 527,
+    "enclosedTransparent": 1806,
+    "faint": 9036,
+    "possibleMatte": 1647
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.111,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:17.394569+00:00"
+}

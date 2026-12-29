@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e191ff72-3e76-531d-aa73-5e1369f04d41",
+    "assetID": "illus:e191ff72-3e76-531d-aa73-5e1369f04d41:adult:lateral",
+    "scientificName": "Pomacentrus colini",
+    "commonName": "Colin's damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/native.png",
+    "nativeSHA256": "e8535c2f6f6cb1e647c2eaac613b703945125f8cb6ef5bc766889bad7b9459eb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Posterior ocellus and blue trim visible. Check tail opacity and phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/generation.json",
+    "generationSHA256": "c05b6aba5ea9fa439986c983e730ec5e4259cc3f67605510fdd66f818a25d837",
+    "origin": "Reports/IllustrationReview/CX-008/018/e191ff72-3e76-531d-aa73-5e1369f04d41/generation.json",
+    "originSHA256": "c05b6aba5ea9fa439986c983e730ec5e4259cc3f67605510fdd66f818a25d837"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3e4fb228d849621bd9d55a0984e9d1cac24166162875aea237afe2b46799a3b4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/e191ff72-3e76-531d-aa73-5e1369f04d41-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13262,
+  "format": "webp",
+  "sha256": "2b0f9ff4a7db7b2270d854714cd6b8a9845f9f189356822d0e8fb41ba64603b8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          243,
+          127
+        ],
+        "margins": [
+          13,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          16,
+          241,
+          125
+        ],
+        "margins": [
+          15,
+          16,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          17,
+          240,
+          124
+        ],
+        "margins": [
+          16,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 55,
+    "outsideLargest": 434,
+    "enclosedTransparent": 525,
+    "faint": 1321,
+    "possibleMatte": 705
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7084,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:41:34.289774+00:00"
+}

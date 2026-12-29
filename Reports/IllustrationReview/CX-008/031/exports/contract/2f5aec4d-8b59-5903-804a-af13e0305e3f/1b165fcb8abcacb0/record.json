@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2f5aec4d-8b59-5903-804a-af13e0305e3f",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2f5aec4d-8b59-5903-804a-af13e0305e3f",
+    "assetID": "illus:2f5aec4d-8b59-5903-804a-af13e0305e3f:adult:lateral",
+    "scientificName": "Chaetodon mertensii",
+    "commonName": "Mertens' Butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/2f5aec4d-8b59-5903-804a-af13e0305e3f/native.png",
+    "nativeSHA256": "b027c5a38ff1583f747234416cb44f44dd7764936800637b7f0533af90da89c7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check chevron direction and short lower rows against reversed observation. Inspect pale haze above dorsal."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/2f5aec4d-8b59-5903-804a-af13e0305e3f/generation.json",
+    "generationSHA256": "24bed4cd4583eaed3bb24308a2a971f3d2aaa2b5d4afd2d603fb9bf84fe66149",
+    "origin": "Reports/IllustrationReview/CX-008/031/2f5aec4d-8b59-5903-804a-af13e0305e3f/generation.json",
+    "originSHA256": "24bed4cd4583eaed3bb24308a2a971f3d2aaa2b5d4afd2d603fb9bf84fe66149"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1b165fcb8abcacb0d2c4c049a0ae34277d8edd4e0de918f51d4e5fa06ada431f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 713,
+  "path": "display/2f5aec4d-8b59-5903-804a-af13e0305e3f-illus-adult-lateral-r1.webp",
+  "bytes": 185732,
+  "format": "webp",
+  "sha256": "c06abb8f706dffb520b429d4d17380527b6cbb0bc5939a998012d3fdf1ecddf0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          667
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8709677419354839
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          95,
+          46,
+          953,
+          627
+        ],
+        "margins": [
+          95,
+          46,
+          71,
+          86
+        ],
+        "occupancy": [
+          0.837890625,
+          0.814866760168303
+        ],
+        "centerOffset": [
+          12.0,
+          -20.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          82,
+          952,
+          626
+        ],
+        "margins": [
+          95,
+          82,
+          72,
+          87
+        ],
+        "occupancy": [
+          0.8369140625,
+          0.7629733520336606
+        ],
+        "centerOffset": [
+          11.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 590,
+    "outsideLargest": 2764,
+    "enclosedTransparent": 1808,
+    "faint": 58022,
+    "possibleMatte": 26689
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0937,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:46:34.406316+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "72a72c88-6758-53dd-8139-90950a11bc02",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "72a72c88-6758-53dd-8139-90950a11bc02",
+    "assetID": "illus:72a72c88-6758-53dd-8139-90950a11bc02:adult:lateral",
+    "scientificName": "Carcharhinus albimarginatus",
+    "commonName": "Silvertip shark",
+    "master": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/r2/native.png",
+    "nativeSHA256": "dc8041e1d879c06ea63f7b425f4de587645e1e69680e37b471f231b31d5ff37f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five distinct slits now visible. White dorsal, near pectoral and caudal tips retained. Verify pelvic and anal markings and skin texture."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/r2/generation.json",
+    "generationSHA256": "bd7b331a08a474a82706c35e6c0dd35c0fda3fb242449153c327faeafb831c89",
+    "origin": "Reports/IllustrationReview/CX-008/021/72a72c88-6758-53dd-8139-90950a11bc02/r2/generation.json",
+    "originSHA256": "bd7b331a08a474a82706c35e6c0dd35c0fda3fb242449153c327faeafb831c89"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d6658018cfcc38d2d7b14d8abbe1233808346c7bf45f5e9226eee9f12d057299",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      16,
+      2155,
+      708
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/72a72c88-6758-53dd-8139-90950a11bc02-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 6378,
+  "format": "webp",
+  "sha256": "d77906056c69024aca5fa1a19ce6615033ea0204e2b46bc1fabf6b5e114cd4c8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          9,
+          247,
+          90
+        ],
+        "margins": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          11,
+          245,
+          88
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7777777777777778
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          12,
+          244,
+          87
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7575757575757576
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 13,
+    "enclosedTransparent": 415,
+    "faint": 621,
+    "possibleMatte": 193
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1603,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:25:35.798699+00:00"
+}

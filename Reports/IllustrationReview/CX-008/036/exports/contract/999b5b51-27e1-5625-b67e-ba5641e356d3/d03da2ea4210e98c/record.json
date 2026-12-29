@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "999b5b51-27e1-5625-b67e-ba5641e356d3",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "999b5b51-27e1-5625-b67e-ba5641e356d3",
+    "assetID": "illus:999b5b51-27e1-5625-b67e-ba5641e356d3:adult:lateral",
+    "scientificName": "Acantholabrus palloni",
+    "commonName": "Scale-rayed wrasse",
+    "master": "Reports/IllustrationReview/CX-008/036/999b5b51-27e1-5625-b67e-ba5641e356d3/native.png",
+    "nativeSHA256": "31309c7b6dda7498d6eb89ebed98d08e26d7ad73f1a2f467a134fca757ab44eb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Blotches stronger than observation. Check upper placement of final spot and scale coverage on fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/999b5b51-27e1-5625-b67e-ba5641e356d3/generation.json",
+    "generationSHA256": "f12a6b0363b4ccebfadb9483dbec57f6734543ebc87a022cc1bebd832a3e83f1",
+    "origin": "Reports/IllustrationReview/CX-008/036/999b5b51-27e1-5625-b67e-ba5641e356d3/generation.json",
+    "originSHA256": "f12a6b0363b4ccebfadb9483dbec57f6734543ebc87a022cc1bebd832a3e83f1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d03da2ea4210e98c0c9c15d03e7915a1a63591c370eefa1db77c29312cf7ecc3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      2127,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/999b5b51-27e1-5625-b67e-ba5641e356d3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11060,
+  "format": "webp",
+  "sha256": "540c9be1481a8ec8cea0d16c6d893d6da6832166cdde258f4fbbea53356344fe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          9,
+          246,
+          90
+        ],
+        "margins": [
+          16,
+          9,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.8984375,
+          0.801980198019802
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          11,
+          244,
+          88
+        ],
+        "margins": [
+          18,
+          11,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          243,
+          88
+        ],
+        "margins": [
+          19,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 22,
+    "enclosedTransparent": 396,
+    "faint": 557,
+    "possibleMatte": 115
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4389,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:24:55.455557+00:00"
+}

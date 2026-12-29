@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fbd7be94-6c5a-554a-9897-dd13eea9f7e9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fbd7be94-6c5a-554a-9897-dd13eea9f7e9",
+    "assetID": "illus:fbd7be94-6c5a-554a-9897-dd13eea9f7e9:adult:lateral",
+    "scientificName": "Ostorhinchus cladophilos",
+    "commonName": "Shelter cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/fbd7be94-6c5a-554a-9897-dd13eea9f7e9/native.png",
+    "nativeSHA256": "6012370333263f3580cd79ec399ea9b1b4fa2143769f616f89f8b77fa89b3450",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe touches large spot. Verify separation and size using a second observation before release."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/fbd7be94-6c5a-554a-9897-dd13eea9f7e9/generation.json",
+    "generationSHA256": "969558f4745a8193e17f68a39d1806a0c999064d6633e347038721269395da26",
+    "origin": "Reports/IllustrationReview/CX-008/003/fbd7be94-6c5a-554a-9897-dd13eea9f7e9/generation.json",
+    "originSHA256": "969558f4745a8193e17f68a39d1806a0c999064d6633e347038721269395da26"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c9d4103279a91d42fda24de28598f5589d7bcae937dc627946e89c53179f6ef5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fbd7be94-6c5a-554a-9897-dd13eea9f7e9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12670,
+  "format": "webp",
+  "sha256": "3eaf9868a4897b9c78c63aa333e05e096f42585201b684db60f61f2ea39086cc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          14,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          242,
+          124
+        ],
+        "margins": [
+          18,
+          17,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          19,
+          241,
+          123
+        ],
+        "margins": [
+          18,
+          19,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 309,
+    "enclosedTransparent": 552,
+    "faint": 1342,
+    "possibleMatte": 700
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6368,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:40:48.903451+00:00"
+}

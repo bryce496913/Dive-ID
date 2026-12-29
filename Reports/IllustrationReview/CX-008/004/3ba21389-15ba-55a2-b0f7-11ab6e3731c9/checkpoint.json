@@ -1,0 +1,185 @@
+{
+  "id": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "d0f53a399f21e128c3f7b78b344128a44cecf7ed1590747f95a0d8e725930a86",
+      "usage": "standard candidate",
+      "processingID": "2f79e7bb7b6cc6c4a5547431c8a8c30b9236bfacd323d236f94d2c851edff8c8",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/2f79e7bb7b6cc6c4/display/3ba21389-15ba-55a2-b0f7-11ab6e3731c9-illus-adult-lateral-r1.webp",
+      "bytes": 126624,
+      "size": [
+        1024,
+        563
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "5e510eda25d1c9ec4a851ea78a125cdb53f2ecd4e1f2430e245663621158d50b",
+      "usage": "standard candidate",
+      "processingID": "5e676e3975ea6bf8b3aa96e14811e1b2d57391727289a7c2581f4ec17439d628",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/5e676e3975ea6bf8/thumbnails/3ba21389-15ba-55a2-b0f7-11ab6e3731c9-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13700,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+      "assetID": "illus:3ba21389-15ba-55a2-b0f7-11ab6e3731c9:adult:lateral",
+      "scientificName": "Ostorhinchus nigrofasciatus",
+      "commonName": "Blackstripe cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/native.png",
+      "nativeSHA256": "585cf4cdd3477fa001a6cc8096a780f91e392ec9fbf6c7f893c99053ae0b966c",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Broad dark bands present. Verify lower stripe count and pink fin intensity against taeniophorus."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/generation.json",
+      "generationSHA256": "2d5f50796d7955d4fab3105c9d5f9c4f65060117b174b2e102fc791897da6ac0",
+      "origin": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/generation.json",
+      "originSHA256": "2d5f50796d7955d4fab3105c9d5f9c4f65060117b174b2e102fc791897da6ac0"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1903424,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            8,
+            1738,
+            887
+          ],
+          "margins": [
+            0,
+            8,
+            36,
+            0
+          ],
+          "occupancy": [
+            0.979706877113867,
+            0.9909808342728298
+          ],
+          "centerOffset": [
+            -18.0,
+            4.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            52,
+            23,
+            1723,
+            877
+          ],
+          "margins": [
+            52,
+            23,
+            51,
+            10
+          ],
+          "occupancy": [
+            0.9419391206313416,
+            0.9627959413754228
+          ],
+          "centerOffset": [
+            0.5,
+            6.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            53,
+            25,
+            1721,
+            876
+          ],
+          "margins": [
+            53,
+            25,
+            53,
+            11
+          ],
+          "occupancy": [
+            0.9402480270574972,
+            0.9594137542277339
+          ],
+          "centerOffset": [
+            0.0,
+            7.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 106,
+      "opaqueEdge": 0,
+      "components": 963,
+      "outsideLargest": 3602,
+      "enclosedTransparent": 3848,
+      "faint": 33288,
+      "possibleMatte": 19987
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "004",
+  "processed": "2026-12-27",
+  "scientificReview": "Broad dark bands present. Verify lower stripe count and pink fin intensity against taeniophorus.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+    "revision": 1,
+    "text": "Dark brown cardinalfish with two narrow cream stripes running from face to tail base and translucent pink fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "585cf4cdd3477fa001a6cc8096a780f91e392ec9fbf6c7f893c99053ae0b966c",
+    "hashes": [
+      "d0f53a399f21e128c3f7b78b344128a44cecf7ed1590747f95a0d8e725930a86",
+      "5e510eda25d1c9ec4a851ea78a125cdb53f2ecd4e1f2430e245663621158d50b"
+    ]
+  }
+}

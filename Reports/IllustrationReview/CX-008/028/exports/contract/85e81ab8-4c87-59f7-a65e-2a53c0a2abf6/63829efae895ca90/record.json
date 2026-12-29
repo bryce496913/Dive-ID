@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "85e81ab8-4c87-59f7-a65e-2a53c0a2abf6",
+    "variant": "adult",
+    "group": "eel",
+    "view": "lateral",
+    "revision": 1,
+    "id": "85e81ab8-4c87-59f7-a65e-2a53c0a2abf6",
+    "assetID": "illus:85e81ab8-4c87-59f7-a65e-2a53c0a2abf6:adult:lateral",
+    "scientificName": "Myrichthys breviceps",
+    "commonName": "Sharptail eel",
+    "master": "Reports/IllustrationReview/CX-008/028/85e81ab8-4c87-59f7-a65e-2a53c0a2abf6/native.png",
+    "nativeSHA256": "26ccf6de479159fe866a2fa32c937dd1e4e070d52dbca0af3050845aa618d018",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spots staggered and smaller on head. Check pectoral size, spot hue and taper."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/028/85e81ab8-4c87-59f7-a65e-2a53c0a2abf6/generation.json",
+    "generationSHA256": "6b0592cd0817bf17839e12a338b2edfb0fcfbf3b1f128d79f297e5a86cd34dec",
+    "origin": "Reports/IllustrationReview/CX-008/028/85e81ab8-4c87-59f7-a65e-2a53c0a2abf6/generation.json",
+    "originSHA256": "6b0592cd0817bf17839e12a338b2edfb0fcfbf3b1f128d79f297e5a86cd34dec"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "63829efae895ca90165defd3181cbe70b11fdaa19e95ffa1a295f5b739039872",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      2153,
+      699
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 96,
+  "path": "thumbnails/85e81ab8-4c87-59f7-a65e-2a53c0a2abf6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5340,
+  "format": "webp",
+  "sha256": "30f2c22096559763ce08d639a5b043f876c42f65bdba6d59a137ae08d486c9e1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          25,
+          240,
+          80
+        ],
+        "margins": [
+          17,
+          25,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5729166666666666
+        ],
+        "centerOffset": [
+          0.5,
+          4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          35,
+          238,
+          63
+        ],
+        "margins": [
+          21,
+          35,
+          18,
+          33
+        ],
+        "occupancy": [
+          0.84765625,
+          0.2916666666666667
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          35,
+          237,
+          63
+        ],
+        "margins": [
+          21,
+          35,
+          19,
+          33
+        ],
+        "occupancy": [
+          0.84375,
+          0.2916666666666667
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 20,
+    "outsideLargest": 91,
+    "enclosedTransparent": 268,
+    "faint": 535,
+    "possibleMatte": 172
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6665,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:53:16.495791+00:00"
+}

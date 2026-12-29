@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f3fe49d8-e089-5882-ac1b-4737915a4b52",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f3fe49d8-e089-5882-ac1b-4737915a4b52",
+    "assetID": "illus:f3fe49d8-e089-5882-ac1b-4737915a4b52:adult:lateral",
+    "scientificName": "Lutjanus stellatus",
+    "commonName": "Star snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/f3fe49d8-e089-5882-ac1b-4737915a4b52/native.png",
+    "nativeSHA256": "1067b7c1b40199a0c4a638c591735fa22ec1fb697460c55e2cb620d307cb2d1c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Reject literal five-point symbol. Replace with natural small white blotch."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/f3fe49d8-e089-5882-ac1b-4737915a4b52/generation.json",
+    "generationSHA256": "62dc4272a06f79c5b952b51a266455c496c49a442f4e4b1e19b0a61530eabdd4",
+    "origin": "Reports/IllustrationReview/CX-008/055/f3fe49d8-e089-5882-ac1b-4737915a4b52/generation.json",
+    "originSHA256": "62dc4272a06f79c5b952b51a266455c496c49a442f4e4b1e19b0a61530eabdd4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8f0d11ccdce16e34ceb6c72b500d2c7b5f5581670a568907edb7b888cfb3cc54",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      20,
+      1758,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f3fe49d8-e089-5882-ac1b-4737915a4b52-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13300,
+  "format": "webp",
+  "sha256": "e2410db92ee0ccf3614f1ffc0351b3df891242753078971f3c20ffcc844cd5c6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          11,
+          246,
+          127
+        ],
+        "margins": [
+          10,
+          11,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.921875,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          13,
+          244,
+          126
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          14,
+          243,
+          125
+        ],
+        "margins": [
+          12,
+          14,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 5,
+    "enclosedTransparent": 479,
+    "faint": 722,
+    "possibleMatte": 146
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1751,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:00.744449+00:00"
+}

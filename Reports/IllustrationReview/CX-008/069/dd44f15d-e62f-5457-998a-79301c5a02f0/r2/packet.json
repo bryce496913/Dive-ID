@@ -1,0 +1,76 @@
+{
+  "speciesId": "dd44f15d-e62f-5457-998a-79301c5a02f0",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/069/dd44f15d-e62f-5457-998a-79301c5a02f0/native.png",
+      "sha256": "71164f8a44f099551dad0de42874b63dc82feb675d7fc52b74b2d29255684dd9",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:23642",
+    "inaturalist:photo:458709349"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMyersina macrostoma (Bigmouth shrimpgoby), dd44f15d-e62f-5457-998a-79301c5a02f0. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Gobiidae (gobies), recorded from the Pacific Ocean. Reaches about 6 cm total length. Recorded at depths of 2–10 m.\n\nG — Biology\nadult. Slim prawn goby with large upturned mouth, gold eye, blue white cheek dash, cream underside and broad brown lateral stripe beneath pale back line. Extremely tall narrow dark first dorsal, separate rounded reticulated second dorsal edged blue. Brown pelvic disc. Golden anal and broad yellow rayed fan tail with blue iridescent membranes. Dorsal fin: 6–7 spines, 10–11 soft rays. Anal fin: 1 spines, 9–10 soft rays. Yellow anal fin. Brown pelvic fins. Yellow tail\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n EDIT last reference only. Close mouth, use a natural gently upsloping jaw extending beneath eye and slender lips, no vertical pout. Make first dorsal a taller narrow dark pennant with smooth edges, about twice body depth. Preserve markings and other fins. Transparent background.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "c8ed04d150266bbe5ae4f06c1e3dbcfc3ecd20cf2a53ffbbc04413653d426e3d",
+  "appearanceSHA256": "63069e4f89760b7528ca7f22bed47155317a60c5d342da1367eebcf165b76476",
+  "identitySHA256": "170a89faf1a16088579ab35ac7e30f54cbc50a26a0b02256292c30a64fc732fc",
+  "promptSHA256": "9f730d8d048bef897f07cc33dec7164676fda253aad9a423cae59a1658b39fd6",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "dd44f15d-e62f-5457-998a-79301c5a02f0",
+    "scientificName": "Myersina macrostoma",
+    "commonName": "Bigmouth shrimpgoby",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slim prawn goby with large upturned mouth, gold eye, blue white cheek dash, cream underside and broad brown lateral stripe beneath pale back line. Extremely tall narrow dark first dorsal, separate rounded reticulated second dorsal edged blue. Brown pelvic disc. Golden anal and broad yellow rayed fan tail with blue iridescent membranes. Dorsal fin: 6–7 spines, 10–11 soft rays. Anal fin: 1 spines, 9–10 soft rays. Yellow anal fin. Brown pelvic fins. Yellow tail",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:23642",
+      "inaturalist:photo:458709349"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/dd44f15d-e62f-5457-998a-79301c5a02f0-inat-458709349.jpg",
+  "photoSHA256": "86f5f8944e872cf107149243ba246684bc4ed36b5599529352846eb485597e9d",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Exaggerated mouth and overly broad first dorsal."
+}

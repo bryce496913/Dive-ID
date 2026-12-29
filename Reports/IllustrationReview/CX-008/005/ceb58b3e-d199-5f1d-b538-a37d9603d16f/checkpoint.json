@@ -1,0 +1,185 @@
+{
+  "id": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "92d681b6d17aa5770f2627d600972ef7b65a6d4ad3137e8d9c41110c319f7d0b",
+      "usage": "standard candidate",
+      "processingID": "7df14f10bfd79ad135be9d8a57cec804ed0281404bf3f2e1fb3aa4c2e9ac3bff",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/005/exports/contract/ceb58b3e-d199-5f1d-b538-a37d9603d16f/7df14f10bfd79ad1/display/ceb58b3e-d199-5f1d-b538-a37d9603d16f-illus-adult-lateral-r1.webp",
+      "bytes": 126788,
+      "size": [
+        1024,
+        566
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "7a63527623cb759858cd2f872363962afbe83d55e4604779092486edce1755c7",
+      "usage": "standard candidate",
+      "processingID": "0a33a1455217179bcd74d34885bcb5d6bc5f08d91aac2f20bc693eb219369fbc",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/005/exports/contract/ceb58b3e-d199-5f1d-b538-a37d9603d16f/0a33a1455217179b/thumbnails/ceb58b3e-d199-5f1d-b538-a37d9603d16f-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12494,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+      "assetID": "illus:ceb58b3e-d199-5f1d-b538-a37d9603d16f:adult:lateral",
+      "scientificName": "Anisotremus virginicus",
+      "commonName": "Porkfish",
+      "master": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/native.png",
+      "nativeSHA256": "09d863b8da9ea6e55bd1241b57dbf0253bf73f1769662e1f2272e3b92ade5826",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Two bands visible. Verify lower end of shoulder band, dorsal count and stripe spacing."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/generation.json",
+      "generationSHA256": "ecad414e1e956fe75b3f1d51c9d3351a40407c254b09421d8dcf8cf0224490c5",
+      "origin": "Reports/IllustrationReview/CX-008/005/ceb58b3e-d199-5f1d-b538-a37d9603d16f/generation.json",
+      "originSHA256": "ecad414e1e956fe75b3f1d51c9d3351a40407c254b09421d8dcf8cf0224490c5"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1809170,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1744,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            30,
+            0
+          ],
+          "occupancy": [
+            0.9830890642615558,
+            1.0
+          ],
+          "centerOffset": [
+            -15.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            110,
+            8,
+            1685,
+            878
+          ],
+          "margins": [
+            110,
+            8,
+            89,
+            9
+          ],
+          "occupancy": [
+            0.8878241262683202,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            10.5,
+            -0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            111,
+            9,
+            1682,
+            876
+          ],
+          "margins": [
+            111,
+            9,
+            92,
+            11
+          ],
+          "occupancy": [
+            0.8855693348365277,
+            0.9774520856820744
+          ],
+          "centerOffset": [
+            9.5,
+            -1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 113,
+      "opaqueEdge": 0,
+      "components": 362,
+      "outsideLargest": 986,
+      "enclosedTransparent": 2929,
+      "faint": 24117,
+      "possibleMatte": 1327
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "005",
+  "processed": "2026-12-27",
+  "scientificReview": "Two bands visible. Verify lower end of shoulder band, dorsal count and stripe spacing.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "ceb58b3e-d199-5f1d-b538-a37d9603d16f",
+    "revision": 1,
+    "text": "Silver porkfish with yellow stripes and fins, a black diagonal band through the eye and a vertical band behind the gill.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "09d863b8da9ea6e55bd1241b57dbf0253bf73f1769662e1f2272e3b92ade5826",
+    "hashes": [
+      "92d681b6d17aa5770f2627d600972ef7b65a6d4ad3137e8d9c41110c319f7d0b",
+      "7a63527623cb759858cd2f872363962afbe83d55e4604779092486edce1755c7"
+    ]
+  }
+}

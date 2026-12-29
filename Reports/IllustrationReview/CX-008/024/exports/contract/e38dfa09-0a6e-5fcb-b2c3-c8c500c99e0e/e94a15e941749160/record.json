@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e",
+    "assetID": "illus:e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e:adult:dorsal",
+    "scientificName": "Aetomylaeus bovinus",
+    "commonName": "Bull ray",
+    "master": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/native.png",
+    "nativeSHA256": "b59b8c9b7e4665304a9d53268c3518b67c5fcd0cfeb4898c72e660bbe9303716",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Whip shorter than disc and bands fewer and more sinuous than observation. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/generation.json",
+    "generationSHA256": "331b3a765d36b1ac14333f4e0584502d301b627b92ea248913afa8771fd3cddd",
+    "origin": "Reports/IllustrationReview/CX-008/024/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e/generation.json",
+    "originSHA256": "331b3a765d36b1ac14333f4e0584502d301b627b92ea248913afa8771fd3cddd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e94a15e94174916080a72706e6913796b94711f39c57b29db41b55d35d0b6d5b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/e38dfa09-0a6e-5fcb-b2c3-c8c500c99e0e-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 8292,
+  "format": "webp",
+  "sha256": "aab5756ee26f2ed66a69eb4a99038b9aad1a8ac3dfc58536227e81be074b4658",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          239,
+          168
+        ],
+        "margins": [
+          18,
+          10,
+          17,
+          11
+        ],
+        "occupancy": [
+          0.86328125,
+          0.88268156424581
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          12,
+          237,
+          166
+        ],
+        "margins": [
+          20,
+          12,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8603351955307262
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          12,
+          237,
+          163
+        ],
+        "margins": [
+          21,
+          12,
+          19,
+          16
+        ],
+        "occupancy": [
+          0.84375,
+          0.8435754189944135
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 11,
+    "enclosedTransparent": 431,
+    "faint": 602,
+    "possibleMatte": 89
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.939,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:38:30.154439+00:00"
+}

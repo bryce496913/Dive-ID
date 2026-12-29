@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f732a274-9cad-53c1-b200-96fb90a9494a",
+    "assetID": "illus:f732a274-9cad-53c1-b200-96fb90a9494a:adult:lateral",
+    "scientificName": "Cephalopholis miniata",
+    "commonName": "Coral hind",
+    "master": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/native.png",
+    "nativeSHA256": "c81aeb0bdba1629de4ebf45e45394734aa7faf40559279a0e6e4bad00ee9eefc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Reject added upward cheek seam while short mouth remains. Retry with descending jaw."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/generation.json",
+    "generationSHA256": "2cc801fc1b9174bd9f2b528e91d2b3a9f6d8eefa09830245d6fbb77bed7080c7",
+    "origin": "Reports/IllustrationReview/CX-008/048/f732a274-9cad-53c1-b200-96fb90a9494a/r2/generation.json",
+    "originSHA256": "2cc801fc1b9174bd9f2b528e91d2b3a9f6d8eefa09830245d6fbb77bed7080c7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7aaa5546bcaa44b5f91cff562090f8dde2994abbcdbd5824e698995d75515c49",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      22,
+      1744,
+      868
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 544,
+  "path": "display/f732a274-9cad-53c1-b200-96fb90a9494a-illus-adult-lateral-r2.webp",
+  "bytes": 114906,
+  "format": "webp",
+  "sha256": "2538f8eab7c60a924582e3ee962492b0a7ecac26935cee6936e49dcd3fa99f43",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          46,
+          979,
+          498
+        ],
+        "margins": [
+          63,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8308823529411765
+        ],
+        "centerOffset": [
+          9.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          65,
+          47,
+          977,
+          494
+        ],
+        "margins": [
+          65,
+          47,
+          47,
+          50
+        ],
+        "occupancy": [
+          0.890625,
+          0.8216911764705882
+        ],
+        "centerOffset": [
+          9.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          66,
+          49,
+          976,
+          494
+        ],
+        "margins": [
+          66,
+          49,
+          48,
+          50
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8180147058823529
+        ],
+        "centerOffset": [
+          9.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 31,
+    "enclosedTransparent": 1949,
+    "faint": 4072,
+    "possibleMatte": 790
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.6601,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:24:42.959593+00:00"
+}

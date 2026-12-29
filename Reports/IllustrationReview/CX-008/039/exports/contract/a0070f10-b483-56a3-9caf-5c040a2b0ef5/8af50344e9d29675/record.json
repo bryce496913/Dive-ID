@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a0070f10-b483-56a3-9caf-5c040a2b0ef5",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a0070f10-b483-56a3-9caf-5c040a2b0ef5",
+    "assetID": "illus:a0070f10-b483-56a3-9caf-5c040a2b0ef5:adult:lateral",
+    "scientificName": "Doratonotus megalepis",
+    "commonName": "Dwarf wrasse",
+    "master": "Reports/IllustrationReview/CX-008/039/a0070f10-b483-56a3-9caf-5c040a2b0ef5/native.png",
+    "nativeSHA256": "63f6ff91a001b85b1548d791197f9f9f6ece813e74df902ec6f7cf8c03024e94",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify crest width and fin counts. Mottling stronger than in archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/039/a0070f10-b483-56a3-9caf-5c040a2b0ef5/generation.json",
+    "generationSHA256": "bf038eb99db46a668f09057d3052fc12f1243b09f7ec88961ce340227ad687bb",
+    "origin": "Reports/IllustrationReview/CX-008/039/a0070f10-b483-56a3-9caf-5c040a2b0ef5/generation.json",
+    "originSHA256": "bf038eb99db46a668f09057d3052fc12f1243b09f7ec88961ce340227ad687bb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8af50344e9d296759c5417d3802c397d8ba76db8b8bceeaa33ff8bf617e2b709",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/a0070f10-b483-56a3-9caf-5c040a2b0ef5-illus-adult-lateral-r1.webp",
+  "bytes": 148960,
+  "format": "webp",
+  "sha256": "d88ee32214f711b34431f2a7c6ee0988969ef365adba1a0aef4cd425bbc0fdb9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          56,
+          967,
+          501
+        ],
+        "margins": [
+          59,
+          56,
+          57,
+          57
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7974910394265233
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          60,
+          56,
+          966,
+          501
+        ],
+        "margins": [
+          60,
+          56,
+          58,
+          57
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7974910394265233
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 795,
+    "outsideLargest": 9161,
+    "enclosedTransparent": 2872,
+    "faint": 15172,
+    "possibleMatte": 10496
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1363,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:12:05.944152+00:00"
+}

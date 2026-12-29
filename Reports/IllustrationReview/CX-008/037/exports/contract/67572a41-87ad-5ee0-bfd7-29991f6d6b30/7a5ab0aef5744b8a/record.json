@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "67572a41-87ad-5ee0-bfd7-29991f6d6b30",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "67572a41-87ad-5ee0-bfd7-29991f6d6b30",
+    "assetID": "illus:67572a41-87ad-5ee0-bfd7-29991f6d6b30:adult:lateral",
+    "scientificName": "Chlorurus microrhinos",
+    "commonName": "Pacific steephead parrotfish",
+    "master": "Reports/IllustrationReview/CX-008/037/67572a41-87ad-5ee0-bfd7-29991f6d6b30/r2/native.png",
+    "nativeSHA256": "75b119e1c79230a1fd6aa99d110b98ddff90b6470d5745222b193f91a0c9ee7e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Smooth edge now visible instead of separate rounded teeth. Confirm dental exposure, cheek stripe length and adult colour phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/037/67572a41-87ad-5ee0-bfd7-29991f6d6b30/r2/generation.json",
+    "generationSHA256": "72c6bfb16c897ef65fdf23c430a5bb20f6444034fd8dd6b40f1087c8f0cbdd31",
+    "origin": "Reports/IllustrationReview/CX-008/037/67572a41-87ad-5ee0-bfd7-29991f6d6b30/r2/generation.json",
+    "originSHA256": "72c6bfb16c897ef65fdf23c430a5bb20f6444034fd8dd6b40f1087c8f0cbdd31"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7a5ab0aef5744b8a4bcde1d58628b80a4cb170b49e27e0cba3e763273ec00c50",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1740,
+      861
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/67572a41-87ad-5ee0-bfd7-29991f6d6b30-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12164,
+  "format": "webp",
+  "sha256": "278dcbbfb6522062fcb68c74df37570822c6e46309a38c2c4c2e1477d18d587d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          246,
+          126
+        ],
+        "margins": [
+          15,
+          12,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8382352941176471
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          14,
+          244,
+          124
+        ],
+        "margins": [
+          17,
+          14,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8088235294117647
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          244,
+          124
+        ],
+        "margins": [
+          18,
+          15,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8014705882352942
+        ],
+        "centerOffset": [
+          3.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 9,
+    "enclosedTransparent": 463,
+    "faint": 638,
+    "possibleMatte": 91
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7556,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:33:39.071419+00:00"
+}

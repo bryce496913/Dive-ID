@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e93a9730-56aa-51a4-84b9-f0a6fa221a3c",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e93a9730-56aa-51a4-84b9-f0a6fa221a3c",
+    "assetID": "illus:e93a9730-56aa-51a4-84b9-f0a6fa221a3c:adult:lateral",
+    "scientificName": "Cirrhilabrus laboutei",
+    "commonName": "Laboute's wrasse",
+    "master": "Reports/IllustrationReview/CX-008/038/e93a9730-56aa-51a4-84b9-f0a6fa221a3c/native.png",
+    "nativeSHA256": "07a09bb149e48a02a3ea340294cb80b030397c8d3ad4abe72857b376fec0c522",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Upper stripes stop too early against archived lateral view. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/e93a9730-56aa-51a4-84b9-f0a6fa221a3c/generation.json",
+    "generationSHA256": "5a747e4cb12f9c3eb016935c50078109f3eede680e9809c4c50cae0d18e356f6",
+    "origin": "Reports/IllustrationReview/CX-008/038/e93a9730-56aa-51a4-84b9-f0a6fa221a3c/generation.json",
+    "originSHA256": "5a747e4cb12f9c3eb016935c50078109f3eede680e9809c4c50cae0d18e356f6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c73e7043401e54e60cef1b9d5fce25c91f5602c59df687114391ff3547389448",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      18,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 556,
+  "path": "display/e93a9730-56aa-51a4-84b9-f0a6fa221a3c-illus-adult-lateral-r1.webp",
+  "bytes": 119534,
+  "format": "webp",
+  "sha256": "1aa5e5aa02f7604038c7e119d9179d9951e3e66a9882631b15fe3e28100fadc1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          65,
+          47,
+          979,
+          501
+        ],
+        "margins": [
+          65,
+          47,
+          45,
+          55
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8165467625899281
+        ],
+        "centerOffset": [
+          10.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          67,
+          88,
+          977,
+          463
+        ],
+        "margins": [
+          67,
+          88,
+          47,
+          93
+        ],
+        "occupancy": [
+          0.888671875,
+          0.6744604316546763
+        ],
+        "centerOffset": [
+          10.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          89,
+          976,
+          462
+        ],
+        "margins": [
+          68,
+          89,
+          48,
+          94
+        ],
+        "occupancy": [
+          0.88671875,
+          0.670863309352518
+        ],
+        "centerOffset": [
+          10.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 121,
+    "outsideLargest": 267,
+    "enclosedTransparent": 2112,
+    "faint": 6166,
+    "possibleMatte": 2243
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4433,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:48.165848+00:00"
+}

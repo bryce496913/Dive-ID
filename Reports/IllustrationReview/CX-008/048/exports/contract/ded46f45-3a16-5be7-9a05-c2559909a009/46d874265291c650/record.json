@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ded46f45-3a16-5be7-9a05-c2559909a009",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ded46f45-3a16-5be7-9a05-c2559909a009",
+    "assetID": "illus:ded46f45-3a16-5be7-9a05-c2559909a009:adult:lateral",
+    "scientificName": "Dermatolepis dermatolepis",
+    "commonName": "Leather bass",
+    "master": "Reports/IllustrationReview/CX-008/048/ded46f45-3a16-5be7-9a05-c2559909a009/native.png",
+    "nativeSHA256": "51886bc3bf1c55f0b42e18afd0d3e147e7d08618108b3a04c524a02bb0418ba9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check flank bar contrast, dorsal spines and extent of yellow edging under neutral light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/ded46f45-3a16-5be7-9a05-c2559909a009/generation.json",
+    "generationSHA256": "cb1492173e34e4c253e93f8ed0692fe460ea610f5f65d03eb9f0353751e5495a",
+    "origin": "Reports/IllustrationReview/CX-008/048/ded46f45-3a16-5be7-9a05-c2559909a009/generation.json",
+    "originSHA256": "cb1492173e34e4c253e93f8ed0692fe460ea610f5f65d03eb9f0353751e5495a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "46d874265291c65089a4a7d0e8b9e906721a1eff48df658e89dadfc14a0b08f0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/ded46f45-3a16-5be7-9a05-c2559909a009-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13322,
+  "format": "webp",
+  "sha256": "d9d272c9dd805ad517c868cbe7d18ab83f93ac124b642e836ab4ad74bc33bf98",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8273381294964028
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          14,
+          241,
+          125
+        ],
+        "margins": [
+          15,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          16,
+          15,
+          240,
+          124
+        ],
+        "margins": [
+          16,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 42,
+    "outsideLargest": 166,
+    "enclosedTransparent": 432,
+    "faint": 774,
+    "possibleMatte": 255
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2713,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:23:53.698677+00:00"
+}

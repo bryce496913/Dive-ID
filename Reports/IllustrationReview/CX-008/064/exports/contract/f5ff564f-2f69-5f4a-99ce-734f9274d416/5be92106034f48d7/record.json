@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f5ff564f-2f69-5f4a-99ce-734f9274d416",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f5ff564f-2f69-5f4a-99ce-734f9274d416",
+    "assetID": "illus:f5ff564f-2f69-5f4a-99ce-734f9274d416:adult:lateral",
+    "scientificName": "Asterropteryx semipunctata",
+    "commonName": "Starry goby",
+    "master": "Reports/IllustrationReview/CX-008/064/f5ff564f-2f69-5f4a-99ce-734f9274d416/native.png",
+    "nativeSHA256": "b4798d293a59d2f2f8237b480e0a5e7d384fdc54f390cb963dab0c11d802b7b9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bright blue intensity and oversized pelvic outline against spread fins. Tail dash orientation uncertain."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/064/f5ff564f-2f69-5f4a-99ce-734f9274d416/generation.json",
+    "generationSHA256": "daa84a799c16ef74d6e0d9900ca8877f449a080d9098f27be631470224e4216f",
+    "origin": "Reports/IllustrationReview/CX-008/064/f5ff564f-2f69-5f4a-99ce-734f9274d416/generation.json",
+    "originSHA256": "daa84a799c16ef74d6e0d9900ca8877f449a080d9098f27be631470224e4216f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5be92106034f48d7b15ec59f89f15a495e28800236c768c0183b82f55bec01a7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/f5ff564f-2f69-5f4a-99ce-734f9274d416-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12362,
+  "format": "webp",
+  "sha256": "231737e4e8e00a31fa8097b7461d94fdcb901741b540ad951d0211ea0f155d53",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          243,
+          125
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          19,
+          241,
+          111
+        ],
+        "margins": [
+          18,
+          19,
+          15,
+          27
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          1.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          20,
+          240,
+          110
+        ],
+        "margins": [
+          19,
+          20,
+          16,
+          28
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6521739130434783
+        ],
+        "centerOffset": [
+          1.5,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 80,
+    "enclosedTransparent": 445,
+    "faint": 716,
+    "possibleMatte": 180
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.6108,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:07:11.963150+00:00"
+}

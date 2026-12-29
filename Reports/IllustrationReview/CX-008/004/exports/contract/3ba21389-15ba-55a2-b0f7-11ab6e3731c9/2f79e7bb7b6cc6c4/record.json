@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3ba21389-15ba-55a2-b0f7-11ab6e3731c9",
+    "assetID": "illus:3ba21389-15ba-55a2-b0f7-11ab6e3731c9:adult:lateral",
+    "scientificName": "Ostorhinchus nigrofasciatus",
+    "commonName": "Blackstripe cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/native.png",
+    "nativeSHA256": "585cf4cdd3477fa001a6cc8096a780f91e392ec9fbf6c7f893c99053ae0b966c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Broad dark bands present. Verify lower stripe count and pink fin intensity against taeniophorus."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/generation.json",
+    "generationSHA256": "2d5f50796d7955d4fab3105c9d5f9c4f65060117b174b2e102fc791897da6ac0",
+    "origin": "Reports/IllustrationReview/CX-008/004/3ba21389-15ba-55a2-b0f7-11ab6e3731c9/generation.json",
+    "originSHA256": "2d5f50796d7955d4fab3105c9d5f9c4f65060117b174b2e102fc791897da6ac0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2f79e7bb7b6cc6c4a5547431c8a8c30b9236bfacd323d236f94d2c851edff8c8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1738,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/3ba21389-15ba-55a2-b0f7-11ab6e3731c9-illus-adult-lateral-r1.webp",
+  "bytes": 126624,
+  "format": "webp",
+  "sha256": "d0f53a399f21e128c3f7b78b344128a44cecf7ed1590747f95a0d8e725930a86",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          54,
+          970,
+          512
+        ],
+        "margins": [
+          74,
+          54,
+          54,
+          51
+        ],
+        "occupancy": [
+          0.875,
+          0.8134991119005328
+        ],
+        "centerOffset": [
+          10.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          56,
+          969,
+          511
+        ],
+        "margins": [
+          74,
+          56,
+          55,
+          52
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.8081705150976909
+        ],
+        "centerOffset": [
+          9.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 215,
+    "outsideLargest": 870,
+    "enclosedTransparent": 2313,
+    "faint": 8754,
+    "possibleMatte": 5337
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2322,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:44:58.243734+00:00"
+}

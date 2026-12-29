@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6c672fd1-c330-554c-b935-6273d242174f",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c672fd1-c330-554c-b935-6273d242174f",
+    "assetID": "illus:6c672fd1-c330-554c-b935-6273d242174f:adult:lateral",
+    "scientificName": "Paracheilinus filamentosus",
+    "commonName": "Filamentous wrasse",
+    "master": "Reports/IllustrationReview/CX-008/043/6c672fd1-c330-554c-b935-6273d242174f/native.png",
+    "nativeSHA256": "c4f2fd04e374a6cce308e3403dcbe73f3f0a52f3bbcd5e80c9f086a5582c446e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail extension length, filament count and gold saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/6c672fd1-c330-554c-b935-6273d242174f/generation.json",
+    "generationSHA256": "bf511c76eb8be8b49d2254a609e1a84de81671a96d0bb40ce7f4c73683f5a746",
+    "origin": "Reports/IllustrationReview/CX-008/043/6c672fd1-c330-554c-b935-6273d242174f/generation.json",
+    "originSHA256": "bf511c76eb8be8b49d2254a609e1a84de81671a96d0bb40ce7f4c73683f5a746"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0393336430f629cd247374f6ec8814c1f7849dbdf60112a88c1bd2717d429406",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      17,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 406,
+  "path": "display/6c672fd1-c330-554c-b935-6273d242174f-illus-adult-lateral-r1.webp",
+  "bytes": 99250,
+  "format": "webp",
+  "sha256": "0548d0429b76c06c36c7b6c3efd21627ab6d07f8655a5261a29038c9305e946c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          46,
+          973,
+          354
+        ],
+        "margins": [
+          47,
+          46,
+          51,
+          52
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7586206896551724
+        ],
+        "centerOffset": [
+          -2.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          58,
+          966,
+          343
+        ],
+        "margins": [
+          66,
+          58,
+          58,
+          63
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7019704433497537
+        ],
+        "centerOffset": [
+          4.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          66,
+          59,
+          962,
+          342
+        ],
+        "margins": [
+          66,
+          59,
+          62,
+          64
+        ],
+        "occupancy": [
+          0.875,
+          0.6970443349753694
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 382,
+    "outsideLargest": 3752,
+    "enclosedTransparent": 6851,
+    "faint": 16056,
+    "possibleMatte": 4182
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.8807,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:40:28.187314+00:00"
+}

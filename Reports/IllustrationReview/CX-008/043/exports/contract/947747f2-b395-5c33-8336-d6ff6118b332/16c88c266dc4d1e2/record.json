@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "947747f2-b395-5c33-8336-d6ff6118b332",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "947747f2-b395-5c33-8336-d6ff6118b332",
+    "assetID": "illus:947747f2-b395-5c33-8336-d6ff6118b332:adult:lateral",
+    "scientificName": "Pseudocheilinus hexataenia",
+    "commonName": "Sixline wrasse",
+    "master": "Reports/IllustrationReview/CX-008/043/947747f2-b395-5c33-8336-d6ff6118b332/r2/native.png",
+    "nativeSHA256": "46a00c2a0d728a03f46cb7f188dade04a7e4592944905fd15e4c9158dc39474f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six stripes visible behind pectoral, eye lines and tail spot retained. Verify lower stripe spacing and dorsal counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/947747f2-b395-5c33-8336-d6ff6118b332/r2/generation.json",
+    "generationSHA256": "5dfe1d06aebccd33076d7be54268917c3887a99d679b7f76b831e4f86cb506a9",
+    "origin": "Reports/IllustrationReview/CX-008/043/947747f2-b395-5c33-8336-d6ff6118b332/r2/generation.json",
+    "originSHA256": "5dfe1d06aebccd33076d7be54268917c3887a99d679b7f76b831e4f86cb506a9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "16c88c266dc4d1e2217f421b9f2ea9153f5bbc0326e14053999b4addc539853b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      40,
+      17,
+      1745,
+      861
+    ],
+    "pad": 84
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/947747f2-b395-5c33-8336-d6ff6118b332-illus-adult-lateral-r2.webp",
+  "bytes": 122456,
+  "format": "webp",
+  "sha256": "46007e21f826aa5c2ce94e5d66a937b75f3727620663c93b8fde1f2237333fe4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          47,
+          979,
+          503
+        ],
+        "margins": [
+          45,
+          47,
+          45,
+          50
+        ],
+        "occupancy": [
+          0.912109375,
+          0.8245931283905967
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          77,
+          977,
+          485
+        ],
+        "margins": [
+          47,
+          77,
+          47,
+          68
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7377938517179023
+        ],
+        "centerOffset": [
+          0.0,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          47,
+          78,
+          976,
+          485
+        ],
+        "margins": [
+          47,
+          78,
+          48,
+          68
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7359855334538878
+        ],
+        "centerOffset": [
+          -0.5,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 40,
+    "outsideLargest": 98,
+    "enclosedTransparent": 2042,
+    "faint": 4392,
+    "possibleMatte": 695
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9394,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:41:14.270326+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+    "assetID": "illus:7185ade9-5a22-59e8-926a-016eb22ba6d2:adult:lateral",
+    "scientificName": "Aethaloperca rogaa",
+    "commonName": "Redmouth grouper",
+    "master": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/native.png",
+    "nativeSHA256": "9400f69d668710e04181583a528eced4bad11f83e4ec994d9e212dea84951cf3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pale flank and lips closer to observed light phase. Check jaw endpoint below eye, facial patch density and dorsal spine count before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/generation.json",
+    "generationSHA256": "8d41aa1efb6bc87418f4d592542fdb59f297b3bbe9e40e5d631967bed05c32b7",
+    "origin": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/r2/generation.json",
+    "originSHA256": "8d41aa1efb6bc87418f4d592542fdb59f297b3bbe9e40e5d631967bed05c32b7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f8906b5f7928bf87e54b881cbad4745644c687d4d2e81e3ce202cbf0e6ac2778",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      2,
+      13,
+      1745,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/7185ade9-5a22-59e8-926a-016eb22ba6d2-illus-adult-lateral-r2.webp",
+  "bytes": 129942,
+  "format": "webp",
+  "sha256": "69ae64b012b02607954f0c4fac76b23b2fc69157fb5bbeec27fbac6032b1ec27",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          45,
+          978,
+          513
+        ],
+        "margins": [
+          63,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.8372093023255814
+        ],
+        "centerOffset": [
+          8.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          65,
+          47,
+          976,
+          510
+        ],
+        "margins": [
+          65,
+          47,
+          48,
+          49
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.8282647584973166
+        ],
+        "centerOffset": [
+          8.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          65,
+          48,
+          975,
+          509
+        ],
+        "margins": [
+          65,
+          48,
+          49,
+          50
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8246869409660107
+        ],
+        "centerOffset": [
+          8.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 42,
+    "outsideLargest": 78,
+    "enclosedTransparent": 2161,
+    "faint": 4392,
+    "possibleMatte": 1517
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2638,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:17:47.061329+00:00"
+}

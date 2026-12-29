@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2c426ac4-f06c-56c5-935f-7c7192003163",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2c426ac4-f06c-56c5-935f-7c7192003163",
+    "assetID": "illus:2c426ac4-f06c-56c5-935f-7c7192003163:adult:lateral",
+    "scientificName": "Pentapodus trivittatus",
+    "commonName": "Three-striped whiptail",
+    "master": "Reports/IllustrationReview/CX-008/009/2c426ac4-f06c-56c5-935f-7c7192003163/native.png",
+    "nativeSHA256": "ebb05707e16726fa2e4712c601185610ffa30c2edb32c687c28ad62cc44df039",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check band contrast and relative body depth against daylight adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/2c426ac4-f06c-56c5-935f-7c7192003163/generation.json",
+    "generationSHA256": "7780a3b1611ce31cfa935a8c255dee88034bbe49507cdbd89221b3ce07f538bc",
+    "origin": "Reports/IllustrationReview/CX-008/009/2c426ac4-f06c-56c5-935f-7c7192003163/generation.json",
+    "originSHA256": "7780a3b1611ce31cfa935a8c255dee88034bbe49507cdbd89221b3ce07f538bc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8962250559fc6d3a2a46bba99f51287a08d0f778c66840abc8356a63a962fc50",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/2c426ac4-f06c-56c5-935f-7c7192003163-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16258,
+  "format": "webp",
+  "sha256": "bdec2c2d0de9df3eadf082065d29b3a6ecbd5cf9234780ae645ec455f950bf13",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          11,
+          245,
+          129
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          20,
+          243,
+          124
+        ],
+        "margins": [
+          15,
+          20,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          21,
+          242,
+          122
+        ],
+        "margins": [
+          16,
+          21,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 233,
+    "enclosedTransparent": 598,
+    "faint": 7494,
+    "possibleMatte": 4510
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7155,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:41:01.984630+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4b05fc3c-d823-5319-91f3-401e063c07c9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b05fc3c-d823-5319-91f3-401e063c07c9",
+    "assetID": "illus:4b05fc3c-d823-5319-91f3-401e063c07c9:adult:lateral",
+    "scientificName": "Pycnochromis retrofasciatus",
+    "commonName": "Black-bar chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/4b05fc3c-d823-5319-91f3-401e063c07c9/native.png",
+    "nativeSHA256": "45043d686b6f34f3929262dcebc454e3cf8b182f9487f76d45d539ed73e1ddcb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bar continuous. Confirm width and distance to tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/4b05fc3c-d823-5319-91f3-401e063c07c9/generation.json",
+    "generationSHA256": "ed61e6626baf3614bcf346eab373d901f487038217230d521a7bc0737aa72956",
+    "origin": "Reports/IllustrationReview/CX-008/020/4b05fc3c-d823-5319-91f3-401e063c07c9/generation.json",
+    "originSHA256": "ed61e6626baf3614bcf346eab373d901f487038217230d521a7bc0737aa72956"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "af7e889e477e6ff475817bdde653b80a6c88ab51151fb5c3f7c6bfb70f50da85",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/4b05fc3c-d823-5319-91f3-401e063c07c9-illus-adult-lateral-r1.webp",
+  "bytes": 152246,
+  "format": "webp",
+  "sha256": "0a973a4a0e260e289766982a8a07096fe363c3a60eacebde85356d1133d57428",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          89,
+          84,
+          936,
+          621
+        ],
+        "margins": [
+          89,
+          84,
+          88,
+          93
+        ],
+        "occupancy": [
+          0.8271484375,
+          0.7521008403361344
+        ],
+        "centerOffset": [
+          0.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          90,
+          85,
+          935,
+          620
+        ],
+        "margins": [
+          90,
+          85,
+          89,
+          94
+        ],
+        "occupancy": [
+          0.8251953125,
+          0.7492997198879552
+        ],
+        "centerOffset": [
+          0.5,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 865,
+    "outsideLargest": 6864,
+    "enclosedTransparent": 4326,
+    "faint": 27889,
+    "possibleMatte": 21935
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2819,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:20:30.922913+00:00"
+}

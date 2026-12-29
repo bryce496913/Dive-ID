@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7ddc13bb-135a-5678-a105-67e3ceb4120f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7ddc13bb-135a-5678-a105-67e3ceb4120f",
+    "assetID": "illus:7ddc13bb-135a-5678-a105-67e3ceb4120f:adult:lateral",
+    "scientificName": "Amblyglyphidodon curacao",
+    "commonName": "Staghorn damselfish",
+    "master": "Reports/IllustrationReview/CX-008/011/7ddc13bb-135a-5678-a105-67e3ceb4120f/native.png",
+    "nativeSHA256": "fd916b5d028a7119c19362b2651125d9fd83d2123f96a0550bf109cc9ff6b944",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify green saturation, broken edges of bars and tail base against neutral light photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/7ddc13bb-135a-5678-a105-67e3ceb4120f/generation.json",
+    "generationSHA256": "71ef4a897b594f11bc4adaeeb5f904f4ef6dd4447b8ca7a4ac2906f6a68678e4",
+    "origin": "Reports/IllustrationReview/CX-008/011/7ddc13bb-135a-5678-a105-67e3ceb4120f/generation.json",
+    "originSHA256": "71ef4a897b594f11bc4adaeeb5f904f4ef6dd4447b8ca7a4ac2906f6a68678e4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c2f3bba253d3f00e95106e7ad51ea624ae0eac6f08895fa3f104960c22ebf2fd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/7ddc13bb-135a-5678-a105-67e3ceb4120f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14274,
+  "format": "webp",
+  "sha256": "2e0d2f2c7235b3bb1a40e86e01fddc17c63a9fdba215dbbd6b00b213a1cff470",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          14,
+          240,
+          166
+        ],
+        "margins": [
+          14,
+          14,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8444444444444444
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          18,
+          238,
+          164
+        ],
+        "margins": [
+          23,
+          18,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8111111111111111
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          19,
+          237,
+          163
+        ],
+        "margins": [
+          24,
+          19,
+          19,
+          17
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 77,
+    "enclosedTransparent": 545,
+    "faint": 883,
+    "possibleMatte": 406
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8791,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:55:00.379985+00:00"
+}

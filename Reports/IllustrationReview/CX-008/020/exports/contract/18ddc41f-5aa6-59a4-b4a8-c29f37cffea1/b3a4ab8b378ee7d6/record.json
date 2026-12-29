@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "18ddc41f-5aa6-59a4-b4a8-c29f37cffea1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "18ddc41f-5aa6-59a4-b4a8-c29f37cffea1",
+    "assetID": "illus:18ddc41f-5aa6-59a4-b4a8-c29f37cffea1:adult:lateral",
+    "scientificName": "Stegastes adustus",
+    "commonName": "Dusky damselfish",
+    "master": "Reports/IllustrationReview/CX-008/020/18ddc41f-5aa6-59a4-b4a8-c29f37cffea1/native.png",
+    "nativeSHA256": "3e2586db3db107ea09f6c85a5974224e0224e227e0848d313eefb5a72fba1db4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Scale rows clear. Check colour against live underwater examples."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/18ddc41f-5aa6-59a4-b4a8-c29f37cffea1/generation.json",
+    "generationSHA256": "87f87326b932f73e64ee613e1b6fa6866073c465a509dcbe2758adac6436766d",
+    "origin": "Reports/IllustrationReview/CX-008/020/18ddc41f-5aa6-59a4-b4a8-c29f37cffea1/generation.json",
+    "originSHA256": "87f87326b932f73e64ee613e1b6fa6866073c465a509dcbe2758adac6436766d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b3a4ab8b378ee7d6365c9047129670670d8a7d101744c6ca2d4278c55a8964f4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1518,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/18ddc41f-5aa6-59a4-b4a8-c29f37cffea1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14134,
+  "format": "webp",
+  "sha256": "61286ba526ac18eedb38707067f7983a24f37633f8eca831332897265e43ade0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          244,
+          169
+        ],
+        "margins": [
+          17,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8777777777777778
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          20,
+          242,
+          151
+        ],
+        "margins": [
+          19,
+          20,
+          14,
+          29
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7277777777777777
+        ],
+        "centerOffset": [
+          2.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          21,
+          241,
+          151
+        ],
+        "margins": [
+          19,
+          21,
+          15,
+          29
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7222222222222222
+        ],
+        "centerOffset": [
+          2.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 82,
+    "enclosedTransparent": 489,
+    "faint": 789,
+    "possibleMatte": 271
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2859,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:20:31.707875+00:00"
+}

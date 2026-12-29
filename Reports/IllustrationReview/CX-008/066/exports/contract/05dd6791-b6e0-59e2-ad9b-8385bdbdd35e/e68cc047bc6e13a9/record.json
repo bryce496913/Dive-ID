@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "05dd6791-b6e0-59e2-ad9b-8385bdbdd35e",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "05dd6791-b6e0-59e2-ad9b-8385bdbdd35e",
+    "assetID": "illus:05dd6791-b6e0-59e2-ad9b-8385bdbdd35e:adult:lateral",
+    "scientificName": "Elacatinus oceanops",
+    "commonName": "Neon goby",
+    "master": "Reports/IllustrationReview/CX-008/066/05dd6791-b6e0-59e2-ad9b-8385bdbdd35e/native.png",
+    "nativeSHA256": "8d9f433e5803c85cab95340f81972c0cc6fc0a0ae850354adc2cdec81996046c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Blue extends to snout unlike sharknose. Review stripe width and dorsal ray counts with closer reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/066/05dd6791-b6e0-59e2-ad9b-8385bdbdd35e/generation.json",
+    "generationSHA256": "e43b89598bb1dad677c5fd818b1f2488b6da6f6fd008be1cba54b7e3c2ea84f9",
+    "origin": "Reports/IllustrationReview/CX-008/066/05dd6791-b6e0-59e2-ad9b-8385bdbdd35e/generation.json",
+    "originSHA256": "e43b89598bb1dad677c5fd818b1f2488b6da6f6fd008be1cba54b7e3c2ea84f9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e68cc047bc6e13a9dc537b81ccb32c4297711be545a9af962267861d340fdfa2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2166,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 400,
+  "path": "display/05dd6791-b6e0-59e2-ad9b-8385bdbdd35e-illus-adult-lateral-r1.webp",
+  "bytes": 68306,
+  "format": "webp",
+  "sha256": "f9fb4fceb10592b091dcf168e59dbbb49a255ec7fc07507cb6ca6c3dae44d227",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          68,
+          50,
+          972,
+          344
+        ],
+        "margins": [
+          68,
+          50,
+          52,
+          56
+        ],
+        "occupancy": [
+          0.8828125,
+          0.735
+        ],
+        "centerOffset": [
+          8.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          71,
+          81,
+          955,
+          305
+        ],
+        "margins": [
+          71,
+          81,
+          69,
+          95
+        ],
+        "occupancy": [
+          0.86328125,
+          0.56
+        ],
+        "centerOffset": [
+          1.0,
+          -7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          82,
+          954,
+          304
+        ],
+        "margins": [
+          71,
+          82,
+          70,
+          96
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.555
+        ],
+        "centerOffset": [
+          0.5,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 43,
+    "outsideLargest": 133,
+    "enclosedTransparent": 1662,
+    "faint": 4225,
+    "possibleMatte": 2658
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3196,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:18:55.654205+00:00"
+}

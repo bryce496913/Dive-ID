@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3",
+    "assetID": "illus:d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3:adult:lateral",
+    "scientificName": "Chrysiptera biocellata",
+    "commonName": "Twinspot damselfish",
+    "master": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/native.png",
+    "nativeSHA256": "ca0116fe8b24caed91def46af54069222ed8b9d07921d2c000305a3104ef0869",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm lower spot height, blue rim and transition at pale bar."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/generation.json",
+    "generationSHA256": "3f100a7b8f7ef92e9cccffebeb02af2607c37f82ed5905427b35f1f6395ce319",
+    "origin": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/generation.json",
+    "originSHA256": "3f100a7b8f7ef92e9cccffebeb02af2607c37f82ed5905427b35f1f6395ce319"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "eac3cc72fc672a27cd0fa79c1ebd99e3bedfe7ad5d5204adc1ed290f9c871df7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3-illus-adult-lateral-r1.webp",
+  "bytes": 133720,
+  "format": "webp",
+  "sha256": "d7790a84c936b05e7a3037ca2a5bbe45018ae0b945c5e2cc4b31200342e4d58c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          505
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8312159709618875
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          54,
+          971,
+          493
+        ],
+        "margins": [
+          70,
+          54,
+          53,
+          58
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7967332123411979
+        ],
+        "centerOffset": [
+          8.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          55,
+          970,
+          492
+        ],
+        "margins": [
+          70,
+          55,
+          54,
+          59
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7931034482758621
+        ],
+        "centerOffset": [
+          8.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 172,
+    "outsideLargest": 652,
+    "enclosedTransparent": 2044,
+    "faint": 7663,
+    "possibleMatte": 3591
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1744,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:12.470245+00:00"
+}

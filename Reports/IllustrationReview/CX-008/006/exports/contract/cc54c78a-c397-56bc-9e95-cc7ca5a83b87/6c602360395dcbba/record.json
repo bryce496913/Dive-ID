@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "cc54c78a-c397-56bc-9e95-cc7ca5a83b87",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cc54c78a-c397-56bc-9e95-cc7ca5a83b87",
+    "assetID": "illus:cc54c78a-c397-56bc-9e95-cc7ca5a83b87:adult:lateral",
+    "scientificName": "Haemulon sciurus",
+    "commonName": "Bluestriped grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/native.png",
+    "nativeSHA256": "02137450227f12b4e27eaaa173c87073ec041e9a562161b4a231086b37864210",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe contrast reads well. Dorsal looks more yellow than dark. Resolve conflicting dorsal flags before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/generation.json",
+    "generationSHA256": "ed2669770055584486f7d1754df7f7f717903d0ab60f12be1529169ca21c17ac",
+    "origin": "Reports/IllustrationReview/CX-008/006/cc54c78a-c397-56bc-9e95-cc7ca5a83b87/generation.json",
+    "originSHA256": "ed2669770055584486f7d1754df7f7f717903d0ab60f12be1529169ca21c17ac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6c602360395dcbbac945ac9a0e152ebd616f4976d8a4f05b7c8f1c552333c036",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/cc54c78a-c397-56bc-9e95-cc7ca5a83b87-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13780,
+  "format": "webp",
+  "sha256": "5608edb93e9379f444aa2a6129ad53ecd7eaff733fecf89624741dcced249cb9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          246,
+          130
+        ],
+        "margins": [
+          15,
+          11,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.90234375,
+          0.85
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          14,
+          244,
+          128
+        ],
+        "margins": [
+          17,
+          14,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          15,
+          244,
+          127
+        ],
+        "margins": [
+          17,
+          15,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 155,
+    "enclosedTransparent": 518,
+    "faint": 875,
+    "possibleMatte": 268
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 15.5671,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:21:55.943423+00:00"
+}

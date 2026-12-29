@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "04860d3c-3926-541d-90b3-16bb6a8d4b82",
+    "assetID": "illus:04860d3c-3926-541d-90b3-16bb6a8d4b82:adult:lateral",
+    "scientificName": "Mulloidichthys martinicus",
+    "commonName": "Yellow goatfish",
+    "master": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/native.png",
+    "nativeSHA256": "d3ffb5e3e7c2757e86bb2bb92cf561bd6ad0889f012cdd28f8f80d3d4d26d0e8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Two dorsal fins present. Folded barbels merge in profile. Verify stripe width and colour compared with vanicolensis."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/generation.json",
+    "generationSHA256": "23d3e69f56f62d6090146d38b17b99cc375fc6caddfd6edc78bbfc8cfdef951c",
+    "origin": "Reports/IllustrationReview/CX-008/007/04860d3c-3926-541d-90b3-16bb6a8d4b82/generation.json",
+    "originSHA256": "23d3e69f56f62d6090146d38b17b99cc375fc6caddfd6edc78bbfc8cfdef951c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "144f501496ddad8f2f0b559ff6f58066ff8f370675a999d3861905bbf9186dec",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      18,
+      2154,
+      711
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 98,
+  "path": "thumbnails/04860d3c-3926-541d-90b3-16bb6a8d4b82-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9360,
+  "format": "webp",
+  "sha256": "0a03ccca342ff032f13bfb43c56d09e4da67e11e6920a0548706f88752d8b69f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          10,
+          245,
+          88
+        ],
+        "margins": [
+          17,
+          10,
+          11,
+          10
+        ],
+        "occupancy": [
+          0.890625,
+          0.7959183673469388
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          11,
+          243,
+          86
+        ],
+        "margins": [
+          19,
+          11,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.7653061224489796
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          13,
+          242,
+          86
+        ],
+        "margins": [
+          20,
+          13,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7448979591836735
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 4,
+    "enclosedTransparent": 400,
+    "faint": 638,
+    "possibleMatte": 117
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9318,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:08.795002+00:00"
+}

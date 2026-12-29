@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3",
+    "assetID": "illus:fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3:adult:lateral",
+    "scientificName": "Centrophorus moluccensis",
+    "commonName": "Smallfin gulper shark",
+    "master": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/native.png",
+    "nativeSHA256": "7631b84533d9bd7bfe3737be78297d316a3ab87083682549d09961898a0360b7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Anal removed, two dorsal spines and five slits retained. Verify pectoral shape and relative dorsal heights."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/generation.json",
+    "generationSHA256": "fa5e335b207b2fb446b83030c7416159d41adf80c5efa60c61d175c8522ed443",
+    "origin": "Reports/IllustrationReview/CX-008/022/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3/r2/generation.json",
+    "originSHA256": "fa5e335b207b2fb446b83030c7416159d41adf80c5efa60c61d175c8522ed443"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "aaab2f270976a890deee5ae70f59f84f3ddae9ae52bc5c9a84bc645344b9d341",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      36,
+      54,
+      2148,
+      707
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 380,
+  "path": "display/fc5af8eb-1ab1-5aa8-8df8-701e99c6d2d3-illus-adult-lateral-r2.webp",
+  "bytes": 45188,
+  "format": "webp",
+  "sha256": "5064a6f18dce96d6403811737cda279a01c6ca022a5ae2b35302c8312c9b948f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          57,
+          979,
+          313
+        ],
+        "margins": [
+          46,
+          57,
+          45,
+          67
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.6736842105263158
+        ],
+        "centerOffset": [
+          0.5,
+          -5.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          48,
+          64,
+          977,
+          310
+        ],
+        "margins": [
+          48,
+          64,
+          47,
+          70
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.6473684210526316
+        ],
+        "centerOffset": [
+          0.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          65,
+          977,
+          310
+        ],
+        "margins": [
+          49,
+          65,
+          47,
+          70
+        ],
+        "occupancy": [
+          0.90625,
+          0.6447368421052632
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 20,
+    "outsideLargest": 67,
+    "enclosedTransparent": 1817,
+    "faint": 2966,
+    "possibleMatte": 1134
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2815,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:29:40.264628+00:00"
+}

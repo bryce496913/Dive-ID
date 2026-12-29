@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5d9b0503-0128-55b6-a5d8-e10a4b5bbfea",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "5d9b0503-0128-55b6-a5d8-e10a4b5bbfea",
+    "assetID": "illus:5d9b0503-0128-55b6-a5d8-e10a4b5bbfea:adult:lateral",
+    "scientificName": "Gobiodon quinquestrigatus",
+    "commonName": "Five-lined coral goby",
+    "master": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/r2/native.png",
+    "nativeSHA256": "725f8c3f5e61c43b8fd61e10a818a1cb517f59ed8476ab8358aca4d1c188538e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five visible lines in r2, one through eye. Two dorsal fins and broad pectoral retained. Check line placement, skin texture and forehead profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/r2/generation.json",
+    "generationSHA256": "5da3e37bf3098b192c2f925c2fb7ec8816f9a2319818b7a3e398c93a4e51a899",
+    "origin": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/r2/generation.json",
+    "originSHA256": "5da3e37bf3098b192c2f925c2fb7ec8816f9a2319818b7a3e398c93a4e51a899"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3559a7961affa77cb9f08a8a622d73056b5110f979e00179691f218dd7a80e8f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1704,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 1024,
+  "height": 577,
+  "path": "display/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea-illus-adult-lateral-r2.webp",
+  "bytes": 79450,
+  "format": "webp",
+  "sha256": "a89bfa7327e309e8d5eba8a119365b140438337acb2ff4013ccc0a94bb3ef6b6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          91,
+          46,
+          973,
+          521
+        ],
+        "margins": [
+          91,
+          46,
+          51,
+          56
+        ],
+        "occupancy": [
+          0.861328125,
+          0.8232235701906413
+        ],
+        "centerOffset": [
+          20.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          93,
+          99,
+          971,
+          443
+        ],
+        "margins": [
+          93,
+          99,
+          53,
+          134
+        ],
+        "occupancy": [
+          0.857421875,
+          0.5961871750433275
+        ],
+        "centerOffset": [
+          20.0,
+          -17.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          94,
+          100,
+          970,
+          442
+        ],
+        "margins": [
+          94,
+          100,
+          54,
+          135
+        ],
+        "occupancy": [
+          0.85546875,
+          0.5927209705372617
+        ],
+        "centerOffset": [
+          20.0,
+          -17.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 73,
+    "enclosedTransparent": 1621,
+    "faint": 3655,
+    "possibleMatte": 1007
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2424,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:34:03.064687+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "17e10200-b12b-5a5e-bbc4-fd7768b3664d",
+    "assetID": "illus:17e10200-b12b-5a5e-bbc4-fd7768b3664d:adult:lateral",
+    "scientificName": "Gracila albomarginata",
+    "commonName": "Masked grouper",
+    "master": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/native.png",
+    "nativeSHA256": "f0955388a7dd38cfae7e9b69a7aee59d1ac63e6c74582eb51573d66d5380e4c4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Lower bars appear fewer and broader than in reference. Check tail extension and facial line saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/generation.json",
+    "generationSHA256": "6e52a54fee00da7fc81e83aad243ea9a6f38b93350508168b2076a5504180d5d",
+    "origin": "Reports/IllustrationReview/CX-008/051/17e10200-b12b-5a5e-bbc4-fd7768b3664d/generation.json",
+    "originSHA256": "6e52a54fee00da7fc81e83aad243ea9a6f38b93350508168b2076a5504180d5d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d5243691bb759896bfaf3fe6e0b16f9e6ff79833b345a6474724bfe5a69256c2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/17e10200-b12b-5a5e-bbc4-fd7768b3664d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11478,
+  "format": "webp",
+  "sha256": "d60e4b6c9d1031c0fa27faec9778013e1945f72476f1f348dd51d14e1f4e6b48",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          17,
+          245,
+          127
+        ],
+        "margins": [
+          15,
+          17,
+          11,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          21,
+          244,
+          120
+        ],
+        "margins": [
+          17,
+          21,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7071428571428572
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          22,
+          241,
+          119
+        ],
+        "margins": [
+          18,
+          22,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6928571428571428
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 33,
+    "enclosedTransparent": 497,
+    "faint": 717,
+    "possibleMatte": 181
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.8992,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:45:02.655882+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5",
+    "assetID": "illus:05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5:adult:lateral",
+    "scientificName": "Macropharyngodon ornatus",
+    "commonName": "False leopard",
+    "master": "Reports/IllustrationReview/CX-008/042/05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5/native.png",
+    "nativeSHA256": "8d16b4da55db0916515e85943173d0a4dad1019b02eafe77a18c21524d9f5e75",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check red saturation and tail notch against additional views."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5/generation.json",
+    "generationSHA256": "c20b26aa2276f84041bbec8cb6b418d0e924654d444b6a148019151413923bac",
+    "origin": "Reports/IllustrationReview/CX-008/042/05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5/generation.json",
+    "originSHA256": "c20b26aa2276f84041bbec8cb6b418d0e924654d444b6a148019151413923bac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9382c009a1fa4ae91e437e66068b4d320b1e2698ccb3afca72cd2f1ba89fe296",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/05c58fa8-0ba9-57d7-b86c-fe21b4cc88e5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14932,
+  "format": "webp",
+  "sha256": "d90dbd6bb3c7b45a1a43d3b0fb4bb11acae1186842881ad8c79857fe4dff6ddc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          15,
+          246,
+          127
+        ],
+        "margins": [
+          15,
+          15,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          16,
+          244,
+          125
+        ],
+        "margins": [
+          17,
+          16,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7730496453900709
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          17,
+          243,
+          124
+        ],
+        "margins": [
+          18,
+          17,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7588652482269503
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 7,
+    "enclosedTransparent": 445,
+    "faint": 598,
+    "possibleMatte": 101
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.0596,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:25.176553+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ec694682-fc26-5449-bb0b-dac6c611cc9b",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ec694682-fc26-5449-bb0b-dac6c611cc9b",
+    "assetID": "illus:ec694682-fc26-5449-bb0b-dac6c611cc9b:adult:lateral",
+    "scientificName": "Hypoplectrus guttavarius",
+    "commonName": "Shy hamlet",
+    "master": "Reports/IllustrationReview/CX-008/056/ec694682-fc26-5449-bb0b-dac6c611cc9b/native.png",
+    "nativeSHA256": "5bc0cb638a32676ab7de3aec77170fd6e71394034dadcd1fcab3f56bbd4a9100",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Distinguishable from yellowtail by yellow breast. Verify extent of yellow on soft dorsal."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/ec694682-fc26-5449-bb0b-dac6c611cc9b/generation.json",
+    "generationSHA256": "d610f49bea8d6234e626cde92e2198eb97e9951f42582b7c18bdc159d9f3398b",
+    "origin": "Reports/IllustrationReview/CX-008/056/ec694682-fc26-5449-bb0b-dac6c611cc9b/generation.json",
+    "originSHA256": "d610f49bea8d6234e626cde92e2198eb97e9951f42582b7c18bdc159d9f3398b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ebf4f658b17e63111f2ff38840935f27fd4d6a83991f0f985762d257d702e609",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      49,
+      6,
+      1774,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/ec694682-fc26-5449-bb0b-dac6c611cc9b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12248,
+  "format": "webp",
+  "sha256": "97c17dc2e63b549ca1509861f7625ab1b6382e0f9cf7a5299685a09e51b25ede",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          10,
+          240,
+          131
+        ],
+        "margins": [
+          10,
+          10,
+          16,
+          11
+        ],
+        "occupancy": [
+          0.8984375,
+          0.852112676056338
+        ],
+        "centerOffset": [
+          -3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          12,
+          238,
+          129
+        ],
+        "margins": [
+          12,
+          12,
+          18,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.823943661971831
+        ],
+        "centerOffset": [
+          -3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          237,
+          129
+        ],
+        "margins": [
+          12,
+          13,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8169014084507042
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 3,
+    "enclosedTransparent": 493,
+    "faint": 682,
+    "possibleMatte": 76
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9124,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T23:05:06.079046+00:00"
+}

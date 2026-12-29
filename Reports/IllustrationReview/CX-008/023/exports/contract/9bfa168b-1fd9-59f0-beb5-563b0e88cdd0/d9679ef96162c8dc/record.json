@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9bfa168b-1fd9-59f0-beb5-563b0e88cdd0",
+    "assetID": "illus:9bfa168b-1fd9-59f0-beb5-563b0e88cdd0:adult:lateral",
+    "scientificName": "Squalus mitsukurii",
+    "commonName": "Shortspine spurdog",
+    "master": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/native.png",
+    "nativeSHA256": "427a13cc52b21e8d0c94ab4e6dda7c05c15bb6c6b1927b33f693869461049649",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spurious anal fin under second dorsal. Remove."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/generation.json",
+    "generationSHA256": "c85f4f8a3c3f8e00fbc6ad5ca7ec89bb7f280971782a31376e87c909d457119a",
+    "origin": "Reports/IllustrationReview/CX-008/023/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0/generation.json",
+    "originSHA256": "c85f4f8a3c3f8e00fbc6ad5ca7ec89bb7f280971782a31376e87c909d457119a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9679ef96162c8dc7eed5c19e2238031c4a2ec7472c5a2ad751e751cf39887ac",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      27,
+      17,
+      2158,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/9bfa168b-1fd9-59f0-beb5-563b0e88cdd0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6188,
+  "format": "webp",
+  "sha256": "4ef269714b6f5897e1d5486bf5c4b1862aca5e6d5c6999cf4fc6901cba9c37ab",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          9,
+          247,
+          87
+        ],
+        "margins": [
+          10,
+          9,
+          9,
+          13
+        ],
+        "occupancy": [
+          0.92578125,
+          0.78
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          11,
+          245,
+          85
+        ],
+        "margins": [
+          12,
+          11,
+          11,
+          15
+        ],
+        "occupancy": [
+          0.91015625,
+          0.74
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          13,
+          12,
+          244,
+          85
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90234375,
+          0.73
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 37,
+    "enclosedTransparent": 358,
+    "faint": 603,
+    "possibleMatte": 145
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3456,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:33:18.947864+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f0ae0a4b-b945-5133-a916-8de810a98f04",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f0ae0a4b-b945-5133-a916-8de810a98f04",
+    "assetID": "illus:f0ae0a4b-b945-5133-a916-8de810a98f04:adult:lateral",
+    "scientificName": "Paracheilinus carpenteri",
+    "commonName": "Pink flasher",
+    "master": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/native.png",
+    "nativeSHA256": "11f814ee06c8e10c05978f8fe81612b0019acbccfc115707d4deb72f66d687cf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Filaments faint on dark plate. Verify count and placement before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/generation.json",
+    "generationSHA256": "f4ed922cca89313bf5725db3763c03c62549f770d95fa16b2b1cea587832cc9a",
+    "origin": "Reports/IllustrationReview/CX-008/042/f0ae0a4b-b945-5133-a916-8de810a98f04/generation.json",
+    "originSHA256": "f4ed922cca89313bf5725db3763c03c62549f770d95fa16b2b1cea587832cc9a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2d352961d7f8cbbddbecce223f1832ff7f48e3684cc3e8720bd21db7b062c6c7",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1857,
+      836
+    ],
+    "pad": 92
+  },
+  "width": 256,
+  "height": 125,
+  "path": "thumbnails/f0ae0a4b-b945-5133-a916-8de810a98f04-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13608,
+  "format": "webp",
+  "sha256": "212b72b3ba4b7d3391df8841123f699ee47e6006f64a17f1336f064af01d2c6a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          243,
+          111
+        ],
+        "margins": [
+          16,
+          11,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          241,
+          109
+        ],
+        "margins": [
+          18,
+          13,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.768
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          13,
+          240,
+          108
+        ],
+        "margins": [
+          18,
+          13,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.8671875,
+          0.76
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 43,
+    "enclosedTransparent": 623,
+    "faint": 917,
+    "possibleMatte": 166
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 8.6082,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:28.193952+00:00"
+}

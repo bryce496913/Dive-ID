@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a97e6cbf-8de9-5472-9dde-d0c49b55a0fa",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a97e6cbf-8de9-5472-9dde-d0c49b55a0fa",
+    "assetID": "illus:a97e6cbf-8de9-5472-9dde-d0c49b55a0fa:adult:lateral",
+    "scientificName": "Plectorhinchus macrospilus",
+    "commonName": "Largespot sweetlips",
+    "master": "Reports/IllustrationReview/CX-008/007/a97e6cbf-8de9-5472-9dde-d0c49b55a0fa/native.png",
+    "nativeSHA256": "d43ba5b975221dd42f91290c58f9464064add129592579810e74365007a355ec",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Flank spots look oversized and too sparse compared to photograph. Recheck muzzle pattern and fin edges before revision."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/a97e6cbf-8de9-5472-9dde-d0c49b55a0fa/generation.json",
+    "generationSHA256": "ce9b9e18275837d268fa3e24517676663946c77bd854843b240933bfb9cec49a",
+    "origin": "Reports/IllustrationReview/CX-008/007/a97e6cbf-8de9-5472-9dde-d0c49b55a0fa/generation.json",
+    "originSHA256": "ce9b9e18275837d268fa3e24517676663946c77bd854843b240933bfb9cec49a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b4bc3ebc06919c6651304351a1d7685d437df51f844456591b84a748505c2fe3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/a97e6cbf-8de9-5472-9dde-d0c49b55a0fa-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15594,
+  "format": "webp",
+  "sha256": "5da7b49553e40f545d6335e797835d550cfab4c00a0f5cfc302a2d02794742d0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          244,
+          131
+        ],
+        "margins": [
+          14,
+          10,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8581560283687943
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          242,
+          129
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          241,
+          129
+        ],
+        "margins": [
+          17,
+          13,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 8,
+    "enclosedTransparent": 514,
+    "faint": 733,
+    "possibleMatte": 315
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3946,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:29:05.139862+00:00"
+}

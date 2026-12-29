@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "dd44f15d-e62f-5457-998a-79301c5a02f0",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "dd44f15d-e62f-5457-998a-79301c5a02f0",
+    "assetID": "illus:dd44f15d-e62f-5457-998a-79301c5a02f0:adult:lateral",
+    "scientificName": "Myersina macrostoma",
+    "commonName": "Bigmouth shrimpgoby",
+    "master": "Reports/IllustrationReview/CX-008/069/dd44f15d-e62f-5457-998a-79301c5a02f0/r2/native.png",
+    "nativeSHA256": "0e4c9dc48dd90e006d4bad38f7deaba1106d560066fbc83616b66bdf9918612c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Jaw angle reduced and dorsal pennant smoother. Verify gape length, pelvic size and saturated tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/069/dd44f15d-e62f-5457-998a-79301c5a02f0/r2/generation.json",
+    "generationSHA256": "564cc19a6a56f7d5e52801aef87548898c1537efcbb7892653f98e90ca70fee4",
+    "origin": "Reports/IllustrationReview/CX-008/069/dd44f15d-e62f-5457-998a-79301c5a02f0/r2/generation.json",
+    "originSHA256": "564cc19a6a56f7d5e52801aef87548898c1537efcbb7892653f98e90ca70fee4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0e842eca1e9db58aef0168d623f988b11a5a326dc17dfc1f50d8727d3866bad0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      1,
+      1750,
+      859
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/dd44f15d-e62f-5457-998a-79301c5a02f0-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10486,
+  "format": "webp",
+  "sha256": "5da03f65aa927620fef4a7e3d607ef22742c0cbf4663bf6a89b3668f1ee365c0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          10,
+          237,
+          129
+        ],
+        "margins": [
+          19,
+          10,
+          19,
+          10
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8561151079136691
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          12,
+          235,
+          126
+        ],
+        "margins": [
+          21,
+          12,
+          21,
+          13
+        ],
+        "occupancy": [
+          0.8359375,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          14,
+          234,
+          126
+        ],
+        "margins": [
+          22,
+          14,
+          22,
+          13
+        ],
+        "occupancy": [
+          0.828125,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 2,
+    "enclosedTransparent": 434,
+    "faint": 683,
+    "possibleMatte": 104
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.7597,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:43:38.287441+00:00"
+}

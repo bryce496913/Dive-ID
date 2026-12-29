@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "00000000-0000-0000-0000-000000000010",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 2,
+    "id": "00000000-0000-0000-0000-000000000010",
+    "assetID": "illus:00000000-0000-0000-0000-000000000010:adult:dorsal",
+    "scientificName": "Aetobatus narinari",
+    "commonName": "Spotted Eagle Ray",
+    "master": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/r2/native.png",
+    "nativeSHA256": "8140472f9c791a92e25b153f3953c388ae1465d804520f577747b36f5a9610fb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Long continuous whip restored. Verify tail base spines, spot density and thumbnail continuity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/r2/generation.json",
+    "generationSHA256": "4f61932268cbf4ab60d6a47442351971780d4a8991f0e5f7149315eb2765ba25",
+    "origin": "Reports/IllustrationReview/CX-008/023/00000000-0000-0000-0000-000000000010/r2/generation.json",
+    "originSHA256": "4f61932268cbf4ab60d6a47442351971780d4a8991f0e5f7149315eb2765ba25"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0b2a58b10fe4ec3f6506ef4da31284eb0d569351c6e6f29a7f85474b15bb40c2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      55,
+      0,
+      978,
+      1526
+    ],
+    "pad": 75
+  },
+  "width": 164,
+  "height": 256,
+  "path": "thumbnails/00000000-0000-0000-0000-000000000010-illus-adult-dorsal-r2-thumb.webp",
+  "bytes": 7350,
+  "format": "webp",
+  "sha256": "1d985ef262d879c9baac4d5d546d3c6b49a0997692ee326d228ed143fb0fc08b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          10,
+          152,
+          244
+        ],
+        "margins": [
+          10,
+          10,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8658536585365854,
+          0.9140625
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          12,
+          150,
+          244
+        ],
+        "margins": [
+          12,
+          12,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8414634146341463,
+          0.90625
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          13,
+          13,
+          149,
+          213
+        ],
+        "margins": [
+          13,
+          13,
+          15,
+          43
+        ],
+        "occupancy": [
+          0.8292682926829268,
+          0.78125
+        ],
+        "centerOffset": [
+          -1.0,
+          -15.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 13,
+    "enclosedTransparent": 367,
+    "faint": 690,
+    "possibleMatte": 285
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.0122,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:34:32.818239+00:00"
+}

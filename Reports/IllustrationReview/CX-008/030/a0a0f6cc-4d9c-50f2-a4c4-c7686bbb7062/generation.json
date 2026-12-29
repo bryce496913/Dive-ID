@@ -1,0 +1,77 @@
+{
+  "speciesId": "a0a0f6cc-4d9c-50f2-a4c4-c7686bbb7062",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5561",
+    "inaturalist:photo:33805303"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChaetodon citrinellus (Speckled butterflyfish), a0a0f6cc-4d9c-50f2-a4c4-c7686bbb7062. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Chaetodontidae (butterflyfishes), recorded from the Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 0–36 m.\n\nG — Biology\nadult. Rounded pale lemon butterflyfish with a pointed cream snout, bold diagonal black stripe across the eye and fine rows of black speckles on the yellow sides. Thin dark trim on dorsal and bold black anal edge, pale pelvic fins, translucent yellowish tail. Dorsal fin: 13–14 spines, 20–22 soft rays. Anal fin: 3 spines, 16–17 soft rays. Black margins on the anal fin\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "be9c88f17b57d9628299e34e643ca1e02c3088c730c70e9fe1ac3930f209c957",
+  "appearanceSHA256": "9e80cfdcdcd5f8ff14850f328f0c6134bd4f0425cdd73ae97958338bbb8ac40e",
+  "identitySHA256": "20f82002abe7bb34d6ec31e243dc21e11facb656348ed38f1e80ff543e880ad6",
+  "promptSHA256": "9cca34511363a501b99ccb0a2f8ed3223500499c8ba52d79a9b86d2ac586ab79",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: schooling."
+  ],
+  "study": {
+    "speciesId": "a0a0f6cc-4d9c-50f2-a4c4-c7686bbb7062",
+    "scientificName": "Chaetodon citrinellus",
+    "commonName": "Speckled butterflyfish",
+    "group": "ornate",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Rounded pale lemon butterflyfish with a pointed cream snout, bold diagonal black stripe across the eye and fine rows of black speckles on the yellow sides. Thin dark trim on dorsal and bold black anal edge, pale pelvic fins, translucent yellowish tail. Dorsal fin: 13–14 spines, 20–22 soft rays. Anal fin: 3 spines, 16–17 soft rays. Black margins on the anal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:5561",
+      "inaturalist:photo:33805303"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    }
+  },
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/a0a0f6cc-4d9c-50f2-a4c4-c7686bbb7062-inat-33805303.jpg",
+  "photoSHA256": "ac2259198f9373be413de433f98c0e548607118494c817f70a2acebac196da2f",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/030/a0a0f6cc-4d9c-50f2-a4c4-c7686bbb7062/native.png",
+    "sha256": "b3eb550a00c762de47b8044f5c7faf70da87963781d555c28f8568d65aa29196"
+  }
+}

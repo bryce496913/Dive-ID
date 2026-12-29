@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ecdd5f39-9429-54bd-9c65-41aafcfdcc5a",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ecdd5f39-9429-54bd-9c65-41aafcfdcc5a",
+    "assetID": "illus:ecdd5f39-9429-54bd-9c65-41aafcfdcc5a:adult:lateral",
+    "scientificName": "Symphorichthys spilurus",
+    "commonName": "Sailfin snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/native.png",
+    "nativeSHA256": "b58a5656b33e7a9392e74875af84678392aad9b7262ba40b98de267a6735eb8b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal haze needs removal. Check filament lengths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/generation.json",
+    "generationSHA256": "3ff7b0c2dd2d8f1cf7329d5e508de69ce37902568dcaba5e821715cab5541e5e",
+    "origin": "Reports/IllustrationReview/CX-008/055/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a/generation.json",
+    "originSHA256": "3ff7b0c2dd2d8f1cf7329d5e508de69ce37902568dcaba5e821715cab5541e5e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "da9b2cdceef83d3bd3d770a5c04e64587fe6e7d287c02a1ca17b0882a05d7255",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/ecdd5f39-9429-54bd-9c65-41aafcfdcc5a-illus-adult-lateral-r1.webp",
+  "bytes": 165906,
+  "format": "webp",
+  "sha256": "0660c78161b86a6cb87a53573a8b46c17e6e6e05588255b2fe8d261f03f9fafa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          44,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          44,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8387096774193549
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          92,
+          46,
+          939,
+          497
+        ],
+        "margins": [
+          92,
+          46,
+          85,
+          61
+        ],
+        "occupancy": [
+          0.8271484375,
+          0.8082437275985663
+        ],
+        "centerOffset": [
+          3.5,
+          -7.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          93,
+          58,
+          938,
+          496
+        ],
+        "margins": [
+          93,
+          58,
+          86,
+          62
+        ],
+        "occupancy": [
+          0.8251953125,
+          0.7849462365591398
+        ],
+        "centerOffset": [
+          3.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 326,
+    "outsideLargest": 2003,
+    "enclosedTransparent": 3416,
+    "faint": 76133,
+    "possibleMatte": 20738
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9408,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:03.256763+00:00"
+}

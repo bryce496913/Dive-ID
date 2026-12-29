@@ -1,0 +1,78 @@
+{
+  "speciesId": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+      "sha256": "4c25b4082178dc9c7fff5ed17a079111df8633a7fa4d4fbd76478eed63c54c84"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/native.png",
+      "sha256": "5c5a9f27e9795370365f0eccaf217648308722ed63c56e5d9034796d71489d81",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:52379",
+    "inaturalist:photo:12218050"
+  ],
+  "prompt": "A \u2014 Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB \u2014 References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC \u2014 Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD \u2014 Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE \u2014 Material\nFollow documented bony rings, ridges and appendages. Do not substitute ordinary scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF \u2014 Identity\nHippocampus zebra (Zebra seahorse), 7f183ba1-3cd8-5cef-b864-d94d163f3566. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated seahorse of the family Syngnathidae (pipefishes and seahorses), recorded from the Indian and Pacific Oceans. Reaches about 8 cm. Recorded at depths of 20\u201369 m.\n\nG \u2014 Biology\nadult. Zebra seahorse with striking alternating dark chocolate and fine ivory bands wrapping transversely around entire strongly arched neck, rounded trunk and finely segmented curling tail. Long straight tubular muzzle with longitudinal pale lines, bands radiating behind eye. Distinct raised triangular striped coronet. Smooth low ridges without long spines. Small clear pectoral behind head and translucent dorsal at lower back. No tail fin. Dorsal fin: 17 soft rays\nCompare against verify coronet and pouch. Prevent tight spiral and straightened tail. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH \u2014 Presentation\nupright, lateral, left upright, loose tail curl. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3\u20136% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI \u2014 Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ \u2014 Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n EDIT last reference only. Double the number of stripes by adding thin irregular white pinstripes across each broad dark band around neck, belly, tail. Increase fine ring segmentation. Retain facial lines, posture, fins and transparent background. Remove all glow and haze outside animal especially around head. Fully transparent everywhere outside silhouette.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "706ad4fe347744119faf74c0069e716591f6b805aad8bfa60f251be90591d462",
+  "appearanceSHA256": "80600ac5cd73f801cda342d6ff4d7dbcc4c072fda0e715b4cb99bd9dce491cad",
+  "identitySHA256": "0727447b78520bdcaa70e794ce7169e08932708401727a923d4e32a662093dba",
+  "promptSHA256": "f3f68d0d8446179047735573b7e16402ac023aa00629fc37d1dc4bf7dffd68ed",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+    "scientificName": "Hippocampus zebra",
+    "commonName": "Zebra seahorse",
+    "group": "horse",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Zebra seahorse with striking alternating dark chocolate and fine ivory bands wrapping transversely around entire strongly arched neck, rounded trunk and finely segmented curling tail. Long straight tubular muzzle with longitudinal pale lines, bands radiating behind eye. Distinct raised triangular striped coronet. Smooth low ridges without long spines. Small clear pectoral behind head and translucent dorsal at lower back. No tail fin. Dorsal fin: 17 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:52379",
+      "inaturalist:photo:12218050"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/b21f6b66-e27f-53f5-a189-2b64882a888f-illus-adult-lateral-r1.webp",
+      "sha256": "4c25b4082178dc9c7fff5ed17a079111df8633a7fa4d4fbd76478eed63c54c84",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "horse"
+    }
+  },
+  "group": "horse",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/7f183ba1-3cd8-5cef-b864-d94d163f3566-inat-12218050.jpg",
+  "photoSHA256": "886298229d325442199fc224d7fe1fb9285f6046eeae0dffabe6e909f7c2792b",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Wide even bands unlike fine irregular striped reference"
+}

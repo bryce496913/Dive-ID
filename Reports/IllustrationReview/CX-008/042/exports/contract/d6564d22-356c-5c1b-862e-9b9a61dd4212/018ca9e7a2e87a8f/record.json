@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d6564d22-356c-5c1b-862e-9b9a61dd4212",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d6564d22-356c-5c1b-862e-9b9a61dd4212",
+    "assetID": "illus:d6564d22-356c-5c1b-862e-9b9a61dd4212:adult:lateral",
+    "scientificName": "Oxycheilinus unifasciatus",
+    "commonName": "Ringtail maori wrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/d6564d22-356c-5c1b-862e-9b9a61dd4212/native.png",
+    "nativeSHA256": "39fd2a6920ab21c1d3c2d05a177fdfdb89d1f5d3cbba2ef7e0bda372fe98b087",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check ring width and tail saturation in neutral light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/d6564d22-356c-5c1b-862e-9b9a61dd4212/generation.json",
+    "generationSHA256": "e178be16442252fb6b3f108a0e7ad8014cf0a8a76768f6668497e9c6261d209f",
+    "origin": "Reports/IllustrationReview/CX-008/042/d6564d22-356c-5c1b-862e-9b9a61dd4212/generation.json",
+    "originSHA256": "e178be16442252fb6b3f108a0e7ad8014cf0a8a76768f6668497e9c6261d209f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "018ca9e7a2e87a8f34b97c271f0ca67407bcd0395cac945420c7b06d70472e5b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1904,
+      820
+    ],
+    "pad": 94
+  },
+  "width": 1024,
+  "height": 493,
+  "path": "display/d6564d22-356c-5c1b-862e-9b9a61dd4212-illus-adult-lateral-r1.webp",
+  "bytes": 92804,
+  "format": "webp",
+  "sha256": "67229781be0e63e02bc76093d828aefcacb42a40abc140f9019aaf14deaf7051",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          46,
+          978,
+          430
+        ],
+        "margins": [
+          60,
+          46,
+          46,
+          63
+        ],
+        "occupancy": [
+          0.896484375,
+          0.7789046653144016
+        ],
+        "centerOffset": [
+          7.0,
+          -8.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          62,
+          78,
+          976,
+          410
+        ],
+        "margins": [
+          62,
+          78,
+          48,
+          83
+        ],
+        "occupancy": [
+          0.892578125,
+          0.6734279918864098
+        ],
+        "centerOffset": [
+          7.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          62,
+          79,
+          975,
+          409
+        ],
+        "margins": [
+          62,
+          79,
+          49,
+          84
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.6693711967545639
+        ],
+        "centerOffset": [
+          6.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 63,
+    "outsideLargest": 294,
+    "enclosedTransparent": 1818,
+    "faint": 4335,
+    "possibleMatte": 2060
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9951,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:33:27.602161+00:00"
+}

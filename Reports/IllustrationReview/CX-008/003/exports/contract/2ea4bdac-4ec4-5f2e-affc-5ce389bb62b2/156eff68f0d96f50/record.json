@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2",
+    "assetID": "illus:2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2:adult:lateral",
+    "scientificName": "Fibramia amboinensis",
+    "commonName": "Amboina cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2/native.png",
+    "nativeSHA256": "37a805bb336494abbf63dd41775c1904c975d622b37ae3cad99e02881d0b5dd5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Fine line and spot visible at full size. Check thumbnail contrast and depth of tail fork."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2/generation.json",
+    "generationSHA256": "9d596516a15da1f6bae4c8d6e66be2ea2591bc0c77d7a139ac60f845e6e43f6e",
+    "origin": "Reports/IllustrationReview/CX-008/003/2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2/generation.json",
+    "originSHA256": "9d596516a15da1f6bae4c8d6e66be2ea2591bc0c77d7a139ac60f845e6e43f6e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "156eff68f0d96f5035f443ef6ce3d7a1d5207c635fc0c5cffc498f6861830c3a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/2ea4bdac-4ec4-5f2e-affc-5ce389bb62b2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12662,
+  "format": "webp",
+  "sha256": "5fb444826ba7713db1975d525cabbfe083e89148132252827b0b2de2b60a663b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          241,
+          129
+        ],
+        "margins": [
+          20,
+          11,
+          15,
+          11
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          239,
+          127
+        ],
+        "margins": [
+          22,
+          13,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          14,
+          238,
+          126
+        ],
+        "margins": [
+          23,
+          14,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 38,
+    "outsideLargest": 208,
+    "enclosedTransparent": 529,
+    "faint": 1018,
+    "possibleMatte": 421
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9024,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T12:36:55.533109+00:00"
+}

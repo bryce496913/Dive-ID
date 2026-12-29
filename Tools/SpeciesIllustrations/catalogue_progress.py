@@ -67,6 +67,18 @@ def pilots():
     return unique(rows)
 
 
+def rejected_original(folder):
+    """A failed alpha check leaves a native and generation record but no Q90 pair."""
+    rejected=load(folder/'rejected.json')
+    original=load(verified(str((folder/'generation.json').relative_to(ROOT)),rejected['generationSHA256']))
+    native=original['native']
+    if (original['speciesId']!=folder.name or original['revision']!=1
+            or not rejected['reason'].strip() or (folder/'checkpoint.json').exists()
+            or native['path']!=str((folder/'native.png').relative_to(ROOT))):
+        raise ValueError('Invalid rejected original')
+    return verified(native['path'],native['sha256'])
+
+
 def verify_checkpoint(path):
     data=load(path)
     r=data['inspection']['source']
@@ -177,6 +189,9 @@ def queue():
             checkpoints=[verify_checkpoint(p) for p in sorted(folder.glob('**/checkpoint.json'))]
             if any(c['id']!=sid or c['batch']!=batch for c in checkpoints):
                 raise ValueError(folder)
+            rejected=(folder/'rejected.json').exists()
+            if rejected:
+                rejected_original(folder)
             if checkpoints:
                 data=max(checkpoints,key=lambda d:d['inspection']['source']['revision'])
                 source=data['inspection']['source']
@@ -184,7 +199,7 @@ def queue():
                 notes=[k['key']+' '+issue for k in data['outputs'] for issue in k['issues']]
                 row.update(status='awaiting human review',processing='Q90 validated',scientificQA='review',
                            technicalQA='held',visualQA='AI inspected',revision=source['revision'],
-                           attempts=len(checkpoints),master=source['master'],group=source['group'],
+                           attempts=len(checkpoints)+int(rejected),master=source['master'],group=source['group'],
                            display=data['outputs'][0]['path'],thumbnail=data['outputs'][1]['path'],
                            issues=' | '.join(notes+data['inspection']['holds']+[data['scientificReview']]),
                            processed=data['processed'])

@@ -1,0 +1,185 @@
+{
+  "id": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "0795ca73f8f7aa104791458b09fd6f1205048c30ae1957b514d1542e643d49ad",
+      "usage": "standard candidate",
+      "processingID": "0da6447a42a03f1c4f1c5d5f86f27333f91a648578c14bbd8735f5a3cc287360",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/0da6447a42a03f1c/display/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a-illus-adult-lateral-r1.webp",
+      "bytes": 128826,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "958cc1fd980641e5f67c052e209d4fe0da7b1ca19e1029cb02fc3486f2125e0b",
+      "usage": "standard candidate",
+      "processingID": "11f56bae28921a0bc584ca87ac9f26b3f58a8d0b862a194ea677743ca77f466b",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/11f56bae28921a0b/thumbnails/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12416,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+      "assetID": "illus:0e9717ea-3b8e-55f3-b7f5-d3d4993e600a:adult:lateral",
+      "scientificName": "Pomacentrus albimaculus",
+      "commonName": "Whitespot damsel",
+      "master": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/native.png",
+      "nativeSHA256": "c8c389a1bedfd803509f775ea0d833cf11886959b94299625494697c224e4558",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check white patch height and dark spot position at dorsal base."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/generation.json",
+      "generationSHA256": "49d76a21093d6ebe0d34973cc2cee521cc27837efb515dc4b961e5dd673aff09",
+      "origin": "Reports/IllustrationReview/CX-008/017/0e9717ea-3b8e-55f3-b7f5-d3d4993e600a/generation.json",
+      "originSHA256": "49d76a21093d6ebe0d34973cc2cee521cc27837efb515dc4b961e5dd673aff09"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2105113,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1773,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "occupancy": [
+            0.9994363021420518,
+            1.0
+          ],
+          "centerOffset": [
+            -0.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            62,
+            8,
+            1730,
+            882
+          ],
+          "margins": [
+            62,
+            8,
+            44,
+            5
+          ],
+          "occupancy": [
+            0.9402480270574972,
+            0.9853438556933484
+          ],
+          "centerOffset": [
+            9.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            63,
+            10,
+            1729,
+            880
+          ],
+          "margins": [
+            63,
+            10,
+            45,
+            7
+          ],
+          "occupancy": [
+            0.939120631341601,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            9.0,
+            1.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 269,
+      "opaqueEdge": 0,
+      "components": 2897,
+      "outsideLargest": 18727,
+      "enclosedTransparent": 5551,
+      "faint": 45012,
+      "possibleMatte": 30946
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "017",
+  "processed": "2026-12-27",
+  "scientificReview": "Check white patch height and dark spot position at dorsal base.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "0e9717ea-3b8e-55f3-b7f5-d3d4993e600a",
+    "revision": 1,
+    "text": "Silvery mauve fish with white tail base, tiny dark mark above it and translucent grey tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "c8c389a1bedfd803509f775ea0d833cf11886959b94299625494697c224e4558",
+    "hashes": [
+      "0795ca73f8f7aa104791458b09fd6f1205048c30ae1957b514d1542e643d49ad",
+      "958cc1fd980641e5f67c052e209d4fe0da7b1ca19e1029cb02fc3486f2125e0b"
+    ]
+  }
+}

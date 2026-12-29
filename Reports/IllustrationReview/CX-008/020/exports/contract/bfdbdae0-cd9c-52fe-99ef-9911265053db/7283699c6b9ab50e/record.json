@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "bfdbdae0-cd9c-52fe-99ef-9911265053db",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bfdbdae0-cd9c-52fe-99ef-9911265053db",
+    "assetID": "illus:bfdbdae0-cd9c-52fe-99ef-9911265053db:adult:lateral",
+    "scientificName": "Stegastes albifasciatus",
+    "commonName": "Whitebar gregory",
+    "master": "Reports/IllustrationReview/CX-008/020/bfdbdae0-cd9c-52fe-99ef-9911265053db/native.png",
+    "nativeSHA256": "7a3808cc4110cbd992baf82fa768ef1c841bfcc6e50f11e6d11104898412ef11",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Band distinct from cheek-striped farmerfish. Verify width and fork depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/bfdbdae0-cd9c-52fe-99ef-9911265053db/generation.json",
+    "generationSHA256": "f7062dad1965b7e49140f1c9e5b68de00c65b2d2d906f3da02c25d85f74d1fc9",
+    "origin": "Reports/IllustrationReview/CX-008/020/bfdbdae0-cd9c-52fe-99ef-9911265053db/generation.json",
+    "originSHA256": "f7062dad1965b7e49140f1c9e5b68de00c65b2d2d906f3da02c25d85f74d1fc9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7283699c6b9ab50e309c28146a5d06e09f7d04a684bb08fcca70f35559037b78",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1518,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/bfdbdae0-cd9c-52fe-99ef-9911265053db-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13288,
+  "format": "webp",
+  "sha256": "7344b407c2a04ae4edcba613f016d50aa9f1d74d208e8cee51e56bd686be5d3c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          243,
+          167
+        ],
+        "margins": [
+          16,
+          14,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.85
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          23,
+          241,
+          158
+        ],
+        "margins": [
+          18,
+          23,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.87109375,
+          0.75
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          24,
+          241,
+          157
+        ],
+        "margins": [
+          18,
+          24,
+          15,
+          23
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7388888888888889
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 20,
+    "outsideLargest": 58,
+    "enclosedTransparent": 498,
+    "faint": 774,
+    "possibleMatte": 233
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0378,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:20:32.269833+00:00"
+}

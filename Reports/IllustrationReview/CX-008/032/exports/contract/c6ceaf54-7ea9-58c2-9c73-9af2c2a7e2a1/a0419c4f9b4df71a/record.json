@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1",
+    "assetID": "illus:c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1:adult:lateral",
+    "scientificName": "Chaetodon xanthocephalus",
+    "commonName": "Yellowhead butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1/native.png",
+    "nativeSHA256": "d343467552394e76ba06b12aa4ba3423bebe6fd5696ddefd7e363b76604b707b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check forehead dot, bend of flank lines and lower fin colour against mirrored reference."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1/generation.json",
+    "generationSHA256": "aacc65c1d1a9f8da21c04c0844226394f99c7034972171d17b80729e76b00d3f",
+    "origin": "Reports/IllustrationReview/CX-008/032/c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1/generation.json",
+    "originSHA256": "aacc65c1d1a9f8da21c04c0844226394f99c7034972171d17b80729e76b00d3f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a0419c4f9b4df71a407b5b8c2f70beabaa91899ceec7f265789db865868d4e60",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/c6ceaf54-7ea9-58c2-9c73-9af2c2a7e2a1-illus-adult-lateral-r1.webp",
+  "bytes": 149336,
+  "format": "webp",
+  "sha256": "ddeded9c0982c27a0667a5402a93bc1cc0c792ecc4beefc612ecc82fbbac8f73",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          91,
+          77,
+          935,
+          637
+        ],
+        "margins": [
+          91,
+          77,
+          89,
+          77
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7843137254901961
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          92,
+          78,
+          934,
+          636
+        ],
+        "margins": [
+          92,
+          78,
+          90,
+          78
+        ],
+        "occupancy": [
+          0.822265625,
+          0.7815126050420168
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 642,
+    "outsideLargest": 5057,
+    "enclosedTransparent": 2441,
+    "faint": 15338,
+    "possibleMatte": 7531
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2386,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:55:52.056168+00:00"
+}

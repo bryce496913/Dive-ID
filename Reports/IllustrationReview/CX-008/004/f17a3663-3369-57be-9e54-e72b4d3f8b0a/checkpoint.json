@@ -1,0 +1,181 @@
+{
+  "id": "f17a3663-3369-57be-9e54-e72b4d3f8b0a",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "8829c4fffee6c9e997d8dfa558a23ba1cb681450467e985add353cc2cf93ad8c",
+      "usage": "standard candidate",
+      "processingID": "4ba5c8f0be0a90e20f7616f18f49cfd3cd205583e2140e227579ebfa6d3e6c90",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/f17a3663-3369-57be-9e54-e72b4d3f8b0a/4ba5c8f0be0a90e2/display/f17a3663-3369-57be-9e54-e72b4d3f8b0a-illus-adult-lateral-r1.webp",
+      "bytes": 138384,
+      "size": [
+        1024,
+        549
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "6c30ddbeb6451d89f8bbc4d6d52e8549d40cda070ddf79cf7d5b2f4477b965fb",
+      "usage": "standard candidate",
+      "processingID": "ccf63fdfe0768acd3c3012aebc7d1d828942ec0ffd2cc4cd6f6acdacf886af89",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/004/exports/contract/f17a3663-3369-57be-9e54-e72b4d3f8b0a/ccf63fdfe0768acd/thumbnails/f17a3663-3369-57be-9e54-e72b4d3f8b0a-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13682,
+      "size": [
+        256,
+        137
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "f17a3663-3369-57be-9e54-e72b4d3f8b0a",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "f17a3663-3369-57be-9e54-e72b4d3f8b0a",
+      "assetID": "illus:f17a3663-3369-57be-9e54-e72b4d3f8b0a:adult:lateral",
+      "scientificName": "Ostorhinchus novemfasciatus",
+      "commonName": "Sevenstriped cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/004/f17a3663-3369-57be-9e54-e72b4d3f8b0a/native.png",
+      "nativeSHA256": "6588e6bcb09af97257d1fc21469c8d2affc3fdac88ee2d9d21006b27b16153e5",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check stripe count and whether midline marks should be this regular. Verify tail margins."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/004/f17a3663-3369-57be-9e54-e72b4d3f8b0a/generation.json",
+      "generationSHA256": "ce9f7b959d96113afc95f007abb0a62b5819f2036313c7a54142a4c7740e4e00",
+      "origin": "Reports/IllustrationReview/CX-008/004/f17a3663-3369-57be-9e54-e72b4d3f8b0a/generation.json",
+      "originSHA256": "ce9f7b959d96113afc95f007abb0a62b5819f2036313c7a54142a4c7740e4e00"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1998215,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            20,
+            1770,
+            887
+          ],
+          "margins": [
+            0,
+            20,
+            4,
+            0
+          ],
+          "occupancy": [
+            0.9977452085682075,
+            0.9774520856820744
+          ],
+          "centerOffset": [
+            -2.0,
+            10.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            25,
+            25,
+            1755,
+            865
+          ],
+          "margins": [
+            25,
+            25,
+            19,
+            22
+          ],
+          "occupancy": [
+            0.9751972942502819,
+            0.9470124013528749
+          ],
+          "centerOffset": [
+            3.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            26,
+            26,
+            1753,
+            862
+          ],
+          "margins": [
+            26,
+            26,
+            21,
+            25
+          ],
+          "occupancy": [
+            0.9735062006764374,
+            0.9425028184892897
+          ],
+          "centerOffset": [
+            2.5,
+            0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 49,
+      "opaqueEdge": 0,
+      "components": 667,
+      "outsideLargest": 2243,
+      "enclosedTransparent": 3559,
+      "faint": 24926,
+      "possibleMatte": 12370
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "004",
+  "processed": "2026-12-27",
+  "scientificReview": "Check stripe count and whether midline marks should be this regular. Verify tail margins.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "f17a3663-3369-57be-9e54-e72b4d3f8b0a",
+    "revision": 1,
+    "text": "White cardinalfish with narrow brown stripes, a row of elongated dark marks and blue-white lines near the eye.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "6588e6bcb09af97257d1fc21469c8d2affc3fdac88ee2d9d21006b27b16153e5",
+    "hashes": [
+      "8829c4fffee6c9e997d8dfa558a23ba1cb681450467e985add353cc2cf93ad8c",
+      "6c30ddbeb6451d89f8bbc4d6d52e8549d40cda070ddf79cf7d5b2f4477b965fb"
+    ]
+  }
+}

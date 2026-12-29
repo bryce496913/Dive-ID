@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+    "assetID": "illus:4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5:adult:lateral",
+    "scientificName": "Acanthurus guttatus",
+    "commonName": "Whitespotted surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/native.png",
+    "nativeSHA256": "b86148e5cb4e490db5b52cb2cdb0152ea2b8a575838fe677be4d9a42aede75c4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot spacing and scalpel colour against closer view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/generation.json",
+    "generationSHA256": "2346f08e0b6399cafdcb0b1083c4b0cc18305955f6507f950613fc1bcc251f54",
+    "origin": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/generation.json",
+    "originSHA256": "2346f08e0b6399cafdcb0b1083c4b0cc18305955f6507f950613fc1bcc251f54"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4ae49db4f302b342e3ce0258a8fd42cb9aca7150f199cb30467bb76fb683dedc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1765,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13222,
+  "format": "webp",
+  "sha256": "80cb481e714a3b87f63045f8a08ec39ea2133b4c934d403c74ade83c83de1577",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          10,
+          243,
+          126
+        ],
+        "margins": [
+          16,
+          10,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8405797101449275
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          241,
+          124
+        ],
+        "margins": [
+          18,
+          12,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8115942028985508
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          240,
+          123
+        ],
+        "margins": [
+          19,
+          13,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 9,
+    "enclosedTransparent": 450,
+    "faint": 657,
+    "possibleMatte": 224
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1064,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:40.967600+00:00"
+}

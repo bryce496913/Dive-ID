@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "57869747-aa7b-545d-82dd-7ee421e0e181",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "57869747-aa7b-545d-82dd-7ee421e0e181",
+    "assetID": "illus:57869747-aa7b-545d-82dd-7ee421e0e181:adult:lateral",
+    "scientificName": "Pseudechidna brummeri",
+    "commonName": "White ribbon eel",
+    "master": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/native.png",
+    "nativeSHA256": "367ea4f52cbe3429d505bc1aedab7dc4704192bb048991ef01fec1da95c6ec87",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Fine flecks present. Check elongation and fin visibility on white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/generation.json",
+    "generationSHA256": "b2bde8da9b463bdc08a0910ead297c0b8b9781b74a101e0b114e5b2f63c84723",
+    "origin": "Reports/IllustrationReview/CX-008/027/57869747-aa7b-545d-82dd-7ee421e0e181/generation.json",
+    "originSHA256": "b2bde8da9b463bdc08a0910ead297c0b8b9781b74a101e0b114e5b2f63c84723"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7ff977bd5cb89315a5f7561b4fe66e148204576537d87ec079e927aa964358fa",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      11,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 401,
+  "path": "display/57869747-aa7b-545d-82dd-7ee421e0e181-illus-adult-lateral-r1.webp",
+  "bytes": 35664,
+  "format": "webp",
+  "sha256": "a17aa730a6afd8e2b2f4c1e3c06332ee4e38146048215f3cb33f74406e04b061",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          57,
+          56,
+          977,
+          334
+        ],
+        "margins": [
+          57,
+          56,
+          47,
+          67
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6932668329177057
+        ],
+        "centerOffset": [
+          5.0,
+          -5.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          64,
+          119,
+          975,
+          258
+        ],
+        "margins": [
+          64,
+          119,
+          49,
+          143
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.34663341645885287
+        ],
+        "centerOffset": [
+          7.5,
+          -12.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          120,
+          973,
+          258
+        ],
+        "margins": [
+          64,
+          120,
+          51,
+          143
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.34413965087281795
+        ],
+        "centerOffset": [
+          6.5,
+          -11.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 261,
+    "outsideLargest": 1379,
+    "enclosedTransparent": 1701,
+    "faint": 6001,
+    "possibleMatte": 4411
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 0.944,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:50:30.182153+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "cef76ddd-4a80-52cf-b168-7a87876ae243",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cef76ddd-4a80-52cf-b168-7a87876ae243",
+    "assetID": "illus:cef76ddd-4a80-52cf-b168-7a87876ae243:adult:lateral",
+    "scientificName": "Ostorhinchus taeniophorus",
+    "commonName": "Reef-flat cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/native.png",
+    "nativeSHA256": "5e997ec280f35bff3c363439bab39f7469fae2882219bf8d92df2ae67ac72d11",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Compare band widths with nigrofasciatus. Check dorsal edges and stripe endpoints."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/generation.json",
+    "generationSHA256": "01f94ef0e4b71dc744008d1a4dac722950b905d2af8aba1005ed35ac20122583",
+    "origin": "Reports/IllustrationReview/CX-008/004/cef76ddd-4a80-52cf-b168-7a87876ae243/generation.json",
+    "originSHA256": "01f94ef0e4b71dc744008d1a4dac722950b905d2af8aba1005ed35ac20122583"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6618e9948c66881166a5c1cd62738822bb7097c60f6fc02acfe68721e6bf0364",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      6,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/cef76ddd-4a80-52cf-b168-7a87876ae243-illus-adult-lateral-r1.webp",
+  "bytes": 121534,
+  "format": "webp",
+  "sha256": "4d7f32cd631348b869955da826076f59b6b979de306e137fed9639929f41af8a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          514
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          77,
+          968,
+          488
+        ],
+        "margins": [
+          71,
+          77,
+          56,
+          72
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7339285714285714
+        ],
+        "centerOffset": [
+          7.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          78,
+          967,
+          487
+        ],
+        "margins": [
+          72,
+          78,
+          57,
+          73
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7303571428571428
+        ],
+        "centerOffset": [
+          7.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 201,
+    "outsideLargest": 592,
+    "enclosedTransparent": 2431,
+    "faint": 6486,
+    "possibleMatte": 3099
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2305,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T13:49:29.680011+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "4931e611-9940-55af-9903-7c4fde8d89b6",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "738f2522ac09ccff184ccac8e055328f5a284a61c624916d1ee6807752eb7fff",
+      "usage": "standard candidate",
+      "processingID": "2bf89f05a6abff0d0c01c9bbb4fc5876adadc29bc8f79a8c6e8bb4a19c7984f7",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/003/exports/contract/4931e611-9940-55af-9903-7c4fde8d89b6/2bf89f05a6abff0d/display/4931e611-9940-55af-9903-7c4fde8d89b6-illus-adult-lateral-r1.webp",
+      "bytes": 122834,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "783d417058351d09e55f33f6db9d9ae38e49f98c0f545b70aa397f5af2eedca2",
+      "usage": "standard candidate",
+      "processingID": "ccad5dcefa9cb160d158b2b5a05b568696a8d95f8e8bf86256c7c708704b1e0f",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/003/exports/contract/4931e611-9940-55af-9903-7c4fde8d89b6/ccad5dcefa9cb160/thumbnails/4931e611-9940-55af-9903-7c4fde8d89b6-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12764,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4931e611-9940-55af-9903-7c4fde8d89b6",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4931e611-9940-55af-9903-7c4fde8d89b6",
+      "assetID": "illus:4931e611-9940-55af-9903-7c4fde8d89b6:adult:lateral",
+      "scientificName": "Ostorhinchus chrysopomus",
+      "commonName": "Spotted-gill cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/003/4931e611-9940-55af-9903-7c4fde8d89b6/native.png",
+      "nativeSHA256": "c670209e92df1ee138c5c39d9d70541547679ef38547c259e282836f321e59ea",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Smaller tail spot than fleurieu. Verify gill markings, first dorsal tip and eye stripe length."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/003/4931e611-9940-55af-9903-7c4fde8d89b6/generation.json",
+      "generationSHA256": "dc75a7e2846c242acd02a2159e7df3bf8c508215600f6c1e9ab616ecd44f51af",
+      "origin": "Reports/IllustrationReview/CX-008/003/4931e611-9940-55af-9903-7c4fde8d89b6/generation.json",
+      "originSHA256": "dc75a7e2846c242acd02a2159e7df3bf8c508215600f6c1e9ab616ecd44f51af"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1779292,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            1.0
+          ],
+          "centerOffset": [
+            -7.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            31,
+            56,
+            1745,
+            838
+          ],
+          "margins": [
+            31,
+            56,
+            29,
+            49
+          ],
+          "occupancy": [
+            0.9661781285231116,
+            0.8816234498308907
+          ],
+          "centerOffset": [
+            1.0,
+            3.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            31,
+            58,
+            1743,
+            837
+          ],
+          "margins": [
+            31,
+            58,
+            31,
+            50
+          ],
+          "occupancy": [
+            0.9650507328072153,
+            0.8782412626832018
+          ],
+          "centerOffset": [
+            0.0,
+            4.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 63,
+      "opaqueEdge": 0,
+      "components": 937,
+      "outsideLargest": 2743,
+      "enclosedTransparent": 3514,
+      "faint": 36158,
+      "possibleMatte": 15396
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "003",
+  "processed": "2026-12-27",
+  "scientificReview": "Smaller tail spot than fleurieu. Verify gill markings, first dorsal tip and eye stripe length.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4931e611-9940-55af-9903-7c4fde8d89b6",
+    "revision": 1,
+    "text": "Pale yellow cardinalfish with a blue-edged dark eye mask, a fading stripe and tiny dark tail spot.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "c670209e92df1ee138c5c39d9d70541547679ef38547c259e282836f321e59ea",
+    "hashes": [
+      "738f2522ac09ccff184ccac8e055328f5a284a61c624916d1ee6807752eb7fff",
+      "783d417058351d09e55f33f6db9d9ae38e49f98c0f545b70aa397f5af2eedca2"
+    ]
+  }
+}

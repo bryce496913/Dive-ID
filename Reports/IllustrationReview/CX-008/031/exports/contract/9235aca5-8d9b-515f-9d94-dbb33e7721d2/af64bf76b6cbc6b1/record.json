@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9235aca5-8d9b-515f-9d94-dbb33e7721d2",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9235aca5-8d9b-515f-9d94-dbb33e7721d2",
+    "assetID": "illus:9235aca5-8d9b-515f-9d94-dbb33e7721d2:adult:lateral",
+    "scientificName": "Chaetodon pelewensis",
+    "commonName": "Sunset butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/9235aca5-8d9b-515f-9d94-dbb33e7721d2/native.png",
+    "nativeSHA256": "6473930686e850e000900f378cd68134de05ffed8c7d22f43763cb40c0d1bed2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check wave slope and transition to dots in mirrored view. Tail saturation needs independent confirmation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/9235aca5-8d9b-515f-9d94-dbb33e7721d2/generation.json",
+    "generationSHA256": "82edc3feb1be2f2a992b2bc2e26a0ebb1b459937c48777a30e1e67a7d1a653e2",
+    "origin": "Reports/IllustrationReview/CX-008/031/9235aca5-8d9b-515f-9d94-dbb33e7721d2/generation.json",
+    "originSHA256": "82edc3feb1be2f2a992b2bc2e26a0ebb1b459937c48777a30e1e67a7d1a653e2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "af64bf76b6cbc6b1c434bd67fc430a84008b3275bd59c7c85b9af28c3afb1ea8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1520,
+      1005
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/9235aca5-8d9b-515f-9d94-dbb33e7721d2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16758,
+  "format": "webp",
+  "sha256": "08dcb2ed97f2f0c24491456103d6d4b4ff0bedcf40e56b8e738df2db1adf567b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          14,
+          243,
+          166
+        ],
+        "margins": [
+          18,
+          14,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8587570621468926
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          16,
+          241,
+          164
+        ],
+        "margins": [
+          20,
+          16,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8361581920903954
+        ],
+        "centerOffset": [
+          2.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          16,
+          241,
+          163
+        ],
+        "margins": [
+          21,
+          16,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8305084745762712
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 36,
+    "enclosedTransparent": 518,
+    "faint": 833,
+    "possibleMatte": 222
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1565,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:46:36.216611+00:00"
+}

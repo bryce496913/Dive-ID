@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "407f3be8-7b60-51e8-bf9f-478667072e06",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "407f3be8-7b60-51e8-bf9f-478667072e06",
+    "assetID": "illus:407f3be8-7b60-51e8-bf9f-478667072e06:adult:lateral",
+    "scientificName": "Dascyllus melanurus",
+    "commonName": "Blacktail humbug",
+    "master": "Reports/IllustrationReview/CX-008/015/407f3be8-7b60-51e8-bf9f-478667072e06/native.png",
+    "nativeSHA256": "198af91096b0a0d2015dca0c40119a55baf6c3367f8c81906c9a93ae902835bf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Three bars and caudal rim clear. Check posterior band angle and body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/407f3be8-7b60-51e8-bf9f-478667072e06/generation.json",
+    "generationSHA256": "e40aea10ad41aa528b6a4afad64ed3e8ecf7f1d36b77dfdcc0d376c969536d44",
+    "origin": "Reports/IllustrationReview/CX-008/015/407f3be8-7b60-51e8-bf9f-478667072e06/generation.json",
+    "originSHA256": "e40aea10ad41aa528b6a4afad64ed3e8ecf7f1d36b77dfdcc0d376c969536d44"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "466a925d279a9a52ac26be2bdd8eb2603c40ae4b94a15be9e333f00afe8d8b47",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/407f3be8-7b60-51e8-bf9f-478667072e06-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14164,
+  "format": "webp",
+  "sha256": "812bba18e2fe2639e6d54df644ef3c2cde7b8033d55b87d95f7fa4add52b48fb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          14,
+          244,
+          169
+        ],
+        "margins": [
+          21,
+          14,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8611111111111112
+        ],
+        "centerOffset": [
+          4.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          20,
+          237,
+          163
+        ],
+        "margins": [
+          23,
+          20,
+          19,
+          17
+        ],
+        "occupancy": [
+          0.8359375,
+          0.7944444444444444
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          21,
+          237,
+          162
+        ],
+        "margins": [
+          23,
+          21,
+          19,
+          18
+        ],
+        "occupancy": [
+          0.8359375,
+          0.7833333333333333
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 204,
+    "enclosedTransparent": 546,
+    "faint": 1063,
+    "possibleMatte": 599
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0962,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:20:39.423739+00:00"
+}

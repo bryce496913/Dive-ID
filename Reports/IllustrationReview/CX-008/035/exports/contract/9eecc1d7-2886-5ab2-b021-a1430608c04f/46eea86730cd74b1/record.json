@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9eecc1d7-2886-5ab2-b021-a1430608c04f",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9eecc1d7-2886-5ab2-b021-a1430608c04f",
+    "assetID": "illus:9eecc1d7-2886-5ab2-b021-a1430608c04f:adult:lateral",
+    "scientificName": "Pomacanthus asfur",
+    "commonName": "Arabian angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/native.png",
+    "nativeSHA256": "cd456b5de9e75ad1da388a5df7472dd65401e3926f7f46950dbd0242efe46f15",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check crescent position and sweep against angled photo. Streamers faint on dark plate."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/generation.json",
+    "generationSHA256": "60e9d1329a923ec7d303f5050de78d90a9e3f5c8adc28aca2e0aaa3772894a24",
+    "origin": "Reports/IllustrationReview/CX-008/035/9eecc1d7-2886-5ab2-b021-a1430608c04f/generation.json",
+    "originSHA256": "60e9d1329a923ec7d303f5050de78d90a9e3f5c8adc28aca2e0aaa3772894a24"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "46eea86730cd74b1eb356357699fcae36aa77fbf9b16e5fa5388cb6402232aed",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/9eecc1d7-2886-5ab2-b021-a1430608c04f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13372,
+  "format": "webp",
+  "sha256": "716e66e5ca8aa001dc7f540dd299f768d441f8c4e775431c2398e59339d7a450",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          22,
+          14,
+          242,
+          160
+        ],
+        "margins": [
+          22,
+          14,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.8248587570621468
+        ],
+        "centerOffset": [
+          4.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          16,
+          242,
+          158
+        ],
+        "margins": [
+          24,
+          16,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8022598870056498
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          25,
+          17,
+          234,
+          157
+        ],
+        "margins": [
+          25,
+          17,
+          22,
+          20
+        ],
+        "occupancy": [
+          0.81640625,
+          0.7909604519774012
+        ],
+        "centerOffset": [
+          1.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 13,
+    "enclosedTransparent": 517,
+    "faint": 899,
+    "possibleMatte": 176
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4282,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:16:50.903998+00:00"
+}

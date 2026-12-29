@@ -1,0 +1,189 @@
+{
+  "id": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "47f598bb350a1ff82615745e345fd62f30e51a35712d2cd630f4de663695b2de",
+      "usage": "standard candidate",
+      "processingID": "2329175ceb2f667396e7755fba687c2d731689d05107a5cda34a637bd67d3f0c",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/045/exports/contract/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/2329175ceb2f6673/display/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5-illus-adult-lateral-r1.webp",
+      "bytes": 115642,
+      "size": [
+        1024,
+        550
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "80cb481e714a3b87f63045f8a08ec39ea2133b4c934d403c74ade83c83de1577",
+      "usage": "standard candidate",
+      "processingID": "4ae49db4f302b342e3ce0258a8fd42cb9aca7150f199cb30467bb76fb683dedc",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/045/exports/contract/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/4ae49db4f302b342/thumbnails/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13222,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+      "variant": "adult",
+      "group": "tang",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+      "assetID": "illus:4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5:adult:lateral",
+      "scientificName": "Acanthurus guttatus",
+      "commonName": "Whitespotted surgeonfish",
+      "master": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/native.png",
+      "nativeSHA256": "b86148e5cb4e490db5b52cb2cdb0152ea2b8a575838fe677be4d9a42aede75c4",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check spot spacing and scalpel colour against closer view."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/generation.json",
+      "generationSHA256": "2346f08e0b6399cafdcb0b1083c4b0cc18305955f6507f950613fc1bcc251f54",
+      "origin": "Reports/IllustrationReview/CX-008/045/4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5/generation.json",
+      "originSHA256": "2346f08e0b6399cafdcb0b1083c4b0cc18305955f6507f950613fc1bcc251f54"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2230217,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            19,
+            1765,
+            887
+          ],
+          "margins": [
+            0,
+            19,
+            9,
+            0
+          ],
+          "occupancy": [
+            0.9949267192784668,
+            0.9785794813979707
+          ],
+          "centerOffset": [
+            -4.5,
+            9.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            54,
+            27,
+            1737,
+            863
+          ],
+          "margins": [
+            54,
+            27,
+            37,
+            24
+          ],
+          "occupancy": [
+            0.9487034949267192,
+            0.9425028184892897
+          ],
+          "centerOffset": [
+            8.5,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            55,
+            28,
+            1735,
+            861
+          ],
+          "margins": [
+            55,
+            28,
+            39,
+            26
+          ],
+          "occupancy": [
+            0.9470124013528749,
+            0.939120631341601
+          ],
+          "centerOffset": [
+            8.0,
+            1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 35,
+      "opaqueEdge": 0,
+      "components": 291,
+      "outsideLargest": 934,
+      "enclosedTransparent": 2946,
+      "faint": 17409,
+      "possibleMatte": 9668
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "045",
+  "processed": "2026-12-28",
+  "scientificReview": "Check spot spacing and scalpel colour against closer view.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+    "revision": 1,
+    "text": "Whitespotted surgeonfish with two pale bars, white dots across its rear half and a yellow patch at the tail base.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "b86148e5cb4e490db5b52cb2cdb0152ea2b8a575838fe677be4d9a42aede75c4",
+    "hashes": [
+      "47f598bb350a1ff82615745e345fd62f30e51a35712d2cd630f4de663695b2de",
+      "80cb481e714a3b87f63045f8a08ec39ea2133b4c934d403c74ade83c83de1577"
+    ]
+  }
+}

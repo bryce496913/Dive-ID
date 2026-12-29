@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3",
+    "assetID": "illus:d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3:adult:lateral",
+    "scientificName": "Chrysiptera biocellata",
+    "commonName": "Twinspot damselfish",
+    "master": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/native.png",
+    "nativeSHA256": "ca0116fe8b24caed91def46af54069222ed8b9d07921d2c000305a3104ef0869",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm lower spot height, blue rim and transition at pale bar."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/generation.json",
+    "generationSHA256": "3f100a7b8f7ef92e9cccffebeb02af2607c37f82ed5905427b35f1f6395ce319",
+    "origin": "Reports/IllustrationReview/CX-008/014/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3/generation.json",
+    "originSHA256": "3f100a7b8f7ef92e9cccffebeb02af2607c37f82ed5905427b35f1f6395ce319"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "62fbb280a16784db4d431376b76a287e9d8113c5b0f79eee16514bc1b17a1c6b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/d2b37ed9-9fb4-5b7f-bde1-d13b8e3aa5c3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12636,
+  "format": "webp",
+  "sha256": "99679ef1eb227c3a9718ec2509569a8284ac1c64e7bdbd62e85e84791410fd4c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          245,
+          126
+        ],
+        "margins": [
+          15,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          243,
+          124
+        ],
+        "margins": [
+          17,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8043478260869565
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          242,
+          123
+        ],
+        "margins": [
+          18,
+          14,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 31,
+    "enclosedTransparent": 452,
+    "faint": 733,
+    "possibleMatte": 191
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.8417,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:12.531005+00:00"
+}

@@ -1,0 +1,79 @@
+{
+  "speciesId": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6441",
+    "inaturalist:photo:432581504"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAethaloperca rogaa (Redmouth grouper), 7185ade9-5a22-59e8-926a-016eb22ba6d2. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 60 cm total length. Recorded at depths of 3–60 m.\n\nG — Biology\nadult. Robust deep bodied grouper in observed light phase. Large oblique closed jaw with protruding lower lip and maxilla extending behind eye. Irregular brown facial patches around golden eye over pale cream cheek. Fine grey beige mottling, dark rounded pectoral with pale centre, dusky pelvic. Long rounded soft dorsal and anal, broad nearly truncate translucent grey tail. No forehead hump. Dorsal fin: 9 spines, 17–18 soft rays. Anal fin: 3 spines, 8–9 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "8b1bec09a1f2c307ff5342247a616d01ffc4f77abcb302c5b1e96b038dd41b34",
+  "appearanceSHA256": "7cea7f4f16be9e915e6938f11a51d4794f08f71f081bf8d37a8be9be3fa6c586",
+  "identitySHA256": "511428fd8e3f38bc745987b3333e6d7e654f7b8e47e2a57d452475dfcc78da05",
+  "promptSHA256": "a13010f6009f41470f1c33f27c08b147416af732594b99f07e82436ebb3c9f93",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei.",
+    "recorded_variation: Recorded forms: Juvenile: white; fin edge; white margins on the dorsal fin and tail; mimics Centropyge."
+  ],
+  "study": {
+    "speciesId": "7185ade9-5a22-59e8-926a-016eb22ba6d2",
+    "scientificName": "Aethaloperca rogaa",
+    "commonName": "Redmouth grouper",
+    "group": "predator",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Robust deep bodied grouper in observed light phase. Large oblique closed jaw with protruding lower lip and maxilla extending behind eye. Irregular brown facial patches around golden eye over pale cream cheek. Fine grey beige mottling, dark rounded pectoral with pale centre, dusky pelvic. Long rounded soft dorsal and anal, broad nearly truncate translucent grey tail. No forehead hump. Dorsal fin: 9 spines, 17–18 soft rays. Anal fin: 3 spines, 8–9 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:6441",
+      "inaturalist:photo:432581504"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    }
+  },
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/7185ade9-5a22-59e8-926a-016eb22ba6d2-inat-432581504.jpg",
+  "photoSHA256": "ec1755462f70caac87c2e60c2c24749da38f1952c52e96def23aa84ade886b28",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/047/7185ade9-5a22-59e8-926a-016eb22ba6d2/native.png",
+    "sha256": "d4f8ee7c8eaa077d2e1200829fdd3c41036bc2fef848d6018e9ecaf6d371eda4"
+  }
+}

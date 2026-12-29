@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2caffa55-4897-565d-aa7f-32f950102213",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2caffa55-4897-565d-aa7f-32f950102213",
+    "assetID": "illus:2caffa55-4897-565d-aa7f-32f950102213:adult:lateral",
+    "scientificName": "Neoglyphidodon thoracotaeniatus",
+    "commonName": "Barhead damsel",
+    "master": "Reports/IllustrationReview/CX-008/016/2caffa55-4897-565d-aa7f-32f950102213/native.png",
+    "nativeSHA256": "ec1b3736c7368a22cb4b68b9e7b4d6d0bbb9407dfcb24293ff6c136f802c5bee",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify slant and extension above eye against archive. Check black coverage on throat."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/2caffa55-4897-565d-aa7f-32f950102213/generation.json",
+    "generationSHA256": "917d905a6b3ae8bd2082012a62fee34a5a1c9dabe919928534d24723adca57e5",
+    "origin": "Reports/IllustrationReview/CX-008/016/2caffa55-4897-565d-aa7f-32f950102213/generation.json",
+    "originSHA256": "917d905a6b3ae8bd2082012a62fee34a5a1c9dabe919928534d24723adca57e5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fee3a5f5ca1fbe61219164835f68b93f56e7cfc1a12dc91f22a2ffc18e3fd657",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 567,
+  "path": "display/2caffa55-4897-565d-aa7f-32f950102213-illus-adult-lateral-r1.webp",
+  "bytes": 121374,
+  "format": "webp",
+  "sha256": "22bfaca31274a8e83a671d6269ca3cfc21381532a54c99557aeecd142805ff13",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          49,
+          976,
+          521
+        ],
+        "margins": [
+          46,
+          49,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8324514991181657
+        ],
+        "centerOffset": [
+          -1.0,
+          1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          81,
+          57,
+          969,
+          514
+        ],
+        "margins": [
+          81,
+          57,
+          55,
+          53
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8059964726631393
+        ],
+        "centerOffset": [
+          13.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          81,
+          58,
+          968,
+          513
+        ],
+        "margins": [
+          81,
+          58,
+          56,
+          54
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.8024691358024691
+        ],
+        "centerOffset": [
+          12.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 188,
+    "outsideLargest": 672,
+    "enclosedTransparent": 1968,
+    "faint": 7708,
+    "possibleMatte": 5539
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7708,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:26:17.811646+00:00"
+}

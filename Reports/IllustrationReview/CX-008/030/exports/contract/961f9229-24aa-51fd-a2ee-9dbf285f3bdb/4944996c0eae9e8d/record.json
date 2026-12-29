@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "961f9229-24aa-51fd-a2ee-9dbf285f3bdb",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "961f9229-24aa-51fd-a2ee-9dbf285f3bdb",
+    "assetID": "illus:961f9229-24aa-51fd-a2ee-9dbf285f3bdb:adult:lateral",
+    "scientificName": "Chaetodon marleyi",
+    "commonName": "Doublesash butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/961f9229-24aa-51fd-a2ee-9dbf285f3bdb/native.png",
+    "nativeSHA256": "8322c4961083c1b0fba57c38f38e14787cd3054445132050409980f6e77dc4c4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Only one body band. Restore two sashes as in observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/961f9229-24aa-51fd-a2ee-9dbf285f3bdb/generation.json",
+    "generationSHA256": "ea322c7a45e7f638f7169df78237165b1e22857086868035dcdf9db070e650b5",
+    "origin": "Reports/IllustrationReview/CX-008/030/961f9229-24aa-51fd-a2ee-9dbf285f3bdb/generation.json",
+    "originSHA256": "ea322c7a45e7f638f7169df78237165b1e22857086868035dcdf9db070e650b5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4944996c0eae9e8dd912b16d15db20ae080e7ce34418699ca11231a553765b6a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1526,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/961f9229-24aa-51fd-a2ee-9dbf285f3bdb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14904,
+  "format": "webp",
+  "sha256": "30e6257b68f2dbb580883329da1ffa760ec015d564abe3818ffed22921773800",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          243,
+          163
+        ],
+        "margins": [
+          17,
+          11,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8491620111731844
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          19,
+          241,
+          161
+        ],
+        "margins": [
+          19,
+          19,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7932960893854749
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          20,
+          240,
+          160
+        ],
+        "margins": [
+          19,
+          20,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7821229050279329
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 93,
+    "enclosedTransparent": 531,
+    "faint": 858,
+    "possibleMatte": 235
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5441,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:19.793717+00:00"
+}

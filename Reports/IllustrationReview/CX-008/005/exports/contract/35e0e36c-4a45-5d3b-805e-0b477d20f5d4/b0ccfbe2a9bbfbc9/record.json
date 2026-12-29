@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "35e0e36c-4a45-5d3b-805e-0b477d20f5d4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "35e0e36c-4a45-5d3b-805e-0b477d20f5d4",
+    "assetID": "illus:35e0e36c-4a45-5d3b-805e-0b477d20f5d4:adult:lateral",
+    "scientificName": "Diagramma melanacrum",
+    "commonName": "Blackfin slatey",
+    "master": "Reports/IllustrationReview/CX-008/005/35e0e36c-4a45-5d3b-805e-0b477d20f5d4/native.png",
+    "nativeSHA256": "5000d31308b539dd755775673586579c05b3612c93e11a80001db47613c7f3fe",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Black lower tail present. Spots look more regular than in observation. Confirm scale pattern, fin counts and dorsal pigmentation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/35e0e36c-4a45-5d3b-805e-0b477d20f5d4/generation.json",
+    "generationSHA256": "f7d80bb0986ebb0586731c0c5109af37c4958a4f48387393252a78a86c98e47b",
+    "origin": "Reports/IllustrationReview/CX-008/005/35e0e36c-4a45-5d3b-805e-0b477d20f5d4/generation.json",
+    "originSHA256": "f7d80bb0986ebb0586731c0c5109af37c4958a4f48387393252a78a86c98e47b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b0ccfbe2a9bbfbc99be1a66d320eb84f3177a50386f47fd1c722eec3e963de4c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/35e0e36c-4a45-5d3b-805e-0b477d20f5d4-illus-adult-lateral-r1.webp",
+  "bytes": 138478,
+  "format": "webp",
+  "sha256": "a033506d9f3d600616cc36c4fc16d3b97a90a02b797e96c1eccf23f96fbec1b3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          51,
+          972,
+          510
+        ],
+        "margins": [
+          71,
+          51,
+          52,
+          52
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.8167259786476868
+        ],
+        "centerOffset": [
+          9.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          52,
+          972,
+          509
+        ],
+        "margins": [
+          72,
+          52,
+          52,
+          53
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8131672597864769
+        ],
+        "centerOffset": [
+          10.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 261,
+    "outsideLargest": 1714,
+    "enclosedTransparent": 2175,
+    "faint": 6569,
+    "possibleMatte": 3672
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5621,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:02:43.835831+00:00"
+}

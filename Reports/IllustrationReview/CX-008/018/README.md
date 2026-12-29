@@ -1,0 +1,35 @@
+# CX-008 / 018 · Review candidates
+
+[Plate](plate.jpg) · [White](light.jpg) · [Thumbnail](thumb.jpg) · [Style comparison](style.jpg) · [Review CSV](review.csv)
+
+Every revision awaits human review. Scientific notes are AI-assisted. The candidate folders contain the source packets, native PNGs and checkpoint records with alpha measurements, processing hashes and draft accessibility text.
+
+Species | Revision | Files | Review
+---|---|---|---
+Pomacentrus burroughi | — | — | Silhouette in coral. Red spots not resolved. inaturalist:photo:704614168
+[Pomacentrus callainus](a4f6a607-5006-5dba-9029-bad4e657b27f/) | 1 | [master](a4f6a607-5006-5dba-9029-bad4e657b27f/native.png) · [display](exports/contract/a4f6a607-5006-5dba-9029-bad4e657b27f/bbfacdad0bd52fa9/display/a4f6a607-5006-5dba-9029-bad4e657b27f-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/a4f6a607-5006-5dba-9029-bad4e657b27f/37653e3938becd4b/thumbnails/a4f6a607-5006-5dba-9029-bad4e657b27f-illus-adult-lateral-r1-thumb.webp) | Pair passes · Pectoral mark and cool flank retained. Check saturation and fork depth against additional lateral views.
+Pomacentrus coelestis | — | — | Resolve blue body against orange and yellow only export. Check regional tail colour. inaturalist:photo:255739715
+[Pomacentrus colini](e191ff72-3e76-531d-aa73-5e1369f04d41/) | 1 | [master](e191ff72-3e76-531d-aa73-5e1369f04d41/native.png) · [display](exports/contract/e191ff72-3e76-531d-aa73-5e1369f04d41/e8874e0f98ab9b8a/display/e191ff72-3e76-531d-aa73-5e1369f04d41-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/e191ff72-3e76-531d-aa73-5e1369f04d41/3e4fb228d849621b/thumbnails/e191ff72-3e76-531d-aa73-5e1369f04d41-illus-adult-lateral-r1-thumb.webp) | Pair passes · Posterior ocellus and blue trim visible. Check tail opacity and phase.
+Pomacentrus cuneatus | — | — | Check persistence of bright blue lines and ocellus beyond juvenile phase. inaturalist:photo:397315374
+[Pomacentrus geminospilus](2f00c196-9824-5c91-8b1c-f0be18264f56/) | 1 | [master](2f00c196-9824-5c91-8b1c-f0be18264f56/native.png) · [display](exports/contract/2f00c196-9824-5c91-8b1c-f0be18264f56/1e39b03f5110e5de/display/2f00c196-9824-5c91-8b1c-f0be18264f56-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/2f00c196-9824-5c91-8b1c-f0be18264f56/f53dce62ccafeb53/thumbnails/2f00c196-9824-5c91-8b1c-f0be18264f56-illus-adult-lateral-r1-thumb.webp) | Pair passes · Both marks resolve on the master. Confirm peduncle spot contrast and tail profile.
+Pomacentrus grammorhynchus | — | — | Blue stripes on yellow suggest juvenile. Verify adult. inaturalist:photo:749279927
+[Pomacentrus imitator](4f5be507-02c1-57d2-b0f8-956900b10632/) | 1 | [master](4f5be507-02c1-57d2-b0f8-956900b10632/native.png) · [display](exports/contract/4f5be507-02c1-57d2-b0f8-956900b10632/6ab4ffc4d77b5c01/display/4f5be507-02c1-57d2-b0f8-956900b10632-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/4f5be507-02c1-57d2-b0f8-956900b10632/6a42353f2e942ddc/thumbnails/4f5be507-02c1-57d2-b0f8-956900b10632-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Tail contrast is clear. Verify blue edging and dark scale detail on device.
+Pomacentrus indicus | — | — | Rear view in coral prevents checking yellow and blue boundaries. inaturalist:photo:67186997
+Pomacentrus javanicus | — | — | Small catch with fins pressed flat. Confirm adult tail. inaturalist:photo:612002915
+Pomacentrus komodoensis | — | — | Tail hidden by foreground coral. Cannot verify fin borders. inaturalist:photo:365002921
+Pomacentrus lepidogenys | — | — | Photograph too distant to confirm yellow dorsal or stage. inaturalist:photo:340927489
+Pomacentrus leptus | — | — | Shadow obscures fin tips and facial detail. inaturalist:photo:249641980
+Pomacentrus littoralis | — | — | Hand-held specimen with damaged tail. Need adult live colour and spot pattern. inaturalist:photo:385256766
+Pomacentrus melanochir | — | — | Multiple black silhouettes lack visible diagnostic orange edging. inaturalist:photo:220100303
+Pomacentrus microspilus | — | — | Frontal and overhead. Verify dorsal count and spot pattern. inaturalist:photo:206683580
+[Pomacentrus moluccensis](6d6401c3-72f2-5af0-acd3-1afb234514d1/) | 1 | [master](6d6401c3-72f2-5af0-acd3-1afb234514d1/native.png) · [display](exports/contract/6d6401c3-72f2-5af0-acd3-1afb234514d1/79d6fcdf1c5fa517/display/6d6401c3-72f2-5af0-acd3-1afb234514d1-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/6d6401c3-72f2-5af0-acd3-1afb234514d1/45bd7bbe2d6c5fa0/thumbnails/6d6401c3-72f2-5af0-acd3-1afb234514d1-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Warm flank and pectoral accent visible. Check stronger orange against daylight examples.
+Pomacentrus nagasakiensis | — | — | Small blue frontal subject. White tail cannot be assessed. inaturalist:photo:180632542
+Pomacentrus nigromanus | — | — | Obscured caudal and anal boundaries. Verify dark anal. inaturalist:photo:58449254
+[Pomacentrus nigromarginatus](679c645e-8ac3-511f-96bd-37d887584af9/) | 1 | [master](679c645e-8ac3-511f-96bd-37d887584af9/native.png) · [display](exports/contract/679c645e-8ac3-511f-96bd-37d887584af9/b112e498bf393472/display/679c645e-8ac3-511f-96bd-37d887584af9-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/679c645e-8ac3-511f-96bd-37d887584af9/9b3d8abc546513d7/thumbnails/679c645e-8ac3-511f-96bd-37d887584af9-illus-adult-lateral-r1-thumb.webp) | Pair passes · Colour transition and axil mark visible. Check posterior yellow extent and pelvic colour.
+Pomacentrus opisthostigma | — | — | Anal 14 spines with no dorsal count. Verify field mapping CX-008-R5. inaturalist:photo:623108045
+[Pomacentrus pavo](5f6ab60c-f588-5974-ae05-e7f152a99746/) | 1 | [master](5f6ab60c-f588-5974-ae05-e7f152a99746/native.png) · [display](exports/contract/5f6ab60c-f588-5974-ae05-e7f152a99746/45b2aa7bb41f484b/display/5f6ab60c-f588-5974-ae05-e7f152a99746-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/5f6ab60c-f588-5974-ae05-e7f152a99746/d70cf765dd1da37f/thumbnails/5f6ab60c-f588-5974-ae05-e7f152a99746-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Blue flank and yellow lobes retained. Verify yellow coverage and fin edging.
+[Pomacentrus philippinus](7c2acba1-7c54-531b-92dd-3434647f5753/) | 1 | [master](7c2acba1-7c54-531b-92dd-3434647f5753/native.png) · [display](exports/contract/7c2acba1-7c54-531b-92dd-3434647f5753/67ae93dfdf3de84e/display/7c2acba1-7c54-531b-92dd-3434647f5753-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7c2acba1-7c54-531b-92dd-3434647f5753/fd639a4f827c6896/thumbnails/7c2acba1-7c54-531b-92dd-3434647f5753-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Reticulation and posterior accents present. Fork looks deeper and axillary patch larger than observation. Seek spread-tail view before acceptance.
+Pomacentrus pikei | — | — | Head-on yellow subject. Cannot verify lip or flank markings. inaturalist:photo:248505206
+Pomacentrus polyspinus | — | — | Dark catch with fins against fingers. Need live colour and edge pattern. inaturalist:photo:464400597
+
+[Margin and encoding flags](issues.jpg)

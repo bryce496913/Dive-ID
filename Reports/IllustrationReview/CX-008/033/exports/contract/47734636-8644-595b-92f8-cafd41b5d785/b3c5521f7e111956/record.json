@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "47734636-8644-595b-92f8-cafd41b5d785",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "47734636-8644-595b-92f8-cafd41b5d785",
+    "assetID": "illus:47734636-8644-595b-92f8-cafd41b5d785:adult:lateral",
+    "scientificName": "Centropyge bispinosa",
+    "commonName": "Twospined angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/47734636-8644-595b-92f8-cafd41b5d785/native.png",
+    "nativeSHA256": "899a79a4d4e770c54f23f173c08f8e7f660c213da78e0920d2969d8c24b537f2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bars become dots below. Verify density, cheek spines and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/47734636-8644-595b-92f8-cafd41b5d785/generation.json",
+    "generationSHA256": "170d616f44ec1aead206a1025b0096030f1b51841f12b0a2828b3fd7e6ff4627",
+    "origin": "Reports/IllustrationReview/CX-008/033/47734636-8644-595b-92f8-cafd41b5d785/generation.json",
+    "originSHA256": "170d616f44ec1aead206a1025b0096030f1b51841f12b0a2828b3fd7e6ff4627"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b3c5521f7e111956b2f3abd7d492747dafd9eb9fac6123d4440dce40873317e1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1516,
+      1010
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 176,
+  "path": "thumbnails/47734636-8644-595b-92f8-cafd41b5d785-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16162,
+  "format": "webp",
+  "sha256": "9e3312bb5f8384b2c0ef8f21c4a77227c4a55ec69df6ceb2b3d7756540b57cda",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          17,
+          243,
+          162
+        ],
+        "margins": [
+          15,
+          17,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.8238636363636364
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          19,
+          241,
+          157
+        ],
+        "margins": [
+          20,
+          19,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7840909090909091
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          20,
+          240,
+          156
+        ],
+        "margins": [
+          21,
+          20,
+          16,
+          20
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7727272727272727
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 34,
+    "enclosedTransparent": 435,
+    "faint": 756,
+    "possibleMatte": 78
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 8.7613,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:03:03.235449+00:00"
+}

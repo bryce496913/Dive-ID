@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f65ab929-3814-514e-8221-d842a83f78be",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f65ab929-3814-514e-8221-d842a83f78be",
+    "assetID": "illus:f65ab929-3814-514e-8221-d842a83f78be:adult:lateral",
+    "scientificName": "Labroides pectoralis",
+    "commonName": "Breastspot cleaner wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/f65ab929-3814-514e-8221-d842a83f78be/native.png",
+    "nativeSHA256": "a35f51d2431cac57d46c51069719520d397fec40eac27b1857019c0ce5866718",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic outline unresolved. Verify folded versus missing fins and spot location with additional ventrolateral evidence before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/f65ab929-3814-514e-8221-d842a83f78be/generation.json",
+    "generationSHA256": "4aca751a11db58e33866ceda878e180671b928439d6c5478177d15c53c850511",
+    "origin": "Reports/IllustrationReview/CX-008/041/f65ab929-3814-514e-8221-d842a83f78be/generation.json",
+    "originSHA256": "4aca751a11db58e33866ceda878e180671b928439d6c5478177d15c53c850511"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7990f000ef3a154cf9651bad7090b79c0ead0be8ea43df3e5ab180e8e21a85af",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/f65ab929-3814-514e-8221-d842a83f78be-illus-adult-lateral-r1.webp",
+  "bytes": 69472,
+  "format": "webp",
+  "sha256": "e8c0805598e146ea6c3f17951eb920a2b26bf3921d9d3c634c6df51d537d6fec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          359
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7728395061728395
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          87,
+          87,
+          942,
+          302
+        ],
+        "margins": [
+          87,
+          87,
+          82,
+          103
+        ],
+        "occupancy": [
+          0.8349609375,
+          0.5308641975308642
+        ],
+        "centerOffset": [
+          2.5,
+          -8.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          88,
+          941,
+          301
+        ],
+        "margins": [
+          88,
+          88,
+          83,
+          104
+        ],
+        "occupancy": [
+          0.8330078125,
+          0.5259259259259259
+        ],
+        "centerOffset": [
+          2.5,
+          -8.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 105,
+    "outsideLargest": 847,
+    "enclosedTransparent": 1775,
+    "faint": 4406,
+    "possibleMatte": 1827
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1813,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:25:00.101660+00:00"
+}

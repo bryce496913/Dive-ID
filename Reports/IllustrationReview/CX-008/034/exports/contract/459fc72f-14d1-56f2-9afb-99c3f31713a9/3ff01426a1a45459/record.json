@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "459fc72f-14d1-56f2-9afb-99c3f31713a9",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "459fc72f-14d1-56f2-9afb-99c3f31713a9",
+    "assetID": "illus:459fc72f-14d1-56f2-9afb-99c3f31713a9:adult:lateral",
+    "scientificName": "Chaetodontoplus dimidiatus",
+    "commonName": "Velvet angelfish",
+    "master": "Reports/IllustrationReview/CX-008/034/459fc72f-14d1-56f2-9afb-99c3f31713a9/native.png",
+    "nativeSHA256": "90f2a534aa14d2b463014fef3a55f69eadc1236e7aae93ee8f215569e3c763db",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check straight flank division, pale cheek extent and fine yellow margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/034/459fc72f-14d1-56f2-9afb-99c3f31713a9/generation.json",
+    "generationSHA256": "e18d02807d67f7d35443a48d06310f9327139e4a56b93acafe90c69a56502b33",
+    "origin": "Reports/IllustrationReview/CX-008/034/459fc72f-14d1-56f2-9afb-99c3f31713a9/generation.json",
+    "originSHA256": "e18d02807d67f7d35443a48d06310f9327139e4a56b93acafe90c69a56502b33"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3ff01426a1a4545983de1054d6071a04517ec7b8afe5ef7bcc1fbeef0e0f8eed",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      45,
+      1516,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 173,
+  "path": "thumbnails/459fc72f-14d1-56f2-9afb-99c3f31713a9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12610,
+  "format": "webp",
+  "sha256": "a670523b339a0e708973d1f06de15a95e4b75b48080f24bbe64f5839a851a2dc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          24,
+          12,
+          243,
+          156
+        ],
+        "margins": [
+          24,
+          12,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8323699421965318
+        ],
+        "centerOffset": [
+          5.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          26,
+          14,
+          241,
+          154
+        ],
+        "margins": [
+          26,
+          14,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8092485549132948
+        ],
+        "centerOffset": [
+          5.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          15,
+          241,
+          153
+        ],
+        "margins": [
+          26,
+          15,
+          15,
+          20
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7976878612716763
+        ],
+        "centerOffset": [
+          5.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 6,
+    "enclosedTransparent": 527,
+    "faint": 710,
+    "possibleMatte": 146
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6024,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:10:04.829956+00:00"
+}

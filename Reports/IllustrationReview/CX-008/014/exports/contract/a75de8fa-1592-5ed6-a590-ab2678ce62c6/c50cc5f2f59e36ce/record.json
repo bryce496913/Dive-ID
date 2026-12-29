@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a75de8fa-1592-5ed6-a590-ab2678ce62c6",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a75de8fa-1592-5ed6-a590-ab2678ce62c6",
+    "assetID": "illus:a75de8fa-1592-5ed6-a590-ab2678ce62c6:adult:lateral",
+    "scientificName": "Chromis xanthochira",
+    "commonName": "Yellow-axil chromis",
+    "master": "Reports/IllustrationReview/CX-008/014/a75de8fa-1592-5ed6-a590-ab2678ce62c6/native.png",
+    "nativeSHA256": "0f26fd620acb9f5341cc8c1a30d70bd14b4123fc7ec27c39cc80d5af1c83c5e6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check gold extent onto gill and tail fork length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/a75de8fa-1592-5ed6-a590-ab2678ce62c6/generation.json",
+    "generationSHA256": "f2c72a5b2979394b93dec8506b23cfa5cc1cd3d45f5ddee02d9dae7187d6d260",
+    "origin": "Reports/IllustrationReview/CX-008/014/a75de8fa-1592-5ed6-a590-ab2678ce62c6/generation.json",
+    "originSHA256": "f2c72a5b2979394b93dec8506b23cfa5cc1cd3d45f5ddee02d9dae7187d6d260"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c50cc5f2f59e36ce7eb2eba447eb226c6905fd89a56ae861fd12600e033d29e9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/a75de8fa-1592-5ed6-a590-ab2678ce62c6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12496,
+  "format": "webp",
+  "sha256": "0e90bad6dd3a067dde2a32f2a02e589bfb26c7fb367088ccc4e7239ac9e4d74f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          23,
+          11,
+          244,
+          130
+        ],
+        "margins": [
+          23,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8439716312056738
+        ],
+        "centerOffset": [
+          5.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          25,
+          13,
+          236,
+          128
+        ],
+        "margins": [
+          25,
+          13,
+          20,
+          13
+        ],
+        "occupancy": [
+          0.82421875,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          14,
+          235,
+          127
+        ],
+        "margins": [
+          26,
+          14,
+          21,
+          14
+        ],
+        "occupancy": [
+          0.81640625,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 189,
+    "enclosedTransparent": 479,
+    "faint": 872,
+    "possibleMatte": 346
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8243,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:11.538168+00:00"
+}

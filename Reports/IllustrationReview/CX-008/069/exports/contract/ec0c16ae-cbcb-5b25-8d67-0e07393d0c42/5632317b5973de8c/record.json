@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ec0c16ae-cbcb-5b25-8d67-0e07393d0c42",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ec0c16ae-cbcb-5b25-8d67-0e07393d0c42",
+    "assetID": "illus:ec0c16ae-cbcb-5b25-8d67-0e07393d0c42:adult:lateral",
+    "scientificName": "Koumansetta rainfordi",
+    "commonName": "Old glory",
+    "master": "Reports/IllustrationReview/CX-008/069/ec0c16ae-cbcb-5b25-8d67-0e07393d0c42/native.png",
+    "nativeSHA256": "f3bbd92ce92a7b6304641c3ce470fcd76d2bb15720e50b13d4f92eafa97770db",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check ocellus position and stripe count, especially along belly."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/069/ec0c16ae-cbcb-5b25-8d67-0e07393d0c42/generation.json",
+    "generationSHA256": "5a386f360abf5cc42c4e20848aad259dbe9585266a9a2a4b0cf381e7d41a21c1",
+    "origin": "Reports/IllustrationReview/CX-008/069/ec0c16ae-cbcb-5b25-8d67-0e07393d0c42/generation.json",
+    "originSHA256": "5a386f360abf5cc42c4e20848aad259dbe9585266a9a2a4b0cf381e7d41a21c1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5632317b5973de8cbd1a8e0eb1632098f94e2dbca5b5879d2dbbe3c6a67dfb38",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2156,
+      700
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/ec0c16ae-cbcb-5b25-8d67-0e07393d0c42-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10202,
+  "format": "webp",
+  "sha256": "233978d99168fa226e4d2d4a45b54408cdeda44477731d04fe41f6e91cc94109",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          243,
+          85
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7272727272727273
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          241,
+          83
+        ],
+        "margins": [
+          17,
+          15,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.875,
+          0.6868686868686869
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          17,
+          240,
+          83
+        ],
+        "margins": [
+          17,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 20,
+    "outsideLargest": 41,
+    "enclosedTransparent": 424,
+    "faint": 647,
+    "possibleMatte": 212
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.9453,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:41:42.858934+00:00"
+}

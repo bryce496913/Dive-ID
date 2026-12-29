@@ -1,0 +1,185 @@
+{
+  "id": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "17ce642a5f9ef08f1ac367c0ac22117ef2b02d8c43930c32ea08332e753dd163",
+      "usage": "standard candidate",
+      "processingID": "7e794a14b5c8f8a9e51822c3e299c1ef8fa79bd054f0bf2f14559f27d1c6840d",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/052/exports/contract/3ecd3903-c9b4-5920-9377-79c62f4d5674/7e794a14b5c8f8a9/display/3ecd3903-c9b4-5920-9377-79c62f4d5674-illus-adult-lateral-r1.webp",
+      "bytes": 95504,
+      "size": [
+        1024,
+        553
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "7deb99d873a19fb2d1a5076563d640ceab1a28d911192a0d1fa2405865c18dd2",
+      "usage": "standard candidate",
+      "processingID": "b2c89ace0e5b8df4098f676bb8843f15659453bf5a9ac37649cba036a7cebcce",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/052/exports/contract/3ecd3903-c9b4-5920-9377-79c62f4d5674/b2c89ace0e5b8df4/thumbnails/3ecd3903-c9b4-5920-9377-79c62f4d5674-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10056,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 1,
+      "id": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+      "assetID": "illus:3ecd3903-c9b4-5920-9377-79c62f4d5674:adult:lateral",
+      "scientificName": "Caesio xanthonota",
+      "commonName": "Yellowback fusilier",
+      "master": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/native.png",
+      "nativeSHA256": "061905788738549c04f21f8356eee394a5935f553017e63f1a35747bb0217f35",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check width of yellow against oblique view and pectoral spot size."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/generation.json",
+      "generationSHA256": "f823d1a7ca9757185d8a36a5d21e95cef6d0e89aa0491d94de889200524f0fe7",
+      "origin": "Reports/IllustrationReview/CX-008/052/3ecd3903-c9b4-5920-9377-79c62f4d5674/generation.json",
+      "originSHA256": "f823d1a7ca9757185d8a36a5d21e95cef6d0e89aa0491d94de889200524f0fe7"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1338668,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            17,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            17,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            -7.0,
+            8.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            56,
+            108,
+            1733,
+            777
+          ],
+          "margins": [
+            56,
+            108,
+            41,
+            110
+          ],
+          "occupancy": [
+            0.9453213077790305,
+            0.7542277339346111
+          ],
+          "centerOffset": [
+            7.5,
+            -1.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            56,
+            109,
+            1731,
+            776
+          ],
+          "margins": [
+            56,
+            109,
+            43,
+            111
+          ],
+          "occupancy": [
+            0.9441939120631342,
+            0.7519729425028185
+          ],
+          "centerOffset": [
+            6.5,
+            -1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 45,
+      "opaqueEdge": 0,
+      "components": 904,
+      "outsideLargest": 2583,
+      "enclosedTransparent": 2819,
+      "faint": 26923,
+      "possibleMatte": 7197
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "052",
+  "processed": "2026-12-28",
+  "scientificReview": "Check width of yellow against oblique view and pectoral spot size.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3ecd3903-c9b4-5920-9377-79c62f4d5674",
+    "revision": 1,
+    "text": "Yellowback fusilier with yellow from forehead to forked tail, light blue sides and a dark spot at the pectoral base.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "061905788738549c04f21f8356eee394a5935f553017e63f1a35747bb0217f35",
+    "hashes": [
+      "17ce642a5f9ef08f1ac367c0ac22117ef2b02d8c43930c32ea08332e753dd163",
+      "7deb99d873a19fb2d1a5076563d640ceab1a28d911192a0d1fa2405865c18dd2"
+    ]
+  }
+}

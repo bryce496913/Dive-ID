@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "23e1e814-c29f-5389-ac49-13cacf9ce0c5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "23e1e814-c29f-5389-ac49-13cacf9ce0c5",
+    "assetID": "illus:23e1e814-c29f-5389-ac49-13cacf9ce0c5:adult:lateral",
+    "scientificName": "Abudefduf abdominalis",
+    "commonName": "Green damselfish",
+    "master": "Reports/IllustrationReview/CX-008/010/23e1e814-c29f-5389-ac49-13cacf9ce0c5/native.png",
+    "nativeSHA256": "2134ae09c08e09f8c87d0c4fae41a1c5a7e898ff7573ba0258369895aa096ce1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spacing of two rear marks. Last mark bolder than broken mark in photo. Verify spot alignment."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/23e1e814-c29f-5389-ac49-13cacf9ce0c5/generation.json",
+    "generationSHA256": "86e0f7e183d39a53a735ce530674547d89c8a82d56fcbc5d1e83be3ecfd571c8",
+    "origin": "Reports/IllustrationReview/CX-008/010/23e1e814-c29f-5389-ac49-13cacf9ce0c5/generation.json",
+    "originSHA256": "86e0f7e183d39a53a735ce530674547d89c8a82d56fcbc5d1e83be3ecfd571c8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "34f3fa12ebbfa63b488b34c50cafb57f2550ad4475764256225fc7b58e6f8abc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      27,
+      0,
+      1764,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/23e1e814-c29f-5389-ac49-13cacf9ce0c5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12172,
+  "format": "webp",
+  "sha256": "2867daf17640b8b5738e0be7b28712aba2bbe2542544a8de1cc65c57d3884cdc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          240,
+          132
+        ],
+        "margins": [
+          15,
+          11,
+          16,
+          10
+        ],
+        "occupancy": [
+          0.87890625,
+          0.852112676056338
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          238,
+          130
+        ],
+        "margins": [
+          17,
+          13,
+          18,
+          12
+        ],
+        "occupancy": [
+          0.86328125,
+          0.823943661971831
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          14,
+          237,
+          129
+        ],
+        "margins": [
+          17,
+          14,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.859375,
+          0.8098591549295775
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 19,
+    "enclosedTransparent": 450,
+    "faint": 689,
+    "possibleMatte": 212
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7161,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:48:15.073369+00:00"
+}

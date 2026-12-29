@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "84325bdf-ba48-525f-9e79-98fcaa1bca57",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "84325bdf-ba48-525f-9e79-98fcaa1bca57",
+    "assetID": "illus:84325bdf-ba48-525f-9e79-98fcaa1bca57:adult:lateral",
+    "scientificName": "Coris batuensis",
+    "commonName": "Batu coris",
+    "master": "Reports/IllustrationReview/CX-008/038/84325bdf-ba48-525f-9e79-98fcaa1bca57/native.png",
+    "nativeSHA256": "f99029ae069677e1d99d0e35e02f11cc84fee49fb3461f3e79a03dc9da3a09c4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar number, faint lower spots and maturity of photographed phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/84325bdf-ba48-525f-9e79-98fcaa1bca57/generation.json",
+    "generationSHA256": "baaa86c585d81d2a56020a719f06a840f01cc7dc2118558f1953ab2b827b6615",
+    "origin": "Reports/IllustrationReview/CX-008/038/84325bdf-ba48-525f-9e79-98fcaa1bca57/generation.json",
+    "originSHA256": "baaa86c585d81d2a56020a719f06a840f01cc7dc2118558f1953ab2b827b6615"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fcb564ace6dee5972851613057bb0175d3402ac0ffa186e9a82f59e5765ec377",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2166,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/84325bdf-ba48-525f-9e79-98fcaa1bca57-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10746,
+  "format": "webp",
+  "sha256": "cdc1a78fb973247067e66a442385a2ad15436fa53d9290fb583997203f074a7f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          243,
+          88
+        ],
+        "margins": [
+          15,
+          11,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          241,
+          86
+        ],
+        "margins": [
+          17,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          240,
+          86
+        ],
+        "margins": [
+          18,
+          16,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.693069306930693
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 36,
+    "enclosedTransparent": 446,
+    "faint": 742,
+    "possibleMatte": 247
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0383,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:50.370298+00:00"
+}

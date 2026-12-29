@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "cb635aff-baf7-5198-a150-feb4f04f904d",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cb635aff-baf7-5198-a150-feb4f04f904d",
+    "assetID": "illus:cb635aff-baf7-5198-a150-feb4f04f904d:adult:lateral",
+    "scientificName": "Thalassoma lunare",
+    "commonName": "Moon wrasse",
+    "master": "Reports/IllustrationReview/CX-008/045/cb635aff-baf7-5198-a150-feb4f04f904d/native.png",
+    "nativeSHA256": "5406b38112a63f25f87a4ef7791e1396f520e089a95542414a29d7194c6bc61d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check body depth and pink pectoral patch extent against adult phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/cb635aff-baf7-5198-a150-feb4f04f904d/generation.json",
+    "generationSHA256": "b60e5b5fc5760eec2160e7f597aa741d6e3b0badd7d6daf3ae32293cbceda8d8",
+    "origin": "Reports/IllustrationReview/CX-008/045/cb635aff-baf7-5198-a150-feb4f04f904d/generation.json",
+    "originSHA256": "b60e5b5fc5760eec2160e7f597aa741d6e3b0badd7d6daf3ae32293cbceda8d8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "51a51196de39438f6b79d591b3030fcac3d6d387af609b42cf874dc27105e602",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1750,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/cb635aff-baf7-5198-a150-feb4f04f904d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12154,
+  "format": "webp",
+  "sha256": "38bd205a1d9cf32c20a215c8b7431449f71356efe5147f329dc7381a78003155",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          246,
+          127
+        ],
+        "margins": [
+          15,
+          12,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          20,
+          244,
+          120
+        ],
+        "margins": [
+          17,
+          20,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7092198581560284
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          22,
+          242,
+          120
+        ],
+        "margins": [
+          18,
+          22,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.6950354609929078
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 66,
+    "enclosedTransparent": 439,
+    "faint": 711,
+    "possibleMatte": 124
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.707,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:04:38.743595+00:00"
+}

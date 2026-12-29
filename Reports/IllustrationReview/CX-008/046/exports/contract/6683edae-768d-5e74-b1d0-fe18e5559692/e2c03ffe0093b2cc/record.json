@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6683edae-768d-5e74-b1d0-fe18e5559692",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6683edae-768d-5e74-b1d0-fe18e5559692",
+    "assetID": "illus:6683edae-768d-5e74-b1d0-fe18e5559692:adult:lateral",
+    "scientificName": "Ctenochaetus striatus",
+    "commonName": "Striated surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/046/6683edae-768d-5e74-b1d0-fe18e5559692/native.png",
+    "nativeSHA256": "7511b26ae878dc54cef0c620324345c6e4d9a6372af6a6c3306fbae224603bbd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review stripe density and yellow anal edge. Posterior fin points shorter than photographed."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/046/6683edae-768d-5e74-b1d0-fe18e5559692/generation.json",
+    "generationSHA256": "f4622f96ce5f8a5dd84fb433ff2d71ca3f858b44e8e0759ccc79410f6301d8c0",
+    "origin": "Reports/IllustrationReview/CX-008/046/6683edae-768d-5e74-b1d0-fe18e5559692/generation.json",
+    "originSHA256": "f4622f96ce5f8a5dd84fb433ff2d71ca3f858b44e8e0759ccc79410f6301d8c0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e2c03ffe0093b2cc74ec3aff61b8a4be0c9f12b18ca783d9bf7c4c6891c396ef",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      41,
+      21,
+      1756,
+      869
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/6683edae-768d-5e74-b1d0-fe18e5559692-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12002,
+  "format": "webp",
+  "sha256": "e3ca8f31b637441c8e30f4568293538aa79bd6e95d88dbdb7faece263454373b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          11,
+          242,
+          126
+        ],
+        "margins": [
+          13,
+          11,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          13,
+          240,
+          124
+        ],
+        "margins": [
+          15,
+          13,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8043478260869565
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          14,
+          239,
+          123
+        ],
+        "margins": [
+          15,
+          14,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 36,
+    "enclosedTransparent": 460,
+    "faint": 650,
+    "possibleMatte": 130
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.7502,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:10:54.183969+00:00"
+}

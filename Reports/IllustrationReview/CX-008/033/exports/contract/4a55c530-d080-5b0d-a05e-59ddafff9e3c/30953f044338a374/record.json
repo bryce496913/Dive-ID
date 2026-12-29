@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4a55c530-d080-5b0d-a05e-59ddafff9e3c",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4a55c530-d080-5b0d-a05e-59ddafff9e3c",
+    "assetID": "illus:4a55c530-d080-5b0d-a05e-59ddafff9e3c:adult:lateral",
+    "scientificName": "Centropyge bicolor",
+    "commonName": "Bicolor angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/4a55c530-d080-5b0d-a05e-59ddafff9e3c/native.png",
+    "nativeSHA256": "a03f047f5a34f380273ee6498aa8aeaeb4959e3294f44ef8026abf5e179172fc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check crown arch width and junction at spiny dorsal against reversed view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/4a55c530-d080-5b0d-a05e-59ddafff9e3c/generation.json",
+    "generationSHA256": "39da62e27d0bfe03d94a33c8ce5785581b1cee847f3ddfa5dd8a33346fab67b8",
+    "origin": "Reports/IllustrationReview/CX-008/033/4a55c530-d080-5b0d-a05e-59ddafff9e3c/generation.json",
+    "originSHA256": "39da62e27d0bfe03d94a33c8ce5785581b1cee847f3ddfa5dd8a33346fab67b8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "30953f044338a374c63cb5fdd0d92a7f41aca50f97107e13ab300d9ff8cd3b1b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 713,
+  "path": "display/4a55c530-d080-5b0d-a05e-59ddafff9e3c-illus-adult-lateral-r1.webp",
+  "bytes": 160306,
+  "format": "webp",
+  "sha256": "4a96cc061a0ecb75a3576dd2b931b193dfccd882731b0d547f1903acadf44395",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          667
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8709677419354839
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          89,
+          86,
+          941,
+          630
+        ],
+        "margins": [
+          89,
+          86,
+          83,
+          83
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7629733520336606
+        ],
+        "centerOffset": [
+          3.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          90,
+          87,
+          940,
+          629
+        ],
+        "margins": [
+          90,
+          87,
+          84,
+          84
+        ],
+        "occupancy": [
+          0.830078125,
+          0.7601683029453016
+        ],
+        "centerOffset": [
+          3.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 903,
+    "outsideLargest": 5258,
+    "enclosedTransparent": 4122,
+    "faint": 20606,
+    "possibleMatte": 6329
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3261,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:03:02.558906+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e72de321-e8a2-5733-a22d-c1f2ecde31eb",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e72de321-e8a2-5733-a22d-c1f2ecde31eb",
+    "assetID": "illus:e72de321-e8a2-5733-a22d-c1f2ecde31eb:adult:lateral",
+    "scientificName": "Paracaesio sordida",
+    "commonName": "Sordid snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/native.png",
+    "nativeSHA256": "5ee0fbf579ef5800434fef57b23dec0284b8a8af282eb9fb9be04739227ac2b9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Scale rows visible. Verify contrast and caudal lobe length in live fish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/generation.json",
+    "generationSHA256": "1048574bcde4a045eb2ec624dc3834a9a1b6038a4018299bbb6e4a9db631c435",
+    "origin": "Reports/IllustrationReview/CX-008/055/e72de321-e8a2-5733-a22d-c1f2ecde31eb/generation.json",
+    "originSHA256": "1048574bcde4a045eb2ec624dc3834a9a1b6038a4018299bbb6e4a9db631c435"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4ba52522e232e4d11ac4d4df8409bc2e0e14ef26f2a6ef7951bfb30a150bf709",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/e72de321-e8a2-5733-a22d-c1f2ecde31eb-illus-adult-lateral-r1.webp",
+  "bytes": 121478,
+  "format": "webp",
+  "sha256": "5c1cf77d3731ab7e903943465c25a9ddc8ea215fcb5bcacc0012c6aecbdf63c2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          77,
+          974,
+          474
+        ],
+        "margins": [
+          66,
+          77,
+          50,
+          84
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7114695340501792
+        ],
+        "centerOffset": [
+          8.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          78,
+          973,
+          473
+        ],
+        "margins": [
+          67,
+          78,
+          51,
+          85
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7078853046594982
+        ],
+        "centerOffset": [
+          8.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 695,
+    "outsideLargest": 4570,
+    "enclosedTransparent": 2290,
+    "faint": 10663,
+    "possibleMatte": 6593
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.384,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T19:13:01.824029+00:00"
+}

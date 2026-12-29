@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2ac7a63e-58ee-5e5b-a222-40e638be8fc6",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2ac7a63e-58ee-5e5b-a222-40e638be8fc6",
+    "assetID": "illus:2ac7a63e-58ee-5e5b-a222-40e638be8fc6:adult:lateral",
+    "scientificName": "Acanthurus triostegus",
+    "commonName": "Convict surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/046/2ac7a63e-58ee-5e5b-a222-40e638be8fc6/native.png",
+    "nativeSHA256": "431d6ec3d81f8c638ba639c86f7d4df8f7dee4a38dff177b0a89d65870c00a48",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six visible bars. Verify posterior bar length and spine overlap on individual adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/046/2ac7a63e-58ee-5e5b-a222-40e638be8fc6/generation.json",
+    "generationSHA256": "629d7303559ebb96608dd6301761b08a0e971a6b898a3e829551eb8a346a1f63",
+    "origin": "Reports/IllustrationReview/CX-008/046/2ac7a63e-58ee-5e5b-a222-40e638be8fc6/generation.json",
+    "originSHA256": "629d7303559ebb96608dd6301761b08a0e971a6b898a3e829551eb8a346a1f63"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "48b06d789120fb3de57180f743fd4bfbc7a32ccb01c5cf3ca3fa6c9990ca10de",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1523,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 176,
+  "path": "thumbnails/2ac7a63e-58ee-5e5b-a222-40e638be8fc6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13532,
+  "format": "webp",
+  "sha256": "5152d5f4011d25dac060fbd3f175d81e0fd8123099205c2981823340a9870fb3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          17,
+          246,
+          153
+        ],
+        "margins": [
+          11,
+          17,
+          10,
+          23
+        ],
+        "occupancy": [
+          0.91796875,
+          0.7727272727272727
+        ],
+        "centerOffset": [
+          0.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          19,
+          244,
+          151
+        ],
+        "margins": [
+          13,
+          19,
+          12,
+          25
+        ],
+        "occupancy": [
+          0.90234375,
+          0.75
+        ],
+        "centerOffset": [
+          0.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          20,
+          244,
+          151
+        ],
+        "margins": [
+          14,
+          20,
+          12,
+          25
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7443181818181818
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 4,
+    "enclosedTransparent": 509,
+    "faint": 718,
+    "possibleMatte": 181
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3654,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T18:10:53.294637+00:00"
+}

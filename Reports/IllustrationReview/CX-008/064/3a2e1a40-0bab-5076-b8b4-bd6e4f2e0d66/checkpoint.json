@@ -1,0 +1,185 @@
+{
+  "id": "3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "91b40dd2ceff315466f14dbc16c0295dcfea44e35a5e2e278d4b0106a163ce4e",
+      "usage": "standard candidate",
+      "processingID": "c6f7f4e9d240b593cb0ec604c6e58599451c90b0ddb1bd35e6ff3305e3018f27",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/064/exports/contract/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66/c6f7f4e9d240b593/display/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66-illus-adult-lateral-r1.webp",
+      "bytes": 121270,
+      "size": [
+        1024,
+        554
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "73aa215f1e2b4921b859fb4c9568e7aaa3228eddd1d89bac1ebd4a9ad0082c42",
+      "usage": "standard candidate",
+      "processingID": "1fb8d492bd2ebddda3116d305bda8778165f98842f6d8167f3813c154281e06a",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/064/exports/contract/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66/1fb8d492bd2ebddd/thumbnails/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11960,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66",
+      "variant": "adult",
+      "group": "benthic",
+      "view": "lateral",
+      "revision": 1,
+      "id": "3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66",
+      "assetID": "illus:3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66:adult:lateral",
+      "scientificName": "Asterropteryx bipunctata",
+      "commonName": "Orange-spotted goby",
+      "master": "Reports/IllustrationReview/CX-008/064/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66/native.png",
+      "nativeSHA256": "0f3bb93bb7c2d64f345024edd639bbd9ec5efbbe97c2ec6b7e3d6209a132520d",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Trailing spine and caudal ring visible. Review filament length, sex and spot regularity."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/064/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66/generation.json",
+      "generationSHA256": "60eaad642c7c73cc201df58e80adbebf7b1576535a9693acea26db3dd77149e2",
+      "origin": "Reports/IllustrationReview/CX-008/064/3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66/generation.json",
+      "originSHA256": "60eaad642c7c73cc201df58e80adbebf7b1576535a9693acea26db3dd77149e2"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1607084,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            9,
+            1773,
+            887
+          ],
+          "margins": [
+            0,
+            9,
+            1,
+            0
+          ],
+          "occupancy": [
+            0.9994363021420518,
+            0.9898534385569335
+          ],
+          "centerOffset": [
+            -0.5,
+            4.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            70,
+            52,
+            1727,
+            769
+          ],
+          "margins": [
+            70,
+            52,
+            47,
+            118
+          ],
+          "occupancy": [
+            0.9340473506200676,
+            0.8083427282976324
+          ],
+          "centerOffset": [
+            11.5,
+            -33.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            71,
+            53,
+            1725,
+            768
+          ],
+          "margins": [
+            71,
+            53,
+            49,
+            119
+          ],
+          "occupancy": [
+            0.9323562570462233,
+            0.8060879368658399
+          ],
+          "centerOffset": [
+            11.0,
+            -33.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 69,
+      "opaqueEdge": 0,
+      "components": 3641,
+      "outsideLargest": 14276,
+      "enclosedTransparent": 7104,
+      "faint": 75229,
+      "possibleMatte": 47321
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "064",
+  "processed": "2026-12-29",
+  "scientificReview": "Trailing spine and caudal ring visible. Review filament length, sex and spot regularity.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3a2e1a40-0bab-5076-b8b4-bd6e4f2e0d66",
+    "revision": 1,
+    "text": "Orange-spotted goby with yellow-orange dots, a long curved dorsal filament and a blue-ringed black spot before the tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "0f3bb93bb7c2d64f345024edd639bbd9ec5efbbe97c2ec6b7e3d6209a132520d",
+    "hashes": [
+      "91b40dd2ceff315466f14dbc16c0295dcfea44e35a5e2e278d4b0106a163ce4e",
+      "73aa215f1e2b4921b859fb4c9568e7aaa3228eddd1d89bac1ebd4a9ad0082c42"
+    ]
+  }
+}

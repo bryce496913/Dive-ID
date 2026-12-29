@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fc19506c-26a7-5295-94f9-8ea7392c63a5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fc19506c-26a7-5295-94f9-8ea7392c63a5",
+    "assetID": "illus:fc19506c-26a7-5295-94f9-8ea7392c63a5:adult:lateral",
+    "scientificName": "Amphiprion chrysopterus",
+    "commonName": "Orangefin anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/fc19506c-26a7-5295-94f9-8ea7392c63a5/native.png",
+    "nativeSHA256": "c320c28ee34e3cd43cc9dce272726a28ab6dccbb7974c592a6f272c945b7340b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow tail distinguishes from allardi. Check bar tilt, band width and tail indentation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/fc19506c-26a7-5295-94f9-8ea7392c63a5/generation.json",
+    "generationSHA256": "6b8fdeab7805382f6b434129322f6dc5a57fa05959b51dbe2b851e2a0e844362",
+    "origin": "Reports/IllustrationReview/CX-008/011/fc19506c-26a7-5295-94f9-8ea7392c63a5/generation.json",
+    "originSHA256": "6b8fdeab7805382f6b434129322f6dc5a57fa05959b51dbe2b851e2a0e844362"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9f89fd2f3c69492ed012d174c83db4e7040c7e38e8d9d5ca38e31b465c6c3330",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1518,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/fc19506c-26a7-5295-94f9-8ea7392c63a5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12958,
+  "format": "webp",
+  "sha256": "42ceacea73ee5da4c44f41dca6c89165dd1bd99bd5e264962a1a563bd520ad18",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          245,
+          157
+        ],
+        "margins": [
+          15,
+          13,
+          11,
+          20
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8135593220338984
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          16,
+          243,
+          155
+        ],
+        "margins": [
+          17,
+          16,
+          13,
+          22
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7853107344632768
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          17,
+          242,
+          155
+        ],
+        "margins": [
+          18,
+          17,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.875,
+          0.7796610169491526
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 10,
+    "enclosedTransparent": 529,
+    "faint": 699,
+    "possibleMatte": 55
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6454,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T17:55:03.333937+00:00"
+}

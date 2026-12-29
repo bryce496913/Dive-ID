@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ff6c5ca2-3721-510b-9176-7fe008b8a1c6",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ff6c5ca2-3721-510b-9176-7fe008b8a1c6",
+    "assetID": "illus:ff6c5ca2-3721-510b-9176-7fe008b8a1c6:adult:lateral",
+    "scientificName": "Coris formosa",
+    "commonName": "Queen coris",
+    "master": "Reports/IllustrationReview/CX-008/038/ff6c5ca2-3721-510b-9176-7fe008b8a1c6/native.png",
+    "nativeSHA256": "9e29530ad1c501f9ef0ec9dc9cb2ba853f23002017d10d3e84a407c674358629",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe width, orange face extent and dorsal fin colour against additional adult views."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/ff6c5ca2-3721-510b-9176-7fe008b8a1c6/generation.json",
+    "generationSHA256": "9555c7b0def5148eb313c735b9b663a2430865c39a25ff13f6c8ac6296eaeecf",
+    "origin": "Reports/IllustrationReview/CX-008/038/ff6c5ca2-3721-510b-9176-7fe008b8a1c6/generation.json",
+    "originSHA256": "9555c7b0def5148eb313c735b9b663a2430865c39a25ff13f6c8ac6296eaeecf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f648335adbf47e84194671902691816713f68313311edb5d056a3ad1e8fe9d39",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/ff6c5ca2-3721-510b-9176-7fe008b8a1c6-illus-adult-lateral-r1.webp",
+  "bytes": 138130,
+  "format": "webp",
+  "sha256": "c7f557af03b7ff8f81f262a18a9adabd3f9e547e31f530ce0ed1bfa116e9a975",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          506
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          53
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8228980322003577
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          70,
+          959,
+          498
+        ],
+        "margins": [
+          66,
+          70,
+          65,
+          61
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7656529516994633
+        ],
+        "centerOffset": [
+          0.5,
+          4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          71,
+          958,
+          497
+        ],
+        "margins": [
+          67,
+          71,
+          66,
+          62
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7620751341681574
+        ],
+        "centerOffset": [
+          0.5,
+          4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 281,
+    "outsideLargest": 2281,
+    "enclosedTransparent": 2218,
+    "faint": 7628,
+    "possibleMatte": 4693
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7642,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T12:52:50.784175+00:00"
+}

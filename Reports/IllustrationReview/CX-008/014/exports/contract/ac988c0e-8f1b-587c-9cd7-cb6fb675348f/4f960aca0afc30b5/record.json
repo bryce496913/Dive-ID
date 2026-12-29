@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ac988c0e-8f1b-587c-9cd7-cb6fb675348f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ac988c0e-8f1b-587c-9cd7-cb6fb675348f",
+    "assetID": "illus:ac988c0e-8f1b-587c-9cd7-cb6fb675348f:adult:lateral",
+    "scientificName": "Chrysiptera brownriggii",
+    "commonName": "Surge damselfish",
+    "master": "Reports/IllustrationReview/CX-008/014/ac988c0e-8f1b-587c-9cd7-cb6fb675348f/native.png",
+    "nativeSHA256": "85fc9b8dbc05de739af8caab203d02eeb2c8cf36d388a26895294a25f587c871",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of rear white band and dark area at tail base against archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/ac988c0e-8f1b-587c-9cd7-cb6fb675348f/generation.json",
+    "generationSHA256": "b07255e5794b0e929a31fb84b0e4c9944270a9b03618c054f14fa98dbce3f976",
+    "origin": "Reports/IllustrationReview/CX-008/014/ac988c0e-8f1b-587c-9cd7-cb6fb675348f/generation.json",
+    "originSHA256": "b07255e5794b0e929a31fb84b0e4c9944270a9b03618c054f14fa98dbce3f976"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4f960aca0afc30b5ac0742a921b23ce9455d82ea51e78b16db3f381233ad4258",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/ac988c0e-8f1b-587c-9cd7-cb6fb675348f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12014,
+  "format": "webp",
+  "sha256": "112c27305059cc37db97c7fdf1e9f7979050a640614c94b8aac9105912fc07ec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          244,
+          132
+        ],
+        "margins": [
+          17,
+          11,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.88671875,
+          0.852112676056338
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          242,
+          130
+        ],
+        "margins": [
+          19,
+          13,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.87109375,
+          0.823943661971831
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          14,
+          241,
+          130
+        ],
+        "margins": [
+          20,
+          14,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8169014084507042
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 37,
+    "enclosedTransparent": 434,
+    "faint": 716,
+    "possibleMatte": 224
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6103,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:13.633509+00:00"
+}

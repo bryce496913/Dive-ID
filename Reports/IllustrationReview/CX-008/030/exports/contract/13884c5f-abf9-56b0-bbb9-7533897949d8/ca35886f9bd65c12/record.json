@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "13884c5f-abf9-56b0-bbb9-7533897949d8",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "13884c5f-abf9-56b0-bbb9-7533897949d8",
+    "assetID": "illus:13884c5f-abf9-56b0-bbb9-7533897949d8:adult:lateral",
+    "scientificName": "Chaetodon fremblii",
+    "commonName": "Bluestriped butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/native.png",
+    "nativeSHA256": "8ed4f1742a9fde697160f87ef43e796f077fcc3aae710ad9e3ce972ea9142edc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe spacing and tail margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/generation.json",
+    "generationSHA256": "dbdd957358562b34938e96f33ce82e3ae8d51e0218a0d82305373cd5e2314055",
+    "origin": "Reports/IllustrationReview/CX-008/030/13884c5f-abf9-56b0-bbb9-7533897949d8/generation.json",
+    "originSHA256": "dbdd957358562b34938e96f33ce82e3ae8d51e0218a0d82305373cd5e2314055"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ca35886f9bd65c128fcd691d031bf9cea9d6b57fefe947e4ed0f3cec08c2028b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1520,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 705,
+  "path": "display/13884c5f-abf9-56b0-bbb9-7533897949d8-illus-adult-lateral-r1.webp",
+  "bytes": 146244,
+  "format": "webp",
+  "sha256": "e23106de7f26ef8ff62ef8d9147ce4ba075b6799525b11b79c3f28662bc59b24",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          659
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8695035460992908
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          73,
+          959,
+          654
+        ],
+        "margins": [
+          80,
+          73,
+          65,
+          51
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.8241134751773049
+        ],
+        "centerOffset": [
+          7.5,
+          11.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          74,
+          959,
+          653
+        ],
+        "margins": [
+          80,
+          74,
+          65,
+          52
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.8212765957446808
+        ],
+        "centerOffset": [
+          7.5,
+          11.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 111,
+    "outsideLargest": 422,
+    "enclosedTransparent": 2601,
+    "faint": 8296,
+    "possibleMatte": 852
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9138,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T01:37:17.969431+00:00"
+}

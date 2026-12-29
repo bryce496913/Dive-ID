@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "16da2aee-4491-55b7-a8e2-85e44c0b0dbc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "16da2aee-4491-55b7-a8e2-85e44c0b0dbc",
+    "assetID": "illus:16da2aee-4491-55b7-a8e2-85e44c0b0dbc:adult:lateral",
+    "scientificName": "Parupeneus heptacantha",
+    "commonName": "Cinnabar goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/16da2aee-4491-55b7-a8e2-85e44c0b0dbc/native.png",
+    "nativeSHA256": "27774427d9682b6d62e7ed16b6c50f21f55b48fb2d30ca90b1a3623db2e8fda9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dots deepen towards tail. Verify spacing and short barbel length against feeding photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/16da2aee-4491-55b7-a8e2-85e44c0b0dbc/generation.json",
+    "generationSHA256": "f9f6b81a05bc0c0be01c74c31b6a323a88ae7fb94414a5c1d3bb1b44964ee091",
+    "origin": "Reports/IllustrationReview/CX-008/008/16da2aee-4491-55b7-a8e2-85e44c0b0dbc/generation.json",
+    "originSHA256": "f9f6b81a05bc0c0be01c74c31b6a323a88ae7fb94414a5c1d3bb1b44964ee091"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1c1d238b852dd10fca7f26d098798dc91b029a68c8e6537ccbf8590b14b0109e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/16da2aee-4491-55b7-a8e2-85e44c0b0dbc-illus-adult-lateral-r1.webp",
+  "bytes": 122640,
+  "format": "webp",
+  "sha256": "f9f38a7b133661d9c47a96f80da6103baaa8aa47cb29f0e5354d6f7b6f08b8a2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          507
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.833634719710669
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          64,
+          977,
+          475
+        ],
+        "margins": [
+          61,
+          64,
+          47,
+          78
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7432188065099458
+        ],
+        "centerOffset": [
+          7.0,
+          -7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          62,
+          65,
+          976,
+          474
+        ],
+        "margins": [
+          62,
+          65,
+          48,
+          79
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7396021699819169
+        ],
+        "centerOffset": [
+          7.0,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 291,
+    "outsideLargest": 1067,
+    "enclosedTransparent": 2067,
+    "faint": 7380,
+    "possibleMatte": 2811
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9988,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T14:35:53.970902+00:00"
+}

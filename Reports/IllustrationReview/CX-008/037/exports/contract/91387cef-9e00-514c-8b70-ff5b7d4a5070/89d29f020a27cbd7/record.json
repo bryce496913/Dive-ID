@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "91387cef-9e00-514c-8b70-ff5b7d4a5070",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "91387cef-9e00-514c-8b70-ff5b7d4a5070",
+    "assetID": "illus:91387cef-9e00-514c-8b70-ff5b7d4a5070:adult:lateral",
+    "scientificName": "Cheilio inermis",
+    "commonName": "Cigar wrasse",
+    "master": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/native.png",
+    "nativeSHA256": "b70e996d3f45e1ed81a8e6faba3254c0551bd78f83617ab43479384e80a9d045",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify stripe length, dorsal spots and reddish rows under neutral light. Closed mouth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/generation.json",
+    "generationSHA256": "9b43ff7d558a90011aa87f892cf19168f3d445900bd355d4aa7f0f66bf4c9519",
+    "origin": "Reports/IllustrationReview/CX-008/037/91387cef-9e00-514c-8b70-ff5b7d4a5070/generation.json",
+    "originSHA256": "9b43ff7d558a90011aa87f892cf19168f3d445900bd355d4aa7f0f66bf4c9519"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "89d29f020a27cbd7e15c466af323345dce902c5fc2239e6707070a352df84774",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      34,
+      0,
+      2142,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 103,
+  "path": "thumbnails/91387cef-9e00-514c-8b70-ff5b7d4a5070-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9000,
+  "format": "webp",
+  "sha256": "d7067a1a714ce977d2640cb53d3940a043f0de120023eabd1c135a005f5c6689",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          22,
+          246,
+          81
+        ],
+        "margins": [
+          9,
+          22,
+          10,
+          22
+        ],
+        "occupancy": [
+          0.92578125,
+          0.5728155339805825
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          24,
+          244,
+          79
+        ],
+        "margins": [
+          12,
+          24,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.90625,
+          0.5339805825242718
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          25,
+          243,
+          79
+        ],
+        "margins": [
+          12,
+          25,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.90234375,
+          0.5242718446601942
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 26,
+    "enclosedTransparent": 373,
+    "faint": 534,
+    "possibleMatte": 113
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5679,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T02:32:44.563408+00:00"
+}

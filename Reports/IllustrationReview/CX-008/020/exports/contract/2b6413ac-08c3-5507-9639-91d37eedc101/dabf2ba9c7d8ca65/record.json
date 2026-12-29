@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "2b6413ac-08c3-5507-9639-91d37eedc101",
+    "assetID": "illus:2b6413ac-08c3-5507-9639-91d37eedc101:adult:lateral",
+    "scientificName": "Pycnochromis iomelas",
+    "commonName": "Half-and-half chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/native.png",
+    "nativeSHA256": "e816b83586a8a8df580f7dde4ad4f7e5c816fbe993743ba613628033be060f44",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Slope now runs aft toward belly. White starts farther forward than in observation. Verify dorsal extent, tail depth and angle with lateral evidence."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/generation.json",
+    "generationSHA256": "bae8e562607faa3559df0cfff7f49834e22d3417bb7a614527ac399d601cc08d",
+    "origin": "Reports/IllustrationReview/CX-008/020/2b6413ac-08c3-5507-9639-91d37eedc101/r2/generation.json",
+    "originSHA256": "bae8e562607faa3559df0cfff7f49834e22d3417bb7a614527ac399d601cc08d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dabf2ba9c7d8ca6589d585493613b285188af91d8cfe280fca85ad825b49e92d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      17,
+      1522,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/2b6413ac-08c3-5507-9639-91d37eedc101-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12646,
+  "format": "webp",
+  "sha256": "81721f3d90383c767520455c161b0e37cfe1a02875e5d9801d10265e0101aa1a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          16,
+          245,
+          159
+        ],
+        "margins": [
+          11,
+          16,
+          11,
+          21
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7944444444444444
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          20,
+          243,
+          157
+        ],
+        "margins": [
+          13,
+          20,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7611111111111111
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          21,
+          242,
+          156
+        ],
+        "margins": [
+          13,
+          21,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.89453125,
+          0.75
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 16,
+    "enclosedTransparent": 540,
+    "faint": 785,
+    "possibleMatte": 334
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6922,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T23:21:21.180914+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "10121d30-981b-5060-b3f1-1d7d1c451251",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "b936509ad4a57c13f21bff751a8ff32f57937049cb68dc0da8bf2fdc7661782d",
+      "usage": "standard candidate",
+      "processingID": "27c103df6ba012b188812b385ec2d36e6dcedb9d86670d786baf205c5b9bb2d5",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/003/exports/contract/10121d30-981b-5060-b3f1-1d7d1c451251/27c103df6ba012b1/display/10121d30-981b-5060-b3f1-1d7d1c451251-illus-adult-lateral-r1.webp",
+      "bytes": 112020,
+      "size": [
+        1024,
+        559
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "7e26c6dc15a15fa9d64a47fa5e70d47ebcf074ffe7c2c583ad0bbaf9cdd8eefb",
+      "usage": "standard candidate",
+      "processingID": "05759afb0c7936959873810503d083e4079d30210644f2f60edafc411fc5d8c6",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/003/exports/contract/10121d30-981b-5060-b3f1-1d7d1c451251/05759afb0c793695/thumbnails/10121d30-981b-5060-b3f1-1d7d1c451251-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10992,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "10121d30-981b-5060-b3f1-1d7d1c451251",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "10121d30-981b-5060-b3f1-1d7d1c451251",
+      "assetID": "illus:10121d30-981b-5060-b3f1-1d7d1c451251:adult:lateral",
+      "scientificName": "Cheilodipterus zonatus",
+      "commonName": "Yellowbelly cardinalfish",
+      "master": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/native.png",
+      "nativeSHA256": "0e66aab497d6b3e5698768b5762e86d590c8527c5e6e85949eba472c7d73776d",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Belly and unbroken stripe distinguish from cladophilos. Verify spine count and body depth."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/generation.json",
+      "generationSHA256": "7b066179947a78e886ec4cc2e294f16b857b9c51d1594af5d4b83ea1f9f47c25",
+      "origin": "Reports/IllustrationReview/CX-008/003/10121d30-981b-5060-b3f1-1d7d1c451251/generation.json",
+      "originSHA256": "7b066179947a78e886ec4cc2e294f16b857b9c51d1594af5d4b83ea1f9f47c25"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1608597,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            16,
+            1738,
+            887
+          ],
+          "margins": [
+            0,
+            16,
+            36,
+            0
+          ],
+          "occupancy": [
+            0.979706877113867,
+            0.9819616685456595
+          ],
+          "centerOffset": [
+            -18.0,
+            8.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            84,
+            92,
+            1728,
+            798
+          ],
+          "margins": [
+            84,
+            92,
+            46,
+            89
+          ],
+          "occupancy": [
+            0.9267192784667418,
+            0.7959413754227734
+          ],
+          "centerOffset": [
+            19.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            86,
+            93,
+            1727,
+            797
+          ],
+          "margins": [
+            86,
+            93,
+            47,
+            90
+          ],
+          "occupancy": [
+            0.9250281848928974,
+            0.7936865839909808
+          ],
+          "centerOffset": [
+            19.5,
+            1.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 17,
+      "opaqueEdge": 0,
+      "components": 894,
+      "outsideLargest": 2973,
+      "enclosedTransparent": 3127,
+      "faint": 27167,
+      "possibleMatte": 10969
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "003",
+  "processed": "2026-12-27",
+  "scientificReview": "Belly and unbroken stripe distinguish from cladophilos. Verify spine count and body depth.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "10121d30-981b-5060-b3f1-1d7d1c451251",
+    "revision": 1,
+    "text": "Slender silver cardinalfish with a yellow belly, black stripe through the eye and a forked grey tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "0e66aab497d6b3e5698768b5762e86d590c8527c5e6e85949eba472c7d73776d",
+    "hashes": [
+      "b936509ad4a57c13f21bff751a8ff32f57937049cb68dc0da8bf2fdc7661782d",
+      "7e26c6dc15a15fa9d64a47fa5e70d47ebcf074ffe7c2c583ad0bbaf9cdd8eefb"
+    ]
+  }
+}

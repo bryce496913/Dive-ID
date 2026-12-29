@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "120275c3-2a8e-5600-a0c8-66483b49bd29",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "120275c3-2a8e-5600-a0c8-66483b49bd29",
+    "assetID": "illus:120275c3-2a8e-5600-a0c8-66483b49bd29:adult:lateral",
+    "scientificName": "Halichoeres kallochroma",
+    "commonName": "Pink-snout wrasse",
+    "master": "Reports/IllustrationReview/CX-008/039/120275c3-2a8e-5600-a0c8-66483b49bd29/native.png",
+    "nativeSHA256": "767f64d7e0c0e1ff403c4b791c48cbc6a33d38e97af9fe393afb3dea39869763",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail too deeply cut and cyan lip edging weak against archive. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/039/120275c3-2a8e-5600-a0c8-66483b49bd29/generation.json",
+    "generationSHA256": "628397402d70216f73077c761bda7bc575fba6dcef3299fbfe39478c22a8ccc5",
+    "origin": "Reports/IllustrationReview/CX-008/039/120275c3-2a8e-5600-a0c8-66483b49bd29/generation.json",
+    "originSHA256": "628397402d70216f73077c761bda7bc575fba6dcef3299fbfe39478c22a8ccc5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6eb24caa71f25d44d40a4246b142f1864fae55472db2997ead4c68de73601a76",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      41,
+      17,
+      1893,
+      780
+    ],
+    "pad": 92
+  },
+  "width": 256,
+  "height": 119,
+  "path": "thumbnails/120275c3-2a8e-5600-a0c8-66483b49bd29-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11824,
+  "format": "webp",
+  "sha256": "bac27043b2a7fc3fa5f3afaf6b38851edd912b1fefb4a807c2c2d3b544d4774c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          16,
+          246,
+          108
+        ],
+        "margins": [
+          9,
+          16,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.92578125,
+          0.773109243697479
+        ],
+        "centerOffset": [
+          -0.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          18,
+          245,
+          106
+        ],
+        "margins": [
+          11,
+          18,
+          11,
+          13
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7394957983193278
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          19,
+          243,
+          105
+        ],
+        "margins": [
+          12,
+          19,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7226890756302521
+        ],
+        "centerOffset": [
+          -0.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 20,
+    "enclosedTransparent": 451,
+    "faint": 630,
+    "possibleMatte": 108
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 11.0639,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-28T14:12:07.585685+00:00"
+}

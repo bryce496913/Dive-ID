@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "20f8f92a-5a25-5194-95ed-83e763d51e18",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "20f8f92a-5a25-5194-95ed-83e763d51e18",
+    "assetID": "illus:20f8f92a-5a25-5194-95ed-83e763d51e18:adult:lateral",
+    "scientificName": "Plectroglyphidodon insularis",
+    "commonName": "Island gregory",
+    "master": "Reports/IllustrationReview/CX-008/017/20f8f92a-5a25-5194-95ed-83e763d51e18/native.png",
+    "nativeSHA256": "cfd37ab98b12a4cdd6add4e2e766a29849fcd9bc336f882d4ff04974a8090711",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm head shade and yellow extent on peduncle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/20f8f92a-5a25-5194-95ed-83e763d51e18/generation.json",
+    "generationSHA256": "c3f5c72a72d5cf078c9f6a03535d84a6108ccbb47d2fe65e6883fd5953f55dff",
+    "origin": "Reports/IllustrationReview/CX-008/017/20f8f92a-5a25-5194-95ed-83e763d51e18/generation.json",
+    "originSHA256": "c3f5c72a72d5cf078c9f6a03535d84a6108ccbb47d2fe65e6883fd5953f55dff"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7c99e1c37fa35b956d5e877e9d7f702f1ae6770fd26461ae690811b0cf8a159c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/20f8f92a-5a25-5194-95ed-83e763d51e18-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14492,
+  "format": "webp",
+  "sha256": "04d829886f49b489938dd256f02fedaf913609b4e9328615f7b69ff1278af8bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          165
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8651685393258427
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          28,
+          238,
+          155
+        ],
+        "margins": [
+          19,
+          28,
+          18,
+          23
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7134831460674157
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          29,
+          237,
+          154
+        ],
+        "margins": [
+          19,
+          29,
+          19,
+          24
+        ],
+        "occupancy": [
+          0.8515625,
+          0.702247191011236
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 86,
+    "outsideLargest": 1340,
+    "enclosedTransparent": 503,
+    "faint": 2061,
+    "possibleMatte": 1496
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0682,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:32:45.253307+00:00"
+}

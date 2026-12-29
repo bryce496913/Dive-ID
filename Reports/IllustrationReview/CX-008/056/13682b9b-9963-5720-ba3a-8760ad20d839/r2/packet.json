@@ -1,0 +1,80 @@
+{
+  "speciesId": "13682b9b-9963-5720-ba3a-8760ad20d839",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/056/13682b9b-9963-5720-ba3a-8760ad20d839/native.png",
+      "sha256": "e92b7c3f3b9c22ddf08e75d60f7db672964651e395c3275cd0a7850d3ab39a40",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:3329",
+    "inaturalist:photo:24632161"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHypoplectrus unicolor (Butter hamlet), 13682b9b-9963-5720-ba3a-8760ad20d839. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Serranidae (sea basses: groupers and fairy basslets), recorded from the Atlantic Ocean. Reaches about 12.7 cm total length.\n\nG — Biology\nadult. Pale warm cream grey hamlet with gently arched back and small pointed mouth. One conspicuous black oval saddle high across caudal peduncle just ahead of translucent tail. Yellow pelvic fins and subtle yellow on dorsal, faint blue lines by eye, otherwise plain. No hump. Yellow pelvic fins\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n EDIT last reference only. Reduce the black band to a round black spot on upper half of caudal peduncle touching its upper edge. Restore pale cream scales below the spot across the bottom 40 percent of the tail base. Preserve all other features and transparency.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "dcc21a7e6235c877940ceb9a72ff7ca86f27aacedc36d5a379099fa46f8916b2",
+  "appearanceSHA256": "61bbf63d9fb6726fe6dafc3579b6d3e1737f6ed536eced2f278f00979cf2791b",
+  "identitySHA256": "955770dea17ee4e0165526c25586c7486392539417f40c25fe79da7c295a6feb",
+  "promptSHA256": "9d838b7b80bb213e0e5dce1cd509edaf5b134aca9e9f4cf396650111922d0550",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, fins, markings. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "study": {
+    "speciesId": "13682b9b-9963-5720-ba3a-8760ad20d839",
+    "scientificName": "Hypoplectrus unicolor",
+    "commonName": "Butter hamlet",
+    "group": "predator",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Pale warm cream grey hamlet with gently arched back and small pointed mouth. One conspicuous black oval saddle high across caudal peduncle just ahead of translucent tail. Yellow pelvic fins and subtle yellow on dorsal, faint blue lines by eye, otherwise plain. No hump. Yellow pelvic fins",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:3329",
+      "inaturalist:photo:24632161"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    }
+  },
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/13682b9b-9963-5720-ba3a-8760ad20d839-inat-24632161.jpg",
+  "photoSHA256": "8b41a27bc572dc9d758fa9c9ab098c0715179b360eaaf2125c27e2f92cbb1010",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Reference shows pale scales below tail spot."
+}

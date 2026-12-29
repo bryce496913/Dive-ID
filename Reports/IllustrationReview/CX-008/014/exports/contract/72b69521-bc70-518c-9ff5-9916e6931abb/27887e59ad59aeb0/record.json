@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "72b69521-bc70-518c-9ff5-9916e6931abb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72b69521-bc70-518c-9ff5-9916e6931abb",
+    "assetID": "illus:72b69521-bc70-518c-9ff5-9916e6931abb:adult:lateral",
+    "scientificName": "Chrysiptera bleekeri",
+    "commonName": "Bleeker's damsel",
+    "master": "Reports/IllustrationReview/CX-008/014/72b69521-bc70-518c-9ff5-9916e6931abb/native.png",
+    "nativeSHA256": "c86648ac9ced0cc6a55ff2228b8709b37024ce840f2f8dbc5f7beda3655ab04f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of yellow cap against starcki. Tail appears pale as in photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/72b69521-bc70-518c-9ff5-9916e6931abb/generation.json",
+    "generationSHA256": "331bd61d37f32391af69e0b3f1e804d314e970d361728eff19717f28195a1c75",
+    "origin": "Reports/IllustrationReview/CX-008/014/72b69521-bc70-518c-9ff5-9916e6931abb/generation.json",
+    "originSHA256": "331bd61d37f32391af69e0b3f1e804d314e970d361728eff19717f28195a1c75"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27887e59ad59aeb0790335d87f8572e43de1b2419773b83b5023cb4e4a23cd7d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/72b69521-bc70-518c-9ff5-9916e6931abb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12476,
+  "format": "webp",
+  "sha256": "1ca2b7d3f7bdc8a1894689b9e9424f57994ddd7b2e03015bbbfeabacf62fcfdf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          12,
+          241,
+          128
+        ],
+        "margins": [
+          19,
+          12,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          15,
+          239,
+          126
+        ],
+        "margins": [
+          21,
+          15,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          16,
+          238,
+          126
+        ],
+        "margins": [
+          21,
+          16,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 31,
+    "outsideLargest": 68,
+    "enclosedTransparent": 435,
+    "faint": 736,
+    "possibleMatte": 160
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8679,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-27T18:14:13.091111+00:00"
+}
