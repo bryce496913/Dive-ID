@@ -146,6 +146,8 @@ final class GuidedIdentificationEvaluationTests: XCTestCase {
                 guard reading.isSuited else { return -1 }
                 return reading.trust < 0.5 ? 0 : (0..<16).reduce(0) { reading.shares[$1] > 0.001 ? $0 | 1 << $1 : $0 }
             }
+            // CC-007I: questions about sea stars, sea anemones and hermit crabs wait until the catalogue has them.
+            if let kinds = topic.isAbout, !kinds.contains(where: { index.groupSizes[$0] != nil }) { continue }
             if environment["DIVEID_TOPIC_EVIDENCE"] == nil { XCTAssertTrue(topics[topic.rawValue]!.contains { $0 > 0 }, "\(topic) is recorded for no species") }
         }
         // A silent record is never a "no".

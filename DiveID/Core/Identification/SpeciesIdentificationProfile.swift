@@ -26,7 +26,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 5
+    static let version = 6
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -184,7 +184,9 @@ struct SpeciesProfileIndex: Sendable {
         for (index, record) in pack.profiles.enumerated() {
             let isGroupName = { (name: String) in pack.groupNames.contains(LocalObservationParser.normalize(name)) }
             var own = Set<String>(), words = Set<String>()
-            for name in [record.scientificName, record.commonName] + record.aliases {
+            // "Round stingray (Urobatis halleri)" is a round stingray too, as the other species of that name is.
+            let shared = record.commonName.hasSuffix(" (\(record.scientificName))") ? [String(record.commonName.dropLast(record.scientificName.count + 3))] : []
+            for name in [record.scientificName, record.commonName] + shared + record.aliases {
                 let tokens = DescriptionNormalizer.tokens(name).filter(\.isWord).map(\.word), split = tokens.flatMap { MarineObservationParser.compound($0) ?? [$0] }
                 let key = split.joined(separator: " ")
                 known.formUnion(tokens); words.formUnion(split)

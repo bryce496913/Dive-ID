@@ -14,6 +14,10 @@ enum RefinementTopic: String, CaseIterable, Codable, Sendable {
     case discShape, tailLength, tailMarks, width, rough
     case backFins, backFinTip, tailEdge
     case limbBands, seeThrough, shellKind, skin
+    // CC-007I: sea stars, sea anemones and hermit crabs. Asked only where the catalogue has them.
+    case armedKind, armCount, armShape, surface
+    case tentacles, tentacleTips, guests
+    case homeShell, clawSize, hairy
 }
 
 /// One possible answer. The observation is what the engine compares; the label is what the
@@ -80,6 +84,16 @@ extension RefinementTopic {
         case .seeThrough: "Could you see through its body?"
         case .shellKind: "What kind of shell did it have?"
         case .skin: "Was its skin smooth or bumpy?"
+        case .armedKind: "What did it look like?"
+        case .armCount: "How many arms did it have?"
+        case .armShape: "What were its arms like?"
+        case .surface: "What was its surface like?"
+        case .tentacles: "What were its tentacles like?"
+        case .tentacleTips: "What were the tips of its tentacles like?"
+        case .guests: "Was anything living in it?"
+        case .homeShell: "Was it living inside a snail's shell?"
+        case .clawSize: "Was one claw much bigger than the other?"
+        case .hairy: "Were its legs or claws hairy?"
         }
     }
 
@@ -126,13 +140,23 @@ extension RefinementTopic {
         case .seeThrough: "See-through"
         case .shellKind: "Kind of shell"
         case .skin: "Skin"
+        case .armedKind: "Looked like"
+        case .armCount: "Number of arms"
+        case .armShape: "Arms"
+        case .surface: "Surface"
+        case .tentacles: "Tentacles"
+        case .tentacleTips: "Tentacle tips"
+        case .guests: "Living in it"
+        case .homeShell: "In a snail's shell"
+        case .clawSize: "One claw much bigger"
+        case .hairy: "Hairy legs or claws"
         }
     }
 
     /// Whether the choices cover every animal, so "Something else" would mean nothing.
     var isExhaustive: Bool {
         switch self {
-        case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth, .finTips, .tailLength, .tailMarks, .width, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin: true
+        case .animal, .bodyPlan, .markings, .stripeCount, .spotCount, .snout, .whiskers, .spines, .head, .antennae, .claws, .size, .company, .depth, .finTips, .tailLength, .tailMarks, .width, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .armedKind, .armCount, .armShape, .surface, .tentacles, .tentacleTips, .guests, .homeShell, .clawSize, .hairy: true
         case .shape, .bodyColor, .tailColor, .finColor, .headColor, .stripeDirection, .stripeColor, .spotColor, .spotPlace, .tailShape, .place, .activity, .limbColor, .discShape, .backFins, .shellKind: false
         }
     }
@@ -143,12 +167,12 @@ extension RefinementTopic {
     /// How likely a diver is to have noticed it and to remember it, 0...1.
     var memorability: Double {
         switch self {
-        case .animal, .shellKind: 1
+        case .animal, .shellKind, .armedKind, .homeShell: 1
         case .bodyColor, .shape, .bodyPlan: 0.95
-        case .tailColor, .markings, .stripeDirection, .seeThrough: 0.9
-        case .size, .claws, .snout, .company, .place, .discShape, .tailLength: 0.85
+        case .tailColor, .markings, .stripeDirection, .seeThrough, .armShape: 0.9
+        case .size, .claws, .snout, .company, .place, .discShape, .tailLength, .armCount, .surface, .tentacles, .guests, .clawSize: 0.85
         case .stripeColor, .spines, .head, .width: 0.8
-        case .headColor, .spotColor, .spotPlace, .antennae, .activity, .limbColor, .skin, .backFinTip: 0.75
+        case .headColor, .spotColor, .spotPlace, .antennae, .activity, .limbColor, .skin, .backFinTip, .tentacleTips, .hairy: 0.75
         case .spotCount, .stripeCount, .finTips, .tailMarks, .tailEdge, .limbBands: 0.7
         case .finColor, .whiskers, .depth, .rough, .backFins: 0.65
         // Few divers look, and a tail is forked or not depending on how it was held.
@@ -162,9 +186,11 @@ extension RefinementTopic {
         switch self {
         // Also decides which other questions make sense, so it comes before most of them.
         case .animal: 1.5
-        case .bodyPlan, .shape, .markings, .stripeDirection, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailShape, .discShape, .tailLength, .shellKind, .rough, .backFins, .seeThrough, .skin: 1
+        case .bodyPlan, .shape, .markings, .stripeDirection, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailShape, .discShape, .tailLength, .shellKind, .rough, .backFins, .seeThrough, .skin, .armedKind, .armCount, .armShape, .surface, .tentacles, .tentacleTips, .homeShell, .clawSize, .hairy: 1
         case .tailColor, .headColor, .stripeColor, .spotColor, .spotPlace, .limbColor, .finTips, .tailMarks, .backFinTip, .tailEdge, .limbBands: 0.95
         case .bodyColor, .stripeCount, .spotCount: 0.9
+        // Fishes come and go; most hosts have none at the moment.
+        case .guests: 0.7
         case .finColor: 0.85
         case .size, .width: 0.7
         case .place, .activity: 0.5
@@ -178,14 +204,14 @@ extension RefinementTopic {
     /// few species is set lower.
     var agreement: Double {
         switch self {
-        case .animal, .bodyPlan, .shellKind: 0.95
+        case .animal, .bodyPlan, .shellKind, .armedKind, .homeShell: 0.95
         case .shape, .stripeDirection, .stripeColor, .spotColor, .size, .place: 0.9
         case .bodyColor, .finColor, .headColor, .company: 0.85
         case .tailColor, .activity, .tailShape: 0.8
         case .markings, .spotPlace, .spotCount, .whiskers, .head, .antennae, .claws, .limbColor, .depth, .finTips: 0.7
         // From the few species they are for, so set low.
-        case .discShape, .tailLength, .width: 0.8
-        case .tailMarks, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin: 0.7
+        case .discShape, .tailLength, .width, .armCount, .armShape, .tentacles, .guests: 0.8
+        case .tailMarks, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .surface, .tentacleTips, .clawSize, .hairy: 0.7
         case .stripeCount: 0.6
         case .snout: 0.5
         // Records call any firm back fin "spines"; a diver means a lionfish's or an urchin's.
@@ -199,7 +225,18 @@ extension RefinementTopic {
     /// "No clear markings" and "no long spines" are true of the animal and tell nothing about its
     /// record: species a field guide calls plain have stripes on record as often as any other
     /// (55% against 50%), and any firm back fin is recorded as spines. The answer is kept, and not used.
-    var noSaysNothing: Bool { [.markings, .spines, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin].contains(self) }
+    var noSaysNothing: Bool { [.markings, .spines, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .tentacleTips, .guests, .clawSize, .hairy].contains(self) }
+
+    /// Kinds of animal a question is about; it is never weighed up where the catalogue has none of them.
+    var isAbout: Set<String>? {
+        switch self {
+        case .armedKind: ["starfish", "sea anemone"]
+        case .armCount, .armShape, .surface: ["starfish"]
+        case .tentacles, .tentacleTips, .guests: ["sea anemone"]
+        case .homeShell, .clawSize, .hairy: ["hermit crab"]
+        default: nil
+        }
+    }
 
     var choices: [RefinementChoice] { Self.allChoices[self]! }
     func choice(_ key: String) -> RefinementChoice? { choices.first { $0.key == key } }
@@ -250,6 +287,7 @@ extension RefinementTopic {
         let all = [MarineColor.yellow, .orange, .blue].map { ColorDescription($0) }.reduce(ColorDescription(.yellow)) { $0.merged($1) }
         return ColorDescription(words: "yellow, orange or blue", Dictionary(uniqueKeysWithValues: zip(MarineColor.allCases, all.weights)))
     }
+    private static let anyColor = ColorDescription(words: "coloured", Dictionary(uniqueKeysWithValues: MarineColor.allCases.map { ($0, [.brown, .gray, .white].contains($0) ? 0.4 : 1) }))
     private static func yesNo(_ feature: AnatomyFeature) -> [RefinementChoice] {
         [.init(key: "yes", label: "Yes", observations: [Self.feature(feature)]), .init(key: "no", label: "No", observations: [Self.feature(feature, present: false)])]
     }
@@ -333,6 +371,51 @@ extension RefinementTopic {
             .init(key: "smooth", label: "Smooth", observations: [feature(.bumpySkin, present: false)]),
             .init(key: "bumps", label: "Bumpy or spiky", observations: [feature(.bumpySkin)]),
         ]
+        case .armedKind: [
+            .init(key: "star", label: "A star", observations: [seen(.group("starfish"), "like a star")]),
+            .init(key: "flower", label: "A flower, fixed to one place", observations: [seen(.group("sea anemone"), "like a flower")]),
+            .init(key: "jelly", label: "A jellyfish", observations: [seen(.group("jellyfish"), "jellyfish")]),
+            .init(key: "other", label: "An octopus or something else", observations: [seen(.group("starfish"), "like a star", present: false), seen(.group("sea anemone"), "like a flower", present: false), seen(.group("jellyfish"), "jellyfish", present: false)]),
+        ]
+        case .armCount: [
+            .init(key: "five", label: "Five", observations: [feature(.fiveArms)]),
+            .init(key: "many", label: "More than five", observations: [feature(.manyArms)]),
+        ]
+        case .armShape: [
+            .init(key: "thin", label: "Long and thin", observations: [feature(.longArms)]),
+            .init(key: "thick", label: "Short or thick", observations: [feature(.shortArms)]),
+            .init(key: "cushion", label: "Hardly any, like a cushion", observations: [feature(.cushion)]),
+        ]
+        case .surface: [
+            .init(key: "smooth", label: "Smooth", observations: [feature(.smoothSkin)]),
+            .init(key: "knobs", label: "Bumps or knobs", observations: [feature(.bumpySkin)]),
+            .init(key: "spines", label: "Spines", observations: [feature(.longSpines)]),
+        ]
+        case .tentacles: [
+            .init(key: "long", label: "Long, like fingers or noodles", observations: [feature(.longTentacles)]),
+            .init(key: "short", label: "Short", observations: [feature(.shortTentacles)]),
+            .init(key: "carpet", label: "Very short, like a carpet", observations: [feature(.carpet)]),
+            .init(key: "fluffy", label: "Fine and fluffy", observations: [feature(.feathery)]),
+        ]
+        case .tentacleTips: [
+            .init(key: "bubble", label: "Swollen, like bubbles", observations: [feature(.bubbleTips)]),
+            .init(key: "colored", label: "Another colour", observations: [seen(.color(anyColor, region: .arms, edge: true), "coloured tentacle tips")]),
+            .init(key: "none", label: "Nothing special", observations: []),
+        ]
+        case .guests: [
+            .init(key: "fish", label: "Fish", observations: [feature(.hostsFish)]),
+            .init(key: "shrimp", label: "Shrimps or crabs", observations: [feature(.hostsShrimp)]),
+            .init(key: "none", label: "Nothing I saw", observations: []),
+        ]
+        case .homeShell: [
+            .init(key: "yes", label: "Yes", observations: [seen(.group("hermit crab"), "living in a snail's shell")]),
+            .init(key: "no", label: "No", observations: [seen(.group("hermit crab"), "living in a snail's shell", present: false)]),
+        ]
+        case .clawSize: [
+            .init(key: "one", label: "Yes", observations: [feature(.oneBigClaw)]),
+            .init(key: "same", label: "No, about the same", observations: [feature(.oneBigClaw, present: false)]),
+        ]
+        case .hairy: yesNo(.hairy)
         case .markings: [
             .init(key: "stripes", label: "Stripes or bars", observations: [pattern(.stripes, "stripes")]),
             .init(key: "spots", label: "Spots", observations: [pattern(.spots, "spots")]),
@@ -437,6 +520,7 @@ extension RefinementTopic {
     static let tailShapes: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
     static let discShapes: Set<AnatomyFeature> = [.diamondDisc, .roundDisc, .wideDisc], secondDorsals: Set<AnatomyFeature> = [.equalDorsals, .smallSecondDorsal]
     static let tailLengths: Set<AnatomyFeature> = [.longTail, .whipTail, .shortTail], shellKinds: Set<AnatomyFeature> = [.spiralShell, .hingedShell, .earShell]
+    static let armCounts: Set<AnatomyFeature> = [.fiveArms, .manyArms], armShapes: Set<AnatomyFeature> = [.longArms, .shortArms, .cushion], tentacleShapes: Set<AnatomyFeature> = [.longTentacles, .shortTentacles, .carpet, .feathery]
 
     /// Whether the question makes sense after what is known: the direction of stripes needs
     /// stripes, and an animal with no fins is not asked about them.
@@ -454,6 +538,12 @@ extension RefinementTopic {
         case .backFins, .backFinTip, .tailEdge: return has { if case .group(let id) = $0 { return id == MarineGroups.sharkOrRay || MarineGroups.relation("shark", id) == .covers }; return false }
         case .limbBands: return isNotFish && !parsed.observations.contains { if case .feature(.legs) = $0.kind { return !$0.isPresent }; return false }
         case .seeThrough, .shellKind, .skin: return isNotFish
+        case .armedKind: return isNotFish && has { if case .feature(.arms) = $0 { return true }; return false }
+        // A crab, or something with legs, and not yet a kind of crab.
+        case .homeShell: return has { if case .feature(.legs) = $0 { return true }; if case .feature(.claws) = $0 { return true }; if case .group(let id) = $0 { return ["crab", "crustacean"].contains(id) }; return false }
+        case .armCount, .armShape, .surface: return has { $0 == .group("starfish") }
+        case .tentacles, .tentacleTips, .guests: return has { $0 == .group("sea anemone") }
+        case .clawSize, .hairy: return has { $0 == .group("hermit crab") }
         case .bodyPlan: return isNotFish
         case .antennae, .claws: return !isFish
         // Not before the diver has said it isn't a fish, and not of an animal without any.
@@ -492,6 +582,8 @@ extension RefinementTopic {
             switch item.kind {
             case .group(let id):
                 topics.insert(.animal); if MarineGroups.kindsWithOutline.contains(id) { topics.insert(.discShape) }
+                if ["starfish", "sea anemone", "octopus", "squid", "cuttlefish", "jellyfish"].contains(id) { topics.insert(.armedKind) }
+                if MarineGroups.byID[id]?.isBroad == false, id != "crab", id != "crustacean" { topics.insert(.homeShell) }
                 if MarineGroups.byID[id]?.isBroad == false { topics.formUnion([.bodyPlan]) }
             case .shape(let shape): topics.insert(.shape); if shape == .serpentine { topics.insert(.animal) }
             case .color(_, let region, true) where [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .tail].contains(region):
@@ -504,6 +596,7 @@ extension RefinementTopic {
                 case .fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin: topics.insert(.finColor)
                 case .head, .face, .front, .snout, .cheek: topics.insert(.headColor)
                 case .legs, .claws: topics.insert(.limbColor)
+                case .arms where isEdge: topics.insert(.tentacleTips)
                 default: break
                 }
             case .pattern(let kind, let colors, let region, let orientation, let count):
@@ -526,10 +619,19 @@ extension RefinementTopic {
                 if tailLengths.contains(feature) { topics.insert(.tailLength) }
                 if secondDorsals.contains(feature) { topics.insert(.backFins) }
                 if shellKinds.contains(feature) { topics.formUnion([.shellKind, .bodyPlan]) }
+                if armCounts.contains(feature) { topics.insert(.armCount) }
+                if armShapes.contains(feature) { topics.insert(.armShape) }
+                if tentacleShapes.contains(feature) { topics.insert(.tentacles) }
                 switch feature {
                 case .longSnout, .tubeMouth, .pointedHead, .bluntHead, .beak: topics.insert(.snout)
                 case .barbels: topics.insert(.whiskers)
-                case .longSpines: topics.insert(.spines)
+                case .longSpines: topics.formUnion([.spines, .surface])
+                case .smoothSkin: topics.insert(.surface)
+                case .bubbleTips: topics.insert(.tentacleTips)
+                case .hostsFish, .hostsShrimp: topics.insert(.guests)
+                case .borrowedShell: topics.formUnion([.homeShell, .bodyPlan])
+                case .oneBigClaw: topics.formUnion([.clawSize, .claws])
+                case .hairy: topics.insert(.hairy)
                 case .horns, .humpHead, .headTufts, .hammerHead: topics.insert(.head)
                 case .antennae: topics.formUnion([.antennae, .whiskers])
                 case .claws: topics.formUnion([.claws, .bodyPlan])
@@ -537,7 +639,7 @@ extension RefinementTopic {
                 case .longClaws: topics.formUnion([.claws, .bodyPlan])
                 case .thorny: topics.insert(.rough)
                 case .transparent: topics.insert(.seeThrough)
-                case .bumpySkin: topics.insert(.skin)
+                case .bumpySkin: topics.formUnion([.skin, .surface])
                 default: break
                 }
             case .size(let range): topics.formUnion(range.basis == .width ? [.width, .size] : [.size, .width])
@@ -566,6 +668,7 @@ extension RefinementTopic {
         func isAbout(_ animal: String) -> Bool { kinds.contains { $0 == MarineGroups.sharkOrRay || MarineGroups.relation(animal, $0) == .covers } }
         var topics = topics
         if !isAbout("ray") { topics.subtract([.discShape, .tailLength, .tailMarks, .width, .rough]) }
+        for topic in topics { if let kinds = topic.isAbout, topic != .armedKind, topic != .homeShell, !kinds.contains(where: isAbout) { topics.remove(topic) } }
         if !isAbout("shark") { topics.subtract([.backFins, .backFinTip, .tailEdge]) }
         return topics
     }

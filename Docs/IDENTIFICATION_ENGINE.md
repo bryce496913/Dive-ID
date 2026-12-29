@@ -374,6 +374,22 @@ Of the 215 development and tuning descriptions, 75 rank better, 123 the same and
 | hawkfish with freckles on its face `diver-215` | 2 | 4 | missing data: Freckles on the face are not placed. |
 <!-- end -->
 
+## Sea stars, sea anemones and hermit crabs (CC-007I)
+
+The engine reads these before the catalogue has them: 165 species are [staged](../Tools/Expansion/README.md), not in the app.
+Until they are let in, a description of one still ends in "the catalogue has none".
+
+- **Traits.** Five arms or more, long, short or hardly any; smooth, bumpy or spiny. Long, short, carpet-like or fluffy tentacles, their
+  tips, and who lives among them. One big claw, hairy legs, anemones on the shell. Two new parts: the middle, and an anemone's stalk.
+- **What a word means depends on the animal.** "Long arms" is a trait of a sea star and "long tentacles" one of an anemone.
+  On a sea star, "no arms" is the shape of a cushion star.
+- **The borrowed shell is never evidence** for one hermit crab over another.
+- **An anemone beside another animal is a place.** "Clownfish in an anemone" is about the fish, and "anemone with a clownfish in it" about the anemone.
+- **Shared names.** Where two species share a common name, one is listed as "Round stingray (*Urobatis halleri*)". The search now finds both by
+  the plain name, and is less sure of either.
+
+Results, on synthetic scenarios: [BenchmarkResults.md](../Reports/Identification/CC-007I/BenchmarkResults.md).
+
 ## What limits it now
 
 Of the 45 development and tuning descriptions still not answered first, 20 fit several species

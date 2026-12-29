@@ -188,6 +188,20 @@ From an answer to the new list and the next question: median 65 ms, 95% within 1
 the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
+## Questions that wait for their animals (CC-007I)
+
+| Animal | Questions |
+|---|---|
+| Something with arms | What did it look like? A star, a flower fixed to one place, a jellyfish, or something else |
+| Sea star | How many arms? What were they like? What was its surface like? |
+| Sea anemone | What were its tentacles like? Their tips? Was anything living in it? |
+| Something with legs or claws | Was it living inside a snail's shell? |
+| Hermit crab | Was one claw much bigger? Were its legs or claws hairy? |
+
+They compete with every other question by the same value, and are weighed up only when the catalogue has such an animal
+(`RefinementTopic.isAbout`), so **none appears today**. For new sharks and rays the existing questions are enough:
+nose, spots, back fins, shape of the disc, length and markings of the tail.
+
 ## What limits it
 
 - **Records.** Tail, fin and head colours, stripe direction and counts are missing for many species, so
