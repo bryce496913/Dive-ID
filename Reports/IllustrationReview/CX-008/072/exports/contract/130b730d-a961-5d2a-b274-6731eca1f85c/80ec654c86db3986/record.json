@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "130b730d-a961-5d2a-b274-6731eca1f85c",
+    "variant": "adult",
+    "group": "horse",
+    "view": "lateral",
+    "revision": 1,
+    "id": "130b730d-a961-5d2a-b274-6731eca1f85c",
+    "assetID": "illus:130b730d-a961-5d2a-b274-6731eca1f85c:adult:lateral",
+    "scientificName": "Hippocampus algiricus",
+    "commonName": "West African seahorse",
+    "master": "Reports/IllustrationReview/CX-008/072/130b730d-a961-5d2a-b274-6731eca1f85c/native.png",
+    "nativeSHA256": "06456cd43847b30e162904a7c4b51ab7888445c568fc2c6900db3817b58a8672",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Specialist review of coronet, trunk and potentially low tail ring count, sex and dorsal rays required."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/072/130b730d-a961-5d2a-b274-6731eca1f85c/generation.json",
+    "generationSHA256": "981684d55652a4143de25aaaa236ab8bd9fee5c57b8242b8b5beabe50b8536ae",
+    "origin": "Reports/IllustrationReview/CX-008/072/130b730d-a961-5d2a-b274-6731eca1f85c/generation.json",
+    "originSHA256": "981684d55652a4143de25aaaa236ab8bd9fee5c57b8242b8b5beabe50b8536ae"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "80ec654c86db398662e384f905074cf06de64b112b69f39a7c32d7a083e55b09",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1014,
+      1536
+    ],
+    "pad": 76
+  },
+  "width": 177,
+  "height": 256,
+  "path": "thumbnails/130b730d-a961-5d2a-b274-6731eca1f85c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13678,
+  "format": "webp",
+  "sha256": "89ccaa9cbef7ac5cb0eae2a1a21fc70c9968a63475ed8a6c26462abb1c6df032",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          12,
+          163,
+          242
+        ],
+        "margins": [
+          19,
+          12,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8135593220338984,
+          0.8984375
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          29,
+          18,
+          140,
+          235
+        ],
+        "margins": [
+          29,
+          18,
+          37,
+          21
+        ],
+        "occupancy": [
+          0.6271186440677966,
+          0.84765625
+        ],
+        "centerOffset": [
+          -4.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          30,
+          18,
+          139,
+          234
+        ],
+        "margins": [
+          30,
+          18,
+          38,
+          22
+        ],
+        "occupancy": [
+          0.615819209039548,
+          0.84375
+        ],
+        "centerOffset": [
+          -4.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 120,
+    "outsideLargest": 759,
+    "enclosedTransparent": 730,
+    "faint": 3154,
+    "possibleMatte": 2419
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2159,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T01:04:02.297351+00:00"
+}
