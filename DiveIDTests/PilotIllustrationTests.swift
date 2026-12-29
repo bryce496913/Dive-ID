@@ -46,17 +46,18 @@ final class PilotIllustrationTests: XCTestCase {
         try FileManager.default.createDirectory(at: global, withIntermediateDirectories: true)
         try Data(#"{"packVersion": 26}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
         let bundle = try XCTUnwrap(Bundle(url: app))
-        let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle), .pilot(in: bundle)] }
+        let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle)] + IllustrationPack.unapproved(in: bundle) }
         // As in Release and Internal: no folder, no pilots, and nothing found in the repository instead.
         let without = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), none = await without.pilots()
         XCTAssertEqual(none, [])
         let state = await without.load(.init(speciesID: lionfish)), reported = await without.diagnostics
         XCTAssertEqual(state, .unassigned)
-        XCTAssertEqual(Set(reported.map(\.code)), [.manifestMissing, .pilotMissing])
+        XCTAssertEqual(Set(reported.map(\.code)), [.manifestMissing, .pilotMissing])  // Both unapproved packs say the same, once.
 
-        try FileManager.default.copyItem(at: Self.folder, to: app.appendingPathComponent("PilotIllustrations"))
+        // A link, because the folder is large. Xcode copies it.
+        try FileManager.default.createSymbolicLink(at: app.appendingPathComponent("PilotIllustrations"), withDestinationURL: Self.folder)
         let with = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), pilots = await with.pilots()
-        XCTAssertEqual(pilots.count, 20)
+        XCTAssertEqual(pilots.count, 478)
         let picture = await with.load(.init(speciesID: lionfish, rendition: .full))
         XCTAssertEqual(picture.image?.asset.revision, 3)
     }
@@ -140,12 +141,16 @@ final class PilotIllustrationTests: XCTestCase {
         }
     }
 
+    /// Matches, their strength, their reasons and the guided question: the same whether or not
+    /// anything is illustrated, for animals with a picture and without.
     @MainActor
-    func testSearchFieldGuideAndRecordsAreTheSameWithPilotsAndWithout() async throws {
+    func testSearchFieldGuideAndRecordsAreTheSameWithIllustrationsAndWithout() async throws {
         let catalog = TestResources.catalogRepository(access: .publication)
         let service = LocalMarineLifeIdentificationService(catalogRepository: catalog, searchEngine: ConfiguredDescriptionSearchEngine(selection: .productionDefault))
         let descriptions = ["orange fish with three white bars living in an anemone", "red and white striped fish with long venomous spines",
-                            "huge shark with white spots", "blue tang with a yellow tail", "small brown crab", "green turtle eating seagrass"]
+                            "huge shark with white spots", "blue tang with a yellow tail", "small brown crab", "green turtle eating seagrass",
+                            "yellow butterflyfish with a black band through the eye", "small goby with a shrimp in a burrow", "long moray eel with white spots",
+                            "flat ray with blue spots", "black sea urchin with very long spines"]
         func results() async throws -> [[IdentificationMatch]] {
             var all: [[IdentificationMatch]] = []
             for text in descriptions { all.append(try await service.identify(request: .init(source: .description(text), context: .init(region: .global)), processedPhoto: nil)) }
@@ -154,12 +159,13 @@ final class PilotIllustrationTests: XCTestCase {
         let guide = FieldGuideViewModel(catalog: catalog, regionStore: NoRegionStore())
         await guide.load()
         let before = try await results()
-        let store = SpeciesIllustrationStore(packs: { [Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
+        let store = SpeciesIllustrationStore(packs: { [Self.pack(), Self.candidates()] }, decoder: CountingDecoder(), log: { _ in })
         let illustrated = Set(await store.primaries().keys)
-        for species in illustrated { _ = await store.load(.init(speciesID: species, rendition: .full)) }
+        XCTAssertEqual(illustrated.count, 478)
+        for species in Set(before.joined().map(\.species.id)).intersection(illustrated) { _ = await store.load(.init(speciesID: species, rendition: .full)) }
         let after = try await results()
         // Each run gives its matches new IDs, so compare everything a diver sees.
-        let shown = { (all: [[IdentificationMatch]]) in all.map { $0.map { "\($0.rank) \($0.species.id) \($0.matchStrength) \($0.explanation) \($0.distinguishingFeatures)" } } }
+        let shown = { (all: [[IdentificationMatch]]) in all.map { $0.map { "\($0.rank) \($0.species.id) \($0.matchStrength) \($0.explanation) \($0.distinguishingFeatures) \(String(describing: $0.evidence))" } } }
         XCTAssertEqual(shown(before), shown(after))
         XCTAssertTrue(before.allSatisfy { !$0.isEmpty })
         XCTAssertTrue(before.joined().contains { !illustrated.contains($0.species.id) }, "species without a picture are still suggested")
@@ -172,6 +178,23 @@ final class PilotIllustrationTests: XCTestCase {
             XCTAssertFalse(profile.summary.isEmpty, profile.commonName)
             XCTAssertNil(profile.bundledImage)
         }
+    }
+
+    /// Ranking, match strength, questions, choices and regions can't use a picture, because
+    /// nothing that decides them can see one. Whoever changes that meets this test first.
+    func testNothingThatIdentifiesCanSeeAnIllustration() throws {
+        let core = Self.folder.deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("DiveID/Core", isDirectory: true)
+        var read = 0
+        for folder in ["Identification", "Services"] {
+            for file in try FileManager.default.contentsOfDirectory(at: core.appendingPathComponent(folder), includingPropertiesForKeys: nil)
+            where file.pathExtension == "swift" && file.lastPathComponent != "SpeciesIllustrationStore.swift" {
+                read += 1
+                let source = try String(contentsOf: file, encoding: .utf8)
+                for word in ["SpeciesIllustration", "speciesIllustrations", "IllustrationPack"] { XCTAssertFalse(source.contains(word), "\(file.lastPathComponent) mentions \(word)") }
+            }
+        }
+        XCTAssertGreaterThan(read, 20)
     }
 
     func testThePagePlateFollowsTheAnimalsShape() async throws {
@@ -188,7 +211,7 @@ final class PilotIllustrationTests: XCTestCase {
     }
 
     func testTheCaptionSaysThePictureIsNotApproved() {
-        XCTAssertEqual(AppCopy.illustrationCaption("Adult male", pilot: "05"), "AI-generated illustration · Adult male · Pilot 05, not approved")
+        XCTAssertEqual(AppCopy.illustrationCaption("Adult male", pilot: "Pilot 05"), "AI-generated illustration · Adult male · Pilot 05, not approved")
         XCTAssertEqual(AppCopy.illustrationCaption(nil), "AI-generated illustration")
     }
 
@@ -209,6 +232,9 @@ final class PilotIllustrationTests: XCTestCase {
 #endif
 
     private static func pack() -> IllustrationPack { IllustrationPack(directory: folder, cataloguePackVersion: 26, eligibility: .pilot) }
+    private static func candidates() -> IllustrationPack {
+        IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 26, eligibility: .pilot)
+    }
 #endif
 
     // MARK: Helpers
@@ -230,11 +256,19 @@ final class PilotIllustrationTests: XCTestCase {
     /// A throwaway copy of the folder with a changed manifest.
     private func pack(_ change: (inout JSON) -> Void) throws -> URL {
         let copy = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
-        try FileManager.default.copyItem(at: Self.folder, to: copy)
+        try copyPilots(from: Self.folder, to: copy)
         addTeardownBlock { try? FileManager.default.removeItem(at: copy) }
         var manifest = try manifest()
         change(&manifest)
         try JSONSerialization.data(withJSONObject: manifest).write(to: copy.appendingPathComponent("IllustrationManifest.json"))
         return copy
+    }
+}
+
+/// The pilots' own files, without the later candidates beside them, which are sixty megabytes.
+func copyPilots(from folder: URL, to copy: URL) throws {
+    try FileManager.default.createDirectory(at: copy, withIntermediateDirectories: true)
+    for name in ["IllustrationManifest.json", "display", "thumbnails"] {
+        try FileManager.default.copyItem(at: folder.appendingPathComponent(name), to: copy.appendingPathComponent(name))
     }
 }

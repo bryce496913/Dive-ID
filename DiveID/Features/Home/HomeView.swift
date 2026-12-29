@@ -78,7 +78,7 @@ struct HomeView: View {
                     .accessibilityIdentifier("fieldGuideAction")
                     .appCard()
 #if DEBUG
-                HomeLinkRow(title: "Pilot Illustrations (Debug)", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
+                HomeLinkRow(title: "Illustration Review (Debug)", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
                     .accessibilityIdentifier("pilotIllustrationsAction")
                     .appCard()
 #endif

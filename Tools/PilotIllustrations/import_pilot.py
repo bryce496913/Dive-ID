@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""Prepare the CX-005 pilot illustrations for Debug builds.
+"""Prepare unapproved illustrations for the owner to review in Debug builds.
 
-    python3 Tools/PilotIllustrations/import_pilot.py           # copy the files, write the manifest and inventory
-    python3 Tools/PilotIllustrations/import_pilot.py --check   # change nothing; fail if anything is out of date
+    python3 Tools/PilotIllustrations/import_pilot.py --sync     # after a Codex batch: update the folder, say what is new (the default)
+    python3 Tools/PilotIllustrations/import_pilot.py --dry-run  # say what --sync would change, and change nothing
+    python3 Tools/PilotIllustrations/import_pilot.py --check    # change nothing; fail if anything is out of date
+    python3 Tools/PilotIllustrations/import_pilot.py --authorise 074-080 --decision D-CC-99   # once the owner has said so
+    python3 Tools/PilotIllustrations/import_pilot.py --report Reports/Identification/CC-007G  # full inventory of what Codex has made
 
-Reads the candidates named in selection.json from Codex's review packs, which it never
+Two packs go into the one folder that only Debug builds package. The 20 CX-005 pilots are
+named in selection.json; batches made since are found by candidates.py, and only those
+listed in authorised.json, revision by revision, are taken.
+
+For the pilots it reads the candidates named in selection.json from Codex's review packs, which it never
 changes. A revision newer than the collection's own needs its revision record and the
 owner's decision, both named in selection.json. Copies their display and thumbnail files, byte for byte, to
 Data/SpeciesIllustrations/Integration/PilotIllustrations, which only the Debug build
@@ -15,48 +22,23 @@ production eligible, and the asset contract's production check refuses it.
 """
 import argparse
 import csv
-import functools
-import hashlib
-import io
 import json
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "AssetContract"))
-import contract  # noqa: E402
+sys.path.insert(0, str(HERE))
+import candidates  # noqa: E402
+import inventory  # noqa: E402
+from checks import (  # noqa: E402
+    MANIFEST, PRESENTATION, ROOT, WITHDRAWN, Blocked, catalogue, catalogued, contract, derivative, manifest, manifest_entry, need,
+    species_records, table, variant_of)
 
-ROOT = contract.REPO
 INTEGRATION = ROOT / "Data/SpeciesIllustrations/Integration"
 OUT, INVENTORY = INTEGRATION / "PilotIllustrations", INTEGRATION / "pilot-inventory.csv"
-MANIFEST = "IllustrationManifest.json"
-VARIANTS = {"adult": {}, "adult_male": {"sex": "male"}}
-VIEWS = {"lateral": "from the side", "dorsal": "from above", "oblique": "at an angle"}
-# Codex's anatomical groups to the contract's presentation groups; the rest are landscape.
-PRESENTATION = {"moray": "elongated", "horse": "upright", "ray": "dorsal", "crab": "dorsal", "octopus": "complex", "shrimp": "complex"}
-# The owner can withdraw a candidate in Codex's review file.
-WITHDRAWN = {"REVISE", "REGENERATE", "REJECT"}
 COLUMNS = ["pilot", "speciesID", "commonName", "scientificName", "group", "variant", "view", "revision", "display", "displayWidth", "displayHeight",
            "displayBytes", "displaySHA256", "thumbnail", "thumbnailWidth", "thumbnailHeight", "thumbnailBytes", "thumbnailSHA256",
            "scientificQA", "technicalQA", "visualQA", "severity", "humanDecision", "source", "decision", "integration", "problem"]
-
-
-@functools.lru_cache(maxsize=1)
-def catalogue():
-    return contract.Catalogue()
-
-
-@functools.lru_cache(maxsize=1)
-def species_records():
-    return {r["id"].lower(): r for r in json.loads((contract.PACKS / "Global/Creatures.json").read_text())}
-
-
-class Blocked(Exception):
-    """Why one candidate can't be shown."""
-
-
-def need(condition, reason):
-    if not condition: raise Blocked(reason)
 
 
 def revised(choice, record, root):
@@ -104,47 +86,19 @@ def candidate(choice, pack, rows, records, root):
     need(record["revision"] == int(row["revision"]) == choice["revision"],
          f"r{choice['revision']} is selected but the review is at r{record['revision']}: look at it, then update selection.json")
     need(row["humanDecision"].strip().upper() not in WITHDRAWN, f"the owner's decision is {row['humanDecision']}")
-    species = records.get(choice["speciesID"])
-    need(species is not None, "the species ID isn't in the catalogue")
-    need(species["scientificName"] == record["scientificName"], f"the catalogue calls this species {species['scientificName']}")
-    need(species["commonName"] == record["commonName"], f"the catalogue's common name is {species['commonName']}")
-    need(record["variant"] in VARIANTS, f"unknown variant {record['variant']}")
-    variant = {"lifeStage": "adult", "sex": None, "phase": None, "breeding": False, "morph": None, "regionalForm": None, "description": None,
-               "catalogueVariantID": None, "regions": []} | VARIANTS[record["variant"]]
-    paths, images, files = contract.file_paths(choice["speciesID"], variant, record["view"], choice["revision"]), {}, {}
+    species = catalogued(record, records)
+    paths, images, files = contract.file_paths(choice["speciesID"], variant_of(record["variant"]), record["view"], choice["revision"]), {}, {}
     for kind in ("display", "thumbnail"):
         need(record[kind] == row[kind] == paths[kind], f"the {kind} file isn't named for this species, variant, view and revision")
-        source = folder / record[kind]
-        need(source.is_file(), f"the {kind} file is missing")
-        data = source.read_bytes()
-        digest = hashlib.sha256(data).hexdigest()
-        need(digest == record[f"{kind}SHA256"] == row[f"{kind}SHA256"], f"the {kind} file isn't the one that was reviewed")
-        try: width, height, alpha = contract.webp_info(data)
-        except Exception as error: raise Blocked(f"the {kind} file isn't a readable WebP: {error}") from error
-        images[kind] = {"path": paths[kind], "width": width, "height": height, "format": "webp", "bytes": len(data), "hasAlpha": alpha, "sha256": digest}
-        files[paths[kind]] = data
-    entry = {
-        "assetID": contract.asset_id(choice["speciesID"], variant, record["view"]), "speciesID": choice["speciesID"], "scientificName": species["scientificName"],
-        "assetType": "illustration", "variant": variant, "primary": True, "view": record["view"],
-        "presentationGroup": PRESENTATION.get(record["group"], "landscape"), "styleVersion": record["style"], "revision": choice["revision"],
-        "alternativeText": f"Illustration of {species['commonName']}, {record['variant'].replace('_', ' ')}, seen {VIEWS[record['view']]}.",
-        **images, "productionEligible": False}
-    errors, _ = contract.validate_manifest(manifest([entry], record["style"], example=True), catalogue())
-    need(not errors, "; ".join(errors))
-    entry["pilot"] = {"number": choice["id"], "source": source_of(choice, pack)} | {
+        images[kind], files[paths[kind]] = derivative(folder / record[kind], kind, paths[kind], [record[f"{kind}SHA256"], row[f"{kind}SHA256"]])
+    entry = manifest_entry(species, record, choice["revision"], PRESENTATION.get(record["group"], "landscape"), images)
+    entry["pilot"] = {"number": choice["id"], "group": record["group"], "source": source_of(choice, pack)} | {
         key: record[key] for key in ("scientificQA", "technicalQA", "visualQA", "severity", "issue", "action", "technicalIssues")}
     return entry, files
 
 
 def source_of(choice, pack):
     return "/".join(Path(choice["record"]).parts[-4:]) if "record" in choice else f"{pack.name}/{choice['id']}/review.json"
-
-
-def manifest(entries, style, example=False):
-    """Contract 1.0's shape, under a purpose its schema doesn't accept, so it can't be mistaken for a production one."""
-    return {"schemaVersion": 1, "purpose": "example" if example else "pilot", "assetPackID": "cx-005-pilot", "assetPackVersion": 1,
-            "catalogue": {"packID": "global", "minimumPackVersion": catalogue().pack_version, "maximumPackVersion": None},
-            "styleVersion": style, "assets": sorted(entries, key=lambda entry: entry["assetID"])}
 
 
 def build(selection, root=ROOT):
@@ -170,44 +124,71 @@ def build(selection, root=ROOT):
             problem = str(error) if isinstance(error, Blocked) else f"unreadable record: {error!r}"
             problems.append(f"{choice['id']}: {problem}")
         inventory.append(line | {"integration": "BLOCKED" if problem else "DEBUG_ONLY", "problem": problem})
-    text = io.StringIO()
-    writer = csv.DictWriter(text, COLUMNS, lineterminator="\n")
-    writer.writeheader(); writer.writerows(inventory)
     style = entries[0]["styleVersion"] if entries else "none-1.0"
     files[MANIFEST] = (json.dumps(manifest(entries, style), indent=1, ensure_ascii=False) + "\n").encode()
-    return files, text.getvalue(), problems
+    return files, table(inventory, COLUMNS), problems
 
 
-def differences(files, inventory, out=OUT, inventory_path=INVENTORY):
+def differences(files, inventories, out=OUT, folder=INTEGRATION):
     present = {str(p.relative_to(out)): p.read_bytes() for p in out.rglob("*") if p.is_file() and p.name != ".DS_Store"} if out.exists() else {}
     found = [f"changed or missing: {name}" for name, data in sorted(files.items()) if present.get(name) != data]
     found += [f"not selected: {name}" for name in sorted(present.keys() - files.keys())]
-    if not inventory_path.is_file() or inventory_path.read_text() != inventory: found.append(f"changed or missing: {inventory_path.name}")
+    found += [f"changed or missing: {name}" for name, text in sorted(inventories.items()) if not (folder / name).is_file() or (folder / name).read_text() != text]
     return found
 
 
-def write(files, inventory, out=OUT, inventory_path=INVENTORY):
+def write(files, inventories, out=OUT, folder=INTEGRATION):
     """Writes only what differs, and removes pictures that are no longer selected."""
     for name, data in files.items():
         path = out / name
         if path.is_file() and path.read_bytes() == data: continue
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
-    for folder in ("display", "thumbnails"):
-        for path in (out / folder).glob("*.webp"):
-            if f"{folder}/{path.name}" not in files: path.unlink()
-    inventory_path.write_text(inventory)
+    for path in out.rglob("*.webp"):
+        if str(path.relative_to(out)) not in files: path.unlink()
+    for name, text in inventories.items(): (folder / name).write_text(text)
+
+
+def everything(root=ROOT):
+    """What the Debug folder and its inventories should hold: ({path: bytes}, {name: CSV}, [problem], how many of each)."""
+    files, pilot_rows, problems = build(json.loads((HERE / "selection.json").read_text()), root)
+    pilots = {asset["speciesID"] for asset in json.loads(files[MANIFEST])["assets"]}
+    more, rows, blocked = candidates.build(candidates.authorised(), pilots, root)
+    counts = (len(pilots), sum(name.startswith("Candidates/display/") for name in more))
+    return files | more, {INVENTORY.name: pilot_rows, candidates.INVENTORY: rows}, problems + blocked, counts
 
 
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--check", action="store_true", help="change nothing; fail if the folder is out of date")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--sync", action="store_true", help="update the Debug folder and list what is new (the default)")
+    mode.add_argument("--check", action="store_true", help="change nothing; fail if the folder is out of date")
+    mode.add_argument("--dry-run", action="store_true", help="change nothing; list what --sync would change")
+    mode.add_argument("--authorise", metavar="BATCHES", help="allow the candidates now in these batches, such as 074 or 074-080, then sync")
+    mode.add_argument("--report", metavar="FOLDER", type=Path, help="write the inventory, coverage and storage reports there")
+    parser.add_argument("--decision", help="with --authorise: the owner's decision in coordination/DECISIONS.md")
+    parser.add_argument("--revisions", action="store_true", help="with --authorise: also move species already allowed to their latest revision")
+    parser.add_argument("--decode", action="store_true", help="also decode every picture in full and look for veils left around an animal (needs Pillow)")
     options = parser.parse_args(arguments)
-    files, inventory, problems = build(json.loads((HERE / "selection.json").read_text()))
-    if options.check: problems += differences(files, inventory)
-    else: write(files, inventory)
+    if options.authorise:
+        for line in candidates.authorise(options.authorise, options.decision, options.revisions): print(line)
+    if options.report:
+        inventory.report(options.report)
+        return 0
+    files, inventories, problems, counts = everything()
+    if options.decode:
+        problems += candidates.undecodable(files)
+        for name, share in candidates.hazy(files): print(f"look at {name}: a faint veil covers {share:.0%} of the picture outside the animal")
+    changes = differences(files, inventories)
+    if options.check: problems += changes
+    elif options.dry_run:
+        for change in changes: print(f"would update: {change}" if not change.startswith("not selected") else f"would remove: {change.split(': ', 1)[1]}")
+    else: write(files, inventories)
     for problem in problems: print(problem)
-    print(f"{(len(files) - 1) // 2} pilot illustrations {'checked' if options.check else 'ready for Debug builds'}, {len(problems)} problem(s).")
+    if not options.check:
+        for line in candidates.news(): print(line)
+    done = "checked" if options.check else f"in the folder after {len(changes)} change(s)" if not options.dry_run else f"selected, {len(changes)} change(s) to make"
+    print(f"{counts[0]} pilots and {counts[1]} candidates {done}, {len(problems)} problem(s).")
     return 1 if problems else 0
 
 

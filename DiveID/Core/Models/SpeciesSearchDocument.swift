@@ -33,7 +33,9 @@ struct SpeciesSearchDocument: Identifiable, Codable, Hashable, Sendable {
     let combinedText: String
     let measurements: SpeciesSearchMeasurements
     let depthRange: SpeciesSearchDepthRange
-    let fingerprint: String
+    /// What a precomputed embedding was made from. Only the semantic index asks for it, so it is
+    /// worked out then: hashing every document took a fifth of building the search index.
+    var fingerprint: String { StableSHA256.hexDigest("\(Self.schemaVersion)\n\(combinedText)") }
 
     /// Stable fingerprint for the complete document set, independent of input order.
     static func catalogueFingerprint(_ documents: [SpeciesSearchDocument]) -> String {
@@ -65,7 +67,6 @@ struct SpeciesSearchDocumentBuilder: SpeciesSearchDocumentBuilding {
         let general = text([profile.summary])
         let sections = [identity, appearance, habitat, behavior, geography, lifeStage, general].filter { !$0.isEmpty }
         let combined = sections.joined(separator: " | ")
-        let fingerprintInput = "\(SpeciesSearchDocument.schemaVersion)\n\(combined)"
 
         return SpeciesSearchDocument(
             speciesID: profile.id,
@@ -86,8 +87,7 @@ struct SpeciesSearchDocumentBuilder: SpeciesSearchDocumentBuilding {
                 legacyMaximumCentimeters: profile.maximumSizeCentimeters,
                 type: profile.measurements?.type
             ),
-            depthRange: SpeciesSearchDepthRange(minimumMeters: profile.minimumDepthMeters, maximumMeters: profile.maximumDepthMeters),
-            fingerprint: StableSHA256.hexDigest(fingerprintInput)
+            depthRange: SpeciesSearchDepthRange(minimumMeters: profile.minimumDepthMeters, maximumMeters: profile.maximumDepthMeters)
         )
     }
 

@@ -104,12 +104,15 @@ struct BM25SpeciesCandidateRetriever: SpeciesCandidateRetrieving {
 
     static func terms(_ text: String) -> [String] {
         var seenMorphology = Set<String>()
-        let canonical = Set(MorphologyVocabulary.patterns.map { $0.0.replacingOccurrences(of: " ", with: "") })
-        let words = MorphologyVocabulary.scopedText(text).split { !$0.isLetter && !$0.isNumber }.map {
-            LocalObservationParser.singular(String($0))
-        }.filter { !$0.isEmpty && (!canonical.contains($0) || seenMorphology.insert($0).inserted) }
+        // Normalized text holds only a-z, 0-9, spaces and full stops, so bytes are enough.
+        let words = MorphologyVocabulary.scopedText(text).utf8.split { $0 == UInt8(ascii: " ") || $0 == UInt8(ascii: ".") }.map { word in
+            let isPlural = word.count > 3 && word.last == UInt8(ascii: "s")
+            return String(decoding: isPlural ? word.dropLast() : word, as: UTF8.self)
+        }.filter { !canonicalMorphology.contains($0) || seenMorphology.insert($0).inserted }
         return words + words.compactMap(LocalObservationParser.likeStem) + AppearanceEvidenceVocabulary.appearanceRelationships(in: text).sorted().map { "appearance" + $0.filter(\.isLetter) }
     }
+
+    private static let canonicalMorphology = Set(MorphologyVocabulary.patterns.map { $0.0.replacingOccurrences(of: " ", with: "") })
 
     static func normalizedPhrase(_ text: String) -> String { terms(text).joined(separator: " ") }
 
@@ -134,7 +137,7 @@ struct BM25Index: Sendable, Equatable {
     let documentFrequency: [String: Int]
 
     init(documents: [SpeciesSearchDocument]) {
-        self.init(entries: documents.map(Self.entry))
+        self.init(entries: documents.concurrentMap(Self.entry))
     }
 
     /// The collection statistics are derived from the entries, so an index rebuilt from

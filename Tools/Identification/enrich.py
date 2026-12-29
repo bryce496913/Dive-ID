@@ -65,8 +65,9 @@ REGISTER = FOLDER / "Register.jsonl"
 DISTINCTIONS = FOLDER / "Distinctions.jsonl"
 CONFUSED = REPO / "Data/Identification/ConfusedPairs.txt"
 RESEARCH = REPO / "Data/Identification/Research"
-READER = 4  # raise when describe.py reads the same text differently
+READER = 5  # raise when describe.py reads the same text differently
 # Reader 4 drops places and habits a text denies or says of others ("absent from seagrass", "sand paper").
+# Reader 5 keeps "ventral part of the body" and "yellow iris, blotched" to that part, and reads on over a line break.
 # The Wikipedia texts (21 GB to fetch) were not read again: what reader 3 found in them stands.
 STILL_GOOD = {3, READER}
 RUNTIME_SCHEMA = 1

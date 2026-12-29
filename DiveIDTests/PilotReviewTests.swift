@@ -301,7 +301,7 @@ final class PilotReviewTests: XCTestCase {
         let model = open(try notesFile()), store = store(), pilots = await store.pilots(), folder = temporaryFolder()
         let first = await model.export(pilots, names: [:], from: store, to: folder), second = await model.export(pilots, names: [:], from: store, to: folder)
         let files = try XCTUnwrap(first) + XCTUnwrap(second)
-        XCTAssertEqual(Set(files.map(\.path)).count, 4)
+        XCTAssertEqual(Set(files.map(\.path)).count, 6)
         XCTAssertTrue(files.allSatisfy { FileManager.default.fileExists(atPath: $0.path) })
         let export = try PilotReviewStore.decoder.decode(PilotReviewExport.self, from: Data(contentsOf: files[0]))
         XCTAssertEqual(export.pilots.count, 20)
@@ -349,7 +349,7 @@ final class PilotReviewTests: XCTestCase {
         let names = Dictionary(uniqueKeysWithValues: pilots.map { ($0.speciesID, (common: "Common \($0.pilot!.number)", scientific: "Scientific")) })
         let written = await model.export(pilots, names: names, from: store, app: AppInfo(version: "0.5", build: "3", channel: "debug"), to: temporaryFolder())
         let files = try XCTUnwrap(written)
-        XCTAssertEqual(files.map(\.pathExtension), ["json", "md"])
+        XCTAssertEqual(files.map(\.pathExtension), ["json", "md", "csv"])
         let export = try PilotReviewStore.decoder.decode(PilotReviewExport.self, from: Data(contentsOf: files[0]))
         XCTAssertEqual(export.pilots.map(\.subject), pilots.compactMap(PilotSubject.init))
         XCTAssertEqual(export.pilots.map(\.subject.revision), pilots.map(\.revision))
@@ -361,6 +361,10 @@ final class PilotReviewTests: XCTestCase {
         XCTAssertTrue(summary.contains("### 02 Common 02, r2\n- Looks correct: Clear on the boat (Row: App default."), summary)
         XCTAssertTrue(summary.contains("Not an approval"))
         XCTAssertTrue(summary.contains("Reviewed: 1 of 20"))
+        let rows = try String(contentsOf: files[2], encoding: .utf8).components(separatedBy: "\r\n"), subject = try XCTUnwrap(PilotSubject(pilots[1]))
+        XCTAssertEqual(rows.count, 3, "the header, the one note and the end of the file")
+        XCTAssertTrue(rows[1].hasPrefix("\(subject.speciesID.uuidString.lowercased()),Common 02,Scientific,pilot,02,2,\(subject.displaySHA256),\(subject.thumbnailSHA256),Looks correct,\"Clear on\nthe boat\","), rows[1])
+        XCTAssertTrue(rows[1].hasSuffix(",yes"))
     }
 
     /// Everything the export can hold, by name. A new field has to be added here on purpose.
@@ -378,7 +382,7 @@ final class PilotReviewTests: XCTestCase {
         collect(try JSONSerialization.jsonObject(with: PilotReviewStore.encoder.encode(export)))
         XCTAssertEqual(keys, ["schemaVersion", "kind", "meaning", "exportedAt", "device", "model", "system", "app", "version", "build", "configuration", "presentation",
                               "rowSize", "rendition", "background", "pilots", "subject", "pilotID", "speciesID", "assetID", "revision", "displaySHA256", "thumbnailSHA256",
-                              "commonName", "scientificName", "displayWidth", "displayHeight", "displayBytes", "thumbnailBytes", "scientificQA", "technicalQA", "severity",
+                              "commonName", "scientificName", "displayWidth", "displayHeight", "displayBytes", "thumbnailBytes", "scientificQA", "technicalQA", "severity", "group",
                               "productionEligible", "notes", "id", "observations", "note", "createdAt", "earlierNotes", "measurements", "requestedPixels", "file", "drawnWidth",
                               "drawnHeight", "waitedMilliseconds", "readingMilliseconds", "decodingMilliseconds", "decodedBytes", "memory", "cachedPictureBytes", "cacheLimitBytes", "failures"])
         export = self.export([asset], notes: [], measurements: [PilotMeasurement(asset, .init(speciesID: lionfish), .invalidAsset)], diagnostics: ["illustration checksumMismatch"])
@@ -407,7 +411,7 @@ final class PilotReviewTests: XCTestCase {
     /// A throwaway copy of the folder whose manifest text is changed.
     private func copy(_ change: (String) -> String) throws -> URL {
         let copy = temporaryFolder(), manifest = copy.appendingPathComponent("IllustrationManifest.json")
-        try FileManager.default.copyItem(at: Self.folder, to: copy)
+        try copyPilots(from: Self.folder, to: copy)
         try Data(change(String(contentsOf: manifest, encoding: .utf8)).utf8).write(to: manifest)
         return copy
     }

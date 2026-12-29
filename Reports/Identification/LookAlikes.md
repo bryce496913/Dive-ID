@@ -2,17 +2,17 @@
 
 Made by `Tools/Identification/look_alikes.py`; don't edit it by hand. Every pair is in `Data/Identification/Enrichment/Distinctions.jsonl`.
 
-2,949 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
+2,952 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
 The search gives no pair a bonus. The same traits are compared with what a diver describes. Nobody has reviewed these.
 
 | Group | Species | Pairs told apart | Most often by |
 |---|---:|---:|---|
-| Surgeonfish and tangs | 80 | 137 | tail colour (69), dorsal fin colour (17), body stripes direction (15), body stripes colour (9) |
+| Surgeonfish and tangs | 80 | 139 | tail colour (69), dorsal fin colour (17), body stripes direction (15), body stripes colour (10) |
 | Butterflyfish | 120 | 236 | body stripes count (42), body stripes direction (31), tail colour (24), body colour (21) |
 | Bannerfish | 6 | 8 | dorsal fin colour (3), tail colour (3), body stripes count (2), body colour (2) |
 | Angelfish | 83 | 155 | tail colour (50), body colour (23), dorsal fin colour (15), head colour (12) |
 | Clownfish | 29 | 62 | body stripes count (25), tail colour (18), head stripes colour (5), body stripes direction (4) |
-| Wrasses | 459 | 321 | body stripes direction (52), body stripes colour (42), body stripes count (39), body spots colour (37) |
+| Wrasses | 459 | 323 | body stripes direction (50), body stripes colour (41), body stripes count (39), body spots colour (37) |
 | Parrotfish | 88 | 20 | tail stripes colour (5), body spots colour (3), body colour (3), body stripes colour (3) |
 | Triggerfish | 37 | 15 | tail colour (5), body stripes count (3), dorsal fin colour (2), side stripes colour (2) |
 | Reef sharks | 39 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
@@ -57,7 +57,7 @@ The 44 pairs in `Data/Identification/ConfusedPairs.txt`, across genera too. An a
 | False moorish idol (*Heniochus diphreutes*) / Moorish idol (*Zanclus cornutus*) | tail: yellow / black; stripes direction: diagonal / vertical | colour, body; colour, dorsalFin; colour, head |
 | Angelfish (*Holacanthus bermudensis*) / Queen Angelfish (*Holacanthus ciliaris*) | body: yellow / blue | colour, pelvicFin; colour, tail; spots colour, forehead |
 | European lobster (*Homarus gammarus*) / Caribbean spiny lobster (*Panulirus argus*) | **nothing recorded for both** | – |
-| Southern stingray (*Hypanus americanus*) / Round ribbontail ray (*Taeniurops meyeni*) | **nothing recorded for both** | colour, back; colour, belly; colour, body |
+| Southern stingray (*Hypanus americanus*) / Round ribbontail ray (*Taeniurops meyeni*) | **nothing recorded for both** | colour, back; colour, belly |
 | Bluestreak cleaner wrasse (*Labroides dimidiatus*) / Bluestriped fangblenny (*Plagiotremus rhinorhynchos*) | **nothing recorded for both** | colour, belly; colour, body; stripes colour |
 | Bluestreak cleaner wrasse (*Labroides dimidiatus*) / Bluehead (*Thalassoma bifasciatum*) | stripes direction: horizontal / vertical | colour, body; stripes colour |
 | Black triggerfish (*Melichthys niger*) / Pinktail triggerfish (*Melichthys vidua*) | anal fin: black / white; dorsal fin: black / white; tail: black / pink | – |

@@ -28,8 +28,9 @@ class ImportTests(unittest.TestCase):
         cls.manifest = json.loads(cls.files[P.MANIFEST])
 
     def test_the_committed_folder_is_current(self):
-        self.assertEqual(self.problems, [])
-        self.assertEqual(P.differences(self.files, self.inventory), [])
+        files, inventories, problems, counts = P.everything()
+        self.assertEqual((problems, counts), ([], (20, 458)))
+        self.assertEqual(P.differences(files, inventories), [])
 
     def test_all_twenty_are_there_once_as_reviewed(self):
         rows = list(csv.DictReader((PACK / "human-review.csv").open(newline="")))
@@ -55,15 +56,15 @@ class ImportTests(unittest.TestCase):
 
     def test_a_second_run_changes_nothing_and_leftovers_are_removed(self):
         with tempfile.TemporaryDirectory() as directory:
-            out, inventory = Path(directory) / "out", Path(directory) / "inventory.csv"
-            P.write(self.files, self.inventory, out, inventory)
+            out, folder, inventories = Path(directory) / "out", Path(directory), {"inventory.csv": self.inventory}
+            P.write(self.files, inventories, out, folder)
             before = {p: p.stat().st_mtime_ns for p in out.rglob("*.webp")}
             old = out / "display/superseded-r1.webp"
             old.write_bytes(b"old")
-            self.assertEqual(P.differences(self.files, self.inventory, out, inventory), ["not selected: display/superseded-r1.webp"])
-            P.write(self.files, self.inventory, out, inventory)
+            self.assertEqual(P.differences(self.files, inventories, out, folder), ["not selected: display/superseded-r1.webp"])
+            P.write(self.files, inventories, out, folder)
             self.assertEqual({p: p.stat().st_mtime_ns for p in out.rglob("*.webp")}, before)
-            self.assertEqual(P.differences(self.files, self.inventory, out, inventory), [])
+            self.assertEqual(P.differences(self.files, inventories, out, folder), [])
             self.assertEqual(P.build(SELECTION), (self.files, self.inventory, self.problems))
 
     def test_the_lionfish_is_the_owners_revision_3_with_its_holds(self):
@@ -172,16 +173,19 @@ class BuildTests(unittest.TestCase):
             app = Path(directory) / "DiveID.app"
             app.mkdir()
             self.assertIsNone(check_build.check(app, "absent"))
-            self.assertIn("41 of 41", check_build.check(app, "present"))
+            count = len(P.everything()[0])
+            self.assertEqual(count, 2 * (20 + 458) + 2)
+            self.assertIn(f"{count} of {count}", check_build.check(app, "present"))
             shutil.copytree(P.OUT, app / "PilotIllustrations")
             self.assertIsNone(check_build.check(app, "present"))
-            self.assertIn("41 pilot files", check_build.check(app, "absent"))
+            self.assertIn(f"{count} pilot files", check_build.check(app, "absent"))
             next((app / "PilotIllustrations/display").iterdir()).write_bytes(b"damaged")
-            self.assertIn("1 of 41", check_build.check(app, "present"))
-        with tempfile.TemporaryDirectory() as directory:
-            app = Path(directory)
-            shutil.copy(next((P.OUT / "display").iterdir()), app / "renamed.webp")
-            self.assertEqual(check_build.pilot_files_in(app), ["renamed.webp"], "moved and renamed, still found")
+            self.assertIn(f"1 of {count}", check_build.check(app, "present"))
+        for folder in ("display", "Candidates/thumbnails"):
+            with tempfile.TemporaryDirectory() as directory:
+                app = Path(directory)
+                shutil.copy(next((P.OUT / folder).iterdir()), app / "renamed.webp")
+                self.assertEqual(check_build.pilot_files_in(app), ["renamed.webp"], "moved and renamed, still found")
         self.assertIn("no app", check_build.check(Path("/nowhere.app"), "absent"))
 
 

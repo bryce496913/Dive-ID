@@ -104,12 +104,27 @@ struct PilotZoom: Equatable, Sendable {
 }
 
 enum PilotObservation: String, Codable, CaseIterable, Sendable {
-    case looksCorrect, tooSmall, tooLarge, poorContrast, croppedAnatomy, incorrectAppearance
+    case looksCorrect, incorrectSpecies, incorrectAnatomy, incorrectColours, incorrectMarkings
+    case positioningProblem, backgroundProblem, imageQualityProblem, needsFurtherReview
+    // From the pilot review. No longer offered, but notes made with them still open.
+    case tooSmall, tooLarge, poorContrast, croppedAnatomy, incorrectAppearance
     case transparencyIssue, needsArtworkRevision, needsScientificReview, other
+
+    /// What the gallery offers.
+    static let offered: [PilotObservation] = [.looksCorrect, .incorrectSpecies, .incorrectAnatomy, .incorrectColours, .incorrectMarkings,
+                                              .positioningProblem, .backgroundProblem, .imageQualityProblem, .needsFurtherReview]
 
     var title: String {
         switch self {
         case .looksCorrect: "Looks correct"
+        case .incorrectSpecies: "Incorrect species"
+        case .incorrectAnatomy: "Incorrect anatomy"
+        case .incorrectColours: "Incorrect colours"
+        case .incorrectMarkings: "Incorrect markings"
+        case .positioningProblem: "Cropping or positioning problem"
+        case .backgroundProblem: "Background problem"
+        case .imageQualityProblem: "Image quality problem"
+        case .needsFurtherReview: "Needs further review"
         case .tooSmall: "Too small"
         case .tooLarge: "Too large"
         case .poorContrast: "Poor contrast"
@@ -295,7 +310,8 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
         let scientificName: String
         let displayWidth: Int, displayHeight: Int
         let displayBytes: Int?, thumbnailBytes: Int?
-        let scientificQA: String, technicalQA: String, severity: String
+        let batch: String?, group: String?
+        let scientificQA: String, technicalQA: String, severity: String?
         let productionEligible: Bool
         /// Notes on exactly these pictures.
         let notes: [PilotReviewNote]
@@ -329,6 +345,7 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
             return Pilot(subject: subject, commonName: name?.common ?? "Not in the catalogue", scientificName: name?.scientific ?? "",
                          displayWidth: illustration.display.width, displayHeight: illustration.display.height,
                          displayBytes: illustration.display.bytes, thumbnailBytes: illustration.thumbnail.bytes,
+                         batch: pilot.batch, group: pilot.group,
                          scientificQA: pilot.scientificQA, technicalQA: pilot.technicalQA, severity: pilot.severity,
                          productionEligible: illustration.productionEligible, notes: ordered.filter { $0.subject == subject })
         }
@@ -341,17 +358,17 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
 
     /// The same review to read or paste into a chat.
     var summary: String {
-        var lines = ["# Dive ID pilot review", "", meaning, "",
+        var lines = ["# Dive ID illustration review", "", meaning, "",
                      "- Exported: \(exportedAt.formatted(.iso8601))",
                      "- Device: \(device.model), \(device.system)",
                      "- App: \(app.version) (\(app.build)), \(app.configuration)",
                      "- Presentation when exported: \(presentation.summary)",
                      "- Reviewed: \(pilots.filter { !$0.notes.isEmpty }.count) of \(pilots.count)", "", "## Notes", ""]
-        for pilot in pilots {
+        for pilot in pilots where !pilot.notes.isEmpty {
             lines.append("### \(pilot.subject.pilotID) \(pilot.commonName), r\(pilot.subject.revision)")
-            lines += pilot.notes.isEmpty ? ["Not reviewed."] : pilot.notes.map(Self.line)
-            lines.append("")
+            lines += pilot.notes.map(Self.line) + [""]
         }
+        if pilots.allSatisfy(\.notes.isEmpty) { lines += ["None yet.", ""] }
         if !earlierNotes.isEmpty {
             lines += ["## Notes on earlier pictures, not carried over", ""]
             lines += earlierNotes.map { "- \($0.subject.pilotID) r\($0.subject.revision): " + Self.line($0).dropFirst(2) } + [""]
@@ -362,6 +379,24 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
                   "", "## Failures", ""]
         lines += failures.isEmpty ? ["None recorded."] : failures.map { "- \($0)" }
         return lines.joined(separator: "\n") + "\n"
+    }
+
+    /// One line for each note, for a spreadsheet or for Codex. Pictures without a note aren't in it.
+    var spreadsheet: String {
+        func cell(_ text: String) -> String {
+            text.contains(where: { ",\"\n\r".contains($0) }) ? "\"" + text.replacingOccurrences(of: "\"", with: "\"\"") + "\"" : text
+        }
+        var rows = [["speciesID", "commonName", "scientificName", "batch", "number", "revision", "displaySHA256", "thumbnailSHA256", "outcome", "notes", "notedAt", "appliesToCurrentPicture"]]
+        let names = Dictionary(pilots.map { ($0.subject.speciesID, $0) }) { first, _ in first }
+        for (note, isCurrent) in pilots.flatMap({ $0.notes.map { ($0, true) } }) + earlierNotes.map({ ($0, false) }) {
+            let subject = note.subject, about = names[subject.speciesID]
+            // The number, not today's picture, says which batch the note's own picture was from.
+            rows.append([subject.speciesID.uuidString.lowercased(), about?.commonName ?? "", about?.scientificName ?? "",
+                         subject.pilotID.contains("-") ? String(subject.pilotID.prefix { $0 != "-" }) : "pilot", subject.pilotID, "\(subject.revision)",
+                         subject.displaySHA256, subject.thumbnailSHA256, note.observations.map(\.title).joined(separator: "; "), note.note,
+                         note.createdAt.formatted(.iso8601), isCurrent ? "yes" : "no"])
+        }
+        return rows.map { $0.map(cell).joined(separator: ",") }.joined(separator: "\r\n") + "\r\n"
     }
 
     private static func line(_ note: PilotReviewNote) -> String {
@@ -377,7 +412,7 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
             .reduce(into: "") { if "\\`*_[]<>~|&".contains($1) { $0.append("\\") }; $0.append($1) }
     }
 
-    /// Writes both files to a temporary folder for the share sheet. Each export has a folder of
+    /// Writes the JSON, the summary and the spreadsheet to a temporary folder for the share sheet. Each export has a folder of
     /// its own, because an app that was sent the last one may still be copying it.
     func write(to directory: URL = FileManager.default.temporaryDirectory) throws -> [URL] {
         let exports = directory.appendingPathComponent("PilotReview", isDirectory: true)
@@ -387,11 +422,12 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
         }
         let folder = exports.appendingPathComponent(UUID().uuidString, isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let name = "DiveID-pilot-review-" + exportedAt.formatted(.iso8601.dateSeparator(.omitted).timeSeparator(.omitted))
-        let json = folder.appendingPathComponent(name + ".json"), text = folder.appendingPathComponent(name + ".md")
+        let name = "DiveID-illustration-review-" + exportedAt.formatted(.iso8601.dateSeparator(.omitted).timeSeparator(.omitted))
+        let json = folder.appendingPathComponent(name + ".json"), text = folder.appendingPathComponent(name + ".md"), sheet = folder.appendingPathComponent(name + ".csv")
         try PilotReviewStore.encoder.encode(self).write(to: json, options: .atomic)
         try Data(summary.utf8).write(to: text, options: .atomic)
-        return [json, text]
+        try Data(spreadsheet.utf8).write(to: sheet, options: .atomic)
+        return [json, text, sheet]
     }
 }
 

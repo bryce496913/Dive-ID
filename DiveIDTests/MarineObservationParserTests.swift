@@ -182,6 +182,22 @@ final class MarineObservationParserTests: XCTestCase {
         XCTAssertFalse(facts("following a turtle").contains("group:turtle"), "the other animal isn't the subject")
     }
 
+    /// Everyday words divers use that weren't read before CC-007G.
+    func testEverydayWordsForMarkingsAndHalves() {
+        assertReads("silver fish with yellow strips down its side", ["yellow stripes/horizontal"])
+        assertReads("two dark smudges near the tail", ["2 dark patches@tail"])
+        assertReads("small fish with orange smears", ["orange patches"])
+        assertReads("peppered with black specks", ["black spots"])
+        assertReads("a stripe running from its nose to its tail", ["stripes/horizontal"])
+        assertReads("flat fish on the sand with both its eyes facing up", ["eyesOneSide"])
+        assertReads("purple in front and yellow behind", ["purple@front", "yellow@rear"], not: ["purple@body", "yellow@body"])
+        assertReads("black in front, white at the back", ["black@front", "white@rear"])
+        // The same words about something else.
+        assertReads("black bar in front of the tail", [], not: ["black@front"])
+        assertReads("a white fish in front of the reef with another behind", ["white@body"], not: ["white@front"])
+        assertReads("yellow back and white belly", ["yellow@back", "white@belly"])
+    }
+
     /// Every "Add Details" option must still be read as an observation by this parser.
     func testEveryAddDetailsPhraseIsRead() {
         for (dimension, options) in RefinementQuestions.options { for option in options { XCTAssertFalse(parse(option.phrase).observations.isEmpty, "\(dimension) \(option.key)") } }

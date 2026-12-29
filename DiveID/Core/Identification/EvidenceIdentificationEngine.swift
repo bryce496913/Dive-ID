@@ -109,6 +109,8 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
     /// `comparesAnyway` ranks the species for a follow-up question even when none can be shown.
     func trace(description: String, reading: ParsedDescription? = nil, pack: OfflineIdentificationPack, comparesAnyway: Bool = false, balance: [Double] = [], wordingLimit: Int = Self.wordingLimit) async throws -> Trace {
         try Task.checkCancellation()
+        // The first search needs both indexes; building them side by side takes as long as the slower one.
+        if ranker.weights.wording > 0 { await SearchIndexStore.shared.prepare(pack: pack, builder: SpeciesSearchDocumentBuilder()) }
         let index = try await store.index(for: pack)
         try Task.checkCancellation()
         let parsed = reading ?? MarineObservationParser(index: index).parse(description)

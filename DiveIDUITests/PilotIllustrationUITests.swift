@@ -6,8 +6,7 @@ final class PilotIllustrationUITests: XCTestCase {
     @MainActor
     func testTheGalleryLoadsAllTwentyAndOpensASpeciesPage() {
         let app = launch()
-        tap(app, app.buttons["pilotIllustrationsAction"])
-        XCTAssertTrue(app.buttons["pilot_01"].waitForExistence(timeout: 20))
+        openPilots(app)
         keep(app, "gallery")
         tap(app, app.buttons["pilot_01"])
         for number in 1...20 {
@@ -30,7 +29,7 @@ final class PilotIllustrationUITests: XCTestCase {
     @MainActor
     func testASpeciesPageShowsTheAnimalItsLabelAndItsText() {
         let app = launch()
-        tap(app, app.buttons["pilotIllustrationsAction"])
+        openPilots(app)
         tap(app, app.buttons["pilot_05"])
         let page = app.buttons["pilotOpenSpecies"].firstMatch
         tap(app, page)
@@ -59,8 +58,7 @@ final class PilotIllustrationUITests: XCTestCase {
     @MainActor
     func testThePresentationControlsChangeTheListAndReset() {
         let app = launch()
-        tap(app, app.buttons["pilotIllustrationsAction"])
-        XCTAssertTrue(app.buttons["pilot_01"].waitForExistence(timeout: 20))
+        openPilots(app)
         let frame = app.staticTexts["pilotFrameSize"], reset = app.buttons["pilotReset"]
         XCTAssertFalse(reset.isEnabled)
         keep(app, "row-default")
@@ -87,7 +85,7 @@ final class PilotIllustrationUITests: XCTestCase {
     @MainActor
     func testFullScreenZoomsMovesOnAndStartsAgain() {
         let app = launch()
-        tap(app, app.buttons["pilotIllustrationsAction"])
+        openPilots(app)
         tap(app, app.buttons["pilot_01"])
         tapShown(app, "pilotFullScreen")
         let title = app.staticTexts["pilotInspectorTitle"], reset = app.buttons["pilotResetZoom"]
@@ -115,25 +113,24 @@ final class PilotIllustrationUITests: XCTestCase {
     func testANoteSurvivesARelaunchAndIsInTheExport() {
         let arguments = ["-pilotIllustrations", "YES", "-pilotReviewFolder", "PilotReviewUITests"]
         var app = launch(arguments)
-        tap(app, app.buttons["pilotIllustrationsAction"])
+        openPilots(app)
         tap(app, app.buttons["pilot_02"])
-        tapShown(app, "pilotObservation_poorContrast")
+        tapShown(app, "pilotObservation_backgroundProblem")
         // Half written, it waits while the preview is closed and the app is reopened.
         app.buttons["Done"].tap()
         XCTAssertTrue(app.buttons["pilot_02"].waitForExistence(timeout: 5))
         app.terminate()
         app = launch(arguments)
-        tap(app, app.buttons["pilotIllustrationsAction"])
+        openPilots(app)
         tap(app, app.buttons["pilot_02"])
-        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_poorContrast").firstMatch.waitForExistence(timeout: 10))
-        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_poorContrast").allElementsBoundByIndex.contains { $0.isSelected })
+        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_backgroundProblem").firstMatch.waitForExistence(timeout: 10))
+        XCTAssertTrue(app.buttons.matching(identifier: "pilotObservation_backgroundProblem").allElementsBoundByIndex.contains { $0.isSelected })
         tapShown(app, "pilotSaveNote")
         XCTAssertTrue(app.descendants(matching: .any)["pilotSavedNote"].firstMatch.waitForExistence(timeout: 5))
         app.terminate()
 
         app = launch(arguments)
-        tap(app, app.buttons["pilotIllustrationsAction"])
-        XCTAssertTrue(app.buttons["pilot_02"].waitForExistence(timeout: 20))
+        openPilots(app)
         XCTAssertTrue(app.buttons["pilot_02"].label.contains("note"), app.buttons["pilot_02"].label)
         tap(app, app.buttons["pilotExport"])
         XCTAssertTrue(app.buttons["pilotShare"].waitForExistence(timeout: 10))
@@ -148,16 +145,47 @@ final class PilotIllustrationUITests: XCTestCase {
         XCTAssertFalse(delete.exists)
     }
 
+    /// The new candidates: a batch, a group, a name, and the species that have no picture yet.
+    @MainActor
+    func testTheCandidatesCanBeFilteredAndSearched() {
+        let app = launch()
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        XCTAssertTrue(app.descendants(matching: .any)["galleryOverview"].firstMatch.waitForExistence(timeout: 20))
+        choose(app, "galleryScope", "New candidates")
+        XCTAssertTrue(app.staticTexts["galleryCount"].label.hasPrefix("458 of 478"), app.staticTexts["galleryCount"].label)
+        choose(app, "galleryBatch", "003")
+        XCTAssertTrue(app.buttons["pilot_003-01"].waitForExistence(timeout: 10))
+        XCTAssertFalse(app.buttons["pilot_01"].exists)
+        keep(app, "batch-003")
+        tap(app, app.buttons["pilot_003-01"])
+        XCTAssertTrue(app.navigationBars["1 of 12"].waitForExistence(timeout: 10))
+        keep(app, "candidate-003-01")
+        app.buttons["Done"].tap()
+        app.buttons["galleryClear"].tap()
+        choose(app, "galleryScope", "Species without one")
+        XCTAssertTrue(app.staticTexts["4,320 species"].firstMatch.waitForExistence(timeout: 10) || app.staticTexts["4,320 SPECIES"].firstMatch.exists)
+        keep(app, "without-an-illustration")
+    }
+
     /// Switched off, the same build looks as it does for divers.
     @MainActor
     func testPilotsCanBeSwitchedOff() {
         let app = launch(["-pilotIllustrations", "NO"])
         tap(app, app.buttons["pilotIllustrationsAction"])
-        XCTAssertTrue(app.staticTexts["Pilots are switched off."].waitForExistence(timeout: 20))
+        XCTAssertTrue(app.staticTexts["Unapproved illustrations are switched off."].waitForExistence(timeout: 20))
         keep(app, "switched-off")
     }
 
     // MARK: Helpers
+
+    /// The review screen with only the twenty pilots listed.
+    @MainActor
+    private func openPilots(_ app: XCUIApplication) {
+        tap(app, app.buttons["pilotIllustrationsAction"])
+        XCTAssertTrue(app.descendants(matching: .any)["galleryOverview"].firstMatch.waitForExistence(timeout: 20))
+        choose(app, "galleryScope", "Pilots")
+        XCTAssertTrue(app.buttons["pilot_01"].waitForExistence(timeout: 20))
+    }
 
     /// The preview keeps its neighbours loaded, so the same button can exist three times.
     @MainActor

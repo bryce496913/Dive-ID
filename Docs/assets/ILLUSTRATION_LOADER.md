@@ -2,7 +2,7 @@
 
 Written in CC-003 (2026-12-26). The [asset contract](ASSET_CONTRACT.md) says what an
 illustration is; this says what the app does with one. The app ships none yet. Debug builds
-also show the unapproved [pilot set](PILOT_ILLUSTRATIONS.md).
+also show 478 [unapproved ones](PILOT_ILLUSTRATIONS.md). How a new batch gets there: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 
 | Part | File | Job |
 |---|---|---|

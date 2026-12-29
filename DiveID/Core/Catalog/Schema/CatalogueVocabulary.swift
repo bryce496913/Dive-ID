@@ -54,7 +54,9 @@ enum MorphologyVocabulary {
 
     static func scopedText(_ text: String) -> String {
         var normalized = LocalObservationParser.normalize(text)
-        for (concept, regex) in compiled {
+        // Every pattern needs one of these two words; most texts have neither.
+        let hasLeaf = normalized.contains("leaf"), hasDorsal = normalized.contains("dorsal")
+        for (concept, regex) in compiled where concept == "leaflike" ? hasLeaf : hasDorsal {
             if concept == "leaflike" {
                 // Preserve the subject and its modifiers: morphology normalization
                 // must not erase "fish" or habitat words from retrieval.

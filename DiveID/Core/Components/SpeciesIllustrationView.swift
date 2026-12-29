@@ -143,7 +143,7 @@ struct SpeciesIllustrationView: View {
                     .accessibilityLabel(loaded?.asset.alternativeText ?? "Illustration loading")
                     .accessibilityAddTraits(.isImage)
                     .accessibilityIdentifier("speciesIllustration")
-                Text(AppCopy.illustrationCaption(loaded.flatMap(Self.caption), pilot: (loaded?.asset ?? primary).pilot?.number))
+                Text(AppCopy.illustrationCaption(loaded.flatMap(Self.caption), pilot: (loaded?.asset ?? primary).pilot?.title))
                     .font(.caption).foregroundStyle(Color.appTextSecondary)
                     .accessibilityIdentifier("speciesIllustrationCaption")
             }
@@ -190,11 +190,19 @@ struct SpeciesIllustrationView: View {
             onLoad?(request, result)
 #endif
         }
+        // Lists may keep a row's state after it scrolls away, and the gallery its visited pages.
+        // Without this, every picture passed would stay in memory, outside the cache's limit.
+        // Coming back loads again, usually from the cache. Only a picture is dropped: forgetting
+        // a failure would bring a closed-up page back to fail again.
+        .onDisappear { if dropsPictureWhenHidden, slot.state(for: request).image != nil { slot = IllustrationSlot() } }
+    }
+
+    private var dropsPictureWhenHidden: Bool {
+        if case .row = presentation { return true }
 #if DEBUG
-        // The gallery's pages stay alive once visited: without this, twenty full-size pictures
-        // would outlast the cache's limit. Coming back loads again, usually from the cache. Only
-        // a picture is dropped: forgetting a failure would bring its closed-up page back to fail again.
-        .onDisappear { if trial != nil, slot.state(for: request).image != nil { slot = IllustrationSlot() } }
+        return trial != nil
+#else
+        return false
 #endif
     }
 

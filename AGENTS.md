@@ -140,6 +140,14 @@ known gaps in the data. [Its README](exports/species/README.md) explains the fil
 - One exception, for the owner's own testing: candidates the owner has authorized may show in
   **Debug** builds through [Tools/PilotIllustrations](Docs/assets/PILOT_ILLUSTRATIONS.md). They
   stay unapproved. Release and Internal must never contain them.
+  - Authorized so far: the 20 pilots, and CX-008 batches 003 to 073 as merged by PR 203
+    ([D-CC-68](coordination/DECISIONS.md)). Nothing else: a new batch, or a new revision of an
+    authorized species, needs the owner's word first.
+  - An authorization is for looking at. It approves no science, no artwork, no technical
+    exception and no release, and it changes no review outcome.
+  - Codex delivers in `Reports/IllustrationReview/CX-008/` and keeps every production record.
+    Claude Code imports the exact bytes and never edits, recompresses or makes a file.
+    [The whole path, step by step](Docs/assets/ILLUSTRATION_INTEGRATION.md).
 
 ## Codex notes
 For illustration work read Docs/assets/MASTER_STYLE.md and art-pipeline/AGENTS.md. Preserve the owner-selected hybrid direction and inspect the designated master before generation.

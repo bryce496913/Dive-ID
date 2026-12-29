@@ -170,8 +170,12 @@ struct SpeciesProfileIndex: Sendable {
     }
 
     init(pack: OfflineIdentificationPack) {
-        let builder = SpeciesProfileBuilder(records: pack.profiles, enrichment: pack.enrichment)
-        let built = pack.profiles.map { builder.profile($0) }
+        let families = SpeciesProfileBuilder.families(of: pack.profiles)
+        // Each part reads its own phrases: a phrase read twice costs less than waiting for one table.
+        let built = pack.profiles.concurrentChunks { part in
+            let builder = SpeciesProfileBuilder(familyOfGenus: families, enrichment: pack.enrichment)
+            return part.map { builder.profile($0) }
+        }
         profiles = built
         positions = Dictionary(built.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
 
@@ -241,10 +245,18 @@ final class SpeciesProfileBuilder {
 
     private let enrichment: SpeciesEnrichment
 
-    init(records: [LocalSpeciesProfile], enrichment: SpeciesEnrichment = .none) {
+    init(familyOfGenus: [String: String], enrichment: SpeciesEnrichment = .none) {
         self.enrichment = enrichment
-        familyOfGenus = records.reduce(into: [:]) { families, record in
-            if let family = record.taxonomy?.family { families[Self.genus(record)] = family }
+        self.familyOfGenus = familyOfGenus
+    }
+
+    convenience init(records: [LocalSpeciesProfile], enrichment: SpeciesEnrichment = .none) {
+        self.init(familyOfGenus: Self.families(of: records), enrichment: enrichment)
+    }
+
+    static func families(of records: [LocalSpeciesProfile]) -> [String: String] {
+        records.reduce(into: [:]) { families, record in
+            if let family = record.taxonomy?.family { families[genus(record)] = family }
         }
     }
 

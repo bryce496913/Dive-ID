@@ -1,9 +1,9 @@
 # The pilot review export
 
 For Codex's CX-007, and anything else that reads the owner's review. Written in CC-004B (2026-12-27) for
-**schema version 1**, which CC-004A introduced and CC-004B did not change.
+**schema version 1**. CC-007G added the optional `batch` and `group` and a third file, the CSV; everything else reads as before.
 
-The gallery writes two files with one name: `DiveID-pilot-review-<UTC time>.json` and `.md`. **Read the JSON.**
+The gallery writes three files with one name: `DiveID-pilot-review-<UTC time>.json`, `.csv` and `.md`. **Read the JSON or the CSV.**
 The Markdown is for people, and its wording may change without a new version.
 
 ## How to use it
@@ -17,6 +17,13 @@ The Markdown is for people, and its wording may change without a new version.
 
 **Nothing in it is an approval,** including `looksCorrect`. An approval needs its own record from a named person
 ([contract](ASSET_CONTRACT.md)).
+
+## The CSV
+
+One row per note, so a picture without a note has none. That means *not reviewed*, never *fine*.
+Columns: `speciesID, commonName, scientificName, batch, number, revision, displaySHA256, thumbnailSHA256, outcome, notes, notedAt, appliesToCurrentPicture`.
+`batch` is `pilot` for the first twenty. `outcome` lists what was chosen, separated by semicolons. `appliesToCurrentPicture` is `no` for a note on
+files this build no longer has: compare the checksums before using it.
 
 ## Fields
 
@@ -32,7 +39,7 @@ there is no value.
 | `device` | device | The phone that made the file |
 | `app` | object | `version`, `build`, `configuration` (`debug`) |
 | `presentation` | presentation | The gallery's settings when the file was made |
-| `pilots` | list | One for each pilot in the build, in order. Normally 20 |
+| `pilots` | list | One for each pilot in the build, in order: pilots, then candidates by batch. 478 since CC-007G |
 | `earlierNotes` | list of notes | Notes on another revision, or on files with other checksums |
 | `measurements` | list | The last load of each pilot at each size. Empty if nothing was loaded |
 | `memory` | object | `cachedPictureBytes`: decoded pictures in the app's cache at that moment. `cacheLimitBytes`: 32,000,000 |
@@ -46,11 +53,12 @@ there is no value.
 | `commonName`, `scientificName` | text | From the catalogue |
 | `displayWidth`, `displayHeight` | number | Pixels |
 | `displayBytes`, `thumbnailBytes` | number, *optional* | File sizes |
+| `batch`, `group` | text, *optional* | Codex's batch (none for a pilot) and anatomical group |
 | `scientificQA`, `technicalQA`, `severity` | text | Your own statuses, as imported |
 | `productionEligible` | true or false | Always false for a pilot |
 | `notes` | list of notes | On exactly these files, oldest first. **There can be several** |
 
-**Subject:** `pilotID` ("01" to "20"), `speciesID`, `assetID`, `revision`, `displaySHA256`, `thumbnailSHA256`.
+**Subject:** `pilotID` ("01" to "20" for a pilot, "023-12" for a candidate), `speciesID`, `assetID`, `revision`, `displaySHA256`, `thumbnailSHA256`.
 
 **Note**
 

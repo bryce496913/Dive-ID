@@ -45,6 +45,15 @@ class StaticProjectSettingsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.check(text)
 
+    def test_no_other_illustration_folder_or_copying_script_may_join_the_project(self):
+        entry = '\t\tP4 /* PilotIllustrations */ = {isa'
+        for added in ('\t\tP5 /* Candidates */ = {isa = PBXFileReference; path = Data/SpeciesIllustrations/Integration/PilotIllustrations/Candidates; };\n',
+                      '\t\tP5 /* Copy */ = {isa = PBXShellScriptBuildPhase; };\n'):
+            text = self.text.replace(entry, added + entry, 1)
+            self.assertNotEqual(text, self.text)
+            with self.assertRaises(ValueError):
+                self.check(text)
+
     def test_release_must_be_optimized(self):
         text = self.edit_release('<project>', lambda b: b.replace('SWIFT_OPTIMIZATION_LEVEL = "-O";', 'SWIFT_OPTIMIZATION_LEVEL = "-Onone";'))
         self.assertNotEqual(text, self.text, 'the project sets Release optimization explicitly')

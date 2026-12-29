@@ -1,20 +1,20 @@
 # Test Dive ID on your iPhone
 
-One plan for everything built up to CC-007F. It needs no source code. **No results are recorded yet:** none of this has been
+One plan for everything built up to CC-007G. It needs no source code. **No results are recorded yet:** none of this has been
 built in Xcode or run on a phone by an agent.
 
 | Plan | What | Time |
 |---|---|---|
 | [**Smoke test**](#smoke-test) | T01 to T20. Is the app sound enough to go on? If one fails, stop and send it to Claude Code | About 35 minutes |
-| [**Extended test**](#extended-test) | T21 to T85, in fourteen phases, A to N. Do the phases in any order after A, over several days if you like | About four hours |
+| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) is new: 458 more illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
 | [Reference lists](#reference-lists) | The lists from earlier passes: pilot pictures, and 89 example animals to judge. The plan sends you there when needed | |
 
-You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 100 MB free.
+You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (the Debug app holds 64 MB of illustrations).
 
 ## Before you start
 
 1. **Your dive log is real.** The Debug app uses the same storage as a Dive ID you installed before from Xcode. If it is on the phone already: Dive Log > Export > JSON > Share > Save to Files.
-2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007F.md).
+2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007G.md).
 3. Copy the [results form](#results-form) into a note.
 4. Take a screenshot where you see 📷, and of anything that looks wrong.
 5. Use the region **Global** unless a test says otherwise.
@@ -39,7 +39,7 @@ place is not a fault: write it down as a weak result. The app identifies by comp
 | **T11** | G | Search "Brown ray with bright blue spots" | Ribbontail stingray first, as a possible match |
 | **T12** | H | Search "ray with two dark eye-like spots, one on each wing" 📷 | Possible matches only. **No good or strong match** |
 | **T13** | H | Search "big ray with pointed wings, dark back covered in white spots, long thin tail and a snout like a duck's bill" | Spotted Eagle Ray first, as a **Strong match** |
-| **T14** | I | Open the first match of T04 📷 | Picture or name first, then **What matched**, and the text. A pilot picture says it is not approved |
+| **T14** | I | Open the first match of T04 📷 | Picture or name first, then **What matched**, and the text. A picture says "AI-generated illustration" and that it is not approved |
 | **T15** | J | Tap **Save Identification** > **New Dive…**, name it "Test A" | It is in the Dive Log under Test A, with your words |
 | **T16** | K | Dive Log > Test A. Tap **Edit** on the sighting, set a depth, Save | The depth is kept |
 | **T17** | L | Dive Log > Export > JSON > Share > Save to Files. Import Backup, choose that file | The preview finds nothing new to add |
@@ -59,7 +59,7 @@ All pass? The app is ready for the extended test.
 | **T22** | Delete the app **only if you made a backup**, then Run again | A first start with an empty Dive Log |
 | **T23** | Stop Xcode. Open the app from the Home Screen, five times | It opens each time. Time the slowest |
 | **T24** | Turn the phone sideways on Home and on a species page | Nothing turns, or the page fits. Say which |
-| **T25** | Product > Scheme > Edit Scheme > Run > **Release**, and Run | It works. **No** Pilot Illustrations, no diagnostics strip, no Identify From Photo. Switch back to Debug afterwards |
+| **T25** | Product > Scheme > Edit Scheme > Run > **Release**, and Run | It works. **No illustrations at all**, no Illustration Review, no diagnostics strip, no Identify From Photo. Switch back to Debug afterwards |
 
 ```bash
 Tools/CI/local_xcode_checks.sh
@@ -149,7 +149,7 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 |---|---|---|
 | **T66** | Open a match from a search, scroll to the end 📷 | **What matched**, **What didn't fit**, **Not in this species' record** and **Possible uncertainty** where they apply. No percentage |
 | **T67** | Open a species without a picture | It starts with the name. No empty box |
-| **T68** | Pilot pictures (Debug): [B1, B2](#b-pilot-resources), [D1, D2](#d-full-screen) | As written there. All of B to E only if something looks wrong |
+| **T68** | Illustrations (Debug): [B1, B2](#b-pilot-resources), [D1, D2](#d-full-screen) | As written there. All of B to E only if something looks wrong |
 | **T69** | Data Sources and Credits | Opens and scrolls. Links need a connection |
 
 ### Phase J: Recording sightings
@@ -192,6 +192,67 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 | **T83** | Xcode > Debug navigator > Memory. Note it on Home, after ten searches, after the builder | It rises, then levels off. A steady climb is a fault |
 | **T84** | iPhone Storage > Dive ID | Write down the size |
 | **T85** | Largest text size, then VoiceOver: do T04, T07 and T09 📷 | Nothing cut off. Every choice says its name and whether it is selected |
+
+### Phase O: The new illustrations
+
+New in CC-007G. 478 species have a picture in Debug: the 20 pilots you accepted and 458 new candidates from Codex's batches 003 to 073.
+**None is approved, and saying one looks good doesn't approve it.** The other 4,320 species have no picture, and that is normal.
+You need the list of [64 to look at](../Reports/Identification/CC-007G/IllustrationDeviceReview.md), with names and IDs.
+
+**A. Coverage**
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T86** | Home > **Illustration Review (Debug)**. Open the first line 📷 | "478 of 4,798 species illustrated (10.0%)". New candidates 458, Pilots 20, Without an illustration 4,320, **Could not be used 0** |
+| **T87** | Tap **Load every picture listed (478)**. Wait 📷 | "956 of 956 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
+| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 478" beside **Clear filters** |
+| **T89** | Search "eagle", then "aetobatus", then "023-12" | Spotted Eagle Ray each time |
+| **T90** | Show > **Species without one**. Search "triggerfish". Open one | A page that starts with the name. No empty box |
+
+**B. Appearance.** Leave Row size, Picture and Background on their defaults: those are decided.
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T91** | Look at each animal on [the list of 64](../Reports/Identification/CC-007G/IllustrationDeviceReview.md) 📷 of any fault | The whole animal, sharp, the right colours, easy to see. Save a note for each one that isn't |
+| **T92** | The rays and guitarfishes, `023-25` first, in the list and on the page | A tall picture is small in a row and whole on the page |
+| **T93** | The morays and eels, `025-06`, `026-21` and `027-13` | Thin in a row. You can still say it is an eel |
+| **T94** | Those with a tight margin. **Full screen**, zoom to a fin tip and the tail | Nothing is cut off |
+| **T95** | Ones with a master under 2,048 px. **Full screen**, 200% | Say if it looks soft at 100% |
+
+**C. In the app**
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T96** | Follow **Spotted Eagle Ray** through Browse All Species, Field Guide, the search in T13, its page, a saved sighting and the dive it is in 📷 | The same picture each time, with "not approved" on its page |
+| **T97** | Do the same for two more, one by questions and one by **Build a Visual Description** | The same |
+| **T98** | Search "yellow angelfish with blue edges on the fins and blue ring round the eye" 📷 | Species with and without pictures in one list, in order of fit. **Having a picture never moves a species up** |
+| **T99** | Turn off **Show unapproved illustrations in the app**, close the app from the app switcher, reopen, repeat T98 | The same species, in the same order, with the same labels. Turn it on again and reopen |
+| **T100** | Open a sighting you saved **before** this version, of a species that now has a picture | The picture is there. Your notes, date and photo are as they were |
+| **T101** | Open a page, then **Compared with** or **Similar species** | Pictures belong to the names beside them |
+
+**D. Performance.** Not from Xcode, except T105.
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T102** | Browse All Species. Scroll fast from A to Z and back | Smooth. A picture may arrive a moment late, **never another animal's** |
+| **T103** | Field Guide > Fish. The same | The same |
+| **T104** | Time a search with pictures on, then T99's with them off | No difference you can feel |
+| **T105** | Xcode > Debug navigator > Memory. Home, after T87, after five minutes of scrolling, after opening twenty pages | It rises, then levels off. Write all four down |
+| **T106** | iPhone Storage > Dive ID | About 64 MB more than before. Write it down |
+| **T107** | Go to the Home Screen, open a few heavy apps, return | Pictures come back. No blank page |
+
+**E. Review tools**
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T108** | On three animals choose a fault, type a line, **Save note** | Show > **With a problem noted** lists those three |
+| **T109** | Choose **Looks correct** on two | They leave **Not reviewed yet**. Nothing says approved |
+| **T110** | Swipe between animals while a filter is on, saving a note on the way | You stay in the same filtered list |
+| **T111** | Close the app from the app switcher and reopen | The notes are there |
+| **T112** | **Prepare export**, **Share review**, Save to Files. Open the CSV in Numbers | Three files. A line per note: species ID, both names, batch, revision, checksums, outcome, note |
+| **T113** | Dive Log > Export > JSON | Your review notes aren't in it |
+
+Send the CSV to Codex, and the JSON and any app fault to Claude Code.
 
 Delete Test A when you have finished.
 
@@ -271,7 +332,7 @@ A2 ...
 | **A0 E** | If Dive ID is already on the phone: Dive Log > Export > JSON > Share > Save to Files | A backup file you can import later |
 | **A1 E** | On the Mac, open `DiveID.xcodeproj` from `main`. Choose the scheme **DiveID** and your iPhone. Press Command-B | "Build Succeeded". If not, copy the first red error, whole, and stop |
 | **A2 E** | Press Run | The app opens on Home within a few seconds, black with a purple glow. A small diagnostics strip at the bottom is normal in Debug |
-| **A3 E** | Look at Home | Describe What You Saw, Identify From Photo, Dive Log, Field Guide, **Pilot Illustrations (Debug)**, Browse All Species, Data Sources and Credits |
+| **A3 E** | Look at Home | Describe What You Saw, Identify From Photo, Dive Log, Field Guide, **Illustration Review (Debug)**, Browse All Species, Data Sources and Credits |
 | **A4** | Turn the phone sideways on Home and on a species page | Either nothing turns, or the page fits the new shape. Say which. No setting in the project decides this, so it is unconfirmed |
 | **A5** | In Terminal, in the project folder, run the command below. It takes a while | `ok` for every line, including `pilots-debug`, `pilots-release` and `pilots-internal`. If `pilots-release` fails, don't archive the app |
 
@@ -279,16 +340,16 @@ A2 ...
 Tools/CI/local_xcode_checks.sh
 ```
 
-If Pilot Illustrations is missing in A3, the build was not Debug: Product > Scheme > Edit Scheme > Run > Build Configuration.
+If Illustration Review is missing in A3, the build was not Debug: Product > Scheme > Edit Scheme > Run > Build Configuration.
 
 ## B. Pilot resources
 
-Home > Pilot Illustrations (Debug).
+Home > Illustration Review (Debug). Since CC-007G it holds 478 pictures: set **Show** to **Pilots** for this list.
 
 | ID | Do this | Expected |
 |---|---|---|
-| **B1 E** | Read the top of the list 📷 | "20 candidates", numbered 01 to 20, each with a picture. **08 Red Lionfish says r3** |
-| **B2 E** | At the bottom, tap **Load every picture** 📷 | "40 of 40 pictures loaded", "Also at 512 px: 20 of 20", and no line starting "Failed". Write down the times and memory |
+| **B1 E** | Read the top of the list 📷 | "20 illustrations", numbered 01 to 20, each with a picture. **08 Red Lionfish says r3** |
+| **B2 E** | At the bottom, tap **Load every picture listed (20)** 📷 | "40 of 40 pictures loaded", "Also at 512 px: 20 of 20", and no line starting "Failed". Write down the times and memory |
 | **B3 E** | Tap 01, then use the arrows through all 20 | The whole animal every time, nothing cut off, no box or pale edge around it |
 | **B4** | On 08, tap **Full screen** and count the pointed spines on its back | 13 |
 | **B5** | At the bottom of a preview, open **Details** | Science and technical status, "Not approved", and what was drawn |
@@ -343,7 +404,7 @@ Open any preview, then **Full screen**.
 | **E3 E** | Tap Done. Look at **Review** at the bottom of the list | "Not saved yet, so not in the export", with that animal's number |
 | **E4 E** | Go to the Home Screen, then close the app from the app switcher. Reopen it | E1's note and E2's unfinished note are both there |
 | **E5** | Save two notes on one animal. Delete one | The other stays |
-| **E6 E** | Tap **Prepare export**, then **Share review**, and save to Files | Two files, `.json` and `.md`. The `.md` lists all 20, your notes and "Not reviewed." for the rest |
+| **E6 E** | Tap **Prepare export**, then **Share review**, and save to Files | Three files, `.json`, `.md` and `.csv`. The `.md` lists your notes, and how many illustrations have none |
 | **E7** | Prepare and share again, straight away | Works again |
 | **E8** | Search the `.md` file for your name, a dive site and a place | None is there, unless you typed it in a note |
 
@@ -361,8 +422,8 @@ Pilots must never change which species are found. Use the region **Global**.
 | **F4 E** | Field Guide > Sharks. Search "whale shark" | Whale shark with its picture. Other sharks show a wave symbol and stay in the list |
 | **F5** | Browse All Species. Filter by "Pterois volitans" and then "lionfish" | Red Lionfish both times |
 | **F6** | Browse All Species. Filter by "Longnose butterflyfish" and open it | No picture of its own. Under **Similar species**, the Forcepsfish has one |
-| **F7** | Open Red Lionfish 📷 | The picture, "AI-generated illustration · Pilot 08, not approved", then the name, the scientific name and all the text |
-| **F8** | In the gallery, turn off **Show pilots in the app**. Close the app from the app switcher, reopen, repeat F1 | The same species in the same order, with no pictures. Turn it on again and reopen |
+| **F7** | Open Red Lionfish 📷 | The picture, "AI-generated illustration" and that it is not approved, then the name, the scientific name and all the text |
+| **F8** | In the gallery, turn off **Show unapproved illustrations in the app**. Close the app from the app switcher, reopen, repeat F1 | The same species in the same order, with no pictures. Turn it on again and reopen |
 | **F9** | Identify From Photo > choose a photo of a fish | Your photo is unchanged. You see possible matches or a clear reason for none. It is experimental and off in Release |
 | **F10 E** | Search "Long brown snake thing sticking out of the rocks" 📷 | Eels and other snake-shaped fish, each saying what matched |
 | **F11 E** | Search "blue fish" | "Not enough to go on yet", with a first question about what you saw. No list of blue fish |
@@ -403,7 +464,7 @@ Links on Data Sources and Credits open the browser, so they do need a connection
 | **I4** | Go through all 20 full screen, twice | The second round adds little or nothing. A steady climb is a failure: write down the numbers |
 | **I5** | Change **Picture** ten times while scrolling, then go back to Home | The same: it levels off. Pictures in memory never exceed 32 MB in B2's line |
 | **I6** | Scroll Browse All Species for a minute | Smooth, no wrong pictures |
-| **I7** | iPhone Storage > Dive ID | Write down the app's size. The pilots add about 3 MB |
+| **I7** | iPhone Storage > Dive ID | Write down the app's size. The illustrations add about 64 MB to a Debug build |
 
 Times from an app started by Xcode are slow and don't count for I1 and I2.
 
