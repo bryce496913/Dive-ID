@@ -1,0 +1,185 @@
+{
+  "id": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "48a94caf2ad300bdf758b7cb9bda7987b20a520aa9a6cc01c7a90d5fa1288424",
+      "usage": "standard candidate",
+      "processingID": "6d8254d766ba7eec2aa54f165ffa5f3571ea42c10fde5a396139ac757388fa38",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/077/exports/contract/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/6d8254d766ba7eec/display/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f-illus-adult-lateral-r1.webp",
+      "bytes": 132568,
+      "size": [
+        1024,
+        702
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "5544be0016e6a29b5bd9a64b5c4e089fe36d24f734161bd96a8c61c1dd9d0646",
+      "usage": "standard candidate",
+      "processingID": "28a38d7f285c7735caa076738546621cf492b952cdef70948e50ff34eb81331d",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/077/exports/contract/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/28a38d7f285c7735/thumbnails/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11560,
+      "size": [
+        256,
+        176
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+      "variant": "adult",
+      "group": "trigger",
+      "view": "lateral",
+      "revision": 1,
+      "id": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+      "assetID": "illus:6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f:adult:lateral",
+      "scientificName": "Melichthys indicus",
+      "commonName": "Indian triggerfish",
+      "master": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/native.png",
+      "nativeSHA256": "05c64947ac061f59274ff014288c69272f603af2f06a9f0f07ed2e9d7d057395",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check stripe width and tail corners against black triggerfish."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/generation.json",
+      "generationSHA256": "b20cfed275e170bf968a0c95a3f7c6350981bf6830216615c75814d40193bd32",
+      "origin": "Reports/IllustrationReview/CX-008/077/6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f/generation.json",
+      "originSHA256": "b20cfed275e170bf968a0c95a3f7c6350981bf6830216615c75814d40193bd32"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2384073,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            37,
+            1508,
+            1024
+          ],
+          "margins": [
+            0,
+            37,
+            28,
+            0
+          ],
+          "occupancy": [
+            0.9817708333333334,
+            0.9638671875
+          ],
+          "centerOffset": [
+            -14.0,
+            18.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            43,
+            50,
+            1503,
+            973
+          ],
+          "margins": [
+            43,
+            50,
+            33,
+            51
+          ],
+          "occupancy": [
+            0.9505208333333334,
+            0.9013671875
+          ],
+          "centerOffset": [
+            5.0,
+            -0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            43,
+            52,
+            1502,
+            971
+          ],
+          "margins": [
+            43,
+            52,
+            34,
+            53
+          ],
+          "occupancy": [
+            0.9498697916666666,
+            0.8974609375
+          ],
+          "centerOffset": [
+            4.5,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 55,
+      "opaqueEdge": 0,
+      "components": 839,
+      "outsideLargest": 2898,
+      "enclosedTransparent": 1025,
+      "faint": 22224,
+      "possibleMatte": 1116
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "077",
+  "processed": "2026-12-29",
+  "scientificReview": "Check stripe width and tail corners against black triggerfish.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "6b7cc03f-9b7c-5a84-a2e2-0aa00eb67a7f",
+    "revision": 1,
+    "text": "Indian triggerfish with a charcoal body, white stripes along the fin bases and a white tail edge.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "05c64947ac061f59274ff014288c69272f603af2f06a9f0f07ed2e9d7d057395",
+    "hashes": [
+      "48a94caf2ad300bdf758b7cb9bda7987b20a520aa9a6cc01c7a90d5fa1288424",
+      "5544be0016e6a29b5bd9a64b5c4e089fe36d24f734161bd96a8c61c1dd9d0646"
+    ]
+  }
+}

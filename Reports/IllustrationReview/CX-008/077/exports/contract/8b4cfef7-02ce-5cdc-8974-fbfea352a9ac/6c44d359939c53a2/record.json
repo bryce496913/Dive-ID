@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8b4cfef7-02ce-5cdc-8974-fbfea352a9ac",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 2,
+    "id": "8b4cfef7-02ce-5cdc-8974-fbfea352a9ac",
+    "assetID": "illus:8b4cfef7-02ce-5cdc-8974-fbfea352a9ac:adult:lateral",
+    "scientificName": "Sufflamen bursa",
+    "commonName": "Boomerang triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/8b4cfef7-02ce-5cdc-8974-fbfea352a9ac/r2/native.png",
+    "nativeSHA256": "10e2ff5497609731c55b9476a5286b1cabdd44b77349512e2aa1ff90fcaaa134",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Vertical mark restored. Check curvature, partly folded first dorsal spine count and tail rim."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/8b4cfef7-02ce-5cdc-8974-fbfea352a9ac/r2/generation.json",
+    "generationSHA256": "5626cc703f0d7f02b3489b2808f3bdc03e84a381c7e523a3ede46b7577c4a234",
+    "origin": "Reports/IllustrationReview/CX-008/077/8b4cfef7-02ce-5cdc-8974-fbfea352a9ac/r2/generation.json",
+    "originSHA256": "5626cc703f0d7f02b3489b2808f3bdc03e84a381c7e523a3ede46b7577c4a234"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6c44d359939c53a2c9dda2fc5aeccc7f6c0b278a44a36cb9e0a7f9071b3621af",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1729,
+      873
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/8b4cfef7-02ce-5cdc-8974-fbfea352a9ac-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 9638,
+  "format": "webp",
+  "sha256": "b75a8692be503f2b1118a4af5b4a88c2a373847eade75b82408305e0366c99fe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          9,
+          246,
+          130
+        ],
+        "margins": [
+          17,
+          9,
+          10,
+          9
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8705035971223022
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          11,
+          244,
+          128
+        ],
+        "margins": [
+          19,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.841726618705036
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          19,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8273381294964028
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 7,
+    "enclosedTransparent": 422,
+    "faint": 616,
+    "possibleMatte": 183
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6584,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:50:45.812932+00:00"
+}

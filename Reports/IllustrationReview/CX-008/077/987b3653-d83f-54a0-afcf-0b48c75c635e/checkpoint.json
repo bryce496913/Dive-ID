@@ -1,0 +1,185 @@
+{
+  "id": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "0d9440e09ed902140189f3fe83165a6e81617c74383f72a682408080ecccd04c",
+      "usage": "standard candidate",
+      "processingID": "fde3275e0d8b598055a44cae1a773d7c11e62ef12367fc3ee617d43a6d499ce2",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/077/exports/contract/987b3653-d83f-54a0-afcf-0b48c75c635e/fde3275e0d8b5980/display/987b3653-d83f-54a0-afcf-0b48c75c635e-illus-adult-lateral-r1.webp",
+      "bytes": 111124,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "68e807b7c38e17f929e51d51c7cebf7cc1be95c0552a1c9e0a1337c756735a7c",
+      "usage": "standard candidate",
+      "processingID": "72bbef2c518c474263a818ecb3f5834cb1de86997a5c9ddebed986202b4b7b76",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/077/exports/contract/987b3653-d83f-54a0-afcf-0b48c75c635e/72bbef2c518c4742/thumbnails/987b3653-d83f-54a0-afcf-0b48c75c635e-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10864,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+      "variant": "adult",
+      "group": "trigger",
+      "view": "lateral",
+      "revision": 1,
+      "id": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+      "assetID": "illus:987b3653-d83f-54a0-afcf-0b48c75c635e:adult:lateral",
+      "scientificName": "Odonus niger",
+      "commonName": "Red-toothed triggerfish",
+      "master": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/native.png",
+      "nativeSHA256": "1741408f821cad3f38cb9eb10156824ca1d122143d0b5bf5e167eac95ab1eb5e",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Verify tooth colour, cheek lines and soft fin tips at frame edges."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/generation.json",
+      "generationSHA256": "1d52d28da7babd98539c6feb1b4bc5f0fbf0ad2b46f850c048e77313142b5e5c",
+      "origin": "Reports/IllustrationReview/CX-008/077/987b3653-d83f-54a0-afcf-0b48c75c635e/generation.json",
+      "originSHA256": "1d52d28da7babd98539c6feb1b4bc5f0fbf0ad2b46f850c048e77313142b5e5c"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1704768,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1773,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "occupancy": [
+            0.9994363021420518,
+            1.0
+          ],
+          "centerOffset": [
+            -0.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            62,
+            6,
+            1754,
+            879
+          ],
+          "margins": [
+            62,
+            6,
+            20,
+            8
+          ],
+          "occupancy": [
+            0.9537767756482526,
+            0.9842164599774521
+          ],
+          "centerOffset": [
+            21.0,
+            -1.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            63,
+            8,
+            1748,
+            878
+          ],
+          "margins": [
+            63,
+            8,
+            26,
+            9
+          ],
+          "occupancy": [
+            0.9498308906426156,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            18.5,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 301,
+      "opaqueEdge": 0,
+      "components": 4831,
+      "outsideLargest": 55770,
+      "enclosedTransparent": 9582,
+      "faint": 80519,
+      "possibleMatte": 62021
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "077",
+  "processed": "2026-12-29",
+  "scientificReview": "Verify tooth colour, cheek lines and soft fin tips at frame edges.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "987b3653-d83f-54a0-afcf-0b48c75c635e",
+    "revision": 1,
+    "text": "Red-toothed triggerfish with a blue lattice pattern, lined cheek and long crescent tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "1741408f821cad3f38cb9eb10156824ca1d122143d0b5bf5e167eac95ab1eb5e",
+    "hashes": [
+      "0d9440e09ed902140189f3fe83165a6e81617c74383f72a682408080ecccd04c",
+      "68e807b7c38e17f929e51d51c7cebf7cc1be95c0552a1c9e0a1337c756735a7c"
+    ]
+  }
+}

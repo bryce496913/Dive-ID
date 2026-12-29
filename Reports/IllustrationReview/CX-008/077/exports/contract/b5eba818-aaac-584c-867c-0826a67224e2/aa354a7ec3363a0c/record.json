@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b5eba818-aaac-584c-867c-0826a67224e2",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b5eba818-aaac-584c-867c-0826a67224e2",
+    "assetID": "illus:b5eba818-aaac-584c-867c-0826a67224e2:adult:lateral",
+    "scientificName": "Balistoides conspicillum",
+    "commonName": "Clown triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/b5eba818-aaac-584c-867c-0826a67224e2/native.png",
+    "nativeSHA256": "2d63d4a845b43837e668dbff36c4ad5369cfc9f55157fdc8f927b199d57f3452",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot size and density, partly raised trigger and cheek slash."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/b5eba818-aaac-584c-867c-0826a67224e2/generation.json",
+    "generationSHA256": "538e53b37ddac6405ff1efd1a40bc9ded19d67c90afc04fe34db2e38fb1d381d",
+    "origin": "Reports/IllustrationReview/CX-008/077/b5eba818-aaac-584c-867c-0826a67224e2/generation.json",
+    "originSHA256": "538e53b37ddac6405ff1efd1a40bc9ded19d67c90afc04fe34db2e38fb1d381d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "aa354a7ec3363a0c6c7cef3910b81417676132153154125bec68bfc357abea38",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/b5eba818-aaac-584c-867c-0826a67224e2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14246,
+  "format": "webp",
+  "sha256": "d8dca966cab57565df16b1cb42725f3bb7c109263de8a88b82613fced5789001",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          244,
+          124
+        ],
+        "margins": [
+          14,
+          10,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          242,
+          122
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          242,
+          121
+        ],
+        "margins": [
+          17,
+          13,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          1.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 17,
+    "enclosedTransparent": 450,
+    "faint": 640,
+    "possibleMatte": 192
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.2739,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:49:59.740916+00:00"
+}
