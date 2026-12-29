@@ -56,6 +56,10 @@ lists it as not used, VoiceOver announces it, and it returns when the animal cha
 a flap on the tail, a head that sticks out, thorns; two equal back fins or a small second one; see-through, covered in weed, long legs or claws, paddle legs, eyes on stalks,
 bumpy skin and an ear-shaped shell. Markings can be on the legs. They mean exactly what the same words mean. No new screen.
 
+**For sea stars, sea anemones and hermit crabs** (CC-007I) the tiles, parts and features are ready and **hidden**: `VisualTraits.awaited` lists
+the animals whose species aren't in the catalogue yet, and a test fails while the list and the catalogue disagree. They use the existing sections, cards and
+line drawings. No screen or SwiftUI file changed. A borrowed shell isn't offered as a feature. Of number of arms, shape of arms, tentacles and surface, one choice each.
+
 ## With a description, answers and details
 
 - **A note or description** is read as before and kept exactly as written. The app never writes one for the diver, so a saved
@@ -107,7 +111,7 @@ Left out, because the engine or the records can't use them:
 | Colour of a shell | Read as the body's colour. No separate place for it |
 | Following a diver or another fish | No record has it |
 | Straight tail edge | The records' word for it can't be trusted (D-CC-46) |
-| Starfish, corals, sponges, sea slugs | None is in the catalogue. "Something else" says only that it wasn't a fish |
+| Corals, sponges, sea slugs | None is in the catalogue. "Something else" says only that it wasn't a fish |
 
 The records decide the rest: many species have few colours and no part colours. [What each question knows](../Reports/Identification/TopicCoverage.md),
 and [what to research next](SPECIES_ENRICHMENT.md#what-the-visual-builder-would-gain-from).

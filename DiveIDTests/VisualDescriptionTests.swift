@@ -28,14 +28,14 @@ final class VisualDescriptionTests: XCTestCase {
 
     func testEveryChoiceIsPlainAndHasAMeaning() {
         for section in VisualDescription.Section.allCases where section != .colors {
-            let options = VisualTraits.options(section)
+            let options = VisualTraits.everyOption(section)
             XCTAssertEqual(Set(options.map(\.key)).count, options.count, "\(section)")
             XCTAssertEqual(Set(options.map(\.label)).count, options.count, "\(section)")
             for option in options {
                 XCTAssertLessThanOrEqual(option.label.count, 30, option.label)
                 for term in ["dorsal", "caudal", "pectoral", "barbel", "compressed", "lateral", "peduncle", "truncate"] { XCTAssertFalse(option.label.lowercased().contains(term), option.label) }
                 if section != .markings { XCTAssertFalse(option.observations.isEmpty, option.label) }
-                if let kinds = option.kinds { XCTAssertTrue(kinds.allSatisfy { key in VisualTraits.animals.contains { $0.key == key } }, option.label) }
+                if let kinds = option.kinds { XCTAssertTrue(kinds.allSatisfy { key in VisualTraits.everyAnimal.contains { $0.key == key } }, option.label) }
                 var chosen = VisualDescription(); chosen.toggle(option.key, in: section)
                 XCTAssertTrue(chosen.hasChoice(section)); XCTAssertEqual(chosen.choices.count, 1)
                 if section != .markings || !VisualTraits.needsColor(option.key) { XCTAssertTrue(chosen.hasEvidence, option.label) }
@@ -54,6 +54,40 @@ final class VisualDescriptionTests: XCTestCase {
         for (category, key) in ["fish": "fish", "eel": "eel", "shark": "shark", "ray": "ray", "seahorse": "seahorse", "turtle": "turtle", "crustacean": "crustacean", "octopus": "octopus", "squid": "squid", "mollusk": "mollusk", "jellyfish": "jellyfish", "sea urchin": "urchin", "sea cucumber": "cucumber", "worm": "worm"] {
             XCTAssertTrue(catalogue.contains(category), category); XCTAssertTrue(named.contains(key), key)
         }
+    }
+
+    /// The builder is ready for the staged species of CC-007I, and shows it only once they are let in.
+    func testTilesWaitForTheirSpecies() async throws {
+        let index = SpeciesProfileIndex(pack: try await global())
+        for (key, group) in ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"] {
+            XCTAssertEqual(VisualTraits.awaited.contains(key), index.groupSizes[group] == nil, "take \(key) out of VisualTraits.awaited when the catalogue has a \(group), and not before")
+        }
+        for section in VisualDescription.Section.allCases where section != .colors {
+            let hidden = VisualTraits.everyOption(section).filter { VisualTraits.isAwaited($0.kinds) || (section == .animal && VisualTraits.awaited.contains($0.key)) }.map(\.key)
+            for animals in [[], ["other"], ["crustacean"], ["fish"]] { XCTAssertTrue(Set(VisualTraits.offered(section, for: animals, showsAll: true).map(\.key)).isDisjoint(with: hidden), "\(section)") }
+        }
+    }
+
+    func testANewAnimalIsAskedOnlyWhatItHas() {
+        func features(_ animal: String) -> Set<String> { Set(VisualTraits.everyOption(.features).filter { $0.suits([animal]) }.map(\.key)) }
+        XCTAssertEqual(features("star"), ["fiveArms", "manyArms", "longArms", "shortArms", "cushion", "smoothSkin", "bumpy", "longSpines"])
+        XCTAssertEqual(features("anemone"), ["longTentacles", "shortTentacles", "carpet", "feathery", "bubbleTips", "hostsFish", "hostsShrimp"])
+        XCTAssertEqual(features("hermit"), ["oneBigClaw", "hairy", "carriesAnemone"], "never its borrowed shell")
+        func parts(_ animal: String) -> [String] { VisualTraits.parts.filter { $0.suits([animal]) }.map(\.key) }
+        XCTAssertEqual(parts("star"), ["body", "arms", "middle"]); XCTAssertEqual(parts("anemone"), ["body", "arms", "middle", "stalk"]); XCTAssertEqual(parts("hermit"), ["body", "head", "legs"])
+        XCTAssertEqual(parts("fish"), ["body", "tail", "fins", "head"]); XCTAssertEqual(parts("urchin"), ["body", "head"], "as before")
+        XCTAssertEqual(VisualTraits.places.filter { $0.suits(["star"]) }.map(\.key), ["arms", "middle"])
+        // One number of arms, one shape of arms, one kind of tentacles.
+        let star = visual { value in for key in ["fiveArms", "manyArms", "longArms", "cushion", "bumpy", "smoothSkin"] { value.toggle(key, in: .features) } }
+        XCTAssertEqual(Set(star.features), ["manyArms", "cushion", "smoothSkin"])
+        XCTAssertEqual(visual { $0.toggle("carpet", in: .features); $0.toggle("longTentacles", in: .features) }.features, ["longTentacles"])
+    }
+
+    func testAPictureOfASeaStarSaysWhatItsWordsSay() {
+        let picture = visual { $0.toggle("star", in: .animal); $0.toggleColor("blue", part: "body"); $0.toggle("fiveArms", in: .features); $0.toggle("longArms", in: .features) }
+        XCTAssertEqual(Set(picture.observations.map(\.kind)), Set(parse("blue starfish with five long arms")))
+        XCTAssertTrue(picture.answered.isSuperset(of: [.animal, .armCount, .armShape, .bodyColor]))
+        XCTAssertEqual(visual { $0.toggle("crustacean", in: .animal); $0.toggle("hermit", in: .animal) }.observations.map(\.kind), [.group("crustacean")])
     }
 
     func testColoursMeanWhatTheirWordsMean() {

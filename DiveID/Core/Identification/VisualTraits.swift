@@ -78,7 +78,15 @@ enum VisualTraits {
 
     private static let finned: Set<String> = ["fish", "eel", "seahorse", "shark", "ray"]
     private static let fishes: Set<String> = ["fish", "eel", "seahorse"]
-    private static let limbed: Set<String> = ["crustacean", "other"]
+    private static let limbed: Set<String> = ["crustacean", "hermit", "other"]
+    /// Nobody speaks of a sea star's head or belly.
+    private static let headed: Set<String> = Set(everyAnimal.map(\.key)).subtracting(["star", "anemone"])
+
+    /// Animals the builder is ready for and the catalogue isn't yet: the staged species of CC-007I.
+    /// Their tile, and what only they can have, stay hidden. Take a key out when its species are let in;
+    /// `testTilesWaitForTheirSpecies` fails while this and the catalogue disagree.
+    static let awaited: Set<String> = ["star", "anemone", "hermit"]
+    static func isAwaited(_ kinds: Set<String>?) -> Bool { kinds?.isSubset(of: awaited) ?? false }
 
     static func suits(_ kinds: Set<String>?, _ animals: [String]) -> Bool {
         guard let kinds, !animals.isEmpty else { return true }
@@ -90,7 +98,8 @@ enum VisualTraits {
 
     /// The kinds of animal the catalogue has. "Fish" covers eels and seahorses, as the engine
     /// takes it, and an "eel" is anything snake-like: a snake eel or a pipefish isn't ruled out.
-    static let animals: [VisualOption] = [
+    static let animals: [VisualOption] = everyAnimal.filter { !awaited.contains($0.key) }
+    static let everyAnimal: [VisualOption] = [
         .init(key: "fish", label: "Fish", observations: [group("fish")]),
         .init(key: "eel", label: "Eel or snake-like", observations: [seen(.shape(.serpentine), "snake-like body")]),
         .init(key: "shark", label: "Shark", observations: [group("shark")]),
@@ -98,6 +107,9 @@ enum VisualTraits {
         .init(key: "seahorse", label: "Seahorse", observations: [group("seahorse")]),
         .init(key: "turtle", label: "Turtle", observations: [group("turtle")]),
         .init(key: "crustacean", label: "Crab, lobster or shrimp", observations: [group("crustacean")]),
+        .init(key: "hermit", label: "Hermit crab", observations: [group("hermit crab")]),
+        .init(key: "star", label: "Sea star", observations: [group("starfish", "sea star")]),
+        .init(key: "anemone", label: "Sea anemone", observations: [group("sea anemone")]),
         .init(key: "octopus", label: "Octopus", observations: [group("octopus")]),
         .init(key: "squid", label: "Squid", observations: [group("squid")]),
         .init(key: "cuttlefish", label: "Cuttlefish", observations: [group("cuttlefish")]),
@@ -112,11 +124,12 @@ enum VisualTraits {
     /// Several kinds mean "one of these", so together they say only what they have in common:
     /// never that it was one of them.
     static func animalObservations(_ keys: [String]) -> [DiverObservation] {
-        let known = keys.filter { key in animals.contains { $0.key == key } }
+        let known = keys.filter { key in everyAnimal.contains { $0.key == key } }
         guard known.count > 1 else { return known.first.flatMap { option($0, in: .animal)?.observations } ?? [] }
         let chosen = Set(known)
         if chosen.isSubset(of: fishes) { return [group("fish")] }
         if chosen.isSubset(of: ["shark", "ray"]) { return [group(MarineGroups.sharkOrRay)] }
+        if chosen.isSubset(of: ["crustacean", "hermit"]) { return [group("crustacean")] }
         if chosen.isDisjoint(with: finned) { return [group(MarineGroups.notFish)] }
         return []
     }
@@ -177,8 +190,11 @@ enum VisualTraits {
         .init(key: "body", label: "Body", region: .body),
         .init(key: "tail", label: "Tail", region: .tail, kinds: finned),
         .init(key: "fins", label: "Fins", region: .fins, kinds: ["fish", "seahorse", "shark"]),
-        .init(key: "head", label: "Head", region: .head),
+        .init(key: "head", label: "Head", region: .head, kinds: headed),
         .init(key: "legs", label: "Legs or claws", region: .legs, kinds: limbed),
+        .init(key: "arms", label: "Arms or tentacles", region: .arms, kinds: ["star", "anemone"]),
+        .init(key: "middle", label: "Middle", region: .disc, kinds: ["star", "anemone"]),
+        .init(key: "stalk", label: "Stalk", region: .column, kinds: ["anemone"]),
     ]
 
     static func observations(_ value: VisualDescription.PartColors, _ part: VisualPart) -> [DiverObservation] {
@@ -225,8 +241,9 @@ enum VisualTraits {
     private static let entryByKey = Dictionary(uniqueKeysWithValues: markingEntries.map { ($0.option.key, $0) })
 
     static let places: [VisualPart] = [
-        .init(key: "head", label: "Head", region: .head), .init(key: "back", label: "Back", region: .back), .init(key: "side", label: "Side", region: .side),
-        .init(key: "belly", label: "Belly", region: .belly), .init(key: "gill", label: "Behind the head", region: .gill, kinds: finned),
+        .init(key: "head", label: "Head", region: .head, kinds: headed), .init(key: "back", label: "Back", region: .back, kinds: headed), .init(key: "side", label: "Side", region: .side, kinds: headed),
+        .init(key: "belly", label: "Belly", region: .belly, kinds: headed), .init(key: "arms", label: "Arms or tentacles", region: .arms, kinds: ["star", "anemone"]), .init(key: "middle", label: "Middle", region: .disc, kinds: ["star", "anemone"]),
+        .init(key: "gill", label: "Behind the head", region: .gill, kinds: finned),
         .init(key: "backFin", label: "Back fin", region: .dorsalFin, kinds: ["fish", "seahorse", "shark"]), .init(key: "fins", label: "Fins", region: .fins, kinds: ["fish", "seahorse", "shark", "ray"]),
         .init(key: "tailBase", label: "Near the tail", region: .tailBase, kinds: finned), .init(key: "tail", label: "Tail", region: .tail, kinds: finned.union(["crustacean"])),
         .init(key: "legs", label: "Legs or claws", region: .legs, kinds: limbed),
@@ -275,6 +292,8 @@ enum VisualTraits {
         .init(key: "tail-" + choice, label: label, kinds: ["fish", "shark"], observations: RefinementTopic.tailShape.choice(choice)!.observations)
     }
     static let tailKeys: Set<String> = ["tail-forked", "tail-rounded", "tail-pointed"]
+    /// Of each of these an animal has one: choosing another takes the first back.
+    static let exclusive: [Set<String>] = [tailKeys, ["fiveArms", "manyArms"], ["longArms", "shortArms", "cushion"], ["longTentacles", "shortTentacles", "carpet", "feathery"], ["smoothSkin", "bumpy"]]
 
     static let features: [VisualOption] = [
         feature(.longSnout, "Long, pointed nose", ["fish", "shark", "ray"]),
@@ -295,7 +314,7 @@ enum VisualTraits {
         feature(.tallDorsal, "Tall back fin", ["fish", "shark"], common: false),
         feature(.fanFins, "Large fins like fans", ["fish"]),
         feature(.wings, "Fins like wings", ["ray", "fish"], common: false),
-        feature(.longSpines, "Long spines", ["fish", "urchin", "crustacean", "shark"]),
+        feature(.longSpines, "Long spines", ["fish", "urchin", "crustacean", "shark", "star"]),
         feature(.tailSpine, "Sharp blade by the tail", ["fish"], common: false),
         tail("forked", "Forked tail"), tail("rounded", "Rounded tail"), tail("pointed", "Pointed tail"),
         feature(.whipTail, "Tail like a whip", ["ray"], common: false),
@@ -321,7 +340,23 @@ enum VisualTraits {
         feature(.paddleLegs, "Back legs like paddles", ["crustacean"], common: false),
         feature(.longClaws, "Long, thin claws", ["crustacean"], common: false),
         feature(.stalkedEyes, "Eyes on stalks", ["crustacean"], common: false),
-        .init(key: "bumpy", label: "Bumpy skin", kinds: ["octopus", "cuttlefish", "cucumber", "other"], isCommon: false, observations: [seen(.feature(.bumpySkin), AnatomyFeature.bumpySkin.name)]),
+        .init(key: "bumpy", label: "Bumpy skin", kinds: ["octopus", "cuttlefish", "cucumber", "other", "star"], isCommon: false, observations: [seen(.feature(.bumpySkin), AnatomyFeature.bumpySkin.name)]),
+        feature(.fiveArms, "Five arms", ["star"]),
+        feature(.manyArms, "More than five arms", ["star"]),
+        feature(.longArms, "Long, thin arms", ["star"]),
+        feature(.shortArms, "Short or thick arms", ["star"]),
+        feature(.cushion, "Hardly any arms, a cushion", ["star"]),
+        feature(.smoothSkin, "Smooth surface", ["star"]),
+        feature(.longTentacles, "Long tentacles", ["anemone"]),
+        feature(.shortTentacles, "Short tentacles", ["anemone"]),
+        feature(.carpet, "Like a carpet", ["anemone"]),
+        feature(.feathery, "Fine and fluffy", ["anemone"]),
+        feature(.bubbleTips, "Tips swollen like bubbles", ["anemone"]),
+        feature(.hostsFish, "Fish living in it", ["anemone"]),
+        feature(.hostsShrimp, "Shrimps or crabs living in it", ["anemone"]),
+        feature(.oneBigClaw, "One claw much bigger", ["hermit"]),
+        feature(.hairy, "Hairy legs or claws", ["hermit"]),
+        feature(.carriesAnemone, "Anemones on its shell", ["hermit"]),
     ]
 
     // MARK: Size, place, behaviour and depth
@@ -382,8 +417,12 @@ enum VisualTraits {
     // MARK: Looking up
 
     static func options(_ section: VisualDescription.Section) -> [VisualOption] {
+        section == .animal ? animals : everyOption(section).filter { !isAwaited($0.kinds) }
+    }
+    /// With what waits for its species, too.
+    static func everyOption(_ section: VisualDescription.Section) -> [VisualOption] {
         switch section {
-        case .animal: animals
+        case .animal: everyAnimal
         case .shape: shapes
         case .markings: markings
         case .features: features
@@ -394,12 +433,13 @@ enum VisualTraits {
         case .colors: []
         }
     }
-    private static let byKey: [VisualDescription.Section: [String: VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, Dictionary(uniqueKeysWithValues: options($0).map { ($0.key, $0) })) })
+    private static let byKey: [VisualDescription.Section: [String: VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, Dictionary(uniqueKeysWithValues: everyOption($0).map { ($0.key, $0) })) })
+    private static let offerable: [VisualDescription.Section: [VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, options($0)) })
     static func option(_ key: String, in section: VisualDescription.Section) -> VisualOption? { byKey[section]?[key] }
 
     /// What to show for the animal chosen: only what it can have, or the common ones first when none is.
     static func offered(_ section: VisualDescription.Section, for animals: [String], showsAll: Bool = false) -> [VisualOption] {
-        options(section).filter { option in animals.isEmpty ? option.isCommon || showsAll : option.suits(animals) }
+        offerable[section, default: []].filter { option in animals.isEmpty ? option.isCommon || showsAll : option.suits(animals) }
     }
-    static func hidesMore(_ section: VisualDescription.Section, for animals: [String]) -> Bool { animals.isEmpty && options(section).contains { !$0.isCommon } }
+    static func hidesMore(_ section: VisualDescription.Section, for animals: [String]) -> Bool { animals.isEmpty && offerable[section, default: []].contains { !$0.isCommon } }
 }
