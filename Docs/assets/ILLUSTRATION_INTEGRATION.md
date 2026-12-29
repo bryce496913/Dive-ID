@@ -14,7 +14,7 @@ how Debug builds hold unapproved ones. This page joins them up.
 **After a new batch is merged and the owner has allowed it, one command does the rest:**
 
 ```bash
-python3 Tools/PilotIllustrations/import_pilot.py --authorise 074-080 --decision D-CC-70
+python3 Tools/PilotIllustrations/import_pilot.py --authorise 074-080 --decision D-CC-NN
 ```
 
 ## 1. Codex delivers
@@ -34,12 +34,13 @@ or inside it. Three records matter:
 `python3 Tools/PilotIllustrations/import_pilot.py` looks through every batch folder, so nobody lists new ones by hand.
 It says what is new, and **stops there** for anything not allowed yet. Finding is not allowing.
 
-`--dry-run` shows what would change, `--check` fails if the folder is out of date, and `--check --decode` also decodes every picture.
+`--dry-run` shows what would change, `--check` fails if the folder is out of date, and `--check --decode` also decodes every picture and
+points out any with a faint veil left around the animal (Pillow needed).
 
 ## 3. Authorise
 
 `Tools/PilotIllustrations/authorised.json` lists what may be in a Debug build: species ID, batch, revision and both
-checksums, under the decision that allowed it. `--authorise 074-080 --decision D-CC-70` adds the pictures now in those batches.
+checksums, under the decision that allowed it. `--authorise 074-080 --decision D-CC-NN` adds the pictures now in those batches.
 The decision must already be in `coordination/DECISIONS.md`, and it must be the owner's.
 
 - A batch that isn't named stays out, however good it is.
@@ -89,7 +90,7 @@ by design: the species chooser in Feedback, and Credits.
 
 ## 6. The owner reviews on an iPhone
 
-Home > **Pilot Illustrations (Debug)**. Filter by set, batch, group, issues or notes, search by either name, swipe through, and
+Home > **Illustration Review (Debug)**. Filter by set, batch, group, issues or notes, search by either name, swipe through, and
 choose what is wrong. Steps: [DEVICE_TESTING.md, phase O](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
 
 ## 7. Feedback goes back to Codex

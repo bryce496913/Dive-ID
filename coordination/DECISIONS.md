@@ -70,6 +70,8 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-66 | 2026-12-28 | An article or page about another species of the catalogue is refused as a source, whatever it links from. | In effect (the CC-007F brief) |
 | D-CC-67 | 2026-12-29 | A species' main name that says only one plain colour or marking and a kind of animal ("Brown ray"), and that would suit at least three others of that kind, is read as a description. It still comes first when it is all that was typed, as a possible match with a question. Extends D-CC-53 to main names. | In effect (the CC-007F brief) |
 | D-CC-68 | 2026-12-29 | The CX-008 candidate illustrations merged through [PR 203](https://github.com/bryce496913/Dive-ID/pull/203), batches 003–073, may be in **Debug** builds for review on the owner's iPhone. Not a scientific, artwork or production approval, not an approval of technical exceptions, and no change to any review outcome. Release and Internal must not contain them. Taken as the 458 revisions and checksums in `Tools/PilotIllustrations/authorised.json`; a later batch or revision needs a decision of its own. Extends D-CC-29's exception. | Owner decided (CC-007G brief) |
+| D-CC-70 | 2026-12-29 | What may show in Debug is a list of species, revisions and checksums, each under the owner's decision that allowed it. Finding new art never allows it, and a new revision needs its own yes. The owner's pilots go before candidates, and approved art before both. | In effect (the CC-007G brief) |
+| D-CC-71 | 2026-12-29 | Species documents, the word index and the profiles are prepared on up to six cores, in the same order and with the same results. No new cache, no other engine setting. | In effect (the CC-007G brief) |
 
 ## Waiting for the owner
 

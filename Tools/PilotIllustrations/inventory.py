@@ -192,4 +192,4 @@ Sizes are bytes in the files, in millions (MB). A phone rounds each file up to i
 One pair for each species at today's quality 90 and sizes, plus {entry:,.0f} bytes of manifest each. "If all like today's" uses the mean pair of {each / 1000:,.0f} KB. The range uses a mean as low as today's lightest tenth ({quarter[0] / 1000:,.0f} KB) or as high as the heaviest ({quarter[-1] / 1000:,.0f} KB), because the {len(shown)} drawn so far are mostly reef fish, and invertebrates, sharks and the rest may be simpler or busier.
 
 """ + grid(["Species", "If all like today's", "Range", "Thumbnails alone"], [[f"{n:,}", mb(n * (each + entry)), f"{mb(n * (quarter[0] + entry))} to {mb(n * (quarter[-1] + entry))}",
-           mb(n * statistics.mean(r["thumbnailBytes"] for r in shown))] for n in (4_798, 5_000, 10_000)]))
+           mb(n * statistics.mean(r["thumbnailBytes"] for r in shown))] for n in (4_798, 5_000, 10_000)]) + "\nWhat to do about it: [options and a recommendation](IllustrationStorageOptions.md).\n")

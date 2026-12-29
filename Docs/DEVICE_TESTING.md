@@ -149,7 +149,7 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 |---|---|---|
 | **T66** | Open a match from a search, scroll to the end 📷 | **What matched**, **What didn't fit**, **Not in this species' record** and **Possible uncertainty** where they apply. No percentage |
 | **T67** | Open a species without a picture | It starts with the name. No empty box |
-| **T68** | Pilot pictures (Debug): [B1, B2](#b-pilot-resources), [D1, D2](#d-full-screen) | As written there. All of B to E only if something looks wrong |
+| **T68** | Illustrations (Debug): [B1, B2](#b-pilot-resources), [D1, D2](#d-full-screen) | As written there. All of B to E only if something looks wrong |
 | **T69** | Data Sources and Credits | Opens and scrolls. Links need a connection |
 
 ### Phase J: Recording sightings

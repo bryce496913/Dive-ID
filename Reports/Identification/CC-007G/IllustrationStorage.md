@@ -72,3 +72,5 @@ One pair for each species at today's quality 90 and sizes, plus 1,576 bytes of m
 | 4,798 | 642.0 MB | 413.7 MB to 828.0 MB | 57.9 MB |
 | 5,000 | 669.0 MB | 431.1 MB to 862.9 MB | 60.3 MB |
 | 10,000 | 1,338.1 MB | 862.2 MB to 1,725.8 MB | 120.7 MB |
+
+What to do about it: [options and a recommendation](IllustrationStorageOptions.md).

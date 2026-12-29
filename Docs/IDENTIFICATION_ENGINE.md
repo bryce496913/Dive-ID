@@ -45,7 +45,8 @@ certain; a fish.
 - **An edge isn't the part.** "Black tips on its fins", "a tail edged in white" and "only the tips are yellow" are edges.
 - **Colours are graded.** "Turquoise" is partly blue and partly green. The catalogue has 11
   colour words and stores pink as red and purple as blue, so those match less than fully.
-- **Patterns keep their colour, direction, number and place.** Bars run down, stripes along.
+- **Patterns keep their colour, direction, number and place.** Bars run down, stripes along, and so does one "from its nose to its tail".
+- **Halves.** "Purple in front and yellow behind" gives each colour its half. One of them alone ("a yellow reef behind it") says nothing about the animal.
 - **"No stripes" counts against stripes. "I couldn't see its tail" says nothing** about the tail.
   "Maybe", "sort of" and "I think" lower the weight.
 - **Sizes and depths are ranges.** "About 30 cm", "the size of my hand" and "tiny" each get
@@ -221,7 +222,7 @@ The engine before this one, kept as the fallback, doesn't read choices, and noth
 
 ## Results
 
-**Newest figures: [CC-007F](../Reports/Identification/CC-007F.md)**, with checked evidence and stricter matches; [CC-007E](../Reports/Identification/CC-007E.md) added sharks, rays and invertebrates, and [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
+**Newest figures: [CC-007G](../Reports/Identification/CC-007G.md)**, with a faster first search and about 100 corrected facts; [CC-007F](../Reports/Identification/CC-007F.md) checked evidence and made matches stricter; [CC-007E](../Reports/Identification/CC-007E.md) added sharks, rays and invertebrates, and [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
 development, 96 of 125 tuning and 53 of 68 check descriptions, and in the first ten in 88, 116 and 65. The sections below are the earlier passes.
 
 ### CC-006: the same engine with evidence beside the records
@@ -327,6 +328,9 @@ Release build, Linux, Global version 26. "Before" is the previous engine, unchan
   [the engine before](../Reports/Identification/BaselineEvaluation.json).
 
 ### Speed
+
+**Since CC-007G the first search after starting is about four times faster** on the same computer (5.6 s to 1.3 s), with identical results: species documents, the word index and the profiles
+are prepared on several cores (`ConcurrentMap`). Searches after it are at least as fast as before. [Figures](../Reports/Identification/CC-007G.md#speed). The table is from CC-006.
 
 <!-- speed -->
 |  | Before | Now |
