@@ -8,3 +8,9 @@ high that it cannot support a visual study. This does not establish an
 incorrect taxonomic identification. Please check other photos from the
 observation or another verified adult lateral view showing the stripe and
 tail base. Leave the illustration on hold pending evidence.
+
+## Response, CC-007I · 2026-12-29
+
+**Answered.** Changes, sources and reasons: [correction register](../../../Reports/Identification/CC-007I/CorrectionRegister.md). Checked by an agent, not by a person.
+
+- *Haemulon aurolineatum*: nothing to change. The photo stays unused. No photo is in the app, and the record itself is not in question.
