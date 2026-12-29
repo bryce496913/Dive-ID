@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f1d27560-ef10-5d6b-9c75-268e736a8e5f",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f1d27560-ef10-5d6b-9c75-268e736a8e5f",
+    "assetID": "illus:f1d27560-ef10-5d6b-9c75-268e736a8e5f:adult:lateral",
+    "scientificName": "Trimma okinawae",
+    "commonName": "Orange-red pygmygoby",
+    "master": "Reports/IllustrationReview/CX-008/071/f1d27560-ef10-5d6b-9c75-268e736a8e5f/native.png",
+    "nativeSHA256": "7b8118698b78192a4a95b20904b99c0dab68e5ba3f065253721a2cea1e1cea94",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation and distinctness of bars versus more broken markings in observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/071/f1d27560-ef10-5d6b-9c75-268e736a8e5f/generation.json",
+    "generationSHA256": "9948a016569b29173546dbb6374923448b0a752bb4c0e24aed1ed69aee5ed0e3",
+    "origin": "Reports/IllustrationReview/CX-008/071/f1d27560-ef10-5d6b-9c75-268e736a8e5f/generation.json",
+    "originSHA256": "9948a016569b29173546dbb6374923448b0a752bb4c0e24aed1ed69aee5ed0e3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b5487cf8de356a927cc31db98b7364a0033c52b9bf5dbdf89831a4f0501e622d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 404,
+  "path": "display/f1d27560-ef10-5d6b-9c75-268e736a8e5f-illus-adult-lateral-r1.webp",
+  "bytes": 93212,
+  "format": "webp",
+  "sha256": "7f5358fa659853e3da246fa279c403ca4a753b82e1a63c0548b909331bb45f04",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          48,
+          948,
+          351
+        ],
+        "margins": [
+          46,
+          48,
+          76,
+          53
+        ],
+        "occupancy": [
+          0.880859375,
+          0.75
+        ],
+        "centerOffset": [
+          -15.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          95,
+          57,
+          937,
+          344
+        ],
+        "margins": [
+          95,
+          57,
+          87,
+          60
+        ],
+        "occupancy": [
+          0.822265625,
+          0.7103960396039604
+        ],
+        "centerOffset": [
+          4.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          96,
+          58,
+          936,
+          344
+        ],
+        "margins": [
+          96,
+          58,
+          88,
+          60
+        ],
+        "occupancy": [
+          0.8203125,
+          0.7079207920792079
+        ],
+        "centerOffset": [
+          4.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 104,
+    "outsideLargest": 417,
+    "enclosedTransparent": 1749,
+    "faint": 5945,
+    "possibleMatte": 2807
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7254,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:56:22.616856+00:00"
+}

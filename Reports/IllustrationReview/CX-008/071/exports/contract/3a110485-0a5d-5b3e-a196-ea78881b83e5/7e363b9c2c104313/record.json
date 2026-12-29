@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3a110485-0a5d-5b3e-a196-ea78881b83e5",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "3a110485-0a5d-5b3e-a196-ea78881b83e5",
+    "assetID": "illus:3a110485-0a5d-5b3e-a196-ea78881b83e5:adult:lateral",
+    "scientificName": "Stonogobiops xanthorhinicus",
+    "commonName": "Yellownose prawn-goby",
+    "master": "Reports/IllustrationReview/CX-008/071/3a110485-0a5d-5b3e-a196-ea78881b83e5/r2/native.png",
+    "nativeSHA256": "d0a9fccf970731bca4fd3080ff30bc77e967a14406c82af7e4334155cae2e032",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Reversed band slope. Verify angle with another lateral photograph, check dorsal streaks, snout length and spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/071/3a110485-0a5d-5b3e-a196-ea78881b83e5/r2/generation.json",
+    "generationSHA256": "863572886ad1cfd2d642aac6d80425cf5f4741407af646f389aba7f0c850abca",
+    "origin": "Reports/IllustrationReview/CX-008/071/3a110485-0a5d-5b3e-a196-ea78881b83e5/r2/generation.json",
+    "originSHA256": "863572886ad1cfd2d642aac6d80425cf5f4741407af646f389aba7f0c850abca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7e363b9c2c104313a024c7f55948ea3890b1c64e733652ab9e6e31e23b21be01",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2168,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/3a110485-0a5d-5b3e-a196-ea78881b83e5-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 9212,
+  "format": "webp",
+  "sha256": "10916fd22f0df679d13065750fabd91b95a6386c5fde57fd891a0a922ac76945",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          22,
+          11,
+          234,
+          88
+        ],
+        "margins": [
+          22,
+          11,
+          22,
+          12
+        ],
+        "occupancy": [
+          0.828125,
+          0.77
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          13,
+          232,
+          86
+        ],
+        "margins": [
+          24,
+          13,
+          24,
+          14
+        ],
+        "occupancy": [
+          0.8125,
+          0.73
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          25,
+          14,
+          231,
+          85
+        ],
+        "margins": [
+          25,
+          14,
+          25,
+          15
+        ],
+        "occupancy": [
+          0.8046875,
+          0.71
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 12,
+    "enclosedTransparent": 385,
+    "faint": 590,
+    "possibleMatte": 230
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4328,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:57:36.099233+00:00"
+}
