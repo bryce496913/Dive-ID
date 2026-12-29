@@ -10,7 +10,7 @@ _Updated 2026-12-29 by CC-007G._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 to CC-007F are merged. CC-007G [put 458 of Codex's CX-008 candidates into Debug builds](../Reports/Identification/CC-007G/IllustrationIntegration.md), [made the first search faster and corrected about 100 facts](../Reports/Identification/CC-007G.md), in PRLINK, not merged. No species record changed |
+| Current pass | None. CC-005 to CC-007F are merged. CC-007G [put 458 of Codex's CX-008 candidates into Debug builds](../Reports/Identification/CC-007G/IllustrationIntegration.md), [made the first search faster and corrected about 100 facts](../Reports/Identification/CC-007G.md), in [PR 212](https://github.com/bryce496913/Dive-ID/pull/212), not merged. No species record changed |
 | Illustrations | Debug shows 478 of 4,798 species: 20 pilots and 458 candidates from batches 003 to 073. **None approved, none in Release or Internal.** 34 from batches 001 and 002 wait for [D-CC-69](DECISIONS.md) |
 | Next pass | The owner chooses: first the Xcode build and the [device test](../Docs/DEVICE_TESTING.md), which nothing since CC-004B has had. Then CC-008 (approved art), or records for animals the catalogue lacks ([D-CC-60](DECISIONS.md)) |
 | Latest handover | [CC-007G](handovers/claude/CC-007G.md) |
