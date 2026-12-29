@@ -88,7 +88,7 @@ struct DiveIDApp: App {
         return PersistentSavedIdentificationRepository()
     }
 
-    /// The app's approved illustrations. A Debug build adds the pilot candidates for species
+    /// The app's approved illustrations. A Debug build adds the unapproved ones for species
     /// that have none, unless they are switched off (PilotIllustrations.isEnabled). UI tests can
     /// point it at a folder of test shapes instead. Release and Internal have only the first.
     private static func makeIllustrationStore() -> SpeciesIllustrationStore {
@@ -99,7 +99,7 @@ struct DiveIDApp: App {
                                   cataloguePackVersion: IllustrationPack.bundled().cataloguePackVersion, eligibility: .testFixtures())]
             })
         }
-        if PilotIllustrations.isEnabled { return SpeciesIllustrationStore(packs: { [.bundled(), .pilot()] }) }
+        if PilotIllustrations.isEnabled { return SpeciesIllustrationStore(packs: { [.bundled()] + IllustrationPack.unapproved() }) }
 #endif
         return SpeciesIllustrationStore()
     }

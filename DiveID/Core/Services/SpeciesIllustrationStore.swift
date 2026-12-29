@@ -58,11 +58,12 @@ struct IllustrationPack: Sendable {
     }
 
 #if DEBUG
-    /// The CX-005 pilot candidates (Tools/PilotIllustrations). Xcode copies the folder into
-    /// Debug builds only.
-    static func pilot(in bundle: Bundle = .main) -> IllustrationPack {
-        IllustrationPack(directory: bundle.resourceURL?.appendingPathComponent("PilotIllustrations", isDirectory: true),
-                         cataloguePackVersion: bundled(in: bundle).cataloguePackVersion, eligibility: .pilot)
+    /// The unapproved pictures the owner allowed for review (Tools/PilotIllustrations): the
+    /// CX-005 pilots, then the later batches' candidates. In that order, so a revision the
+    /// owner chose by name is never displaced. Xcode copies the folder into Debug builds only.
+    static func unapproved(in bundle: Bundle = .main) -> [IllustrationPack] {
+        let folder = bundle.resourceURL?.appendingPathComponent("PilotIllustrations", isDirectory: true), version = bundled(in: bundle).cataloguePackVersion
+        return [folder, folder?.appendingPathComponent("Candidates", isDirectory: true)].map { IllustrationPack(directory: $0, cataloguePackVersion: version, eligibility: .pilot) }
     }
 #endif
 }
@@ -141,9 +142,17 @@ actor SpeciesIllustrationStore {
         }
     }
 
-    /// The pilot candidates in the reviewers' order.
+    /// The unapproved pictures in the reviewers' order: the pilots, then batch by batch. One
+    /// for each species, as everywhere else in the app.
     func pilots() async -> [SpeciesIllustration] {
-        await open().flatMap { $0.library.assets.values.joined() }.filter { $0.pilot != nil }.sorted { $0.pilot!.number < $1.pilot!.number }
+        var found: [UUID: SpeciesIllustration] = [:]
+        for source in await open() where source.pack.eligibility.purpose == "pilot" {
+            for species in source.library.illustratedSpeciesIDs where found[species] == nil { found[species] = source.library.primary(of: species) }
+        }
+        return found.values.sorted { a, b in
+            let first = (a.pilot?.batch ?? "", a.pilot?.number ?? ""), second = (b.pilot?.batch ?? "", b.pilot?.number ?? "")
+            return first < second
+        }
     }
 
     /// The variant asked for from any pack, before a labelled stand-in from any.

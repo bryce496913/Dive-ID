@@ -9,22 +9,36 @@ struct PilotPager: View {
     let model: PilotReviewModel
     let species: (SpeciesIllustration) -> Species?
     let openPage: (Species) -> Void
+    private let positions: [String: Int]
     @State private var isInspecting = false
     @Environment(\.dismiss) private var dismiss
     @Environment(\.scenePhase) private var scenePhase
     @ScaledMetric(relativeTo: .body) private var appHeight: CGFloat = 64
 
     private var rowHeight: CGFloat { model.presentation.rowSize.points.map { CGFloat($0) } ?? appHeight }
+    private var position: Int { positions[selection] ?? 0 }
+
+    init(pilots: [SpeciesIllustration], selection: String, model: PilotReviewModel, species: @escaping (SpeciesIllustration) -> Species?, openPage: @escaping (Species) -> Void) {
+        self.pilots = pilots
+        _selection = State(initialValue: selection)
+        self.model = model
+        self.species = species
+        self.openPage = openPage
+        positions = Dictionary(uniqueKeysWithValues: pilots.enumerated().map { ($1.assetID, $0) })
+    }
 
     var body: some View {
         NavigationStack {
             TabView(selection: $selection) {
-                ForEach(pilots, id: \.assetID) { page($0).tag($0.assetID) }
+                ForEach(pilots, id: \.assetID) { pilot in
+                    // Hundreds of pages, but only this one and its neighbours have anything in them.
+                    Group { if abs((positions[pilot.assetID] ?? 0) - position) <= 1 { page(pilot) } else { Color.clear } }.tag(pilot.assetID)
+                }
             }
             .tabViewStyle(.page(indexDisplayMode: .never))
             .appScreenBackground()
             .safeAreaInset(edge: .top, spacing: 0) { PilotControls(model: model, frameHeight: rowHeight) }
-            .navigationTitle("\((pilots.firstIndex { $0.assetID == selection } ?? 0) + 1) of \(pilots.count)")
+            .navigationTitle("\(position + 1) of \(pilots.count)")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Done") { dismiss() } }
@@ -98,11 +112,12 @@ struct PilotDetails: View {
         DisclosureGroup("Details") {
             VStack(alignment: .leading, spacing: AppTheme.Spacing.m) {
                 if let review = pilot.pilot {
-                    item("Science", "\(Self.words(review.scientificQA)), \(review.severity). \(review.issue) \(review.action)")
+                    item("Science", ([Self.words(review.scientificQA), review.severity].compactMap { $0 }.joined(separator: ", ") + ". " + [review.issue, review.action].compactMap { $0 }.joined(separator: " ")))
                     item("Technical", "\(Self.words(review.technicalQA)): \(review.technicalIssues)")
-                    item("Release", "Not approved")
+                    item("Status", "In this Debug build for review. Not approved, and not in Release or Internal.")
+                    if let batch = review.batch { item("Batch", "\(review.collection ?? "") \(batch)" + (review.group.map { ", \($0) group" } ?? "")) }
                 }
-                item("Pilot \(pilot.pilot?.number ?? ""), revision \(pilot.revision)", "\(species?.commonName ?? "Not in the catalogue"), \(species?.scientificName ?? "")\n\(pilot.variant.label), \(pilot.view.rawValue) view\nSpecies ID \(pilot.speciesID.uuidString.lowercased())")
+                item("\(pilot.pilot?.title ?? ""), revision \(pilot.revision)", "\(species?.commonName ?? "Not in the catalogue"), \(species?.scientificName ?? "")\n\(pilot.variant.label), \(pilot.view.rawValue) view\nSpecies ID \(pilot.speciesID.uuidString.lowercased())")
                 item("Files", "Display \(Self.file(pilot.display))\nThumbnail \(Self.file(pilot.thumbnail))")
                 item("Settings", "\(model.presentation.summary)\nRow frame \(Int(SpeciesIllustrationView.Presentation.rowSize(rowHeight).width)) × \(Int(SpeciesIllustrationView.Presentation.rowSize(rowHeight).height)) pt")
                 item("Drawn above", Self.drawn(model.shown(pilot, on: .preview)))
@@ -151,7 +166,7 @@ struct PilotNotes: View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.m) {
             Text("Your notes on r\(pilot.revision)").font(.headline)
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), spacing: AppTheme.Spacing.s)], alignment: .leading, spacing: AppTheme.Spacing.s) {
-                ForEach(PilotObservation.allCases, id: \.self) { observation in
+                ForEach(PilotObservation.offered, id: \.self) { observation in
                     let isChosen = draft.wrappedValue.observations.contains(observation)
                     Button { draft.wrappedValue.observations.toggle(observation) } label: {
                         Label(observation.title, systemImage: isChosen ? "checkmark.circle.fill" : "circle")

@@ -55,15 +55,24 @@ struct SpeciesIllustration: Decodable, Hashable, Sendable {
         var bytes: Int? = nil
     }
 
-    /// What CX-005's review says about a pilot candidate. Never in a production manifest.
+    /// What Codex's review says about an unapproved picture: one of the 20 CX-005 pilots, or a
+    /// candidate from a later batch. Never in a production manifest.
     struct Pilot: Decodable, Hashable, Sendable {
+        /// `14` for a pilot. `003-07` for the seventh species of batch 003.
         let number: String
+        /// The task that made it, such as `CX-008`, and its batch. Nil for the pilots.
+        var collection: String? = nil
+        var batch: String? = nil
+        /// Codex's anatomical group, such as `reef` or `moray`.
+        var group: String? = nil
         let scientificQA: String
         let technicalQA: String
-        let severity: String
+        var severity: String? = nil
         let issue: String
-        let action: String
+        var action: String? = nil
         let technicalIssues: String
+
+        var title: String { batch == nil ? "Pilot \(number)" : "Candidate \(number)" }
     }
 
     let assetID: String
