@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "641e28d2-f090-5070-9ef5-39eff9f91ef4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "641e28d2-f090-5070-9ef5-39eff9f91ef4",
+    "assetID": "illus:641e28d2-f090-5070-9ef5-39eff9f91ef4:adult:lateral",
+    "scientificName": "Liopropoma mitratum",
+    "commonName": "Pinstriped basslet",
+    "master": "Reports/IllustrationReview/CX-008/088/641e28d2-f090-5070-9ef5-39eff9f91ef4/native.png",
+    "nativeSHA256": "31106db779c5a652b775117751ce48b21c5937dfc3b6242fe5141001cd86c9e2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe contrast and position of dorsal spot."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/088/641e28d2-f090-5070-9ef5-39eff9f91ef4/generation.json",
+    "generationSHA256": "66d4b346a65d2ce265f747de3631a932049d59ced1873e0b91effa4c1975ace6",
+    "origin": "Reports/IllustrationReview/CX-008/088/641e28d2-f090-5070-9ef5-39eff9f91ef4/generation.json",
+    "originSHA256": "66d4b346a65d2ce265f747de3631a932049d59ced1873e0b91effa4c1975ace6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ccdef2c93fbf803dc372969f3ddf11d7210df8178d796a61f2f7729bd6b7d773",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/641e28d2-f090-5070-9ef5-39eff9f91ef4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11090,
+  "format": "webp",
+  "sha256": "f0aec30dd0363d1fbd59d3e66296cec9192b8e714c6c44e8f206a4c77b230a65",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          244,
+          128
+        ],
+        "margins": [
+          14,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          25,
+          241,
+          117
+        ],
+        "margins": [
+          16,
+          25,
+          15,
+          23
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6571428571428571
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          26,
+          241,
+          116
+        ],
+        "margins": [
+          16,
+          26,
+          15,
+          24
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6428571428571429
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 145,
+    "enclosedTransparent": 418,
+    "faint": 735,
+    "possibleMatte": 231
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2612,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:42:06.744202+00:00"
+}

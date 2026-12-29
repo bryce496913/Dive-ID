@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a5ac4e11-86b6-51ad-90fa-79ed2f670b6c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a5ac4e11-86b6-51ad-90fa-79ed2f670b6c",
+    "assetID": "illus:a5ac4e11-86b6-51ad-90fa-79ed2f670b6c:adult:lateral",
+    "scientificName": "Lethrinus ravus",
+    "commonName": "Drab emperor",
+    "master": "Reports/IllustrationReview/CX-008/088/a5ac4e11-86b6-51ad-90fa-79ed2f670b6c/native.png",
+    "nativeSHA256": "c5d7a8e5d4a25654c312e62370fc124e8c286e064a6501da2f861033cb046d6c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify facial length and subtle flank shading."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/088/a5ac4e11-86b6-51ad-90fa-79ed2f670b6c/generation.json",
+    "generationSHA256": "f654fa63ba049a606fd85697f69569d2ecad7dff030085d03e935961e685859d",
+    "origin": "Reports/IllustrationReview/CX-008/088/a5ac4e11-86b6-51ad-90fa-79ed2f670b6c/generation.json",
+    "originSHA256": "f654fa63ba049a606fd85697f69569d2ecad7dff030085d03e935961e685859d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dc40943550ecba855ba295ee7441f43d796f32dab5cf7bc1dde7a7b4ed56a6d2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/a5ac4e11-86b6-51ad-90fa-79ed2f670b6c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11580,
+  "format": "webp",
+  "sha256": "bd3b50453cf9b90afe0e658c09a1c30c79b7f437c2e602e16e97a93118f027c6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          15,
+          243,
+          124
+        ],
+        "margins": [
+          16,
+          15,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          20,
+          241,
+          122
+        ],
+        "margins": [
+          18,
+          20,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          21,
+          241,
+          121
+        ],
+        "margins": [
+          19,
+          21,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 23,
+    "enclosedTransparent": 480,
+    "faint": 699,
+    "possibleMatte": 216
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4661,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:42:06.019888+00:00"
+}

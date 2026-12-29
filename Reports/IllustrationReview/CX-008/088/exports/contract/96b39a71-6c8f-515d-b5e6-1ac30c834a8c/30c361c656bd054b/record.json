@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "96b39a71-6c8f-515d-b5e6-1ac30c834a8c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96b39a71-6c8f-515d-b5e6-1ac30c834a8c",
+    "assetID": "illus:96b39a71-6c8f-515d-b5e6-1ac30c834a8c:adult:lateral",
+    "scientificName": "Malacanthus latovittatus",
+    "commonName": "Blue blanquillo",
+    "master": "Reports/IllustrationReview/CX-008/088/96b39a71-6c8f-515d-b5e6-1ac30c834a8c/native.png",
+    "nativeSHA256": "23c0e687f7e3fd23b7fa764579b749dd7da02d098c4f7f8e799143f6143d2a39",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail fork depth and dorsal height against a second adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/088/96b39a71-6c8f-515d-b5e6-1ac30c834a8c/generation.json",
+    "generationSHA256": "a77fd2ffe6932b97439fe27948ca138bb7f63294cdf679837a741544d72ea50e",
+    "origin": "Reports/IllustrationReview/CX-008/088/96b39a71-6c8f-515d-b5e6-1ac30c834a8c/generation.json",
+    "originSHA256": "a77fd2ffe6932b97439fe27948ca138bb7f63294cdf679837a741544d72ea50e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "30c361c656bd054bb5e878ad98fe59c0204ba4f7a4f085343d219573b5f1ab96",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      32,
+      0,
+      2154,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 103,
+  "path": "thumbnails/96b39a71-6c8f-515d-b5e6-1ac30c834a8c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8912,
+  "format": "webp",
+  "sha256": "9b934dbb85d81ad935a9512929aa9c1f2b0e6fe975b599853529254fab0d72ce",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          17,
+          246,
+          84
+        ],
+        "margins": [
+          9,
+          17,
+          10,
+          19
+        ],
+        "occupancy": [
+          0.92578125,
+          0.6504854368932039
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          21,
+          244,
+          82
+        ],
+        "margins": [
+          11,
+          21,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.91015625,
+          0.5922330097087378
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          22,
+          244,
+          81
+        ],
+        "margins": [
+          12,
+          22,
+          12,
+          22
+        ],
+        "occupancy": [
+          0.90625,
+          0.5728155339805825
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 20,
+    "enclosedTransparent": 383,
+    "faint": 578,
+    "possibleMatte": 180
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1577,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:42:08.000612+00:00"
+}
