@@ -8,19 +8,19 @@ All 4,798 species, trait by trait. Made by `Tools/Identification/color_coverage.
 
 | Trait | Before | Now | Applies to | Share | Supported | Uncertain | Sources disagree | Unplaced | Only another form | Unknown | Doesn't apply |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Any colour | 3,542 | 3,559 | 4,798 | 74% | 3,559 | 0 | 0 | 0 | 59 | 1,180 | 0 |
-| Body colour | 2,626 | 2,642 | 4,798 | 55% | 2,347 | 242 | 53 | 498 | 174 | 1,484 | 0 |
-| A second body colour | 1,128 | 1,142 | 3,335 | 34% | 1,142 | 0 | 0 | 600 | 0 | 1,593 | 1,463 |
-| One colour predominates | 2,785 | 2,803 | 4,798 | 58% | 1,661 | 1,142 | 0 | 402 | 0 | 1,593 | 0 |
-| Whether it is one colour all over | 2,039 | 2,041 | 4,481 | 46% | 2,041 | 0 | 0 | 0 | 0 | 2,440 | 317 |
-| Head colour | 486 | 481 | 4,798 | 10% | 412 | 62 | 7 | 0 | 52 | 4,265 | 0 |
+| Any colour | 3,542 | 3,556 | 4,798 | 74% | 3,556 | 0 | 0 | 0 | 59 | 1,183 | 0 |
+| Body colour | 2,626 | 2,637 | 4,798 | 55% | 2,339 | 245 | 53 | 498 | 175 | 1,488 | 0 |
+| A second body colour | 1,128 | 1,138 | 3,336 | 34% | 1,138 | 0 | 0 | 600 | 0 | 1,598 | 1,462 |
+| One colour predominates | 2,785 | 2,798 | 4,798 | 58% | 1,660 | 1,138 | 0 | 402 | 0 | 1,598 | 0 |
+| Whether it is one colour all over | 2,039 | 2,040 | 4,481 | 46% | 2,040 | 0 | 0 | 0 | 0 | 2,441 | 317 |
+| Head colour | 486 | 480 | 4,798 | 10% | 411 | 62 | 7 | 0 | 52 | 4,266 | 0 |
 | Face colour | 53 | 53 | 4,798 | 1% | 50 | 2 | 1 | 0 | 7 | 4,738 | 0 |
 | Mouth colour | 123 | 124 | 4,798 | 3% | 114 | 8 | 2 | 0 | 4 | 4,670 | 0 |
 | Snout colour | 87 | 87 | 4,798 | 2% | 76 | 10 | 1 | 0 | 12 | 4,699 | 0 |
-| Eye colour or a marking through it | 528 | 531 | 4,798 | 11% | 458 | 70 | 3 | 0 | 5 | 4,262 | 0 |
-| Back colour | 464 | 470 | 4,798 | 10% | 439 | 24 | 7 | 0 | 52 | 4,276 | 0 |
-| Belly colour | 542 | 553 | 4,798 | 12% | 532 | 16 | 5 | 0 | 58 | 4,187 | 0 |
-| Tail colour | 812 | 811 | 4,481 | 18% | 539 | 262 | 10 | 0 | 61 | 3,609 | 317 |
+| Eye colour or a marking through it | 528 | 530 | 4,798 | 11% | 457 | 70 | 3 | 0 | 5 | 4,263 | 0 |
+| Back colour | 464 | 468 | 4,798 | 10% | 437 | 24 | 7 | 0 | 52 | 4,278 | 0 |
+| Belly colour | 542 | 551 | 4,798 | 11% | 530 | 16 | 5 | 0 | 58 | 4,189 | 0 |
+| Tail colour | 812 | 809 | 4,481 | 18% | 537 | 262 | 10 | 0 | 61 | 3,611 | 317 |
 | Tail base colour | 92 | 92 | 4,481 | 2% | 71 | 20 | 1 | 0 | 8 | 4,381 | 317 |
 | Dorsal fin colour | 829 | 828 | 4,481 | 18% | 645 | 166 | 17 | 0 | 69 | 3,584 | 317 |
 | Pectoral fin colour | 614 | 612 | 4,481 | 14% | 484 | 122 | 6 | 0 | 40 | 3,829 | 317 |
@@ -29,11 +29,11 @@ All 4,798 species, trait by trait. Made by `Tools/Identification/color_coverage.
 | Colour of any fin | 1,066 | 1,064 | 4,481 | 24% | 856 | 187 | 21 | 0 | 79 | 3,338 | 317 |
 | Leg or claw colour | 16 | 20 | 133 | 15% | 15 | 4 | 1 | 0 | 2 | 111 | 4,665 |
 | Fin edges or tips | 421 | 420 | 4,481 | 9% | 361 | 59 | 0 | 0 | 0 | 4,061 | 317 |
-| Markings | 3,259 | 3,266 | 4,798 | 68% | 3,266 | 0 | 0 | 0 | 106 | 1,426 | 0 |
-| Stripe colour | 1,750 | 1,757 | 2,277 | 77% | 1,757 | 0 | 0 | 343 | 0 | 177 | 2,521 |
-| Vertical bar colour | 379 | 379 | 595 | 64% | 379 | 0 | 0 | 151 | 0 | 65 | 4,203 |
-| Spot colour | 1,655 | 1,658 | 2,120 | 78% | 1,658 | 0 | 0 | 321 | 0 | 141 | 2,678 |
-| Other forms and their colours | 897 | 899 | 4,798 | 19% | 899 | 0 | 0 | 343 | 0 | 3,556 | 0 |
+| Markings | 3,259 | 3,262 | 4,798 | 68% | 3,262 | 0 | 0 | 0 | 106 | 1,430 | 0 |
+| Stripe colour | 1,750 | 1,753 | 2,273 | 77% | 1,753 | 0 | 0 | 343 | 0 | 177 | 2,525 |
+| Vertical bar colour | 379 | 378 | 594 | 64% | 378 | 0 | 0 | 151 | 0 | 65 | 4,204 |
+| Spot colour | 1,655 | 1,657 | 2,118 | 78% | 1,657 | 0 | 0 | 321 | 0 | 140 | 2,680 |
+| Other forms and their colours | 897 | 898 | 4,798 | 19% | 898 | 0 | 0 | 344 | 0 | 3,556 | 0 |
 
 ## What each colour is to the animal
 
@@ -41,16 +41,16 @@ The part, the edge mark, the pattern and the form a colour is recorded with alre
 
 | Role | Statements |
 |---|---:|
-| Pattern | 8,931 |
+| Pattern | 8,924 |
 | Accent | 2,051 |
-| Fin | 1,930 |
-| Dominant | 1,722 |
-| Secondary | 1,683 |
-| Transition | 1,442 |
+| Fin | 1,928 |
+| Dominant | 1,721 |
+| Secondary | 1,677 |
+| Transition | 1,438 |
 | Variant-dependent | 1,178 |
-| Localized | 1,091 |
-| Tail | 1,037 |
-| Margin | 765 |
+| Localized | 1,088 |
+| Tail | 1,035 |
+| Margin | 764 |
 | Unspecified | 128 |
 
 ## By kind of animal
@@ -59,10 +59,10 @@ The part, the edge mark, the pattern and the form a colour is recorded with alre
 |---|---:|---:|---:|---:|---:|---:|
 | fish | 3,989 | 54% | 20% | 26% | 11% | 72% |
 | eel | 311 | 55% | 0% | 4% | 6% | 49% |
-| crustacean | 133 | 49% | – | – | 1% | 39% |
-| mollusk | 93 | 57% | – | – | 0% | 32% |
+| crustacean | 133 | 47% | – | – | 1% | 38% |
+| mollusk | 93 | 55% | – | – | 0% | 31% |
 | shark | 88 | 90% | 3% | 14% | 1% | 60% |
-| ray | 66 | 76% | 14% | 11% | 2% | 68% |
+| ray | 66 | 76% | 14% | 11% | 2% | 67% |
 | sea cucumber | 37 | 73% | – | – | 0% | 49% |
 | seahorse | 27 | 56% | 0% | 0% | 0% | 81% |
 | squid | 17 | 35% | – | – | 0% | 35% |
@@ -80,9 +80,9 @@ Species with the trait, of those it applies to.
 
 | Family | Species | Body | Tail | Any fin | Head | Markings |
 |---|---:|---:|---:|---:|---:|---:|
-| Labridae | 546 | 185/546 | 83/546 | 114/546 | 65/546 | 361/546 |
+| Labridae | 546 | 184/546 | 82/546 | 114/546 | 65/546 | 361/546 |
 | Gobiidae | 472 | 208/472 | 17/472 | 49/472 | 21/472 | 306/472 |
-| Pomacentridae | 359 | 216/359 | 91/359 | 106/359 | 54/359 | 286/359 |
+| Pomacentridae | 359 | 216/359 | 91/359 | 106/359 | 54/359 | 285/359 |
 | Blenniidae | 322 | 95/322 | 15/322 | 23/322 | 21/322 | 201/322 |
 | Muraenidae | 158 | 110/158 | 1/158 | 7/158 | 15/158 | 96/158 |
 | Epinephelidae | 145 | 129/145 | 44/145 | 69/145 | 44/145 | 138/145 |
@@ -96,7 +96,7 @@ Species with the trait, of those it applies to.
 | Lutjanidae | 96 | 87/96 | 47/96 | 54/96 | 9/96 | 78/96 |
 | Haemulidae | 91 | 69/91 | 24/91 | 43/91 | 12/91 | 74/91 |
 | Sparidae | 89 | 35/89 | 7/89 | 14/89 | 5/89 | 41/89 |
-| Pomacanthidae | 83 | 70/83 | 65/83 | 63/83 | 37/83 | 80/83 |
+| Pomacanthidae | 83 | 70/83 | 64/83 | 63/83 | 36/83 | 80/83 |
 | Acanthuridae | 80 | 68/80 | 63/80 | 53/80 | 13/80 | 74/80 |
 | Monacanthidae | 73 | 33/73 | 17/73 | 14/73 | 7/73 | 41/73 |
 | Holocentridae | 71 | 47/71 | 10/71 | 32/71 | 14/71 | 57/71 |

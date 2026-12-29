@@ -17,6 +17,7 @@ enum AppRoute: Hashable {
     case dive(id: UUID)
 #if DEBUG
     case pilotIllustrations
+    case appHealth
 #endif
 }
 
@@ -50,6 +51,15 @@ final class AppRouter {
     }
 
     func navigate(to route: AppRoute) { path.append(route) }
+
+    /// For a screen whose work finished after a wait: opens the route only if that screen is
+    /// still on top. A diver who went back isn't sent on, and a second tap opens nothing twice.
+    @discardableResult
+    func navigate(to route: AppRoute, from screen: AppRoute) -> Bool {
+        guard path.last == screen else { return false }
+        path.append(route)
+        return true
+    }
 
     /// The clues last applied to each first search, so reopening "Add details" shows them.
     @ObservationIgnored private(set) var latestRefinements: [UUID: SearchRefinement] = [:]

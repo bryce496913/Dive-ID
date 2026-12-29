@@ -258,6 +258,7 @@ class TailTests(unittest.TestCase):
         self.assertEqual(kept([tail("roundedTail")], **fish), ["roundedTail"])
         self.assertEqual(kept([tail("roundedTail"), tail("forkedTail")], **fish), [])
         self.assertEqual(kept([tail("roundedTail")], **{**fish, "tailShape": "forked"}), [])
+        self.assertEqual(kept([tail("roundedTail")], **{**fish, "tailShape": "truncate"}), ["roundedTail"], "D-CC-46: another source settles it")
         self.assertEqual(kept([tail("roundedTail")], **{**fish, "categories": ["squid"]}), [])
 
 

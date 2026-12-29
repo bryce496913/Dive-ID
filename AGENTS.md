@@ -140,8 +140,8 @@ known gaps in the data. [Its README](exports/species/README.md) explains the fil
 - One exception, for the owner's own testing: candidates the owner has authorized may show in
   **Debug** builds through [Tools/PilotIllustrations](Docs/assets/PILOT_ILLUSTRATIONS.md). They
   stay unapproved. Release and Internal must never contain them.
-  - Authorized so far: the 20 pilots, and CX-008 batches 003 to 073 as merged by PR 203
-    ([D-CC-68](coordination/DECISIONS.md)). Nothing else: a new batch, or a new revision of an
+  - Authorized so far: the 20 pilots, and CX-008 batches 001 to 073 as merged by PR 203
+    ([D-CC-68 and D-CC-69](coordination/DECISIONS.md)). Nothing else: a new batch, or a new revision of an
     authorized species, needs the owner's word first.
   - An authorization is for looking at. It approves no science, no artwork, no technical
     exception and no release, and it changes no review outcome.

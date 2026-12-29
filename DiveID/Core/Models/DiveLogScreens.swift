@@ -57,7 +57,7 @@ struct DiveForm: Equatable, Sendable {
         date = now; startTime = now; self.depthUnit = depthUnit; self.temperatureUnit = temperatureUnit
     }
 
-    /// Editing: the stored values in the units they were stored in, so nothing is converted.
+    /// Editing: the stored values in the units they were stored in.
     init(editing dive: Dive, depthUnit preferred: DepthUnit, temperatureUnit preferredTemperature: TemperatureUnit, calendar: Calendar = .current) {
         date = calendar.date(from: DateComponents(year: dive.date.year, month: dive.date.month, day: dive.date.day, hour: 12)) ?? Date()
         hasStartTime = dive.startTime != nil
@@ -70,7 +70,9 @@ struct DiveForm: Equatable, Sendable {
         depthText = dive.maximumDepth.map { Self.format($0.value) } ?? ""
         durationText = dive.durationMinutes.map(String.init) ?? ""
         temperatureText = dive.waterTemperature.map { Self.format($0.value) } ?? ""
-        visibilityText = dive.visibility.map { Self.format($0.value) } ?? ""
+        // One units control serves both, so a visibility stored in the other units is shown
+        // converted. Read as it stands, 20 m would be saved again as 20 ft.
+        visibilityText = dive.visibility.map { Self.format($0.unit == depthUnit ? $0.value : ($0.value(in: depthUnit) * 10).rounded() / 10) } ?? ""
         notes = dive.notes ?? ""
     }
 
@@ -234,6 +236,8 @@ final class DiveLogViewModel {
     private(set) var isLoading = true
     private(set) var isUpdating = false
     var errorMessage: String?
+    /// The saved file can't be read at all, so retrying can't help and importing can't either.
+    private(set) var isDamaged = false
     private var retryAction: (@MainActor () async -> Void)?
     let repository: any SavedLogRepository
     private let catalog: (any MarineSpeciesCatalogRepository)?
@@ -268,6 +272,7 @@ final class DiveLogViewModel {
             self.dives = dives
             unassigned = all.filter { $0.diveID == nil }
             errorMessage = nil
+            isDamaged = false
             retryAction = nil
         } catch {
             fail(error) { [weak self] in await self?.load() }
@@ -306,6 +311,12 @@ final class DiveLogViewModel {
         _ = await perform({ [weak self] in await self?.remove(sighting) }) { try await self.repository.remove(id: sighting.id) }
     }
 
+    /// Puts a damaged file aside, never deleting it, and starts an empty log. A log that can be
+    /// read is left alone.
+    func startNewLog() async {
+        _ = await perform({ [weak self] in await self?.startNewLog() }) { try await self.repository.setAsideDamagedLog() }
+    }
+
     private func perform<T>(_ retry: @escaping @MainActor () async -> Void, _ body: () async throws -> T) async -> T? {
         guard !isUpdating else { return nil }
         isUpdating = true
@@ -323,6 +334,7 @@ final class DiveLogViewModel {
 
     private func fail(_ error: Error, retry: @escaping @MainActor () async -> Void) {
         errorMessage = SavedIdentificationRepositoryError.message(for: error)
+        isDamaged = error as? SavedIdentificationRepositoryError == .corruptData
         retryAction = retry
     }
 }

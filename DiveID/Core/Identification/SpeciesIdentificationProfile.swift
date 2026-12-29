@@ -74,9 +74,10 @@ struct SpeciesIdentificationProfile: Sendable {
     var definingFeatures = FeatureSet()
     /// The record gives a tail shape, so another shape is a real difference.
     var knowsTailShape = false
-    /// The record says "truncate" and nothing confirms it. Where a text also gives a shape it
-    /// disagrees about half the time (D-CC-46), so a follow-up answer never rests on it.
-    var tailIsDoubtful = false
+    /// The record says "truncate" and nothing confirms it, so its tail counts as unknown: it is
+    /// not in `features`. Where a text also gives a shape it disagrees about half the time (D-CC-46).
+    /// Any other source for the tail, for that shape or another, clears this and is used instead.
+    var tailIsSetAside = false
     var habitats: Set<String> = []
     var groupHabitats: Set<String> = []
     var behaviors: Set<String> = []
@@ -270,7 +271,7 @@ final class SpeciesProfileBuilder {
     }
 
     private static let shapeOfTerm: [String: ShapeClass] = ["serpentine": .serpentine, "elongated": .elongated, "torpedo": .torpedo, "compressed": .compressed, "oval": .compressed, "round": .round, "disk": .round, "robust": .round, "flat": .flat, "leaflike": .leaflike]
-    private static let tails: [String: [AnatomyFeature]] = ["forked": [.forkedTail], "lunate": [.crescentTail, .forkedTail], "emarginate": [.crescentTail], "rounded": [.roundedTail], "pointed": [.pointedTail], "truncate": [.squareTail], "heterocercal": []]
+    private static let tails: [String: [AnatomyFeature]] = ["forked": [.forkedTail], "lunate": [.crescentTail, .forkedTail], "emarginate": [.crescentTail], "rounded": [.roundedTail], "pointed": [.pointedTail], "heterocercal": []]
     private static let tailShapes: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
     /// Templated phrases that repeat a structured field, or that no diver sees.
     private static let fieldPrefixes = ["colours:", "markings:", "body shape:", "tail:", "mouth:", "family:", "dorsal fin:", "anal fin:"]
@@ -294,7 +295,7 @@ final class SpeciesProfileBuilder {
         let outlines: Set<String> = ["torpedo", "elongated", "serpentine", "compressed", "flat"]
         let hasOutline = !outlines.isDisjoint(with: record.bodyShapes)
         result.shapes = Set(record.bodyShapes.filter { !hasOutline || !["oval", "round"].contains($0) }.compactMap { Self.shapeOfTerm[$0] })
-        if let tail = record.tailShape, let found = Self.tails[tail] { result.features.insert(FeatureSet(found)); result.knowsTailShape = !found.isEmpty; result.tailIsDoubtful = tail == "truncate" }
+        if let tail = record.tailShape, tail != "truncate", let found = Self.tails[tail] { result.features.insert(FeatureSet(found)); result.knowsTailShape = !found.isEmpty }
         for mouth in record.mouthAndHeadShape {
             switch mouth {
             case "tube-like mouth": result.features.insert(FeatureSet(.tubeMouth))
@@ -321,6 +322,11 @@ final class SpeciesProfileBuilder {
             if appearance.hasColors || !appearance.regional.isEmpty || !appearance.patterns.isEmpty { result.appearances.append(appearance) }
         }
         for form in enrichment.forms[record.id] ?? [] { add(form, to: &result) }
+        if record.tailShape == "truncate" {
+            // The record's own sentences are another source than its tail field.
+            if !result.features.isDisjoint(with: FeatureSet(Array(Self.tailShapes))) { result.knowsTailShape = true }
+            result.tailIsSetAside = !result.knowsTailShape
+        }
 
         for group in groups {
             result.groupShapes.formUnion(group.shapes); result.groupFeatures.formUnion(FeatureSet(group.features + group.defining)); result.definingFeatures.formUnion(FeatureSet(group.defining))
@@ -366,7 +372,7 @@ final class SpeciesProfileBuilder {
                 guard let known = SpeciesEnrichment.features[feature] else { continue }
                 if form.unconfirmed.contains(feature), !profile.features.contains(FeatureSet(known)) { profile.unconfirmedFeatures.insert(FeatureSet(known)) }
                 profile.features.insert(FeatureSet(known))
-                if Self.tailShapes.contains(known) { profile.knowsTailShape = true; if known == .squareTail { profile.tailIsDoubtful = false } }
+                if Self.tailShapes.contains(known) { profile.knowsTailShape = true }
             }
             profile.shapes.formUnion(form.shapes.compactMap { SpeciesEnrichment.shapes[$0] })
         }

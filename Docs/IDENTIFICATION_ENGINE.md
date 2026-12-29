@@ -180,7 +180,7 @@ rivals. Otherwise it stays *possible*, whatever else speaks for it. The lead cou
 - **a name made of common words.** "Black sea urchin" is one urchin's name and also what anyone would call five others;
 - **a trait only a species' name gives,** when the rivals' records are silent about it. Silence isn't a difference;
 - **how widely a species is known, and the wording of its record.** They order species that fit equally and say nothing about this animal;
-- **facts nobody has confirmed** ([unconfirmed excerpts](SPECIES_ENRICHMENT.md#search-excerpts-are-leads)), for or against.
+- **facts nobody has confirmed** ([unconfirmed excerpts](SPECIES_ENRICHMENT.md#search-excerpts-are-leads)), for or against. None is in the app since CC-007H (D-CC-62); the rule stays for when one is.
 
 **A name anyone would use for others is a description.** "Brown ray" is one ray's name, and 39 other rays are brown. A main name that says one plain colour or marking and the kind of animal,
 where at least three others of that kind could be called the same, no longer counts as naming a species (151 names). Typed alone it still comes first, as a *possible* match, with the others the words fit and a question.

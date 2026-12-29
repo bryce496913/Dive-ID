@@ -104,6 +104,11 @@ final class InternalSearchDiagnostics {
 
     private(set) var readiness: [OfflineIdentificationPackID: Readiness] = [:]
     private(set) var lastQuery: QueryTiming?
+    /// Of this launch: the first search, the last fifty, and how all of them ended. Times and
+    /// outcomes only, never what was searched for.
+    private(set) var firstQuery: QueryTiming?
+    @ObservationIgnored private(set) var recentQueries: [QueryTiming] = []
+    @ObservationIgnored private(set) var outcomes: [QueryOutcome: Int] = [:]
     @ObservationIgnored private var pendingQuery: (start: ContinuousClock.Instant, token: SearchSignposts.Token)?
 
     var hasPendingQuery: Bool { pendingQuery != nil }
@@ -124,7 +129,13 @@ final class InternalSearchDiagnostics {
         guard let pending = pendingQuery else { return }
         pendingQuery = nil
         SearchSignposts.end(pending.token, outcome.rawValue)
-        lastQuery = QueryTiming(duration: pending.start.duration(to: .now), outcome: outcome)
+        let timing = QueryTiming(duration: pending.start.duration(to: .now), outcome: outcome)
+        lastQuery = timing
+        outcomes[outcome, default: 0] += 1
+        guard outcome == .results || outcome == .noResults else { return }
+        if firstQuery == nil { firstQuery = timing }
+        recentQueries.append(timing)
+        if recentQueries.count > 50 { recentQueries.removeFirst() }
     }
 
     /// The one-line summary for a pack, for example
@@ -134,6 +145,22 @@ final class InternalSearchDiagnostics {
         let query = lastQuery.map { "Last query: \(Self.format($0.duration))" + ($0.outcome == .results ? "" : " (\($0.outcome.rawValue))") } ?? "Last query: none"
         return index + " · " + query
     }
+
+#if DEBUG
+    func healthSummary(for packID: OfflineIdentificationPackID) -> AppHealthReport.Search {
+        // The regions are drawn from one catalogue; whichever was prepared says what is wanted here.
+        let ready = readiness[packID] ?? readiness.min { $0.key.rawValue < $1.key.rawValue }?.value
+        let times = recentQueries.map(\.duration.milliseconds).sorted()
+        var summary = AppHealthReport.Search()
+        summary.indexSource = ready?.source.rawValue
+        summary.catalogueMilliseconds = ready?.catalogueLoad.milliseconds; summary.indexMilliseconds = ready?.index.milliseconds; summary.readyMilliseconds = ready?.timeToReady.milliseconds
+        summary.searches = outcomes.values.reduce(0, +)
+        summary.noResults = outcomes[.noResults] ?? 0; summary.failed = outcomes[.failed] ?? 0; summary.cancelled = outcomes[.cancelled] ?? 0
+        summary.firstMilliseconds = firstQuery?.duration.milliseconds; summary.slowestMilliseconds = times.last
+        summary.medianMilliseconds = times.isEmpty ? nil : times[times.count / 2]
+        return summary
+    }
+#endif
 
     /// The parts of readiness, for example "Catalogue 0.74 s + index 0.17 s".
     func breakdown(for packID: OfflineIdentificationPackID) -> String? {
@@ -189,6 +216,9 @@ extension SearchIndexPreparation {
             }
             let loaded = ContinuousClock.now
             _ = await store.prepare(pack: pack, builder: builder).value
+            // As in Release: without it the first search of a test build would build the
+            // comparison index itself, and be measured slower than the app divers get.
+            if DescriptionRetrievalEngine.productionDefault == .evidence { _ = await SpeciesProfileIndexStore.shared.prepare(pack).value }
             let outcome = await store.indexOutcome(pack: pack, builder: builder)
             SearchSignposts.end(interval, outcome?.source.rawValue ?? "ready")
             guard let outcome else { return }

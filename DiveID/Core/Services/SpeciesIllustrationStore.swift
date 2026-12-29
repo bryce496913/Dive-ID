@@ -15,6 +15,24 @@ struct IllustrationImage: @unchecked Sendable {  // a CGImage is immutable
     var cgImage: CGImage?
 #endif
     var byteCount: Int { width * height * 4 }
+
+#if DEBUG
+    /// How much of the picture is solid and how much is see-through, 0 to 1, from a small copy.
+    /// Nil where the pixels can't be read.
+    func look() -> (solid: Double, clear: Double)? {
+#if canImport(ImageIO)
+        let edge = 64
+        guard let cgImage, let context = CGContext(data: nil, width: edge, height: edge, bitsPerComponent: 8, bytesPerRow: 4 * edge, space: CGColorSpaceCreateDeviceRGB(),
+                                                   bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return nil }
+        context.draw(cgImage, in: CGRect(x: 0, y: 0, width: edge, height: edge))
+        guard let pixels = context.data?.assumingMemoryBound(to: UInt8.self) else { return nil }
+        let alphas = (0..<edge * edge).map { pixels[4 * $0 + 3] }, all = Double(alphas.count)
+        return (Double(alphas.filter { $0 > 200 }.count) / all, Double(alphas.filter { $0 < 8 }.count) / all)
+#else
+        return nil
+#endif
+    }
+#endif
 }
 
 protocol IllustrationDecoding: Sendable {
@@ -121,6 +139,10 @@ actor SpeciesIllustrationStore {
     private var failures: [Key: Failure] = [:]
     private(set) var diagnostics: Set<IllustrationDiagnostic> = []
 
+    /// What was asked of the store since the app opened.
+    struct Statistics: Equatable, Sendable { var requests = 0, fromMemory = 0, filesRead = 0, abandoned = 0, failures = 0 }
+    private(set) var statistics = Statistics()
+
     static let cacheByteLimit = 32_000_000
     /// Enough for every problem worth reading, so a broken pack can't fill memory with reports.
     private static let diagnosticLimit = 200
@@ -155,6 +177,9 @@ actor SpeciesIllustrationStore {
         }
     }
 
+    /// Whether each pack could be read: `ready`, `missing`, `invalid`…
+    func manifestStatuses() async -> [String] { await open().map { "\($0.pack.eligibility.purpose) \($0.library.status)" } }
+
     /// The variant asked for from any pack, before a labelled stand-in from any.
     private static func resolve(_ request: SpeciesIllustrationRequest, in sources: [Source]) -> (source: Int, asset: SpeciesIllustration, label: String?)? {
         for allowsStandIn in request.allowsLabelledPrimary && request.variant != nil ? [false, true] : [false] {
@@ -184,13 +209,14 @@ actor SpeciesIllustrationStore {
             if sources.contains(where: { $0.library.status == .unsupportedVersion }) { return .unsupportedVersion }
             return request.variant == nil ? .unassigned : .variantUnavailable
         }
+        statistics.requests += 1
         let pack = sources[index].pack
         let key = Key(source: index, assetID: asset.assetID, revision: asset.revision, rendition: request.rendition, exact: request.exact)
         func loaded(_ picture: Picture, fromMemory: Bool) -> SpeciesIllustrationState {
             .loaded(.init(asset: asset, image: picture.image, label: label, load: IllustrationLoad(
                 file: picture.file, fromMemory: fromMemory, waited: ContinuousClock.now - start, reading: picture.reading, decoding: picture.decoding)))
         }
-        if let picture = images[key] { return loaded(picture, fromMemory: true) }
+        if let picture = images[key] { statistics.fromMemory += 1; return loaded(picture, fromMemory: true) }
         if let failure = failures[key] { return failure.state }
 
         let flight: Flight
@@ -210,8 +236,8 @@ actor SpeciesIllustrationStore {
             flights[key] = nil
             for problem in outcome.problems { report(problem) }
             switch outcome.result {
-            case .success(let picture): images.insert(picture, for: key, bytes: picture.image.byteCount)
-            case .failure(let failure): if failure.isPermanent { failures[key] = failure }
+            case .success(let picture): statistics.filesRead += 1; images.insert(picture, for: key, bytes: picture.image.byteCount)
+            case .failure(let failure): statistics.failures += 1; if failure.isPermanent { failures[key] = failure }
             }
         }
         switch outcome.result {
@@ -231,7 +257,7 @@ actor SpeciesIllustrationStore {
     private func leave(_ key: Key, _ id: UUID) {
         guard flights[key]?.id == id else { return }
         flights[key]?.waiters -= 1
-        if flights[key]?.waiters == 0 { flights[key]?.task.cancel(); flights[key] = nil }
+        if flights[key]?.waiters == 0 { statistics.abandoned += 1; flights[key]?.task.cancel(); flights[key] = nil }
     }
 
     private func open() async -> [Source] {

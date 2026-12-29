@@ -29,7 +29,7 @@ class ImportTests(unittest.TestCase):
 
     def test_the_committed_folder_is_current(self):
         files, inventories, problems, counts = P.everything()
-        self.assertEqual((problems, counts), ([], (20, 458)))
+        self.assertEqual((problems, counts), ([], (20, 492)))
         self.assertEqual(P.differences(files, inventories), [])
 
     def test_all_twenty_are_there_once_as_reviewed(self):
@@ -174,7 +174,7 @@ class BuildTests(unittest.TestCase):
             app.mkdir()
             self.assertIsNone(check_build.check(app, "absent"))
             count = len(P.everything()[0])
-            self.assertEqual(count, 2 * (20 + 458) + 2)
+            self.assertEqual(count, 2 * (20 + 492) + 2)
             self.assertIn(f"{count} of {count}", check_build.check(app, "present"))
             shutil.copytree(P.OUT, app / "PilotIllustrations")
             self.assertIsNone(check_build.check(app, "present"))

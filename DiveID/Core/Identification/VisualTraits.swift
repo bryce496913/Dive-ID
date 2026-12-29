@@ -270,7 +270,7 @@ enum VisualTraits {
     }
     /// Few divers look, and a tail is forked or not depending on how it was held: as sure as the
     /// follow-up question about it is, and never more. A straight edge isn't offered: records call
-    /// many tails "truncate" that a text calls something else (D-CC-46).
+    /// many tails "truncate" that a text calls something else, so few straight ones are known (D-CC-46).
     private static func tail(_ choice: String, _ label: String) -> VisualOption {
         .init(key: "tail-" + choice, label: label, kinds: ["fish", "shark"], observations: RefinementTopic.tailShape.choice(choice)!.observations)
     }

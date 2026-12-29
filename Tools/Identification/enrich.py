@@ -727,9 +727,10 @@ def set_aside(rows, record):
         elif is_secondary(row) and row["kind"] == "feature":
             out = OPPOSITE.get(row["value"]) in features
         if row["kind"] == "feature" and row["value"] in describe.TAILS:
-            # The record's own tail shape stands. Otherwise the plain descriptions decide, then the others,
+            # The record's own tail shape stands, except "truncate", which is set aside until another
+            # source settles it (D-CC-46). Otherwise the plain descriptions decide, then the others,
             # and only if they give one shape. A young animal's tail is not the species'.
-            out = bool(record.get("tailShape")) or not FINNED & set(record["categories"]) or row["form"] == "juvenile" or not describe.one_tail(tails[False] or tails[True]) \
+            out = record.get("tailShape") not in (None, "", "truncate") or not FINNED & set(record["categories"]) or row["form"] == "juvenile" or not describe.one_tail(tails[False] or tails[True]) \
                 or is_secondary(row) and bool(tails[False])
         (aside if out else kept).append(row)
     return kept, aside

@@ -7,7 +7,9 @@ final class SpeciesDetailViewModel {
     let match: IdentificationMatch?
     var isSaved = false
     var errorMessage: String?
-    private var retrySaveChange = false
+    /// Does again exactly what failed, and nothing else: "Try Again" after a failed "Add to dive"
+    /// must never turn into removing the sighting.
+    private var retryAction: (@MainActor () async -> Void)?
     private(set) var savedIdentificationID: UUID?
     private(set) var isUpdatingSavedState = false
     private let repository: any SavedIdentificationRepository
@@ -48,15 +50,22 @@ final class SpeciesDetailViewModel {
             savedIdentificationID = saved?.id
             isSaved = saved != nil
             if opensSavedSighting, let saved { sighting = saved; await loadSightingDive() }
-            errorMessage = nil
+            clearFailure()
         } catch {
-            retrySaveChange = false
-            errorMessage = SavedIdentificationRepositoryError.message(for: error)
+            fail(SavedIdentificationRepositoryError.message(for: error)) { [weak self] in await self?.load() }
         }
     }
 
-    func retry() async {
-        if retrySaveChange { await toggleSaved() } else { await load() }
+    func retry() async { if let retryAction { await retryAction() } else { await load() } }
+
+    private func fail(_ message: String, retry: @escaping @MainActor () async -> Void) { errorMessage = message; retryAction = retry }
+    private func clearFailure() { errorMessage = nil; retryAction = nil }
+
+    /// The saved record holds something the diver added (notes, a depth or a dive), which saving
+    /// the match again wouldn't bring back, so removing it is asked about first.
+    func removalLosesDetails() async -> Bool {
+        guard isSaved, let id = savedIdentificationID, let stored = try? await repository.fetchAll().first(where: { $0.id == id }) else { return false }
+        return stored.notes?.isEmpty == false || stored.depth != nil || stored.diveID != nil
     }
 
     func toggleSaved() async {
@@ -77,11 +86,11 @@ final class SpeciesDetailViewModel {
                 isSaved = true
                 await offerAddToDive(sightingID: persisted.id)
             }
-            errorMessage = nil
+            clearFailure()
         } catch {
-            retrySaveChange = true
-            errorMessage = "The identification could not be " + (isSaved ? "removed. " : "saved. ")
-                + SavedIdentificationRepositoryError.message(for: error)
+            fail("The identification could not be " + (isSaved ? "removed. " : "saved. ") + SavedIdentificationRepositoryError.message(for: error)) { [weak self] in
+                await self?.toggleSaved()
+            }
         }
     }
 
@@ -97,10 +106,10 @@ final class SpeciesDetailViewModel {
         defer { isUpdatingSavedState = false }
         do {
             let persisted = try await repository.save(SavedIdentification(fieldGuideSpecies: species, identifiedAt: now, separateSighting: true))
-            errorMessage = nil
+            clearFailure()
             await offerAddToDive(sightingID: persisted.id)
         } catch {
-            errorMessage = "The sighting could not be saved. " + SavedIdentificationRepositoryError.message(for: error)
+            fail("The sighting could not be saved. " + SavedIdentificationRepositoryError.message(for: error)) { [weak self] in await self?.logAnotherSighting(now: now) }
         }
     }
 }
@@ -120,26 +129,35 @@ extension SpeciesDetailViewModel {
     func skipAddToDive() { addToDiveOffer = nil }
 
     func addToDive(_ dive: Dive) async {
-        guard let offer = addToDiveOffer, let diveLog else { return }
+        guard let offer = addToDiveOffer else { return }
+        await add(offer.sightingID, to: dive)
+    }
+
+    /// The sighting is named, because the offer is gone by the time of a retry.
+    private func add(_ sightingID: UUID, to dive: Dive) async {
+        guard let diveLog else { return }
         do {
-            try await diveLog.assign(sightingIDs: [offer.sightingID], toDive: dive.id)
+            try await diveLog.assign(sightingIDs: [sightingID], toDive: dive.id)
             addToDiveOffer = nil
-            errorMessage = nil
+            clearFailure()
         } catch {
-            errorMessage = "The identification is saved, but couldn't be added to the dive. " + SavedIdentificationRepositoryError.message(for: error)
+            fail("The identification is saved, but couldn't be added to the dive. " + SavedIdentificationRepositoryError.message(for: error)) { [weak self] in
+                await self?.add(sightingID, to: dive)
+            }
         }
     }
 
-    /// Creates the dive from the form, then adds this sighting to it.
+    /// Creates the dive from the form, then adds this sighting to it. True once the dive exists,
+    /// even if adding failed: keeping the form open would make a second dive on the next Save.
     @discardableResult
     func createDiveAndAdd(_ form: DiveForm) async -> Bool {
         guard let diveLog, let dive = form.makeDive() else { return false }
         do {
             let created = try await diveLog.createDive(dive)
             await addToDive(created)
-            return addToDiveOffer == nil
+            return true
         } catch {
-            errorMessage = "The identification is saved, but the dive couldn't be created. " + SavedIdentificationRepositoryError.message(for: error)
+            // The form stays open with its entries, and says so itself.
             return false
         }
     }

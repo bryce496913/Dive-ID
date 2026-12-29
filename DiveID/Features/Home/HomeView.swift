@@ -81,6 +81,9 @@ struct HomeView: View {
                 HomeLinkRow(title: "Illustration Review (Debug)", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
                     .accessibilityIdentifier("pilotIllustrationsAction")
                     .appCard()
+                HomeLinkRow(title: "App Health Report (Debug)", symbol: "stethoscope") { router.navigate(to: .appHealth) }
+                    .accessibilityIdentifier("appHealthAction")
+                    .appCard()
 #endif
                 HomeLinkRow(title: "Browse All Species", symbol: "list.bullet.rectangle") {
                     if viewModel.canSearch { router.navigate(to: .speciesCatalogue) }

@@ -1,10 +1,10 @@
 {
  "note": "What the app does with facts found only in search excerpts that nobody could check with their source. Change it, then run enrich.py build.",
- "unresolved": "supporting",
+ "unresolved": "excluded",
  "choices": {
   "supporting": "They help to put species in order, and never make a match look good or strong.",
   "excluded": "The app doesn't have them."
  },
  "decision": "D-CC-62",
- "decisionStatus": "open: the owner hasn't decided. \"supporting\" keeps the facts in the app until then."
+ "decisionStatus": "decided by the owner on 2026-12-29: left out of the app. The register keeps every fact, so \"supporting\" and a new build bring them back."
 }

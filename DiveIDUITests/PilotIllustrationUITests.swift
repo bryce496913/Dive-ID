@@ -152,7 +152,7 @@ final class PilotIllustrationUITests: XCTestCase {
         tap(app, app.buttons["pilotIllustrationsAction"])
         XCTAssertTrue(app.descendants(matching: .any)["galleryOverview"].firstMatch.waitForExistence(timeout: 20))
         choose(app, "galleryScope", "New candidates")
-        XCTAssertTrue(app.staticTexts["galleryCount"].label.hasPrefix("458 of 478"), app.staticTexts["galleryCount"].label)
+        XCTAssertTrue(app.staticTexts["galleryCount"].label.hasPrefix("492 of 512"), app.staticTexts["galleryCount"].label)
         choose(app, "galleryBatch", "003")
         XCTAssertTrue(app.buttons["pilot_003-01"].waitForExistence(timeout: 10))
         XCTAssertFalse(app.buttons["pilot_01"].exists)

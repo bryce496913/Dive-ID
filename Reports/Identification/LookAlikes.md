@@ -2,7 +2,7 @@
 
 Made by `Tools/Identification/look_alikes.py`; don't edit it by hand. Every pair is in `Data/Identification/Enrichment/Distinctions.jsonl`.
 
-2,952 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
+2,949 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
 The search gives no pair a bonus. The same traits are compared with what a diver describes. Nobody has reviewed these.
 
 | Group | Species | Pairs told apart | Most often by |
@@ -10,15 +10,15 @@ The search gives no pair a bonus. The same traits are compared with what a diver
 | Surgeonfish and tangs | 80 | 139 | tail colour (69), dorsal fin colour (17), body stripes direction (15), body stripes colour (10) |
 | Butterflyfish | 120 | 236 | body stripes count (42), body stripes direction (31), tail colour (24), body colour (21) |
 | Bannerfish | 6 | 8 | dorsal fin colour (3), tail colour (3), body stripes count (2), body colour (2) |
-| Angelfish | 83 | 155 | tail colour (50), body colour (23), dorsal fin colour (15), head colour (12) |
+| Angelfish | 83 | 155 | tail colour (47), body colour (23), dorsal fin colour (15), analFin edge colour (12) |
 | Clownfish | 29 | 62 | body stripes count (25), tail colour (18), head stripes colour (5), body stripes direction (4) |
-| Wrasses | 459 | 323 | body stripes direction (50), body stripes colour (41), body stripes count (39), body spots colour (37) |
+| Wrasses | 459 | 322 | body stripes direction (50), body stripes colour (41), body stripes count (39), body spots colour (37) |
 | Parrotfish | 88 | 20 | tail stripes colour (5), body spots colour (3), body colour (3), body stripes colour (3) |
 | Triggerfish | 37 | 15 | tail colour (5), body stripes count (3), dorsal fin colour (2), side stripes colour (2) |
 | Reef sharks | 39 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
 | Stingrays | 21 | 0 | – |
 | Moray eels | 158 | 113 | body spots colour (54), body colour (26), body stripes direction (13), head colour (6) |
-| Crustaceans | 133 | 23 | body colour (9), body stripes colour (4), antennae colour (4), body stripes count (3) |
+| Crustaceans | 133 | 22 | body colour (8), body stripes colour (4), antennae colour (4), body stripes count (3) |
 
 ## Often confused by divers
 

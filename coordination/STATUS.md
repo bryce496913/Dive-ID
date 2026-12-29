@@ -6,15 +6,16 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-29 by CC-007G._
+_Updated 2026-12-29 by CC-007H._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 to CC-007F are merged. CC-007G [put 458 of Codex's CX-008 candidates into Debug builds](../Reports/Identification/CC-007G/IllustrationIntegration.md), [made the first search faster and corrected about 100 facts](../Reports/Identification/CC-007G.md), in [PR 212](https://github.com/bryce496913/Dive-ID/pull/212), not merged. No species record changed |
-| Illustrations | Debug shows 478 of 4,798 species: 20 pilots and 458 candidates from batches 003 to 073. **None approved, none in Release or Internal.** 34 from batches 001 and 002 wait for [D-CC-69](DECISIONS.md) |
-| Next pass | The owner chooses: first the Xcode build and the [device test](../Docs/DEVICE_TESTING.md), which nothing since CC-004B has had. Then CC-008 (approved art), or records for animals the catalogue lacks ([D-CC-60](DECISIONS.md)) |
-| Latest handover | [CC-007G](handovers/claude/CC-007G.md) |
-| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007G have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
+| Current pass | CC-005 to CC-007G are merged. [CC-007H](../Reports/Identification/CC-007H.md) fixes ten faults, carries out five owner decisions, adds a Debug health report and a one-command Mac check. In [PR 213](https://github.com/bryce496913/Dive-ID/pull/213), not merged. No species record changed |
+| Illustrations | Debug shows 512 of 4,798 species: 20 pilots and 492 candidates from batches 001 to 073. **None approved, none in Release or Internal.** Batches 074 on are not authorized |
+| Waiting for the owner | The Mac check and the [15-step phone test](../Reports/Identification/CC-007H/QuickDeviceAcceptance.md). Then [four answers on species corrections](../Reports/Identification/CC-007H/SpeciesCorrectionDecisions.md) |
+| Next pass | The owner chooses: faults from the phone test first, then [missing animals](../Reports/Identification/CC-007H/CatalogueExpansionPlan.md) or CC-008 (approved art) |
+| Latest handover | [CC-007H](handovers/claude/CC-007H.md) |
+| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007H have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.

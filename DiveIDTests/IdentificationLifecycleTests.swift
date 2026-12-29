@@ -38,6 +38,18 @@ final class IdentificationLifecycleTests: XCTestCase {
         await assertMissing(id, in: store)
     }
 
+    /// A search that finishes after the diver went back, or a second tap, opens nothing.
+    func testResultsOpenOnlyFromTheScreenThatAskedForThem() {
+        let router = AppRouter(sessionStore: InMemoryIdentificationSessionStore())
+        router.navigate(to: .descriptionSearch)
+        XCTAssertTrue(router.navigate(to: .identificationResults(sessionID: UUID()), from: .descriptionSearch))
+        XCTAssertFalse(router.navigate(to: .identificationResults(sessionID: UUID()), from: .descriptionSearch), "the second tap")
+        XCTAssertEqual(router.path.count, 2)
+        router.path = []
+        XCTAssertFalse(router.navigate(to: .identificationResults(sessionID: UUID()), from: .descriptionSearch), "gone back")
+        XCTAssertTrue(router.path.isEmpty)
+    }
+
     func testImmediateRestartAndOldCleanupCannotCancelOrOverwriteNewOwner() async throws {
         let store = InMemoryIdentificationSessionStore()
         let id = try await store.createSession(for: request())
