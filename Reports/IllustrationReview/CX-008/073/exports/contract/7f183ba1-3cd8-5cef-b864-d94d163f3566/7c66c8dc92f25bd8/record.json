@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+    "variant": "adult",
+    "group": "horse",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+    "assetID": "illus:7f183ba1-3cd8-5cef-b864-d94d163f3566:adult:lateral",
+    "scientificName": "Hippocampus zebra",
+    "commonName": "Zebra seahorse",
+    "master": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/native.png",
+    "nativeSHA256": "5c5a9f27e9795370365f0eccaf217648308722ed63c56e5d9034796d71489d81",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bands much too broad and regular versus observation. Review coronet and ring counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/generation.json",
+    "generationSHA256": "66ae73ca1ca6b7b0384d23a2bf420e6cc5ae4670d82527d659d45b365b271b08",
+    "origin": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/generation.json",
+    "originSHA256": "66ae73ca1ca6b7b0384d23a2bf420e6cc5ae4670d82527d659d45b365b271b08"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7c66c8dc92f25bd8d1fadd6f9c4d9ad886f915b65154b18903a17eeb7129257d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1024,
+      1536
+    ],
+    "pad": 76
+  },
+  "width": 713,
+  "height": 1024,
+  "path": "display/7f183ba1-3cd8-5cef-b864-d94d163f3566-illus-adult-lateral-r1.webp",
+  "bytes": 186886,
+  "format": "webp",
+  "sha256": "1c0925809cf71507ebfad6e13bdac1805c3c1753220762280964bcfa3a66aea2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          667,
+          978
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8709677419354839,
+          0.91015625
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          46,
+          46,
+          587,
+          932
+        ],
+        "margins": [
+          46,
+          46,
+          126,
+          92
+        ],
+        "occupancy": [
+          0.758765778401122,
+          0.865234375
+        ],
+        "centerOffset": [
+          -40.0,
+          -23.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          122,
+          67,
+          564,
+          932
+        ],
+        "margins": [
+          122,
+          67,
+          149,
+          92
+        ],
+        "occupancy": [
+          0.6199158485273493,
+          0.8447265625
+        ],
+        "centerOffset": [
+          -13.5,
+          -12.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1237,
+    "outsideLargest": 7160,
+    "enclosedTransparent": 10381,
+    "faint": 122651,
+    "possibleMatte": 67305
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8732,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T01:08:04.825697+00:00"
+}

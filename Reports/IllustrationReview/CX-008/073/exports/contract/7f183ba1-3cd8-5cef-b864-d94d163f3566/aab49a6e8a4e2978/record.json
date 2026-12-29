@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+    "variant": "adult",
+    "group": "horse",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7f183ba1-3cd8-5cef-b864-d94d163f3566",
+    "assetID": "illus:7f183ba1-3cd8-5cef-b864-d94d163f3566:adult:lateral",
+    "scientificName": "Hippocampus zebra",
+    "commonName": "Zebra seahorse",
+    "master": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/r2/native.png",
+    "nativeSHA256": "e5148cb819116ae7c2b2516775e13d4db0706c4615c4e31894220debea728cf4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Finer bands and cleaner dark preview. Check overly regular line groups, conical coronet, sex and ring counts independently of stripe count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/r2/generation.json",
+    "generationSHA256": "831b5911be18ae4308126246d6a28121efb5a3bb0975408530cb2d6bd3e163ae",
+    "origin": "Reports/IllustrationReview/CX-008/073/7f183ba1-3cd8-5cef-b864-d94d163f3566/r2/generation.json",
+    "originSHA256": "831b5911be18ae4308126246d6a28121efb5a3bb0975408530cb2d6bd3e163ae"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "aab49a6e8a4e29787640e6aa76692cc51c51bc5af57702209d922a0d82310917",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      115,
+      22,
+      996,
+      1472
+    ],
+    "pad": 72
+  },
+  "width": 165,
+  "height": 256,
+  "path": "thumbnails/7f183ba1-3cd8-5cef-b864-d94d163f3566-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 13774,
+  "format": "webp",
+  "sha256": "a67af802787ce97c0dd54310a99afdba0755d098e8827b8ea702036dbc8e86eb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          9,
+          132,
+          246
+        ],
+        "margins": [
+          10,
+          9,
+          33,
+          10
+        ],
+        "occupancy": [
+          0.7393939393939394,
+          0.92578125
+        ],
+        "centerOffset": [
+          -11.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          12,
+          130,
+          244
+        ],
+        "margins": [
+          12,
+          12,
+          35,
+          12
+        ],
+        "occupancy": [
+          0.7151515151515152,
+          0.90625
+        ],
+        "centerOffset": [
+          -11.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          12,
+          129,
+          243
+        ],
+        "margins": [
+          13,
+          12,
+          36,
+          13
+        ],
+        "occupancy": [
+          0.703030303030303,
+          0.90234375
+        ],
+        "centerOffset": [
+          -11.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 5,
+    "enclosedTransparent": 542,
+    "faint": 911,
+    "possibleMatte": 219
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1165,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T01:09:07.339409+00:00"
+}
