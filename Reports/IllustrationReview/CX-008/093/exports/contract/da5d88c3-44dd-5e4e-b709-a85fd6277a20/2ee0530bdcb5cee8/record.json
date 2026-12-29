@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+    "assetID": "illus:da5d88c3-44dd-5e4e-b709-a85fd6277a20:adult:lateral",
+    "scientificName": "Parapercis multiplicata",
+    "commonName": "Redbarred sandperch",
+    "master": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/native.png",
+    "nativeSHA256": "9bef181f1632c4e27b70c56eaa5ced232f74130985c8aefc00a37fa30fca17f1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bar pattern clear. Check pectoral visibility, cheek spot density and bar spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/generation.json",
+    "generationSHA256": "f30f3831878a12cf7293c1b6e21a5fa721020f888fbf49cba9b80925972cfaaf",
+    "origin": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/generation.json",
+    "originSHA256": "f30f3831878a12cf7293c1b6e21a5fa721020f888fbf49cba9b80925972cfaaf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2ee0530bdcb5cee829a37b1c03a0513eff9b8e06ffa58fe49b2c66732a4cc015",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/da5d88c3-44dd-5e4e-b709-a85fd6277a20-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9420,
+  "format": "webp",
+  "sha256": "593f81848f0636025e86f2876ba38e8bc3315fa76cadd41dc4aec1782d25593e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          13,
+          240,
+          88
+        ],
+        "margins": [
+          17,
+          13,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          22,
+          238,
+          80
+        ],
+        "margins": [
+          19,
+          22,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.85546875,
+          0.5742574257425742
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          23,
+          237,
+          79
+        ],
+        "margins": [
+          20,
+          23,
+          19,
+          22
+        ],
+        "occupancy": [
+          0.84765625,
+          0.5544554455445545
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 180,
+    "enclosedTransparent": 380,
+    "faint": 767,
+    "possibleMatte": 335
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9106,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:55:23.474621+00:00"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "96f28f4eb25c3da61ee6983f7ad6eedbe5111b0d7c892b636ebd612b49087bc9",
+      "usage": "standard candidate",
+      "processingID": "2eca33852b02b7485845ea62f4e7bdeac7b8b00bb2be43d6587b1c2ccf6a076a",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/093/exports/contract/da5d88c3-44dd-5e4e-b709-a85fd6277a20/2eca33852b02b748/display/da5d88c3-44dd-5e4e-b709-a85fd6277a20-illus-adult-lateral-r1.webp",
+      "bytes": 86752,
+      "size": [
+        1024,
+        405
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "593f81848f0636025e86f2876ba38e8bc3315fa76cadd41dc4aec1782d25593e",
+      "usage": "standard candidate",
+      "processingID": "2ee0530bdcb5cee829a37b1c03a0513eff9b8e06ffa58fe49b2c66732a4cc015",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/093/exports/contract/da5d88c3-44dd-5e4e-b709-a85fd6277a20/2ee0530bdcb5cee8/thumbnails/da5d88c3-44dd-5e4e-b709-a85fd6277a20-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 9420,
+      "size": [
+        256,
+        101
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+      "variant": "adult",
+      "group": "benthic",
+      "view": "lateral",
+      "revision": 1,
+      "id": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+      "assetID": "illus:da5d88c3-44dd-5e4e-b709-a85fd6277a20:adult:lateral",
+      "scientificName": "Parapercis multiplicata",
+      "commonName": "Redbarred sandperch",
+      "master": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/native.png",
+      "nativeSHA256": "9bef181f1632c4e27b70c56eaa5ced232f74130985c8aefc00a37fa30fca17f1",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Bar pattern clear. Check pectoral visibility, cheek spot density and bar spacing."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/generation.json",
+      "generationSHA256": "f30f3831878a12cf7293c1b6e21a5fa721020f888fbf49cba9b80925972cfaaf",
+      "origin": "Reports/IllustrationReview/CX-008/093/da5d88c3-44dd-5e4e-b709-a85fd6277a20/generation.json",
+      "originSHA256": "f30f3831878a12cf7293c1b6e21a5fa721020f888fbf49cba9b80925972cfaaf"
+    },
+    "size": [
+      2172,
+      724
+    ],
+    "bytes": 1820661,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            2156,
+            724
+          ],
+          "margins": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.992633517495396,
+            1.0
+          ],
+          "centerOffset": [
+            -8.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            73,
+            98,
+            2089,
+            629
+          ],
+          "margins": [
+            73,
+            98,
+            83,
+            95
+          ],
+          "occupancy": [
+            0.9281767955801105,
+            0.7334254143646409
+          ],
+          "centerOffset": [
+            -5.0,
+            1.5
+          ],
+          "safe": true
+        },
+        "128": {
+          "bounds": [
+            74,
+            99,
+            2087,
+            628
+          ],
+          "margins": [
+            74,
+            99,
+            85,
+            96
+          ],
+          "occupancy": [
+            0.9267955801104972,
+            0.7306629834254144
+          ],
+          "centerOffset": [
+            -5.5,
+            1.5
+          ],
+          "safe": true
+        }
+      },
+      "edgePixels": 318,
+      "opaqueEdge": 0,
+      "components": 3735,
+      "outsideLargest": 24174,
+      "enclosedTransparent": 7534,
+      "faint": 74349,
+      "possibleMatte": 50866
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "meets preference",
+  "batch": "093",
+  "processed": "2026-12-29",
+  "scientificReview": "Bar pattern clear. Check pectoral visibility, cheek spot density and bar spacing.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "da5d88c3-44dd-5e4e-b709-a85fd6277a20",
+    "revision": 1,
+    "text": "Redbarred sandperch with a spotted face, brown saddles and red bars across a pale belly.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "9bef181f1632c4e27b70c56eaa5ced232f74130985c8aefc00a37fa30fca17f1",
+    "hashes": [
+      "96f28f4eb25c3da61ee6983f7ad6eedbe5111b0d7c892b636ebd612b49087bc9",
+      "593f81848f0636025e86f2876ba38e8bc3315fa76cadd41dc4aec1782d25593e"
+    ]
+  }
+}
