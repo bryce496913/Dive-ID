@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "16bfe22a-726e-5201-aec9-f5737c9d57eb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "16bfe22a-726e-5201-aec9-f5737c9d57eb",
+    "assetID": "illus:16bfe22a-726e-5201-aec9-f5737c9d57eb:adult:lateral",
+    "scientificName": "Atropus armatus",
+    "commonName": "Longfin trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/native.png",
+    "nativeSHA256": "e1e98c3afd21e3eb29cf386827c41d1cbb37e407425a600e74857dc1fc7ba103",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fins unresolved. Check folded fins, dorsal thread length and scute size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/generation.json",
+    "generationSHA256": "5b64db80a68f7bb9a91d57750a4f5a547f2d2adaf7f01a11e50a7b6e2c28e204",
+    "origin": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/generation.json",
+    "originSHA256": "5b64db80a68f7bb9a91d57750a4f5a547f2d2adaf7f01a11e50a7b6e2c28e204"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c20ee88f668b7321334d998a921cca1a82433fc5e79cb94cb3d671a7693a3f88",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      1,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/16bfe22a-726e-5201-aec9-f5737c9d57eb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11702,
+  "format": "webp",
+  "sha256": "d9048a6a49a4f02621d5e53062b60613eed53d3d776708ce8c3ed7c319ff4dac",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          245,
+          130
+        ],
+        "margins": [
+          16,
+          11,
+          11,
+          10
+        ],
+        "occupancy": [
+          0.89453125,
+          0.85
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          244,
+          128
+        ],
+        "margins": [
+          18,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          13,
+          240,
+          127
+        ],
+        "margins": [
+          19,
+          13,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 45,
+    "enclosedTransparent": 535,
+    "faint": 876,
+    "possibleMatte": 268
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.173,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:30.081842+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "96b944d1-9f04-5d6f-ac63-44be3340f4a2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96b944d1-9f04-5d6f-ac63-44be3340f4a2",
+    "assetID": "illus:96b944d1-9f04-5d6f-ac63-44be3340f4a2:adult:lateral",
+    "scientificName": "Caranx ignobilis",
+    "commonName": "Giant trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/96b944d1-9f04-5d6f-ac63-44be3340f4a2/native.png",
+    "nativeSHA256": "d97e1ddd18e3f299241ed94b2bc9ea035e47bd311a881494a142a2070959964e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check unresolved pelvic fins, prominent scutes and vertical sheen against adult photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/96b944d1-9f04-5d6f-ac63-44be3340f4a2/generation.json",
+    "generationSHA256": "fcdaf633a6ee666442480234d792262baa959feb2a0d32682a93565bf2237b0c",
+    "origin": "Reports/IllustrationReview/CX-008/078/96b944d1-9f04-5d6f-ac63-44be3340f4a2/generation.json",
+    "originSHA256": "fcdaf633a6ee666442480234d792262baa959feb2a0d32682a93565bf2237b0c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0d83d6d859a22525ade7b88457ccc507d02dc8dd6745ae54a062a16069a8d863",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/96b944d1-9f04-5d6f-ac63-44be3340f4a2-illus-adult-lateral-r1.webp",
+  "bytes": 117716,
+  "format": "webp",
+  "sha256": "6d0aa70451693cdfaa3e0b984681e375fec311744a41801226e82e87666964e9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          55,
+          61,
+          976,
+          499
+        ],
+        "margins": [
+          55,
+          61,
+          48,
+          63
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.7793594306049823
+        ],
+        "centerOffset": [
+          3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          56,
+          62,
+          976,
+          499
+        ],
+        "margins": [
+          56,
+          62,
+          48,
+          63
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7775800711743772
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 270,
+    "outsideLargest": 1271,
+    "enclosedTransparent": 2027,
+    "faint": 8685,
+    "possibleMatte": 5897
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7276,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:31.133662+00:00"
+}

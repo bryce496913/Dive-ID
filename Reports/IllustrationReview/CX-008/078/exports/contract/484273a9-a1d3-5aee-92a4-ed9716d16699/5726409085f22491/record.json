@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "484273a9-a1d3-5aee-92a4-ed9716d16699",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "484273a9-a1d3-5aee-92a4-ed9716d16699",
+    "assetID": "illus:484273a9-a1d3-5aee-92a4-ed9716d16699:adult:lateral",
+    "scientificName": "Atropus hedlandensis",
+    "commonName": "Bumpnose trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/native.png",
+    "nativeSHA256": "2d8300e853609279b53d84a13a299ff98f15e6e599a234cd58a8148482193710",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail saturation against gray specimen, forehead height and pelvic fin proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/generation.json",
+    "generationSHA256": "adf56d315c3fc371533ea055f3470824955ef829c77915075258f8d24740f3a1",
+    "origin": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/generation.json",
+    "originSHA256": "adf56d315c3fc371533ea055f3470824955ef829c77915075258f8d24740f3a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5726409085f2249152e750dd1de530b24940d37dc303372b4c89432d8b25ecd8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/484273a9-a1d3-5aee-92a4-ed9716d16699-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12670,
+  "format": "webp",
+  "sha256": "512da524ea974573d71a43cd0ab78041120705752146123edff11a8ae52d0b5e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          241,
+          127
+        ],
+        "margins": [
+          18,
+          10,
+          15,
+          11
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8478260869565217
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          12,
+          240,
+          125
+        ],
+        "margins": [
+          22,
+          12,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          12,
+          238,
+          124
+        ],
+        "margins": [
+          22,
+          12,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.84375,
+          0.8115942028985508
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 166,
+    "enclosedTransparent": 589,
+    "faint": 1083,
+    "possibleMatte": 466
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2612,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:30.415483+00:00"
+}

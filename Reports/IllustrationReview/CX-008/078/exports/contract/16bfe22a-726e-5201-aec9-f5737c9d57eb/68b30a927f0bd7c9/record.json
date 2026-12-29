@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "16bfe22a-726e-5201-aec9-f5737c9d57eb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "16bfe22a-726e-5201-aec9-f5737c9d57eb",
+    "assetID": "illus:16bfe22a-726e-5201-aec9-f5737c9d57eb:adult:lateral",
+    "scientificName": "Atropus armatus",
+    "commonName": "Longfin trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/native.png",
+    "nativeSHA256": "e1e98c3afd21e3eb29cf386827c41d1cbb37e407425a600e74857dc1fc7ba103",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fins unresolved. Check folded fins, dorsal thread length and scute size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/generation.json",
+    "generationSHA256": "5b64db80a68f7bb9a91d57750a4f5a547f2d2adaf7f01a11e50a7b6e2c28e204",
+    "origin": "Reports/IllustrationReview/CX-008/078/16bfe22a-726e-5201-aec9-f5737c9d57eb/generation.json",
+    "originSHA256": "5b64db80a68f7bb9a91d57750a4f5a547f2d2adaf7f01a11e50a7b6e2c28e204"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "68b30a927f0bd7c90b3601327d1df017018eed573bc3a0115237dd7f7fc83e1c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      1,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/16bfe22a-726e-5201-aec9-f5737c9d57eb-illus-adult-lateral-r1.webp",
+  "bytes": 120476,
+  "format": "webp",
+  "sha256": "cfef561bfc6faeb561d6cfd4c8438f7cb4eaefd90947e08c7372efbd51235765",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          62,
+          46,
+          978,
+          515
+        ],
+        "margins": [
+          62,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8360071301247772
+        ],
+        "centerOffset": [
+          8.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          75,
+          53,
+          978,
+          511
+        ],
+        "margins": [
+          75,
+          53,
+          46,
+          50
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.8163992869875223
+        ],
+        "centerOffset": [
+          14.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          54,
+          972,
+          510
+        ],
+        "margins": [
+          76,
+          54,
+          52,
+          51
+        ],
+        "occupancy": [
+          0.875,
+          0.8128342245989305
+        ],
+        "centerOffset": [
+          12.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 199,
+    "outsideLargest": 662,
+    "enclosedTransparent": 2375,
+    "faint": 8334,
+    "possibleMatte": 4892
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0018,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:30.021631+00:00"
+}

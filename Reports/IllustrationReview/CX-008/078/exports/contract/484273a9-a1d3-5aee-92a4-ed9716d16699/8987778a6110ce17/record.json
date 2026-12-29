@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "484273a9-a1d3-5aee-92a4-ed9716d16699",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "484273a9-a1d3-5aee-92a4-ed9716d16699",
+    "assetID": "illus:484273a9-a1d3-5aee-92a4-ed9716d16699:adult:lateral",
+    "scientificName": "Atropus hedlandensis",
+    "commonName": "Bumpnose trevally",
+    "master": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/native.png",
+    "nativeSHA256": "2d8300e853609279b53d84a13a299ff98f15e6e599a234cd58a8148482193710",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail saturation against gray specimen, forehead height and pelvic fin proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/generation.json",
+    "generationSHA256": "adf56d315c3fc371533ea055f3470824955ef829c77915075258f8d24740f3a1",
+    "origin": "Reports/IllustrationReview/CX-008/078/484273a9-a1d3-5aee-92a4-ed9716d16699/generation.json",
+    "originSHA256": "adf56d315c3fc371533ea055f3470824955ef829c77915075258f8d24740f3a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8987778a6110ce177efe33d16f1ae1fa525f5d57410d988a2ea9506a9c778fd0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/484273a9-a1d3-5aee-92a4-ed9716d16699-illus-adult-lateral-r1.webp",
+  "bytes": 127000,
+  "format": "webp",
+  "sha256": "e02dd0476a71b968d0aee314374cef1e03728a60c4c5aa61f993ed8e7df44a38",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          505
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8330308529945554
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          88,
+          49,
+          958,
+          496
+        ],
+        "margins": [
+          88,
+          49,
+          66,
+          55
+        ],
+        "occupancy": [
+          0.849609375,
+          0.8112522686025408
+        ],
+        "centerOffset": [
+          11.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          89,
+          49,
+          956,
+          495
+        ],
+        "margins": [
+          89,
+          49,
+          68,
+          56
+        ],
+        "occupancy": [
+          0.8466796875,
+          0.809437386569873
+        ],
+        "centerOffset": [
+          10.5,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 481,
+    "outsideLargest": 3570,
+    "enclosedTransparent": 3036,
+    "faint": 14176,
+    "possibleMatte": 8535
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9628,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T14:55:30.370594+00:00"
+}
