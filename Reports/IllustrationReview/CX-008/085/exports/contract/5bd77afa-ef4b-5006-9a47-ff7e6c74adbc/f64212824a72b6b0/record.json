@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5bd77afa-ef4b-5006-9a47-ff7e6c74adbc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5bd77afa-ef4b-5006-9a47-ff7e6c74adbc",
+    "assetID": "illus:5bd77afa-ef4b-5006-9a47-ff7e6c74adbc:adult:lateral",
+    "scientificName": "Sargocentron ittodai",
+    "commonName": "Samurai squirrelfish",
+    "master": "Reports/IllustrationReview/CX-008/085/5bd77afa-ef4b-5006-9a47-ff7e6c74adbc/native.png",
+    "nativeSHA256": "f5c787d71d2be99c666ddd464e5fca0d16e1a0953dfedefc16d1ce35b0464883",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spine count and white dorsal base width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/085/5bd77afa-ef4b-5006-9a47-ff7e6c74adbc/generation.json",
+    "generationSHA256": "da1360fe422cfac22535300be6b8fb48f967291ad484a14b1b70c422bf9d2d1e",
+    "origin": "Reports/IllustrationReview/CX-008/085/5bd77afa-ef4b-5006-9a47-ff7e6c74adbc/generation.json",
+    "originSHA256": "da1360fe422cfac22535300be6b8fb48f967291ad484a14b1b70c422bf9d2d1e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f64212824a72b6b0d7927835c87cc095fefc561ac357815dfec48246a8562e45",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/5bd77afa-ef4b-5006-9a47-ff7e6c74adbc-illus-adult-lateral-r1.webp",
+  "bytes": 143558,
+  "format": "webp",
+  "sha256": "c71aa39e49575a41becd32bfcc0dbfab2a3153f88f7b21e19164f2a54380c443",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          65,
+          52,
+          966,
+          496
+        ],
+        "margins": [
+          65,
+          52,
+          58,
+          62
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7956989247311828
+        ],
+        "centerOffset": [
+          3.5,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          66,
+          54,
+          964,
+          495
+        ],
+        "margins": [
+          66,
+          54,
+          60,
+          63
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7903225806451613
+        ],
+        "centerOffset": [
+          3.0,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 365,
+    "outsideLargest": 2123,
+    "enclosedTransparent": 2643,
+    "faint": 10132,
+    "possibleMatte": 4350
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1975,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:25:00.963937+00:00"
+}
