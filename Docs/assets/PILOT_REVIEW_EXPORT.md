@@ -39,7 +39,7 @@ there is no value.
 | `device` | device | The phone that made the file |
 | `app` | object | `version`, `build`, `configuration` (`debug`) |
 | `presentation` | presentation | The gallery's settings when the file was made |
-| `pilots` | list | One for each pilot in the build, in order: pilots, then candidates by batch. 478 since CC-007G |
+| `pilots` | list | One for each pilot in the build, in order: pilots, then candidates by batch. 478 in CC-007G, 512 since CC-007H |
 | `earlierNotes` | list of notes | Notes on another revision, or on files with other checksums |
 | `measurements` | list | The last load of each pilot at each size. Empty if nothing was loaded |
 | `memory` | object | `cachedPictureBytes`: decoded pictures in the app's cache at that moment. `cacheLimitBytes`: 32,000,000 |

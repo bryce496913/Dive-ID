@@ -57,7 +57,7 @@ final class PilotIllustrationTests: XCTestCase {
         // A link, because the folder is large. Xcode copies it.
         try FileManager.default.createSymbolicLink(at: app.appendingPathComponent("PilotIllustrations"), withDestinationURL: Self.folder)
         let with = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), pilots = await with.pilots()
-        XCTAssertEqual(pilots.count, 478)
+        XCTAssertEqual(pilots.count, 512)
         let picture = await with.load(.init(speciesID: lionfish, rendition: .full))
         XCTAssertEqual(picture.image?.asset.revision, 3)
     }
@@ -161,7 +161,7 @@ final class PilotIllustrationTests: XCTestCase {
         let before = try await results()
         let store = SpeciesIllustrationStore(packs: { [Self.pack(), Self.candidates()] }, decoder: CountingDecoder(), log: { _ in })
         let illustrated = Set(await store.primaries().keys)
-        XCTAssertEqual(illustrated.count, 478)
+        XCTAssertEqual(illustrated.count, 512)
         for species in Set(before.joined().map(\.species.id)).intersection(illustrated) { _ = await store.load(.init(speciesID: species, rendition: .full)) }
         let after = try await results()
         // Each run gives its matches new IDs, so compare everything a diver sees.
@@ -216,6 +216,16 @@ final class PilotIllustrationTests: XCTestCase {
     }
 
 #if canImport(ImageIO)
+    /// Needs Xcode: the real decoder on every candidate, both files of each, as the health report
+    /// does it on a phone. The right animal and size, not blank, see-through, and memory stays bounded.
+    func testEveryIntegratedPictureDecodesOnApplePlatforms() async throws {
+        let store = SpeciesIllustrationStore(packs: { [Self.pack(), Self.candidates()] }, log: { _ in })
+        let check = await IllustrationCheck.run(store), cached = await store.cachedByteCount
+        XCTAssertEqual(check.faults, [])
+        XCTAssertEqual([check.files, check.passed, check.inspected], [1_024, 1_024, 1_024])
+        XCTAssertLessThanOrEqual(cached, SpeciesIllustrationStore.cacheByteLimit)
+    }
+
     /// Needs Xcode: the real decoder on all forty files.
     func testEveryPilotDecodesOnApplePlatforms() async throws {
         let store = SpeciesIllustrationStore(packs: { [Self.pack()] }, log: { _ in })

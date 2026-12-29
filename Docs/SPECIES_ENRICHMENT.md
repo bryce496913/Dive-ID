@@ -104,7 +104,7 @@ A fact seen only in an excerpt goes into a research file as `low`, its source sa
 - A row names the fact, the page or source that was read, how, and when. It belongs to exactly those words: change the fact and it needs a new row.
 - **An agent's check is not a person's review.** `humanReview` takes a named person and nothing else; no row has one yet.
 - **Supporting** means: helps to order species, never makes a match good or strong, and gives way to anything that was read. In `Enrichment.json` such facts are listed under `u`.
-- `Policy.json` decides about the unconfirmed ones: `supporting`, or `excluded`. Change the word, then `enrich.py build`. [D-CC-62](../coordination/DECISIONS.md) is the owner's.
+- `Policy.json` decides about the unconfirmed ones: `supporting`, or `excluded`. Change the word, then `enrich.py build`. **It is `excluded` since CC-007H, by the owner's decision ([D-CC-62](../coordination/DECISIONS.md)):** the 31 statements for 22 species stay in the register and are in no build.
 
 ```sh
 python3 Tools/Identification/verification.py status
@@ -210,7 +210,7 @@ don't collect them yet.
 |---|---|
 | Colours of the tail, fins and head | Offered. Few records have them ([coverage](../Reports/Identification/TopicCoverage.md)) |
 | Whole-animal colour of common reef fishes | Offered, and since CC-007D a tail and fins of the same colour count too |
-| Tail shape, from texts | Forked, rounded and pointed are offered. Straight isn't, because of the records' "truncate" (D-CC-46) |
+| Tail shape, from texts | Forked, rounded and pointed are offered. Straight isn't, because of the records' "truncate". That word is set aside, and another source's shape is used where there is one (D-CC-46) |
 | Width of bands and lines, size of spots | Not offered. No trait for it |
 | Colour of a shell; transparent bodies | Not offered. No place or colour for it |
 | Following other animals | Not offered. No behaviour for it |

@@ -20,20 +20,18 @@ struct AnswerWeighing: Sendable {
     var comparesWithOtherLooks = true
     /// The most one answer can count for or against a species, so one mistake can be made good.
     var most = 1.6, least = -1.2
-    /// Never lets an answer rest on a tail recorded as "truncate" (`tailIsDoubtful`).
-    var mindsDoubtfulTails = true
     /// See `IdentificationRefinementService.temperature`.
     var temperature = 1.5
 
     /// Of a record's several values, a third or more: one that lists five colours agrees with none in particular.
     static let agreeingShare = 0.3
 
-    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, sparesAgreement: false, comparesWithOtherLooks: false, most: .infinity, least: -.infinity, mindsDoubtfulTails: false)
+    static let asDescribed = AnswerWeighing(comparesWithLikely: false, ignoresSilence: false, sparesAgreement: false, comparesWithOtherLooks: false, most: .infinity, least: -.infinity)
 
     /// For each species, what the answers count for here less what they count for on their own.
     /// Empty when nothing changes. Worked out from the description and the answers every time.
     func balance(_ reading: RefinementReader.Reading, ranker: SpeciesEvidenceRanker, index: SpeciesProfileIndex, catalogue: String, store: AnswerTotalsStore = .shared) async throws -> [Double] {
-        guard comparesWithLikely || ignoresSilence || sparesAgreement || most < .infinity || least > -.infinity || mindsDoubtfulTails, reading.hasAnswers else { return [] }
+        guard comparesWithLikely || ignoresSilence || sparesAgreement || most < .infinity || least > -.infinity, reading.hasAnswers else { return [] }
         var previous = try await store.totals(reading.before, catalogue: catalogue, ranker: ranker, index: index), standing = previous
         var balance = [Double](repeating: 0, count: previous.count)
         for step in reading.steps {
@@ -62,7 +60,6 @@ struct AnswerWeighing: Sendable {
                 var value = change - usual * (gained ? 1 : own.say)
                 if own.trust == 0, ignoresSilence { value = max(0, value) }
                 if sparesAgreement, let choice = step.choice, own.isRecorded, own.shares[choice] >= Self.agreeingShare { value = max(0, value) }
-                if own.isDoubtful, mindsDoubtfulTails { value = min(max(0, value), 0.3) }
                 value = min(most, max(least, value))
                 balance[position] += value - change
                 standing[position] += value

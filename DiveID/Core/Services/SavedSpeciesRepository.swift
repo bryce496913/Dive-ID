@@ -65,7 +65,7 @@ enum SavedIdentificationRepositoryError: Error, LocalizedError, Equatable {
     var errorDescription: String? {
         switch self {
         case .unsupportedSchema: "Saved storage uses a newer format. Update DiveID and retry."
-        case .corruptData: "Saved storage could not be read. Your file has not been reset. Retry, or restore a readable backup."
+        case .corruptData: "Saved storage could not be read. Your file has not been reset. Retry, or start a new log in Dive Log and import a backup."
         case .storageUnavailable, .initializationFailed:
             "Saved storage is unavailable. Check available device storage and retry. Offline search is still available."
         case .diveNotFound: "That dive could not be found. It may have been deleted."
@@ -130,6 +130,7 @@ actor PersistentSavedIdentificationRepository: SavedIdentificationRepository, Di
     func importBackup(_ document: DiveLogExport.Document) async throws -> DiveLogImportPlan {
         try await persistentRepository().importBackup(document)
     }
+    func setAsideDamagedLog() async throws { try await persistentRepository().setAsideDamagedLog() }
 }
 
 actor JSONSavedIdentificationRepository: SavedIdentificationRepository, DiveLogRepository {
@@ -179,6 +180,20 @@ actor JSONSavedIdentificationRepository: SavedIdentificationRepository, DiveLogR
         return plan
     }
 
+    /// Renames the damaged file beside the log, so nothing is lost, and only after reading it
+    /// has failed again. A log from a newer version, or one that can't be reached just now, isn't
+    /// damaged and stays where it is. `async`, or a direct call would pick the protocol's empty default.
+    func setAsideDamagedLog() async throws {
+        do { _ = try read(); return } catch SavedIdentificationRepositoryError.corruptData {}
+        let damaged = try dataIfPresent(at: fileURL) != nil ? fileURL : legacyFileURL ?? fileURL
+        var kept: URL, number = 1
+        repeat {
+            kept = damaged.deletingPathExtension().appendingPathExtension("damaged-\(number).json")
+            number += 1
+        } while fileManager.fileExists(atPath: kept.path)
+        try fileManager.moveItem(at: damaged, to: kept)
+    }
+
     private func change<T>(_ body: (inout SavedStore) throws -> T) throws -> T {
         var store = try read()
         let result = try body(&store)  // a rejected change throws here, before anything is written
@@ -196,6 +211,12 @@ actor JSONSavedIdentificationRepository: SavedIdentificationRepository, DiveLogR
             sourceURL = legacyFileURL
             data = legacy
         } else { return SavedStore() }
+        // Read on its own, because a newer version's records may not decode here at all. Such a
+        // file needs an update, and must never be taken for a damaged one.
+        struct Version: Decodable { let schemaVersion: Int }
+        if let version = try? JSONDecoder().decode(Version.self, from: data).schemaVersion, version > Self.schemaVersion {
+            throw SavedIdentificationRepositoryError.unsupportedSchema
+        }
         if let envelope = try? JSONDecoder().decode(SavedIdentificationFile.self, from: data) {
             switch envelope.schemaVersion {
             case Self.schemaVersion:

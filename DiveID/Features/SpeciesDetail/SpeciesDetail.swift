@@ -7,6 +7,7 @@ struct SpeciesDetailView: View {
     @State private var showsAppearance = true
     @State private var showsHabitat = false
     @State private var showsTaxonomy = false
+    @State private var confirmingRemoval = false
     @State private var showsAddToDive = false
     @State private var choosingDive = false
     @State private var creatingDive = false
@@ -21,9 +22,17 @@ struct SpeciesDetailView: View {
                 hero
                 // From a search this saves the match; from the field guide, the species alone.
                 PrimaryActionButton(title: viewModel.isSaved ? "Remove from Saved Identifications" : "Save Identification") {
-                    Task { await viewModel.toggleSaved() }
+                    Task {
+                        if await viewModel.removalLosesDetails() { confirmingRemoval = true } else { await viewModel.toggleSaved() }
+                    }
                 }
                 .accessibilityIdentifier("toggleSaved")
+                .confirmationDialog("Remove this saved identification?", isPresented: $confirmingRemoval, titleVisibility: .visible) {
+                    Button("Remove \(viewModel.species.commonName)", role: .destructive) { Task { await viewModel.toggleSaved() } }
+                        .accessibilityIdentifier("confirmRemoveSaved")
+                } message: {
+                    Text("Your notes, depth and dive for this sighting are deleted from this device.")
+                }
                 .disabled(viewModel.isUpdatingSavedState)
                 .sensoryFeedback(.success, trigger: viewModel.isSaved) { _, isSaved in isSaved }
                 // A field-guide species can be logged on many dives: each tap is a new sighting
@@ -97,7 +106,7 @@ struct SpeciesDetailView: View {
             }
         }
         .sheet(isPresented: $choosingDive, onDismiss: { viewModel.skipAddToDive() }) {
-            DivePicker(dives: viewModel.addToDiveOffer?.dives ?? [], regionName: { $0?.rawValue }) { dive in
+            DivePicker(dives: viewModel.addToDiveOffer?.dives ?? [], regionName: { $0?.rawValue.replacingOccurrences(of: "-", with: " ").capitalized }) { dive in
                 Task { await viewModel.addToDive(dive); choosingDive = false }
             }
         }

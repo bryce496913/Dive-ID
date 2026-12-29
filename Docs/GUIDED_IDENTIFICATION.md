@@ -56,8 +56,8 @@ For every topic that applies and isn't settled:
 5. **Presence-only traits** (whiskers, long spines, horns, feelers, claws) are recorded only when an animal has them. Their absence
    is a weak sign, and at least 6% must have one before it is asked.
 6. **Trust.** A record is trusted as far as records on that topic agreed with field guides for 135 species: 0.9 for stripe direction, 0.6 for
-   the number of stripes, 0.2 for long spines (`RefinementTopic.agreement`). A tail recorded as "truncate" gets 0.1, because
-   [those records are doubtful](../coordination/DECISIONS.md).
+   the number of stripes, 0.2 for long spines (`RefinementTopic.agreement`). A tail recorded as "truncate" is
+   [set aside](../coordination/DECISIONS.md) (D-CC-46): it counts as no record, for questions and for answers.
    **After "not sure"** about one detail of a shark or ray, its other details are worth half (since CC-007E).
    **The colour of the fins** needs records holding 80% (since CC-007D). Few records have it, half the divers aren't sure, and asked more freely it hurt
    more often than it helped. **Tips or edges in another colour** are asked about on their own: divers do notice black fin tips.
@@ -104,7 +104,8 @@ The [engine's evidence](IDENTIFICATION_ENGINE.md) says what an answer would coun
 2. **A silent record** neither gains nor loses. One that gained on its juvenile's colours, or on a colour of no stated part, wasn't silent, and is
    compared like the rest (CC-007D). Before, "yellow tail" gave a blue fish with a yellow juvenile more than a yellow fish.
 3. **A record that gives the very answer given** is never put down by it.
-4. **A tail recorded as "truncate"** can gain 0.3 at most, and never loses. The record itself isn't changed.
+4. **A tail recorded as "truncate"** neither gains nor loses by an answer about the tail, unless another source gives its shape
+   (CC-007H; before, it could gain 0.3). The record itself isn't changed.
 5. **One answer** counts for at most +1.6 and −1.2, so later answers can make a mistake good. This rarely bites.
 6. **The text score** of all species is compared once there are answers. With only the best 50, two equal species were
    half a point apart for being 50th and 51st.

@@ -179,8 +179,8 @@ struct IdentificationRefinementService: Sendable {
         /// Species compared, and those whose records say something.
         var candidates = 0, speaking = 0
         /// Weight of the species the question makes sense for, of those whose records say something
-        /// (`unknown` is the rest), and of those whose record is known to be wrong often.
-        var suited = 0.0, known = 0.0, disputed = 0.0
+        /// (`unknown` is the rest), and of those whose record is set aside until it is verified.
+        var suited = 0.0, known = 0.0, setAside = 0.0
         var unknown: Double { max(0, 1 - known) }
         /// How likely each choice is, from the records that say something, by its key.
         var answers: [(key: String, chance: Double)] = []
@@ -212,7 +212,7 @@ struct IdentificationRefinementService: Sendable {
             let reading = TopicReading(topic, index.profiles[position])
             if reading.isSuited { suited += weight }
             if reading.trust > 0 { known += weight; marginal += reading.shares * weight; result.speaking += 1 }
-            if reading.isDoubtful { result.disputed += weight }
+            if reading.isSetAside { result.setAside += weight }
             if reading.trust >= 0.5 { recorded += weight }
             readings.append((weight, reading))
         }
@@ -243,7 +243,7 @@ struct IdentificationRefinementService: Sendable {
             for (slot, choice) in slots.enumerated() { values[slot] = reading.shares[choice]; other -= reading.shares[choice] }
             if answers > rest { values[rest] = max(0, other) }
             // Divers and records are both wrong sometimes.
-            let sure = reading.isDoubtful && weighing.mindsDoubtfulTails ? 0.1 : usesAgreement ? min(reading.trust * 0.95, topic.agreement) : reading.trust * 0.88
+            let sure = usesAgreement ? min(reading.trust * 0.95, topic.agreement) : reading.trust * 0.88
             values = values.map { $0 * sure + (1 - sure) * floor }
             guard ignoresEmptyNo, topic.noSaysNothing else { return values }
             // One diver in three saw no markings, whatever the record says.
@@ -310,8 +310,8 @@ struct TopicReading {
     var trust = 0.0
     /// False when the question makes no sense for the animal.
     var isSuited = true
-    /// The record's answer is known to be wrong often, so nothing rests on it.
-    var isDoubtful = false
+    /// The record has an answer that is wrong too often to use, so it counts as saying nothing.
+    var isSetAside = false
     /// The record itself says something. A trait merely not mentioned is a weak sign, not a record.
     var isRecorded: Bool { trust >= 0.5 && isSuited }
 
@@ -376,9 +376,8 @@ struct TopicReading {
             }, 0.85)
         case .tailShape:
             isSuited = hasFins
-            guard profile.knowsTailShape else { return }
+            guard profile.knowsTailShape else { isSetAside = profile.tailIsSetAside; return }
             let all = profile.features
-            isDoubtful = profile.tailIsDoubtful && all.contains(FeatureSet(.squareTail))
             // A slightly curved edge ("emarginate") looks forked to some and straight to others.
             if all.contains(FeatureSet(.forkedTail)) { set([0], 0.95) } else if all.contains(FeatureSet(.crescentTail)) { set([0, 2], 0.8) }
             else if all.contains(FeatureSet(.roundedTail)) { set([1], 0.95) } else if all.contains(FeatureSet(.squareTail)) { set([2], 0.85) }

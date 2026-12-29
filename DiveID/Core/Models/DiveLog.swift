@@ -68,6 +68,7 @@ struct Distance: Codable, Hashable, Sendable {
     let value: Double
     let unit: DepthUnit
     var isValid: Bool { value.isFinite && value >= 0 }
+    func value(in other: DepthUnit) -> Double { unit == other ? value : unit == .metres ? value / 0.3048 : value * 0.3048 }
 }
 
 enum TemperatureUnit: String, Codable, CaseIterable, Sendable { case celsius, fahrenheit }
@@ -158,10 +159,15 @@ protocol DiveLogRepository: Sendable {
     func editSighting(id: UUID, _ edit: SightingEdit) async throws -> SavedIdentification
     /// Adds a checked backup's new records in one change; returns what was done.
     func importBackup(_ document: DiveLogExport.Document) async throws -> DiveLogImportPlan
+    /// Moves a saved file that can't be read out of the way, keeping it. Does nothing when the
+    /// log can be read.
+    func setAsideDamagedLog() async throws
 }
 
 extension DiveLogRepository {
     func deleteDive(id: UUID) async throws { try await deleteDive(id: id, sightings: .keepUnassigned) }
+    /// A store with no file has nothing to be damaged.
+    func setAsideDamagedLog() async throws {}
 }
 
 /// Saved identifications and dives together: the rules every store applies, so the file and

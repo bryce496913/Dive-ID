@@ -136,11 +136,11 @@ final class ConfidenceRulesTests: XCTestCase {
         XCTAssertEqual(try XCTUnwrap(SpeciesEnrichment(data: Data(text.replacingOccurrences(of: ",\"u\":[\"tail:yellow\"]", with: "").utf8))).forms[Self.id(1)]?.first?.unconfirmed, [])
     }
 
-    func testTheAppMarksOnlyWhatItHas() async throws {
-        let forms = try await TestResources.catalogRepository().loadPack(id: .global).enrichment.forms.values.joined()
-        let marked = forms.filter { !$0.unconfirmed.isEmpty }
-        XCTAssertFalse(marked.isEmpty)
-        for form in marked { XCTAssertTrue(form.unconfirmed.isSubset(of: form.colors + form.patterns + form.features), "\(form.unconfirmed)") }
+    /// The owner had them left out (D-CC-62). The file is the same in every build, so none is in Release.
+    func testTheAppHasNothingUnconfirmed() async throws {
+        let forms = try await TestResources.catalogRepository().loadPack(id: .global).enrichment.forms
+        XCTAssertGreaterThan(forms.count, 4_000)
+        XCTAssertTrue(forms.values.joined().allSatisfy(\.unconfirmed.isEmpty))
     }
 
     // MARK: One observation said twice

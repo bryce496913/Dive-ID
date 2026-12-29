@@ -12,6 +12,7 @@ struct DiveLogView: View {
     @State private var confirmingRemoval: SavedIdentification?
     @State private var assigning: SavedIdentification?
     @State private var choosingBackup = false
+    @State private var confirmingNewLog = false
     @Environment(\.speciesIllustrations) private var illustrations
     @ScaledMetric(relativeTo: .body) private var thumbnail: CGFloat = 58
 
@@ -22,6 +23,11 @@ struct DiveLogView: View {
                     Label(error, systemImage: "exclamationmark.triangle.fill").foregroundStyle(Color.appError)
                     Button(AppCopy.tryAgain) { Task { await viewModel.retry() } }
                         .disabled(viewModel.isUpdating)
+                    if viewModel.isDamaged {
+                        Button("Start a New Log…") { confirmingNewLog = true }
+                            .disabled(viewModel.isUpdating)
+                            .accessibilityIdentifier("startNewLog")
+                    }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding()
@@ -97,6 +103,11 @@ struct DiveLogView: View {
         } message: { _ in
             Text("Its saved notes and match details are deleted from this device.")
         }
+        .confirmationDialog("Start a new dive log?", isPresented: $confirmingNewLog, titleVisibility: .visible) {
+            Button("Start a New Log") { Task { await viewModel.startNewLog() } }
+        } message: {
+            Text("The file that can't be read is kept on this iPhone, not deleted. You can then import a backup.")
+        }
         .task { await viewModel.load() }
     }
 
@@ -124,7 +135,10 @@ struct DiveLogView: View {
                             .buttonStyle(.plain)
                             .accessibilityIdentifier("sighting_\(item.id)")
                             .swipeActions {
-                                Button("Remove", role: .destructive) { Task { await viewModel.remove(item) } }
+                                // Asks first, like the menu below: a full swipe must not delete a
+                                // sighting and its notes. Without the destructive role, which
+                                // would slide the row away before the answer.
+                                Button("Remove") { confirmingRemoval = item }.tint(.appError)
                                     .disabled(viewModel.isUpdating)
                                 if !viewModel.dives.isEmpty {
                                     Button("Add to Dive") { assigning = item }.tint(.appAccent)
@@ -328,12 +342,20 @@ struct DiveFormView: View {
     let regions: [OfflineIdentificationPackMetadata]
     let onSave: (DiveForm) async -> Bool
     @State private var isSaving = false
+    @State private var saveFailed = false
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         let errors = form.errors
         NavigationStack {
             Form {
+                // The page behind the sheet has the reason too, but nobody can see it from here.
+                if saveFailed {
+                    Label("The dive wasn't saved. Your entries are still here. Check available storage, then save again.", systemImage: "exclamationmark.triangle.fill")
+                        .foregroundStyle(Color.appError)
+                        .listRowBackground(Color.appSurface)
+                        .accessibilityIdentifier("diveSaveError")
+                }
                 Section {
                     DatePicker("Date", selection: $form.date, displayedComponents: .date).accessibilityIdentifier("diveDate")
                     Toggle("Start time", isOn: $form.hasStartTime.animation()).accessibilityIdentifier("diveHasStartTime")
@@ -382,7 +404,7 @@ struct DiveFormView: View {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Save") {
                         isSaving = true
-                        Task { if await onSave(form) { dismiss() }; isSaving = false }
+                        Task { if await onSave(form) { dismiss() } else { saveFailed = true }; isSaving = false }
                     }
                     .disabled(!errors.isEmpty || isSaving)
                     .accessibilityIdentifier("saveDive")

@@ -29,6 +29,11 @@ LITERAL_MARKERS = [
     'Corrupt stored index',
     'Internal search diagnostics',
 ]
+# The app health report is for Debug alone (AppHealthReport.swift): never in Internal or Release.
+DEBUG_MARKERS = [
+    'DIVE ID HEALTH REPORT',
+    'diveid-app-health',
+]
 # API names that optimized builds may inline away, so they are only checked for absence.
 API_MARKERS = ['OSSignposter', 'os_signpost']
 
@@ -69,7 +74,7 @@ def markers_in(paths, markers):
     return [marker for marker in markers if marker in found]
 
 
-def check(paths, expect):
+def check(paths, expect, health=None):
     files = [binary for path in paths for binary in binaries(path)]
     if not files:
         raise ValueError(f'no Mach-O or ELF binaries found in {paths}')
@@ -82,16 +87,23 @@ def check(paths, expect):
         found = markers_in(files, LITERAL_MARKERS + API_MARKERS)
         if found:
             raise ValueError(f'instrumentation must not be in this build, found: {found}')
+    if health:
+        found = markers_in(files, DEBUG_MARKERS)
+        if health == 'present' and found != DEBUG_MARKERS:
+            raise ValueError(f'the app health report is expected but missing: {sorted(set(DEBUG_MARKERS) - set(found))}')
+        if health == 'absent' and found:
+            raise ValueError(f'the app health report is for Debug only, found: {found}')
     return files
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('--expect', choices=('present', 'absent'), required=True)
+    parser.add_argument('--health', choices=('present', 'absent'), help='the Debug-only app health report')
     parser.add_argument('paths', nargs='+')
     args = parser.parse_args(argv)
     try:
-        files = check(args.paths, args.expect)
+        files = check(args.paths, args.expect, args.health or ('absent' if args.expect == 'absent' else None))
     except ValueError as error:
         print(f'FAIL: {error}', file=sys.stderr)
         return 1

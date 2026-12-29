@@ -218,7 +218,7 @@ xcodebuild -project DiveID.xcodeproj -scheme DiveID -showdestinations
 ```
 
 **Build configurations.** The shared scheme runs **Debug** and archives **Release**. Debug alone also
-holds 478 [unapproved illustrations](Docs/assets/PILOT_ILLUSTRATIONS.md) (64 MB) and a gallery to
+holds 512 [unapproved illustrations](Docs/assets/PILOT_ILLUSTRATIONS.md) (68 MB) and a gallery to
 [review them](Docs/assets/PILOT_REVIEW.md).
 
 | Configuration | Catalogue | Optimized | `DEBUG` | Bundle ID / name |

@@ -110,17 +110,29 @@ final class GuidedQuestionSelectionTests: XCTestCase {
         XCTAssertLessThan(try XCTUnwrap(behind["Right"]), try XCTUnwrap(behind["Wrong1"])); XCTAssertGreaterThan(try XCTUnwrap(ahead["Right"]), try XCTUnwrap(ahead["Wrong1"]))
     }
 
-    func testDisputedTailsAreFlaggedFromTheCatalogueAndNotRewritten() async throws {
+    /// D-CC-46: a tail recorded only as "truncate" is unknown to the search, and the record keeps it.
+    func testATailRecordedOnlyAsTruncateIsSetAsideUntilVerified() async throws {
         let pack = try await global(), index = try await SpeciesProfileIndexStore.shared.index(for: pack)
-        let disputed = index.profiles.indices.filter { index.profiles[$0].tailIsDoubtful }
-        XCTAssertGreaterThan(disputed.count, 100)
-        for position in disputed {
-            XCTAssertTrue(index.profiles[position].knowsTailShape); XCTAssertTrue(TopicReading(.tailShape, index.profiles[position]).isDoubtful)
+        let setAside = index.profiles.indices.filter { index.profiles[$0].tailIsSetAside }
+        XCTAssertGreaterThan(setAside.count, 100)
+        let records = Dictionary(uniqueKeysWithValues: pack.profiles.map { ($0.id, $0) })
+        for position in setAside {
+            let profile = index.profiles[position], reading = TopicReading(.tailShape, profile)
+            XCTAssertEqual(records[profile.id]?.tailShape, "truncate", "the record isn't changed")
+            XCTAssertFalse(profile.knowsTailShape)
+            XCTAssertTrue(profile.features.isDisjoint(with: FeatureSet([.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail])))
+            XCTAssertEqual(reading.trust, 0)
         }
-        // Among disputed records only, the tail's shape is never asked.
-        let found = service.assess(.tailShape, disputed.prefix(20).map { ($0, 0.05) }, index)
-        XCTAssertFalse(isAsked(found)); XCTAssertEqual(found.disputed, 1, accuracy: 1e-9)
-        // Answering "straight" lifts none of them past the small allowance, and "forked" puts none down.
+        // Confirmed by another source, or told apart by one: that shape is used, whichever it is.
+        let truncate = index.profiles.filter { records[$0.id]?.tailShape == "truncate" }
+        XCTAssertTrue(truncate.allSatisfy { $0.tailIsSetAside != $0.knowsTailShape })
+        XCTAssertTrue(truncate.contains { $0.knowsTailShape && $0.features.contains(FeatureSet(.squareTail)) })
+        XCTAssertTrue(truncate.contains { $0.knowsTailShape && !$0.features.contains(FeatureSet(.squareTail)) })
+        // Among set-aside records only, the tail's shape is never asked.
+        let found = service.assess(.tailShape, setAside.prefix(20).map { ($0, 0.05) }, index)
+        XCTAssertFalse(isAsked(found)); XCTAssertEqual(found.known, 0)
+        XCTAssertGreaterThan(found.setAside, 0)
+        // No answer about the tail puts any of them down.
         var refinement = SearchRefinement()
         let parser = MarineObservationParser(index: index), ranker = SpeciesEvidenceRanker()
         for key in ["straight", "forked"] {
@@ -128,7 +140,8 @@ final class GuidedQuestionSelectionTests: XCTestCase {
             let reading = RefinementReader.read(parser.parse("blue fish"), refinement, parser: parser)
             let balance = try await AnswerWeighing().balance(reading, ranker: ranker, index: index, catalogue: UUID().uuidString)
             let before = try ranker.totals(reading.before, index: index), after = try ranker.totals(reading.parsed, index: index)
-            for position in disputed {
+            // A name such as "Squaretail coralgrouper" says it too, and isn't the doubtful field.
+            for position in setAside where !index.profiles[position].nameFeatures.contains(FeatureSet(.squareTail)) {
                 let change = after[position] - before[position] + balance[position]
                 XCTAssertGreaterThanOrEqual(change, -1e-9, key); XCTAssertLessThanOrEqual(change, 0.3 + 1e-9, key)
             }

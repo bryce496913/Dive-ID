@@ -48,7 +48,7 @@ enum IdentificationDiagnostics {
         for item in guidance.assessments.sorted(by: { ($0.value, $1.topic.rawValue) > ($1.value, $0.topic.rawValue) }) {
             let answers = item.answers.filter { $0.chance >= 0.01 }.map { "\($0.key) \(percent($0.chance))" }.joined(separator: ", ")
             lines.append("Question \(item.topic.rawValue): \(item.topic == guidance.question?.topic ? "asked, worth most" : item.reason)")
-            lines.append("     records say \(percent(item.known)) (\(item.speaking) of \(item.candidates) species), silent \(percent(item.unknown)), disputed \(percent(item.disputed)), suited \(percent(item.suited)), trusted \(percent(item.reliability))")
+            lines.append("     records say \(percent(item.known)) (\(item.speaking) of \(item.candidates) species), silent \(percent(item.unknown)), set aside \(percent(item.setAside)), suited \(percent(item.suited)), trusted \(percent(item.reliability))")
             if !answers.isEmpty { lines.append("     answers expected: \(answers)") }
             if item.value > 0 { lines.append(String(format: "     gain %.2f bits, first three %+.2f, repeats body %.0f%%, needs Something else %.0f%% → value %.2f", item.gain, item.lead, item.repetition * 100, item.open * 100, item.value)) }
         }

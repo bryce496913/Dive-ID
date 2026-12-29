@@ -24,7 +24,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         "coverage": { engine { $0.weighing.comparesWithLikely = true; $0.weighing.ignoresSilence = true } },
         "utility": { engine { $0.usesAgreement = true; $0.looksAhead = 0.5; $0.repetitionCost = 0.6; $0.knowsGroupShape = true } },
         "incomplete": { engine { $0.comparesAllWording = true; $0.weighing.ignoresSilence = true; $0.ignoresEmptyNo = true } },
-        "contradictions": { engine { $0.weighing.mindsDoubtfulTails = true; $0.weighing.sparesAgreement = true; $0.weighing.most = 1.6; $0.weighing.least = -1.2 } },
+        "contradictions": { engine { $0.weighing.sparesAgreement = true; $0.weighing.most = 1.6; $0.weighing.least = -1.2 } },
     ]
 
     private static func engine(_ change: (inout IdentificationRefinementService) -> Void) -> EvidenceIdentificationEngine {
@@ -52,7 +52,6 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             case "group": service.knowsGroupShape = value > 0
             case "deep": service.comparesAllWording = value > 0
             case "spares": service.weighing.sparesAgreement = value > 0
-            case "tails": service.weighing.mindsDoubtfulTails = value > 0
             case "repeat": service.repetitionCost = value
             case "ahead": service.looksAhead = value
             case "min": service.minimumValue = value

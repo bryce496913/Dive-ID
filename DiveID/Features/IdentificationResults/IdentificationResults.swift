@@ -191,7 +191,10 @@ struct IdentificationResultsView: View {
             RefineSearchSheet(originalDescription: request.original, questions: request.questions, draft: request.draft) { refinement in
                 Task {
                     guard let id = await viewModel.startRefinedSearch(refinement) else { return }
-                    router.showRefinedResults(id, refinement: await viewModel.refinement(of: id) ?? refinement, root: viewModel.rootSessionID,
+                    let used = await viewModel.refinement(of: id) ?? refinement
+                    // Left the results meanwhile: the new search isn't opened over another screen.
+                    guard router.path.last == .identificationResults(sessionID: viewModel.sessionID) else { return }
+                    router.showRefinedResults(id, refinement: used, root: viewModel.rootSessionID,
                                               replacingRefined: viewModel.isRefined ? viewModel.sessionID : nil)
                 }
             }

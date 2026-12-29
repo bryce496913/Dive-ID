@@ -75,6 +75,8 @@ struct RootView: View {
 #if DEBUG
         case .pilotIllustrations:
             PilotIllustrationsView(catalog: catalogRepository, router: router)
+        case .appHealth:
+            AppHealthView(catalog: catalogRepository, saved: savedRepository)
 #endif
         }
     }

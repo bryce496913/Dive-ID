@@ -341,7 +341,7 @@ struct VisualIdentificationView: View {
 #endif
                     await router.waitForSessionUpdates()
                     if let id = await session.submit() {
-                        router.navigate(to: .identificationResults(sessionID: id))
+                        router.navigate(to: .identificationResults(sessionID: id), from: .visualIdentification)
                     } else {
 #if DEBUG || DIVEID_INTERNAL
                         InternalSearchDiagnostics.shared.queryFinished(.failed)

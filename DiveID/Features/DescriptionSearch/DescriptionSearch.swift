@@ -194,7 +194,7 @@ struct DescriptionSearchView: View {
 #endif
                 await router.waitForSessionUpdates()
                 if let sessionID = await viewModel.submit() {
-                    router.navigate(to: .identificationResults(sessionID: sessionID))
+                    router.navigate(to: .identificationResults(sessionID: sessionID), from: .descriptionSearch)
                 } else {
 #if DEBUG || DIVEID_INTERNAL
                     viewModel.diagnostics.queryFinished(.failed)

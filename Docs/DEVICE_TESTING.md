@@ -1,20 +1,21 @@
 # Test Dive ID on your iPhone
 
-One plan for everything built up to CC-007G. It needs no source code. **No results are recorded yet:** none of this has been
+**Short of time? Do the [quick acceptance test](../Reports/Identification/CC-007H/QuickDeviceAcceptance.md) first:** 15 steps, 15 to 20 minutes.
+This page is the whole plan, for everything built up to CC-007H. It needs no source code. **No results are recorded yet:** none of this has been
 built in Xcode or run on a phone by an agent.
 
 | Plan | What | Time |
 |---|---|---|
 | [**Smoke test**](#smoke-test) | T01 to T20. Is the app sound enough to go on? If one fails, stop and send it to Claude Code | About 35 minutes |
-| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) is new: 458 more illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
+| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) has the 492 new illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
 | [Reference lists](#reference-lists) | The lists from earlier passes: pilot pictures, and 89 example animals to judge. The plan sends you there when needed | |
 
-You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (the Debug app holds 64 MB of illustrations).
+You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (the Debug app holds 68 MB of illustrations).
 
 ## Before you start
 
 1. **Your dive log is real.** The Debug app uses the same storage as a Dive ID you installed before from Xcode. If it is on the phone already: Dive Log > Export > JSON > Share > Save to Files.
-2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007G.md).
+2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007H.md).
 3. Copy the [results form](#results-form) into a note.
 4. Take a screenshot where you see 📷, and of anything that looks wrong.
 5. Use the region **Global** unless a test says otherwise.
@@ -55,7 +56,7 @@ All pass? The app is ready for the extended test.
 
 | ID | Do this | Expected |
 |---|---|---|
-| **T21** | In Terminal, in the project folder, run the command below | `ok` for every line, `pilots-release` and `pilots-internal` too. Send any `FAILED` line with its log |
+| **T21** | In Terminal, in the project folder, run the command below | It ends with "RESULT: all passed". Paste back `build/xcode-check-report.txt`, whole, whatever it says |
 | **T22** | Delete the app **only if you made a backup**, then Run again | A first start with an empty Dive Log |
 | **T23** | Stop Xcode. Open the app from the Home Screen, five times | It opens each time. Time the slowest |
 | **T24** | Turn the phone sideways on Home and on a species page | Nothing turns, or the page fits. Say which |
@@ -195,17 +196,17 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 
 ### Phase O: The new illustrations
 
-New in CC-007G. 478 species have a picture in Debug: the 20 pilots you accepted and 458 new candidates from Codex's batches 003 to 073.
-**None is approved, and saying one looks good doesn't approve it.** The other 4,320 species have no picture, and that is normal.
+512 species have a picture in Debug: the 20 pilots you accepted and 492 candidates from Codex's batches 001 to 073 (001 and 002 since CC-007H).
+**None is approved, and saying one looks good doesn't approve it.** The other 4,286 species have no picture, and that is normal.
 You need the list of [64 to look at](../Reports/Identification/CC-007G/IllustrationDeviceReview.md), with names and IDs.
 
 **A. Coverage**
 
 | ID | Do this | Expected |
 |---|---|---|
-| **T86** | Home > **Illustration Review (Debug)**. Open the first line 📷 | "478 of 4,798 species illustrated (10.0%)". New candidates 458, Pilots 20, Without an illustration 4,320, **Could not be used 0** |
-| **T87** | Tap **Load every picture listed (478)**. Wait 📷 | "956 of 956 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
-| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 478" beside **Clear filters** |
+| **T86** | Home > **Illustration Review (Debug)**. Open the first line 📷 | "512 of 4,798 species illustrated (10.7%)". New candidates 492, Pilots 20, Without an illustration 4,286, **Could not be used 0** |
+| **T87** | Tap **Load every picture listed (512)**. Wait 📷 | "1,024 of 1,024 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
+| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 512" beside **Clear filters** |
 | **T89** | Search "eagle", then "aetobatus", then "023-12" | Spotted Eagle Ray each time |
 | **T90** | Show > **Species without one**. Search "triggerfish". Open one | A page that starts with the name. No empty box |
 
@@ -238,7 +239,7 @@ You need the list of [64 to look at](../Reports/Identification/CC-007G/Illustrat
 | **T103** | Field Guide > Fish. The same | The same |
 | **T104** | Time a search with pictures on, then T99's with them off | No difference you can feel |
 | **T105** | Xcode > Debug navigator > Memory. Home, after T87, after five minutes of scrolling, after opening twenty pages | It rises, then levels off. Write all four down |
-| **T106** | iPhone Storage > Dive ID | About 64 MB more than before. Write it down |
+| **T106** | iPhone Storage > Dive ID | About 68 MB more than before. Write it down |
 | **T107** | Go to the Home Screen, open a few heavy apps, return | Pictures come back. No blank page |
 
 **E. Review tools**
@@ -251,6 +252,17 @@ You need the list of [64 to look at](../Reports/Identification/CC-007G/Illustrat
 | **T111** | Close the app from the app switcher and reopen | The notes are there |
 | **T112** | **Prepare export**, **Share review**, Save to Files. Open the CSV in Numbers | Three files. A line per note: species ID, both names, batch, revision, checksums, outcome, note |
 | **T113** | Dive Log > Export > JSON | Your review notes aren't in it |
+
+### Phase P: New in CC-007H
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T114** | Home > **App Health Report (Debug)** 📷 | A page of counts, times and versions. Every line under CHECKS says PASS. Nothing you typed, no dive, no place |
+| **T115** | Tap **Check Every Picture**, wait | "1024 of 1024 files fine". This is the test on Apple's own decoder that no agent could run |
+| **T116** | **Share Report** > Save to Files, and send the text file to Claude Code | Two files, `.txt` and `.json` |
+| **T117** | Open a sighting with a note, tap **Remove** | It asks first. Cancel keeps it. A bookmark without notes goes at once |
+| **T118** | Dive Log, swipe a sighting left, **Remove** | It asks first |
+| **T119** | Tap **Find Matches**, and at once go back to Home. Open Dive Log | You stay in the Dive Log. The results don't open over it |
 
 Send the CSV to Codex, and the JSON and any app fault to Claude Code.
 
@@ -344,7 +356,7 @@ If Illustration Review is missing in A3, the build was not Debug: Product > Sche
 
 ## B. Pilot resources
 
-Home > Illustration Review (Debug). Since CC-007G it holds 478 pictures: set **Show** to **Pilots** for this list.
+Home > Illustration Review (Debug). It now holds 512 pictures: set **Show** to **Pilots** for this list.
 
 | ID | Do this | Expected |
 |---|---|---|

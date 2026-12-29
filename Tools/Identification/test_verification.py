@@ -70,9 +70,10 @@ class Policy(unittest.TestCase):
         for changed in (trait("green"), trait("blue", variant="male"), trait("blue", location="tail"), trait("blue", source("elsewhere.example"))):
             self.assertIsNone(self.use(changed, rows)[0])
 
-    def test_the_policy_file_is_known_and_left_to_the_owner(self):
+    def test_the_policy_file_is_known_and_says_who_decided(self):
         self.assertIn(verification.policy(), verification.POLICIES)
-        self.assertIn("open", json.loads(verification.POLICY.read_text())["decisionStatus"])
+        self.assertEqual(verification.policy(), "excluded", "D-CC-62")
+        self.assertIn("owner", json.loads(verification.POLICY.read_text())["decisionStatus"])
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "p.json"; path.write_text('{"unresolved": "verified"}')
             with self.assertRaises(SystemExit): verification.policy(path)

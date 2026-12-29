@@ -26,7 +26,7 @@ or inside it. Three records matter:
 | Record | Says | Role |
 |---|---|---|
 | `checkpoint.json`, one per revision | Species ID, revision, file checksums and sizes, technical and visual checks | **The source of truth for a picture** |
-| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared: all 458 agree with it. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
+| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared: all 492 agree with it. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
 | `review.csv`, contact sheets, plates | For people to read | Never read by the importer to decide anything |
 
 ## 2. The importer finds it
@@ -46,7 +46,7 @@ The decision must already be in `coordination/DECISIONS.md`, and it must be the 
 - A batch that isn't named stays out, however good it is.
 - A **new revision** of an allowed species stays out too, because its checksum differs. The allowed one keeps showing
   until someone adds `--revisions` with a decision.
-- Batches 001 and 002 (34 species) are waiting for an answer: D-CC-69.
+- Batches 001 and 002 (34 species) came in with CC-007H (D-CC-69). Batches 074 on are not authorized.
 
 ## 4. The files are checked
 

@@ -4,7 +4,7 @@ import os
 import tempfile
 import unittest
 
-from check_internal_instrumentation import API_MARKERS, LITERAL_MARKERS, check, main
+from check_internal_instrumentation import API_MARKERS, DEBUG_MARKERS, LITERAL_MARKERS, check, main
 
 MACHO = b'\xcf\xfa\xed\xfe'
 
@@ -57,6 +57,21 @@ class InstrumentationCheckTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             with self.assertRaises(ValueError):
                 check([directory], 'absent')
+
+    def test_the_health_report_is_for_debug_alone(self):
+        with tempfile.TemporaryDirectory() as directory:
+            debug = self.app(directory, self.all_literals() + b'\0' + b'\0'.join(marker.encode() for marker in DEBUG_MARKERS))
+            check([debug], 'present', 'present')
+            with self.assertRaises(ValueError):
+                check([debug], 'present', 'absent')
+        with tempfile.TemporaryDirectory() as directory:
+            internal = self.app(directory, self.all_literals())
+            check([internal], 'present', 'absent')
+            with self.assertRaises(ValueError):
+                check([internal], 'present', 'present')
+        with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stderr(io.StringIO()):
+            release = self.app(directory, DEBUG_MARKERS[0].encode())
+            self.assertEqual(main(['--expect', 'absent', release]), 1, 'Release without being asked')
 
     def test_main_exit_status(self):
         with tempfile.TemporaryDirectory() as directory:

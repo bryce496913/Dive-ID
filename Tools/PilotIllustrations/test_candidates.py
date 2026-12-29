@@ -3,6 +3,7 @@ import hashlib
 import importlib.util
 import io
 import json
+import re
 import shutil
 import sys
 import tempfile
@@ -16,6 +17,8 @@ import checks  # noqa: E402
 import import_pilot as P  # noqa: E402
 
 GOBY = "10121d30-981b-5060-b3f1-1d7d1c451251"  # batch 003
+# The first question still waiting for the owner.
+OPEN = re.search(r"^\| (D-CC-\d+) \|", (C.ROOT / "coordination/DECISIONS.md").read_text().split("## Waiting for the owner")[1], re.M)[1]
 PINS = C.authorised()
 
 
@@ -31,9 +34,9 @@ class AuthorisedTests(unittest.TestCase):
 
     def test_every_authorised_candidate_is_there_once_under_its_own_species(self):
         self.assertEqual((self.unreadable, self.problems), ([], []))
-        self.assertEqual(len(self.assets), 458)
+        self.assertEqual(len(self.assets), 492)
         species = [asset["speciesID"] for asset in self.assets]
-        self.assertEqual(len(set(species)), 458)
+        self.assertEqual(len(set(species)), 492)
         self.assertFalse(set(species) & self.pilots)
         self.assertEqual({(a["speciesID"], a["revision"], a["display"]["sha256"], a["thumbnail"]["sha256"]) for a in self.assets},
                          {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items()})
@@ -44,9 +47,8 @@ class AuthorisedTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(self.files["Candidates/" + asset["display"]["path"]]).hexdigest(), asset["display"]["sha256"])
 
     def test_only_the_batches_the_owner_named_are_allowed(self):
-        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-68") for n in range(3, 74)})
-        self.assertLessEqual({"001", "002"}, {c.batch for c in self.found.values()}, "found, so reported")
-        self.assertFalse([a for a in self.assets if a["pilot"]["batch"] in ("001", "002")])
+        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-69" if n < 3 else "D-CC-68") for n in range(1, 74)})
+        self.assertEqual({a["pilot"]["batch"] for a in self.assets}, {f"{n:03}" for n in range(1, 74)})
 
     def test_nothing_says_it_is_approved_and_every_hold_is_kept(self):
         for asset in self.assets:
@@ -59,7 +61,7 @@ class AuthorisedTests(unittest.TestCase):
         self.assertTrue(checks.contract.validate_manifest(manifest, checks.catalogue())[0], "the contract has no `pilot` purpose")
 
     def test_only_finished_pairs_and_the_manifest_are_packaged(self):
-        self.assertEqual(len(self.files), 2 * 458 + 1)
+        self.assertEqual(len(self.files), 2 * 492 + 1)
         self.assertEqual({name.split("/")[1] for name in self.files}, {"display", "thumbnails", "IllustrationManifest.json"})
         self.assertEqual({asset["revision"] for asset in self.assets} - {1, 2, 3}, set())
         for asset in self.assets: self.assertFalse([n for n in self.files if asset["speciesID"] in n and f"-r{asset['revision']}" not in n])
@@ -156,8 +158,8 @@ class OneCandidate(unittest.TestCase):
     def test_a_decision_nobody_recorded_allows_nothing(self):
         pin, _ = self.pin[GOBY, 1]
         self.assertIn("isn't recorded", self.problem({(GOBY, 1): (pin, "D-CC-999")}))
-        self.assertFalse(C.recorded("D-CC-69"), "a question to the owner is not a decision")
-        self.assertTrue(C.recorded("D-CC-68") and C.recorded("D-CX-05"))
+        self.assertFalse(C.recorded(OPEN), "a question to the owner is not a decision")
+        self.assertTrue(C.recorded("D-CC-68") and C.recorded("D-CC-69") and C.recorded("D-CX-05"))
 
     def second_revision(self):
         folder = self.batch / GOBY / "r2"
@@ -178,7 +180,7 @@ class OneCandidate(unittest.TestCase):
         path = self.root / "authorised.json"
         shutil.copy(C.AUTHORISED, path)
         before = path.read_text()
-        for batches, decision in (("003", None), ("003", "D-CC-999"), ("003", "D-CC-69"), ("everything", "D-CC-68")):
+        for batches, decision in (("003", None), ("003", "D-CC-999"), ("003", OPEN), ("everything", "D-CC-68")):
             with self.assertRaises(SystemExit): C.authorise(batches, decision, root=self.root, path=path)
         self.assertEqual(C.authorise("003", "D-CC-68", root=self.root, path=path), ["authorised by D-CC-68: 0 candidates, 0 of them a new revision"])
         self.assertEqual(C.authorise("074-080", "D-CC-68", revisions=True, root=self.root, path=path)[0][:35], "authorised by D-CC-68: 0 candidates")

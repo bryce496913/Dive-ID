@@ -26,11 +26,11 @@ final class IllustrationGalleryTests: XCTestCase {
 
     func testEveryAuthorisedCandidateIsThereOnceForItsOwnSpecies() async throws {
         let store = store(), all = await store.pilots(), primaries = await store.primaries()
-        XCTAssertEqual(all.count, 478)
+        XCTAssertEqual(all.count, 512)
         XCTAssertEqual(Set(all.map(\.speciesID)), Set(primaries.keys))
         XCTAssertEqual(all.prefix(20).map(\.pilot!.number), (1...20).map { String(format: "%02d", $0) }, "the pilots first, as before")
         let new = all.dropFirst(20)
-        XCTAssertEqual(Set(new.compactMap(\.pilot!.batch)), Set((3...73).map { String(format: "%03d", $0) }))
+        XCTAssertEqual(Set(new.compactMap(\.pilot!.batch)), Set((1...73).map { String(format: "%03d", $0) }))
         XCTAssertEqual(new.map(\.pilot!.number), new.map(\.pilot!.number).sorted())
         XCTAssertTrue(all.allSatisfy { !$0.productionEligible && $0.pilot!.technicalQA != "PASS" && !$0.pilot!.technicalIssues.isEmpty }, "the holds stay")
         // By ID, and the name in the manifest is that ID's name.
@@ -133,7 +133,7 @@ final class IllustrationGalleryTests: XCTestCase {
             all.append(line.replacingOccurrences(of: String(old), with: id))
         }
         let full = Data((lines[0] + "\n" + all.joined(separator: ",\n") + "\n]}").utf8)
-        for (name, data, count) in [("today", today, 458), ("whole catalogue", full, 4_798)] {
+        for (name, data, count) in [("today", today, 492), ("whole catalogue", full, 4_798)] {
             var library = SpeciesIllustrationLibrary.empty
             let time = clock.measure { library = SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: 26, eligibility: .pilot) }
             print("MANIFEST \(name): \(count) entries, \(data.count) bytes, \(time.milliseconds) ms")
@@ -152,12 +152,12 @@ final class IllustrationGalleryTests: XCTestCase {
             change(&filter)
             return gallery.illustrations(filter, notes: [])
         }
-        XCTAssertEqual(shown { _ in }.count, 478)
-        XCTAssertEqual(shown { $0.scope = .new }.count, 458)
+        XCTAssertEqual(shown { _ in }.count, 512)
+        XCTAssertEqual(shown { $0.scope = .new }.count, 492)
         XCTAssertEqual(shown { $0.scope = .pilots }.count, 20)
-        XCTAssertEqual(gallery.batches.count, 71)
-        XCTAssertEqual(gallery.batches.map { batch in shown { $0.batch = batch }.count }.reduce(0, +), 458, "every candidate is in one batch")
-        XCTAssertEqual(gallery.groups.map { group in shown { $0.group = group }.count }.reduce(0, +), 478, "and every picture in one group")
+        XCTAssertEqual(gallery.batches.count, 73)
+        XCTAssertEqual(gallery.batches.map { batch in shown { $0.batch = batch }.count }.reduce(0, +), 492, "every candidate is in one batch")
+        XCTAssertEqual(gallery.groups.map { group in shown { $0.group = group }.count }.reduce(0, +), 512, "and every picture in one group")
         XCTAssertEqual(shown { $0.batch = "003" }.count, 12)
         XCTAssertEqual(shown { $0.text = "yellowbelly CARDINAL" }.map(\.speciesID), [cardinalfish])
         XCTAssertEqual(shown { $0.text = "cheilodipterus zonatus" }.map(\.speciesID), [cardinalfish])
@@ -169,12 +169,12 @@ final class IllustrationGalleryTests: XCTestCase {
 
     func testTheGalleryCountsAndListsTheSpeciesWithoutAPicture() async throws {
         let gallery = try await gallery(), overview = gallery.overview(diagnostics: [.init(code: .manifestMissing), .init(code: .checksumMismatch, assetID: "x")])
-        XCTAssertEqual([overview.catalogueSpecies, overview.illustrated, overview.new, overview.pilots, overview.without, overview.failures], [4_798, 478, 458, 20, 4_320, 1])
-        XCTAssertEqual(overview.coverage, 0.0996, accuracy: 0.0001)
-        XCTAssertEqual(overview.bytes, 63_206_000, accuracy: 500_000)
+        XCTAssertEqual([overview.catalogueSpecies, overview.illustrated, overview.new, overview.pilots, overview.without, overview.failures], [4_798, 512, 492, 20, 4_286, 1])
+        XCTAssertEqual(overview.coverage, 0.1067, accuracy: 0.0001)
+        XCTAssertEqual(overview.bytes, 67_866_000, accuracy: 500_000)
         var filter = GalleryFilter(scope: .withoutIllustration)
         let without = gallery.speciesWithoutIllustration(filter)
-        XCTAssertEqual(without.count, 4_320)
+        XCTAssertEqual(without.count, 4_286)
         XCTAssertTrue(without.contains { $0.id == tang })
         XCTAssertFalse(without.contains { $0.id == cardinalfish })
         filter.text = "whale shark"
@@ -188,7 +188,7 @@ final class IllustrationGalleryTests: XCTestCase {
         }
         let notes = [try note(good, .looksCorrect), try note(bad, .incorrectMarkings)]
         XCTAssertEqual(gallery.illustrations(.init(scope: .flagged), notes: notes), [bad])
-        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 476)
+        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 510)
         // Approval isn't something a note can give: the pictures are as they were.
         XCTAssertFalse(gallery.illustrations.contains(where: \.productionEligible))
     }

@@ -37,6 +37,9 @@ struct SpeciesIllustrationsProvider: ViewModifier {
             .environment(\.speciesIllustrations, illustrations)
             .task { illustrations.primaries = await illustrations.store.primaries() }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
+#if DEBUG
+                AppHealthEvents.shared.memoryWarning()
+#endif
                 let store = illustrations.store
                 Task { await store.releaseMemory() }
             }
@@ -241,8 +244,9 @@ extension EnvironmentValues {
 }
 
 extension PilotPresentation.Background {
-    /// Drawn behind the picture, which is never changed.
-    var style: AnyShapeStyle {
+    /// Drawn behind the picture, which is never changed. On the main actor like the gradient,
+    /// which gets that from being a view.
+    @MainActor var style: AnyShapeStyle {
         switch self {
         case .plate: AnyShapeStyle(LinearGradient.appIllustrationPlate)
         case .screen: AnyShapeStyle(Color.clear)  // what is behind shows through

@@ -58,6 +58,38 @@ final class DiveLogTests: XCTestCase {
         }
     }
 
+    /// Without this a damaged file couldn't be left behind: every action needs it to be readable, importing too.
+    @MainActor func testADamagedLogIsPutAsideWholeAndABackupCanThenBeImported() async throws {
+        let (repository, file) = try copy("Corrupt")
+        let damaged = try Data(contentsOf: file)
+        let page = DiveLogViewModel(repository: repository)
+        await page.load()
+        XCTAssertTrue(page.isDamaged); XCTAssertNotNil(page.errorMessage)
+        await page.startNewLog()
+        XCTAssertFalse(page.isDamaged); XCTAssertNil(page.errorMessage); XCTAssertTrue(page.dives.isEmpty)
+        let folder = file.deletingLastPathComponent()
+        func kept() throws -> [String] { try FileManager.default.contentsOfDirectory(atPath: folder.path).filter { $0.contains("damaged") }.sorted() }
+        XCTAssertEqual(try kept().count, 1)
+        XCTAssertEqual(try Data(contentsOf: folder.appendingPathComponent(try kept()[0])), damaged, "kept byte for byte")
+        _ = try await repository.createDive(Dive(date: try XCTUnwrap(LocalDate("2026-01-02"))))
+        // Again, later: the first file isn't overwritten.
+        try Data("{".utf8).write(to: file)
+        try await repository.setAsideDamagedLog()
+        XCTAssertEqual(try kept().count, 2)
+    }
+
+    func testAReadableOrNewerLogIsNeverPutAside() async throws {
+        let (good, file) = try copy("Schema3Current"), before = try Data(contentsOf: file)
+        try await good.setAsideDamagedLog()
+        XCTAssertEqual(try Data(contentsOf: file), before)
+        // A newer version's file, with records this version can't decode: not "damaged".
+        let (newer, later) = try copy("FutureSchema"), text = Data(#"{"schemaVersion": 99, "identifications": "another shape"}"#.utf8)
+        try text.write(to: later)
+        await assertThrows(.unsupportedSchema) { _ = try await newer.fetchAll() }
+        await assertThrows(.unsupportedSchema) { try await newer.setAsideDamagedLog() }
+        XCTAssertEqual(try Data(contentsOf: later), text)
+    }
+
     // MARK: Schema 3
 
     func testCurrentSchema3FixtureDecodesNewestFirstWithSightings() async throws {

@@ -194,6 +194,80 @@ final class DiveLogScreenTests: XCTestCase {
         XCTAssertEqual(dives.first?.sightings.map(\.id), [page.savedIdentificationID].compactMap { $0 })
     }
 
+    /// "Try Again" does again what failed. It used to remove the sighting that was already saved.
+    func testRetryAfterAFailedAdditionNeverRemovesTheSighting() async throws {
+        let base = InMemorySavedIdentificationRepository(), repository = FlakyLogRepository(base: base)
+        let dive = try await repository.createDive(Dive(date: try XCTUnwrap(LocalDate("2020-01-01"))))
+        let item = sighting("Queen Angelfish")
+        let page = SpeciesDetailViewModel(species: item.species, match: item.match, repository: repository)
+        // The save itself fails once, and works again: this is what left the wrong retry behind.
+        await repository.setFailing(true)
+        await page.toggleSaved()
+        XCTAssertFalse(page.isSaved); XCTAssertNotNil(page.errorMessage)
+        await repository.setFailing(false)
+        await page.retry()
+        XCTAssertTrue(page.isSaved); XCTAssertNil(page.errorMessage)
+
+        await repository.setFailing(true)
+        await page.addToDive(dive)
+        XCTAssertNotNil(page.errorMessage)
+        page.skipAddToDive()  // The sheet closes; the message stays on the page.
+        await repository.setFailing(false)
+        await page.retry()
+        XCTAssertTrue(page.isSaved); XCTAssertNil(page.errorMessage)
+        let kept = try await repository.fetchAll()
+        XCTAssertEqual(kept.count, 1, "still saved"); XCTAssertEqual(kept.first?.diveID, dive.id, "and now on the dive")
+
+        let guide = SpeciesDetailViewModel(species: item.species, match: nil, repository: repository)
+        await guide.toggleSaved()
+        await repository.setFailing(true)
+        await guide.logAnotherSighting()
+        XCTAssertNotNil(guide.errorMessage)
+        await repository.setFailing(false)
+        await guide.retry()
+        XCTAssertTrue(guide.isSaved)
+        let both = try await repository.fetchAll()
+        XCTAssertEqual(both.count, 3, "the match, the bookmark and another sighting")
+    }
+
+    /// The form closes once the dive exists. Left open, the next Save made a second dive.
+    func testAFailedAssignmentAfterCreatingADiveDoesntAskForTheDiveAgain() async throws {
+        let base = InMemorySavedIdentificationRepository(), repository = FlakyLogRepository(base: base)
+        let item = sighting("Queen Angelfish")
+        let page = SpeciesDetailViewModel(species: item.species, match: item.match, repository: repository)
+        await page.toggleSaved()
+        await repository.failAssigning(true)
+        let closes = await page.createDiveAndAdd(DiveForm(now: day(2026, 3, 14), depthUnit: .metres, temperatureUnit: .celsius))
+        XCTAssertTrue(closes); XCTAssertNotNil(page.errorMessage)
+        await repository.failAssigning(false)
+        await page.retry()
+        let dives = try await repository.dives()
+        XCTAssertEqual(dives.count, 1); XCTAssertEqual(dives.first?.sightings.count, 1); XCTAssertNil(page.errorMessage)
+    }
+
+    func testRemovingIsAskedAboutOnlyWhenTheDiverAddedSomething() async throws {
+        let repository = InMemorySavedIdentificationRepository()
+        let item = sighting("Queen Angelfish")
+        let page = SpeciesDetailViewModel(species: item.species, match: item.match, repository: repository)
+        let before = await page.removalLosesDetails()
+        XCTAssertFalse(before)
+        await page.toggleSaved()
+        let plain = await page.removalLosesDetails()
+        XCTAssertFalse(plain)
+        try await repository.updateSighting(id: try XCTUnwrap(page.savedIdentificationID), depth: nil, notes: "Under the ledge")
+        let noted = await page.removalLosesDetails()
+        XCTAssertTrue(noted)
+    }
+
+    /// A backup may hold a dive in mixed units; one units control serves both fields.
+    func testADiveInMixedUnitsIsShownConvertedNotRelabelled() throws {
+        let dive = Dive(date: try XCTUnwrap(LocalDate("2026-03-14")), maximumDepth: Depth(value: 60, unit: .feet), visibility: Distance(value: 20, unit: .metres))
+        let saved = try XCTUnwrap(DiveForm(editing: dive, depthUnit: .metres, temperatureUnit: .celsius, calendar: calendar).makeDive(existing: dive, calendar: calendar))
+        XCTAssertEqual(saved.maximumDepth, dive.maximumDepth)
+        XCTAssertEqual(saved.visibility?.unit, .feet)
+        XCTAssertEqual(try XCTUnwrap(saved.visibility).value(in: .metres), 20, accuracy: 0.05)
+    }
+
     func testAStoreWithoutDivesOffersNothing() async throws {
         let item = sighting("Queen Angelfish")
         let page = SpeciesDetailViewModel(species: item.species, match: item.match, repository: SightingsOnlyRepository())
@@ -299,7 +373,9 @@ private actor FlakyLogRepository: SavedIdentificationRepository, DiveLogReposito
     let base: InMemorySavedIdentificationRepository
     var failing = false
     init(base: InMemorySavedIdentificationRepository) { self.base = base }
+    var assigningFails = false
     func setFailing(_ value: Bool) { failing = value }
+    func failAssigning(_ value: Bool) { assigningFails = value }
     private func check() throws { if failing { throw CocoaError(.fileWriteOutOfSpace) } }
     func fetchAll() async throws -> [SavedIdentification] { try await base.fetchAll() }
     func save(_ value: SavedIdentification) async throws -> SavedIdentification { try check(); return await base.save(value) }
@@ -309,7 +385,7 @@ private actor FlakyLogRepository: SavedIdentificationRepository, DiveLogReposito
     func createDive(_ dive: Dive) async throws -> Dive { try check(); return try await base.createDive(dive) }
     func updateDive(_ dive: Dive) async throws -> Dive { try check(); return try await base.updateDive(dive) }
     func deleteDive(id: UUID, sightings: DiveDeletion) async throws { try check(); try await base.deleteDive(id: id, sightings: sightings) }
-    func assign(sightingIDs: [UUID], toDive diveID: UUID) async throws { try check(); try await base.assign(sightingIDs: sightingIDs, toDive: diveID) }
+    func assign(sightingIDs: [UUID], toDive diveID: UUID) async throws { try check(); if assigningFails { throw CocoaError(.fileWriteOutOfSpace) }; try await base.assign(sightingIDs: sightingIDs, toDive: diveID) }
     func unassign(sightingIDs: [UUID]) async throws { try check(); try await base.unassign(sightingIDs: sightingIDs) }
     func updateSighting(id: UUID, depth: Depth?, notes: String?) async throws { try check(); try await base.updateSighting(id: id, depth: depth, notes: notes) }
     func editSighting(id: UUID, _ edit: SightingEdit) async throws -> SavedIdentification { try check(); return try await base.editSighting(id: id, edit) }

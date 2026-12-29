@@ -7,8 +7,8 @@ changes a review record.
 | Set | Pictures | Allowed by | Folder in the build |
 |---|---|---|---|
 | Pilots, CX-005 and lionfish r3 | 20 | [D-CC-29, D-CX-03, D-CX-05](../../coordination/DECISIONS.md) | `PilotIllustrations/` |
-| CX-008 candidates, batches 003–073 | 458 | [D-CC-68](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
-| **Species with a picture** | **478 of 4,798** | | |
+| CX-008 candidates, batches 001–073 | 492 | [D-CC-68 and D-CC-69](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
+| **Species with a picture** | **512 of 4,798** | | |
 
 The whole path from Codex to the phone: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 To review them: [PILOT_REVIEW.md](PILOT_REVIEW.md) and [phase O of the iPhone tests](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
@@ -62,7 +62,7 @@ close and reopen the app. For one run from Xcode, add the launch argument `-pilo
 2. An owner-chosen pilot of the same species and variant.
 3. A CX-008 candidate.
 4. Another size of the same picture ([rules](ILLUSTRATION_LOADER.md#which-picture)).
-5. The neutral stand-in, for the 4,320 species without one.
+5. The neutral stand-in, for the 4,286 species without one.
 
 The sets are cached apart, so an approved picture never shows a candidate's pixels.
 
