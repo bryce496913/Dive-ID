@@ -22,13 +22,16 @@ struct SpeciesEvidence: Sendable {
     var familiarity = 0.0
     /// How closely the record's own wording matches; orders near-equal species and is never evidence.
     var wording = 0.0
+    /// What puts "Brown ray" first for "brown ray", though the words fit others as well. Only for the
+    /// order: which question is worth asking doesn't depend on it.
+    var nameFirst = 0.0
     /// What the follow-up answers count for once compared with the other likely species
     /// (`AnswerWeighing`), less what they count for on their own. 0 without answers.
     var answerBalance = 0.0
     /// An answer that most likely species share never makes one look surer than its own traits do.
     var evidence: Double { contributions.reduce(0) { $0 + $1.value } + min(0, answerBalance) }
     /// What the order uses.
-    var total: Double { evidence + max(0, answerBalance) + familiarity + wording + (namesSpecies ? 100 : 0) }
+    var total: Double { evidence + max(0, answerBalance) + familiarity + wording + nameFirst + (namesSpecies ? 100 : 0) }
 }
 
 /// The constants of the evidence model. Each is a stated belief about descriptions, not a
@@ -48,6 +51,9 @@ struct EvidenceWeights: Sendable {
     var usesBodyColors = true
     /// Whether a colour in a lesser name gives way to a source that puts that colour on a part.
     var namesYieldToParts = true
+    /// Whether a main name that says only a colour and a kind of animal, and fits several others of that
+    /// kind as well, is a description.
+    var sharedNamesDescribe = true
     /// How far the rest of the animal counts for a body colour: whether its tail, its fins and its
     /// markings are recorded in that colour too, or in another.
     var colorProminence = 1.0
@@ -82,6 +88,8 @@ struct SpeciesEvidenceRanker: Sendable {
         return value > 0 ? value * min(1, fit * 1.15) : value
     }
 
+    private static let sharedNameFirst = 6.0
+
     /// Every species with its evidence, best first.
     func rank(_ query: ParsedDescription, index: SpeciesProfileIndex, among candidates: [Int]? = nil, wording: [Int: Double] = [:], balance: [Double] = []) throws -> [SpeciesEvidence] {
         let prepared = Prepared(query: query, index: index, weights: weights)
@@ -99,6 +107,8 @@ struct SpeciesEvidenceRanker: Sendable {
                 evidence.contributions.append(EvidenceContribution(kind: .words, summary: "the word “\(word.word)” in its name", value: word.value))
             }
             evidence.wording = (wording[position] ?? 0) * weights.wording
+            // Exactly its name and nothing more, so far: it leads the others the words fit, and an answer can change that.
+            if names[position]?.isShared == true, balance.isEmpty { evidence.nameFirst = Self.sharedNameFirst }
             if !balance.isEmpty { evidence.answerBalance = balance[position] }
             results.append(evidence)
         }
@@ -127,6 +137,10 @@ struct SpeciesEvidenceRanker: Sendable {
         /// Each distinct set of recorded regions against the described places: many records share one.
         let regionFit: [Set<String>: RegionCompatibility]
         let bodyColor: DescribedBodyColor?
+
+        /// For the traits that need nothing worked out beforehand.
+        static let none = Prepared()
+        private init() { query = ParsedDescription(original: "", normalized: "", observations: []); colorShare = []; sizeBackground = 1; regionFit = [:]; bodyColor = nil }
 
         init(query: ParsedDescription, index: SpeciesProfileIndex, weights: EvidenceWeights) {
             self.query = query
@@ -216,6 +230,25 @@ struct SpeciesEvidenceRanker: Sendable {
         return result
     }
 
+    /// What each thing described counts for in one ranked species, in the order described: nil where its
+    /// record says nothing about it either way.
+    func clues(_ query: ParsedDescription, _ item: SpeciesEvidence, _ index: SpeciesProfileIndex) -> [(value: Double, isFromName: Bool)?] {
+        let profile = index.profiles[item.index], appearance = profile.appearances[item.appearance]
+        return query.observations.map { observation in
+            // The shares only scale a value; what is asked here is who is silent, and by how much the leader gained.
+            var one = SpeciesEvidence(index: item.index), items: [EvidenceContribution] = [], unrecorded: [String] = []
+            switch observation.kind {
+            case .color, .pattern: look(observation, Self.usualColorShare, appearance, profile, index, &items, &unrecorded)
+            case .size, .location: return (0, false)
+            default: structural(observation, Prepared.none, profile, index, &one)
+            }
+            items += one.contributions
+            let value = items.reduce(0) { $0 + $1.value }
+            return !(unrecorded + one.unrecorded).isEmpty && value < 0.5 ? nil : (value, items.contains { $0.source == .nameDerived })
+        }
+    }
+    private static let usualColorShare = 0.35
+
     private static let tailFeatures: Set<AnatomyFeature> = [.forkedTail, .crescentTail, .roundedTail, .pointedTail, .squareTail]
 
     /// Parts that have one shape or another, where a record of one speaks against the other: how strongly.
@@ -281,7 +314,7 @@ struct SpeciesEvidenceRanker: Sendable {
         case .feature(let feature):
             let bit = FeatureSet(feature), share = index.featureShare[feature.rawValue]
             // What a family mostly has gives way to what the species' own record says instead.
-            let source: TraitSource? = profile.features.contains(bit) ? .recordText : profile.nameFeatures.contains(bit) ? .nameDerived : profile.groupFeatures.contains(bit) && Self.contradiction(feature, profile) == nil ? .groupKnowledge : nil
+            let source: TraitSource? = profile.features.contains(bit) ? (profile.unconfirmedFeatures.contains(bit) ? .unconfirmed : .recordText) : profile.nameFeatures.contains(bit) ? .nameDerived : profile.groupFeatures.contains(bit) && Self.contradiction(feature, profile) == nil ? .groupKnowledge : nil
             guard item.isPresent else { return denied(.feature, feature.name, has: source != nil, strength: source == .groupKnowledge ? 0.6 : 1.4, source) }
             if let source {
                 add(.feature, feature.name, min(3, ratio(fit: 1, share: share, hit: 0.8, noise: 0.03)) * (source == .groupKnowledge && (profile.definingFeatures.contains(bit) || Self.alternatives[feature] != nil) ? 0.95 : source.trust), source)
@@ -368,6 +401,10 @@ struct SpeciesEvidenceRanker: Sendable {
             func certainty(_ colors: ColorSet) -> Double { let count = Double(max(1, colors.colors.count)); return max(0.5, 1.08 / count.squareRoot().squareRoot() / (1 + 0.07 * (count - 1))) }
             let colorCount = Double(max(1, look.colors.colors.count)), hit = certainty(look.colors)
             let listed = color.fit(look.colors)
+            // Would the colour still be there, or be missed, without what nobody could check?
+            let checked = look.colors.subtracting(look.unconfirmedColors)
+            let isUnconfirmed = !look.unconfirmedColors.isEmpty && (listed > 0 ? color.fit(checked) < listed * 0.6 : checked.isEmpty)
+            func origin(_ source: TraitSource) -> TraitSource { isUnconfirmed ? .unconfirmed : source }
             if region == .body, !isEdge {
                 let named = color.fit(look.nameColors)
                 guard item.isPresent else { if listed >= 0.9 { add(.color, color.words, -1.1, .recordField) }; return }
@@ -375,15 +412,15 @@ struct SpeciesEvidenceRanker: Sendable {
                 // no source says the body is another colour, or puts this one on some part alone.
                 let isPart = !look.bodyColors.isEmpty ? color.fit(look.bodyColors) < 0.3 : listed >= 0.75 && colorCount > 1 && !color.main.isDisjoint(with: elsewhere(look))
                 if named >= 0.75, !(weights.namesYieldToParts && isPart), named >= listed || colorCount > 2 {
-                    add(.color, color.words, max(ratio(fit: named, share: share, hit: 0.9), listed > 0 ? ratio(fit: listed, share: share, hit: hit) : 0) , look.hasColors && listed >= 0.75 ? .recordField : .nameDerived)
+                    add(.color, color.words, max(ratio(fit: named, share: share, hit: 0.9), listed > 0 ? ratio(fit: listed, share: share, hit: hit) : 0) , look.hasColors && listed >= 0.75 && !isUnconfirmed ? .recordField : .nameDerived)
                 } else if weights.usesBodyColors, !look.bodyColors.isEmpty, case let own = color.fit(look.bodyColors), own >= listed || listed >= 0.75 {
                     // A source gives the body's own colour: that is what "a yellow fish" means.
                     let isBody = own >= listed * 0.6
-                    add(.color, isBody && own > 0 && own < 0.6 ? Self.nearSummary(color, look.bodyColors, nil) : color.words, ratio(fit: isBody ? own : listed * 0.6, share: share, hit: isBody ? certainty(look.bodyColors) : hit), isBody ? .supplement : .recordField)
+                    add(.color, isBody && own > 0 && own < 0.6 ? Self.nearSummary(color, look.bodyColors, nil) : color.words, ratio(fit: isBody ? own : listed * 0.6, share: share, hit: isBody ? certainty(look.bodyColors) : hit), origin(isBody ? .supplement : .recordField))
                 } else if look.hasColors {
                     // The record puts this colour only on the tail, a fin or the markings.
                     let isElsewhere = listed >= 0.75 && !color.main.isDisjoint(with: elsewhere(look)) && colorCount > 1
-                    add(.color, listed > 0 && listed < 0.6 ? Self.nearSummary(color, look.colors, nil) : color.words, ratio(fit: listed * (isElsewhere ? 0.6 : 1), share: share, hit: hit), .recordField)
+                    add(.color, listed > 0 && listed < 0.6 ? Self.nearSummary(color, look.colors, nil) : color.words, ratio(fit: listed * (isElsewhere ? 0.6 : 1), share: share, hit: hit), origin(.recordField))
                 } else if !unrecorded.contains("colours") { unrecorded.append("colours") }
                 return
             }
@@ -421,8 +458,8 @@ struct SpeciesEvidenceRanker: Sendable {
                 let isNear = best.0 > 0 && color.fit(best.fact.colors) < 0.6
                 add(.regionalColor, isNear ? Self.nearSummary(color, best.fact.colors, best.fact.region) : summary, min(best.0, 2.4), best.1); return
             }
-            if general > 0 { add(.color, listed >= 0.6 ? "\(color.words) colouring" : Self.nearSummary(color, look.colors, nil), general, .recordField) }
-            else if general < 0 { add(.regionalColor, summary, general, .recordField) }
+            if general > 0 { add(.color, listed >= 0.6 ? "\(color.words) colouring" : Self.nearSummary(color, look.colors, nil), general, origin(.recordField)) }
+            else if general < 0 { add(.regionalColor, summary, general, origin(.recordField)) }
             if best == nil { unrecorded.append(summary) }
 
         case .pattern(let kind, let colors, let region, let orientation, let count):
@@ -542,7 +579,7 @@ struct SpeciesEvidenceRanker: Sendable {
 
     /// Species the description names. A name of ordinary trait and group words ("blue tang")
     /// may be a description, so unless it is all that was written it only adds evidence.
-    func nameMatches(_ query: ParsedDescription, index: SpeciesProfileIndex) -> [Int: (name: String, isDecisive: Bool, value: Double)] {
+    func nameMatches(_ query: ParsedDescription, index: SpeciesProfileIndex) -> [Int: (name: String, isDecisive: Bool, isShared: Bool, value: Double)] {
         let words = query.words.enumerated().flatMap { position, word in (MarineObservationParser.compound(word) ?? [word]).map { (position, $0) } }
         var found: [(range: Range<Int>, key: String, owners: [Int])] = []
         for length in stride(from: min(6, words.count), through: 1, by: -1) {
@@ -555,7 +592,7 @@ struct SpeciesEvidenceRanker: Sendable {
             }
         }
         let ignorable: Set<String> = ["a", "an", "the", ".", ",", "it", "was", "is", "maybe", "i", "saw", "think", "fish", "looked", "like", "in", "on"]
-        var result: [Int: (String, Bool, Double)] = [:]
+        var result: [Int: (String, Bool, Bool, Double)] = [:]
         for item in found {
             let isPlain = item.range.allSatisfy { MarineVocabulary.lexicon[words[$0].1] != nil }
             let isWhole = words.indices.allSatisfy { item.range.contains($0) || ignorable.contains(words[$0].1) }
@@ -564,8 +601,10 @@ struct SpeciesEvidenceRanker: Sendable {
             let isLoose = item.range.count == 1 && !(item.range.lowerBound > 0 && ["a", "an", "the"].contains(words[item.range.lowerBound - 1].1))
             let isDecisive = isWhole || !isPlain && !isLoose
             for owner in item.owners where result[owner].map({ !$0.1 }) ?? true {
-                let names = isDecisive && index.describingNames[item.key]?.contains(owner) != true
-                result[owner] = (item.key, names, names ? 8 : item.range.count > 2 ? 2 : 0.5)
+                // "Brown ray" is a ray's name and also what anyone calls thirty others. It comes first, and stays open.
+                let isShared = weights.sharedNamesDescribe && isDecisive && index.plainNames[item.key]?.contains(owner) == true
+                let names = isDecisive && !isShared && index.describingNames[item.key]?.contains(owner) != true
+                result[owner] = (item.key, names, isShared, names ? 8 : isShared ? 3 : item.range.count > 2 ? 2 : 0.5)
             }
         }
         return result

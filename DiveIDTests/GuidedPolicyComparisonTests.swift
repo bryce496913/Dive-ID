@@ -17,6 +17,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static let policies: [String: @Sendable () -> EvidenceIdentificationEngine] = [
         "CC-007A": { EvidenceIdentificationEngine(refining: .cc007A) },
         "CC-007B": { EvidenceIdentificationEngine() },
+        "CC-007E": { var weights = EvidenceWeights.standard; weights.sharedNamesDescribe = false; return EvidenceIdentificationEngine(ranker: SpeciesEvidenceRanker(weights: weights), confidence: .cc007E) },
         // The current engine without the questions CC-007E added for sharks, rays and invertebrates.
         "old-questions": { var service = IdentificationRefinementService(); service.omitted = [.discShape, .tailLength, .tailMarks, .width, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .shellKind, .skin]; return EvidenceIdentificationEngine(refining: service) },
         // One part at a time, each added to CC-007A.
@@ -36,7 +37,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     static func engine(_ text: String) -> (@Sendable () -> EvidenceIdentificationEngine)? {
         if let known = policies[text] { return known }
         guard let colon = text.firstIndex(of: ":") else { return nil }
-        var service = IdentificationRefinementService(), weights = EvidenceWeights.standard
+        var service = IdentificationRefinementService(), weights = EvidenceWeights.standard, rules = ConfidenceRules.standard
         for pair in text[text.index(after: colon)...].split(separator: ";") {
             let parts = pair.split(separator: "=")
             guard parts.count == 2, let value = Double(parts[1]) else { return nil }
@@ -65,11 +66,18 @@ final class GuidedPolicyComparisonTests: XCTestCase {
             // One of these per run: kept totals don't know the weights they were made with.
             case "renown": weights.renown = value
             case "familiarity": weights.familiarity = value
+            // Match strengths alone: "e=1" for the rules before CC-007F, then one at a time.
+            case "e": if value > 0 { rules = .cc007E; weights.sharedNamesDescribe = false }
+            case "shared": weights.sharedNamesDescribe = value > 0
+            case "lead": rules.lead = value
+            case "names": rules.ignoresNames = value > 0
+            case "checked": rules.ignoresUnconfirmed = value > 0
             default: return nil
             }
         }
+        let confidence = rules
         let chosen = service, ranker = SpeciesEvidenceRanker(weights: weights)
-        return { EvidenceIdentificationEngine(ranker: ranker, refining: chosen) }
+        return { EvidenceIdentificationEngine(ranker: ranker, refining: chosen, confidence: confidence) }
     }
 
     func testComparePolicies() async throws {
@@ -127,6 +135,8 @@ final class GuidedPolicyComparisonTests: XCTestCase {
         case "check": return try written("GuidedCheck.v2", isFrozen: true)
         case "others-check": return try written("GuidedOthersCheck.v1", isFrozen: true)
         case "catalogue-development", "catalogue-check", "catalogue-check-2": return catalogue(name, pack: pack)
+        // Every ray and skate once in each, with different things forgotten and mistaken (CC-007F).
+        case "catalogue-rays", "catalogue-rays-2", "catalogue-rays-3": return Array(catalogue(name, only: "ray", pack: pack).prefix(1))
         default: XCTFail("no suite \(name)"); return []
         }
     }
@@ -135,12 +145,12 @@ final class GuidedPolicyComparisonTests: XCTestCase {
     /// record and answers from the rest. The simulated diver forgets as often as `memorability` says and
     /// is wrong one time in ten. In the second suite the app has only the species' records, while the
     /// diver still knows what the evidence beside them says: the right species is thinly recorded.
-    static func catalogue(_ name: String, pack: OfflineIdentificationPack) -> [Suite] {
+    static func catalogue(_ name: String, only group: String? = nil, pack: OfflineIdentificationPack) -> [Suite] {
         let index = SpeciesProfileIndex(pack: pack)
         func chance(_ parts: String...) -> Double { Double(StableDigest.fnv1a64Hex(Data(([name] + parts).joined(separator: "|").utf8)).suffix(6).reduce(0) { $0 * 16 + Int(String($1), radix: 16)! }) / Double(1 << 24) }
         let chosen = index.profiles.indices.map { ($0, chance("pick", index.profiles[$0].id.uuidString)) }.sorted { $0.1 < $1.1 }.map(\.0)
         var sessions: [(scenario: Evaluation.Scenario, truth: [String: [String]])] = [], used = Set<UUID>()
-        for position in chosen where sessions.count < 150 {
+        for position in chosen where sessions.count < 150 && group.map(index.profiles[position].groups.contains) ?? true {
             let profile = index.profiles[position], id = profile.id.uuidString
             var truth: [String: [String]] = [:], wrong: [String: [String]] = [:], known: [String] = []
             for topic in RefinementTopic.allCases {
@@ -176,6 +186,14 @@ final class GuidedPolicyComparisonTests: XCTestCase {
                     "meanReciprocalRank": three(targeted.reduce(0) { $0 + (position($1) > 0 ? 1 / Double(position($1)) : 0) } / count)]
         }
         func isHigh(_ confidence: Double, _ rank: Int?) -> Bool { confidence >= IdentificationEngineEvaluationTests.highConfidence && rank != 1 }
+        /// Good and strong matches at the top, right and wrong. A wrong one counts also where the catalogue has no such animal.
+        func matches(_ confidence: (Evaluation.Outcome) -> Double, _ rank: (Evaluation.Outcome) -> Int?) -> [String: Int] {
+            outcomes.reduce(into: ["rightGood": 0, "rightStrong": 0, "wrongGood": 0, "wrongStrong": 0]) { found, outcome in
+                let value = confidence(outcome)
+                guard value >= IdentificationEngineEvaluationTests.highConfidence else { return }
+                found[(rank(outcome) == 1 && outcome.scenario.species != nil ? "right" : "wrong") + (value >= 0.85 ? "Strong" : "Good"), default: 0] += 1
+            }
+        }
         let outside = outcomes.filter { $0.scenario.species == nil }, turns = targeted.flatMap { outcome in outcome.turns.enumerated().map { (outcome, $0.offset, $0.element) } }
         let moves = turns.map { outcome, step, turn in log2(Double(max(1, step == 0 ? outcome.initialPosition : outcome.turns[step - 1].position))) - log2(Double(max(1, turn.position))) }
         let answered = turns.filter { $0.2.answer != AppCopy.notSure }.count
@@ -188,6 +206,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
                 "improved": targeted.filter { ($0.finalRank ?? 11) < ($0.initialRank ?? 11) }.count, "worsened": targeted.filter { ($0.finalRank ?? 11) > ($0.initialRank ?? 11) }.count,
                 "startedOutsideTen": targeted.filter { $0.initialRank == nil }.count, "recovered": targeted.filter { $0.initialRank == nil && $0.finalRank != nil }.count,
                 "wrongHighConfidenceInitial": targeted.filter { isHigh($0.initialConfidence, $0.initialRank) }.count, "wrongHighConfidenceRefined": targeted.filter { isHigh($0.finalConfidence, $0.finalRank) }.count,
+                "matchesInitial": matches(\.initialConfidence, \.initialRank), "matchesRefined": matches(\.finalConfidence, \.finalRank),
                 "abstained": outside.filter { $0.stop == RefinementStop.outsideCatalogue.rawValue && $0.finalRank == nil }.count, "outsideCatalogue": outside.count,
                 "questions": three(Double(turns.count) / count), "answered": three(Double(answered) / count), "helpfulAnswers": three(Double(moves.filter { $0 > 0.1 }.count) / count), "harmfulAnswers": three(Double(moves.filter { $0 < -0.1 }.count) / count),
                 "notSure": turns.count - answered, "askedWithLowCoverage": turns.filter { $0.2.known < 0.6 }.count, "bitsPerQuestion": three(moves.reduce(0, +) / Double(max(1, moves.count))),
@@ -199,7 +218,7 @@ final class GuidedPolicyComparisonTests: XCTestCase {
 
     private static func line(_ summary: [String: Any]) -> String {
         func places(_ key: String) -> String { let values = summary[key] as! [String: Any]; return ["top1", "top3", "top5", "top10", "within50"].map { "\(values[$0]!)" }.joined(separator: "/") + " mrr \(values["meanReciprocalRank"]!)" }
-        return "n\(summary["withASpecies"]!) \(places("initial")) → \(places("refined")) | up \(summary["improved"]!) down \(summary["worsened"]!) recovered \(summary["recovered"]!)/\(summary["startedOutsideTen"]!) wrongHigh \(summary["wrongHighConfidenceRefined"]!) | q \(summary["questions"]!) help \(summary["helpfulAnswers"]!) harm \(summary["harmfulAnswers"]!) unsure \(summary["notSure"]!) | \(summary["stops"]!) \((summary["milliseconds"] as! [String: Double])["median"]!) ms"
+        return "n\(summary["withASpecies"]!) \(places("initial")) → \(places("refined")) | up \(summary["improved"]!) down \(summary["worsened"]!) recovered \(summary["recovered"]!)/\(summary["startedOutsideTen"]!) wrongHigh \(summary["wrongHighConfidenceRefined"]!) matches \((summary["matchesRefined"] as! [String: Int]).sorted { $0.key < $1.key }.map { "\($0.key) \($0.value)" }.joined(separator: " ")) | q \(summary["questions"]!) help \(summary["helpfulAnswers"]!) harm \(summary["harmfulAnswers"]!) unsure \(summary["notSure"]!) | \(summary["stops"]!) \((summary["milliseconds"] as! [String: Double])["median"]!) ms"
     }
 
     private static func json(_ outcome: Evaluation.Outcome) -> [String: Any] {

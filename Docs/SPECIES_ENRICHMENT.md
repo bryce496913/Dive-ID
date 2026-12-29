@@ -23,6 +23,7 @@ species record. Written for whoever adds evidence next, including Codex.
 | `…/Languages.json` | In how many Wikipedias a species has an article: how widely it is known, never how it looks |
 | `Data/Identification/Research/<speciesID>.json` | Traits researched by hand, by Claude Code or Codex |
 | `…/IntegratedResearch.json` | Which research files the search may use |
+| `Data/Identification/Verification/ExcerptVerification.jsonl`, `Policy.json` | What came of every fact first seen in a search excerpt, and what the app may do with unconfirmed ones ([rules](#search-excerpts-are-leads)) |
 | `…/Register.jsonl` | One line per species: read or not, what was filled, missing or disputed |
 | `…/Distinctions.jsonl` | What tells look-alikes of one genus apart, and the pairs in `Data/Identification/ConfusedPairs.txt`. The app doesn't read it. [As a page](../Reports/Identification/LookAlikes.md) |
 | `Data/Identification/ColorResearchQueue.json` | Whose colours to research next. [What is known now](../Reports/Identification/ColorCoverage.md) |
@@ -79,10 +80,44 @@ belongs to, and a reading outside them is dropped. A white belly is kept as the 
 
 A research file names **one source per trait**: the page or excerpt it was seen in. Traits from the stored Wikipedia articles also give the characters they were read from.
 A page that could only be seen as a search excerpt gives a *low* confidence fact, which stays in the research file and out of the app until someone reads the page. Of 28 such facts
-checked against their page, 8 weren't there as written. 114 of CC-007E's wait like this. **510 older ones, in 138 files, are still in use** and need the same check.
+checked against their page, 8 weren't there as written. CC-007F then checked all of them, CC-007E's 114 and the 510 older ones: [next section](#search-excerpts-are-leads).
 
 [`group_audit.py`](../Tools/Identification/group_audit.py) counts what each animal group has on record and which similar species it tells apart:
 [the audit](../Reports/Identification/CC-007E/GroupAudit.md), [rays pair by pair](../Reports/Identification/CC-007E/RayDifferences.md).
+
+### Search excerpts are leads
+
+A search engine's excerpt can join two sentences, drop a "not", or come from the page of another species. It tells you which page to read. It is no evidence.
+
+A fact seen only in an excerpt goes into a research file as `low`, its source saying "read as a search excerpt", and stays out of the app. Then someone reads a page, and adds a row to
+[the register](../Data/Identification/Verification/ExcerptVerification.jsonl):
+
+| Outcome | Means | In the app |
+|---|---|---|
+| `SOURCE_CONFIRMED` | The page itself was read and says it. If another source differs, `note` says how | Yes |
+| `INDEPENDENTLY_CORROBORATED` | Another source that was read says it | Yes |
+| `PARTIALLY_SUPPORTED` | Part of it holds. `corrected` says which | The corrected fact |
+| `INCORRECT_EXTRACTION`, `WRONG_SPECIES`, `WRONG_VARIANT` | It says something else, or it is about another animal or form | No, or the corrected fact |
+| `CONFLICTING_EVIDENCE` | What was read contradicts it, and its own page couldn't be read or doesn't settle it | No |
+| `SOURCE_UNAVAILABLE`, `INSUFFICIENT_EVIDENCE`, `PENDING_HUMAN_REVIEW` | Nobody could settle it | Only if the app used it before CC-007F, and then as supporting evidence |
+
+- A row names the fact, the page or source that was read, how, and when. It belongs to exactly those words: change the fact and it needs a new row.
+- **An agent's check is not a person's review.** `humanReview` takes a named person and nothing else; no row has one yet.
+- **Supporting** means: helps to order species, never makes a match good or strong, and gives way to anything that was read. In `Enrichment.json` such facts are listed under `u`.
+- `Policy.json` decides about the unconfirmed ones: `supporting`, or `excluded`. Change the word, then `enrich.py build`. [D-CC-62](../coordination/DECISIONS.md) is the owner's.
+
+```sh
+python3 Tools/Identification/verification.py status
+```
+
+```sh
+python3 Tools/Identification/verification.py queue
+```
+
+`queue` lists what to read next, the sites with most first. Where every observation comes from: `evidence_audit.py --out FOLDER`.
+
+**What is refused when evidence comes in** (`enrich.py validate`): no source, or one nobody could find; the same source twice; an address or article about another catalogue species;
+a fact for a form the source doesn't mean; an excerpt fact without a row, or dated after CC-007F and not `low`; an excerpt confirmed by an excerpt; an approval without a person's name.
 
 ### How the parts of a colour are kept
 
@@ -110,6 +145,7 @@ for themselves; `listed` is a colour of no stated part, and counts for less. No 
 - Turn an edge into a whole fin, or a spot into a coloured part.
 - Use statements about preserved specimens, other species, some individuals only, or breeding,
   night and mood colours. The register counts what was left out for each species.
+- Take a place or a habit from a sentence that denies it ("absent from seagrass"), says it of others ("feeds on schooling fishes"), or is about eggs, larvae or trade ("sand paper").
 - Read an illustration. Nothing made by an artist or a generator is ever a source.
 
 ## Commands

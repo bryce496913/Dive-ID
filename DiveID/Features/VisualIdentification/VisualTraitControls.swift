@@ -114,6 +114,12 @@ struct VisualTraitSection<Content: View>: View {
     let toggle: () -> Void
     @ViewBuilder let content: () -> Content
 
+    /// Apart from the view, so the compiler never has to work it out together with the modifiers.
+    private var spokenState: String {
+        let state = isExpanded ? "Open" : "Closed"
+        return chosen.isEmpty ? state : "\(state). Chosen: \(chosen.joined(separator: ", "))"
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: AppTheme.Spacing.m) {
             Button(action: toggle) {
@@ -135,7 +141,7 @@ struct VisualTraitSection<Content: View>: View {
             .accessibilityElement(children: .ignore)
             .accessibilityAddTraits([.isHeader, .isButton])
             .accessibilityLabel(title)
-            .accessibilityValue((isExpanded ? "Open" : "Closed") + (chosen.isEmpty ? "" : ". Chosen: " + chosen.joined(separator: ", ")))
+            .accessibilityValue(spokenState)
             .accessibilityAction { toggle() }
             .accessibilityIdentifier("visualSection_\(identifier)")
             if isExpanded {

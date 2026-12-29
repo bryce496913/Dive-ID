@@ -9,13 +9,16 @@ enum TraitSource: String, Codable, Sendable, Comparable {
     case recordText
     /// A located statement of a source, added beside the record (`SpeciesEnrichment`).
     case supplement
+    /// The same, where nobody could compare the statement with the page it was found on
+    /// (`Data/Identification/Verification`). It helps to rank and never makes a match look sure.
+    case unconfirmed
     /// A colour or marking in the species' own name ("Yellowtail …").
     case nameDerived
     /// General knowledge of the family or genus (`MarineGroups`), not reviewed per species.
     case groupKnowledge
 
     var trust: Double {
-        switch self { case .recordField, .recordText: 1; case .supplement: 0.95; case .nameDerived: 0.9; case .groupKnowledge: 0.6 }
+        switch self { case .recordField, .recordText: 1; case .supplement, .unconfirmed: 0.95; case .nameDerived: 0.9; case .groupKnowledge: 0.6 }
     }
     static func < (a: TraitSource, b: TraitSource) -> Bool { a.trust < b.trust }
 }
@@ -23,7 +26,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 4
+    static let version = 5
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -47,6 +50,8 @@ struct SpeciesIdentificationProfile: Sendable {
         /// The colours of the body itself, where a source tells them from those of the parts and
         /// markings; empty is unknown. The rest of `colors` is then somewhere else on the animal.
         var bodyColors: ColorSet = []
+        /// Colours of the whole animal that rest only on statements nobody could check.
+        var unconfirmedColors: ColorSet = []
         var regional: [RegionalColor] = []
         var patterns: [Pattern] = []
         var hasColors: Bool { !colors.isEmpty }
@@ -62,6 +67,8 @@ struct SpeciesIdentificationProfile: Sendable {
     var groupShapes: Set<ShapeClass> = []
     var features = FeatureSet()
     var nameFeatures = FeatureSet()
+    /// The ones in `features` that rest only on statements nobody could check.
+    var unconfirmedFeatures = FeatureSet()
     var groupFeatures = FeatureSet()
     /// Group features every member has.
     var definingFeatures = FeatureSet()
@@ -99,6 +106,10 @@ struct SpeciesProfileIndex: Sendable {
     /// Lesser names that only say a colour and a kind of animal ("Grey shark" for the spot-tail shark),
     /// with the species they were given to. Whoever writes one is describing, so it doesn't name.
     let describingNames: [String: Set<Int>]
+    /// Main names that only say one colour or marking and a kind of animal, where at least
+    /// `sharedDescription` others of that kind could be described the same way: "Brown ray". Someone who
+    /// writes that and nothing else may mean the name or any of them.
+    let plainNames: [String: Set<Int>]
     /// Common words of names, by first letter, for spelling correction.
     let nameWords: [Character: [[UInt8]]]
     let nameWordOwners: [String: [Int]]
@@ -115,10 +126,39 @@ struct SpeciesProfileIndex: Sendable {
     /// Natural logarithms of the recorded maximum sizes.
     let logSizes: [Double]
 
+    static let sharedDescription = 3
+    private static let markingWords: [String: PatternKind] = ["spotted": .spots, "striped": .stripes, "banded": .stripes]
+
+    /// One everyday word for a colour or marking and a kind of animal. "Copper shark" and "blue-spotted
+    /// stingray" say more than a passing description would.
+    private static func isPlain(_ words: [Substring]) -> Bool {
+        // "Black sea urchin", not "Red Sea parrotfish".
+        let isSeaAnimal = words.dropLast().last == "sea" && MarineGroups.all.contains { $0.words.contains("sea \(words.last ?? "")") }
+        let said = words.dropLast(isSeaAnimal ? 2 : 1)
+        return said.count == 1 && (markingWords[String(said[0])] != nil || said[0] == "dark" || MarineColor.allCases.contains { $0.name == said[0] })
+    }
+
+    /// How many others of the kind a name ends with have its colours or markings, or no colour on record.
+    private static func alsoDescribed(by words: [Substring], except owner: Int, _ profiles: [SpeciesIdentificationProfile]) -> Int {
+        let kinds = Set((MarineVocabulary.lexicon[String(words.last ?? "")] ?? []).compactMap { if case .group(let id) = $0 { id } else { nil } })
+        // The "Blue goby" that is a dartfish: its name doesn't describe it, so it can only be meant as a name.
+        guard kinds.isEmpty || !kinds.isDisjoint(with: profiles[owner].groups) else { return 0 }
+        let colors = words.dropLast().compactMap { word in (MarineVocabulary.lexicon[String(word)] ?? []).lazy.compactMap { if case .color(let color) = $0 { color } else { nil } }.first }
+        let markings = words.dropLast().compactMap { markingWords[String($0)] }
+        return profiles.indices.filter { index in
+            let profile = profiles[index]
+            guard index != owner, kinds.isEmpty || !kinds.isDisjoint(with: profile.groups) else { return false }
+            let isUnknown = markings.isEmpty && profile.appearances.allSatisfy { !$0.hasColors && $0.regional.isEmpty }
+            return isUnknown || profile.appearances.contains { look in
+                colors.allSatisfy { color in color.fit(look.colors) >= 0.8 } && markings.allSatisfy { kind in look.patterns.contains { $0.kind == kind } }
+            }
+        }.count
+    }
+
     private static func onlyDescribes(_ words: [Substring]) -> Bool {
         guard words.count > 1 else { return false }
         return words.enumerated().allSatisfy { offset, word in
-            if offset < words.count - 1, ["spotted", "striped", "banded"].contains(word) { return true }
+            if offset < words.count - 1, markingWords[String(word)] != nil || word == "sea" && offset == words.count - 2 { return true }
             return (MarineVocabulary.lexicon[String(word)] ?? []).contains { concept in
                 switch concept {
                 case .color: offset < words.count - 1
@@ -135,7 +175,7 @@ struct SpeciesProfileIndex: Sendable {
         profiles = built
         positions = Dictionary(built.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
 
-        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>(), describing: [String: Set<Int>] = [:]
+        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>(), describing: [String: Set<Int>] = [:], plain: [String: Set<Int>] = [:]
         for (index, record) in pack.profiles.enumerated() {
             let isGroupName = { (name: String) in pack.groupNames.contains(LocalObservationParser.normalize(name)) }
             var own = Set<String>(), words = Set<String>()
@@ -154,10 +194,12 @@ struct SpeciesProfileIndex: Sendable {
             }
             // Also listed as an alias, in other letters: it is still the name.
             describing[LocalObservationParser.normalize(record.commonName)]?.remove(index)
+            let main = DescriptionNormalizer.tokens(record.commonName).filter(\.isWord).flatMap { MarineObservationParser.compound($0.word) ?? [$0.word] }.map { Substring($0) }
+            if Self.isPlain(main), Self.onlyDescribes(main), Self.alsoDescribed(by: main, except: index, built) >= Self.sharedDescription { plain[main.joined(separator: " "), default: []].insert(index) }
             for key in own { names[key, default: []].append(index) }
             for word in words where word.count > 2 { owners[word, default: []].append(index) }
         }
-        self.names = names; describingNames = describing; nameWordOwners = owners; knownWords = known
+        self.names = names; describingNames = describing; plainNames = plain; nameWordOwners = owners; knownWords = known
         nameWords = Dictionary(grouping: known.filter { $0.count >= 6 && $0.allSatisfy(\.isLetter) }.sorted()) { $0.first! }.mapValues { $0.map { Array($0.utf8) } }
 
         let count = Double(max(built.count, 1))
@@ -301,10 +343,16 @@ final class SpeciesProfileBuilder {
         profile.habitats.formUnion(form.habitats); profile.behaviors.formUnion(form.behaviors)
         let stage: SpeciesLifeStage?
         if form.form == "main" { stage = nil } else if let known = SpeciesLifeStage(rawValue: form.form) { stage = known } else { return }
-        let colors = form.colors.compactMap(SpeciesEnrichment.color), patterns = form.patterns.compactMap(SpeciesEnrichment.pattern)
+        let colors = form.colors.compactMap { text -> SpeciesEnrichment.ColorFact? in
+            var fact = SpeciesEnrichment.color(text)
+            fact?.isUnconfirmed = form.unconfirmed.contains(text)
+            return fact
+        }
+        let patterns = form.patterns.compactMap { SpeciesEnrichment.pattern($0, source: form.unconfirmed.contains($0) ? .unconfirmed : .supplement) }
         if stage == nil {
             for feature in form.features {
                 guard let known = SpeciesEnrichment.features[feature] else { continue }
+                if form.unconfirmed.contains(feature), !profile.features.contains(FeatureSet(known)) { profile.unconfirmedFeatures.insert(FeatureSet(known)) }
                 profile.features.insert(FeatureSet(known))
                 if Self.tailShapes.contains(known) { profile.knowsTailShape = true; if known == .squareTail { profile.tailIsDoubtful = false } }
             }
@@ -383,20 +431,24 @@ private extension SpeciesIdentificationProfile.Appearance {
     mutating func add(colors facts: [SpeciesEnrichment.ColorFact], patterns added: [SpeciesIdentificationProfile.Pattern], superseded: [SpeciesEnrichment.ColorFact]) {
         regional.removeAll { fact in fact.source == .recordText && !fact.isEdge && superseded.contains { $0.region == fact.region && $0.colors == fact.colors } }
         let isUnknown = !hasColors
+        var checked = colors
         var body = ColorSet(), upper = ColorSet(), all = ColorSet()
         for fact in facts {
+            if !fact.isUnconfirmed { checked.formUnion(fact.colors) }
             switch fact.region {
             case nil: all.formUnion(fact.colors)
             case .body? where !fact.isEdge: body.formUnion(fact.colors)
             case let region?:
-                regional.append(.init(region: region, colors: fact.colors, isEdge: fact.isEdge, source: .supplement))
+                regional.append(.init(region: region, colors: fact.colors, isEdge: fact.isEdge, source: fact.isUnconfirmed ? .unconfirmed : .supplement))
                 if [.back, .side].contains(region) { upper.formUnion(fact.colors) }
                 if isUnknown, ![.eye, .mouth].contains(region) { all.formUnion(fact.colors) }
             }
         }
         patterns += added
+        for pattern in added where pattern.source != .unconfirmed { checked.formUnion(pattern.colors) }
         if isUnknown { all.formUnion(added.reduce(into: ColorSet()) { $0.formUnion($1.colors) }) }
         bodyColors = body.isEmpty ? upper : body
         colors.formUnion(all.union(bodyColors))
+        unconfirmedColors = colors.subtracting(checked)
     }
 }

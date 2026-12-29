@@ -174,13 +174,13 @@
               "rank" : 1
             },
             {
-              "answer" : "Alone",
-              "question" : "Was it alone?",
+              "answer" : "On the reef",
+              "question" : "Where was it?",
               "rank" : 1
             },
             {
-              "answer" : "On the reef",
-              "question" : "Where was it?",
+              "answer" : "Alone",
+              "question" : "Was it alone?",
               "rank" : 1
             }
           ],
@@ -214,7 +214,7 @@
           "id" : "d03",
           "initial" : [
             {
-              "confidence" : 0.5,
+              "confidence" : 0.51,
               "name" : "Yellow boxfish",
               "scientificName" : "Ostracion cubicum"
             },
@@ -405,11 +405,6 @@
               "answer" : "Not sure",
               "question" : "What shape was the end of its tail?",
               "rank" : 1
-            },
-            {
-              "answer" : "On the reef",
-              "question" : "Where was it?",
-              "rank" : 1
             }
           ],
           "chosen" : [
@@ -425,7 +420,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.66,
+              "confidence" : 0.65,
               "name" : "Humphead wrasse",
               "scientificName" : "Cheilinus undulatus"
             },
@@ -709,13 +704,13 @@
               "rank" : 1
             },
             {
-              "answer" : "Four to six",
-              "question" : "About how many stripes were there?",
-              "rank" : 3
-            },
-            {
               "answer" : "Tall or round from the side",
               "question" : "What shape was its body?",
+              "rank" : 1
+            },
+            {
+              "answer" : "Four to six",
+              "question" : "About how many stripes were there?",
               "rank" : 2
             },
             {
@@ -889,17 +884,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Pacific double-saddle butterflyfish",
               "scientificName" : "Chaetodon ulietensis"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Knife razorfish",
               "scientificName" : "Cymolutes praetextatus"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Blackspot sergeant",
               "scientificName" : "Abudefduf sordidus"
             }
@@ -908,17 +903,17 @@
           "id" : "d12",
           "initial" : [
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Pacific double-saddle butterflyfish",
               "scientificName" : "Chaetodon ulietensis"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Knife razorfish",
               "scientificName" : "Cymolutes praetextatus"
             },
             {
-              "confidence" : 0.52,
+              "confidence" : 0.51,
               "name" : "Blackspot sergeant",
               "scientificName" : "Abudefduf sordidus"
             }
@@ -1035,8 +1030,8 @@
               "rank" : 1
             },
             {
-              "answer" : "Hand to forearm length",
-              "question" : "About how long was it?",
+              "answer" : "Not sure",
+              "question" : "What colour were its fins?",
               "rank" : 1
             }
           ],
@@ -1049,17 +1044,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.44,
+              "confidence" : 0.38,
               "name" : "Lined surgeonfish",
               "scientificName" : "Acanthurus lineatus"
             },
             {
-              "confidence" : 0.39,
+              "confidence" : 0.33,
               "name" : "Bluering angelfish",
               "scientificName" : "Pomacanthus annularis"
             },
             {
-              "confidence" : 0.39,
+              "confidence" : 0.33,
               "name" : "Emperor angelfish",
               "scientificName" : "Pomacanthus imperator"
             }
@@ -1335,18 +1330,18 @@
               "question" : "What shape was its body?"
             },
             {
+              "answer" : "Hand to forearm length",
+              "question" : "About how long was it?",
+              "rank" : 9
+            },
+            {
               "answer" : "Four to six",
               "question" : "About how many stripes were there?",
-              "rank" : 3
+              "rank" : 2
             },
             {
               "answer" : "Not sure",
               "question" : "What colour was its head?",
-              "rank" : 3
-            },
-            {
-              "answer" : "Hand to forearm length",
-              "question" : "About how long was it?",
               "rank" : 2
             }
           ],
@@ -1459,14 +1454,14 @@
               "scientificName" : "Chelmon rostratus"
             },
             {
-              "confidence" : 0.32,
-              "name" : "Tarry hogfish",
-              "scientificName" : "Bodianus bilunulatus"
+              "confidence" : 0.34,
+              "name" : "Pastel ringwrasse",
+              "scientificName" : "Hologymnosus doliatus"
             },
             {
               "confidence" : 0.32,
-              "name" : "Pastel ringwrasse",
-              "scientificName" : "Hologymnosus doliatus"
+              "name" : "Banded butterflyfish",
+              "scientificName" : "Chaetodon striatus"
             }
           ],
           "stop" : "five questions",
@@ -1482,16 +1477,16 @@
               "question" : "What colour was its tail?"
             },
             {
-              "answer" : "Not sure",
-              "question" : "About how many stripes were there?"
-            },
-            {
               "answer" : "Tall or round from the side",
               "question" : "What shape was its body?"
             },
             {
               "answer" : "Hand to forearm length",
               "question" : "About how long was it?"
+            },
+            {
+              "answer" : "Not sure",
+              "question" : "About how many stripes were there?"
             },
             {
               "answer" : "Not sure",
@@ -2807,7 +2802,7 @@
           "id" : "d37",
           "initial" : [
             {
-              "confidence" : 0.63,
+              "confidence" : 0.62,
               "name" : "Piked dogfish",
               "scientificName" : "Squalus acanthias"
             },
@@ -3015,7 +3010,7 @@
           ],
           "final" : [
             {
-              "confidence" : 0.63,
+              "confidence" : 0.62,
               "name" : "Whitetip reef shark",
               "scientificName" : "Triaenodon obesus"
             },
@@ -3113,7 +3108,7 @@
           "id" : "d41",
           "initial" : [
             {
-              "confidence" : 0.64,
+              "confidence" : 0.62,
               "name" : "Tawny nurse shark",
               "scientificName" : "Nebrius ferrugineus"
             },
@@ -3299,7 +3294,7 @@
             },
             {
               "answer" : "Not sure",
-              "question" : "What shape was its body from above?",
+              "question" : "About how wide was it, from wing tip to wing tip?",
               "rank" : 1
             },
             {
@@ -4451,17 +4446,17 @@
           ],
           "final" : [
             {
-              "confidence" : 0.53,
-              "name" : "Longfin inshore squid",
-              "scientificName" : "Doryteuthis pealeii"
-            },
-            {
-              "confidence" : 0.45,
+              "confidence" : 0.47,
               "name" : "European squid",
               "scientificName" : "Loligo vulgaris"
             },
             {
-              "confidence" : 0.45,
+              "confidence" : 0.47,
+              "name" : "Longfin inshore squid",
+              "scientificName" : "Doryteuthis pealeii"
+            },
+            {
+              "confidence" : 0.47,
               "name" : "Mitre squid",
               "scientificName" : "Uroteuthis chinensis"
             }
@@ -4774,14 +4769,14 @@
               "scientificName" : "Paracentrotus lividus"
             },
             {
-              "confidence" : 0.32,
-              "name" : "Chilean sea urchin",
-              "scientificName" : "Loxechinus albus"
+              "confidence" : 0.27,
+              "name" : "Prickly redfish",
+              "scientificName" : "Thelenota ananas"
             },
             {
-              "confidence" : 0.32,
-              "name" : "Northern sea urchin",
-              "scientificName" : "Strongylocentrotus droebachiensis"
+              "confidence" : 0.27,
+              "name" : "Red Sea urchin",
+              "scientificName" : "Mesocentrotus franciscanus"
             }
           ],
           "id" : "d66",
@@ -4802,7 +4797,7 @@
               "scientificName" : "Acanthurus lineatus"
             }
           ],
-          "stop" : "nothing left to ask",
+          "stop" : "five questions",
           "tags" : [
             "urchin"
           ]
@@ -4918,13 +4913,13 @@
               "rank" : 2
             },
             {
-              "answer" : "Forked",
-              "question" : "What shape was the end of its tail?",
-              "rank" : 1
-            },
-            {
               "answer" : "On the reef",
               "question" : "Where was it?",
+              "rank" : 2
+            },
+            {
+              "answer" : "Forked",
+              "question" : "What shape was the end of its tail?",
               "rank" : 1
             }
           ],
@@ -4969,8 +4964,8 @@
             },
             {
               "confidence" : 0.26,
-              "name" : "Bluestreak cleaner wrasse",
-              "scientificName" : "Labroides dimidiatus"
+              "name" : "Black-axil chromis",
+              "scientificName" : "Chromis atripectoralis"
             }
           ],
           "initialRank" : 2,
@@ -5394,7 +5389,7 @@
           0,
           0
         ],
-        "questions" : 291,
+        "questions" : 290,
         "reciprocal" : [
           37.38015873015873,
           43.84444444444445
@@ -5438,7 +5433,7 @@
             0,
             0
           ],
-          "questions" : 55,
+          "questions" : 54,
           "reciprocal" : [
             8.5,
             9.2
@@ -5782,7 +5777,7 @@
             0,
             0
           ],
-          "questions" : 162,
+          "questions" : 161,
           "reciprocal" : [
             20.346825396825395,
             24.394444444444446
@@ -6002,7 +5997,7 @@
           0,
           0
         ],
-        "questions" : 194,
+        "questions" : 195,
         "reciprocal" : [
           28.10833333333333,
           30.909523809523805

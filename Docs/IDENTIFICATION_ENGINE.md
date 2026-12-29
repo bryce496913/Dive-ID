@@ -173,6 +173,21 @@ An outline that whole families share, and "flat", never count as telling, so the
 | Insufficient information | Too little said: "fish", "blue", "something swimming" | Asks for one more detail |
 | No supported match | Nothing fits, or an animal the catalogue doesn't have | Says so |
 
+**A good or strong match also needs a clear lead** (CC-007F): what the diver described must fit the first species at least 0.3 better than each of its twelve closest
+rivals. Otherwise it stays *possible*, whatever else speaks for it. The lead counts only what was described and compared. It leaves out:
+
+- **a name made of common words.** "Black sea urchin" is one urchin's name and also what anyone would call five others;
+- **a trait only a species' name gives,** when the rivals' records are silent about it. Silence isn't a difference;
+- **how widely a species is known, and the wording of its record.** They order species that fit equally and say nothing about this animal;
+- **facts nobody has confirmed** ([unconfirmed excerpts](SPECIES_ENRICHMENT.md#search-excerpts-are-leads)), for or against.
+
+**A name anyone would use for others is a description.** "Brown ray" is one ray's name, and 39 other rays are brown. A main name that says one plain colour or marking and the kind of animal,
+where at least three others of that kind could be called the same, no longer counts as naming a species (151 names). Typed alone it still comes first, as a *possible* match, with the others the words fit and a question.
+"Whale shark", "Copper shark" and "Blue-spotted stingray" are names as before.
+
+One clue said three ways counts once, a trait nobody recorded is never a contradiction, and a full record gets nothing for being full. The rules change no species' place in the list.
+They are in `ConfidenceRules`; [how they were chosen and what was dropped](../Reports/Identification/CC-007F.md#confidence).
+
 The number behind a match orders results and picks its label. **It is not a probability,** and
 none is shown.
 
@@ -206,7 +221,7 @@ The engine before this one, kept as the fallback, doesn't read choices, and noth
 
 ## Results
 
-**Newest figures: [CC-007E](../Reports/Identification/CC-007E.md)**, with sharks, rays and invertebrates; [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
+**Newest figures: [CC-007F](../Reports/Identification/CC-007F.md)**, with checked evidence and stricter matches; [CC-007E](../Reports/Identification/CC-007E.md) added sharks, rays and invertebrates, and [CC-007D](../Reports/Identification/CC-007D.md) added colours by body part. Right species first in 77 of 90
 development, 96 of 125 tuning and 53 of 68 check descriptions, and in the first ten in 88, 116 and 65. The sections below are the earlier passes.
 
 ### CC-006: the same engine with evidence beside the records

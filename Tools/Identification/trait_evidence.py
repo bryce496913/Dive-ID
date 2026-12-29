@@ -10,11 +10,14 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 HERE = Path(__file__).resolve().parent
 SCHEMA = json.loads((HERE / "trait-evidence.schema.json").read_text())
 CATALOGUE = HERE.parents[1] / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
 AGENTS = re.compile(r"\b(codex|claude|chatgpt|gpt|openai|anthropic|agent|bot|ai)\b", re.I)
+# Older files call some excerpts "high"; what became of each is in ExcerptVerification.jsonl.
+EXCERPTS_COUNT_FOR_NOTHING_SINCE = "2026-12-29"
 TYPES = {"object": dict, "array": list, "string": str, "null": type(None)}
 
 
@@ -53,6 +56,18 @@ def shape_errors(value, schema, at="file"):
     return found
 
 
+def is_excerpt(source):
+    return "excerpt" in (source["citation"] + " " + (source.get("statement") or "")).lower()
+
+
+def other_species(url, name, names):
+    """The other catalogue species an address is about, or None."""
+    words = re.findall(r"[A-Za-z]+", unquote(url or "").split("//")[-1])
+    lower = {n.lower(): n for n in names}
+    found = {lower[pair] for pair in (" ".join(p).lower() for p in zip(words, words[1:])) if pair in lower}
+    return sorted(found)[0] if found and name not in found else None
+
+
 def errors(evidence, names):
     """`names` maps species IDs to scientific names."""
     found = shape_errors(evidence, SCHEMA)
@@ -70,6 +85,18 @@ def errors(evidence, names):
         if key in seen:
             found.append(f"{at}: the same trait twice")
         seen.add(key)
+        addresses = [s["url"] or s["citation"].strip().lower() for s in trait["sources"]]
+        if len(set(addresses)) < len(addresses):
+            found.append(f"{at}.sources: the same source twice is one source")
+        for n_source, source in enumerate(trait["sources"]):
+            other = other_species(source["url"], evidence["scientificName"], names.values())
+            if other:
+                found.append(f"{at}.sources[{n_source}]: its address is about {other}")
+            if source["url"] is None and trait["value"] and not re.search(r"\d|^EXAMPLE", source["citation"]):
+                found.append(f"{at}.sources[{n_source}]: no address, year or page: nobody can find it")
+        leads = [s for s in trait["sources"] if is_excerpt(s)]
+        if trait["confidence"] != "low" and len(leads) == len(trait["sources"]) and max(s["accessedDate"] for s in leads) >= EXCERPTS_COUNT_FOR_NOTHING_SINCE:
+            found.append(f"{at}.confidence: seen only in a search excerpt, which is a lead: low until its page is read")
         if trait["confidence"] == "high" and len({s["citation"].strip().lower() for s in trait["sources"]}) < 2:
             found.append(f"{at}.confidence: high needs two independent sources")
         if review["status"] == "unreviewed" and (review["reviewer"] or review["date"]):

@@ -54,6 +54,8 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
     var store = SpeciesProfileIndexStore.shared
     /// How questions are chosen and answers weighed.
     var refining = IdentificationRefinementService()
+    /// What a good or strong match may rest on.
+    var confidence = ConfidenceRules.standard
     /// The best text matches that count. The next one counts for nothing, though the last of these
     /// often has more than half of what the best has.
     static let wordingLimit = 50
@@ -99,6 +101,8 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         var compared: [SpeciesEvidence] = []
         /// The description names one species.
         var isNamed = false
+        /// What the leader's lead rests on.
+        var standing: LeaderStanding? = nil
     }
 
     /// `reading` replaces what is read from the description, when later answers add to it.
@@ -147,9 +151,11 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let isDisputed = parsed.conflicts.contains { !$0.isSettled }
         var previous = 1.0
         let totals = shown.map(\.total), group = Self.sharedGroup(shown, index)
+        let standing = first.namesSpecies ? nil : confidence.standing(first, among: Array(supported.prefix(confidence.rivals + 1)), parsed, ranker, index)
         let results = shown.enumerated().map { position, item -> DescriptionSearchCandidate in
             let record = pack.profiles[item.index]
-            let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive, isDisputed: isDisputed)
+            let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive, isDisputed: isDisputed,
+                                                                   rules: confidence, standing: position == 0 ? standing : nil)
             // Never more confident than the result above it.
             previous = min(previous, own)
             var evidence = IdentificationExplanationBuilder.evidence(item)
@@ -162,7 +168,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
                 matchedAppearanceVariant: index.profiles[item.index].appearances[item.appearance].variant, evidence: evidence)
         }
         let outcome = Self.outcome(results, shown, group)
-        return Trace(result: answer(outcome, results, ranked.map { index.profiles[$0.index].id }, group: group?.plural), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count, compared: ranked, isNamed: decisive == 1)
+        return Trace(result: answer(outcome, results, ranked.map { index.profiles[$0.index].id }, group: group?.plural), parsed: parsed, information: information, ranked: ranked, candidateCount: ranked.count, compared: ranked, isNamed: decisive == 1, standing: standing)
     }
 
     /// The narrowest group the leading results share.

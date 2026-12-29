@@ -1,5 +1,230 @@
 # Test Dive ID on your iPhone
 
+One plan for everything built up to CC-007F. It needs no source code. **No results are recorded yet:** none of this has been
+built in Xcode or run on a phone by an agent.
+
+| Plan | What | Time |
+|---|---|---|
+| [**Smoke test**](#smoke-test) | T01 to T20. Is the app sound enough to go on? If one fails, stop and send it to Claude Code | About 35 minutes |
+| [**Extended test**](#extended-test) | T21 to T85, in fourteen phases, A to N. Do the phases in any order after A, over several days if you like | About four hours |
+| [Reference lists](#reference-lists) | The lists from earlier passes: pilot pictures, and 89 example animals to judge. The plan sends you there when needed | |
+
+You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 100 MB free.
+
+## Before you start
+
+1. **Your dive log is real.** The Debug app uses the same storage as a Dive ID you installed before from Xcode. If it is on the phone already: Dive Log > Export > JSON > Share > Save to Files.
+2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007F.md).
+3. Copy the [results form](#results-form) into a note.
+4. Take a screenshot where you see 📷, and of anything that looks wrong.
+5. Use the region **Global** unless a test says otherwise.
+
+**What counts as a fault:** a crash, a stuck spinner, something cut off, lost data, or a **wrong animal shown as a good or strong match**. A right animal in fourth
+place is not a fault: write it down as a weak result. The app identifies by comparing records, and says "possible" most of the time on purpose.
+
+## Smoke test
+
+| ID | Phase | Do this | Expected |
+|---|---|---|---|
+| **T01** | A | Open `DiveID.xcodeproj`, scheme **DiveID**, your iPhone. Press Command-B | "Build Succeeded". If not, copy the **first** red error, whole, and stop |
+| **T02** | A | Press Run 📷 | Home appears within a few seconds: Describe What You Saw, Build a Visual Description, Identify From Photo, Dive Log, Field Guide, Browse All Species. A diagnostics strip at the bottom is normal in Debug |
+| **T03** | B | Browse All Species. Filter by "whale shark". Open it | One row, then its page with name, scientific name and text |
+| **T04** | C | Describe What You Saw > "red and white striped fish with long venomous spines" > Find Matches 📷 | Red Lionfish is first, and each match says why |
+| **T05** | C | Search "blue fish" | "Not enough to go on yet" and a question. No list of blue fish |
+| **T06** | C | Search "Amphiprion ocellaris" | One match, Clown anemonefish, and no question |
+| **T07** | D | Search "yellow fish with stripes". Answer one question 📷 | The list below updates by itself. The next question appears |
+| **T08** | D | Tap **Not sure** | The matches don't change. Another question, or the questions stop |
+| **T09** | E | Home > Build a Visual Description. Choose Fish, then Yellow. Tap **View Possible Matches** 📷 | Ticks on both, names in the bar at the bottom, then matches with your choices above them |
+| **T10** | F | Search "blue fish with yellow tail", then "yellow fish with blue tail" | Two different lists |
+| **T11** | G | Search "Brown ray with bright blue spots" | Ribbontail stingray first, as a possible match |
+| **T12** | H | Search "ray with two dark eye-like spots, one on each wing" 📷 | Possible matches only. **No good or strong match** |
+| **T13** | H | Search "big ray with pointed wings, dark back covered in white spots, long thin tail and a snout like a duck's bill" | Spotted Eagle Ray first, as a **Strong match** |
+| **T14** | I | Open the first match of T04 📷 | Picture or name first, then **What matched**, and the text. A pilot picture says it is not approved |
+| **T15** | J | Tap **Save Identification** > **New Dive…**, name it "Test A" | It is in the Dive Log under Test A, with your words |
+| **T16** | K | Dive Log > Test A. Tap **Edit** on the sighting, set a depth, Save | The depth is kept |
+| **T17** | L | Dive Log > Export > JSON > Share > Save to Files. Import Backup, choose that file | The preview finds nothing new to add |
+| **T18** | M | Turn on Airplane Mode with Wi-Fi off. Close the app from the app switcher, reopen it, repeat T04 and T07 | No difference |
+| **T19** | N | Reopen the app from the Home Screen (not from Xcode). Time T04 with a stopwatch, twice | The first may take several seconds, the second feels immediate. Write both down |
+| **T20** | N | Restart the iPhone. Open the app | Your dives, Test A and the region are as you left them |
+
+All pass? The app is ready for the extended test.
+
+## Extended test
+
+### Phase A: Installation and startup
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T21** | In Terminal, in the project folder, run the command below | `ok` for every line, `pilots-release` and `pilots-internal` too. Send any `FAILED` line with its log |
+| **T22** | Delete the app **only if you made a backup**, then Run again | A first start with an empty Dive Log |
+| **T23** | Stop Xcode. Open the app from the Home Screen, five times | It opens each time. Time the slowest |
+| **T24** | Turn the phone sideways on Home and on a species page | Nothing turns, or the page fits. Say which |
+| **T25** | Product > Scheme > Edit Scheme > Run > **Release**, and Run | It works. **No** Pilot Illustrations, no diagnostics strip, no Identify From Photo. Switch back to Debug afterwards |
+
+```bash
+Tools/CI/local_xcode_checks.sh
+```
+
+### Phase B: Species catalogue and region
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T26** | Field Guide > each group. Scroll one long list for a minute 📷 | Smooth, and no wrong pictures |
+| **T27** | Browse All Species. Filter by a scientific name, a common name and a word that isn't there | Right rows twice, then a plain "nothing found" |
+| **T28** | Change the dive region to another one. Repeat T04 | The number of species changes, and matches come from that region |
+| **T29** | In that region search "Pisaster" or an animal that doesn't live there | Nothing from elsewhere is listed |
+| **T30** | Go back to **Global** | 4,798 species again |
+
+### Phase C: Written identification
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T31** | Search "Long brown snake thing sticking out of the rocks" | Eels and other snake-shaped fish, each with what matched |
+| **T32** | Search "a green frog sitting on a leaf" | "No match in this catalogue" |
+| **T33** | Search "yelow fish with blak stripes" (typed so) | Yellow fish with black stripes are understood |
+| **T34** | Search "not a shark, grey, flat, lying on the sand" | No sharks in the lead |
+| **T35** | **Add Details** on any result: choose a place and a depth, **Search Again**, then Back | The new list uses them. Back shows the first list |
+| **T36** | Describe five animals from your own dives. Write down what you typed, what it was, and its place in the list | No crash and no wrong good or strong match. Your own words are the best test there is |
+
+### Phase D: Guided identification
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T37** | [K3](#k-guided-questions), K6, K7 and K8 | As written there |
+| **T38** | Search "blue fish with a yellow tail". Open **What I described**, **Correct** the tail to black | The list changes. Your description still says yellow |
+| **T39** | Answer five questions | It stops by itself and offers **Answer Another Question** |
+| **T40** | Tap **Not sure** three times running | It stops asking |
+| **T41** | Answer, and at once press Home. Return | Never a stuck spinner |
+| **T42** | Judge five of the [fifteen searches](#fifteen-searches-to-judge) | Could you answer the questions? Did the list get better or worse? |
+
+### Phase E: Visual identification
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T43** | Open every section, and **Show More** where it appears 📷 | You can tell the drawings apart without reading. Say which you can't |
+| **T44** | [L4](#l-visual-description) to L10 | As written there |
+| **T45** | On the results tap **Change** | The builder, with every choice |
+| **T46** | Search "yellow fish" in words, then **Choose Colours and Markings**, add a shape and search | Your words are under Note, and both count |
+| **T47** | Judge five of the [eighteen descriptions](#eighteen-descriptions-to-build) | How long did each take? |
+
+### Phase F: Colours, patterns and markings
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T48** | Search "Yellow angelfish with blue edges on the fins and blue ring round the eye" | Lemonpeel angelfish near the top. Not every blue fish |
+| **T49** | Search "It was entirely blue apart from a yellow tail" | No question about the tail |
+| **T50** | Search "small fish, half purple and half yellow" | Two-coloured fish such as the royal gramma, or a question |
+| **T51** | Judge ten rows of [M](#m-colours-in-the-right-place), five in words and five by tapping | Its three questions, answered for each |
+
+### Phase G: Sharks, rays and invertebrates
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T52** | Search "Shark with a head like a hammer", then answer two questions | Hammerheads. The kind is clear, the species isn't |
+| **T53** | Search "Big fat grey shark with a blunt nose, no markings" | Several grey sharks, as possible matches |
+| **T54** | Search "Transparent shrimp with bands on its legs" | Shrimps and prawns |
+| **T55** | Judge ten rows of [N](#n-sharks-rays-and-invertebrates) | Its three questions, answered for each |
+
+### Phase H: Confidence and ambiguity
+
+New in CC-007F: a good match now needs a clear lead over every close rival **in what you described**. The app should be sure less often without reason,
+and still sure when you say enough. Each match in a list carries a label: **Strong, Good, Possible or Weak match**. "Possible only" below means none is Good or Strong; Weak is fine too.
+
+| ID | Search | Expected | Why |
+|---|---|---|---|
+| **T56** | "brown stingray with a pointed snout and a long whip tail in shallow water" | Possible only | Several stingrays fit, and one of the likeliest isn't in the catalogue |
+| **T57** | "black sea urchin with extremely long thin spines and an orange ring in the middle" | Possible only | That urchin isn't in the catalogue. "Black sea urchin" is another one's name |
+| **T58** | "flat animal with a diamond shape, a ray, with a diamond shaped body and pointed wings" | Possible only | One clue said three times is still one clue |
+| **T59** | "grey shark with black tips, maybe white tips, I am not sure" | Possible only | You weren't sure, so it isn't either |
+| **T60** | "bright pink starfish with five arms on a rock" | No match, or only possible ones | The catalogue has no starfish |
+| **T61** | "yellowish shark covered in dark spots with a very long tail and ridges along its body, lying on sand" | Zebra shark, **good** | Enough was said |
+| **T62** | "slim grey shark with a white tip on its back fin and tail, resting on the bottom in a cave" | Whitetip reef shark, **good** | The same |
+| **T63** | "crab with red eyes and velvety brown shell and blue lines on its legs" | Velvet crab, **good** | The same |
+| **T64** | T56 again, answering its questions as well as you can | It may become good only if your answers single one out | More evidence may raise it |
+| **T65** | Three animals you know well, with everything you remember | Say what you typed, the first match, and how sure the app was | **A wrong good or strong match is the most useful thing you can report** |
+
+### Phase I: Species detail and illustrations
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T66** | Open a match from a search, scroll to the end 📷 | **What matched**, **What didn't fit**, **Not in this species' record** and **Possible uncertainty** where they apply. No percentage |
+| **T67** | Open a species without a picture | It starts with the name. No empty box |
+| **T68** | Pilot pictures (Debug): [B1, B2](#b-pilot-resources), [D1, D2](#d-full-screen) | As written there. All of B to E only if something looks wrong |
+| **T69** | Data Sources and Credits | Opens and scrolls. Links need a connection |
+
+### Phase J: Recording sightings
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T70** | Save a match from a guided search | Your words as written, and the answers under them |
+| **T71** | Save a match from a visual search | "What you chose". No description you didn't write |
+| **T72** | Log another sighting of the same species on a new dive "Test B" | Both dives have one |
+| **T73** | Save one and **Skip** the dive | It is under Unassigned sightings |
+| **T74** | Open a sighting saved **before** this version, if you have one | It is as it was |
+
+### Phase K: Dive log
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T75** | Edit Test A: date, place, notes. Reopen it | Kept |
+| **T76** | Move the unassigned sighting to Test A | It moves, once |
+| **T77** | Delete Test B with **Delete Dive, Keep Sightings** | The sighting stays, unassigned |
+
+### Phase L: Backup and restore
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T78** | Export JSON and CSV. Open both | T70's answers and T71's choices are in them |
+| **T79** | **Delete Dive and Its Sightings** on Test A. Import the JSON | The preview lists what comes back, and it comes back whole, once |
+| **T80** | Import the backup you made before you started | Nothing is changed or doubled |
+
+### Phase M: Offline
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T81** | Airplane Mode, Wi-Fi off. Do T09, T13, T38, T70 and T78 | No difference. No sign-in, no "no connection" |
+
+### Phase N: Performance and persistence
+
+| ID | Do this | Expected |
+|---|---|---|
+| **T82** | Not from Xcode, Release if you can. Time: opening the app, the first search, a second search, an answer, a choice in the builder | Write all five down. Only the first search may take seconds |
+| **T83** | Xcode > Debug navigator > Memory. Note it on Home, after ten searches, after the builder | It rises, then levels off. A steady climb is a fault |
+| **T84** | iPhone Storage > Dive ID | Write down the size |
+| **T85** | Largest text size, then VoiceOver: do T04, T07 and T09 📷 | Nothing cut off. Every choice says its name and whether it is selected |
+
+Delete Test A when you have finished.
+
+## Results form
+
+```
+Date:                      iPhone and iOS:
+Xcode:                     Build: Debug / Release
+Commit (git rev-parse --short HEAD):
+
+SMOKE   T01 pass/fail/skipped - note
+        T02 ...
+STOPPED AT (if any):
+
+TIMES   open ___ s   first search ___ s   second ___ s   answer ___ s   choice ___ s
+        app size ___ MB   memory: Home ___  after searches ___  after builder ___
+
+SEARCHES (one line each: T36, T42, T47, T51, T55, T65)
+  test | what I typed or chose | what it was | its place | first match | Strong/Good/Possible | right?
+
+WRONG GOOD OR STRONG MATCHES (always, with a screenshot):
+
+FAULTS  test | what I did | what I saw | screenshot name
+```
+
+Leave places, names and photos of people out of what you share. Send the form and the screenshots to Claude Code; see [If something fails](#if-something-fails).
+
+---
+
+# Reference lists
+
+Kept from earlier passes, unchanged. Their letters are not the phases above. The plan above says when to use them; otherwise you don't need them.
+
 Written in CC-004B (2026-12-27). This is the one list to follow for the current Debug app, with the 20 pilot
 illustrations. It needs no source code. **No results are recorded here yet.**
 
@@ -21,7 +246,7 @@ Updated in CC-007E: **[N](#n-sharks-rays-and-invertebrates) is new**: 28 descrip
 
 You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and a few MB free.
 
-## Before you start
+## How the earlier lists were used
 
 Copy this into a note, and add the results as you go.
 

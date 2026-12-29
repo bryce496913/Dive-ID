@@ -161,8 +161,9 @@ struct IdentificationRefinementService: Sendable {
 
     /// The chance of each species, from its evidence. Those far behind are left out.
     static func weights(_ compared: [SpeciesEvidence], temperature: Double) -> [(index: Int, weight: Double)] {
-        guard let best = compared.first?.total else { return [] }
-        let kept = compared.prefix { best - $0.total < temperature * 6 }.map { ($0.index, exp(($0.total - best) / temperature)) }
+        let totals = compared.map { ($0.index, $0.total - $0.nameFirst) }
+        guard let best = totals.map(\.1).max() else { return [] }
+        let kept = totals.filter { best - $0.1 < temperature * 6 }.map { ($0.0, exp(($0.1 - best) / temperature)) }
         let sum = kept.reduce(0) { $0 + $1.1 }
         return kept.map { ($0.0, $0.1 / sum) }
     }

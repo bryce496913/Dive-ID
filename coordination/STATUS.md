@@ -6,14 +6,14 @@ pass. Plans are in the [roadmap](../Docs/PROJECT_ROADMAP.md); open questions are
 
 ## Claude Code: application
 
-_Updated 2026-12-28 by CC-007E._
+_Updated 2026-12-29 by CC-007F._
 
 | | |
 |---|---|
-| Current pass | None. CC-005 to CC-007D are merged. CC-007E [tells sharks, rays and invertebrates apart better](../Reports/Identification/CC-007E.md): evidence for 151 species and twelve questions, in [PR 209](https://github.com/bryce496913/Dive-ID/pull/209), not merged. No species record changed |
-| Next pass | The owner chooses: an iPhone try-out of the search ([F, K, L, M and N](../Docs/DEVICE_TESTING.md)), CC-008 (approved art), or records for animals the catalogue lacks, such as sea slugs and starfish ([D-CC-60](DECISIONS.md)) |
-| Latest handover | [CC-007E](handovers/claude/CC-007E.md) |
-| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007E have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
+| Current pass | None. CC-005 to CC-007E are merged. CC-007F [checked every fact that came from a search excerpt and made good and strong matches stricter](../Reports/Identification/CC-007F.md), in [PR 210](https://github.com/bryce496913/Dive-ID/pull/210), not merged. No species record changed |
+| Next pass | The owner chooses: first the Xcode build and the [device test](../Docs/DEVICE_TESTING.md), which nothing since CC-004B has had. Then CC-008 (approved art), or records for animals the catalogue lacks ([D-CC-60](DECISIONS.md), [proposal](../Reports/Identification/CC-007F/MissingGroups.md)) |
+| Latest handover | [CC-007F](handovers/claude/CC-007F.md) |
+| Blockers | [CC-002A-R1](requests/pending/CC-002A-R1-contract-photo-wording.md) and [CC-003-R1](requests/pending/CC-003-R1-contract-runtime-behaviour.md) wait for Codex, before CC-008. CC-002A to CC-007F have not been built in Xcode by an agent. The new engine has not been timed on an iPhone |
 
 **Application:** version 0.5, build 3, iPhone, iOS 18+. 4,798 approved species, none with an
 approved image. Photo identification is off in Release.

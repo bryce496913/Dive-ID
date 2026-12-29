@@ -1,0 +1,247 @@
+{
+ "schemaVersion": 1,
+ "observations": 121743,
+ "used": 118742,
+ "classes": {
+  "structured_record": {
+   "meaning": "Structured data of FishBase or SeaLifeBase in a species record the owner approved",
+   "observations": 74985,
+   "used": 74985
+  },
+  "structured_source": {
+   "meaning": "Coded fields of FishBase or SeaLifeBase, beside the record",
+   "observations": 2680,
+   "used": 2680
+  },
+  "source_description": {
+   "meaning": "Read by a program from a description in FishBase or SeaLifeBase",
+   "observations": 19254,
+   "used": 18869
+  },
+  "identification_key": {
+   "meaning": "Read by a program from an identification key in FishBase",
+   "observations": 4532,
+   "used": 3835
+  },
+  "secondary_reference": {
+   "meaning": "Read by a program from a Wikipedia article",
+   "observations": 8835,
+   "used": 8623
+  },
+  "secondary_other_language": {
+   "meaning": "Read by a program from a Wikipedia article in another language",
+   "observations": 7676,
+   "used": 7050
+  },
+  "agent_read_page": {
+   "meaning": "An agent opened the page and wrote the fact down",
+   "observations": 929,
+   "used": 921
+  },
+  "excerpt_confirmed": {
+   "meaning": "Found in a search excerpt; its own source was then read and says it",
+   "observations": 287,
+   "used": 284
+  },
+  "excerpt_corroborated": {
+   "meaning": "Found in a search excerpt; another source that was read says it",
+   "observations": 246,
+   "used": 243
+  },
+  "excerpt_corrected": {
+   "meaning": "Found in a search excerpt; the source says something else, and the correction is used",
+   "observations": 13,
+   "used": 13
+  },
+  "excerpt_wrong": {
+   "meaning": "Found in a search excerpt; what was read contradicts it or puts it on another form",
+   "observations": 14,
+   "used": 0
+  },
+  "excerpt_unresolved": {
+   "meaning": "Found in a search excerpt; nobody could check it",
+   "observations": 69,
+   "used": 32
+  },
+  "agent_read_photo": {
+   "meaning": "An agent looked at one licensed photograph of the species",
+   "observations": 2223,
+   "used": 1207
+  },
+  "unknown": {
+   "meaning": "No source is named",
+   "observations": 0,
+   "used": 0
+  }
+ },
+ "traits": {
+  "behaviour": {
+   "agent_read_page": 17,
+   "excerpt_corroborated": 2,
+   "excerpt_unresolved": 1,
+   "secondary_other_language": 1002,
+   "secondary_reference": 1183,
+   "source_description": 2544,
+   "structured_record": 1817
+  },
+  "body_shape": {
+   "agent_read_page": 10,
+   "excerpt_confirmed": 3,
+   "excerpt_corroborated": 1,
+   "excerpt_unresolved": 1
+  },
+  "colour": {
+   "agent_read_photo": 1589,
+   "identification_key": 1104,
+   "secondary_other_language": 2141,
+   "secondary_reference": 2369,
+   "source_description": 4459,
+   "structured_record": 7998
+  },
+  "correction": {
+   "excerpt_confirmed": 1
+  },
+  "depth": {
+   "structured_record": 3797
+  },
+  "diagnostic_anatomy": {
+   "agent_read_page": 69,
+   "excerpt_confirmed": 8,
+   "excerpt_corroborated": 16,
+   "excerpt_unresolved": 9,
+   "excerpt_wrong": 1
+  },
+  "distinguishing_feature": {
+   "agent_read_page": 2,
+   "excerpt_corroborated": 2
+  },
+  "feature": {
+   "identification_key": 436,
+   "secondary_other_language": 291,
+   "secondary_reference": 546,
+   "source_description": 929,
+   "structured_record": 3936,
+   "structured_source": 50
+  },
+  "fin_colour": {
+   "agent_read_page": 123,
+   "excerpt_confirmed": 18,
+   "excerpt_corroborated": 20,
+   "excerpt_unresolved": 2,
+   "excerpt_wrong": 3
+  },
+  "habitat": {
+   "excerpt_corroborated": 2,
+   "secondary_other_language": 1597,
+   "secondary_reference": 2059,
+   "source_description": 5170,
+   "structured_record": 10609
+  },
+  "pattern": {
+   "agent_read_page": 342,
+   "agent_read_photo": 634,
+   "excerpt_confirmed": 109,
+   "excerpt_corrected": 8,
+   "excerpt_corroborated": 101,
+   "excerpt_unresolved": 18,
+   "excerpt_wrong": 5,
+   "identification_key": 2992,
+   "secondary_other_language": 2645,
+   "secondary_reference": 2678,
+   "source_description": 5837,
+   "structured_record": 4646,
+   "structured_source": 2630
+  },
+  "primary_colour": {
+   "agent_read_page": 193,
+   "excerpt_confirmed": 81,
+   "excerpt_corrected": 3,
+   "excerpt_corroborated": 82,
+   "excerpt_unresolved": 29,
+   "excerpt_wrong": 4
+  },
+  "region": {
+   "structured_record": 31823
+  },
+  "secondary_colour": {
+   "agent_read_page": 89,
+   "excerpt_confirmed": 44,
+   "excerpt_corrected": 2,
+   "excerpt_corroborated": 15,
+   "excerpt_unresolved": 7
+  },
+  "shape": {
+   "source_description": 315,
+   "structured_record": 5737
+  },
+  "size": {
+   "structured_record": 4622
+  },
+  "tail_colour": {
+   "agent_read_page": 84,
+   "excerpt_confirmed": 23,
+   "excerpt_corroborated": 5,
+   "excerpt_unresolved": 2,
+   "excerpt_wrong": 1
+  }
+ },
+ "conflicting": 330,
+ "unconfirmedAndUsed": 32,
+ "withoutSource": [],
+ "speciesWhoseLooksRestOn": {
+  "only Wikipedia or a photograph": 288,
+  "only one photograph": 35,
+  "only unconfirmed excerpts": 4
+ },
+ "speciesWithAnyLook": 3997,
+ "reviewedByAPersonBesidesTheRecords": 0,
+ "excerpts": {
+  "facts": 629,
+  "problems": [],
+  "policy": "supporting",
+  "sameFactTwice": 0,
+  "used before CC-007F": {
+   "facts": 510,
+   "outcomes": {
+    "SOURCE_CONFIRMED": 265,
+    "INDEPENDENTLY_CORROBORATED": 192,
+    "SOURCE_UNAVAILABLE": 24,
+    "PARTIALLY_SUPPORTED": 14,
+    "INCORRECT_EXTRACTION": 6,
+    "CONFLICTING_EVIDENCE": 4,
+    "INSUFFICIENT_EVIDENCE": 3,
+    "WRONG_VARIANT": 2
+   },
+   "eligibility": {
+    "eligible": 457,
+    "unresolved": 32,
+    "corrected": 11,
+    "withheld": 10
+   }
+  },
+  "withheld before CC-007F": {
+   "facts": 119,
+   "outcomes": {
+    "INDEPENDENTLY_CORROBORATED": 54,
+    "SOURCE_UNAVAILABLE": 36,
+    "SOURCE_CONFIRMED": 22,
+    "CONFLICTING_EVIDENCE": 4,
+    "PARTIALLY_SUPPORTED": 3
+   },
+   "eligibility": {
+    "eligible": 76,
+    "unresolved": 37,
+    "withheld": 4,
+    "corrected": 2
+   }
+  },
+  "settled in CC-007E": {
+   "facts": 28,
+   "outcomes": {
+    "SOURCE_CONFIRMED": 21,
+    "INCORRECT_EXTRACTION": 7
+   },
+   "corrected": 3
+  }
+ }
+}

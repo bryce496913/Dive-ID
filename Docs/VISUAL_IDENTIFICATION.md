@@ -73,7 +73,7 @@ and `saved_from` says `visual`. Older files open unchanged, and searches without
 
 ## How well it works
 
-Synthetic cases only: [the newest figures](../Reports/Identification/CC-007E.md), and [the first report](../Reports/Identification/CC-007C.md) with fourteen worked examples.
+Synthetic cases only: [the newest figures](../Reports/Identification/CC-007F.md), and [the first report](../Reports/Identification/CC-007C.md) with fourteen worked examples.
 In brackets: CC-007D.
 
 | Right species, check cases | Choices only | After up to five questions |
