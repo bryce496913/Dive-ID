@@ -61,7 +61,7 @@ All of it is in the [request to Codex](../../../coordination/requests/pending/CC
 | Release and Internal exclude the folder by name | `static_xcode_settings.py`, in CI |
 | The code that reads it is compiled only in Debug | Swift tests in both configurations |
 | The production reader refuses a manifest that says pilot, and any entry not approved | Swift tests |
-| A built Release app is searched for the pictures | `Tools/CI/local_xcode_checks.sh pilots-release pilots-internal` on a Mac: **not run yet** |
+| A built Release app is searched for the pictures | `Tools/CI/local_xcode_checks.sh` on a Mac, lines `pilots-release` and `pilots-internal`: **not run yet** |
 
 ## Limits
 
