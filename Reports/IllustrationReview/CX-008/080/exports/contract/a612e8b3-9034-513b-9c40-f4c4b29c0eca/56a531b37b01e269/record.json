@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a612e8b3-9034-513b-9c40-f4c4b29c0eca",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a612e8b3-9034-513b-9c40-f4c4b29c0eca",
+    "assetID": "illus:a612e8b3-9034-513b-9c40-f4c4b29c0eca:adult:lateral",
+    "scientificName": "Trachinotus blochii",
+    "commonName": "Snubnose pompano",
+    "master": "Reports/IllustrationReview/CX-008/080/a612e8b3-9034-513b-9c40-f4c4b29c0eca/native.png",
+    "nativeSHA256": "6db73d5a0b6c4c05f3b8483482624baeedd2928d79341de076fa2269f98548d8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check forehead angle, anal lobe length and tail edge transparency."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/a612e8b3-9034-513b-9c40-f4c4b29c0eca/generation.json",
+    "generationSHA256": "02f9447f035d564d71c161c409ed5e707dcb8938ac5eb2a4e73729799838a5a5",
+    "origin": "Reports/IllustrationReview/CX-008/080/a612e8b3-9034-513b-9c40-f4c4b29c0eca/generation.json",
+    "originSHA256": "02f9447f035d564d71c161c409ed5e707dcb8938ac5eb2a4e73729799838a5a5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "56a531b37b01e2692e1fe331ddb7fd07a29f468d6f3b4f9d570fd7c0cdc42b1e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      39,
+      1520,
+      1002
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 682,
+  "path": "display/a612e8b3-9034-513b-9c40-f4c4b29c0eca-illus-adult-lateral-r1.webp",
+  "bytes": 142748,
+  "format": "webp",
+  "sha256": "b30a1db134369699c41bacd6d48a0e0e367173832cdc801f15be7b7369eaa215",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          636
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8651026392961877
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          53,
+          976,
+          629
+        ],
+        "margins": [
+          64,
+          53,
+          48,
+          53
+        ],
+        "occupancy": [
+          0.890625,
+          0.844574780058651
+        ],
+        "centerOffset": [
+          8.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          53,
+          974,
+          628
+        ],
+        "margins": [
+          64,
+          53,
+          50,
+          54
+        ],
+        "occupancy": [
+          0.888671875,
+          0.843108504398827
+        ],
+        "centerOffset": [
+          7.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 93,
+    "enclosedTransparent": 2040,
+    "faint": 5858,
+    "possibleMatte": 3317
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8299,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:03:55.120772+00:00"
+}

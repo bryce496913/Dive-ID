@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2e2bd474-a2f4-524c-84e6-35971ec6b24d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2e2bd474-a2f4-524c-84e6-35971ec6b24d",
+    "assetID": "illus:2e2bd474-a2f4-524c-84e6-35971ec6b24d:adult:lateral",
+    "scientificName": "Seriola lalandi",
+    "commonName": "Yellowtail amberjack",
+    "master": "Reports/IllustrationReview/CX-008/080/2e2bd474-a2f4-524c-84e6-35971ec6b24d/native.png",
+    "nativeSHA256": "e16bd08db1685a29f0f3172824b77b39bbbad494b83490b1191e06308e0ad20e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe intensity and dorsal height against oblique observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/2e2bd474-a2f4-524c-84e6-35971ec6b24d/generation.json",
+    "generationSHA256": "ab64f86aee4cde144afac9fa58e675d0e1dd9be73a7208600e632d5e8340d7f9",
+    "origin": "Reports/IllustrationReview/CX-008/080/2e2bd474-a2f4-524c-84e6-35971ec6b24d/generation.json",
+    "originSHA256": "ab64f86aee4cde144afac9fa58e675d0e1dd9be73a7208600e632d5e8340d7f9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bebf1f83d26eaea1b0c417f950ab3703b4d39d2fc96fc027c4b555371e5810c1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      10,
+      2160,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/2e2bd474-a2f4-524c-84e6-35971ec6b24d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8030,
+  "format": "webp",
+  "sha256": "2ee13474456c5a32ff0aaed13fb7752a657500abbd3c20906d801cbab0cc13e3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          244,
+          86
+        ],
+        "margins": [
+          15,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.73
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          16,
+          242,
+          84
+        ],
+        "margins": [
+          17,
+          16,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.87890625,
+          0.68
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          241,
+          84
+        ],
+        "margins": [
+          18,
+          16,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.68
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 2,
+    "enclosedTransparent": 407,
+    "faint": 593,
+    "possibleMatte": 139
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1729,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:03:54.789839+00:00"
+}
