@@ -19,6 +19,7 @@ enum IdentificationDiagnostics {
         lines.append("Information: \(String(format: "%.2f", trace.information)) (needs \(IdentificationConfidenceEvaluator.minimumInformation)); species compared: \(trace.candidateCount)")
         lines.append("Retrieval: \(trace.candidateCount == pack.profiles.count ? "every species scored" : "\(trace.candidateCount) species scored"); record wording matched \(trace.ranked.lazy.filter { $0.wording > 0 }.count)")
         lines.append("Outcome: \(trace.result.assessment?.level.rawValue ?? "none")\(trace.result.assessment?.group.map { " (\($0))" } ?? "")")
+        if let standing = trace.standing { lines.append("Lead: \(number(standing.lead)) in what was described, over \(pack.profiles[standing.rival].commonName) (a good match needs \(ConfidenceRules.standard.lead))") }
         for (rank, item) in trace.ranked.prefix(limit).enumerated() {
             let record = pack.profiles[item.index]
             let confidence = rank < trace.result.candidates.count ? String(format: "%.2f", trace.result.candidates[rank].score) : "not shown"

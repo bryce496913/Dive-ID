@@ -726,7 +726,23 @@ LIVES = [
 ]
 LIVES = [(kind, value, re.compile(pattern)) for kind, value, pattern in LIVES]
 DIET = re.compile(r"\b(?:feeds?|feeding|eats?|preys?|diet|consumes?|larvae|eggs|spawn\w*|marketed|caught|aquarium|fishery|trawl\w*|minimum depth|maximum depth)\b")
+# Words before a place or habit that say the animal isn't there or doesn't do it. `traits.py` knows "not" and
+# "without"; these it doesn't.
+AVOIDS = re.compile(r"\b(?:absent (?:from|in|on)|avoids?|avoiding|(?:seldom|rarely|never|hardly ever)(?: (?:found|seen|occurs?|enters?|observed|encountered|caught))?(?: (?:in|on|over|at|near|within|among|from))?) (?:(?:the|a|any|or|and|dense|shallow|deep|inshore|coastal) )*$")
+# What it eats, visits or hides from, or what people make of it.
+OTHERS_DO = {"schooling": re.compile(r"\bother (?:\w+ )?$"), "cleaning": re.compile(r"\b(?:visits?|visiting|access to|attends?|attending) (?:\w+ ){0,3}$")}
+NOT_THE_PLACE = {"sand": re.compile(r"^ ?paper\b")}
+STAGE_AT_SEA = re.compile(r"\b(?:post ?)?larva\w*\b|\bpelagic (?:larva\w*|stage|juveniles?|eggs?|predators?|polyphagic)\b")
+EGGS = re.compile(r"\beggs?\b")
 MIMIC = re.compile(r"\bmimic\w*|\bassociated with\b.*\bspecies\b")
+
+
+def is_about_it(value, words, hit):
+    """Whether the words around a habit or a place say it of this animal, and don't deny it."""
+    before, after = " ".join(words[:hit[0]]) + " ", " " + " ".join(words[hit[1]:])
+    if AVOIDS.search(before) or value in OTHERS_DO and OTHERS_DO[value].search(before) or value in NOT_THE_PLACE and NOT_THE_PLACE[value].search(after):
+        return False
+    return not (value == "open water" and STAGE_AT_SEA.search(" ".join(words)))
 
 
 def matches(pattern, words):
@@ -890,6 +906,7 @@ def read(fields):
                     note(item, a + offset, b + offset)
                 hits = {name: hit for name, pattern in FEATURES if (hit := matches(pattern, plain))}
                 tails = [name for name in hits if name in TAILS]
+                if "transparent" in hits and EGGS.search(joined): del hits["transparent"]  # the jelly round them
                 for name, hit in hits.items():
                     if name not in tails or one_tail(tails): note(dict(kind="feature", value=name), *hit)
             else:
@@ -897,7 +914,7 @@ def read(fields):
                     continue
                 for kind, value, pattern in LIVES:
                     hit = matches(pattern, plain)
-                    if hit: note(dict(kind=kind, value=value), *hit)
+                    if hit and is_about_it(value, plain, hit): note(dict(kind=kind, value=value), *hit)
     ratio = depth_ratio(fields.get("morphdat.AddChars"))
     if ratio:
         low, high, a, b = ratio

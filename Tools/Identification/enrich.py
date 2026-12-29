@@ -45,6 +45,7 @@ import describe  # noqa: E402
 import gloss  # noqa: E402
 import idkeys  # noqa: E402
 import trait_evidence  # noqa: E402
+import verification  # noqa: E402
 
 CATALOGUE = REPO / "DiveID/Resources/IdentificationPacks/Global/Creatures.json"
 RUNTIME = REPO / "DiveID/Resources/IdentificationPacks/Global/Enrichment.json"
@@ -64,7 +65,10 @@ REGISTER = FOLDER / "Register.jsonl"
 DISTINCTIONS = FOLDER / "Distinctions.jsonl"
 CONFUSED = REPO / "Data/Identification/ConfusedPairs.txt"
 RESEARCH = REPO / "Data/Identification/Research"
-READER = 3  # raise when describe.py reads the same text differently
+READER = 4  # raise when describe.py reads the same text differently
+# Reader 4 drops places and habits a text denies or says of others ("absent from seagrass", "sand paper").
+# The Wikipedia texts (21 GB to fetch) were not read again: what reader 3 found in them stands.
+STILL_GOOD = {3, READER}
 RUNTIME_SCHEMA = 1
 
 COLOURS = {"black", "blue", "brown", "gray", "green", "olive", "orange", "red", "silver", "white", "yellow", "pink", "purple", "dark"}
@@ -286,6 +290,31 @@ def batches(pending, options, done, prefix):
         yield f"{prefix}-{last + 1 + n:02d}", pending[start:start + size]
 
 
+# Articles a search by name attached to the wrong species, where the title isn't in the catalogue to show it.
+OTHER_SPECIES = {("Goniopsis cruentata", "Goniopsis pelii")}
+
+
+def is_another_species(name, title, names):
+    """Whether an article's title is the scientific name of some other animal than `name`."""
+    title = re.sub(r" \(.*\)$", "", title.replace("_", " "))
+    return title != name and (title in names or (name, title) in OTHER_SPECIES)
+
+
+def right_articles(row, names):
+    """The row without what was read in an article about another species; None if nothing is left of it."""
+    wrong = {(a.get("language"), a["title"]) for a in row.get("articles", [{"title": row["source"].split(":", 1)[1]}]) if is_another_species(row["name"], a["title"], names)}
+    if not wrong:
+        return row
+    kept = []
+    for item in row["observations"]:
+        evidence = [e for e in item["evidence"] if (e.get("language"), e["article"]) not in wrong]
+        if evidence: kept.append({**item, "evidence": evidence})
+    articles = [a for a in row.get("articles", []) if (a["language"], a["title"]) not in wrong]
+    if not articles or not kept:
+        return None
+    return {**row, "source": "Wikipedia:" + ", ".join(f"{a['language']}:{a['title']}" for a in articles), "articles": articles, "observations": kept}
+
+
 def read_articles(options):
     records = catalogue()
     texts = defaultdict(list)
@@ -313,7 +342,8 @@ def read_articles(options):
             done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": f"Wikipedia:{article['title']}", "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(article["title"].replace(" ", "_")),
                                   "release": "2023-06-01", "textDigest": hashlib.sha256(article["text"].encode()).hexdigest()[:16], "reader": READER, "batch": done.get(record["id"], {}).get("batch", name), "read": options.date,
                                   **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
-        write_rows(ARTICLES, done, records)
+        names = {r["scientificName"] for r in records}
+        write_rows(ARTICLES, {i: right for i, row in done.items() if (right := right_articles(row, names))}, records)
         print(f"{name}: {len(batch)} species, {total} observations")
 
 
@@ -382,7 +412,8 @@ def read_translated(options):
             total += len(rows)
             done[record["id"]] = {"id": record["id"], "name": record["scientificName"], "source": "Wikipedia:" + ", ".join(f"{u['language']}:{u['title']}" for u in used), "articles": used, "release": "2023-06-01", "reader": READER,
                                   "batch": done.get(record["id"], {}).get("batch", name), "read": options.date, **({"leftOut": dict(sorted(skipped.items()))} if skipped else {}), "observations": rows}
-        write_rows(TRANSLATED, {i: row for i, row in done.items() if row["observations"]}, records)
+        names = {r["scientificName"] for r in records}
+        write_rows(TRANSLATED, {i: right for i, row in done.items() if row["observations"] and (right := right_articles(row, names))}, records)
         print(f"{name}: {len(batch)} species, {total} observations")
 
 
@@ -619,7 +650,11 @@ def wikipedia_read(trait):
 
 
 def integrated_research(names):
-    """{species ID: rows} of researched files listed for integration, and what was refused and why."""
+    """{species ID: rows} of researched files listed for integration, and what was refused and why.
+
+    A fact found in a search excerpt goes in as its verification record says: as written, corrected, marked
+    as unconfirmed, or not at all (`verification.py`). The research file keeps it as it was found."""
+    checked, unresolved = verification.register(), verification.policy()
     listed = {row["file"]: row for row in json.loads(INTEGRATED.read_text())["files"]} if INTEGRATED.exists() else {}
     rows, refused = defaultdict(list), []
     for path in research_files():
@@ -634,10 +669,12 @@ def integrated_research(names):
             refused.append((path.name, problems[0]))
             continue
         for n, trait in enumerate(evidence["traits"]):
-            usable = trait["review"]["status"] == "accepted" or trait["review"]["status"] == "unreviewed" and trait["confidence"] in ("high", "medium") and not trait["conflicts"]
+            fact, isUnconfirmed = verification.for_runtime(evidence["speciesID"], trait, checked, unresolved)
+            isSure = trait["confidence"] in ("high", "medium") or verification.is_lead(trait)  # an excerpt's record decides, not the first guess
+            usable = fact is not None and (trait["review"]["status"] == "accepted" or trait["review"]["status"] == "unreviewed" and isSure and not trait["conflicts"])
             if usable:
-                for row in researched_rows(trait):
-                    rows[evidence["speciesID"]].append({**row, "evidence": [{"research": path.name, "trait": n, **wikipedia_read(trait)}]})
+                for row in researched_rows(fact):
+                    rows[evidence["speciesID"]].append({**row, "evidence": [{"research": path.name, "trait": n, **({"unconfirmed": True} if isUnconfirmed else {}), **wikipedia_read(trait)}]})
     refused += [(name, "the file is missing") for name in listed if not (RESEARCH / name).exists()]
     return {i: merged(r) for i, r in rows.items()}, refused
 
@@ -672,11 +709,11 @@ def set_aside(rows, record):
         says[("main", "body")].append([record["colors"][0].lower()])
     plain = lambda row: row["kind"] == "colour" and not row.get("edge")
     for row in rows:
-        if plain(row) and not is_secondary(row):
+        if plain(row) and not is_secondary(row) and not is_unconfirmed(row):
             says[(row["form"], row["region"])].append(row["colours"])
-    markings = [r for r in rows if r["kind"] == "pattern" and r["form"] == "main" and not is_secondary(r)]
+    markings = [r for r in rows if r["kind"] == "pattern" and r["form"] == "main" and not is_secondary(r) and not is_unconfirmed(r)]
     described = {r["pattern"] for r in markings} if any(r.get("colours") for r in markings) else None
-    features = {r["value"] for r in rows if r["kind"] == "feature" and not is_secondary(r)}
+    features = {r["value"] for r in rows if r["kind"] == "feature" and not is_secondary(r) and not is_unconfirmed(r)}
     tails = {side: {r["value"] for r in rows if r["kind"] == "feature" and r["value"] in describe.TAILS and r["form"] != "juvenile" and is_secondary(r) == side} for side in (False, True)}
     kept, aside = [], []
     for row in rows:
@@ -697,6 +734,11 @@ def set_aside(rows, record):
     return kept, aside
 
 
+def is_unconfirmed(row):
+    """Nobody could compare it with the page it was found on, and nothing else says it."""
+    return all(e.get("unconfirmed") for e in row["evidence"])
+
+
 def resolve(rows):
     """(rows the search may use, disputes). Two statements give one part of one form colours with
     nothing in common: neither is used for that part. For the body, both colours stay as colours
@@ -709,9 +751,12 @@ def resolve(rows):
         else:
             active.append(row)
     for (form, region), items in groups.items():
-        settled = [r for r in items if r["basis"] == "researched"]
+        # What nobody could check gives way to anything that was read, and settles nothing.
+        read = [r for r in items if not is_unconfirmed(r)]
+        items = [r for r in items if r in read or all(agree(r["colours"], o["colours"]) for o in read)]
+        settled = [r for r in items if r["basis"] == "researched" and not is_unconfirmed(r)]
         if settled:
-            items = settled
+            items = settled + [r for r in items if is_unconfirmed(r)]
         clash = next(((a, b) for i, a in enumerate(items) for b in items[i + 1:] if not agree(a["colours"], b["colours"])), None)
         if clash and region != "listed":
             disputes.append({"form": form, "region": region, "colours": [a["colours"] for a in items]})
@@ -770,10 +815,12 @@ def says_less(a, b):
 def runtime_forms(rows, record):
     """The app's form of a species' rows. Lists that only repeat the record are left out."""
     patterns = [r for r in rows if r["kind"] == "pattern"]
-    rows = [r for r in rows if r["kind"] != "pattern" or not any(r["form"] == o["form"] and says_less(r, o) for o in patterns)]
+    # A marking that was read stays beside a fuller one that nobody could check.
+    rows = [r for r in rows if r["kind"] != "pattern" or not any(r["form"] == o["form"] and says_less(r, o) and is_unconfirmed(o) <= is_unconfirmed(r) for o in patterns)]
     forms = defaultdict(lambda: defaultdict(list))
     for row in rows:
         form, kind = forms[row["form"]], row["kind"]
+        before = {k: len(v) for k, v in form.items()}
         if kind == "colour":
             form["c"].append(f"{row['region']}{'!' if row.get('edge') else ''}:{','.join(row['colours'])}")
         elif kind == "pattern":
@@ -789,9 +836,16 @@ def runtime_forms(rows, record):
                 form["h"].append(row["value"])
         elif row["value"] not in record["behaviors"]:
             form["b"].append(row["value"])
+        if is_unconfirmed(row) and kind in ("colour", "pattern", "feature"):
+            form["u"] += [v for k, values in list(form.items()) if k != "u" for v in values[before.get(k, 0):]]
     out = []
     for name in sorted(forms, key=lambda n: (n != "main", n)):
         values = {k: list(dict.fromkeys(v)) for k, v in sorted(forms[name].items()) if v}
+        if "u" in values:
+            sure = [r for r in rows if r["form"] == name and not is_unconfirmed(r)]
+            told = {f"{r['region']}{'!' if r.get('edge') else ''}:{','.join(r['colours'])}" for r in sure if r["kind"] == "colour"} | {r["value"] for r in sure if r["kind"] == "feature"}
+            values["u"] = [u for u in values["u"] if u not in told]
+            if not values["u"]: del values["u"]
         if name == "main" and (wrong := superseded(record, rows)):
             values["x"] = [f"{w['region']}:{','.join(w['colours'])}" for w in wrong]
         # A form with nothing to see has nothing to compare; where it lives counts for the species.
@@ -1041,7 +1095,7 @@ def row_errors(row, record):
 
 def validate_rows(records, mined):
     """(errors, warnings). An error keeps one observation out; the rest of the species stays usable."""
-    by_id = {r["id"]: r for r in records}
+    by_id, names = {r["id"]: r for r in records}, {r["scientificName"] for r in records}
     errors, warnings, seen = [], [], set()
     for row in mined:
         where = f"{row.get('name')} ({row.get('id')})"
@@ -1054,7 +1108,9 @@ def validate_rows(records, mined):
         key = source_key(record)
         expected = f"{ {'fb': 'FishBase', 'slb': 'SeaLifeBase'}[key[0]]}:SpecCode:{key[1]}" if key else None
         if not str(row.get("source")).startswith(("Wikipedia:", "FishBase:Keys:", "iNaturalist:")) and row.get("source") != expected: errors.append(f"{where}: read from {row.get('source')}, but its record cites {expected}")
-        if row.get("reader") != READER and "photographer" not in row: errors.append(f"{where}: read by an older version of describe.py; run mine")
+        if str(row.get("source")).startswith("Wikipedia:") and right_articles(row, names) != row: errors.append(f"{where}: read from an article about another species: {row['source']}")
+        good = STILL_GOOD if str(row.get("source")).startswith("Wikipedia:") else {READER}
+        if row.get("reader") not in good and "photographer" not in row: errors.append(f"{where}: read by an older version of describe.py; run mine")
         known = set()
         for n, item in enumerate(row["observations"]):
             errors += [f"{where}: observation {n}: {e}" for e in row_errors(item, record)]
@@ -1100,6 +1156,7 @@ def validate(options):
             for n, trait in enumerate(evidence["traits"]):
                 if trait["value"] and trait["trait"] not in ("similar_species", "size", "depth", "life_stage_appearance", "correction") and not researched_rows(trait):
                     warnings.append(f"{path.name}: traits[{n}]: the search has no term for {trait['value']!r}")
+    errors += verification.errors(verification.register(), verification.leads())
     _, _, refused, _ = assemble()
     errors += [f"{name}: listed for integration, but {reason}" for name, reason in refused]
     show = lambda title, items: print(f"{title}: {len(items)}" + "".join(f"\n  {i}" for i in (items if options.all else items[:20])) + (f"\n  … {len(items) - 20} more (--all)" if len(items) > 20 and not options.all else ""))

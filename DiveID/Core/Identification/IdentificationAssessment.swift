@@ -116,11 +116,13 @@ struct IdentificationConfidenceEvaluator: Sendable {
     /// Contributions that separate species rather than describe the scene.
     private static let distinctive: Set<EvidenceContribution.Kind> = [.regionalColor, .pattern, .feature, .group, .shape, .color]
 
-    /// 0...1 for one candidate. `rivals` are the evidence totals of the other candidates.
-    static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int, isDisputed: Bool = false) -> Double {
+    /// 0...1 for one candidate, against the totals of the others. `standing` is what the leader's lead
+    /// over them rests on; nil for the others, which never stand above the leader.
+    static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int, isDisputed: Bool = false,
+                           rules: ConfidenceRules = .standard, standing: LeaderStanding? = nil) -> Double {
         if item.namesSpecies { return decisiveNames == 1 ? 0.95 : 0.7 }
-        let support = item.contributions.filter { $0.value > 0.15 }, against = -item.contributions.filter { $0.value < -0.15 }.reduce(0) { $0 + $1.value }
-        let evidence = max(0, item.evidence)
+        let support = item.contributions.filter { $0.value > 0.15 && rules.isDecisive($0) }, against = -item.contributions.filter { $0.value < -0.15 }.reduce(0) { $0 + $1.value }
+        let evidence = max(0, item.evidence - item.contributions.filter { !rules.isDecisive($0) }.reduce(0) { $0 + max(0, $1.value) })
         var value = 1 - exp(-evidence / 6.5)
         value *= exp(-against / 5)
         let isBest = item.total >= best
@@ -136,8 +138,55 @@ struct IdentificationConfidenceEvaluator: Sendable {
         // The description and a later answer disagree: one of them is wrong, so nothing is sure.
         if isDisputed { value = min(value, 0.6) }
         if level == .limited { value = min(value, LocalRankingWeights.limitedConfidenceCap) }
+        if isBest, let standing, standing.lead < rules.lead { value = min(value, 0.62) }
         return max(0.05, value)
     }
+}
+
+/// What a match strength may rest on. Ranking is untouched: these rules only decide how sure the
+/// app sounds, and none of them names a group or a species. `Reports/Identification/CC-007F.md` has
+/// what each was measured to do, and the ones that were tried and dropped.
+struct ConfidenceRules: Sendable, Equatable {
+    /// How far ahead a good match must be in what was described. How widely a species is known, and
+    /// how its record is worded, put likely species first; they are no sign that this is the one.
+    var lead = 0.3
+    /// How many of the closest species it is compared with.
+    var rivals = 12
+    /// In that lead, a name that isn't clearly meant as one ("a black sea urchin") doesn't count: its words
+    /// were already compared as traits. Nor does a trait only its name gives ("pointed-nose stingray"),
+    /// against a species whose record is silent on it: that one may have it as well.
+    var ignoresNames = true
+    var ignoresNameWords = false
+    /// Statements nobody could check with their source help to rank, and never make a match look sure.
+    var ignoresUnconfirmed = true
+
+    static let standard = ConfidenceRules()
+    /// As it was before CC-007F, for comparison.
+    static let cc007E = ConfidenceRules(lead: -.infinity, ignoresNames: false, ignoresUnconfirmed: false)
+
+    func isDecisive(_ item: EvidenceContribution) -> Bool { !(ignoresUnconfirmed && item.source == .unconfirmed) }
+
+    /// How far the leader is ahead of the closest others.
+    func standing(_ leader: SpeciesEvidence, among shown: [SpeciesEvidence], _ query: ParsedDescription, _ ranker: SpeciesEvidenceRanker, _ index: SpeciesProfileIndex) -> LeaderStanding? {
+        let others = shown.filter { $0.index != leader.index }.prefix(rivals)
+        guard !others.isEmpty, lead > -.infinity else { return nil }
+        func names(_ item: SpeciesEvidence) -> Double { ignoresNames ? item.contributions.filter { $0.kind == .name || ignoresNameWords && $0.kind == .words }.reduce(0) { $0 + max(0, $1.value) } : 0 }
+        func unconfirmed(_ item: SpeciesEvidence, _ part: (Double) -> Double) -> Double { item.contributions.filter { !isDecisive($0) }.reduce(0) { $0 + part($1.value) } }
+        let own = leader.evidence - names(leader) - unconfirmed(leader) { max(0, $0) }
+        let named = ignoresNames && leader.contributions.contains { $0.source == .nameDerived && $0.value > 0 } ? ranker.clues(query, leader, index).map { $0?.isFromName == true ? max(0, $0!.value) : 0 } : []
+        return others.map { other in
+            // A rival keeps what nobody checked and isn't held to it: doubt never helps the leader.
+            var theirs = other.evidence - names(other) - unconfirmed(other) { min(0, $0) }
+            if !named.isEmpty { theirs += zip(named, ranker.clues(query, other, index)).reduce(0) { $1.1 == nil ? $0 + $1.0 : $0 } }
+            return LeaderStanding(lead: own - theirs, rival: other.index)
+        }.min { $0.lead < $1.lead }
+    }
+}
+
+/// How far the first species is ahead of the one that comes closest, in what was described.
+struct LeaderStanding: Sendable, Equatable {
+    var lead: Double
+    var rival: Int
 }
 
 /// Plain sentences from the evidence that ranked a species, and nothing else.

@@ -23,16 +23,18 @@ struct SpeciesEnrichment: Sendable, Hashable {
         var colors: [String] = [], patterns: [String] = [], features: [String] = [], shapes: [String] = [], habitats: [String] = [], behaviors: [String] = []
         /// Statements of the record its own source contradicts, as colours.
         var superseded: [String] = []
+        /// The colours, patterns and features above that nobody could compare with the page they were found on.
+        var unconfirmed: Set<String> = []
 
-        enum CodingKeys: String, CodingKey { case form, c, p, f, s, h, b, x }
+        enum CodingKeys: String, CodingKey { case form, c, p, f, s, h, b, x, u }
         init(from decoder: any Decoder) throws {
             let values = try decoder.container(keyedBy: CodingKeys.self)
             form = try values.decode(String.self, forKey: .form)
             func list(_ key: CodingKeys) -> [String] { (try? values.decodeIfPresent([String].self, forKey: key)) ?? [] }
-            colors = list(.c); patterns = list(.p); features = list(.f); shapes = list(.s); habitats = list(.h); behaviors = list(.b); superseded = list(.x)
+            colors = list(.c); patterns = list(.p); features = list(.f); shapes = list(.s); habitats = list(.h); behaviors = list(.b); superseded = list(.x); unconfirmed = Set(list(.u))
         }
-        init(form: String = "main", colors: [String] = [], patterns: [String] = [], features: [String] = [], shapes: [String] = [], habitats: [String] = [], behaviors: [String] = [], superseded: [String] = []) {
-            self.form = form; self.colors = colors; self.patterns = patterns; self.features = features; self.shapes = shapes; self.habitats = habitats; self.behaviors = behaviors; self.superseded = superseded
+        init(form: String = "main", colors: [String] = [], patterns: [String] = [], features: [String] = [], shapes: [String] = [], habitats: [String] = [], behaviors: [String] = [], superseded: [String] = [], unconfirmed: Set<String> = []) {
+            self.form = form; self.colors = colors; self.patterns = patterns; self.features = features; self.shapes = shapes; self.habitats = habitats; self.behaviors = behaviors; self.superseded = superseded; self.unconfirmed = unconfirmed
         }
     }
 
@@ -65,6 +67,7 @@ extension SpeciesEnrichment {
         let region: BodyRegion?
         let colors: ColorSet
         let isEdge: Bool
+        var isUnconfirmed = false
     }
 
     /// Nil for a colour or part this version doesn't know; the rest of the species still counts.
@@ -78,11 +81,11 @@ extension SpeciesEnrichment {
         return ColorFact(region: region, colors: colors, isEdge: isEdge)
     }
 
-    static func pattern(_ text: String) -> SpeciesIdentificationProfile.Pattern? {
+    static func pattern(_ text: String, source: TraitSource = .supplement) -> SpeciesIdentificationProfile.Pattern? {
         let parts = text.split(separator: ":", omittingEmptySubsequences: false).map(String.init)
         guard let kind = kinds[parts[0]], parts.count <= 5 else { return nil }
         func part(_ index: Int) -> String? { parts.indices.contains(index) && !parts[index].isEmpty ? parts[index] : nil }
-        var pattern = SpeciesIdentificationProfile.Pattern(kind: kind, source: .supplement)
+        var pattern = SpeciesIdentificationProfile.Pattern(kind: kind, source: source)
         if let colors = part(1) { pattern.colors = colorSet(Substring(colors)) }
         if let place = part(2) {
             guard let region = regions[place] else { return nil }
