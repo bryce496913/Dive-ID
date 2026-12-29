@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5d9b0503-0128-55b6-a5d8-e10a4b5bbfea",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5d9b0503-0128-55b6-a5d8-e10a4b5bbfea",
+    "assetID": "illus:5d9b0503-0128-55b6-a5d8-e10a4b5bbfea:adult:lateral",
+    "scientificName": "Gobiodon quinquestrigatus",
+    "commonName": "Five-lined coral goby",
+    "master": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/native.png",
+    "nativeSHA256": "57ae8621480c2bfee952bda12775f5a575f0c94ebefb25f6a7678e69e12a9a26",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six lines including extra fine snout stripe. Revise to five and check skin texture."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/generation.json",
+    "generationSHA256": "1965e61f82aedae28f9fb4f6c6994b0b2a9c3c8bba67d727643a5584dade7b73",
+    "origin": "Reports/IllustrationReview/CX-008/068/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea/generation.json",
+    "originSHA256": "1965e61f82aedae28f9fb4f6c6994b0b2a9c3c8bba67d727643a5584dade7b73"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "82c0495488046f727984708b28989d7976569a65462a0404d8bb69ece14e44b8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5d9b0503-0128-55b6-a5d8-e10a4b5bbfea-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9946,
+  "format": "webp",
+  "sha256": "897a27fa7a70a353cf1262928b1724966139ce7ec1e01a46939eda220f96ae31",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          242,
+          129
+        ],
+        "margins": [
+          16,
+          13,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          24,
+          235,
+          108
+        ],
+        "margins": [
+          23,
+          24,
+          21,
+          32
+        ],
+        "occupancy": [
+          0.828125,
+          0.6
+        ],
+        "centerOffset": [
+          1.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          25,
+          235,
+          107
+        ],
+        "margins": [
+          23,
+          25,
+          21,
+          33
+        ],
+        "occupancy": [
+          0.828125,
+          0.5857142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 400,
+    "enclosedTransparent": 435,
+    "faint": 983,
+    "possibleMatte": 509
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.278,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:33:20.403443+00:00"
+}
