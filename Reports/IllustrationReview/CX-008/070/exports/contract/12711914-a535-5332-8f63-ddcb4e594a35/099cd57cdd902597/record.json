@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "12711914-a535-5332-8f63-ddcb4e594a35",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 2,
+    "id": "12711914-a535-5332-8f63-ddcb4e594a35",
+    "assetID": "illus:12711914-a535-5332-8f63-ddcb4e594a35:adult:lateral",
+    "scientificName": "Priolepis nuchifasciata",
+    "commonName": "Orange reef-goby",
+    "master": "Reports/IllustrationReview/CX-008/070/12711914-a535-5332-8f63-ddcb4e594a35/r2/native.png",
+    "nativeSHA256": "0655767d4eb5910c4de3bb52e786521a4876c3a469f622429f5c3cdfd722f9ce",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Three bars now visible. Check spacing, greater saturation, pelvic spotting and dorsal ray counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/070/12711914-a535-5332-8f63-ddcb4e594a35/r2/generation.json",
+    "generationSHA256": "366d0b069ee4bcd66d0f16c72010dd08cfed3f87a969c9cc235d11e63f97bf73",
+    "origin": "Reports/IllustrationReview/CX-008/070/12711914-a535-5332-8f63-ddcb4e594a35/r2/generation.json",
+    "originSHA256": "366d0b069ee4bcd66d0f16c72010dd08cfed3f87a969c9cc235d11e63f97bf73"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "099cd57cdd90259775e125b49abe436a421b22a4385ef61c8eaeb619d5eaa3d5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1760,
+      875
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/12711914-a535-5332-8f63-ddcb4e594a35-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11450,
+  "format": "webp",
+  "sha256": "507b98501e98e670d212c96838e423c7bfd8246c3c11b1019e0fa57afd586fd3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          244,
+          124
+        ],
+        "margins": [
+          16,
+          14,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8088235294117647
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          242,
+          117
+        ],
+        "margins": [
+          18,
+          17,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7352941176470589
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          18,
+          241,
+          117
+        ],
+        "margins": [
+          18,
+          18,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7279411764705882
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 31,
+    "enclosedTransparent": 453,
+    "faint": 694,
+    "possibleMatte": 133
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.513,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T00:50:17.210566+00:00"
+}
