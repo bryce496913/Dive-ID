@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b7655e21-69e1-5ad5-85b9-96b574a7efba",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b7655e21-69e1-5ad5-85b9-96b574a7efba",
+    "assetID": "illus:b7655e21-69e1-5ad5-85b9-96b574a7efba:adult:lateral",
+    "scientificName": "Harengula humeralis",
+    "commonName": "Redear herring",
+    "master": "Reports/IllustrationReview/CX-008/082/b7655e21-69e1-5ad5-85b9-96b574a7efba/native.png",
+    "nativeSHA256": "c5224b592c7297940f03f974d70f34bbc3a9d37f48c3bf066075e2ddacd05cf3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify spot height, pelvic insertion and tail fork depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/082/b7655e21-69e1-5ad5-85b9-96b574a7efba/generation.json",
+    "generationSHA256": "b24838259c0dbc7d15e8e79f0291423fc57aa93e75f38ad86d53efb9d1ffd450",
+    "origin": "Reports/IllustrationReview/CX-008/082/b7655e21-69e1-5ad5-85b9-96b574a7efba/generation.json",
+    "originSHA256": "b24838259c0dbc7d15e8e79f0291423fc57aa93e75f38ad86d53efb9d1ffd450"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "10cbad797588dc697fa172d4ca000164b79c65739a7636873ba826cc797f89ea",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2126,
+      703
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 396,
+  "path": "display/b7655e21-69e1-5ad5-85b9-96b574a7efba-illus-adult-lateral-r1.webp",
+  "bytes": 81160,
+  "format": "webp",
+  "sha256": "4ed0c93660a17c651de6136cc557cfdab96b33f0fd4e6c57fc1803a8400319f9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          75,
+          46,
+          973,
+          348
+        ],
+        "margins": [
+          75,
+          46,
+          51,
+          48
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7626262626262627
+        ],
+        "centerOffset": [
+          12.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          86,
+          56,
+          971,
+          344
+        ],
+        "margins": [
+          86,
+          56,
+          53,
+          52
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.7272727272727273
+        ],
+        "centerOffset": [
+          16.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          87,
+          57,
+          970,
+          343
+        ],
+        "margins": [
+          87,
+          57,
+          54,
+          53
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.7222222222222222
+        ],
+        "centerOffset": [
+          16.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 173,
+    "outsideLargest": 1706,
+    "enclosedTransparent": 1694,
+    "faint": 5702,
+    "possibleMatte": 3833
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0101,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:12:53.271035+00:00"
+}

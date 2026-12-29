@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "df4209a7-8585-549f-af53-0f4d98fb3abb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "df4209a7-8585-549f-af53-0f4d98fb3abb",
+    "assetID": "illus:df4209a7-8585-549f-af53-0f4d98fb3abb:adult:lateral",
+    "scientificName": "Sardinella albella",
+    "commonName": "White sardinella",
+    "master": "Reports/IllustrationReview/CX-008/082/df4209a7-8585-549f-af53-0f4d98fb3abb/native.png",
+    "nativeSHA256": "c92388df617f17f0937b7d72cb609e513572873aade3c50223c236745eb21b6e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal height and anal length against additional adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/082/df4209a7-8585-549f-af53-0f4d98fb3abb/generation.json",
+    "generationSHA256": "0d73678032d55a0fccfcb71e27121850da31d80568400bf6d9cb6c683d833853",
+    "origin": "Reports/IllustrationReview/CX-008/082/df4209a7-8585-549f-af53-0f4d98fb3abb/generation.json",
+    "originSHA256": "0d73678032d55a0fccfcb71e27121850da31d80568400bf6d9cb6c683d833853"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9bd06c2007f89a0f028e1c099de01be8fe406937dfb7253d0fe07fb529e8e1cb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2128,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/df4209a7-8585-549f-af53-0f4d98fb3abb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8406,
+  "format": "webp",
+  "sha256": "e9b714dea6fc012e174d82ba2cc3ec14cffd47374a3a015a20edd5d90288f497",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          247,
+          91
+        ],
+        "margins": [
+          17,
+          11,
+          9,
+          11
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7843137254901961
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          244,
+          89
+        ],
+        "margins": [
+          19,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7450980392156863
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          244,
+          88
+        ],
+        "margins": [
+          19,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7254901960784313
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 60,
+    "enclosedTransparent": 353,
+    "faint": 606,
+    "possibleMatte": 226
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0738,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T15:12:53.924002+00:00"
+}
