@@ -1,0 +1,70 @@
+{
+  "speciesId": "9ded7cae-4eaf-5a42-9149-354c0ed0d11e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4325",
+    "inaturalist:photo:180632559"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nIstigobius nigroocellatus (Black-spotted goby), 9ded7cae-4eaf-5a42-9149-354c0ed0d11e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 6.5 cm standard length. Recorded at depths of 2–10 m.\n\nG — Biology\nadult. Slender translucent beige grey goby with high blue rimmed eye, rows of small brown dots with larger black spots along lower flank, alternating with pale blue white reflective flecks. Dark square blotch at tail root. Two low separate transparent dorsals, small black pelvic fins and clear truncate finely barred tail. Dorsal fin: 7 spines, 10–12 soft rays. Anal fin: 1 spines, 9–11 soft rays. Black pelvic fins\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "7834090240885707a57a39bc70ce2ac4ddaa8b7bb2982d6ac6fa20e5c62f4972",
+  "appearanceSHA256": "b797796521c455c77cb57082e752c03b1046b52d081e32259b9703e6bb004f4e",
+  "identitySHA256": "0770e7e411b748bcfed7bb3ca498102f89f007bb897b327e38859968f964d89b",
+  "promptSHA256": "ae2b8f0bac3a0b7e079e295a8f353292119f75f034e9066bf01d56d6e4188067",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "9ded7cae-4eaf-5a42-9149-354c0ed0d11e",
+    "scientificName": "Istigobius nigroocellatus",
+    "commonName": "Black-spotted goby",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender translucent beige grey goby with high blue rimmed eye, rows of small brown dots with larger black spots along lower flank, alternating with pale blue white reflective flecks. Dark square blotch at tail root. Two low separate transparent dorsals, small black pelvic fins and clear truncate finely barred tail. Dorsal fin: 7 spines, 10–12 soft rays. Anal fin: 1 spines, 9–11 soft rays. Black pelvic fins",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:4325",
+      "inaturalist:photo:180632559"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/9ded7cae-4eaf-5a42-9149-354c0ed0d11e-inat-180632559.jpg",
+  "photoSHA256": "ba77767f5b1e0df32063819b95d6e3e118189ac460d5d9bd0a8b57f5c925754b",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}
