@@ -89,6 +89,7 @@ struct MarineObservationParser: Sendable {
                 words += parts.map { (DescriptionNormalizer.Token(word: $0), position) }
             } else { words.append((token, position)) }
         }
+        if !isRecord { Self.readHalves(&words) }
 
         var consumed = Set<Int>()
         if !isRecord { readMeasurements(words, &consumed, &result) }
@@ -107,6 +108,26 @@ struct MarineObservationParser: Sendable {
         if !isRecord { Self.readOutline(&result) }
         result.observations = Self.merged(result.observations)
         return result
+    }
+
+    /// "Purple in front and yellow behind" is a purple front half and a yellow rear half. Only where both are
+    /// said, each right after a colour: "a black bar in front of the tail" is a place, not a half.
+    private static func readHalves(_ words: inout [(token: DescriptionNormalizer.Token, position: Int)]) {
+        func isColor(_ index: Int) -> Bool {
+            guard words.indices.contains(index), let concepts = MarineVocabulary.lexicon[words[index].token.word] else { return false }
+            return concepts.contains { if case .color = $0 { true } else { false } }
+        }
+        func ends(_ index: Int) -> Bool { !words.indices.contains(index) || !words[index].token.isWord || ["and", "but", "with"].contains(words[index].token.word) }
+        guard let front = words.indices.first(where: { words[$0].token.word == "in" && isColor($0 - 1) && words.indices.contains($0 + 1) && words[$0 + 1].token.word == "front" && ends($0 + 2) }) else { return }
+        for index in words.indices where ends(index + 1) {
+            let isRear = words[index].token.word == "behind" && isColor(index - 1)
+                || ["back", "rear"].contains(words[index].token.word) && index >= 3 && words[index - 1].token.word == "the" && words[index - 2].token.word == "at" && isColor(index - 3)
+            guard isRear else { continue }
+            words[index].token.word = "rear"
+            words[front].token.word = "front"
+            words[front + 1].token.word = "half"
+            return
+        }
     }
 
     /// "Diamond shaped", "a round ray", "a bumpy sea cucumber": words that mean a fish's outline from the

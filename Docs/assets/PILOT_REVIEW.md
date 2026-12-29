@@ -1,20 +1,20 @@
-# Review the pilots on an iPhone
+# Review the illustrations on an iPhone
 
-Written in CC-004A (2026-12-27). Debug builds only. You try sizes, pictures and backgrounds in the
+Written in CC-004A (2026-12-27) for the 20 pilots, updated in CC-007G for 458 more. Debug builds only. You try sizes, pictures and backgrounds in the
 app, note what you see and share the result. **A good note is not an approval**, and no setting
 here changes the rest of the app.
 
 **The owner has accepted all 20 pictures and the app's own size, picture, background and positioning
-(2026-12-27, D-CC-37),** so this review is optional now. The trial settings below stay for later art. To test the whole app, with numbered steps to tick off, use
-[the iPhone testing guide](../DEVICE_TESTING.md).
+(2026-12-27, D-CC-37),** so leave those settings alone and judge the **458 new candidates**. Which to look at first, with IDs: [64 of them](../../Reports/Identification/CC-007G/IllustrationDeviceReview.md).
+The numbered steps to tick off are in [phase O of the iPhone testing guide](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
 
 ## Steps
 
 1. **Build.** On the Mac, open `DiveID.xcodeproj`, choose the scheme **DiveID** and your iPhone, and
    press Run. The build configuration must be Debug, which is the default. *Expected: the app opens
    with your dive log unchanged.*
-2. **Open the gallery.** Home > scroll down > **Pilot Illustrations (Debug)**. *Expected: 20 candidates;
-   08 Red Lionfish says r3.* Controls stay at the top; swipe that line sideways to see all of them.
+2. **Open the gallery.** Home > scroll down > **Illustration Review (Debug)**. *Expected: "478 of 4,798 species illustrated",
+   the pilots first and then batch by batch.* Controls stay at the top; swipe that line sideways to see all of them.
 3. **Compare row sizes.** Tap **Row size** and try each. *Expected: the list changes at once and the names
    stay.* The line below the controls gives the picture frame's size. Turn on **Details** to see each
    row's own height as well.
@@ -29,10 +29,23 @@ here changes the rest of the app.
 7. **Record what you see.** In the preview, under **Your notes**, choose everything that applies, add text if you like,
    and tap **Save note**. Set the size, picture and background you are judging first: the note keeps them.
    *Expected: the note appears below, and is still there after you close and reopen the app.*
-8. **Export.** At the bottom of the gallery, tap **Load every picture**, then **Prepare export**, then **Share review**.
-   Save the two files or send them to yourself. The readable one can be pasted into a chat with either agent.
+8. **Export.** At the bottom of the gallery, tap **Load every picture listed**, then **Prepare export**, then **Share review**.
+   Save the three files or send them to yourself. The CSV is for Codex: one line per note, with the species ID, revision and checksums.
 
-## Look at these first
+## Finding a picture
+
+| Control | Finds |
+|---|---|
+| Search | Common name, scientific name, number (`023-12`) or species ID. Several words must all fit |
+| Show | All, **New candidates**, Pilots, **Not reviewed yet**, With a problem noted, **Species without one** |
+| Batch, Group | One of Codex's batches, or one kind of body, such as ray or moray |
+
+Filters add up. The arrows and swiping stay within what is listed. The first line of the list opens the overview: how many species
+have a picture, how many don't, and how many couldn't be used.
+
+A number is the batch and Codex's place in it. The pilots keep 01 to 20.
+
+## The pilots to look at first
 
 | # | Animal | Look for |
 |---|---|---|
@@ -63,7 +76,7 @@ The settings last until you leave the gallery. They reach the gallery and its pr
 
 ## Details
 
-The gallery's **Details** switch, and **Details** at the end of each preview, show the IDs, revision, file sizes, review
+The gallery's **Details** switch, and **Details** at the end of each preview, show the IDs, batch, group, known holds, revision, file sizes, review
 status and settings, what was asked for and what was drawn, the time to read and decode, whether it came
 from memory, and its size in memory.
 
@@ -86,13 +99,13 @@ from memory, and its size in memory.
 
 ## Export
 
-Two files with the same review: `DiveID-pilot-review-<time>.json` and `.md`. Nothing is sent unless you share it.
+Three files with the same review: `DiveID-pilot-review-<time>.json`, `.md` and `.csv`. Nothing is sent unless you share it.
 
 | In it | Not in it |
 |---|---|
 | Phone model and iOS version | The phone's name, or yours |
 | App version, build and configuration | Photos |
-| All 20 pilots with revision, checksums and review status | Dives, sightings, feedback |
+| All 478 with batch, revision, checksums and review status (JSON) | Dives, sightings, feedback |
 | Your notes, and separately any on earlier revisions | Places |
 | Loading times, picture memory, failures | Anything about other species |
 
@@ -105,6 +118,7 @@ Every field, for whoever reads the JSON: [PILOT_REVIEW_EXPORT.md](PILOT_REVIEW_E
 | Part | Where |
 |---|---|
 | Settings, zoom limits, notes, measurements, export | `Core/Models/PilotReview.swift` |
+| Filters, search, overview | `Core/Models/IllustrationGallery.swift` |
 | Gallery, preview, full screen | `Features/PilotIllustrations/` |
 | Drawing | `SpeciesIllustrationView`, the app's own, with the settings passed in by the gallery only |
 | Loading | `SpeciesIllustrationStore`, the app's own, with `exact` requests that refuse a stand-in |

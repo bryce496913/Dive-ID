@@ -168,7 +168,7 @@ def main(arguments=None):
     mode.add_argument("--report", metavar="FOLDER", type=Path, help="write the inventory, coverage and storage reports there")
     parser.add_argument("--decision", help="with --authorise: the owner's decision in coordination/DECISIONS.md")
     parser.add_argument("--revisions", action="store_true", help="with --authorise: also move species already allowed to their latest revision")
-    parser.add_argument("--decode", action="store_true", help="also decode every picture in full (needs Pillow)")
+    parser.add_argument("--decode", action="store_true", help="also decode every picture in full and look for veils left around an animal (needs Pillow)")
     options = parser.parse_args(arguments)
     if options.authorise:
         for line in candidates.authorise(options.authorise, options.decision, options.revisions): print(line)
@@ -176,7 +176,9 @@ def main(arguments=None):
         inventory.report(options.report)
         return 0
     files, inventories, problems, counts = everything()
-    if options.decode: problems += candidates.undecodable(files)
+    if options.decode:
+        problems += candidates.undecodable(files)
+        for name, share in candidates.hazy(files): print(f"look at {name}: a faint veil covers {share:.0%} of the picture outside the animal")
     changes = differences(files, inventories)
     if options.check: problems += changes
     elif options.dry_run:

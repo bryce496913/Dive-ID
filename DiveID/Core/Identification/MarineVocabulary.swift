@@ -75,20 +75,20 @@ enum MarineVocabulary {
 
     private static let lists: [(Concept, String)] = [
         // Patterns.
-        (.pattern(.stripes, nil, nil), "stripe|striped|stripy|stripey|stripe pattern|band|banded|line|lined|streak|streaked"),
+        (.pattern(.stripes, nil, nil), "stripe|striped|stripy|stripey|stripe pattern|strip|band|banded|line|lined|streak|streaked"),
         (.pattern(.stripes, .vertical, nil), "bar|barred|vertical stripe|vertical line|vertical band|convict|zebra|zebra striped|zebra stripe|saddle bar"),
         (.pattern(.stripes, .horizontal, nil), "horizontal stripe|horizontal line|horizontal band|lengthwise stripe"),
         (.pattern(.stripes, .ring, nil), "ring|ringed"),
         (.pattern(.stripes, nil, nil), "tiger striped|wavy line|squiggle|squiggly line|squiggly|zigzag|scribble|chevron"),
-        (.pattern(.spots, nil, nil), "spot|spotted|spotty|dot|dotted|dotty|speckle|speckled|freckle|freckled|polka dot|polka|leopard print|circle|fleck|flecked"),
+        (.pattern(.spots, nil, nil), "spot|spotted|spotty|dot|dotted|dotty|speckle|speckled|freckle|freckled|polka dot|polka|leopard print|circle|fleck|flecked|speck|peppered"),
         (.pattern(.eyespot, nil, nil), "eyespot|eye spot|false eye|ocellu|ocellus|ocellated|fake eye"),
-        (.pattern(.patches, nil, nil), "patch|patche|patchy|blotch|blotche|blotched|blotchy|mottled|mottling|marbled|splotch|splotche|splodge|blob"),
+        (.pattern(.patches, nil, nil), "patch|patche|patchy|blotch|blotche|blotched|blotchy|mottled|mottling|marbled|splotch|splotche|splodge|blob|smudge|smudgy|smear|smeared"),
         (.pattern(.marks, nil, nil), "marking|bit|mark|swirl|teardrop|pattern on it"),
         (.pattern(.saddles, nil, nil), "saddle|saddled"),
         (.pattern(.net, nil, nil), "honeycomb|net pattern|netted|reticulated|reticulation|mesh|maze|mazelike|checkered|chequered|checked|lattice|scrawled|scribbled"),
         (.edge, "edge|edged|edging|margin|margined|border|bordered|rim|rimmed|tip|tipped|trim|trimmed|fringe|fringed|outline|outlined|bordering"),
         (.orientation(.vertical), "vertical|vertically|up and down|top to bottom"),
-        (.orientation(.horizontal), "horizontal|horizontally|lengthwise|lengthway|along its body|along the body|down the side|down its side|along its side|along the side|head to tail"),
+        (.orientation(.horizontal), "horizontal|horizontally|lengthwise|lengthway|along its body|along the body|down the side|down its side|along its side|along the side|head to tail|head to its tail|nose to tail|nose to its tail|nose to the tail|snout to tail|snout to its tail|mouth to tail|mouth to its tail|eye to tail|eye to its tail|gill to its tail"),
         (.orientation(.diagonal), "diagonal|diagonally|slanting|slanted|oblique"),
 
         // Parts of the body.
@@ -155,7 +155,7 @@ enum MarineVocabulary {
         (.feature(.ridges), "ridge|keel"),
         (.feature(.hammerHead), "hammer|head like a hammer|hammer shaped|t shaped head"),
         (.feature(.saw), "saw for a nose|saw like|chainsaw"),
-        (.feature(.eyesOneSide), "both eyes on one side|eyes on one side|both eyes on top|two eyes on one side"),
+        (.feature(.eyesOneSide), "both eyes on one side|eyes on one side|both eyes on top|two eyes on one side|both its eyes on top|both eyes facing up|both its eyes facing up"),
         (.feature(.fanFins), "fan fin|big fan fin|fanlike spine|fan like fin|feather shaped fin|feathery fin|fins like feathers|spreading pectoral fin|huge pectoral fin|mane of fins|feathery|broad pectoral fin"),
         (.feature(.sucker), "stuck to|attached to|clinging to|hitching a ride|holding on to a"),
         (.feature(.legs), "leg|little leg|little feet|feet|foot like fin|walking on its fins|sitting on its fins"),

@@ -214,3 +214,17 @@ def undecodable(files):
                     problems.append(f"{name}: no transparent background, or nothing on it")
         except Exception as error: problems.append(f"{name}: can't be decoded: {error}")
     return problems
+
+
+def hazy(files):
+    """Pictures with a faint veil left around the animal, seen in the thumbnail. Someone should look; nothing is refused for it."""
+    import io
+    from PIL import Image, ImageFilter
+    found = []
+    for name, data in sorted(files.items()):
+        if not name.endswith("-thumb.webp"): continue
+        with Image.open(io.BytesIO(data)) as image: alpha = image.convert("RGBA").getchannel("A")
+        away = alpha.point(lambda value: 255 if value > 60 else 0).filter(ImageFilter.MaxFilter(9)).point(lambda value: 255 - value)
+        share = sum(alpha.histogram(mask=away)[3:]) / (alpha.width * alpha.height)
+        if share > 0.01: found.append((name, share))
+    return found

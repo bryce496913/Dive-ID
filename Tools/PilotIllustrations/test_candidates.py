@@ -1,5 +1,6 @@
 import csv
 import hashlib
+import importlib.util
 import io
 import json
 import shutil
@@ -191,6 +192,17 @@ class OneCandidate(unittest.TestCase):
         before = state()
         for mode in ("--check", "--dry-run"): self.assertEqual(P.main([mode]), 0)
         self.assertEqual(state(), before)
+
+    @unittest.skipUnless(importlib.util.find_spec("PIL"), "needs Pillow")
+    def test_a_veil_left_around_the_animal_is_pointed_out(self):
+        from PIL import Image, ImageDraw
+        def picture(veil):
+            image = Image.new("RGBA", (256, 128), (200, 200, 200, veil))
+            ImageDraw.Draw(image).ellipse((60, 30, 190, 100), fill=(200, 120, 0, 255))
+            data = io.BytesIO(); image.save(data, "WEBP", lossless=True, exact=True)
+            return data.getvalue()
+        found = C.hazy({"clean-thumb.webp": picture(0), "veiled-thumb.webp": picture(12), "veiled.webp": picture(12)})
+        self.assertEqual([name for name, _ in found], ["veiled-thumb.webp"])
 
 
 if __name__ == "__main__":
