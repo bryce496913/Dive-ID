@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Whether a built app carries the pilot illustrations: Debug must, Release and Internal must not.
+"""Whether a built app carries the unapproved illustrations: Debug must, Release and Internal must not.
 
     python3 Tools/PilotIllustrations/check_build.py --expect present|absent path/to/DiveID.app
 """
@@ -13,8 +13,8 @@ PILOT = Path(__file__).resolve().parents[2] / "Data/SpeciesIllustrations/Integra
 
 
 def pilot_files_in(app):
-    """Pilot files anywhere in an app, whatever folder they ended up in: by name, by a manifest's purpose, or by content."""
-    assets = json.loads((PILOT / "IllustrationManifest.json").read_text())["assets"]
+    """Pilot and candidate files anywhere in an app, whatever folder they ended up in: by name, by a manifest's purpose, or by content."""
+    assets = [asset for path in PILOT.rglob("IllustrationManifest.json") for asset in json.loads(path.read_text())["assets"]]
     names = {Path(a[kind]["path"]).name for a in assets for kind in ("display", "thumbnail")}
     digests = {a[kind]["sha256"] for a in assets for kind in ("display", "thumbnail")}
     found = []
