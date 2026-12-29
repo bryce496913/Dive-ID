@@ -19,7 +19,7 @@ VOCABULARY = {
     "markings": {"barbels", "beak", "eye stripe", "fin edge", "patches", "saddles", "shell", "spines", "spots", "stripes", "tail", "teeth"},
     "bodyShapes": {"leaflike", "compressed", "disk", "elongated", "flat", "oval", "pointed", "robust", "round", "serpentine", "torpedo"},
     "habitats": {"anemone", "deep", "lagoon", "mangrove", "open water", "reef", "rubble", "sand", "seagrass", "shallow", "surface", "wall", "wreck"},
-    "categories": {"crustacean", "eel", "fish", "horseshoe crab", "jellyfish", "mollusk", "octopus", "ray", "sea cucumber", "sea squirt", "sea urchin", "seahorse", "shark", "squid", "turtle", "worm"},
+    "categories": {"crustacean", "eel", "fish", "horseshoe crab", "jellyfish", "mollusk", "octopus", "ray", "sea anemone", "sea cucumber", "sea squirt", "sea star", "sea urchin", "seahorse", "shark", "squid", "turtle", "worm"},
     "behaviors": {"anemone association", "bottom-swimming", "burrowing", "cleaning", "feeding", "grazing", "hiding", "hovering", "open-water cruising", "resting", "schooling", "solitary", "swimming"},
     "regions": {"aruba", "atlantic", "bahamas", "belize", "bermuda", "bonaire", "british virgin islands", "caribbean", "cayman islands", "cozumel", "curaçao", "curacao", "dominican republic", "fiji", "florida", "gulf of mexico", "hawaii", "indian", "indo-pacific", "jamaica", "pacific", "puerto rico", "turks and caicos", "us virgin islands", "western atlantic"},
 }
@@ -327,7 +327,7 @@ RISK_WEIGHTS = {
 # Largest plausible maximum size (cm) per category; above this the size is suspect.
 CATEGORY_MAX_SIZE_CM = {
     "fish": 600, "shark": 2100, "ray": 950, "eel": 400, "seahorse": 40, "crustacean": 120, "mollusk": 150,
-    "octopus": 600, "squid": 2000, "turtle": 300, "sea cucumber": 300, "sea urchin": 40, "jellyfish": 250,
+    "octopus": 600, "squid": 2000, "turtle": 300, "sea cucumber": 300, "sea urchin": 40, "sea star": 100, "sea anemone": 125, "jellyfish": 250,
     "worm": 300, "sea squirt": 50, "horseshoe crab": 80,
 }
 DEPTH_OUTLIER_MAXIMUM_M = 4000      # deeper than any plausible recorded range for these species

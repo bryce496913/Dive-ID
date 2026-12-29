@@ -49,6 +49,8 @@ import catalogue_validation  # noqa: E402
 import global_batches  # noqa: E402
 import paired_write  # noqa: E402
 import photo_batches  # noqa: E402
+sys.path.append(str(HERE.parent / "Expansion"))
+import staged  # noqa: E402
 
 PACK = REPO / "DiveID/Resources/IdentificationPacks/Global"
 CARIBBEAN = REPO / "DiveIDTests/Fixtures/IdentificationPacks/Caribbean/Creatures.json"
@@ -219,6 +221,9 @@ def main(argv=None):
     staging, pack = Path(args.staging), Path(args.pack)
     drafts = [r for f in sorted(glob.glob(str(staging / "Drafts" / "batch-*.json"))) for r in json.loads(Path(f).read_text())]
     drafts += carried_caribbean(drafts, json.loads(Path(args.caribbean).read_text()))
+    # Species the owner let in from a staged set (Tools/Expansion). None until an Activation.json exists.
+    expansions = staged.activated(staging.parent)
+    drafts += [r for item in expansions for r in item["records"]]
     risk = json.loads((staging / "RiskReport.json").read_text())["records"]
     records, excluded, dropped = compose(drafts, risk)
     reviews, review_report = apply_reviews(records, Path(args.batches))
@@ -227,7 +232,7 @@ def main(argv=None):
     corrected = corrections.apply(records, correction_sets)
     require_no_images(records)
     manifest = manifest_for(records, json.loads((pack / "PackManifest.json").read_text()), review_report["approvalsRecorded"],
-                            len(correction_sets))
+                            len(correction_sets) + len(expansions))
     catalogue_validation.validate_catalogue(records, manifest, pack)  # raises on any error; pack files not written
     action = write_pack(pack, creatures_text(records), json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
     applied = Path(args.batches) / "AppliedApprovals.json"

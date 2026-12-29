@@ -67,13 +67,13 @@ LENGTH_WORDS = {"totalLength": "total length", "standardLength": "standard lengt
                 "carapaceWidth": "carapace width", "shellLength": "shell length", "mantleLength": "mantle length",
                 "bodyLength": "body length"}
 RAY_ORDERS = {"Myliobatiformes", "Rajiformes", "Rhinopristiformes", "Torpediniformes"}
-CLASS_CATEGORIES = {"Echinoidea": "sea urchin", "Holothuroidea": "sea cucumber", "Scyphozoa": "jellyfish",
+CLASS_CATEGORIES = {"Echinoidea": "sea urchin", "Asteroidea": "sea star", "Holothuroidea": "sea cucumber", "Scyphozoa": "jellyfish",
                     "Polychaeta": "worm", "Ascidiacea": "sea squirt", "Merostomata": "horseshoe crab",
                     "Malacostraca": "crustacean", "Thecostraca": "crustacean", "Bivalvia": "mollusk", "Gastropoda": "mollusk"}
 TURTLE_FAMILIES = {"Cheloniidae", "Dermochelyidae"}
 GROUP_NOUNS = {"fish": "fish", "shark": "shark", "ray": "ray", "eel": "eel", "seahorse": "seahorse", "crustacean": "crustacean",
                "mollusk": "mollusk", "octopus": "octopus", "squid": "squid", "turtle": "sea turtle", "sea cucumber": "sea cucumber",
-               "sea urchin": "sea urchin", "jellyfish": "jellyfish", "worm": "marine worm", "sea squirt": "sea squirt",
+               "sea urchin": "sea urchin", "sea star": "sea star", "sea anemone": "sea anemone", "jellyfish": "jellyfish", "worm": "marine worm", "sea squirt": "sea squirt",
                "horseshoe crab": "horseshoe crab"}
 LIFESTYLE = {"reef-associated": "reef-associated", "demersal": "bottom-living", "benthic": "bottom-living",
              "bathydemersal": "deep bottom-living", "benthopelagic": "near-bottom", "pelagic-neritic": "coastal open-water",

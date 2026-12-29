@@ -46,7 +46,7 @@ PARTS = {
 LABELS = {"general": "Any colour", "primary": "Body colour", "secondary": "A second body colour", "predominant": "One colour predominates", "uniform": "Whether it is one colour all over",
           **{k: v[0] for k, v in PARTS.items()}, "margin": "Fin edges or tips", "pattern": "Markings", "stripes": "Stripe colour", "bands": "Vertical bar colour", "spots": "Spot colour", "variation": "Other forms and their colours"}
 # Animals with none of a fish's fins; a colour of "its tail" means nothing for them.
-FINLESS_GROUPS = {"crustacean", "mollusk", "octopus", "squid", "sea cucumber", "sea urchin", "starfish", "worm", "jellyfish", "coral", "sponge", "sea squirt", "horseshoe crab", "turtle"}
+FINLESS_GROUPS = {"crustacean", "mollusk", "octopus", "squid", "sea cucumber", "sea urchin", "starfish", "brittle star", "sea anemone", "worm", "jellyfish", "coral", "sponge", "sea squirt", "horseshoe crab", "turtle"}
 
 
 def read(entry):

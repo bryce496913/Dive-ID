@@ -44,6 +44,8 @@ REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 from catalog_review import PUBLICATION_FIELDS, content_fingerprint  # noqa: E402
 import catalogue_validation  # noqa: E402
+sys.path.append(str(HERE.parent / "Expansion"))
+import staged  # noqa: E402
 
 SCHEMA_VERSION = 1
 SAMPLE_SIZE = 30
@@ -208,7 +210,7 @@ def prepare(batch, seed=None, force_new=False, root=BATCHES, pages=PAGES, pack=P
     records every record is sampled, so the page shows them all."""
     records = json.loads((Path(pack) / "Creatures.json").read_text())
     metadata = json.loads((Path(pack) / "PackManifest.json").read_text())
-    risk = json.loads(Path(risk_path).read_text())["records"]
+    risk = {**json.loads(Path(risk_path).read_text())["records"], **staged.risk(Path(risk_path).resolve().parents[1])}
     member_ids, batch_id, rereview_of = None, batch_name(batch) if batch is not None else None, None
     if members is not None:
         if rereview:

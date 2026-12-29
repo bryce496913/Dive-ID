@@ -1,0 +1,53 @@
+{
+ "note": "Written by Tools/Expansion/expansion.py trial. A trial import into a separate copy; nothing here is authorised or in the app.",
+ "speciesBefore": 4798,
+ "added": 165,
+ "speciesAfter": 4963,
+ "addedByGroup": {
+  "crustacean": 35,
+  "ray": 2,
+  "sea anemone": 40,
+  "sea star": 80,
+  "shark": 8
+ },
+ "existingIDsKept": true,
+ "existingRecordsUnchanged": true,
+ "existingSearchEvidenceUnchanged": true,
+ "addedWithSearchEvidence": 165,
+ "addedAreAllDrafts": true,
+ "addedWithAnImage": 0,
+ "releaseWouldShow": 4798,
+ "packVersion": 28,
+ "addedPerRegion": {
+  "IndoPacific": 80,
+  "Mediterranean": 30,
+  "PacificCoast": 40,
+  "TropicalAtlantic": 56
+ },
+ "speciesExport": [
+  "4963 species, 4963 requests, 9181 issues: written.",
+  "newSpecies: 165 04b4a49b-6beb-5951-9b39-e7f8e18749c4, 078d8bc3-03a3-5bbb-9c32-38473c1649f7, 08c9daae-5c27-5f59-80de-9add6c3c14ad, 09193e7d-c0a5-5a4b-a42f-c681975af8ff, 099ac28c-b2e5-514d-b440-8e1bd42ac5c2, 09c765d8-3ad7-5ac9-bfd6-c120dab0f02f, 09d73b2e-7b66-5656-86ab-c5c0b049a6f3, 0a026c56-1f69-565b-8fd5-99d2a7e68033, 0a10b956-e59d-5362-a492-648342bb91d2, 0c0b80db-4544-59c8-8ec9-76d0585eb041, 0c8a50bf-b705-5af5-a65d-33e6c4949f08, 0c9a28f1-825a-5e7b-84b4-0590fb3357a2, 0cec95a8-f0af-5a1a-8d41-b05d63144ecc, 0f5b6cca-fe24-5b9f-ba5b-7325a63f7105, 0f8f3467-9500-58f5-8fef-5a4dcc4996b4, 100c9b68-c8bb-53f5-896f-050c26b5ab8a, 1264431f-caab-5ef2-a816-c2f4cd83af33, 12f44a0e-8dc9-5c10-a85d-295f13b1a0fe, 1531f816-b360-5296-91b4-c1486976409b, 15d5af48-f91f-5fc6-8431-25c0eaade283 …",
+  "removedSpecies: 0",
+  "updatedDescriptions: 0",
+  "updatedAppearance: 0",
+  "changedNamesOrTaxonomy: 0",
+  "withIllustrationRecords: 0",
+  "withApprovedIllustrations: 0",
+  "illustrationsNeedingRenewedReview: 0"
+ ],
+ "illustrationCheck": [
+  "20 pilots and 492 candidates checked, 0 problem(s)."
+ ],
+ "changedWithoutActivation": [],
+ "afterRollback": {
+  "differentFiles": [
+   "exports/species/image_generation_queue.json",
+   "exports/species/species_export_report.md",
+   "exports/species/species_master_export.json"
+  ],
+  "sameCatalogue": true,
+  "sameSearchEvidence": true,
+  "exportDiffersOnlyInItsStamp": true
+ },
+ "staged": "f3c9ecebd8a15991fa1569e67d189152946d1a62593368209b9b5f7de87e3b83"
+}
