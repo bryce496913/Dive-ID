@@ -19,7 +19,7 @@ Amblyglyphidodon orbicularis | — | — | Dark head against rock, cannot separa
 [Amblyglyphidodon ternatensis](505cecfb-d43f-549a-986a-02da898f604e/) | 1 | [master](505cecfb-d43f-549a-986a-02da898f604e/native.png) · [display](exports/contract/505cecfb-d43f-549a-986a-02da898f604e/beeea9ecf84e8b20/display/505cecfb-d43f-549a-986a-02da898f604e-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/505cecfb-d43f-549a-986a-02da898f604e/db7973e4bcbaffc9/thumbnails/505cecfb-d43f-549a-986a-02da898f604e-illus-adult-lateral-r1-thumb.webp) | Pair passes · Pelvic yellow clear. Check anal yellow extent and forehead curvature.
 Amblypomacentrus annulatus | — | — | Small striped individual from above. Need adult profile. inaturalist:photo:513586346
 Amblypomacentrus breviceps | — | — | Head-on view prevents assessment of rear band and fin margins. inaturalist:photo:732740703
-Amblypomacentrus clarus | — | — | Export anal soft-ray range 12–2 reversed. See CX-008-R3. inaturalist:photo:327277049
+Amblypomacentrus clarus | — | — | Reconcile changed identity or appearance. Export anal soft-ray range 12–2 reversed. See CX-008-R3. inaturalist:photo:327277049
 Amblypomacentrus tricinctus | — | — | Rear view obscures head and band paths. inaturalist:photo:5557184
 Amphiprion akallopisos | — | — | Wrapped in anemone. Need dorsal stripe origin and tail. inaturalist:photo:63407217
 Amphiprion akindynos | — | — | Only portion of black and white trunk visible. Need adult face and caudal colour. inaturalist:photo:380820831

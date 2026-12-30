@@ -1,7 +1,7 @@
 import csv
 import unittest
 
-from catalogue_progress import BASE, EXPORT, PROGRESS, load, pilots, unique, verify_checkpoint
+from catalogue_progress import expansion_holds, BASE, EXPORT, PROGRESS, load, pilots, unique, verify_checkpoint
 
 
 class CatalogueProgressTests(unittest.TestCase):
@@ -13,6 +13,10 @@ class CatalogueProgressTests(unittest.TestCase):
         with (PROGRESS/'primary.csv').open() as f:
             rows=unique(list(csv.DictReader(f)))
         self.assertEqual(rows.keys(),unique(load(EXPORT/'image_generation_queue.json')['requests']).keys())
+        self.assertEqual({i for i,r in rows.items() if r['batch']=='deferred'},expansion_holds())
+        for i in expansion_holds():
+            self.assertEqual(rows[i]['status'],'blocked')
+            self.assertFalse(rows[i]['master'])
         accepted=pilots()
         self.assertEqual(len(accepted),20)
         for sid,pilot in accepted.items():

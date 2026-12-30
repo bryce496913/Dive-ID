@@ -89,6 +89,8 @@ def batch_report(batch, rows, pilots):
 
 
 def report(rows):
+    deferred=sum(r['batch']=='deferred' for r in rows)
+    rows=[r for r in rows if r['batch']!='deferred']
     pilots=[r for r in rows if r['batch']=='pilot']
     generated=[r for r in rows if r['master']]
     new=[r for r in generated if r['batch']!='pilot']
@@ -117,6 +119,7 @@ def report(rows):
            ' · '.join(f"[Batch {b}]({b}/)" for b in batches),
            '', '[Coverage by batch, family, group and region](coverage.csv) · [Pilot acceptance](D-CX-05.json) · [Progress](../../../Data/SpeciesIllustrations/Progress/primary.csv)','',
            f"**{len(generated)} of {len(rows)} generated ({len(generated)/len(rows):.2%}). {remain} primary images remaining.**",
+           '',f"Separate from the illustration orders, {deferred} draft species await owner direction (CC-007I.1-R1). The full export contains {len(rows)+deferred} species.",
            '',f"{len(pilots)} accepted pilots in Debug. {len(new)} new primary candidates, {len(reviewed)} Q90 pairs structurally validated. All {len(reviewed)} await human review. No production approvals or production integrations (0%).",
            '',f"{len(generated)} have independent scientific and technical review holds. {sum(r['status']=='blocked' for r in rows)} additional requests await description or photo evidence. Unassigned groups need anatomical classification. Approval counts refer to the current empty production inventory.",
            '',f"Mean new attempts {mean(int(r['attempts']) for r in new):.2f}. New archived PNGs including revisions {archive:,} bytes. Existing pilot masters {pilotbytes:,} bytes. Selected new Q90 pairs {sum(sizes):,} bytes, mean {mean(sizes):,.0f}.",

@@ -121,7 +121,14 @@ def csv_write(path,rows):
     temp.replace(path)
 
 
+def expansion_holds():
+    """CC-007I.1-R1 reserves these UUIDs outside numbered illustration orders."""
+    with (ROOT/'Reports/Identification/CC-007I.1/ExpansionIllustrations.csv').open() as f:
+        return {r['speciesId'] for r in csv.DictReader(f)}
+
+
 def queue():
+    deferred=expansion_holds()
     image_input('Hybrid',load(DEFAULT/'master-reference.json'))
     master=unique(load(EXPORT/'species_master_export.json')['species'])
     requests=unique(load(EXPORT/'image_generation_queue.json')['requests'])
@@ -154,13 +161,13 @@ def queue():
             old=previous[sid]
             old.update(status='identity review',issues='Absent from export',eligible=False)
             result.append(old)
-            if old['batch']!='pilot':
+            if old['batch'] not in ('pilot','deferred'):
                 slot+=1
             continue
         r,q=resolve(sid)
         old=previous.get(sid,{})
         pilot=accepted.get(sid)
-        if not pilot:
+        if not pilot and sid not in deferred:
             slot+=1
         batch='pilot' if pilot else f'{1+(slot-1)//25:03}'
         variant=pilot['variant'] if pilot else q['variantKey']
@@ -174,7 +181,10 @@ def queue():
         for v in q['availableVariants']:
             if v['variantKey']!=variant:
                 variants.append(dict(speciesId=sid,variant=v['variantKey'],status='future review'))
-        if pilot:
+        if sid in deferred:
+            row.update(batch='deferred', status='blocked', research='needs evidence',
+                       issues='CC-007I.1-R1 draft awaiting owner direction')
+        elif pilot:
             row.update(research='pilot',status='integrated debug',processing='existing',scientificQA='review',
                        technicalQA='held',visualQA='D-CX-05 accepted',human='visual only',
                        revision=pilot['revision'],attempts=pilot['revision'],master=pilot['master'],

@@ -30,6 +30,6 @@ Caranx hippos | — | — | Hand conceals pectoral marking. Verify separation fr
 [Caranx ignobilis](96b944d1-9f04-5d6f-ac63-44be3340f4a2/) | 1 | [master](96b944d1-9f04-5d6f-ac63-44be3340f4a2/native.png) · [display](exports/contract/96b944d1-9f04-5d6f-ac63-44be3340f4a2/0d83d6d859a22525/display/96b944d1-9f04-5d6f-ac63-44be3340f4a2-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/96b944d1-9f04-5d6f-ac63-44be3340f4a2/58d4369b9f896e0b/thumbnails/96b944d1-9f04-5d6f-ac63-44be3340f4a2-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check unresolved pelvic fins, prominent scutes and vertical sheen against adult photo.
 Caranx latus | — | — | Mixed catch hides fin margins and caudal tips. Verify eye size and tail. inaturalist:photo:711825277
 Caranx lugubris | — | — | Blue water obscures true pigmentation and overlapping tail. inaturalist:photo:343986484
-Caranx melampygus | — | — | Distant reef lacks clear subject. Truncate tail record needs review. inaturalist:photo:178876300
+Caranx melampygus | — | — | Reconcile changed identity or appearance. Distant reef lacks clear subject. Truncate tail record needs review. inaturalist:photo:178876300
 
 [Margin and encoding flags](issues.jpg)

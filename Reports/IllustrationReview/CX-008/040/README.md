@@ -13,7 +13,7 @@ Halichoeres melanochir | — | — | Black axil visible but pelvic fins conceale
 Halichoeres melanurus | — | — | Ocellated striped phase. Need confirmation of mature tail pattern before adopting. inaturalist:photo:929549
 Halichoeres melasmapomus | — | — | Multiple dorsal ocelli suggest early phase. Confirm adult cheek and caudal markings. inaturalist:photo:38137185
 Halichoeres miniatus | — | — | Overhead view obscures cheek circles and lower flank. inaturalist:photo:269240221
-Halichoeres nebulosus | — | — | Curved dorsal view masks lateral markings. Verify Atlantic range R15. inaturalist:photo:707545112
+Halichoeres nebulosus | — | — | Reconcile changed identity or appearance. Curved dorsal view masks lateral markings. Verify Atlantic range R15. inaturalist:photo:707545112
 Halichoeres nicholsi | — | — | Orange phase with strong cast. Need clearer face and spots. inaturalist:photo:66364160
 Halichoeres nigrescens | — | — | Small line-caught specimen with compressed fins. Need adult profile. inaturalist:photo:602977523
 Halichoeres orientalis | — | — | Steep head down view. Need extended front dorsal and flank patch. inaturalist:photo:587355608

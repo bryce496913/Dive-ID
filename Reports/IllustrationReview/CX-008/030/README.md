@@ -19,7 +19,7 @@ Chaetodon flavocoronatus | — | — | Tail partly obscured. Confirm yellow crow
 Chaetodon gardineri | — | — | Head cut at frame edge. Need complete snout and facial stripe. inaturalist:photo:624469113
 Chaetodon guentheri | — | — | Rock obscures mouth and mask. Need intact head detail. inaturalist:photo:18275791
 Chaetodon guttatissimus | — | — | Too distant to map dots and yellow fin edge. inaturalist:photo:727961104
-Chaetodon hoefleri | — | — | Verify unusual 1–24 dorsal soft ray range and adult stripe count. inaturalist:photo:424743322
+Chaetodon hoefleri | — | — | Reconcile changed identity or appearance. Verify unusual 1–24 dorsal soft ray range and adult stripe count. inaturalist:photo:424743322
 Chaetodon humeralis | — | — | Photo shows seabird. Replace with identified adult fish. inaturalist:photo:33230928
 [Chaetodon interruptus](d8e05a1e-758d-55ad-b221-136480bea362/) | 1 | [master](d8e05a1e-758d-55ad-b221-136480bea362/native.png) · [display](exports/contract/d8e05a1e-758d-55ad-b221-136480bea362/1066e1f25a3d143f/display/d8e05a1e-758d-55ad-b221-136480bea362-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/d8e05a1e-758d-55ad-b221-136480bea362/7eae017da7a92290/thumbnails/d8e05a1e-758d-55ad-b221-136480bea362-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check exaggerated length of tapered mark.
 Chaetodon kleinii | — | — | Check adult bar intensity in clear lighting. inaturalist:photo:530434066

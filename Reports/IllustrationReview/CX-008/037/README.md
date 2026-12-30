@@ -27,7 +27,7 @@ Chlorurus frontalis | — | — | Distant group in blue shadow. Need isolated ad
 Choerodon anchorago | — | — | Handheld juvenile proportions and yellow band. Need adult markings. inaturalist:photo:608835099
 Choerodon cephalotes | — | — | Deep green cast. Confirm adult tusks and phase colours. inaturalist:photo:38757140
 Choerodon cyanodus | — | — | Landed specimen with folded fins. Need live phase and fin spread. inaturalist:photo:118044263
-Choerodon fasciatus | — | — | Barbels trait unsupported by side photo. Resolve against dentition before depicting mouth. inaturalist:photo:22549650
+Choerodon fasciatus | — | — | Reconcile changed identity or appearance. Barbels trait unsupported by side photo. Resolve against dentition before depicting mouth. inaturalist:photo:22549650
 Choerodon graphicus | — | — | Small angled view. Confirm adult graphic bars and cheek pattern. inaturalist:photo:133770342
 Choerodon jordani | — | — | Small striped phase. Confirm maturity before adult rendering. inaturalist:photo:107552207
 [Choerodon monostigma](3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/) | 1 | [master](3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/native.png) · [display](exports/contract/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/56ceec1ab4d8465c/display/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91/1a51f2c8377480b3/thumbnails/3e1e474e-d9dc-5df5-b6eb-03301b1f6b91-illus-adult-lateral-r1-thumb.webp) | Pair passes · Spot sequence visible. Check saddle size, tail darkness and adult phase. Mouth closed.
