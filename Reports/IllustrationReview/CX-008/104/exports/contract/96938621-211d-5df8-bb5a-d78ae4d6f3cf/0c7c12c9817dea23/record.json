@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "96938621-211d-5df8-bb5a-d78ae4d6f3cf",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96938621-211d-5df8-bb5a-d78ae4d6f3cf",
+    "assetID": "illus:96938621-211d-5df8-bb5a-d78ae4d6f3cf:adult:lateral",
+    "scientificName": "Ablabys macracanthus",
+    "commonName": "Spiny waspfish",
+    "master": "Reports/IllustrationReview/CX-008/104/96938621-211d-5df8-bb5a-d78ae4d6f3cf/native.png",
+    "nativeSHA256": "52bb382c6ba5ac605d71d2870f767883f845fed80285bff1b6dd12c5e45f9a71",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Too deep and ornate with overly large pectoral. Dorsal count appears low."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/96938621-211d-5df8-bb5a-d78ae4d6f3cf/generation.json",
+    "generationSHA256": "dc036019c11e5c3925bcab0a782ab685dca3009a2f8b97c92e36a43cff9107d6",
+    "origin": "Reports/IllustrationReview/CX-008/104/96938621-211d-5df8-bb5a-d78ae4d6f3cf/generation.json",
+    "originSHA256": "dc036019c11e5c3925bcab0a782ab685dca3009a2f8b97c92e36a43cff9107d6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0c7c12c9817dea23096c770319db01c18a256885b98b79b6d09e4bdeadd04f94",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/96938621-211d-5df8-bb5a-d78ae4d6f3cf-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 18298,
+  "format": "webp",
+  "sha256": "d789bc979ba5bfb657311e8a5b613f92bf7e7e90461b9fcce60734966adab2da",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          244,
+          168
+        ],
+        "margins": [
+          17,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8666666666666667
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          242,
+          167
+        ],
+        "margins": [
+          19,
+          14,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.85
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          241,
+          166
+        ],
+        "margins": [
+          20,
+          15,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8388888888888889
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 42,
+    "outsideLargest": 241,
+    "enclosedTransparent": 546,
+    "faint": 1185,
+    "possibleMatte": 419
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1445,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:04:01.120109+00:00"
+}

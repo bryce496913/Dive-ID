@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "assetID": "illus:5e1834f8-29c2-543a-b5d3-e5d42e264a40:adult:lateral",
+    "scientificName": "Zenarchopterus dispar",
+    "commonName": "Feathered river-garfish",
+    "master": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/native.png",
+    "nativeSHA256": "9ed153376b7a07520ad28a08c8789f53d1c532a6a6175845f0c3da15f9b30055",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Paired fins unresolved. Check anal fin length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/generation.json",
+    "generationSHA256": "10cfea52cd54936ddbecbef176a2ccb0ee8ae2888ed574fc1493f26657a94d25",
+    "origin": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/generation.json",
+    "originSHA256": "10cfea52cd54936ddbecbef176a2ccb0ee8ae2888ed574fc1493f26657a94d25"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ff8f3651ac493d87de369d69777b0555004a9782a1df1ae00213804a9e932390",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/5e1834f8-29c2-543a-b5d3-e5d42e264a40-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 5888,
+  "format": "webp",
+  "sha256": "1f3fa41475bd45700a5a29652674c40e2cb79956ecf94ea10dd55ec2e348b864",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          15,
+          243,
+          87
+        ],
+        "margins": [
+          11,
+          15,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90625,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          33,
+          241,
+          67
+        ],
+        "margins": [
+          13,
+          33,
+          15,
+          34
+        ],
+        "occupancy": [
+          0.890625,
+          0.33663366336633666
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          33,
+          240,
+          67
+        ],
+        "margins": [
+          15,
+          33,
+          16,
+          34
+        ],
+        "occupancy": [
+          0.87890625,
+          0.33663366336633666
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 79,
+    "outsideLargest": 361,
+    "enclosedTransparent": 193,
+    "faint": 758,
+    "possibleMatte": 361
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4406,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:04:02.471414+00:00"
+}

@@ -1,0 +1,178 @@
+{
+  "source": {
+    "speciesId": "e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3",
+    "variant": "adult",
+    "group": "jelly",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3",
+    "assetID": "illus:e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3:adult:lateral",
+    "scientificName": "Aurelia aurita",
+    "commonName": "Moon jelly",
+    "master": "Reports/IllustrationReview/CX-008/104/e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3/native.png",
+    "nativeSHA256": "3dd320003ccb6f7cb284c989c28bc518b3abbdc7e5f9338f53378850742cbd5f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check Aurelia species complex, canal branching and short marginal tentacles."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3/generation.json",
+    "generationSHA256": "91d167f806436323b37f2ac1f8be8166137324373ea417f39f3a79d6d888906c",
+    "origin": "Reports/IllustrationReview/CX-008/104/e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3/generation.json",
+    "originSHA256": "91d167f806436323b37f2ac1f8be8166137324373ea417f39f3a79d6d888906c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "559a57c2881b73d4052896a2f44e604d5e0d8ff81596beef4784d0042ffb67c9",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1506,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 1024,
+  "height": 726,
+  "path": "display/e9c31d37-bc93-5631-9ed2-c4aaf5eac3f3-illus-adult-lateral-r1.webp",
+  "bytes": 140652,
+  "format": "webp",
+  "sha256": "3db326939e66525efa7ab204250cc708031fbafe31010d6dc36cdcaddd0705e4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          46,
+          961,
+          664
+        ],
+        "margins": [
+          47,
+          46,
+          63,
+          62
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8512396694214877
+        ],
+        "centerOffset": [
+          -8.0,
+          -8.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          93,
+          69,
+          948,
+          589
+        ],
+        "margins": [
+          93,
+          69,
+          76,
+          137
+        ],
+        "occupancy": [
+          0.8349609375,
+          0.7162534435261708
+        ],
+        "centerOffset": [
+          8.5,
+          -34.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          105,
+          70,
+          940,
+          588
+        ],
+        "margins": [
+          105,
+          70,
+          84,
+          138
+        ],
+        "occupancy": [
+          0.8154296875,
+          0.7134986225895317
+        ],
+        "centerOffset": [
+          10.5,
+          -34.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 279,
+    "outsideLargest": 1713,
+    "enclosedTransparent": 2154,
+    "faint": 14175,
+    "possibleMatte": 7028
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.5387,
+  "issues": [
+    "strict margins",
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:04:01.785121+00:00"
+}
