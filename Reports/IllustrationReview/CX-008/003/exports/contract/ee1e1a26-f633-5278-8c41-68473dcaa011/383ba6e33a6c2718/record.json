@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ee1e1a26-f633-5278-8c41-68473dcaa011",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ee1e1a26-f633-5278-8c41-68473dcaa011",
+    "assetID": "illus:ee1e1a26-f633-5278-8c41-68473dcaa011:adult:lateral",
+    "scientificName": "Fibramia lateralis",
+    "commonName": "Humpback cardinal",
+    "master": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/native.png",
+    "nativeSHA256": "c111ca2a5b632b1bd5c84fea7ed235031d5405f3d6b7c2fbdddb24768169dcde",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dorsal pigment coverage, number of spines and tail spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/generation.json",
+    "generationSHA256": "8d054b457c845e627ef359ac3159cde8187a47b244fdd3f69aff642c372edc06",
+    "origin": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/generation.json",
+    "originSHA256": "8d054b457c845e627ef359ac3159cde8187a47b244fdd3f69aff642c372edc06"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "383ba6e33a6c271842b7c38c8c0cc041cf237482b35931eef11979c845479b81",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/ee1e1a26-f633-5278-8c41-68473dcaa011-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11750,
+  "format": "webp",
+  "sha256": "396391323603ea07e2b49ef90e7905626f7f65814451a7b70023622579bbebc2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          244,
+          128
+        ],
+        "margins": [
+          18,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          13,
+          239,
+          126
+        ],
+        "margins": [
+          21,
+          13,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          15,
+          239,
+          126
+        ],
+        "margins": [
+          22,
+          15,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 69,
+    "enclosedTransparent": 497,
+    "faint": 798,
+    "possibleMatte": 308
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3589,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:25:02.213407+00:00"
+}

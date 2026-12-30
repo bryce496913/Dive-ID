@@ -95,3 +95,7 @@ Batch 101 starts with R. sarba (fork supported, gold pigment uncertain) and S. a
 Added Saurida nebulosa and Synodus dermatogenys in 101 and Canthigaster rostrata in 103. Check the spotted fins and fork depth of Saurida. Synodus requires pelvic fin review and likely correction. Verify puffer cheek dots, belly depth and tail hue. Rechecked remaining archived photos through 104. Keep cropped invertebrates, unclear tail profiles and conflicting records held. Continue from earlier holds in 002.
 
 720 candidate pairs validated. All 42 tests passed and the Debug check found no problems with 20 pilots and 531 candidates.
+
+## Batches 002 and 003 · cardinalfishes
+
+Added C. macrodon and A. imberbis, then F. lateralis, O. aureus and O. fasciatus. Macrodon r2 reduces tooth exaggeration but only seven clear stripes are visible versus eight reported. Require further review. Verify imberbis tail flecks, lateralis dorsal pigment, aureus jaw shape and fasciatus pelvic rays. Batch 101 S. dermatogenys r2 restores the missing pelvic fin. Both first versions retained. Continue at 004.
