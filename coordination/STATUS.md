@@ -10,7 +10,7 @@ _Updated 2026-12-30 by CC-007I.1._
 
 | | |
 |---|---|
-| Current pass | CC-005 to CC-007I are merged. [CC-007I.1](../Reports/Identification/CC-007I.1.md) lets the 165 new species into Debug and Internal, corrects 12 more records and shows batches 074 to 082 in Debug. On `claude/vigilant-goodall-ccz4ki`, @PR@ |
+| Current pass | CC-005 to CC-007I are merged. [CC-007I.1](../Reports/Identification/CC-007I.1.md) lets the 165 new species into Debug and Internal, corrects 12 more records and shows batches 074 to 082 in Debug. On `claude/vigilant-goodall-ccz4ki`, [PR 216](https://github.com/bryce496913/Dive-ID/pull/216) |
 | New species | 40 sea anemones, 80 sea stars, 35 hermit crabs, 8 sharks, 2 rays. **Drafts nobody has reviewed; Release leaves them out.** [Register](../Reports/Identification/CC-007I.1/ActivationRegister.csv) |
 | Illustrations | Debug shows 551 of 4,963 species: 20 pilots and 531 candidates from batches 001 to 082. One is held for a technical fault. **None approved, none in Release or Internal** |
 | Waiting for the owner | The Mac check and the [phone test, now with ten minutes for the new animals](../Reports/Identification/CC-007I.1/DeviceAcceptance.md). Then a [few questions](../Reports/Identification/CC-007I.1.md#what-needs-you) |
