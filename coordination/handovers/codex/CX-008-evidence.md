@@ -89,3 +89,9 @@ Added Cheimerius nufar r1. FishBase 444 supports the silver flank and red lines 
 Rechecked the remaining batch 100 photo holds. Key 1038 does not reconstruct the missing flank of C. arctifrons. The blue eye stripe evidence for C. bajonado leaves its jaw unresolved. For D. macrophthalmus the translated observations support white tail edging but the stacked fish still hide the outline. Retain remaining holds.
 
 Batch 101 starts with R. sarba (fork supported, gold pigment uncertain) and S. aurata (R44 caudal conflict). Continue at Thelenota ananas, then proceed in order. Keep deferred records separate.
+
+## Batches 101–104 · second photo review
+
+Added Saurida nebulosa and Synodus dermatogenys in 101 and Canthigaster rostrata in 103. Check the spotted fins and fork depth of Saurida. Synodus requires pelvic fin review and likely correction. Verify puffer cheek dots, belly depth and tail hue. Rechecked remaining archived photos through 104. Keep cropped invertebrates, unclear tail profiles and conflicting records held. Continue from earlier holds in 002.
+
+720 candidate pairs validated. All 42 tests passed and the Debug check found no problems with 20 pilots and 531 candidates.

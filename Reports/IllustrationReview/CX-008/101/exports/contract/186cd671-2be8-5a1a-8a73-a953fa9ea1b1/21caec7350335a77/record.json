@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "186cd671-2be8-5a1a-8a73-a953fa9ea1b1",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "186cd671-2be8-5a1a-8a73-a953fa9ea1b1",
+    "assetID": "illus:186cd671-2be8-5a1a-8a73-a953fa9ea1b1:adult:lateral",
+    "scientificName": "Saurida nebulosa",
+    "commonName": "Clouded lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/186cd671-2be8-5a1a-8a73-a953fa9ea1b1/native.png",
+    "nativeSHA256": "a37d0fa58d2d5e49e2c6acb751266e097ce6bb4e63df50cd583dabf3dfd0633b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check fork depth, fin spot density, anal base length and tight tail margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/186cd671-2be8-5a1a-8a73-a953fa9ea1b1/generation.json",
+    "generationSHA256": "bb12c944f4977cf56c0c96685dd455b3ecdc60f6b067604ef3afb4f43120d8ed",
+    "origin": "Reports/IllustrationReview/CX-008/101/186cd671-2be8-5a1a-8a73-a953fa9ea1b1/generation.json",
+    "originSHA256": "bb12c944f4977cf56c0c96685dd455b3ecdc60f6b067604ef3afb4f43120d8ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "21caec7350335a776b60cd09b1c4cd9fc02f18fad76e40407d92e1f044c1e71a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2168,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/186cd671-2be8-5a1a-8a73-a953fa9ea1b1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9390,
+  "format": "webp",
+  "sha256": "2e3c00a9f2f6b9c008421a4ca2c4667d2f09a6c67e6be1c6e57eb87c5e548a56",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          11,
+          245,
+          87
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          13,
+          243,
+          85
+        ],
+        "margins": [
+          14,
+          13,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          14,
+          242,
+          85
+        ],
+        "margins": [
+          14,
+          14,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 61,
+    "enclosedTransparent": 233,
+    "faint": 581,
+    "possibleMatte": 148
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7858,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:18:46.076250+00:00"
+}

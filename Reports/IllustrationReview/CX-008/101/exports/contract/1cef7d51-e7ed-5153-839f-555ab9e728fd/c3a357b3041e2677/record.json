@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1cef7d51-e7ed-5153-839f-555ab9e728fd",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1cef7d51-e7ed-5153-839f-555ab9e728fd",
+    "assetID": "illus:1cef7d51-e7ed-5153-839f-555ab9e728fd:adult:lateral",
+    "scientificName": "Synodus dermatogenys",
+    "commonName": "Sand lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/1cef7d51-e7ed-5153-839f-555ab9e728fd/native.png",
+    "nativeSHA256": "7cbc6dd3e016c23a56e867d999c5b21ea6b91fccb92ead071a67ed6a650a2dca",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fins indistinct or missing. Require anatomical review before use. Check stripe continuity, jaw and tail pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/1cef7d51-e7ed-5153-839f-555ab9e728fd/generation.json",
+    "generationSHA256": "344a986d8a79a96c04c19229f9cd26148cb67cb0f1cd1b609485a966e8bac260",
+    "origin": "Reports/IllustrationReview/CX-008/101/1cef7d51-e7ed-5153-839f-555ab9e728fd/generation.json",
+    "originSHA256": "344a986d8a79a96c04c19229f9cd26148cb67cb0f1cd1b609485a966e8bac260"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c3a357b3041e26775c31176e0fc19fc1e6bff2d626f54815c5d03510e8abd767",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 406,
+  "path": "display/1cef7d51-e7ed-5153-839f-555ab9e728fd-illus-adult-lateral-r1.webp",
+  "bytes": 76312,
+  "format": "webp",
+  "sha256": "532b868b0110a91515f6d40fcb30159c49e0343e90268c77f3e5152cb5dc1777",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          57,
+          48,
+          976,
+          353
+        ],
+        "margins": [
+          57,
+          48,
+          48,
+          53
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.7512315270935961
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          77,
+          973,
+          307
+        ],
+        "margins": [
+          59,
+          77,
+          51,
+          99
+        ],
+        "occupancy": [
+          0.892578125,
+          0.5665024630541872
+        ],
+        "centerOffset": [
+          4.0,
+          -11.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          59,
+          78,
+          972,
+          306
+        ],
+        "margins": [
+          59,
+          78,
+          52,
+          100
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.5615763546798029
+        ],
+        "centerOffset": [
+          3.5,
+          -11.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 74,
+    "outsideLargest": 280,
+    "enclosedTransparent": 1625,
+    "faint": 3838,
+    "possibleMatte": 1282
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4601,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:19:17.164417+00:00"
+}
