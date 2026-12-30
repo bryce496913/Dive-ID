@@ -1,0 +1,189 @@
+{
+  "id": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "6a32342f5c268140157476ac6366100873b0aebcb44ac0c467ebd0c36183130b",
+      "usage": "standard candidate",
+      "processingID": "d5b555152143b7a4f555dda1c81f7e5756dc37ac42bd2758f24dd5c25de742dd",
+      "historicalIssues": [
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/d5b555152143b7a4/display/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5-illus-adult-lateral-r1.webp",
+      "bytes": 139766,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "83f8e32a4afd70999373e6d83303420874767f1a2bc7ea01d3c46487bfda97f6",
+      "usage": "standard candidate",
+      "processingID": "a170f93b44f4216fa2dd7b32805f122091f12877f65c5cc020e9ce62a35a2887",
+      "historicalIssues": [
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/a170f93b44f4216f/thumbnails/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 14598,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+      "variant": "adult",
+      "group": "long",
+      "view": "lateral",
+      "revision": 1,
+      "id": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+      "assetID": "illus:fc4a90c8-ca1c-5780-97f8-89fc885d7ab5:adult:lateral",
+      "scientificName": "Siganus guttatus",
+      "commonName": "Goldlined spinefoot",
+      "master": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/native.png",
+      "nativeSHA256": "8f8d2bdeba20b080cc38b749f04106ce19b351a2d9db2ced154da24cef525241",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check gill marking and spine count. Review long template against deep body."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/generation.json",
+      "generationSHA256": "a99e3528bf9e17290d2c5035e67e7eeaf3e5b54cb85006f2dc36e54649cbd114",
+      "origin": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/generation.json",
+      "originSHA256": "a99e3528bf9e17290d2c5035e67e7eeaf3e5b54cb85006f2dc36e54649cbd114"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2048905,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1764,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "occupancy": [
+            0.9943630214205186,
+            1.0
+          ],
+          "centerOffset": [
+            -5.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            30,
+            11,
+            1762,
+            875
+          ],
+          "margins": [
+            30,
+            11,
+            12,
+            12
+          ],
+          "occupancy": [
+            0.9763246899661782,
+            0.9740698985343855
+          ],
+          "centerOffset": [
+            9.0,
+            -0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            30,
+            12,
+            1761,
+            874
+          ],
+          "margins": [
+            30,
+            12,
+            13,
+            13
+          ],
+          "occupancy": [
+            0.97576099210823,
+            0.971815107102593
+          ],
+          "centerOffset": [
+            8.5,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 74,
+      "opaqueEdge": 0,
+      "components": 374,
+      "outsideLargest": 785,
+      "enclosedTransparent": 3544,
+      "faint": 23074,
+      "possibleMatte": 7791
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "098",
+  "processed": "2026-12-30",
+  "scientificReview": "Check gill marking and spine count. Review long template against deep body.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+    "revision": 1,
+    "text": "Goldlined spinefoot with rows of yellow dots and yellow patch before a speckled tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "8f8d2bdeba20b080cc38b749f04106ce19b351a2d9db2ced154da24cef525241",
+    "hashes": [
+      "6a32342f5c268140157476ac6366100873b0aebcb44ac0c467ebd0c36183130b",
+      "83f8e32a4afd70999373e6d83303420874767f1a2bc7ea01d3c46487bfda97f6"
+    ]
+  }
+}

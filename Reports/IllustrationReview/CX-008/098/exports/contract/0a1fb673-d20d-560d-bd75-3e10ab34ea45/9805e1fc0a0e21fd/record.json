@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 2,
+    "id": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+    "assetID": "illus:0a1fb673-d20d-560d-bd75-3e10ab34ea45:adult:lateral",
+    "scientificName": "Siganus corallinus",
+    "commonName": "Blue-spotted spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/r2/native.png",
+    "nativeSHA256": "49e8201017718215b0f0112da71ab5f85d236335f042096100f278d9e4445e47",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Halo reduced. Check dark crescent extent and apparent dorsal shortfall."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/r2/generation.json",
+    "generationSHA256": "3d721b12c16434e64c3b5f753b19f3f56885df57b59be2c24ae91d6d2700b10b",
+    "origin": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/r2/generation.json",
+    "originSHA256": "3d721b12c16434e64c3b5f753b19f3f56885df57b59be2c24ae91d6d2700b10b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9805e1fc0a0e21fd92aef94461a14f2a032cd4fa68a1870bd4be12cf49240091",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      12,
+      1754,
+      875
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/0a1fb673-d20d-560d-bd75-3e10ab34ea45-illus-adult-lateral-r2.webp",
+  "bytes": 120272,
+  "format": "webp",
+  "sha256": "97da2a91c5fd19e04de7b1e2f3e0159af06be0c0ae1aa49ea1c13966c4aa97c4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          50,
+          45,
+          975,
+          514
+        ],
+        "margins": [
+          50,
+          45,
+          49,
+          45
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8389982110912343
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          52,
+          47,
+          973,
+          512
+        ],
+        "margins": [
+          52,
+          47,
+          51,
+          47
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.8318425760286225
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          52,
+          48,
+          972,
+          511
+        ],
+        "margins": [
+          52,
+          48,
+          52,
+          48
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8282647584973166
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 85,
+    "outsideLargest": 247,
+    "enclosedTransparent": 2394,
+    "faint": 6050,
+    "possibleMatte": 456
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.1781,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:22:49.782549+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "b52f71aa8f7a78fd0170be82829b873ab781487a5f065a023f3561d1afd99f28",
+      "usage": "standard candidate",
+      "processingID": "724021f86e5220dd7264b6398b29ced904287220b7078f0de82e4886767140dd",
+      "historicalIssues": [],
+      "presentationGroup": "complex",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/724021f86e5220dd/display/3a6b247d-90fb-59d9-b92b-efb0f82d80c2-illus-adult-lateral-r1.webp",
+      "bytes": 163504,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "daa96236e856b935ad565bf9c6bbd8e953115466cb174e3423fffb34fa7a106f",
+      "usage": "standard candidate",
+      "processingID": "83e85c67609f7c337a38f7dbcc1347973cd09954a1cb243856f2fa026a611492",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "complex",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/83e85c67609f7c33/thumbnails/3a6b247d-90fb-59d9-b92b-efb0f82d80c2-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 15750,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+      "variant": "adult",
+      "group": "spiny",
+      "view": "lateral",
+      "revision": 1,
+      "id": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+      "assetID": "illus:3a6b247d-90fb-59d9-b92b-efb0f82d80c2:adult:lateral",
+      "scientificName": "Sebastapistes coniorta",
+      "commonName": "Humpback nohu",
+      "master": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/native.png",
+      "nativeSHA256": "043c4197fac0c46f60189aa4b0c4fa4b3e09f35802194af0e63983d831a7a43c",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check raised spines versus folded reference and coarse patches."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+      "generationSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6",
+      "origin": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+      "originSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2244245,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            2,
+            1758,
+            887
+          ],
+          "margins": [
+            0,
+            2,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9909808342728298,
+            0.9977452085682075
+          ],
+          "centerOffset": [
+            -8.0,
+            1.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            90,
+            7,
+            1682,
+            880
+          ],
+          "margins": [
+            90,
+            7,
+            92,
+            7
+          ],
+          "occupancy": [
+            0.8974069898534386,
+            0.9842164599774521
+          ],
+          "centerOffset": [
+            -1.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            91,
+            8,
+            1681,
+            878
+          ],
+          "margins": [
+            91,
+            8,
+            93,
+            9
+          ],
+          "occupancy": [
+            0.8962795941375423,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            -1.0,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 108,
+      "opaqueEdge": 0,
+      "components": 1524,
+      "outsideLargest": 4805,
+      "enclosedTransparent": 3589,
+      "faint": 41396,
+      "possibleMatte": 11640
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "098",
+  "processed": "2026-12-30",
+  "scientificReview": "Check raised spines versus folded reference and coarse patches.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+    "revision": 1,
+    "text": "Humpback nohu with a steep shoulder, brown saddles over cream and a barred tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "043c4197fac0c46f60189aa4b0c4fa4b3e09f35802194af0e63983d831a7a43c",
+    "hashes": [
+      "b52f71aa8f7a78fd0170be82829b873ab781487a5f065a023f3561d1afd99f28",
+      "daa96236e856b935ad565bf9c6bbd8e953115466cb174e3423fffb34fa7a106f"
+    ]
+  }
+}

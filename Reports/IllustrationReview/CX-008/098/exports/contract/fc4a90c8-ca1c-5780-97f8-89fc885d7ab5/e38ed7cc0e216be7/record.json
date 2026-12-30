@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 2,
+    "id": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+    "assetID": "illus:fc4a90c8-ca1c-5780-97f8-89fc885d7ab5:adult:lateral",
+    "scientificName": "Siganus guttatus",
+    "commonName": "Goldlined spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/r2/native.png",
+    "nativeSHA256": "438669223e5a6302d5ee7cd1cbe4e721a81cd6fc72883cb391f9523b0d4a8c14",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check row regularity, gill line and spine counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/r2/generation.json",
+    "generationSHA256": "03f9556239d5575b7019acb8b1aa8fa769a1efe6956bca04f33e73915e9f0125",
+    "origin": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/r2/generation.json",
+    "originSHA256": "03f9556239d5575b7019acb8b1aa8fa769a1efe6956bca04f33e73915e9f0125"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e38ed7cc0e216be72f8b9db005f5b3435153db8fd6a5598585b9283142c66cce",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      35,
+      0,
+      1744,
+      877
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 14940,
+  "format": "webp",
+  "sha256": "8729cd8f5e62670523c099f51b017d4ca012d32dc42d90a8f28e93160f6d453a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          11,
+          246,
+          133
+        ],
+        "margins": [
+          10,
+          11,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.8531468531468531
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          13,
+          244,
+          131
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.8251748251748252
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          14,
+          243,
+          131
+        ],
+        "margins": [
+          12,
+          14,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 1,
+    "enclosedTransparent": 645,
+    "faint": 935,
+    "possibleMatte": 203
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 10.5887,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:22:58.023763+00:00"
+}
