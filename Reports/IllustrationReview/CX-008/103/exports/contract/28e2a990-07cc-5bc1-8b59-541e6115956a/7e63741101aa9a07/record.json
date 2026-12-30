@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "28e2a990-07cc-5bc1-8b59-541e6115956a",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "28e2a990-07cc-5bc1-8b59-541e6115956a",
+    "assetID": "illus:28e2a990-07cc-5bc1-8b59-541e6115956a:adult:lateral",
+    "scientificName": "Canthigaster compressa",
+    "commonName": "Compressed toby",
+    "master": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/native.png",
+    "nativeSHA256": "03b749c23e037bc36f83ac13259eac58144d6197494eb1c7e53c6abbee120a84",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe thickness, dorsal spot and tail saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/generation.json",
+    "generationSHA256": "0091d2fa22e0c29a4191f2a766376a7b8d663dfd1313ba7362affa10fb71f19e",
+    "origin": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/generation.json",
+    "originSHA256": "0091d2fa22e0c29a4191f2a766376a7b8d663dfd1313ba7362affa10fb71f19e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7e63741101aa9a07ee69fc7fb4790471ec38e32b2026582220ce09b8093940a0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 549,
+  "path": "display/28e2a990-07cc-5bc1-8b59-541e6115956a-illus-adult-lateral-r1.webp",
+  "bytes": 111198,
+  "format": "webp",
+  "sha256": "8e8765973e8c427e5d90b224532c7aa143bfdb05fc5e7c026155f54f1a1efbf0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          503
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8324225865209471
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          93,
+          957,
+          451
+        ],
+        "margins": [
+          77,
+          93,
+          67,
+          98
+        ],
+        "occupancy": [
+          0.859375,
+          0.6520947176684881
+        ],
+        "centerOffset": [
+          5.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          94,
+          956,
+          451
+        ],
+        "margins": [
+          78,
+          94,
+          68,
+          98
+        ],
+        "occupancy": [
+          0.857421875,
+          0.6502732240437158
+        ],
+        "centerOffset": [
+          5.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 198,
+    "outsideLargest": 801,
+    "enclosedTransparent": 1989,
+    "faint": 5910,
+    "possibleMatte": 2431
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0937,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:41.398417+00:00"
+}

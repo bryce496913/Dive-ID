@@ -1,0 +1,185 @@
+{
+  "id": "fd96d730-4eda-57e5-af5d-f6bd5541c6c6",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "0f77fa9668a162c87eb83a9b4b226f7c12b26a5047af1375ed67eaa4caf6684c",
+      "usage": "standard candidate",
+      "processingID": "5d8e0fce7d15502592e5c7879301379fbc8ffee6c7bfff07ba0ead5841644f77",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/fd96d730-4eda-57e5-af5d-f6bd5541c6c6/5d8e0fce7d155025/display/fd96d730-4eda-57e5-af5d-f6bd5541c6c6-illus-adult-lateral-r1.webp",
+      "bytes": 96842,
+      "size": [
+        1024,
+        554
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "f3d72cfb952fee2324866f59c5e7baf1ae2e7187c0945256d29f1dd9b2ecd9e4",
+      "usage": "standard candidate",
+      "processingID": "2a08bed74a966ca374d360089b50a55717511b1fb80ea0be8de37a99ff072fcd",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/fd96d730-4eda-57e5-af5d-f6bd5541c6c6/2a08bed74a966ca3/thumbnails/fd96d730-4eda-57e5-af5d-f6bd5541c6c6-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10082,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "fd96d730-4eda-57e5-af5d-f6bd5541c6c6",
+      "variant": "adult",
+      "group": "puffer",
+      "view": "lateral",
+      "revision": 1,
+      "id": "fd96d730-4eda-57e5-af5d-f6bd5541c6c6",
+      "assetID": "illus:fd96d730-4eda-57e5-af5d-f6bd5541c6c6:adult:lateral",
+      "scientificName": "Canthigaster smithae",
+      "commonName": "Bicolored toby",
+      "master": "Reports/IllustrationReview/CX-008/103/fd96d730-4eda-57e5-af5d-f6bd5541c6c6/native.png",
+      "nativeSHA256": "142ef51f082f58607cd5ad9af70608bc70faec1397e2152ba2c8e442783f858a",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check eye stripe hue, wavy boundary and dark tail edge."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/103/fd96d730-4eda-57e5-af5d-f6bd5541c6c6/generation.json",
+      "generationSHA256": "3e7737e6d4ef259ac2b5373521478b7b301c798c99e7add6c6dfa5d260d407f7",
+      "origin": "Reports/IllustrationReview/CX-008/103/fd96d730-4eda-57e5-af5d-f6bd5541c6c6/generation.json",
+      "originSHA256": "3e7737e6d4ef259ac2b5373521478b7b301c798c99e7add6c6dfa5d260d407f7"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1650139,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            45,
+            7,
+            1773,
+            863
+          ],
+          "margins": [
+            45,
+            7,
+            1,
+            24
+          ],
+          "occupancy": [
+            0.9740698985343855,
+            0.9650507328072153
+          ],
+          "centerOffset": [
+            22.0,
+            -8.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            47,
+            76,
+            1740,
+            780
+          ],
+          "margins": [
+            47,
+            76,
+            34,
+            107
+          ],
+          "occupancy": [
+            0.9543404735062007,
+            0.7936865839909808
+          ],
+          "centerOffset": [
+            6.5,
+            -15.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            48,
+            77,
+            1739,
+            779
+          ],
+          "margins": [
+            48,
+            77,
+            35,
+            108
+          ],
+          "occupancy": [
+            0.9532130777903044,
+            0.7914317925591883
+          ],
+          "centerOffset": [
+            6.5,
+            -15.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 0,
+      "opaqueEdge": 0,
+      "components": 546,
+      "outsideLargest": 2381,
+      "enclosedTransparent": 3178,
+      "faint": 18827,
+      "possibleMatte": 8763
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "103",
+  "processed": "2026-12-30",
+  "scientificReview": "Check eye stripe hue, wavy boundary and dark tail edge.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "fd96d730-4eda-57e5-af5d-f6bd5541c6c6",
+    "revision": 1,
+    "text": "Toby with dark upper body, white belly and yellow rays around the eye.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "142ef51f082f58607cd5ad9af70608bc70faec1397e2152ba2c8e442783f858a",
+    "hashes": [
+      "0f77fa9668a162c87eb83a9b4b226f7c12b26a5047af1375ed67eaa4caf6684c",
+      "f3d72cfb952fee2324866f59c5e7baf1ae2e7187c0945256d29f1dd9b2ecd9e4"
+    ]
+  }
+}

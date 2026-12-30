@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c",
+    "assetID": "illus:e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c:adult:lateral",
+    "scientificName": "Canthigaster ocellicincta",
+    "commonName": "Shy toby",
+    "master": "Reports/IllustrationReview/CX-008/103/e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c/native.png",
+    "nativeSHA256": "d229868c9dd4f39718d8202ee7663a1638cf53d287c11968b85caada3f3b4baf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify ocellus placement and simplified central pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c/generation.json",
+    "generationSHA256": "a599fdbd2c777574158e64c4d5b414250ddbd85d5069d79b6090f0438dfc13b9",
+    "origin": "Reports/IllustrationReview/CX-008/103/e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c/generation.json",
+    "originSHA256": "a599fdbd2c777574158e64c4d5b414250ddbd85d5069d79b6090f0438dfc13b9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ee4408cbfeda8408accffb5d3449170d7227c2f40247d7abd6303ec0945de503",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1742,
+      823
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 130,
+  "path": "thumbnails/e1c27448-b8b0-5b8c-a6c5-7eb45e55b52c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10396,
+  "format": "webp",
+  "sha256": "6be9c90ed21dad48ed843c4b5a53fe2be50ccc1fa1d8e8f5e3843cadba256b1e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          246,
+          120
+        ],
+        "margins": [
+          16,
+          12,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8307692307692308
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          18,
+          244,
+          118
+        ],
+        "margins": [
+          18,
+          18,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7692307692307693
+        ],
+        "centerOffset": [
+          3.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          18,
+          244,
+          118
+        ],
+        "margins": [
+          19,
+          18,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7692307692307693
+        ],
+        "centerOffset": [
+          3.5,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 409,
+    "faint": 625,
+    "possibleMatte": 156
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6485,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:43.654276+00:00"
+}

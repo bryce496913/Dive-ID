@@ -1,0 +1,85 @@
+{
+  "speciesId": "45f51666-69b4-5b93-be65-8efcca83979f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7840",
+    "inaturalist:photo:239661461"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCanthigaster amboinensis (Spider-eye puffer), 45f51666-69b4-5b93-be65-8efcca83979f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Tetraodontidae (puffers), recorded from the Indian and Pacific Oceans. Reaches about 15 cm total length. Recorded at depths of 1–16 m.\n\nG — Biology\nadult. Sharpnose toby with elongated snout, brown orange body with dense fine electric blue dots down sides. Fine blue and orange lines radiate around eye. Pale lower face with small dark network. Dusky blue rounded tail and short rear fins. No pelvic fins. Dorsal fin: 10–12 soft rays. Anal fin: 10–11 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a85ab188e2e860d8a968f40803ab25478c5f6a602d4d7a4414d7170b36309c33",
+  "appearanceSHA256": "1005a417158a4ad696f73039e6f80f59b7df06116de3176d38d1190a1a90d848",
+  "identitySHA256": "9aa5d738e5165e0d1b9f9faf450e0ad6c3d8a9be9fe186436deb3ad03dca0455",
+  "promptSHA256": "e5df15d17671cd9e80a9144284c54798431cc5d48f1ba01e30bb5133f59a5a1d",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "45f51666-69b4-5b93-be65-8efcca83979f",
+    "scientificName": "Canthigaster amboinensis",
+    "commonName": "Spider-eye puffer",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Sharpnose toby with elongated snout, brown orange body with dense fine electric blue dots down sides. Fine blue and orange lines radiate around eye. Pale lower face with small dark network. Dusky blue rounded tail and short rear fins. No pelvic fins. Dorsal fin: 10–12 soft rays. Anal fin: 10–11 soft rays",
+    "reviewEvidence": "Source supplies rounded tail and dark blue spotting for rear body. Use photographed blue fin tint, check caudal hue independently.",
+    "evidence": [
+      "FishBase:SpecCode:7840",
+      "inaturalist:photo:239661461"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "priorHold": "Cropped posterior body. Confirm caudal hue and shape. inaturalist:photo:239661461",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7840",
+        "lineSHA256": "9d19a694ee30af4371525f5ac7f3b2ea510976813a79b2a0f8b54dc74e6398f4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Canthigaster amboinensis",
+        "lineSHA256": "fb726e71688abdf08668db6cd4b1ceef47bad802caa65f8949b59b1c2598eadb"
+      }
+    ]
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/45f51666-69b4-5b93-be65-8efcca83979f-inat-239661461.jpg",
+  "photoSHA256": "2736fc88377ab395c874def193d0e852bc8044c2519f900bdd9332b28debf98b",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

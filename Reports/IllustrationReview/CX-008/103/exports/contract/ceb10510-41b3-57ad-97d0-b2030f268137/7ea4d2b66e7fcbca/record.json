@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ceb10510-41b3-57ad-97d0-b2030f268137",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ceb10510-41b3-57ad-97d0-b2030f268137",
+    "assetID": "illus:ceb10510-41b3-57ad-97d0-b2030f268137:adult:lateral",
+    "scientificName": "Arothron stellatus",
+    "commonName": "Stellate puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/ceb10510-41b3-57ad-97d0-b2030f268137/native.png",
+    "nativeSHA256": "834e816074a4c204fe68c06adb00ed7e25db0cb9c2f8d8b2d519b2da0d6e3548",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check uniform spot spacing and pectoral shading."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/ceb10510-41b3-57ad-97d0-b2030f268137/generation.json",
+    "generationSHA256": "1477f165a77a120ca08df6e507378b47113eb9b713a50e5a94c5b1a39f9868d9",
+    "origin": "Reports/IllustrationReview/CX-008/103/ceb10510-41b3-57ad-97d0-b2030f268137/generation.json",
+    "originSHA256": "1477f165a77a120ca08df6e507378b47113eb9b713a50e5a94c5b1a39f9868d9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7ea4d2b66e7fcbca85aadcdd5cc5c65c7e97de23dc0ad513d659725373443f44",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1838,
+      841
+    ],
+    "pad": 91
+  },
+  "width": 256,
+  "height": 129,
+  "path": "thumbnails/ceb10510-41b3-57ad-97d0-b2030f268137-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13936,
+  "format": "webp",
+  "sha256": "9eb2c4fe4f093892830739b739a4259e0022d245f4d83615538816e14b0820c6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          13,
+          246,
+          108
+        ],
+        "margins": [
+          14,
+          13,
+          10,
+          21
+        ],
+        "occupancy": [
+          0.90625,
+          0.7364341085271318
+        ],
+        "centerOffset": [
+          2.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          21,
+          244,
+          106
+        ],
+        "margins": [
+          16,
+          21,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.890625,
+          0.6589147286821705
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          21,
+          244,
+          106
+        ],
+        "margins": [
+          17,
+          21,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6589147286821705
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 34,
+    "enclosedTransparent": 398,
+    "faint": 635,
+    "possibleMatte": 194
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0371,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:39.320871+00:00"
+}

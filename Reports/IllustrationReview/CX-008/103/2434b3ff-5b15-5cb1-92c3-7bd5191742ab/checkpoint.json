@@ -1,0 +1,185 @@
+{
+  "id": "2434b3ff-5b15-5cb1-92c3-7bd5191742ab",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "82593cc14ae130f7074bd9da576bb4f8883f6d013cf7f6a5e851c873bdcde94c",
+      "usage": "standard candidate",
+      "processingID": "42b2c8ef79985f8ec9bd13cad2ab5d8bf7a2aaf4304991a49c7d5c5c8d749931",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/2434b3ff-5b15-5cb1-92c3-7bd5191742ab/42b2c8ef79985f8e/display/2434b3ff-5b15-5cb1-92c3-7bd5191742ab-illus-adult-lateral-r1.webp",
+      "bytes": 93550,
+      "size": [
+        1024,
+        565
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "591d4d48969830f5c93059db92b7ec9aac9605e4cebea18e6154d6ad58f19b0e",
+      "usage": "standard candidate",
+      "processingID": "e2f95e96c9ad39c90f5e607436e62af2334d32f2330285bf800e4cdd22862fab",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/2434b3ff-5b15-5cb1-92c3-7bd5191742ab/e2f95e96c9ad39c9/thumbnails/2434b3ff-5b15-5cb1-92c3-7bd5191742ab-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10120,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "2434b3ff-5b15-5cb1-92c3-7bd5191742ab",
+      "variant": "adult",
+      "group": "puffer",
+      "view": "lateral",
+      "revision": 1,
+      "id": "2434b3ff-5b15-5cb1-92c3-7bd5191742ab",
+      "assetID": "illus:2434b3ff-5b15-5cb1-92c3-7bd5191742ab:adult:lateral",
+      "scientificName": "Canthigaster figueiredoi",
+      "commonName": "Southern Atlantic sharpnose-puffer",
+      "master": "Reports/IllustrationReview/CX-008/103/2434b3ff-5b15-5cb1-92c3-7bd5191742ab/native.png",
+      "nativeSHA256": "9ab6f028b0ba2bad3de24ddd2e22f4af6d693f3fff4d9f97da4f28bfac2735c0",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Compare flank spots with C. capistrata and check stripe width."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/103/2434b3ff-5b15-5cb1-92c3-7bd5191742ab/generation.json",
+      "generationSHA256": "0b662caf7815f92cb90c732f94b232e0a6c6c82ba0f6accee45ea49f3e30aa3e",
+      "origin": "Reports/IllustrationReview/CX-008/103/2434b3ff-5b15-5cb1-92c3-7bd5191742ab/generation.json",
+      "originSHA256": "0b662caf7815f92cb90c732f94b232e0a6c6c82ba0f6accee45ea49f3e30aa3e"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1638220,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1746,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            28,
+            0
+          ],
+          "occupancy": [
+            0.9842164599774521,
+            1.0
+          ],
+          "centerOffset": [
+            -14.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            66,
+            109,
+            1708,
+            771
+          ],
+          "margins": [
+            66,
+            109,
+            66,
+            116
+          ],
+          "occupancy": [
+            0.9255918827508456,
+            0.7463359639233371
+          ],
+          "centerOffset": [
+            0.0,
+            -3.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            67,
+            111,
+            1707,
+            769
+          ],
+          "margins": [
+            67,
+            111,
+            67,
+            118
+          ],
+          "occupancy": [
+            0.9244644870349493,
+            0.741826381059752
+          ],
+          "centerOffset": [
+            0.0,
+            -3.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 110,
+      "opaqueEdge": 0,
+      "components": 774,
+      "outsideLargest": 3650,
+      "enclosedTransparent": 3114,
+      "faint": 21683,
+      "possibleMatte": 9676
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "103",
+  "processed": "2026-12-30",
+  "scientificReview": "Compare flank spots with C. capistrata and check stripe width.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "2434b3ff-5b15-5cb1-92c3-7bd5191742ab",
+    "revision": 1,
+    "text": "Olive toby with a dark stripe above a white band and dark edges on the tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "9ab6f028b0ba2bad3de24ddd2e22f4af6d693f3fff4d9f97da4f28bfac2735c0",
+    "hashes": [
+      "82593cc14ae130f7074bd9da576bb4f8883f6d013cf7f6a5e851c873bdcde94c",
+      "591d4d48969830f5c93059db92b7ec9aac9605e4cebea18e6154d6ad58f19b0e"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "45f51666-69b4-5b93-be65-8efcca83979f",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "45f51666-69b4-5b93-be65-8efcca83979f",
+    "assetID": "illus:45f51666-69b4-5b93-be65-8efcca83979f:adult:lateral",
+    "scientificName": "Canthigaster amboinensis",
+    "commonName": "Spider-eye puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/native.png",
+    "nativeSHA256": "d3c3290c4d2d77cfd95221c07b78e9d3ca3f9cca01edb94a0fc8bb1ab7dca965",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify intensity of orange and blue tail hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/generation.json",
+    "generationSHA256": "65efa23d95cf2f2ea9bc159c16ecf29397140f398622e035403816cee31ebf44",
+    "origin": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/generation.json",
+    "originSHA256": "65efa23d95cf2f2ea9bc159c16ecf29397140f398622e035403816cee31ebf44"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "79b4dca59ab75bfc929507e4e8d8cf00969fca4a7d32e88ed42618cf47b5478e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      60,
+      9,
+      1773,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/45f51666-69b4-5b93-be65-8efcca83979f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11202,
+  "format": "webp",
+  "sha256": "8ce68f114f6cb4cd67c765e5ba4250aa4e44d147c19af7d3f3dc24ae0581a4e5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          20,
+          242,
+          129
+        ],
+        "margins": [
+          9,
+          20,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7676056338028169
+        ],
+        "centerOffset": [
+          -2.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          29,
+          239,
+          108
+        ],
+        "margins": [
+          11,
+          29,
+          17,
+          34
+        ],
+        "occupancy": [
+          0.890625,
+          0.5563380281690141
+        ],
+        "centerOffset": [
+          -3.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          29,
+          239,
+          107
+        ],
+        "margins": [
+          12,
+          29,
+          17,
+          35
+        ],
+        "occupancy": [
+          0.88671875,
+          0.5492957746478874
+        ],
+        "centerOffset": [
+          -2.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 41,
+    "enclosedTransparent": 414,
+    "faint": 647,
+    "possibleMatte": 136
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.739,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:39.942666+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+    "assetID": "illus:1700d66b-32f0-519b-a6f4-cfc1b27110a6:adult:lateral",
+    "scientificName": "Canthigaster solandri",
+    "commonName": "Spotted sharpnose",
+    "master": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/native.png",
+    "nativeSHA256": "e8c14267471fbef84ed82522231d228d7b00ac3765b9de32fba1c9ecf8914935",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail markings and extent of belly spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/generation.json",
+    "generationSHA256": "4864547f1cd6f253a219de10ea2552f7be1fd65b66752a23a41a7df796c3a5d9",
+    "origin": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/generation.json",
+    "originSHA256": "4864547f1cd6f253a219de10ea2552f7be1fd65b66752a23a41a7df796c3a5d9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ff6e6e21405bc0f6257696af7cab50d5d4f2b685f787d3955a1398dfe823f1d3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1756,
+      861
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 136,
+  "path": "thumbnails/1700d66b-32f0-519b-a6f4-cfc1b27110a6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11824,
+  "format": "webp",
+  "sha256": "d1ae29b558b327e984486e241c08e3dbd2c03afb8e5d1fcf8d4fed2a22623bb1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          19,
+          242,
+          115
+        ],
+        "margins": [
+          18,
+          19,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.7058823529411765
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          21,
+          240,
+          113
+        ],
+        "margins": [
+          20,
+          21,
+          16,
+          23
+        ],
+        "occupancy": [
+          0.859375,
+          0.6764705882352942
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          22,
+          239,
+          112
+        ],
+        "margins": [
+          21,
+          22,
+          17,
+          24
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6617647058823529
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 45,
+    "enclosedTransparent": 413,
+    "faint": 636,
+    "possibleMatte": 182
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.5688,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:46.416139+00:00"
+}

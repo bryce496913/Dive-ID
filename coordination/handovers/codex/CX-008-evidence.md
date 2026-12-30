@@ -53,3 +53,9 @@ Checks passed with 691 structurally validated Q90 pairs. Continue from the next 
 Eleven additions. Terapon r2 restores longitudinal stripes. Check curvature, puffer reticulation and lizardfish paired fins.
 
 Checks passed with 702 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 103
+
+Nine additions. Check possible fifth saddle on C. valentini, spot densities and all nine thumbnail margins.
+
+Checks passed with 711 structurally validated Q90 pairs. Continue from the next held batch.

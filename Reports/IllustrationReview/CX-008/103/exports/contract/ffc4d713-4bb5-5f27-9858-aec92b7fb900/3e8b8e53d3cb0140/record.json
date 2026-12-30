@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ffc4d713-4bb5-5f27-9858-aec92b7fb900",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ffc4d713-4bb5-5f27-9858-aec92b7fb900",
+    "assetID": "illus:ffc4d713-4bb5-5f27-9858-aec92b7fb900:adult:lateral",
+    "scientificName": "Canthigaster bennetti",
+    "commonName": "Bennett's sharpnose puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/ffc4d713-4bb5-5f27-9858-aec92b7fb900/native.png",
+    "nativeSHA256": "599050fbf0eba88a4c7a14c2dfbf1eadfd37c3833541364dbe8e56c6a5322828",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check position of dorsal spots and extent of ventral dots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/ffc4d713-4bb5-5f27-9858-aec92b7fb900/generation.json",
+    "generationSHA256": "5dc257928804e1ceb98e7edd6a117d0ea92c4edc9fdf5b7617605fc136535ef3",
+    "origin": "Reports/IllustrationReview/CX-008/103/ffc4d713-4bb5-5f27-9858-aec92b7fb900/generation.json",
+    "originSHA256": "5dc257928804e1ceb98e7edd6a117d0ea92c4edc9fdf5b7617605fc136535ef3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3e8b8e53d3cb0140c676ebd4b92bfab173ba0ed20c27fc3f762d277f44d0fa74",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/ffc4d713-4bb5-5f27-9858-aec92b7fb900-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10874,
+  "format": "webp",
+  "sha256": "7c30554906e2c9827c8cf257f12962b14f0e783843c5914bc649008a89455acf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          12,
+          241,
+          112
+        ],
+        "margins": [
+          19,
+          12,
+          15,
+          29
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7092198581560284
+        ],
+        "centerOffset": [
+          2.0,
+          -8.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          25,
+          239,
+          110
+        ],
+        "margins": [
+          21,
+          25,
+          17,
+          31
+        ],
+        "occupancy": [
+          0.8515625,
+          0.6028368794326241
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          26,
+          238,
+          109
+        ],
+        "margins": [
+          22,
+          26,
+          18,
+          32
+        ],
+        "occupancy": [
+          0.84375,
+          0.5886524822695035
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 29,
+    "enclosedTransparent": 424,
+    "faint": 599,
+    "possibleMatte": 137
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4257,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:40.707464+00:00"
+}
