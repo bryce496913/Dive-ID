@@ -1,0 +1,95 @@
+{
+  "speciesId": "eb322e70-80fa-5802-80d5-f7f21051e425",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1227",
+    "inaturalist:photo:102453612"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCalamus penna (Sheepshead porgy), eb322e70-80fa-5802-80d5-f7f21051e425. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Sparidae (porgies), recorded from the Atlantic Ocean. Reaches about 46 cm total length. Recorded at depths of 3–87 m.\n\nG — Biology\nadult. Deep silver porgy with strongly convex forehead, blunt mouth, pale blue sheen, dark spot at base of long narrow pointed pectoral. Fine rows of silvery scales. Continuous dorsal with twelve spines and rounded soft portion. Short anal and grey forked caudal. Dorsal fin: 12 spines, 12 soft rays. Anal fin: 3 spines, 10 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "31a502647866b8c2c3b4c034f43937ce5bfa0112d1205b95f343dc61f1f7f915",
+  "appearanceSHA256": "b46ca28e13c5a8b37ffa7a450aff3e16c52aa2465540a4d3a5bf9230134ccac9",
+  "identitySHA256": "d47f4ad9ade58b824333f7ee2cb9fc029830c831a5e254a9d7ade5f27a2efc6f",
+  "promptSHA256": "385af8e22aad4f65d53b3983e4d114deb1963e52afb5a0312304f1f6f394c75a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: found in seagrass."
+  ],
+  "study": {
+    "speciesId": "eb322e70-80fa-5802-80d5-f7f21051e425",
+    "scientificName": "Calamus penna",
+    "commonName": "Sheepshead porgy",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Deep silver porgy with strongly convex forehead, blunt mouth, pale blue sheen, dark spot at base of long narrow pointed pectoral. Fine rows of silvery scales. Continuous dorsal with twelve spines and rounded soft portion. Short anal and grey forked caudal. Dorsal fin: 12 spines, 12 soft rays. Anal fin: 3 spines, 10 soft rays",
+    "reviewEvidence": "Source and key both confirm a dark pectoral marking. Use pale silver from source under the blue illumination of the photo. Confirm faint facial colour separately.",
+    "evidence": [
+      "FishBase:SpecCode:1227",
+      "inaturalist:photo:102453612"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "priorHold": "Blue cast and soft focus hide diagnostic spots. inaturalist:photo:102453612",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1227",
+        "lineSHA256": "f8863421748b6837e82fe579c07997ec680d12a1a118f867a6ceb625797c5ac3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:1038",
+        "lineSHA256": "0370bde2a4803e8b95812e48e752d9d17711ff056411db2e2abf4b964156afae"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Sheepshead porgy",
+        "lineSHA256": "bdc6bfe856fb4f89ff170122ba13303f01d05c0b655783206855a616f705a61d"
+      }
+    ]
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/eb322e70-80fa-5802-80d5-f7f21051e425-inat-102453612.jpg",
+  "photoSHA256": "ff4f194b924076413dfe74116eacb3a510302c10ef57234d9902b6faa7bea1e7",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/100/eb322e70-80fa-5802-80d5-f7f21051e425/native.png",
+    "sha256": "9507ccb6890895ba5dccf30044fe0c479866d892109fcd079e7e7f19753aa7a1"
+  }
+}

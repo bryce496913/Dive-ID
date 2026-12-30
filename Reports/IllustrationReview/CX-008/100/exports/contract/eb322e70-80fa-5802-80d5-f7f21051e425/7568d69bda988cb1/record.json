@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "eb322e70-80fa-5802-80d5-f7f21051e425",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "eb322e70-80fa-5802-80d5-f7f21051e425",
+    "assetID": "illus:eb322e70-80fa-5802-80d5-f7f21051e425:adult:lateral",
+    "scientificName": "Calamus penna",
+    "commonName": "Sheepshead porgy",
+    "master": "Reports/IllustrationReview/CX-008/100/eb322e70-80fa-5802-80d5-f7f21051e425/native.png",
+    "nativeSHA256": "9507ccb6890895ba5dccf30044fe0c479866d892109fcd079e7e7f19753aa7a1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dark spot size and jaw profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/eb322e70-80fa-5802-80d5-f7f21051e425/generation.json",
+    "generationSHA256": "aec3c6503aa4f4689a3e6df41864197025fa45d0dbcc6c88a9ac42941a057df6",
+    "origin": "Reports/IllustrationReview/CX-008/100/eb322e70-80fa-5802-80d5-f7f21051e425/generation.json",
+    "originSHA256": "aec3c6503aa4f4689a3e6df41864197025fa45d0dbcc6c88a9ac42941a057df6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7568d69bda988cb1e90163cfbd0ac56212776266f9dc2d86ef9ce49cf9c74c36",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/eb322e70-80fa-5802-80d5-f7f21051e425-illus-adult-lateral-r1.webp",
+  "bytes": 141304,
+  "format": "webp",
+  "sha256": "feaf3b56e5ab71f4c4099913e533b53c032781303456f3b046930627303b3d89",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          47,
+          979,
+          508
+        ],
+        "margins": [
+          60,
+          47,
+          45,
+          53
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.82174688057041
+        ],
+        "centerOffset": [
+          7.5,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          49,
+          977,
+          506
+        ],
+        "margins": [
+          63,
+          49,
+          47,
+          55
+        ],
+        "occupancy": [
+          0.892578125,
+          0.8146167557932263
+        ],
+        "centerOffset": [
+          8.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          50,
+          976,
+          505
+        ],
+        "margins": [
+          63,
+          50,
+          48,
+          56
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.8110516934046346
+        ],
+        "centerOffset": [
+          7.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 138,
+    "outsideLargest": 382,
+    "enclosedTransparent": 2041,
+    "faint": 5794,
+    "possibleMatte": 2755
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2054,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:41:13.666969+00:00"
+}

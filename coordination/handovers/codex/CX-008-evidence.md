@@ -35,3 +35,9 @@ Checks passed with 671 structurally validated Q90 pairs. Continue from the next 
 Six rabbitfish and one whiting added. Check spine counts, foxface mask and whiting scale rows.
 
 Checks passed with 678 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 100
+
+Six sparids added. Verify axillary spot placement in Pagellus acarne versus high shoulder mark in Pagellus bogaraveo.
+
+Checks passed with 684 structurally validated Q90 pairs. Continue from the next held batch.

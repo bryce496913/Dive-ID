@@ -1,0 +1,95 @@
+{
+  "speciesId": "268cd678-9e51-5bd4-8f71-2c78d45411c5",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:889",
+    "inaturalist:photo:458134091"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPagellus acarne (Axillary seabream), 268cd678-9e51-5bd4-8f71-2c78d45411c5. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Sparidae (porgies), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 36 cm standard length. Recorded at depths of 0–500 m.\n\nG — Biology\nadult. Oval slender seabream with long sloping muzzle, reddish mouth, dark eye, pinkish silver body and conspicuous black axillary spot where the tapered pectoral fin joins body. Spiny anterior dorsal followed by lower rounded soft dorsal, short anal and forked caudal. Dorsal fin: 12–13 spines, 10–12 soft rays. Anal fin: 3 spines, 9–10 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "ca4b4573edb047f8b0d52e05ebf1de65a4a43bdc60ee3595a1a8e8955a58fc8d",
+  "appearanceSHA256": "aa63cc56db07084faf4f44309ac5992c8a35e22da2f0e2eb00ad92c733adde17",
+  "identitySHA256": "84bb140006a189e5900cf3813bd7f76ffe04980438b3bb05f9f2bd88c1af15b9",
+  "promptSHA256": "04cc62c1fa7f0d9cdf7d2c5fdd0ffdca5c307199433534f3cd63c534ad8100df",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "268cd678-9e51-5bd4-8f71-2c78d45411c5",
+    "scientificName": "Pagellus acarne",
+    "commonName": "Axillary seabream",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Oval slender seabream with long sloping muzzle, reddish mouth, dark eye, pinkish silver body and conspicuous black axillary spot where the tapered pectoral fin joins body. Spiny anterior dorsal followed by lower rounded soft dorsal, short anal and forked caudal. Dorsal fin: 12–13 spines, 10–12 soft rays. Anal fin: 3 spines, 9–10 soft rays",
+    "reviewEvidence": "FishBase key and source confirm black axillary patch. Translated records provide silver pink body and reddish mouth obscured by blue lighting. Catalogue confirms fork.",
+    "evidence": [
+      "FishBase:SpecCode:889",
+      "inaturalist:photo:458134091"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "priorHold": "Blue silhouette school. Need axillary spot evidence. inaturalist:photo:458134091",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:889",
+        "lineSHA256": "28a1f1faad50655955571377f9a0fc3f552c3407ec41986bc8564044ef7835ec"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:61",
+        "lineSHA256": "b573f973540fefb2f47d7ff4f43723b107b3f796105135f9e210846ff6f99bad"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pagellus acarne",
+        "lineSHA256": "be36447322bf4d3ef77ed4bb9dbeadabcfb4528702cb1261d2d4e03d1546ab23"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Achselfleckbrasse, fr:Pagellus acarne, es:Pagellus acarne, it:Pagellus acarne",
+        "lineSHA256": "5ad25b94c0df0dd6309ab05b79735776e31faab5dd22aed7c0c427373d4c6161"
+      }
+    ]
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/268cd678-9e51-5bd4-8f71-2c78d45411c5-inat-458134091.jpg",
+  "photoSHA256": "140f480dc135d3abdcd89f03143898888c8444f142557a965fa8b867cf78f211",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

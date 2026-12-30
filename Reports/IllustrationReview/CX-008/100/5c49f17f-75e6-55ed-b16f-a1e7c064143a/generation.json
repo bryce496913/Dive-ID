@@ -1,0 +1,94 @@
+{
+  "speciesId": "5c49f17f-75e6-55ed-b16f-a1e7c064143a",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4538",
+    "inaturalist:photo:555524693"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nDentex maroccanus (Morocco dentex), 5c49f17f-75e6-55ed-b16f-a1e7c064143a. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Sparidae (porgies), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 45 cm total length. Recorded at depths of 20–500 m.\n\nG — Biology\nadult. Pink silver seabream with sloping forehead, large dark eye and projecting jaw. Rosy red back fading to silvery belly. Small black mark at pectoral base. Delicate pink spiny dorsal transitioning to soft rays, pale ventral fins and forked pink tail. Dorsal fin: 12 spines, 10–11 soft rays. Anal fin: 3 spines, 8–9 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f4abffb0cbea77342b9b40b0838c90376cca40de44fbd67d2dfcddbee5d76b18",
+  "appearanceSHA256": "5b628af5632d2c780dce202b6931f2e3107d6aad7727f080dd8f639c1bbf7f9a",
+  "identitySHA256": "6f65a089776e2094db4b517547d53e46a96807c62cc274c817ff38c3619c7c4e",
+  "promptSHA256": "1eca02f89f82165c7a449735df213bc66d178f8a30eeea7fd45625b18f0e0d32",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "5c49f17f-75e6-55ed-b16f-a1e7c064143a",
+    "scientificName": "Dentex maroccanus",
+    "commonName": "Morocco dentex",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Pink silver seabream with sloping forehead, large dark eye and projecting jaw. Rosy red back fading to silvery belly. Small black mark at pectoral base. Delicate pink spiny dorsal transitioning to soft rays, pale ventral fins and forked pink tail. Dorsal fin: 12 spines, 10–11 soft rays. Anal fin: 3 spines, 8–9 soft rays",
+    "reviewEvidence": "FishBase key and morphology locate black marking at pectoral, resolving ambiguity in pale photo. Avoid adding unsupported black dorsal markings.",
+    "evidence": [
+      "FishBase:SpecCode:4538",
+      "inaturalist:photo:555524693"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "priorHold": "Black spots unresolved on pale landed specimen. Confirm dorsal markings. inaturalist:photo:555524693",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4538",
+        "lineSHA256": "1c96140e8944a34b119e60da455e9df7a29d9612905ea192822ec9fcd5bc5c70"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:61",
+        "lineSHA256": "fb5d4c9800fd44c4c603b61c90f693a9e7b272e461f36774406afe8615b14ab6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Marokko-Meerbrasse, fr:Dentex maroccanus, es:Dentex maroccanus",
+        "lineSHA256": "a13da5d2364a14fd80cdb10cda011fa28adb2aeba35af4dc7bc79cdcb3fc5f31"
+      }
+    ]
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/5c49f17f-75e6-55ed-b16f-a1e7c064143a-inat-555524693.jpg",
+  "photoSHA256": "17806b11e854a9cfd1b866e1fb3cb15b62a02dfbaad8c221085d5f2aea015810",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/100/5c49f17f-75e6-55ed-b16f-a1e7c064143a/native.png",
+    "sha256": "6a4058fba032a0494af99902d6b81c182ad738c6e2453735d9c6b6d1f43689f3"
+  }
+}
