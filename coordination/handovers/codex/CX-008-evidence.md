@@ -1,0 +1,13 @@
+# CX-008 · Evidence follow-up
+
+Codex · 2026-12-30 · codex/cx008-083
+
+The initial [queue](../../../Reports/IllustrationReview/CX-008/) reached only held rows after Batch 104. Revisit prior holds in order using additional observations in Data/Identification/Enrichment. Match UUID and taxon to the archived image. The study retains the earlier hold, source line hashes and reasoning. Extracted observations may share sources. Human verification remains open.
+
+Each entry updates its batch, review sheets, draft text, progress registers, dashboard, status and roadmap. Run the production report, 42 illustration tests and Debug check for 20 pilots and 492 candidates. No application changes, device testing, approvals or native exceptions. Keep D-CX-04, D-CX-05 and CX-007 checks in force.
+
+## Batch 095
+
+Two dottybacks added using key 234 and FishBase morphology. Check eye line, pelvic rays and tail edges.
+
+Checks passed with 660 structurally validated Q90 pairs. Continue from the next held batch.
