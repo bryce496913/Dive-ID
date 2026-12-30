@@ -80,13 +80,19 @@ enum VisualTraits {
     private static let fishes: Set<String> = ["fish", "eel", "seahorse"]
     private static let limbed: Set<String> = ["crustacean", "hermit", "other"]
     /// Nobody speaks of a sea star's head or belly.
-    private static let headed: Set<String> = Set(everyAnimal.map(\.key)).subtracting(["star", "anemone"])
+    private static let headed: Set<String> = Set(animals.map(\.key)).subtracting(["star", "anemone"])
 
-    /// Animals the builder is ready for and the catalogue isn't yet: the staged species of CC-007I.
-    /// Their tile, and what only they can have, stay hidden. Take a key out when its species are let in;
-    /// `testTilesWaitForTheirSpecies` fails while this and the catalogue disagree.
-    static let awaited: Set<String> = ["star", "anemone", "hermit"]
-    static func isAwaited(_ kinds: Set<String>?) -> Bool { kinds?.isSubset(of: awaited) ?? false }
+    /// Animals that a build's catalogue may lack, and the group that shows whether it has them.
+    /// Their first species are drafts, which Release leaves out, so Release must not offer them.
+    private static let groupOfAnimal = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"]
+    static let uncertainAnimals = Set(groupOfAnimal.keys)
+    /// Those of them with no species in the catalogue as this build shows it.
+    static func absentAnimals(from species: [LocalSpeciesProfile]) -> Set<String> {
+        Set(groupOfAnimal.filter { _, id in
+            guard let group = MarineGroups.byID[id] else { return true }
+            return !species.contains { group.contains(genus: SpeciesProfileBuilder.genus($0), family: $0.taxonomy?.family, categories: Set($0.categories)) }
+        }.keys)
+    }
 
     static func suits(_ kinds: Set<String>?, _ animals: [String]) -> Bool {
         guard let kinds, !animals.isEmpty else { return true }
@@ -98,8 +104,7 @@ enum VisualTraits {
 
     /// The kinds of animal the catalogue has. "Fish" covers eels and seahorses, as the engine
     /// takes it, and an "eel" is anything snake-like: a snake eel or a pipefish isn't ruled out.
-    static let animals: [VisualOption] = everyAnimal.filter { !awaited.contains($0.key) }
-    static let everyAnimal: [VisualOption] = [
+    static let animals: [VisualOption] = [
         .init(key: "fish", label: "Fish", observations: [group("fish")]),
         .init(key: "eel", label: "Eel or snake-like", observations: [seen(.shape(.serpentine), "snake-like body")]),
         .init(key: "shark", label: "Shark", observations: [group("shark")]),
@@ -124,7 +129,7 @@ enum VisualTraits {
     /// Several kinds mean "one of these", so together they say only what they have in common:
     /// never that it was one of them.
     static func animalObservations(_ keys: [String]) -> [DiverObservation] {
-        let known = keys.filter { key in everyAnimal.contains { $0.key == key } }
+        let known = keys.filter { key in animals.contains { $0.key == key } }
         guard known.count > 1 else { return known.first.flatMap { option($0, in: .animal)?.observations } ?? [] }
         let chosen = Set(known)
         if chosen.isSubset(of: fishes) { return [group("fish")] }
@@ -417,12 +422,8 @@ enum VisualTraits {
     // MARK: Looking up
 
     static func options(_ section: VisualDescription.Section) -> [VisualOption] {
-        section == .animal ? animals : everyOption(section).filter { !isAwaited($0.kinds) }
-    }
-    /// With what waits for its species, too.
-    static func everyOption(_ section: VisualDescription.Section) -> [VisualOption] {
         switch section {
-        case .animal: everyAnimal
+        case .animal: animals
         case .shape: shapes
         case .markings: markings
         case .features: features
@@ -433,13 +434,18 @@ enum VisualTraits {
         case .colors: []
         }
     }
-    private static let byKey: [VisualDescription.Section: [String: VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, Dictionary(uniqueKeysWithValues: everyOption($0).map { ($0.key, $0) })) })
-    private static let offerable: [VisualDescription.Section: [VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, options($0)) })
+    private static let byKey: [VisualDescription.Section: [String: VisualOption]] = Dictionary(uniqueKeysWithValues: VisualDescription.Section.allCases.map { ($0, Dictionary(uniqueKeysWithValues: options($0).map { ($0.key, $0) })) })
     static func option(_ key: String, in section: VisualDescription.Section) -> VisualOption? { byKey[section]?[key] }
 
-    /// What to show for the animal chosen: only what it can have, or the common ones first when none is.
-    static func offered(_ section: VisualDescription.Section, for animals: [String], showsAll: Bool = false) -> [VisualOption] {
-        offerable[section, default: []].filter { option in animals.isEmpty ? option.isCommon || showsAll : option.suits(animals) }
+    /// An animal the catalogue lacks isn't offered, nor what only it can have.
+    private static func isPossible(_ option: VisualOption, _ section: VisualDescription.Section, without absent: Set<String>) -> Bool {
+        section == .animal ? !absent.contains(option.key) : !(option.kinds?.isSubset(of: absent) ?? false)
     }
-    static func hidesMore(_ section: VisualDescription.Section, for animals: [String]) -> Bool { animals.isEmpty && offerable[section, default: []].contains { !$0.isCommon } }
+    /// What to show for the animal chosen: only what it can have, or the common ones first when none is.
+    static func offered(_ section: VisualDescription.Section, for animals: [String], without absent: Set<String>, showsAll: Bool = false) -> [VisualOption] {
+        options(section).filter { option in isPossible(option, section, without: absent) && (animals.isEmpty ? option.isCommon || showsAll : option.suits(animals)) }
+    }
+    static func hidesMore(_ section: VisualDescription.Section, for animals: [String], without absent: Set<String>) -> Bool {
+        animals.isEmpty && options(section).contains { !$0.isCommon && isPossible($0, section, without: absent) }
+    }
 }

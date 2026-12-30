@@ -160,6 +160,8 @@ struct SpeciesProfileIndex: Sendable {
     private static func starNames(_ name: String) -> [String] {
         let endings = [" sea star", " starfish", " star"]
         guard let ending = endings.first(where: name.hasSuffix) else { return [] }
+        // "Purple starfish" makes no "purple star": any purple one may be called that.
+        if onlyDescribes((name.dropLast(ending.count) + " starfish").split(separator: " ")) { return [] }
         return endings.map { name.dropLast(ending.count) + $0 }.filter { $0 != name && !onlyDescribes($0.split(separator: " ")) }
     }
 

@@ -2,6 +2,12 @@ import XCTest
 @testable import DiveID
 
 final class CatalogueAttributionTests: XCTestCase {
+    /// Where the draft species' facts were read (Data/GlobalMarine/Expansion1/Sources.json).
+    private static let draftHosts: Set<String> = [
+        "www.fishbase.se", "www.sealifebase.se", "github.com", "en.wikipedia.org", "de.wikipedia.org", "fr.wikipedia.org",
+        "reeflifesurvey.com", "www.marlin.ac.uk", "australian.museum", "fishesofaustralia.net.au", "caribbean-diving.linnaeus.naturalis.nl"
+    ]
+
     func testCreditsNameBothSourcesTheReleaseLicenceAndChanges() {
         XCTAssertEqual(CatalogueAttribution.credits.map(\.name), ["FishBase", "SeaLifeBase"])
         XCTAssertTrue(CatalogueAttribution.credits.allSatisfy { $0.release == "v26.06" && $0.citation.contains("Pauly") })
@@ -27,6 +33,17 @@ final class CatalogueAttributionTests: XCTestCase {
                 XCTAssertEqual(lines.map(\.text), expected.map(\.text), profile.commonName)
                 XCTAssertEqual(lines.map(\.url), expected.map(\.url), profile.commonName)
                 XCTAssertTrue(lines.allSatisfy { $0.url != nil }, profile.commonName)
+                continue
+            }
+            guard profile.review?.status == .verified else {
+                // The drafts of CC-007I.1 were written from more than one source. Each is credited
+                // on the species page, and what comes from Wikipedia carries its licence.
+                for line in lines {
+                    let host = try XCTUnwrap(line.url, profile.commonName).host ?? ""
+                    XCTAssertTrue(Self.draftHosts.contains(host), "\(profile.commonName): \(host)")
+                    if host.hasSuffix("wikipedia.org") { XCTAssertTrue(line.text.contains("CC BY-SA 4.0"), profile.commonName) }
+                    if host.hasSuffix("base.se") || host == "github.com" { XCTAssertTrue(line.text.contains("CC BY-NC 4.0"), profile.commonName) }
+                }
                 continue
             }
             for line in lines {

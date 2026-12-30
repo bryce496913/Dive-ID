@@ -189,6 +189,27 @@ final class VisualIdentificationEvaluationTests: XCTestCase {
         try (encoder.encode(report) + Data("\n".utf8)).write(to: URL(fileURLWithPath: path))
     }
 
+    /// CC-007I.1's sea stars, sea anemones and hermit crabs, by tapping alone.
+    func testStarsAnemonesAndHermitCrabsFromChoicesToFinalMatches() async throws {
+        let pack = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global), fixture = try Self.fixture("VisualExpansion.v1")
+        let results = try await outcomes(fixture, pack), offered = Set(VisualTraits.animals.map(\.key))
+        for outcome in results {
+            XCTAssertFalse(outcome.item.visual.observations.isEmpty, outcome.item.id); XCTAssertTrue(offered.isSuperset(of: outcome.item.visual.animals))
+            // Whatever is chosen, the matches are of the kind of animal that was tapped.
+            let group = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"][outcome.item.visual.animals[0]]!
+            let index = try await SpeciesProfileIndexStore.shared.index(for: pack)
+            for item in outcome.final.compared.prefix(3) { XCTAssertTrue(index.profiles[item.index].groups.contains(group), "\(outcome.item.id): \(pack.profiles[item.index].scientificName)") }
+            if ProcessInfo.processInfo.environment["DIVEID_VISUAL_PRINT"] != nil {
+                let before = outcome.initialRank ?? 0, after = outcome.finalRank ?? 0, asked = outcome.answers.map { $0.question + "=" + $0.answer }.joined(separator: "; ")
+                let names = outcome.final.compared.prefix(3).map { pack.profiles[$0.index].scientificName }.joined(separator: ", ")
+                print("VISUALEXPANSION \(outcome.item.id) \(outcome.item.species[0]) \(before) → \(after); first \(names); \(asked)")
+            }
+        }
+        func within(_ n: Int, _ rank: (Outcome) -> Int?) -> Int { results.filter { (1...n).contains(rank($0) ?? 0) }.count }
+        print("VISUALEXPANSION \(results.count) cases: first, three, ten from choices \([1, 3, 10].map { within($0, \.initialRank) }), after questions \([1, 3, 10].map { within($0, \.finalRank) })")
+        XCTAssertGreaterThanOrEqual(within(10, \.finalRank), 12)
+    }
+
     /// Prints how long a visit's steps take when DIVEID_VISUAL_PERF is set. Times depend on the
     /// machine, so none is asserted.
     func testHowLongAnUpdateTakes() async throws {
@@ -202,7 +223,7 @@ final class VisualIdentificationEvaluationTests: XCTestCase {
         func memory() -> String { (try? String(contentsOfFile: "/proc/self/status", encoding: .utf8))?.split(separator: "\n").first { $0.hasPrefix("VmRSS") }.map(String.init) ?? "unknown" }
         _ = try await engine.guidedTrace(description: "", refinement: SearchRefinement(visual: cases[0].visual), pack: pack)
         let before = memory()
-        line("options, one build of every section", (0..<200).map { _ in let start = clock.now; for section in VisualDescription.Section.allCases { _ = VisualTraits.offered(section, for: ["fish"]) }; return ms(start) })
+        line("options, one build of every section", (0..<200).map { _ in let start = clock.now; for section in VisualDescription.Section.allCases { _ = VisualTraits.offered(section, for: ["fish"], without: []) }; return ms(start) })
         line("pictograms, one parse of all", (0..<50).map { _ in let start = clock.now; for item in VisualPictogram.all.values.flatMap(\.values) { for text in [item.base, item.line, item.bold, item.fill] { _ = VisualPictogram.elements(text) } }; return ms(start) })
         line("one tap to observations", cases.map { item in let start = clock.now; var visual = item.visual; visual.toggle("hovering", in: .behavior); _ = visual.observations; _ = visual.choices; return ms(start) })
         var searches: [Double] = []

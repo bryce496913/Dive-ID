@@ -36,6 +36,9 @@ final class VisualIdentificationSession {
     private(set) var isCreatingSession = false
     private(set) var errorMessage: String?
     var packState: SelectedPackState = .notLoaded
+    /// Animals this catalogue has no species of, so the builder doesn't offer them. All that are
+    /// uncertain, until the catalogue has been read.
+    private(set) var absentAnimals = VisualTraits.uncertainAnimals
     /// What "Clear All" took away, until something else is chosen.
     private var cleared: Snapshot?
 
@@ -66,6 +69,7 @@ final class VisualIdentificationSession {
         guard let pack else { return }
         if before != pack.id { SearchIndexPreparation.start(packID: pack.id, catalog: packLoader.catalog) }
         refreshPreview()
+        if let species = try? await packLoader.catalog.loadPack(id: pack.id).profiles, self.pack?.id == pack.id { absentAnimals = VisualTraits.absentAnimals(from: species) }
     }
 
     func chooseRegion(_ id: OfflineIdentificationPackID) async {
