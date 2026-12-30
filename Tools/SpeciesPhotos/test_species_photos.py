@@ -133,6 +133,11 @@ class SelectionTests(unittest.TestCase):
         self.assertEqual([p["photoID"] for p in selected[0]["photos"]], ["inaturalist:photo:31", "inaturalist:photo:21"],
                          "chosen first; the excluded photo is gone; a chosen ND photo still fails the licence filter")
 
+    def test_a_photo_held_back_from_the_index_is_not_picked_again(self):
+        held = {p["photoID"] for p in json.loads(sp.QUARANTINE.read_text())["photos"]}
+        self.assertTrue(held)
+        self.assertTrue(held <= sp.load_choices()[1])
+
     def test_cached_only_skips_species_not_yet_fetched(self):
         class PartlyCached(FakeClient):
             def observations(self, taxon_id, licence_codes, per_page=30):

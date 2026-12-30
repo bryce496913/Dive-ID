@@ -44,6 +44,8 @@ public struct PhotoIndexBuilder {
     /// The reference photo list and the folder its `archivedPath`s are relative to.
     public let referencesURL: URL
     public let referencesRoot: URL
+    /// Photos held back because they may show another animal (Data/PhotoIndex/Quarantine.json). Left out of the index.
+    public let quarantined: Set<String>
     public let packID: String
     public let allowedLicences: Set<String>
     /// The feature print of one image file. Vision in the tool; a fake in tests; a candidate
@@ -52,7 +54,7 @@ public struct PhotoIndexBuilder {
     /// Recorded in the index header: the Vision request revision, or a candidate model's code.
     public let requestRevision: Int
 
-    public init(packDirectory: URL, packID: String, referencesURL: URL, referencesRoot: URL, policyURL: URL, requestRevision: Int = VisionFeaturePrint.requestRevision,
+    public init(packDirectory: URL, packID: String, referencesURL: URL, referencesRoot: URL, policyURL: URL, quarantineURL: URL? = nil, requestRevision: Int = VisionFeaturePrint.requestRevision,
                 featurePrint: @escaping (URL) throws -> [Float]) throws {
         self.requestRevision = requestRevision
         struct Policy: Decodable { let allowedLicences: [String] }
@@ -60,6 +62,8 @@ public struct PhotoIndexBuilder {
         self.referencesURL = referencesURL
         self.referencesRoot = referencesRoot
         self.packID = packID
+        struct Quarantine: Decodable { struct Photo: Decodable { let fileName: String }; let photos: [Photo] }
+        quarantined = try quarantineURL.map { Set(try JSONDecoder().decode(Quarantine.self, from: Data(contentsOf: $0)).photos.map(\.fileName)) } ?? []
         allowedLicences = Set(try JSONDecoder().decode(Policy.self, from: Data(contentsOf: policyURL)).allowedLicences)
         self.featurePrint = featurePrint
     }
@@ -81,7 +85,9 @@ public struct PhotoIndexBuilder {
             throw Failure(problems: ["\(referencesURL.lastPathComponent): expected an images list"])
         }
 
-        var problems: [String] = []
+        // A name that fits no photo is a typing error, and the photo it was meant for would slip in.
+        let names = Set(references.compactMap { ($0["archivedPath"] as? String).map { URL(fileURLWithPath: $0).lastPathComponent } })
+        var problems = quarantined.subtracting(names).sorted().map { "quarantined photo \($0) is not a reference photo" }
         var photos: [(entry: PhotoReferenceIndex.Entry, url: URL, licence: String)] = []
         for reference in references {
             let id = reference["speciesID"] as? String ?? "?"
@@ -91,6 +97,7 @@ public struct PhotoIndexBuilder {
             }
             let url = referencesRoot.appendingPathComponent(path)
             let fileName = url.lastPathComponent
+            if quarantined.contains(fileName) { continue }
             guard catalogue.contains(speciesID) else {
                 problems.append("species \(id), \(fileName): not in \(speciesFile)")
                 continue

@@ -148,6 +148,7 @@ final class PhotoModelCandidateTests: XCTestCase {
             let builder = try PhotoIndexBuilder(packDirectory: pack, packID: "global",
                                                 referencesURL: root.appendingPathComponent("archive/legacy-species-images/legacy_image_manifest.json"),
                                                 referencesRoot: root, policyURL: root.appendingPathComponent("Tools/SpeciesPhotos/photo_policy.json"),
+                                                quarantineURL: root.appendingPathComponent("Data/PhotoIndex/Quarantine.json"),
                                                 requestRevision: candidate.code) { url in try embedder.vector(Data(contentsOf: url)) }
             let (index, sidecar) = try builder.build()
             try PhotoIndexBuilder.write(index, sidecar, index: folder.appendingPathComponent("index.bin"), sidecar: folder.appendingPathComponent("index.json"))

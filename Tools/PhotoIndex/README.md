@@ -27,6 +27,18 @@ the index is stale.
 One reference photo stays in the app, in `Global/PhotoRecognition/`: the index's first,
 which the check below needs. It is credited in the app and never shown as a species image.
 
+## Photos held back
+
+`Data/PhotoIndex/Quarantine.json` lists photos that may not show the species they are filed under.
+The builder leaves them out of the next index, `Tools/SpeciesPhotos` never picks them, and a name
+on the list that isn't a reference photo stops the build. The files and their credits stay in the
+archive. **Remove an entry and rebuild to bring a photo back.**
+
+**The list alone changes nothing on the phone.** The 15 photos of CC-007J are still in the bundled
+index until someone runs the builder on a Mac. That build also replaces the photo of the parity
+check, which is one of them, and prints the credit to add to `CatalogueAttribution.swift`.
+[What they are](../../Reports/Identification/CC-007J/PhotoReferenceReview.md)
+
 ## On the phone
 
 The app loads the index the first time photo identification is used and rejects it, with
