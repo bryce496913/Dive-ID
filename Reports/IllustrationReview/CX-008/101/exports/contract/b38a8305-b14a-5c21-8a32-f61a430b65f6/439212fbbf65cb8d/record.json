@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b38a8305-b14a-5c21-8a32-f61a430b65f6",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b38a8305-b14a-5c21-8a32-f61a430b65f6",
+    "assetID": "illus:b38a8305-b14a-5c21-8a32-f61a430b65f6:adult:lateral",
+    "scientificName": "Sphyraena qenie",
+    "commonName": "Blackfin barracuda",
+    "master": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/native.png",
+    "nativeSHA256": "d8478cc27c2bbdcd8531841cb326b30108ad3938fb6d72e63cb17b71618feea8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Separated dorsals and tapering bars visible. Verify bar count and jaw projection."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/generation.json",
+    "generationSHA256": "56812d08575ed5de7d437df4749877278c57d18a9831e5943ea7d7cc9bed4f5f",
+    "origin": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/generation.json",
+    "originSHA256": "56812d08575ed5de7d437df4749877278c57d18a9831e5943ea7d7cc9bed4f5f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "439212fbbf65cb8d22af5341f129da22490247ae18bb2630d19f34ea2ac7de9e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      0,
+      2168,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/b38a8305-b14a-5c21-8a32-f61a430b65f6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7540,
+  "format": "webp",
+  "sha256": "6fcad4ba06e6b338c8c74091e3483899d42994f3ca8f671fd7ba0d88be9f8dcb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          15,
+          246,
+          84
+        ],
+        "margins": [
+          10,
+          15,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.921875,
+          0.6764705882352942
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          23,
+          244,
+          77
+        ],
+        "margins": [
+          12,
+          23,
+          12,
+          25
+        ],
+        "occupancy": [
+          0.90625,
+          0.5294117647058824
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          25,
+          242,
+          77
+        ],
+        "margins": [
+          12,
+          25,
+          14,
+          25
+        ],
+        "occupancy": [
+          0.8984375,
+          0.5098039215686274
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 27,
+    "enclosedTransparent": 338,
+    "faint": 597,
+    "possibleMatte": 194
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4602,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:42:56.646894+00:00"
+}

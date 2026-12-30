@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "335fcfe5-6acb-5228-9d45-7eebfe10ee00",
+    "variant": "adult",
+    "group": "holothurian",
+    "view": "oblique",
+    "revision": 1,
+    "id": "335fcfe5-6acb-5228-9d45-7eebfe10ee00",
+    "assetID": "illus:335fcfe5-6acb-5228-9d45-7eebfe10ee00:adult:oblique",
+    "scientificName": "Stichopus chloronotus",
+    "commonName": "Greenfish (Stichopus chloronotus)",
+    "master": "Reports/IllustrationReview/CX-008/101/335fcfe5-6acb-5228-9d45-7eebfe10ee00/native.png",
+    "nativeSHA256": "2f63770b3fb76c7876a9aab4cf907da4225a6086c45b0cb095d21d33403fabdd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Longitudinal rows visible. Check projection height against more extended specimens."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/335fcfe5-6acb-5228-9d45-7eebfe10ee00/generation.json",
+    "generationSHA256": "06a2cac181a2ccd35035d284e409639e795c3a576119b9050aa502154a980467",
+    "origin": "Reports/IllustrationReview/CX-008/101/335fcfe5-6acb-5228-9d45-7eebfe10ee00/generation.json",
+    "originSHA256": "06a2cac181a2ccd35035d284e409639e795c3a576119b9050aa502154a980467"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "466d3148b7548cf889f4cb4e404881e392546fae66dc7481fed425843b84f90f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      20,
+      0,
+      2162,
+      714
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/335fcfe5-6acb-5228-9d45-7eebfe10ee00-illus-adult-oblique-r1-thumb.webp",
+  "bytes": 9964,
+  "format": "webp",
+  "sha256": "4957e3ea806976d655b10b97aa81ca5e72751fbf9ae1fcf0e7928127add5055d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          247,
+          92
+        ],
+        "margins": [
+          9,
+          10,
+          9,
+          9
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8118811881188119
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          12,
+          245,
+          90
+        ],
+        "margins": [
+          11,
+          12,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          244,
+          89
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 10,
+    "enclosedTransparent": 344,
+    "faint": 623,
+    "possibleMatte": 169
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2874,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:42:57.941568+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b38a8305-b14a-5c21-8a32-f61a430b65f6",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b38a8305-b14a-5c21-8a32-f61a430b65f6",
+    "assetID": "illus:b38a8305-b14a-5c21-8a32-f61a430b65f6:adult:lateral",
+    "scientificName": "Sphyraena qenie",
+    "commonName": "Blackfin barracuda",
+    "master": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/native.png",
+    "nativeSHA256": "d8478cc27c2bbdcd8531841cb326b30108ad3938fb6d72e63cb17b71618feea8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Separated dorsals and tapering bars visible. Verify bar count and jaw projection."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/generation.json",
+    "generationSHA256": "56812d08575ed5de7d437df4749877278c57d18a9831e5943ea7d7cc9bed4f5f",
+    "origin": "Reports/IllustrationReview/CX-008/101/b38a8305-b14a-5c21-8a32-f61a430b65f6/generation.json",
+    "originSHA256": "56812d08575ed5de7d437df4749877278c57d18a9831e5943ea7d7cc9bed4f5f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5d317e95815c384c1d17448f09ecf8d2c8ff944a2f168c8b6056ac1626eb55f8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      31,
+      0,
+      2168,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 408,
+  "path": "display/b38a8305-b14a-5c21-8a32-f61a430b65f6-illus-adult-lateral-r1.webp",
+  "bytes": 62106,
+  "format": "webp",
+  "sha256": "fd6103b6168e0686f6f6b9e2245829e197b3906c7e50a231c2aff4cf08b41827",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          353
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          55
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7524509803921569
+        ],
+        "centerOffset": [
+          -1.5,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          94,
+          973,
+          307
+        ],
+        "margins": [
+          48,
+          94,
+          51,
+          101
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.5220588235294118
+        ],
+        "centerOffset": [
+          -1.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          96,
+          972,
+          306
+        ],
+        "margins": [
+          49,
+          96,
+          52,
+          102
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.5147058823529411
+        ],
+        "centerOffset": [
+          -1.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 93,
+    "outsideLargest": 428,
+    "enclosedTransparent": 1734,
+    "faint": 3909,
+    "possibleMatte": 2225
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3928,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:42:56.588407+00:00"
+}
