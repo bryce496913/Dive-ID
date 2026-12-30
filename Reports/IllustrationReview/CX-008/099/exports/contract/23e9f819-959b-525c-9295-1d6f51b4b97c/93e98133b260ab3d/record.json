@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "23e9f819-959b-525c-9295-1d6f51b4b97c",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "23e9f819-959b-525c-9295-1d6f51b4b97c",
+    "assetID": "illus:23e9f819-959b-525c-9295-1d6f51b4b97c:adult:lateral",
+    "scientificName": "Siganus virgatus",
+    "commonName": "Barhead spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/23e9f819-959b-525c-9295-1d6f51b4b97c/native.png",
+    "nativeSHA256": "d98a4b130d561aa2236863e010c9813996c4a0dcbdfb38aad41a580d8b87e8de",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review lower bar endpoints and visible anal spines."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/23e9f819-959b-525c-9295-1d6f51b4b97c/generation.json",
+    "generationSHA256": "68da634b7d758c5a9bd8b85390057de0890f606189953b5d99a9897ef6cb5c58",
+    "origin": "Reports/IllustrationReview/CX-008/099/23e9f819-959b-525c-9295-1d6f51b4b97c/generation.json",
+    "originSHA256": "68da634b7d758c5a9bd8b85390057de0890f606189953b5d99a9897ef6cb5c58"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "93e98133b260ab3db9eab57f8e77091071de3dadc517d1899c78916e1c963de6",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/23e9f819-959b-525c-9295-1d6f51b4b97c-illus-adult-lateral-r1.webp",
+  "bytes": 144116,
+  "format": "webp",
+  "sha256": "5057a2db1537d969394c78c8fc790eac20c227ced621b532a41045d3a69b3adf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          59,
+          969,
+          503
+        ],
+        "margins": [
+          68,
+          59,
+          55,
+          55
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7956989247311828
+        ],
+        "centerOffset": [
+          6.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          60,
+          967,
+          502
+        ],
+        "margins": [
+          69,
+          60,
+          57,
+          56
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7921146953405018
+        ],
+        "centerOffset": [
+          6.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 643,
+    "outsideLargest": 4284,
+    "enclosedTransparent": 2423,
+    "faint": 12872,
+    "possibleMatte": 3645
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4242,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:35:03.267642+00:00"
+}

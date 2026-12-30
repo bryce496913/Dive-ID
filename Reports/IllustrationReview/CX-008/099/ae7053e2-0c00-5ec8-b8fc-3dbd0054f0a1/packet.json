@@ -1,0 +1,95 @@
+{
+  "speciesId": "ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4622",
+    "inaturalist:photo:309002918"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus stellatus (Brown-spotted spinefoot), ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian Ocean. Reaches about 40 cm total length.\n\nG — Biology\nadult. Deep oval rabbitfish densely spotted brown on grey ground, silver iris, pale yellow-white saddle on upper tail stock. Dark spotted fins with white dorsal and anal edges. Deep forked tail with elongated tips. Separate thirteen dorsal and seven anal spines from rounded soft portions. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "8665e9732083fa4e5db25686092b8e8d0a2383ab5443d1ead96596e018c9869c",
+  "appearanceSHA256": "78abb599876429cd13c5977ee896e1567827584d05cb7f37d79863dce8a08854",
+  "identitySHA256": "779caf483c93957b7a28a129c96f1b3cc7d54519ea86265831678658f91cccb9",
+  "promptSHA256": "f9ab2e4822b60b97319f1fd1147a99fe997035893a9a01e2285630c889406ec3",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: schooling; found in seagrass."
+  ],
+  "study": {
+    "speciesId": "ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1",
+    "scientificName": "Siganus stellatus",
+    "commonName": "Brown-spotted spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Deep oval rabbitfish densely spotted brown on grey ground, silver iris, pale yellow-white saddle on upper tail stock. Dark spotted fins with white dorsal and anal edges. Deep forked tail with elongated tips. Separate thirteen dorsal and seven anal spines from rounded soft portions. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "Source gives brown spots and tail saddle. Article adds pale saddle colour, dark spotted fins and white margins. Check geographic variation against better lit adult.",
+    "evidence": [
+      "FishBase:SpecCode:4622",
+      "inaturalist:photo:309002918"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Strong shadow. Need clear saddle, brown spots and fin edges. inaturalist:photo:309002918",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4622",
+        "lineSHA256": "b9bdd34b9a4f46de664336845d531e3b568591b2164d7a4deb83d5f3f88a99fa"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:366",
+        "lineSHA256": "545f873c1cb9c1300e27d90825de0994f9407536a3c56bbd71ef703fa6d17a4a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Siganus stellatus",
+        "lineSHA256": "0415da8988d0423b3145e64db29739b3da0598555c7fc076a407f6841f26c29a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Siganus stellatus, it:Siganus stellatus",
+        "lineSHA256": "ebaa6ab22b180650a561eada63612c6dc349624074ddd37ee1edccd28932053e"
+      }
+    ]
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1-inat-309002918.jpg",
+  "photoSHA256": "371be1f43806f7e25f3aac727c2ff38623b06b282f3808afae4bddf6829d8323",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

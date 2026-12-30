@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a925621a-58ba-5747-8284-b1df7570e83f",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a925621a-58ba-5747-8284-b1df7570e83f",
+    "assetID": "illus:a925621a-58ba-5747-8284-b1df7570e83f:adult:lateral",
+    "scientificName": "Siganus rivulatus",
+    "commonName": "Marbled spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/a925621a-58ba-5747-8284-b1df7570e83f/native.png",
+    "nativeSHA256": "a2593fb6e478f0395c67f3fbcf328e97d4da2a66e807027ae86615baf6409070",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check marbling contrast and dorsal and anal spine counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/a925621a-58ba-5747-8284-b1df7570e83f/generation.json",
+    "generationSHA256": "bc13b1be4a9af8f1b135680d4d0df93a6ae06baecd6c47f5dd5d1d350b397a18",
+    "origin": "Reports/IllustrationReview/CX-008/099/a925621a-58ba-5747-8284-b1df7570e83f/generation.json",
+    "originSHA256": "bc13b1be4a9af8f1b135680d4d0df93a6ae06baecd6c47f5dd5d1d350b397a18"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4139af70e6c609f475036ae9bdda185bae0eea94599e9c014b26845839e65316",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/a925621a-58ba-5747-8284-b1df7570e83f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14146,
+  "format": "webp",
+  "sha256": "ad085d5a123367fd35d46d48573026b79b7a9300a4e7ed856f8cd2d6940fdf7f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          246,
+          126
+        ],
+        "margins": [
+          14,
+          11,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.8273381294964028
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          244,
+          124
+        ],
+        "margins": [
+          17,
+          13,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          15,
+          243,
+          123
+        ],
+        "margins": [
+          17,
+          15,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 3,
+    "enclosedTransparent": 476,
+    "faint": 729,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.3902,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:35:01.320787+00:00"
+}

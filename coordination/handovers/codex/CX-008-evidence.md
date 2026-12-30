@@ -29,3 +29,9 @@ Checks passed with 667 structurally validated Q90 pairs. Continue from the next 
 Added two Sebastapistes and two Siganus. Verify spine counts, fin hues and similarity of S. canaliculatus to S. fuscescens.
 
 Checks passed with 671 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 099
+
+Six rabbitfish and one whiting added. Check spine counts, foxface mask and whiting scale rows.
+
+Checks passed with 678 structurally validated Q90 pairs. Continue from the next held batch.

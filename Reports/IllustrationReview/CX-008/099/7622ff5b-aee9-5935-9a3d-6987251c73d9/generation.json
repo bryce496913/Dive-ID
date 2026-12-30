@@ -1,0 +1,100 @@
+{
+  "speciesId": "7622ff5b-aee9-5935-9a3d-6987251c73d9",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4621",
+    "inaturalist:photo:259750498"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus punctatus (Goldspotted spinefoot), 7622ff5b-aee9-5935-9a3d-6987251c73d9. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian and Pacific Oceans. Reaches about 40 cm total length. Recorded at depths of 1–40 m.\n\nG — Biology\nadult. Broad oval rabbitfish with numerous small orange brown dots over grey body and head, silver iris surrounded by eight to ten orange dots, small projecting lips. Yellow edge on deeply forked tail. Thirteen dorsal spines and seven anal spines followed by soft rays. No solid yellow saddle. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "6a2489d2787a831a704bdbbbf5802b788027d8d2725f2debcc5d4179345c5503",
+  "appearanceSHA256": "2e67120a90ee05738f14f32f037eaeaa27ba886797635bc6dac68de3f2d7dcc7",
+  "identitySHA256": "29db248128b6f812802b00f20cb74802f9843405b476b6e27a354bb9b35eb9e3",
+  "promptSHA256": "be8628c87473a3f70a5344182e5b60fc34cc1b7ae78fab221c0ab63b3851a4eb",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: brown; patches."
+  ],
+  "study": {
+    "speciesId": "7622ff5b-aee9-5935-9a3d-6987251c73d9",
+    "scientificName": "Siganus punctatus",
+    "commonName": "Goldspotted spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Broad oval rabbitfish with numerous small orange brown dots over grey body and head, silver iris surrounded by eight to ten orange dots, small projecting lips. Yellow edge on deeply forked tail. Thirteen dorsal spines and seven anal spines followed by soft rays. No solid yellow saddle. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "Key and article support spotted grey flank and crescent fork with yellow margin. Source specifies orange markings around silver iris matching oblique spotted fish.",
+    "evidence": [
+      "FishBase:SpecCode:4621",
+      "inaturalist:photo:259750498"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Oblique head on. Need flank pattern and forked tail view. inaturalist:photo:259750498",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4621",
+        "lineSHA256": "afe79839418f67e056597fdee220a751b6ab018045295ac6e95aa61463b56eb6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:366,858",
+        "lineSHA256": "ca5c0db3bb2565437a477095e8be71ba4c3d29584f519144d12c718291c151aa"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Siganus punctatus",
+        "lineSHA256": "1669e4e1f2efbf5be7190c8629bd937b2e8720d36aa2cf6fb2e0f2d6bf25dd68"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Siganus punctatus",
+        "lineSHA256": "5f03a8dd8aaa479a74966c50d9df5c7c6f2133b6f0bb3d4c22821582ab262ab9"
+      }
+    ]
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/7622ff5b-aee9-5935-9a3d-6987251c73d9-inat-259750498.jpg",
+  "photoSHA256": "1b2ebaddd050156c70e367af2fc986f473952bd84b94d23f3faf6c94b88f56b1",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/099/7622ff5b-aee9-5935-9a3d-6987251c73d9/native.png",
+    "sha256": "96460ab83d9e47d82b9c8f3470ff0533098d03918f164dfcd3255d19b809f553"
+  }
+}

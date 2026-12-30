@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "50e8b5f2-0196-5811-8c51-2d1366ac10ce",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "50e8b5f2-0196-5811-8c51-2d1366ac10ce",
+    "assetID": "illus:50e8b5f2-0196-5811-8c51-2d1366ac10ce:adult:lateral",
+    "scientificName": "Siganus magnificus",
+    "commonName": "Magnificent rabbitfish",
+    "master": "Reports/IllustrationReview/CX-008/099/50e8b5f2-0196-5811-8c51-2d1366ac10ce/native.png",
+    "nativeSHA256": "840c4e160bc3336c23342bc1a90b4b63b121553994e2e3a27cd0677909afd113",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify mask, dorsal spine count and fin edge colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/50e8b5f2-0196-5811-8c51-2d1366ac10ce/generation.json",
+    "generationSHA256": "083f3240abc25524e6dba420b520b3c8b8c46c8b91942920ef26ef6901ebe658",
+    "origin": "Reports/IllustrationReview/CX-008/099/50e8b5f2-0196-5811-8c51-2d1366ac10ce/generation.json",
+    "originSHA256": "083f3240abc25524e6dba420b520b3c8b8c46c8b91942920ef26ef6901ebe658"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5836ac050fb13188576c6ab327866b810b1fd98a036ef8c8b20e25fb897acd4c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/50e8b5f2-0196-5811-8c51-2d1366ac10ce-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12006,
+  "format": "webp",
+  "sha256": "4808cf66934108728da4585fe4e372b80b8475df93176227c7bdacecb55fef9c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          242,
+          128
+        ],
+        "margins": [
+          18,
+          12,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          13,
+          240,
+          126
+        ],
+        "margins": [
+          20,
+          13,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          239,
+          125
+        ],
+        "margins": [
+          20,
+          15,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 42,
+    "enclosedTransparent": 456,
+    "faint": 770,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0988,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:34:58.117664+00:00"
+}
