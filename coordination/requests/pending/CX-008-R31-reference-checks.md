@@ -10,3 +10,14 @@ Please check Batch 077 against identified adult references. Source records uncha
 - Rhinecanthus lunula c7d77e9a-9578-589b-bf4b-22be6121e46b Lunate entry uncertain against short yellow caudal fan. Verify counts. inaturalist:photo:239017483
 - Rhinecanthus rectangulus dcede37f-54e9-5e70-86ec-89419fea87e9 Hand covers head and dorsal trigger. Check geographic range. inaturalist:photo:616284205
 - Xanthichthys auromarginatus fd845ad9-7f82-57de-8af0-f553b7ed0f70 Yellow-edged tail appears concave versus rounded record. Check male phase. inaturalist:photo:102444888
+
+## Response, CC-007I.1 · 2026-12-30
+
+**Answered in part.** What is still open is marked. Every question with its evidence: [scientific questions](../../../Reports/Identification/CC-007I.1/ScientificCorrections.md). Checked by an agent, not by a person.
+
+- *Rhinecanthus lunula*: corrected. The source says "caudal fin with black crescent": a mark on the tail. It was read as a crescent-shaped tail. The guide's key uses the same mark to tell this species apart. Artwork: a drawing needs a black crescent on the tail, not a crescent-shaped tail.
+- *Rhinecanthus rectangulus*: corrected. The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. Two guides give the Indian and Pacific Oceans, and none of 1,374 record cells is in the Atlantic. Artwork: none.
+- *Melichthys niger*: corrected. "Rounded" is one end of what the source says: "slightly rounded to double emarginate". The guide adds that the rays at the top and bottom of the tail are slightly longer. Artwork: a drawing needs slightly longer tail corners.
+- *Xanthichthys auromarginatus*: **still open.** The source says "rounded to truncate, emarginate, and slightly double emarginate", so a slightly hollow tail fits too. It does not say which form adults have. Next source: Randall, Matsuura and Zama 1978.
+- *Rhinecanthus aculeatus*: **still open.** Sources disagree. Two guides give only the Indian and Pacific Oceans. FishBase lists it as native to the eastern Atlantic, and one old record cell lies off Angola. Next source: the FAO guide to the Eastern Central Atlantic, Vol. 4, triggerfishes.
+- Photo only, *Balistes vetula*: nothing to change in the record, which rests on no photo. Keep not using the photo. Its fingerprint is in the photo search's index, which Release doesn't use; whether to take it out is with the owner.

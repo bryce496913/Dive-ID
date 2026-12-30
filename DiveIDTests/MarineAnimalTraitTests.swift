@@ -143,6 +143,22 @@ final class MarineAnimalTraitTests: XCTestCase {
         XCTAssertTrue(asked("blue fish with a yellow tail").isDisjoint(with: rays.union(sharks).union(soft)))
     }
 
+    /// CC-007I.1: how divers name the new animals when they don't use the full word.
+    func testEverydayWordsForStarsAnemonesAndHermitCrabs() {
+        func groups(_ text: String) -> [String] { parse(text).subjectGroups }
+        func has(_ text: String, _ feature: AnatomyFeature) -> Bool { parse(text).observations.contains { $0.isPresent && $0.kind == .feature(feature) } }
+        for text in ["purple star with skinny arms", "fat star on the sand", "crimson star stuck to a rock"] { XCTAssertEqual(groups(text), ["starfish"], text) }
+        for text in ["fish with a star pattern", "blue fish with a star on its side", "crab next to a star", "spots like a star"] { XCTAssertFalse(groups(text).contains("starfish") && !text.contains("like a star"), text) }
+        for text in ["crab walking around in a shell", "hairy little crab in a shell", "crab inside an old shell"] { XCTAssertEqual(groups(text), ["hermit crab"], text) }
+        for text in ["crab with a hard shell", "crab with a round brown shell", "crab eating a shell"] { XCTAssertEqual(groups(text), ["crab"], text) }
+        // The colour before an anemone is the animal's, unless something else was seen in it.
+        func colours(_ text: String) -> Int { parse(text).observations.filter { if case .color = $0.kind { true } else { false } }.count }
+        XCTAssertEqual(colours("big green anemone"), 1); XCTAssertEqual(colours("red anemone with short tentacles"), 1)
+        XCTAssertEqual(colours("striped fish in a green anemone"), 0); XCTAssertEqual(colours("small fish next to a pink anemone"), 0)
+        XCTAssertTrue(has("carpet anemone", .carpet)); XCTAssertTrue(has("red cushion star", .cushion)); XCTAssertTrue(has("hermit crab covered in bristles", .hairy))
+        XCTAssertFalse(has("green anemone stuck to a rock", .sucker))
+    }
+
     func testWhatWasDescribedIsNotAskedAgain() {
         XCTAssertTrue(RefinementTopic.described(in: parse("diamond shaped ray with a long tail")).isSuperset(of: [.discShape, .tailLength]))
         XCTAssertTrue(RefinementTopic.described(in: parse("shark with a black tip on its back fin")).contains(.backFinTip))
@@ -162,10 +178,10 @@ final class MarineAnimalTraitTests: XCTestCase {
         XCTAssertGreaterThan(used.count, 2)
     }
 
-    /// The catalogue has no sea slugs, starfish or mantis shrimps, so it must not name something else.
+    /// The catalogue has no sea slugs or mantis shrimps, so it must not name something else.
     func testAnimalsTheCatalogueLacksGetNoSpecies() async throws {
         let pack = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global)
-        for text in ["purple nudibranch with yellow edges", "bright green mantis shrimp", "orange starfish"] {
+        for text in ["purple nudibranch with yellow edges", "bright green mantis shrimp"] {
             let result = try await EvidenceIdentificationEngine().guidedTrace(description: text, refinement: nil, pack: pack).trace.result
             XCTAssertLessThan(result.candidates.first?.score ?? 0, 0.65, text)
         }

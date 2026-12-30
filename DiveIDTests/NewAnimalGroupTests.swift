@@ -44,9 +44,22 @@ final class NewAnimalGroupTests: XCTestCase {
         func first(_ text: String) async throws -> DescriptionSearchCandidate? { try await EvidenceIdentificationEngine().guidedTrace(description: text, refinement: nil, pack: pack).trace.result.candidates.first }
         let hermit = try await first("hermit crab wrapped in a cloak anemone")
         XCTAssertEqual(hermit?.profile.categories, ["crustacean"])
-        // Two animals share this name, so neither is certain.
+        // Two animals share this name, so neither is a good match by it (CC-007I.1).
         let ray = try await first("round stingray")
-        XCTAssertLessThan(try XCTUnwrap(ray).score, 0.85)
+        XCTAssertLessThan(try XCTUnwrap(ray).score, 0.65, "a good match")
+    }
+
+    /// "Crab" is said of a crab with its own shell. A hermit crab is still found by it, less readily.
+    func testAPlainCrabIsNotAHermitCrabFirst() async throws {
+        let pack = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global)
+        func first(_ text: String) async throws -> DescriptionSearchCandidate { 
+            let found = try await EvidenceIdentificationEngine().guidedTrace(description: text, refinement: nil, pack: pack).trace.result.candidates
+            return try XCTUnwrap(found.first, text)
+        }
+        let index = SpeciesProfileIndex(pack: pack)
+        func isHermit(_ item: DescriptionSearchCandidate) throws -> Bool { index.profiles[try XCTUnwrap(index.positions[item.profile.id])].groups.contains("hermit crab") }
+        for text in ["crab with a green shell and big claws", "wide crab with a smooth brown shell", "crab with blue swimming legs"] { let found = try await first(text); XCTAssertFalse(try isHermit(found), "\(text): \(found.profile.commonName)") }
+        for text in ["crab hiding in a snail shell", "hermit crab with a brown shell"] { let found = try await first(text); XCTAssertTrue(try isHermit(found), "\(text): \(found.profile.commonName)") }
     }
 
     func testQuestionsWaitForAnimalsOfTheirKind() async throws {

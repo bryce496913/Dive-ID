@@ -14,6 +14,7 @@ Data/GlobalMarine/Expansion1/
     Species.txt         what was read about each species, in our own words. The only file written by hand
     Sources.json        the page behind each source letter in Species.txt, with its revision
     SourceFacts.json    name, family, size, depth and places from the pinned tables. No prose is copied
+    NameRegister.json   the name, number and family WoRMS accepts, and where each species is recorded (register.py)
     Records.json        the staged records, all drafts
     Observations.jsonl  the evidence for the search: colours by part, markings, anatomy
     Looks.json          that evidence in the app's own form, for the tests
@@ -47,9 +48,10 @@ import fetch  # noqa: E402
 import staged  # noqa: E402
 
 FOLDER = REPO / "Data/GlobalMarine/Expansion1"
-SPECIES, SOURCES, FACTS, RECORDS, OBSERVATIONS, LOOKS = (FOLDER / n for n in ("Species.txt", "Sources.json", "SourceFacts.json", "Records.json", "Observations.jsonl", "Looks.json"))
+SPECIES, SOURCES, FACTS, REGISTER, RECORDS, OBSERVATIONS, LOOKS = (
+    FOLDER / n for n in ("Species.txt", "Sources.json", "SourceFacts.json", "NameRegister.json", "Records.json", "Observations.jsonl", "Looks.json"))
 PACK = REPO / "DiveID/Resources/IdentificationPacks/Global"
-REPORTS = REPO / "Reports/Identification/CC-007I"
+REPORTS = REPO / "Reports/Identification/CC-007I.1"
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/bryce496913/Dive-ID/global-marine")  # the one intake.py uses
 BATCH = 22  # the owner's review batch these records go to, after the 21 there are
 FIELDS = "zdcpfhbtxkvungs"
@@ -235,7 +237,24 @@ def places_text(habitats, shallow, deep):
     return text[:1].upper() + text[1:] + "." if text else "Not recorded in the sources read."
 
 
-def make_record(entry, facts_file, sources, ids):
+POLAR = {18, 48, 58, 88}  # the register's counts are not split into these
+
+
+def places_from_register(areas, listed):
+    """(areas, added, dropped): the source's FAO areas, put right by where the species is recorded.
+
+    The tables list places by the papers they read, so they miss much: the blue-band hermit crab had
+    no California. An area with a clear share of the records is added. An ocean without a single one
+    of many records is dropped. A few cells prove nothing: a wrong name, an aquarium, a slip."""
+    cells = {int(a): n for a, n in listed["faoCells"].items() if int(a) in intake.MARINE_FAO_AREAS}
+    total = listed["cells"]
+    added = [a for a, n in cells.items() if a not in areas and n >= 8 and n / total >= 0.05]
+    seen = {distribution.OCEAN_BASINS[a] for a in cells}
+    dropped = [a for a in areas if a not in POLAR and total >= 50 and distribution.OCEAN_BASINS[a] not in seen]
+    return sorted({*areas, *added} - set(dropped)), sorted(added), sorted(dropped)
+
+
+def make_record(entry, facts_file, sources, ids, register):
     """One draft record in the catalogue's own shape. What no source gave stays empty."""
     category, noun = GROUPS[entry["group"]]
     source = source_of(entry["name"], sources)
@@ -260,6 +279,12 @@ def make_record(entry, facts_file, sources, ids):
         if rest:  # and puts it in a family it can't belong to
             family, authority = dict(zip(("Family", "Order", "Class"), rest[:3])), rest[3]
         basins = sorted({distribution.OCEAN_BASINS[a] for a in areas})
+    listed = register["species"][entry["name"]]
+    areas, added, dropped = places_from_register(areas, listed)
+    basins = sorted({distribution.OCEAN_BASINS[a] for a in areas})
+    family_note = None
+    if category not in ("shark", "ray") and family["Family"] != listed["family"]:  # fish follow FishBase, as in the whole catalogue
+        family_note, family = f"WoRMS puts it in {listed['family']}, the source table in {family['Family']}.", {**family, "Family": listed["family"], "CommonName": None}
     if "d" in entry:
         depth = tuple(float(v) for v in entry["d"].split())
     shallow, deep = (round(float(v), 2) if v is not None else None for v in depth)
@@ -285,6 +310,10 @@ def make_record(entry, facts_file, sources, ids):
     notes = ["Staged in CC-007I from the sources listed. Written and checked by an agent against those pages; no person has reviewed it."]
     notes += [f"Uncertain: {entry['u']}"] if "u" in entry else []
     notes += [f"Differs from the source table: {entry['n']}"] if "n" in entry else []
+    notes += [f"Family: {family_note}"] if family_note else []
+    area_names = lambda codes: ", ".join(intake.readable_fao(facts_file["faoAreaNames"].get(str(c)) or intake_fao_name(facts_file, c)) for c in codes)
+    notes += [f"Places added from the records of OBIS and GBIF: {area_names(added)}."] if added else []
+    notes += [f"Places left out because no record lies there: {area_names(dropped)}."] if dropped else []
     text = sentences(entry, "t") + (["Active at night."] if "night" in words_of(entry, "b") else []) + ([f"Varies: {entry['v']}"] if "v" in entry else [])
     listed_as = [source["accepted"]] if source and source["accepted"] != entry["name"] else []
     return {
@@ -297,12 +326,18 @@ def make_record(entry, facts_file, sources, ids):
         "geographicRange": intake.distribution_text(where, [names[i] for i in areas], len([c for c in countries if c])),
         "cautions": [entry["x"]] if "x" in entry else [intake.HAZARDS[h] for h in [((facts or {}).get("species") or {}).get("Dangerous") or ""] if h in intake.HAZARDS],
         "imageAssetName": None, "regionalOccurrence": "unknown", "regionalOccurrenceNotes": None, "subregions": [intake.readable_fao(names[i]) for i in areas],
-        "appearanceVariants": [], "similarSpecies": similar, "bundledImage": None, "dataSources": data_sources(entry, source, facts, sources),
+        "appearanceVariants": [], "similarSpecies": similar, "bundledImage": None, "dataSources": data_sources(entry, source, facts, sources) + [register_source(listed, register["source"])],
         "review": {"status": "draft", "reviewerNotes": " ".join(notes), "reviewDate": None, "verifiedBy": None},
-        "taxonomy": {"wormsAphiaID": source.get("aphiaID") if source else None, "scientificNameAuthority": authority, "taxonomicClass": family["Class"], "order": family["Order"], "family": family["Family"],
+        "taxonomy": {"wormsAphiaID": listed["aphiaID"], "scientificNameAuthority": authority, "taxonomicClass": family["Class"], "order": family["Order"], "family": family["Family"],
                      "genus": genus, "acceptedScientificName": entry["name"], "sourceScientificName": source["accepted"] if source else entry["name"]},
         "measurements": {"typicalObservedMinimumCentimeters": None, "typicalObservedMaximumCentimeters": usual, "maximumRecordedCentimeters": size, "type": kind} if size else None,
         "tailShape": None, "mouthAndHeadShape": [], "finAndSpineClues": []}
+
+
+def register_source(listed, source):
+    return {"stableSourceID": f"WoRMS:AphiaID:{listed['aphiaID']}", "sourceName": "World Register of Marine Species, in the OBIS and GBIF species grids", "sourceURL": source["url"],
+            "citationReference": f"Release of {source['release']}", "reviewedFields": ["scientificName", "taxonomy", "regions", "subregions", "geographicRange"],
+            "accessedDate": source["accessedDate"] + "T00:00:00Z", "sourceLicense": "CC BY-NC 4.0", "sourceFields": []}
 
 
 def intake_fao_name(facts_file, code):
@@ -330,10 +365,11 @@ def make_observations(entry, record):
 
 def assemble():
     entries, sources, facts = read_species(SPECIES.read_text(encoding="utf-8")), json.loads(SOURCES.read_text()), json.loads(FACTS.read_text())
+    register = json.loads(REGISTER.read_text())
     catalogue = json.loads((PACK / "Creatures.json").read_text())
     ids = {r["scientificName"]: r["id"] for r in catalogue}
     mine = {e["name"]: species_id(e, source_of(e["name"], sources)) for e in entries}
-    records = [make_record(e, facts, sources, {**ids, **mine}) for e in entries]
+    records = [make_record(e, facts, sources, {**ids, **mine}, register) for e in entries]
     return entries, records, [make_observations(e, r) for e, r in zip(entries, records)]
 
 

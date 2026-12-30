@@ -57,7 +57,8 @@ struct IdentificationConfidenceEvaluator: Sendable {
     /// Below this much description, no species is suggested.
     static let minimumInformation = 1.95
 
-    private static let telling: Set<AnatomyFeature> = [.saw, .hammerHead, .horns, .shell, .flippers, .claws, .arms, .wings, .inflates, .eyesOneSide, .stinger, .tubeMouth, .sucker]
+    private static let telling: Set<AnatomyFeature> = [.saw, .hammerHead, .horns, .shell, .flippers, .claws, .arms, .wings, .inflates, .eyesOneSide, .stinger, .tubeMouth, .sucker,
+                                                      .carpet, .bubbleTips, .borrowedShell, .manyArms]
 
     /// How much a description says, whatever it matches: colour, size and "fish" say little.
     static func information(_ parsed: ParsedDescription) -> Double {
@@ -120,7 +121,11 @@ struct IdentificationConfidenceEvaluator: Sendable {
     /// over them rests on; nil for the others, which never stand above the leader.
     static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int, isDisputed: Bool = false,
                            rules: ConfidenceRules = .standard, standing: LeaderStanding? = nil) -> Double {
-        if item.namesSpecies { return decisiveNames == 1 ? 0.95 : 0.7 }
+        if item.namesSpecies {
+            if decisiveNames == 1 { return 0.95 }
+            // Two species share the name, so the name alone can't say which: the rest of the description has to.
+            return item.total >= best && (standing?.lead ?? 0) >= rules.lead ? 0.7 : 0.6
+        }
         let support = item.contributions.filter { $0.value > 0.15 && rules.isDecisive($0) }, against = -item.contributions.filter { $0.value < -0.15 }.reduce(0) { $0 + $1.value }
         let evidence = max(0, item.evidence - item.contributions.filter { !rules.isDecisive($0) }.reduce(0) { $0 + max(0, $1.value) })
         var value = 1 - exp(-evidence / 6.5)

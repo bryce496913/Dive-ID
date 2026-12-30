@@ -7,8 +7,8 @@ changes a review record.
 | Set | Pictures | Allowed by | Folder in the build |
 |---|---|---|---|
 | Pilots, CX-005 and lionfish r3 | 20 | [D-CC-29, D-CX-03, D-CX-05](../../coordination/DECISIONS.md) | `PilotIllustrations/` |
-| CX-008 candidates, batches 001–073 | 492 | [D-CC-68 and D-CC-69](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
-| **Species with a picture** | **512 of 4,798** | | |
+| CX-008 candidates, batches 001–082 | 531 | [D-CC-68, D-CC-69 and D-CC-79](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
+| **Species with a picture** | **551 of 4,963** | | |
 
 The whole path from Codex to the phone: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 To review them: [PILOT_REVIEW.md](PILOT_REVIEW.md) and [phase O of the iPhone tests](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
@@ -94,4 +94,4 @@ Same log as [the loader](ILLUSTRATION_LOADER.md#diagnostics).
 
 - One adult picture per species; no juveniles or females.
 - Alternative text is generated from the species name and view. The contract wants reviewed text.
-- Size: 64 MB in Debug, nothing in Release. [Storage](../../Reports/Identification/CC-007G/IllustrationStorage.md).
+- Size: 73 MB in Debug, nothing in Release. [Storage](../../Reports/Identification/CC-007G/IllustrationStorage.md).

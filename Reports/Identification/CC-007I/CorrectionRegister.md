@@ -2,7 +2,7 @@
 
 62 questions: 37 corrected, 19 held, 6 confirmed as solved.
 
-Written by `python3 Tools/FishBaseIntake/corrections.py --register` from [Corrections.json](../../../Data/GlobalMarine/Corrections.json). Don't edit it by hand.
+Written by `python3 Tools/FishBaseIntake/corrections.py --register CC-007I` from [Corrections.json](../../../Data/GlobalMarine/Corrections.json). Don't edit it by hand.
 
 **Authority:** Pass CC-007I, section 5: the owner authorised groups A, B, C and F, and research into D and E, on these conditions.
 

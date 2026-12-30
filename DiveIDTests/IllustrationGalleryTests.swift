@@ -7,8 +7,8 @@ import XCTest
 final class IllustrationGalleryTests: XCTestCase {
     private static let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
         .appendingPathComponent("Data/SpeciesIllustrations/Integration/PilotIllustrations", isDirectory: true)
-    private static let pilots = IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot)
-    private static let candidates = IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 27, eligibility: .pilot)
+    private static let pilots = IllustrationPack(directory: folder, cataloguePackVersion: 29, eligibility: .pilot)
+    private static let candidates = IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 29, eligibility: .pilot)
     private let lionfish = UUID(uuidString: "00000000-0000-0000-0000-000000000006")!
     /// Cheilodipterus zonatus, batch 003, and a tang nobody has drawn in an authorised batch.
     private let cardinalfish = UUID(uuidString: "10121d30-981b-5060-b3f1-1d7d1c451251")!, tang = UUID(uuidString: "00000000-0000-0000-0000-000000000003")!
@@ -26,11 +26,11 @@ final class IllustrationGalleryTests: XCTestCase {
 
     func testEveryAuthorisedCandidateIsThereOnceForItsOwnSpecies() async throws {
         let store = store(), all = await store.pilots(), primaries = await store.primaries()
-        XCTAssertEqual(all.count, 512)
+        XCTAssertEqual(all.count, 551)
         XCTAssertEqual(Set(all.map(\.speciesID)), Set(primaries.keys))
         XCTAssertEqual(all.prefix(20).map(\.pilot!.number), (1...20).map { String(format: "%02d", $0) }, "the pilots first, as before")
         let new = all.dropFirst(20)
-        XCTAssertEqual(Set(new.compactMap(\.pilot!.batch)), Set((1...73).map { String(format: "%03d", $0) }))
+        XCTAssertEqual(Set(new.compactMap(\.pilot!.batch)), Set((1...82).map { String(format: "%03d", $0) }))
         XCTAssertEqual(new.map(\.pilot!.number), new.map(\.pilot!.number).sorted())
         XCTAssertTrue(all.allSatisfy { !$0.productionEligible && $0.pilot!.technicalQA != "PASS" && !$0.pilot!.technicalIssues.isEmpty }, "the holds stay")
         // By ID, and the name in the manifest is that ID's name.
@@ -63,7 +63,7 @@ final class IllustrationGalleryTests: XCTestCase {
         let text = try String(contentsOf: Self.folder.appendingPathComponent("IllustrationManifest.json"), encoding: .utf8)
         try Data(text.replacingOccurrences(of: "adult-lateral-r3", with: "adult-lateral-r4").replacingOccurrences(of: "\"revision\": 3", with: "\"revision\": 4").utf8)
             .write(to: copy.appendingPathComponent("IllustrationManifest.json"))
-        let store = store([Self.pilots, IllustrationPack(directory: copy, cataloguePackVersion: 27, eligibility: .pilot)])
+        let store = store([Self.pilots, IllustrationPack(directory: copy, cataloguePackVersion: 29, eligibility: .pilot)])
         let shown = await store.load(.init(speciesID: lionfish)), listed = await store.pilots()
         XCTAssertEqual(shown.image?.asset.revision, 3)
         XCTAssertEqual(listed.count, 20)
@@ -71,7 +71,7 @@ final class IllustrationGalleryTests: XCTestCase {
     }
 
     func testWithoutTheCandidatesThePilotsStillWorkAndTheRestFallBack() async throws {
-        let store = store([Self.pilots, IllustrationPack(directory: Self.folder.appendingPathComponent("nowhere"), cataloguePackVersion: 27, eligibility: .pilot)])
+        let store = store([Self.pilots, IllustrationPack(directory: Self.folder.appendingPathComponent("nowhere"), cataloguePackVersion: 29, eligibility: .pilot)])
         let pilot = await store.load(.init(speciesID: lionfish)), candidate = await store.load(.init(speciesID: cardinalfish)), undrawn = await store.load(.init(speciesID: tang))
         XCTAssertNotNil(pilot.image)
         XCTAssertEqual([candidate, undrawn], [.unassigned, .unassigned])
@@ -133,9 +133,9 @@ final class IllustrationGalleryTests: XCTestCase {
             all.append(line.replacingOccurrences(of: String(old), with: id))
         }
         let full = Data((lines[0] + "\n" + all.joined(separator: ",\n") + "\n]}").utf8)
-        for (name, data, count) in [("today", today, 492), ("whole catalogue", full, 4_798)] {
+        for (name, data, count) in [("today", today, 531), ("whole catalogue", full, 4_798)] {
             var library = SpeciesIllustrationLibrary.empty
-            let time = clock.measure { library = SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: 27, eligibility: .pilot) }
+            let time = clock.measure { library = SpeciesIllustrationLibrary(manifest: data, cataloguePackVersion: 29, eligibility: .pilot) }
             print("MANIFEST \(name): \(count) entries, \(data.count) bytes, \(time.milliseconds) ms")
             XCTAssertEqual(library.illustratedSpeciesIDs.count, count)
             XCTAssertEqual(library.diagnostics, [])
@@ -152,12 +152,12 @@ final class IllustrationGalleryTests: XCTestCase {
             change(&filter)
             return gallery.illustrations(filter, notes: [])
         }
-        XCTAssertEqual(shown { _ in }.count, 512)
-        XCTAssertEqual(shown { $0.scope = .new }.count, 492)
+        XCTAssertEqual(shown { _ in }.count, 551)
+        XCTAssertEqual(shown { $0.scope = .new }.count, 531)
         XCTAssertEqual(shown { $0.scope = .pilots }.count, 20)
-        XCTAssertEqual(gallery.batches.count, 73)
-        XCTAssertEqual(gallery.batches.map { batch in shown { $0.batch = batch }.count }.reduce(0, +), 492, "every candidate is in one batch")
-        XCTAssertEqual(gallery.groups.map { group in shown { $0.group = group }.count }.reduce(0, +), 512, "and every picture in one group")
+        XCTAssertEqual(gallery.batches.count, 82)
+        XCTAssertEqual(gallery.batches.map { batch in shown { $0.batch = batch }.count }.reduce(0, +), 531, "every candidate is in one batch")
+        XCTAssertEqual(gallery.groups.map { group in shown { $0.group = group }.count }.reduce(0, +), 551, "and every picture in one group")
         XCTAssertEqual(shown { $0.batch = "003" }.count, 12)
         XCTAssertEqual(shown { $0.text = "yellowbelly CARDINAL" }.map(\.speciesID), [cardinalfish])
         XCTAssertEqual(shown { $0.text = "cheilodipterus zonatus" }.map(\.speciesID), [cardinalfish])
@@ -169,12 +169,12 @@ final class IllustrationGalleryTests: XCTestCase {
 
     func testTheGalleryCountsAndListsTheSpeciesWithoutAPicture() async throws {
         let gallery = try await gallery(), overview = gallery.overview(diagnostics: [.init(code: .manifestMissing), .init(code: .checksumMismatch, assetID: "x")])
-        XCTAssertEqual([overview.catalogueSpecies, overview.illustrated, overview.new, overview.pilots, overview.without, overview.failures], [4_798, 512, 492, 20, 4_286, 1])
-        XCTAssertEqual(overview.coverage, 0.1067, accuracy: 0.0001)
-        XCTAssertEqual(overview.bytes, 67_866_000, accuracy: 500_000)
+        XCTAssertEqual([overview.catalogueSpecies, overview.illustrated, overview.new, overview.pilots, overview.without, overview.failures], [4_798, 551, 531, 20, 4_247, 1])
+        XCTAssertEqual(overview.coverage, 0.1148, accuracy: 0.0001)
+        XCTAssertEqual(overview.bytes, 72_244_712)
         var filter = GalleryFilter(scope: .withoutIllustration)
         let without = gallery.speciesWithoutIllustration(filter)
-        XCTAssertEqual(without.count, 4_286)
+        XCTAssertEqual(without.count, 4_247)
         XCTAssertTrue(without.contains { $0.id == tang })
         XCTAssertFalse(without.contains { $0.id == cardinalfish })
         filter.text = "whale shark"
@@ -188,7 +188,7 @@ final class IllustrationGalleryTests: XCTestCase {
         }
         let notes = [try note(good, .looksCorrect), try note(bad, .incorrectMarkings)]
         XCTAssertEqual(gallery.illustrations(.init(scope: .flagged), notes: notes), [bad])
-        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 510)
+        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 549)
         // Approval isn't something a note can give: the pictures are as they were.
         XCTAssertFalse(gallery.illustrations.contains(where: \.productionEligible))
     }

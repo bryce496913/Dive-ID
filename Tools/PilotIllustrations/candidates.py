@@ -129,7 +129,7 @@ def build(pins, pilots, root=ROOT):
     entries, files, rows, problems = [], {}, [], []
     for key, (pin, decision) in sorted(pins.items(), key=lambda item: (item[1][0]["batch"], item[0])):
         species, revision = key
-        line, problem = {"batch": pin["batch"], "speciesID": species, "revision": revision, "decision": decision}, ""
+        line, problem, held = {"batch": pin["batch"], "speciesID": species, "revision": revision, "decision": decision}, "", False
         try:
             need(recorded(decision), f"{decision} isn't recorded in DECISIONS.md")
             candidate = found.get(key)
@@ -137,6 +137,7 @@ def build(pins, pilots, root=ROOT):
             need([candidate.digest(kind) for kind in ("display", "thumbnail")] == [pin["display"], pin["thumbnail"]], "the files aren't the ones that were authorised")
             entry, new = check(candidate, records, root)
             need(species not in pilots, "the owner's pilot of this species stays")
+            need("hold" not in pin, "it passes every check now: take its hold out of authorised.json")
             entries.append(entry)
             files |= {f"{FOLDER}/{name}": data for name, data in new.items()}
             line |= {k: entry["pilot"][k] for k in ("number", "collection", "group", "source", "scientificQA", "technicalQA", "visualQA", "technicalIssues", "issue")}
@@ -145,8 +146,11 @@ def build(pins, pilots, root=ROOT):
                 line |= {f"{kind}{name}": entry[kind][name.lower() if name != "SHA256" else "sha256"] for name in ("Width", "Height", "Bytes", "SHA256")}
         except (Blocked, OSError, KeyError, ValueError) as error:
             problem = str(error) if isinstance(error, Blocked) else f"unreadable record: {error!r}"
-            problems.append(f"{species} r{revision} (batch {pin['batch']}): {problem}")
-        rows.append(line | {"integration": "BLOCKED" if problem else "DEBUG_ONLY", "problem": problem})
+            # Allowed by the owner, but it fails exactly the check its hold names: known, and left out.
+            held = "hold" in pin and pin["hold"] in problem
+            if held: line |= {"commonName": found[key].about["commonName"], "scientificName": found[key].about["scientificName"], "source": found[key].source}
+            else: problems.append(f"{species} r{revision} (batch {pin['batch']}): {problem}")
+        rows.append(line | {"integration": "HELD" if held else "BLOCKED" if problem else "DEBUG_ONLY", "problem": problem})
     body = manifest(entries, entries[0]["styleVersion"] if entries else "none-1.0", pack="candidates")
     assets = ",\n".join(json.dumps(asset, ensure_ascii=False, separators=(",", ":")) for asset in body.pop("assets"))
     # One asset a line: small to read on the phone, and a change shows as one line.
@@ -170,6 +174,8 @@ def news(root=ROOT):
     lines = list(discover(root)[1])
     groups = collections.Counter((candidate.collection, candidate.batch, why) for candidate, why in waiting(root))
     for (collection, batch, why), count in sorted(groups.items()): lines.append(f"waiting for the owner: {count} {why}{'' if count == 1 or why == 'new species' else 's'} in {collection} batch {batch}")
+    for (species, revision), (pin, _) in sorted(authorised().items()):
+        if "hold" in pin: lines.append(f"held: {species} r{revision} in batch {pin['batch']}: {pin['hold']}")
     if groups: lines.append("To show them in Debug builds, record the owner's decision, then run this with --authorise BATCHES --decision D-…")
     return lines
 

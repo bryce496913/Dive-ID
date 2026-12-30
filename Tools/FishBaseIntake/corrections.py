@@ -13,7 +13,7 @@ search and artwork. `publish_global.py` applies them last, so:
 
 Changes: {"field", "from", "to"}. In a list field, `from` null adds and `to` null removes one
 item, in place. A form's own text is reached with "id" (the form) and "key" (its field).
-`python3 Tools/FishBaseIntake/corrections.py --register` prints the register as Markdown.
+`python3 Tools/FishBaseIntake/corrections.py --register CC-007I` prints that set's register as Markdown.
 """
 import argparse
 import json
@@ -113,7 +113,7 @@ def register(sets):
                   f"{len(rows) + len(group['open'])} questions: {len(rows)} corrected, "
                   f"{sum(o['disposition'] == 'held' for o in group['open'])} held, "
                   f"{sum(o['disposition'] == 'closed' for o in group['open'])} confirmed as solved.", "",
-                  f"Written by `python3 Tools/FishBaseIntake/corrections.py --register` from "
+                  f"Written by `python3 Tools/FishBaseIntake/corrections.py --register {group['id']}` from "
                   f"[Corrections.json](../../../Data/GlobalMarine/Corrections.json). Don't edit it by hand.", "",
                   f"**Authority:** {group['authorisation']}", "",
                   "**Review status of every correction:** checked by an agent, not by a person. The record keeps the owner's "
@@ -137,11 +137,47 @@ def register(sets):
     return "\n".join(lines)
 
 
+def review(group, pack):
+    """One row a question: what was asked, what the record says now, and what came of it."""
+    records = {r["id"]: r for r in pack}
+    cell = lambda v: "; ".join(map(str, v)) if isinstance(v, list) else "nothing" if v is None else str(v)
+    table = lambda head, rows: ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)] + ["| " + " | ".join(str(v).replace("|", "/") for v in r) + " |" for r in rows]
+    fixed, still = group["corrections"], group["open"]
+    asked = [o for o in still if o["group"] != "H"]
+    lines = [f"# Scientific questions of {group['id']}", "",
+             f"Written by `python3 Tools/FishBaseIntake/corrections.py --review {group['id']}`. {len(fixed) + len(still)} questions from Codex, CX-008-R29 to R36: **{len(fixed)} corrected, {sum(o['disposition'] == 'closed' for o in still)} confirmed as already right, {sum(o['disposition'] == 'held' for o in asked)} held for the owner, {len(still) - len(asked)} about a photo only.**", "",
+             "An agent read every source named; no person has checked one. Nothing was carried over from a similar species. Sources, exact fields and how each was checked: [CorrectionRegister.md](CorrectionRegister.md).", "", "## Corrected", ""]
+    lines += table(["Request", "Species", "Concern", "Was", "Now", "Evidence", "Search", "Artwork"],
+                   [(r["request"], f"*{r['scientificName']}* `{r['speciesID'][:8]}`", r["concern"], "<br>".join(dict.fromkeys(cell(c["from"]).rstrip(".") for c in r["changes"])), "<br>".join(dict.fromkeys(cell(c["to"]).rstrip(".") for c in r["changes"])), r["evidence"], r["searchImpact"], r["illustrationImpact"]) for r in fixed])
+    lines += ["", "## Held, or already right", "", "No value changed. **Recommendation for every held one: leave it, and look in the source named.**", ""]
+    lines += table(["Request", "Species", "Concern", "The record says", "Evidence", "Outcome", "Why, and where to look next"],
+                   [(r["request"], f"*{r['scientificName']}* `{r['speciesID'][:8]}`", r["concern"], held(records[r["speciesID"]], r), r["evidence"], r["disposition"].capitalize(), r["reason"]) for r in asked])
+    lines += ["", "Until they are settled, none of them changes a search result by itself: the search doesn't compare counts, and it weighs a range only when a diver names a place. An artist should treat each as uncertain.", "", "## About a photo only", "",
+              "Codex asked whether an old reference photo shows the species. No record rests on one, and no screen shows one. But the photo search compares pictures with all 15: their fingerprints are in its index. If one shows another animal, a photo search can be misled. Taking them out needs the index built again on a Mac, so it is left for the owner to decide.", ""]
+    lines += table(["Request", "Species", "Concern"], [(r["request"], f"*{r['scientificName']}* `{r['speciesID'][:8]}`", r["concern"]) for r in still if r["group"] == "H"])
+    return "\n".join(lines) + "\n"
+
+
+def held(record, item):
+    """The fields a held question is about."""
+    if item["group"] == "F":
+        return record["geographicRange"]
+    if item["group"] == "E" and "count" not in item["reason"]:
+        return "; ".join([f"tail {record['tailShape'] or 'not recorded'}"] + [f for f in record["distinguishingFeatures"] if "ail" in f or "tail" in f])
+    return "; ".join(record["finAndSpineClues"] + [f"tail {record['tailShape'] or 'not recorded'}"])
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--register", action="store_true", help="print the register as Markdown")
-    if parser.parse_args(argv).register:
-        print(register(load()), end="")
+    parser.add_argument("--register", metavar="SET", help="print this set's register as Markdown")
+    parser.add_argument("--review", metavar="SET", help="print this set's questions, one row each")
+    options = parser.parse_args(argv)
+    wanted = options.register
+    if options.review:
+        pack = json.loads((APPLIED.parents[3] / "DiveID/Resources/IdentificationPacks/Global/Creatures.json").read_text())
+        print(review(next(g for g in load() if g["id"] == options.review), pack), end="")
+    elif wanted:
+        print(register([g for g in load() if g["id"] == wanted]), end="")
     else:
         for group in load():
             print(f"{group['id']}: {len(group['corrections'])} corrections, {len(group['open'])} open or closed questions")

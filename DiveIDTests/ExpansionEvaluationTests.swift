@@ -2,9 +2,9 @@ import Foundation
 import XCTest
 @testable import DiveID
 
-/// The staged species of CC-007I searched together with the catalogue, in memory. The app never
-/// loads them: they live in Data/GlobalMarine/Expansion1 until the owner lets them in. The scenarios
-/// (`ExpansionDevelopment.v1`) are synthetic and were written before any of the records.
+/// The 165 species of Data/GlobalMarine/Expansion1, which the owner let in as drafts (D-CC-78), and
+/// the catalogue without them, which is what Release shows. The scenarios (`ExpansionDevelopment.v1`)
+/// are synthetic and were written before any of the records.
 ///
 /// DIVEID_EXPANSION_REPORT names a report. DIVEID_EXPANSION_PRINT prints each scenario, and
 /// DIVEID_EXPANSION_SPEED times the same searches with and without the staged species.
@@ -19,7 +19,7 @@ final class ExpansionEvaluationTests: XCTestCase {
 
     private static let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
 
-    /// The catalogue as it is, and with the staged species added.
+    /// The catalogue without the expansion, and with it.
     static func packs() async throws -> (now: OfflineIdentificationPack, expanded: OfflineIdentificationPack, staged: [LocalSpeciesProfile]) {
         let folder = root.appendingPathComponent("Data/GlobalMarine/Expansion1")
         guard FileManager.default.fileExists(atPath: folder.path) else { throw XCTSkip("the staged species are only in the repository") }
@@ -27,8 +27,10 @@ final class ExpansionEvaluationTests: XCTestCase {
         let staged = try decoder.decode([LocalSpeciesProfile].self, from: Data(contentsOf: folder.appendingPathComponent("Records.json")))
         let looks = try XCTUnwrap(SpeciesEnrichment(data: Data(contentsOf: folder.appendingPathComponent("Looks.json"))))
         let all = try await TestResources.catalogRepository(resourceResolutionMode: .bundleOnly, access: .experimentalDevelopment).loadPack(id: .global)
-        // After the owner lets them in, "now" is still the catalogue without them.
-        let ids = Set(staged.map(\.id)), now = ids.isDisjoint(with: all.profiles.map(\.id)) ? all : OfflineIdentificationPack(metadata: all.metadata, profiles: all.profiles.filter { !ids.contains($0.id) }, enrichment: all.enrichment)
+        let ids = Set(staged.map(\.id)), known = ids.intersection(all.profiles.map(\.id)), old = all.profiles.filter { !ids.contains($0.id) }
+        let now = known.isEmpty ? all : OfflineIdentificationPack(metadata: all.metadata, profiles: old, enrichment: all.enrichment.covering(old))
+        if known == ids { return (now, all, staged) }
+        // Taken out again, or only some let in: what they would do is still tested.
         let evidence = SpeciesEnrichment(version: now.enrichment.version + "+" + looks.version, forms: now.enrichment.forms.merging(looks.forms) { $1 }, languages: now.enrichment.languages)
         return (now, OfflineIdentificationPack(metadata: now.metadata, profiles: now.profiles + staged, enrichment: evidence), staged)
     }
@@ -73,7 +75,7 @@ final class ExpansionEvaluationTests: XCTestCase {
 
     // MARK: What always holds
 
-    func testStagedRecordsLoadBesideTheCatalogueAndNeverInTheApp() async throws {
+    func testTheExpansionLoadsAsDrafts() async throws {
         let (now, expanded, staged) = try await Self.packs()
         XCTAssertGreaterThanOrEqual(staged.count, 100)
         XCTAssertEqual(expanded.profiles.count, now.profiles.count + staged.count)

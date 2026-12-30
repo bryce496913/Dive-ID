@@ -1082,7 +1082,7 @@ final class OfflineCatalogHardeningTests: XCTestCase {
                                                                   subdirectory: "IdentificationPacks/Global"))
         struct Record: Decodable { let commonName: String; let bundledImage: BundledSpeciesImage? }
         let records = try JSONDecoder().decode([Record].self, from: Data(contentsOf: url))
-        XCTAssertEqual(records.count, 4_798)
+        XCTAssertEqual(records.count, 4_963, "4,798 approved and the 165 drafts of CC-007I.1")
         XCTAssertTrue(records.allSatisfy { $0.bundledImage == nil }, "species images were retired in CC-002A")
         XCTAssertNil(TestResources.productionBundle.url(forResource: "Images", withExtension: nil, subdirectory: "IdentificationPacks/Global"))
     }

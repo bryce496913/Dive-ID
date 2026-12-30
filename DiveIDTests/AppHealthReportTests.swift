@@ -11,7 +11,7 @@ final class AppHealthReportTests: XCTestCase {
     private let app = AppInfo(version: "0.5", build: "3", channel: "debug")
 
     private func store(_ folder: URL = art) -> SpeciesIllustrationStore {
-        SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 27, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
+        SpeciesIllustrationStore(packs: { [IllustrationPack(directory: folder, cataloguePackVersion: 29, eligibility: .pilot)] }, decoder: CountingDecoder(), log: { _ in })
     }
 
     func testItDescribesTheAppAndPassesItsChecks() async throws {
@@ -24,7 +24,7 @@ final class AppHealthReportTests: XCTestCase {
         let report = await AppHealthReport.collect(catalog: TestResources.catalogRepository(access: .publication), illustrations: store, saved: InMemorySavedIdentificationRepository(),
                                                    searches: searches, events: events, app: app)
         XCTAssertEqual(report.checks.filter { !$0.passed }.map(\.name), [])
-        XCTAssertEqual([report.catalogue.packVersion, report.catalogue.species, report.catalogue.unconfirmedStatements], [27, 4_798, 0])
+        XCTAssertEqual([report.catalogue.packVersion, report.catalogue.species, report.catalogue.unconfirmedStatements], [29, 4_798, 0])
         XCTAssertGreaterThan(report.catalogue.evidenceStatements, 10_000)
         XCTAssertEqual([report.search.searches, report.search.noResults, report.search.failed], [4, 1, 1])
         XCTAssertEqual(report.search.readyMilliseconds, 1_500); XCTAssertNotNil(report.search.firstMilliseconds)

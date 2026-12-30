@@ -153,7 +153,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let isDisputed = parsed.conflicts.contains { !$0.isSettled }
         var previous = 1.0
         let totals = shown.map(\.total), group = Self.sharedGroup(shown, index)
-        let standing = first.namesSpecies ? nil : confidence.standing(first, among: Array(supported.prefix(confidence.rivals + 1)), parsed, ranker, index)
+        let standing = first.namesSpecies && decisive == 1 ? nil : confidence.standing(first, among: Array(supported.prefix(confidence.rivals + 1)), parsed, ranker, index)
         let results = shown.enumerated().map { position, item -> DescriptionSearchCandidate in
             let record = pack.profiles[item.index]
             let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive, isDisputed: isDisputed,

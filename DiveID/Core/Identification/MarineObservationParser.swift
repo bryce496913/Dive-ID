@@ -187,9 +187,43 @@ struct MarineObservationParser: Sendable {
         return index
     }
 
+    /// "Purple star with skinny arms": divers leave out "fish". Only where no other animal is named and
+    /// the word isn't part of a marking or a likeness ("star pattern", "like a star").
+    private static func nameStar(_ units: inout [Unit]) {
+        guard let index = units.firstIndex(where: { $0.words == "star" && $0.isPresent }), !units[..<index].contains(where: { $0.has(.animalNoun) }) else { return }
+        // "Eating mussels" names no other subject.
+        var isOther = false
+        for unit in units {
+            if unit.has(.other) { isOther = true; continue }
+            if !isOther, let id = unit.group, !sceneGroups.contains(id) { return }
+            if !unit.isModifier, !unit.has(.skip), unit.color == nil { isOther = false }
+        }
+        if index + 1 < units.count, units[index + 1].separator == nil, units[index + 1].pattern != nil || units[index + 1].region != nil || units[index + 1].has(.shaped) { return }
+        var before = index - 1
+        while before >= 0, units[before].separator == nil {
+            if units[before].has(.like) || units[before].has(.place) || units[before].has(.other) || units[before].words == "with" { return }
+            before -= 1
+        }
+        units[index].concepts = [.group("starfish")]
+    }
+
+    /// A crab "in a shell" lives in one it found: a hermit crab. "With a hard shell" is any crab.
+    private static func nameHermit(_ units: inout [Unit]) {
+        guard let crab = units.firstIndex(where: { $0.group != nil }), units[crab].group == "crab", units[crab].isPresent else { return }
+        let isHome = units.indices.contains { index -> Bool in
+            if units[index].has(.feature(.borrowedShell)) { return units[index].isPresent }
+            guard units[index].feature == .shell, units[index].isPresent else { return false }
+            var before = index - 1
+            while before > crab, units[before].separator == nil, units[before].words != "in", units[before].words != "inside", units[before].has(.skip) || units[before].isModifier || units[before].color != nil || units[before].concepts.isEmpty { before -= 1 }
+            return before > crab && ["in", "inside"].contains(units[before].words)
+        }
+        if isHome { units[crab].concepts = [.group("hermit crab")] }
+    }
+
     /// Gives words the meaning they have for the animal named: a starfish's "legs" are its arms, and
     /// an anemone's "feelers" its tentacles.
     private static func adapt(_ units: inout [Unit]) -> Kind? {
+        nameStar(&units); nameHermit(&units)
         let first = units.first { unit in unit.group.map { !sceneGroups.contains($0) } ?? false }?.group
         let kind: Kind? = anemone(units) != nil ? .anemone : first == "starfish" ? .star : first == "hermit crab" ? .hermit : nil
         switch kind {
@@ -216,7 +250,13 @@ struct MarineObservationParser: Sendable {
                 }
             }
         case .hermit:
-            for index in units.indices where units[index].words == "arm" { units[index].concepts = [.feature(.claws)] }
+            for index in units.indices {
+                switch units[index].words {
+                case "arm": units[index].concepts = [.feature(.claws)]
+                case "bristle", "bristly", "hair": units[index].concepts = [.feature(.hairy)]
+                default: break
+                }
+            }
         case nil: break
         }
         return kind
@@ -258,6 +298,9 @@ struct MarineObservationParser: Sendable {
             // The words above are about the arms, not the outline of the whole animal.
             drop { item in if case .shape(let shape) = item.kind { return shape == .elongated || shape == .serpentine || shape == .lumpy || shape == .compressed }; return false }
         }
+        // "Carpet anemone", "cushion star": the name says what it looks like.
+        if kind == .anemone, let carpet = units.first(where: { $0.group == "sea anemone" && $0.words.contains("carpet") }) { add(.carpet, carpet, carpet.words) }
+        if kind == .star, let cushion = units.first(where: { $0.group == "starfish" && $0.words.contains("cushion") }) { add(.cushion, cushion, cushion.words) }
         if kind == .star {
             if let bump = units.first(where: { ["bump", "knob", "wart", "lump", "nodule", "tubercle", "stud", "horn"].contains($0.words) }) { add(.bumpySkin, bump, bump.words) }
         }
@@ -270,7 +313,10 @@ struct MarineObservationParser: Sendable {
             // The fish's own size, place and habits are not the anemone's.
             drop { $0.kind == .habitat("anemone") }
         }
-        if kind == .hermit { drop { $0.kind == .feature(.borrowedShell) || $0.kind == .feature(.shell) } }  // it says no more than "hermit crab"
+        // A shell, legs and claws say no more than "hermit crab".
+        if kind == .hermit { drop { item in [.borrowedShell, .shell, .legs, .claws].contains { item.kind == .feature($0) } } }
+        // "Stuck to a rock" is how they all live, and nothing like a remora's sucker.
+        else { drop { $0.kind == .feature(.sucker) } }
     }
     /// Numbers of arms beyond the ten the lexicon has.
     private static let larger: [String: Int] = ["eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "twenty": 20, "dozen": 12]
@@ -531,6 +577,8 @@ struct MarineObservationParser: Sendable {
                     units[index], start..<end)
         }
 
+        // "Green anemone" is a green animal, "a fish in a green anemone" isn't.
+        let anemone = isRecord ? nil : Self.anemone(units)
         var index = 0
         while index < units.count {
             guard units[index].color != nil, !units[index].isUsed else { index += 1; continue }
@@ -640,7 +688,7 @@ struct MarineObservationParser: Sendable {
                 index = noun + (isTip ? 2 : 1); continue
             }
             // The colour of a rock, a sponge or the water is not the animal's.
-            if let target, target.separator == nil, target.has(.scenery) || target.habitat != nil || target.group.map(Self.sceneGroups.contains) == true && isPlaced(before: index) {
+            if let target, target.separator == nil, noun != anemone, target.has(.scenery) || target.habitat != nil || target.group.map(Self.sceneGroups.contains) == true && isPlaced(before: index) {
                 let after = noun + 1 < units.count ? units[noun + 1] : nil
                 let isDescribingAnimal = after?.separator == nil && (after?.group != nil || after?.has(.animalNoun) == true || after?.behavior == "grazing")
                 if !isDescribingAnimal { index = noun + 1; continue }

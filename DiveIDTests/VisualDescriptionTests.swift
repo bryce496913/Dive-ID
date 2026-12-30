@@ -28,14 +28,14 @@ final class VisualDescriptionTests: XCTestCase {
 
     func testEveryChoiceIsPlainAndHasAMeaning() {
         for section in VisualDescription.Section.allCases where section != .colors {
-            let options = VisualTraits.everyOption(section)
+            let options = VisualTraits.options(section)
             XCTAssertEqual(Set(options.map(\.key)).count, options.count, "\(section)")
             XCTAssertEqual(Set(options.map(\.label)).count, options.count, "\(section)")
             for option in options {
                 XCTAssertLessThanOrEqual(option.label.count, 30, option.label)
                 for term in ["dorsal", "caudal", "pectoral", "barbel", "compressed", "lateral", "peduncle", "truncate"] { XCTAssertFalse(option.label.lowercased().contains(term), option.label) }
                 if section != .markings { XCTAssertFalse(option.observations.isEmpty, option.label) }
-                if let kinds = option.kinds { XCTAssertTrue(kinds.allSatisfy { key in VisualTraits.everyAnimal.contains { $0.key == key } }, option.label) }
+                if let kinds = option.kinds { XCTAssertTrue(kinds.allSatisfy { key in VisualTraits.animals.contains { $0.key == key } }, option.label) }
                 var chosen = VisualDescription(); chosen.toggle(option.key, in: section)
                 XCTAssertTrue(chosen.hasChoice(section)); XCTAssertEqual(chosen.choices.count, 1)
                 if section != .markings || !VisualTraits.needsColor(option.key) { XCTAssertTrue(chosen.hasEvidence, option.label) }
@@ -56,20 +56,25 @@ final class VisualDescriptionTests: XCTestCase {
         }
     }
 
-    /// The builder is ready for the staged species of CC-007I, and shows it only once they are let in.
-    func testTilesWaitForTheirSpecies() async throws {
-        let index = SpeciesProfileIndex(pack: try await global())
-        for (key, group) in ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"] {
-            XCTAssertEqual(VisualTraits.awaited.contains(key), index.groupSizes[group] == nil, "take \(key) out of VisualTraits.awaited when the catalogue has a \(group), and not before")
+    /// A build offers an animal, and what only it can have, exactly when its catalogue has one.
+    func testAnAnimalIsOfferedOnlyWhereTheCatalogueHasIt() async throws {
+        let pack = try await global(), groups = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"]
+        XCTAssertEqual(VisualTraits.uncertainAnimals, Set(groups.keys))
+        XCTAssertEqual(VisualTraits.absentAnimals(from: pack.profiles), [])
+        let approved = pack.profiles.filter { $0.review?.status == .verified }, index = SpeciesProfileIndex(pack: OfflineIdentificationPack(metadata: pack.metadata, profiles: approved))
+        XCTAssertEqual(VisualTraits.absentAnimals(from: approved), Set(groups.filter { index.groupSizes[$0.value] == nil }.keys), "as the search sees it")
+        for absent in [VisualTraits.uncertainAnimals, ["star"], ["anemone", "hermit"], []] as [Set<String>] {
+            for section in VisualDescription.Section.allCases where section != .colors {
+                let all = VisualTraits.options(section), needy = Set(all.filter { section == .animal ? absent.contains($0.key) : $0.kinds?.isSubset(of: absent) ?? false }.map(\.key))
+                XCTAssertEqual(Set(VisualTraits.offered(section, for: [], without: absent, showsAll: true).map(\.key)), Set(all.map(\.key)).subtracting(needy), "\(section)")
+                for animals in [["other"], ["crustacean"], ["fish"]] { XCTAssertTrue(Set(VisualTraits.offered(section, for: animals, without: absent).map(\.key)).isDisjoint(with: needy), "\(section)") }
+            }
         }
-        for section in VisualDescription.Section.allCases where section != .colors {
-            let hidden = VisualTraits.everyOption(section).filter { VisualTraits.isAwaited($0.kinds) || (section == .animal && VisualTraits.awaited.contains($0.key)) }.map(\.key)
-            for animals in [[], ["other"], ["crustacean"], ["fish"]] { XCTAssertTrue(Set(VisualTraits.offered(section, for: animals, showsAll: true).map(\.key)).isDisjoint(with: hidden), "\(section)") }
-        }
+        XCTAssertFalse(VisualTraits.offered(.features, for: ["star"], without: []).isEmpty)
     }
 
     func testANewAnimalIsAskedOnlyWhatItHas() {
-        func features(_ animal: String) -> Set<String> { Set(VisualTraits.everyOption(.features).filter { $0.suits([animal]) }.map(\.key)) }
+        func features(_ animal: String) -> Set<String> { Set(VisualTraits.options(.features).filter { $0.suits([animal]) }.map(\.key)) }
         XCTAssertEqual(features("star"), ["fiveArms", "manyArms", "longArms", "shortArms", "cushion", "smoothSkin", "bumpy", "longSpines"])
         XCTAssertEqual(features("anemone"), ["longTentacles", "shortTentacles", "carpet", "feathery", "bubbleTips", "hostsFish", "hostsShrimp"])
         XCTAssertEqual(features("hermit"), ["oneBigClaw", "hairy", "carriesAnemone"], "never its borrowed shell")
@@ -231,16 +236,16 @@ final class VisualDescriptionTests: XCTestCase {
     }
 
     func testOffersFollowTheAnimal() {
-        func labels(_ section: VisualDescription.Section, _ animals: [String]) -> Set<String> { Set(VisualTraits.offered(section, for: animals).map(\.key)) }
+        func labels(_ section: VisualDescription.Section, _ animals: [String]) -> Set<String> { Set(VisualTraits.offered(section, for: animals, without: []).map(\.key)) }
         XCTAssertEqual(labels(.shape, ["crustacean"]), ["crab", "lobster", "shrimp"])
         XCTAssertEqual(labels(.shape, ["ray"]), ["flat", "guitar", "roundDisc", "diamondDisc", "wideDisc"])
         XCTAssertEqual(labels(.shape, ["turtle"]), [], "a turtle has no choice of shapes")
         XCTAssertTrue(labels(.features, ["crustacean"]).isSuperset(of: ["claws", "antennae"]))
         XCTAssertTrue(labels(.features, ["crustacean"]).isDisjoint(with: VisualTraits.tailKeys))
         XCTAssertFalse(labels(.features, ["ray"]).contains("tail-forked"))
-        XCTAssertTrue(labels(.shape, []).contains("tall")); XCTAssertTrue(VisualTraits.hidesMore(.features, for: []))
-        XCTAssertEqual(VisualTraits.offered(.shape, for: [], showsAll: true).count, VisualTraits.shapes.count)
-        for animal in VisualTraits.animals where animal.key != "other" { XCTAssertFalse(VisualTraits.offered(.features, for: [animal.key]).isEmpty && ["fish", "shark", "ray", "eel", "crustacean", "turtle"].contains(animal.key)) }
+        XCTAssertTrue(labels(.shape, []).contains("tall")); XCTAssertTrue(VisualTraits.hidesMore(.features, for: [], without: []))
+        XCTAssertEqual(VisualTraits.offered(.shape, for: [], without: [], showsAll: true).count, VisualTraits.shapes.count)
+        for animal in VisualTraits.animals where animal.key != "other" { XCTAssertFalse(VisualTraits.offered(.features, for: [animal.key], without: []).isEmpty && ["fish", "shark", "ray", "eel", "crustacean", "turtle"].contains(animal.key)) }
     }
 
     func testANarrowerShapeSaysTheAnimalOnce() {

@@ -239,7 +239,7 @@ final class EvidenceIdentificationEngineTests: XCTestCase {
     func testResultsAreOrderedAndExplainedFromTheirOwnEvidence() async throws {
         let text = "Blue fish with a yellow tail and black stripes on the reef"
         let trace = try await EvidenceIdentificationEngine().trace(description: text, pack: Self.global())
-        XCTAssertEqual(trace.candidateCount, 4798, "no species is dropped before ranking")
+        XCTAssertEqual(trace.candidateCount, 4963, "no species is dropped before ranking")
         XCTAssertEqual(trace.result.candidates.map(\.score), trace.result.candidates.map(\.score).sorted(by: >))
         for (candidate, item) in zip(trace.result.candidates, trace.ranked) {
             let evidence = try XCTUnwrap(candidate.evidence), own = Set(item.contributions.map(\.summary))

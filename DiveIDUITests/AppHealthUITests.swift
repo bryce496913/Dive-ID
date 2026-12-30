@@ -15,7 +15,7 @@ final class AppHealthUITests: XCTestCase {
         let report = app.staticTexts["healthReport"]
         XCTAssertTrue(report.waitForExistence(timeout: 30))
         XCTAssertTrue(report.label.contains("DIVE ID HEALTH REPORT"), report.label)
-        XCTAssertTrue(report.label.contains("4798") || report.label.contains("4,798"), report.label)
+        XCTAssertTrue(report.label.contains("4963") || report.label.contains("4,963"), report.label)
         XCTAssertTrue(app.buttons["shareHealthReport"].exists)
     }
 }

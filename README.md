@@ -17,11 +17,11 @@ submitted or published by this repository workflow.
 | --- | ---: | ---: | ---: | ---: | --- |
 | Caribbean | 3 | 8 | 2 | 2 | pass (16/16); retired region, development fixture only |
 | Tropical Pacific (Experimental) | 3 | 1000 | 0 | 0 | pass (18/18); retired region, development fixture only |
-| Global | 27 | 4798 | 4798 | 4798 | pass, opt-in (33/34; one positive case misses the top ten) |
-| Tropical Atlantic Regions | 1 | 1038 | 1038 | 1038 | drawn from Global |
-| Indo-Pacific Regions | 1 | 3590 | 3590 | 3590 | drawn from Global |
-| Pacific Coast Regions | 1 | 564 | 564 | 564 | drawn from Global |
-| Mediterranean | 1 | 330 | 330 | 330 | drawn from Global |
+| Global | 29 | 4963 | 4798 | 4798 | pass, opt-in (33/34; one positive case misses the top ten) |
+| Tropical Atlantic Regions | 1 | 1094 | 1038 | 1038 | drawn from Global |
+| Indo-Pacific Regions | 1 | 3670 | 3590 | 3590 | drawn from Global |
+| Pacific Coast Regions | 1 | 604 | 564 | 564 | drawn from Global |
+| Mediterranean | 1 | 361 | 330 | 330 | drawn from Global |
 
 **Dive regions (owner decision, 2026-10-26).** The app offers Global and four regions
 drawn from it: Tropical Atlantic Regions, Indo-Pacific Regions, Pacific Coast Regions and
@@ -42,8 +42,10 @@ changes until the person chooses. Saved identifications made in those regions ke
 opening from their own snapshots.
 
 **Global is the default for new installs and is available in Release** (owner decision,
-2026-10-23), after every Global record was approved in batch review. Every Global record
-is approved, so Release shows all 4,798. Its latest opt-in evaluation, with the evidence engine (2026-12-28), runs the 34 positive V05 cases against all 4,798 records
+2026-10-23), after every record it then had was approved in batch review. Those 4,798 are
+what Release shows. **165 more are drafts** (sea stars, sea anemones, hermit crabs, ten sharks and
+rays; owner decision, 2026-12-30): Debug and Internal only, until [batch 22](Reports/GlobalReview/batch-22-g1-df0e0406c991.html)
+is approved. Its latest opt-in evaluation, with the evidence engine (2026-12-28), runs the 34 positive V05 cases against all 4,798 records
 ([report](Docs/GlobalPackEvaluation.md#caribbean-species-in-global-2026-10-23),
 [raw results](Reports/GlobalPackEvaluation.json)):
 
@@ -92,12 +94,12 @@ To test the app on an iPhone, follow [the testing guide](Docs/DEVICE_TESTING.md)
   [batch-21](Docs/GlobalBatchReview.md#owner-additions-2026-10-23)) the same day, each
   individually reviewed. Approval of the Global copies does not carry over to the
   regional packs.
-- **Release** exposes 4,798 records, all of Global's; the four regions show subsets of
+- **Release** exposes 4,798 records, all of Global's approved ones; the four regions show subsets of
   them. Tropical Pacific and Caribbean are retired regions. Bryce opened Global's
   pack-level Release gate (`GlobalRegion.swift`) on October 23, 2026. New installs start
   in Global; a stored region selection is kept, and a retired one is offered its
   replacement.
-- **Debug** permits all 4,798 development records: Global's, which has no drafts,
+- **Debug** permits all 4,963 development records: Global's, with its 165 drafts,
   listed in Global and its regions. Only tests open the retired Caribbean (8) and
   Tropical Pacific (1,000) packs, from their fixtures; no build lists or bundles them.
 
@@ -218,7 +220,7 @@ xcodebuild -project DiveID.xcodeproj -scheme DiveID -showdestinations
 ```
 
 **Build configurations.** The shared scheme runs **Debug** and archives **Release**. Debug alone also
-holds 512 [unapproved illustrations](Docs/assets/PILOT_ILLUSTRATIONS.md) (68 MB) and a gallery to
+holds 551 [unapproved illustrations](Docs/assets/PILOT_ILLUSTRATIONS.md) (73 MB) and a gallery to
 [review them](Docs/assets/PILOT_REVIEW.md).
 
 | Configuration | Catalogue | Optimized | `DEBUG` | Bundle ID / name |

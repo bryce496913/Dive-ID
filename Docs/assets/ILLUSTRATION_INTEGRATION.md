@@ -26,7 +26,7 @@ or inside it. Three records matter:
 | Record | Says | Role |
 |---|---|---|
 | `checkpoint.json`, one per revision | Species ID, revision, file checksums and sizes, technical and visual checks | **The source of truth for a picture** |
-| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared: all 492 agree with it. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
+| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared: all 531 agree with it. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
 | `review.csv`, contact sheets, plates | For people to read | Never read by the importer to decide anything |
 
 ## 2. The importer finds it
@@ -46,7 +46,11 @@ The decision must already be in `coordination/DECISIONS.md`, and it must be the 
 - A batch that isn't named stays out, however good it is.
 - A **new revision** of an allowed species stays out too, because its checksum differs. The allowed one keeps showing
   until someone adds `--revisions` with a decision.
-- Batches 001 and 002 (34 species) came in with CC-007H (D-CC-69). Batches 074 on are not authorized.
+- Batches 001 and 002 (34 species) came in with CC-007H (D-CC-69). Batches 074 to 082 came in with CC-007I.1 (D-CC-79):
+  40 authorized, 39 shown. **Batches 083 on are not authorized.**
+- **An authorized picture can be held.** Its entry in `authorised.json` then has a `hold` with the reason. It is listed as HELD in
+  the inventory, isn't packaged, and isn't an error. One is: the Scarlet frogfish `17532f45`, batch 075, is taller than its
+  presentation slot allows. Codex fits it or changes its group; nobody here crops it. Then remove the `hold` and sync.
 
 ## 4. The files are checked
 

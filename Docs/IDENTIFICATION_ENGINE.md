@@ -182,6 +182,9 @@ rivals. Otherwise it stays *possible*, whatever else speaks for it. The lead cou
 - **how widely a species is known, and the wording of its record.** They order species that fit equally and say nothing about this animal;
 - **facts nobody has confirmed** ([unconfirmed excerpts](SPECIES_ENRICHMENT.md#search-excerpts-are-leads)), for or against. None is in the app since CC-007H (D-CC-62); the rule stays for when one is.
 
+**A name two species share doesn't settle which one it is** (CC-007I.1). "Round stingray" and "chocolate chip starfish" each belong to two. They still come
+first, as *possible* matches, and become good only when the rest of the description fits one of them at least 0.3 better than the other. Before, a tie was shown as good.
+
 **A name anyone would use for others is a description.** "Brown ray" is one ray's name, and 39 other rays are brown. A main name that says one plain colour or marking and the kind of animal,
 where at least three others of that kind could be called the same, no longer counts as naming a species (151 names). Typed alone it still comes first, as a *possible* match, with the others the words fit and a question.
 "Whale shark", "Copper shark" and "Blue-spotted stingray" are names as before.
@@ -376,19 +379,23 @@ Of the 215 development and tuning descriptions, 75 rank better, 123 the same and
 
 ## Sea stars, sea anemones and hermit crabs (CC-007I)
 
-The engine reads these before the catalogue has them: 165 species are [staged](../Tools/Expansion/README.md), not in the app.
-Until they are let in, a description of one still ends in "the catalogue has none".
+165 species came in with CC-007I.1 (D-CC-78) as **drafts, in Debug and Internal**. Release shows approved species only, so there a description of a
+sea star still ends in "the catalogue has none", no question about one is asked and the visual builder has no tile for it. All of that follows from the species a build may show; nothing is switched by hand.
 
 - **Traits.** Five arms or more, long, short or hardly any; smooth, bumpy or spiny. Long, short, carpet-like or fluffy tentacles, their
   tips, and who lives among them. One big claw, hairy legs, anemones on the shell. Two new parts: the middle, and an anemone's stalk.
 - **What a word means depends on the animal.** "Long arms" is a trait of a sea star and "long tentacles" one of an anemone.
   On a sea star, "no arms" is the shape of a cushion star.
-- **The borrowed shell is never evidence** for one hermit crab over another.
+- **What they all have is never evidence:** a borrowed shell, legs or claws for a hermit crab, arms for a sea star, holding on to a rock for either.
+- **Divers' short words** (CC-007I.1). "Purple star with skinny arms" is a sea star, unless another animal is named or "star" describes a marking. A crab *in* a shell is a
+  hermit crab; a crab *with* a hard shell is any crab. "Green anemone" is a green animal, and "a fish in a green anemone" isn't.
+- **"Crab" alone means one with its own shell first (CC-007I.1).** A hermit crab still fits the word, 1.2 less than another crab does. Without this,
+  "crab with a brown shell" gave hermit crabs.
 - **An anemone beside another animal is a place.** "Clownfish in an anemone" is about the fish, and "anemone with a clownfish in it" about the anemone.
 - **Shared names.** Where two species share a common name, one is listed as "Round stingray (*Urobatis halleri*)". The search now finds both by
   the plain name, and is less sure of either.
 
-Results, on synthetic scenarios: [BenchmarkResults.md](../Reports/Identification/CC-007I/BenchmarkResults.md).
+Results, on synthetic scenarios: [BenchmarkResults.md](../Reports/Identification/CC-007I.1/BenchmarkResults.md) and [ConfidenceEvaluation.md](../Reports/Identification/CC-007I.1/ConfidenceEvaluation.md).
 
 ## What limits it now
 

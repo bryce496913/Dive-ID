@@ -225,12 +225,12 @@ final class VisualIdentificationSessionTests: XCTestCase {
 
     func testEveryChoiceHasADrawingThatReads() throws {
         for section in VisualDescription.Section.allCases where section != .colors {
-            for option in VisualTraits.everyOption(section) {
+            for option in VisualTraits.options(section) {
                 let drawing = try XCTUnwrap(VisualPictogram.of(section, option.key), "\(section) \(option.key)")
                 for text in [drawing.base, drawing.line, drawing.bold, drawing.fill] { XCTAssertNotNil(VisualPictogram.elements(text), "\(section) \(option.key)") }
                 XCTAssertFalse((drawing.line + drawing.bold + drawing.fill).isEmpty, option.key)
             }
-            XCTAssertEqual(Set(VisualPictogram.all[section]?.keys ?? [:].keys), Set(VisualTraits.everyOption(section).map(\.key)), "no drawing without a choice")
+            XCTAssertEqual(Set(VisualPictogram.all[section]?.keys ?? [:].keys), Set(VisualTraits.options(section).map(\.key)), "no drawing without a choice")
         }
         XCTAssertNil(VisualPictogram.elements("M 1")); XCTAssertNil(VisualPictogram.elements("Q 1 2"))
     }

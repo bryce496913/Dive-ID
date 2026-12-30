@@ -6,6 +6,8 @@
 | Date | 2026-12-29 |
 | Blocks | One of your tests: `Tools/SpeciesIllustrations/test_reference_prompt.py`, `test_inventory`. It isn't in the required checks |
 
+> **2026-12-30:** [CC-007I.1-R1](CC-007I.1-R1-codex-handover.md) repeats what is open here and adds the corrections made since. Answer that one, and close both.
+
 ## Request
 
 1. **Compare one picture.** *Bodianus pulchellus* `783760fb`, batch 037: the record said nine dorsal spines and now says 11 or 12, from the FAO guide. The drawing must not show nine. If it doesn't, nothing needs to change.

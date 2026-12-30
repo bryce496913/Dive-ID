@@ -188,7 +188,7 @@ From an answer to the new list and the next question: median 65 ms, 95% within 1
 the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
-## Questions that wait for their animals (CC-007I)
+## Questions about sea stars, sea anemones and hermit crabs (CC-007I)
 
 | Animal | Questions |
 |---|---|
@@ -199,7 +199,8 @@ machine in Release. **Not an iPhone:** the device steps ask for that. No second 
 | Hermit crab | Was one claw much bigger? Were its legs or claws hairy? |
 
 They compete with every other question by the same value, and are weighed up only when the catalogue has such an animal
-(`RefinementTopic.isAbout`), so **none appears today**. For new sharks and rays the existing questions are enough:
+(`RefinementTopic.isAbout`). Since CC-007I.1 Debug and Internal have them and ask. **Release has no such species and never asks.**
+"No fish in it" only means that none was seen, so it counts for nothing. Claws "about the same" are something seen, so that answer does count. [What each question did](../Reports/Identification/CC-007I.1/BenchmarkResults.md). For new sharks and rays the existing questions are enough:
 nose, spots, back fins, shape of the disc, length and markings of the tail.
 
 ## What limits it

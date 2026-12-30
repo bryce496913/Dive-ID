@@ -210,8 +210,8 @@ extension RefinementTopic {
         case .tailColor, .activity, .tailShape: 0.8
         case .markings, .spotPlace, .spotCount, .whiskers, .head, .antennae, .claws, .limbColor, .depth, .finTips: 0.7
         // From the few species they are for, so set low.
-        case .discShape, .tailLength, .width, .armCount, .armShape, .tentacles, .guests: 0.8
-        case .tailMarks, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .surface, .tentacleTips, .clawSize, .hairy: 0.7
+        case .discShape, .tailLength, .width, .armCount, .armShape, .tentacles, .guests, .clawSize: 0.8
+        case .tailMarks, .rough, .backFins, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .surface, .tentacleTips, .hairy: 0.7
         case .stripeCount: 0.6
         case .snout: 0.5
         // Records call any firm back fin "spines"; a diver means a lionfish's or an urchin's.
@@ -225,7 +225,8 @@ extension RefinementTopic {
     /// "No clear markings" and "no long spines" are true of the animal and tell nothing about its
     /// record: species a field guide calls plain have stripes on record as often as any other
     /// (55% against 50%), and any firm back fin is recorded as spines. The answer is kept, and not used.
-    var noSaysNothing: Bool { [.markings, .spines, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .tentacleTips, .guests, .clawSize, .hairy].contains(self) }
+    /// Not so for a hermit crab's claws: they are what it shows, and "about the same" is a thing seen.
+    var noSaysNothing: Bool { [.markings, .spines, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .tentacleTips, .guests, .hairy].contains(self) }
 
     /// Kinds of animal a question is about; it is never weighed up where the catalogue has none of them.
     var isAbout: Set<String>? {
@@ -538,7 +539,8 @@ extension RefinementTopic {
         case .backFins, .backFinTip, .tailEdge: return has { if case .group(let id) = $0 { return id == MarineGroups.sharkOrRay || MarineGroups.relation("shark", id) == .covers }; return false }
         case .limbBands: return isNotFish && !parsed.observations.contains { if case .feature(.legs) = $0.kind { return !$0.isPresent }; return false }
         case .seeThrough, .shellKind, .skin: return isNotFish
-        case .armedKind: return isNotFish && has { if case .feature(.arms) = $0 { return true }; return false }
+        // No fish has arms, so the diver needn't have said that it wasn't one.
+        case .armedKind: return !isFish && has { if case .feature(.arms) = $0 { return true }; return false }
         // A crab, or something with legs, and not yet a kind of crab.
         case .homeShell: return has { if case .feature(.legs) = $0 { return true }; if case .feature(.claws) = $0 { return true }; if case .group(let id) = $0 { return ["crab", "crustacean"].contains(id) }; return false }
         case .armCount, .armShape, .surface: return has { $0 == .group("starfish") }

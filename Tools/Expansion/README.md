@@ -5,8 +5,9 @@ Research a set of species, check it against the catalogue, try it in a copy, and
 | File | |
 |---|---|
 | `expansion.py` | `facts`, `build`, `check`, `reports`, `trial`, `activate`, `deactivate`. Its opening lines say what each does |
-| `staged.py` | What the catalogue tools read. **Empty until a set has an `Activation.json`** |
-| `reports.py` | The tables in `Reports/Identification/CC-007I/` |
+| `staged.py` | What the catalogue tools read. **Empty until a set has an `Activation.json`.** Expansion1 has had one since 2026-12-30 (D-CC-78) |
+| `reports.py` | The tables in `Reports/Identification/CC-007I.1/` |
+| `register.py` | Compares every name with WoRMS and OBIS, and writes `NameRegister.json` |
 | `trial.py` | The whole import and rollback in a separate copy |
 | `test_expansion.py` | `python3 -m unittest discover -s Tools/Expansion -p 'test_*.py'` |
 
@@ -36,6 +37,7 @@ The data is in [Data/GlobalMarine/Expansion1](../../Data/GlobalMarine/Expansion1
 
 - `DiveID/` is copied into every build, so staged species stay outside it.
 - The decision names the exact records by their hash. Change one afterwards and publishing stops until the owner's decision covers it.
+- **To take the set out again:** `expansion.py deactivate`, then the six commands of the plan below. `trial` does exactly that in a copy each time, and checks that the catalogue is then as it was.
 - The records are drafts. Release shows only records a person has approved in a batch, so an activated set appears in Debug and Internal first.
 - An ID rests on the source's number for the species, not on its name. A renamed species keeps it.
 

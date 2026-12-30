@@ -69,7 +69,7 @@ class RecordedCorrectionTests(unittest.TestCase):
     def test_a_corrected_record_leads_back_to_the_owners_approval_and_no_other_change_does(self):
         batches = publish_global.global_batches
         applied = json.loads(corrections.APPLIED.read_text())
-        self.assertEqual(set(applied), {i["speciesID"] for i in self.group["corrections"]})
+        self.assertEqual(set(applied), {i["speciesID"] for g in corrections.load() for i in g["corrections"]})
         records = list(copy.deepcopy(self.pack).values())
         without, _ = batches.approved_reviews(records, batches.BATCHES)
         self.assertFalse(set(applied) & set(without), "corrected content is not what was approved")
@@ -88,8 +88,20 @@ class RecordedCorrectionTests(unittest.TestCase):
             self.assertNotIn(by_name[name], members, name)
 
     def test_the_register_is_current(self):
-        file = publish_global.REPO / "Reports/Identification/CC-007I/CorrectionRegister.md"
-        self.assertEqual(file.read_text(), corrections.register(corrections.load()))
+        for group in corrections.load():
+            folder = publish_global.REPO / "Reports/Identification" / group["id"]
+            self.assertEqual((folder / "CorrectionRegister.md").read_text(), corrections.register([group]))
+        self.assertEqual((folder / "ScientificCorrections.md").read_text(), corrections.review(group, list(self.pack.values())))
+
+    def test_the_second_set_answers_every_question_of_its_requests(self):
+        group = corrections.load()[1]
+        self.assertEqual((len(group["corrections"]), len(group["open"])), (12, 25))
+        for row in group["corrections"] + group["open"]:
+            self.assertTrue(row["concern"] and row["reason"] and row["evidence"], row["scientificName"])
+        for row in group["open"]:
+            self.assertIn(row["disposition"], ("held", "closed"))
+            if row["disposition"] == "held" and row["group"] != "H":
+                self.assertIn("Next source: ", row["reason"], row["scientificName"])
 
 
 if __name__ == "__main__":

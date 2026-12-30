@@ -294,7 +294,10 @@ struct SpeciesEvidenceRanker: Sendable {
                 return
             }
             let share = SpeciesProfileIndex.share(index.groupSizes[id] ?? 0, index.profiles.count)
-            add(.group, isMember ? "\(article(id)) \(id)" : id, max(-4.5, ratio(fit: isMember ? 1 : 0, share: share, hit: weights.groupHit, noise: weights.groupNoise) - (isMember ? 0 : 2.5)), isMember ? .recordField : nil)
+            // A hermit crab is a crab, but divers say "hermit crab" or "in a shell", so the plain word fits
+            // it less: "a crab with a brown shell" has a shell of its own.
+            let isLoosely = id == "crab" && profile.groups.contains("hermit crab")
+            add(.group, isMember ? "\(article(id)) \(id)" : id, max(-4.5, ratio(fit: isMember ? 1 : 0, share: share, hit: weights.groupHit, noise: weights.groupNoise) - (isMember ? isLoosely ? 1.2 : 0 : 2.5)), isMember ? .recordField : nil)
 
         case .shape(let shape):
             let recorded = profile.shapes.map { shape.fit($0) }.max(), known = profile.groupShapes.map { shape.fit($0) }.max() ?? 0
@@ -603,7 +606,9 @@ struct SpeciesEvidenceRanker: Sendable {
             // One word that is a name to someone ("chunk") is one here only on its own or as "a …".
             let isLoose = item.range.count == 1 && !(item.range.lowerBound > 0 && ["a", "an", "the"].contains(words[item.range.lowerBound - 1].1))
             let isDecisive = isWhole || !isPlain && !isLoose
-            for owner in item.owners where result[owner].map({ !$0.1 }) ?? true {
+            // "A starfish … like a comet": a likeness to another kind of animal, not the fish of that name.
+            let isLikeness = !query.subjectGroups.isEmpty && item.range.lowerBound > 1 && words[..<item.range.lowerBound].suffix(2).contains { $0.1 == "like" }
+            for owner in item.owners where !(isLikeness && index.profiles[owner].groups.isDisjoint(with: query.subjectGroups)) && result[owner].map({ !$0.1 }) ?? true {
                 // "Brown ray" is a ray's name and also what anyone calls thirty others. It comes first, and stays open.
                 let isShared = weights.sharedNamesDescribe && isDecisive && index.plainNames[item.key]?.contains(owner) == true
                 let names = isDecisive && !isShared && index.describingNames[item.key]?.contains(owner) != true

@@ -15,7 +15,8 @@ import XCTest
 /// rules (body-part modifiers, "deep-bodied", turtle/ray/teeth/beak words): only queries using
 /// them changed. And for retrieval with the recognised catalogue terms added to the query:
 /// queries whose words the parser maps to a different catalogue term changed. And for the 37 corrected
-/// records of CC-007I: only the Global entries changed, 7 and 12 orders of 137, the rest in the digits. Every development query of the
+/// records of CC-007I: only the Global entries changed, 7 and 12 orders of 137, the rest in the digits. And for
+/// the 165 draft species of CC-007I.1 and its 12 corrected records: only the Global entries changed. Every development query of the
 /// evaluation fixtures (the frozen Caribbean holdout stays closed) is run against each
 /// pack; ranks and scores must match exactly, scores to 1e-9.
 /// Set DIVEID_WRITE_SEARCH_GOLDEN=<path> to write a new golden file instead of comparing.

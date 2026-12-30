@@ -1,5 +1,6 @@
 {
- "note": "Written by Tools/Expansion/expansion.py trial. A trial import into a separate copy; nothing here is authorised or in the app.",
+ "note": "Written by Tools/Expansion/expansion.py trial. A trial in a separate copy of the repository: out, in, and out again.",
+ "activeHere": true,
  "speciesBefore": 4798,
  "added": 165,
  "speciesAfter": 4963,
@@ -17,10 +18,10 @@
  "addedAreAllDrafts": true,
  "addedWithAnImage": 0,
  "releaseWouldShow": 4798,
- "packVersion": 28,
+ "packVersion": 29,
  "addedPerRegion": {
   "IndoPacific": 80,
-  "Mediterranean": 30,
+  "Mediterranean": 31,
   "PacificCoast": 40,
   "TropicalAtlantic": 56
  },
@@ -36,18 +37,19 @@
   "illustrationsNeedingRenewedReview: 0"
  ],
  "illustrationCheck": [
-  "20 pilots and 492 candidates checked, 0 problem(s)."
+  "20 pilots and 531 candidates checked, 0 problem(s)."
  ],
  "changedWithoutActivation": [],
+ "sameAsHere": {
+  "catalogue": true,
+  "searchEvidence": true,
+  "exports": true
+ },
  "afterRollback": {
-  "differentFiles": [
-   "exports/species/image_generation_queue.json",
-   "exports/species/species_export_report.md",
-   "exports/species/species_master_export.json"
-  ],
+  "differentFiles": [],
   "sameCatalogue": true,
   "sameSearchEvidence": true,
   "exportDiffersOnlyInItsStamp": true
  },
- "staged": "f3c9ecebd8a15991fa1569e67d189152946d1a62593368209b9b5f7de87e3b83"
+ "staged": "0bd39b5e13d5eb72486bb0e6083806a5937e514feb6bd2b91916eb6354ea404b"
 }
