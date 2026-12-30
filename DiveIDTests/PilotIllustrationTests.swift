@@ -44,7 +44,7 @@ final class PilotIllustrationTests: XCTestCase {
         addTeardownBlock { try? FileManager.default.removeItem(at: app) }
         let global = app.appendingPathComponent("IdentificationPacks/Global", isDirectory: true)
         try FileManager.default.createDirectory(at: global, withIntermediateDirectories: true)
-        try Data(#"{"packVersion": 27}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
+        try Data(#"{"packVersion": 29}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
         let bundle = try XCTUnwrap(Bundle(url: app))
         let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle)] + IllustrationPack.unapproved(in: bundle) }
         // As in Release and Internal: no folder, no pilots, and nothing found in the repository instead.

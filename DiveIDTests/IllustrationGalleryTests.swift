@@ -188,7 +188,7 @@ final class IllustrationGalleryTests: XCTestCase {
         }
         let notes = [try note(good, .looksCorrect), try note(bad, .incorrectMarkings)]
         XCTAssertEqual(gallery.illustrations(.init(scope: .flagged), notes: notes), [bad])
-        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 510)
+        XCTAssertEqual(gallery.illustrations(.init(scope: .notReviewed), notes: notes).count, 549)
         // Approval isn't something a note can give: the pictures are as they were.
         XCTAssertFalse(gallery.illustrations.contains(where: \.productionEligible))
     }
