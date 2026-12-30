@@ -17,3 +17,9 @@ Checks passed with 660 structurally validated Q90 pairs. Continue from the next 
 Five additions. Croaker r2 restores pointed caudal. Check mackerel finlets, twinspot feeler attachments and dorsal spine counts.
 
 Checks passed with 665 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 097
+
+Two Scorpaenodes drafts. Visible dorsal spine counts appear short. Keep scientific holds on both and verify cheek spotting and dorsal blotch size.
+
+Checks passed with 667 structurally validated Q90 pairs. Continue from the next held batch.

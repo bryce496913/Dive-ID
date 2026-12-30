@@ -26,10 +26,10 @@ Scorpaena isthmensis | — | — | Frontal substrate view. Need clear cheek and 
 [Scorpaena plumieri](3d28a34d-953c-55f6-9d8d-57ee399bab5c/) | 1 | [master](3d28a34d-953c-55f6-9d8d-57ee399bab5c/native.png) · [display](exports/contract/3d28a34d-953c-55f6-9d8d-57ee399bab5c/ee18378b0775be0b/display/3d28a34d-953c-55f6-9d8d-57ee399bab5c-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/3d28a34d-953c-55f6-9d8d-57ee399bab5c/9f6714ebe1be0b3a/thumbnails/3d28a34d-953c-55f6-9d8d-57ee399bab5c-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check elevated spine posture, tail contrast and concealed inner pectoral marks.
 Scorpaena scrofa | — | — | Landed head only. Need chin flaps and full body. inaturalist:photo:51697917
 Scorpaenodes caribbaeus | — | — | Overhead crevice hides profile and dorsal. inaturalist:photo:656555485
-Scorpaenodes evides | — | — | Frontal portrait hides flank and fin spotting. inaturalist:photo:350836197
+[Scorpaenodes evides](1334f447-c6c8-54f2-8891-e6c011df2d77/) | 1 | [master](1334f447-c6c8-54f2-8891-e6c011df2d77/native.png) · [display](exports/contract/1334f447-c6c8-54f2-8891-e6c011df2d77/2aa00e6c3ae629fd/display/1334f447-c6c8-54f2-8891-e6c011df2d77-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/1334f447-c6c8-54f2-8891-e6c011df2d77/000485dbef0e0350/thumbnails/1334f447-c6c8-54f2-8891-e6c011df2d77-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check exaggerated cheek dots, branching flaps and apparently low dorsal spine count.
 Scorpaenodes guamensis | — | — | Cave shadow masks posterior patches. inaturalist:photo:232312005
 Scorpaenodes kelloggi | — | — | Outline lost in algae. Need isolated body. inaturalist:photo:611288450
 Scorpaenodes parvipinnis | — | — | Overhang conceals low dorsal and part of tail. Check white saddle extent. inaturalist:photo:255559077
-Scorpaenodes varipinnis | — | — | Oblique red subject against rubble. Need distinct fin blotch evidence. inaturalist:photo:619488878
+[Scorpaenodes varipinnis](49a77e18-9137-56d8-83ee-ec9cd2db3e8d/) | 1 | [master](49a77e18-9137-56d8-83ee-ec9cd2db3e8d/native.png) · [display](exports/contract/49a77e18-9137-56d8-83ee-ec9cd2db3e8d/2d6749506c4fb61f/display/49a77e18-9137-56d8-83ee-ec9cd2db3e8d-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/49a77e18-9137-56d8-83ee-ec9cd2db3e8d/b66661d96cb5b9e5/thumbnails/49a77e18-9137-56d8-83ee-ec9cd2db3e8d-illus-adult-lateral-r1-thumb.webp) | Pair passes · Blotch visible. Check dorsal spines, which appear too few, and extent of white band.
 
 [Margin and encoding flags](issues.jpg)
