@@ -1,21 +1,21 @@
 # Test Dive ID on your iPhone
 
-**Short of time? Do the [quick acceptance test](../Reports/Identification/CC-007H/QuickDeviceAcceptance.md) first:** 15 steps, 15 to 20 minutes.
-This page is the whole plan, for everything built up to CC-007H. It needs no source code. **No results are recorded yet:** none of this has been
+**Short of time? Do the [quick acceptance test](../Reports/Identification/CC-007I.1/DeviceAcceptance.md) first:** 15 steps, 15 to 20 minutes, and ten minutes more for the new sea stars, anemones and hermit crabs.
+This page is the whole plan, for everything built up to CC-007I.1. It needs no source code. **No results are recorded yet:** none of this has been
 built in Xcode or run on a phone by an agent.
 
 | Plan | What | Time |
 |---|---|---|
 | [**Smoke test**](#smoke-test) | T01 to T20. Is the app sound enough to go on? If one fails, stop and send it to Claude Code | About 35 minutes |
-| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) has the 492 new illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
+| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) has the 531 new illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
 | [Reference lists](#reference-lists) | The lists from earlier passes: pilot pictures, and 89 example animals to judge. The plan sends you there when needed | |
 
-You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (the Debug app holds 68 MB of illustrations).
+You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (the Debug app holds 73 MB of illustrations).
 
 ## Before you start
 
 1. **Your dive log is real.** The Debug app uses the same storage as a Dive ID you installed before from Xcode. If it is on the phone already: Dive Log > Export > JSON > Share > Save to Files.
-2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007H.md).
+2. On the Mac, get the version to test: `main` after this pass is merged, or the branch named in the [handover](../coordination/handovers/claude/CC-007I.1.md).
 3. Copy the [results form](#results-form) into a note.
 4. Take a screenshot where you see 📷, and of anything that looks wrong.
 5. Use the region **Global** unless a test says otherwise.
@@ -74,7 +74,7 @@ Tools/CI/local_xcode_checks.sh
 | **T27** | Browse All Species. Filter by a scientific name, a common name and a word that isn't there | Right rows twice, then a plain "nothing found" |
 | **T28** | Change the dive region to another one. Repeat T04 | The number of species changes, and matches come from that region |
 | **T29** | In that region search "Pisaster" or an animal that doesn't live there | Nothing from elsewhere is listed |
-| **T30** | Go back to **Global** | 4,798 species again |
+| **T30** | Go back to **Global** | 4,963 species again (Release: 4,798) |
 
 ### Phase C: Written identification
 
@@ -137,7 +137,7 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 | **T57** | "black sea urchin with extremely long thin spines and an orange ring in the middle" | Possible only | That urchin isn't in the catalogue. "Black sea urchin" is another one's name |
 | **T58** | "flat animal with a diamond shape, a ray, with a diamond shaped body and pointed wings" | Possible only | One clue said three times is still one clue |
 | **T59** | "grey shark with black tips, maybe white tips, I am not sure" | Possible only | You weren't sure, so it isn't either |
-| **T60** | "bright pink starfish with five arms on a rock" | No match, or only possible ones | The catalogue has no starfish |
+| **T60** | "bright pink starfish with five arms on a rock" | Sea stars, only possible ones | Several pink or red stars fit. In a Release build: no match |
 | **T61** | "yellowish shark covered in dark spots with a very long tail and ridges along its body, lying on sand" | Zebra shark, **good** | Enough was said |
 | **T62** | "slim grey shark with a white tip on its back fin and tail, resting on the bottom in a cave" | Whitetip reef shark, **good** | The same |
 | **T63** | "crab with red eyes and velvety brown shell and blue lines on its legs" | Velvet crab, **good** | The same |
@@ -196,7 +196,7 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 
 ### Phase O: The new illustrations
 
-512 species have a picture in Debug: the 20 pilots you accepted and 492 candidates from Codex's batches 001 to 073 (001 and 002 since CC-007H).
+551 species have a picture in Debug: the 20 pilots you accepted and 531 candidates from Codex's batches 001 to 082 (074 to 082 since CC-007I.1).
 **None is approved, and saying one looks good doesn't approve it.** The other 4,286 species have no picture, and that is normal.
 You need the list of [64 to look at](../Reports/Identification/CC-007G/IllustrationDeviceReview.md), with names and IDs.
 
@@ -204,9 +204,9 @@ You need the list of [64 to look at](../Reports/Identification/CC-007G/Illustrat
 
 | ID | Do this | Expected |
 |---|---|---|
-| **T86** | Home > **Illustration Review (Debug)**. Open the first line 📷 | "512 of 4,798 species illustrated (10.7%)". New candidates 492, Pilots 20, Without an illustration 4,286, **Could not be used 0** |
-| **T87** | Tap **Load every picture listed (512)**. Wait 📷 | "1,024 of 1,024 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
-| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 512" beside **Clear filters** |
+| **T86** | Home > **Illustration Review (Debug)**. Open the first line 📷 | "551 of 4,963 species illustrated (11.1%)". New candidates 531, Pilots 20, Without an illustration 4,412, **Could not be used 0** |
+| **T87** | Tap **Load every picture listed (551)**. Wait 📷 | "1,102 of 1,102 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
+| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 551" beside **Clear filters** |
 | **T89** | Search "eagle", then "aetobatus", then "023-12" | Spotted Eagle Ray each time |
 | **T90** | Show > **Species without one**. Search "triggerfish". Open one | A page that starts with the name. No empty box |
 
@@ -356,7 +356,7 @@ If Illustration Review is missing in A3, the build was not Debug: Product > Sche
 
 ## B. Pilot resources
 
-Home > Illustration Review (Debug). It now holds 512 pictures: set **Show** to **Pilots** for this list.
+Home > Illustration Review (Debug). It now holds 551 pictures: set **Show** to **Pilots** for this list.
 
 | ID | Do this | Expected |
 |---|---|---|
@@ -679,12 +679,12 @@ In every row the app showed possible matches at most, never a good or strong one
 | 25 | Big coiled shell with a pink opening on the sand | Snail, clam or shell; One coiled or domed shell; Sand | Pink (queen) conch | not in ten, not in ten | Kind of animal | **Known to be weak:** its record says little about the pink. Do the questions help? |
 | 26 | Purple slug with yellow edges | Snail, clam or shell; Body: Purple | No sea slug: the catalogue has none | – | None | Must **not** name an animal with a good or strong match |
 | 27 | Sea cucumber with eye spots all over it | Sea cucumber; A spot like an eye | Leopard fish, a sea cucumber | 1st, 1st | Main colour | Rings with a dark centre |
-| 28 | Star shaped thing with lots of tiny moving arms | Something else | No starfish or brittle star: the catalogue has none | – | Main colour | Nothing above possible |
+| 28 | Star shaped thing with lots of tiny moving arms | Something else | No brittle star: the catalogue has none. Sea stars may come up in Debug | – | Main colour | Nothing above possible |
 
 ## Not faults
 
 - Every pilot says it is not approved. All 20 still have open science and technical checks.
-- Only 20 of 4,798 species have a picture. The others show a wave symbol in lists, and their page starts with the name.
+- 551 of 4,963 species have a picture. The others show a wave symbol in lists, and their page starts with the name.
 - Descriptions can miss. "huge shark with white spots" lists the whale shark fifth, and "orange fish with three white bars living in an
   anemone" lists the Clown anemonefish fourth, among its close relatives. This was so before the pictures.
 - B, "Display at 512 px", is made in memory. There is no such file.

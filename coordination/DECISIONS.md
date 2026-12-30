@@ -83,6 +83,10 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-75 | 2026-12-29 | New species are staged outside `DiveID/` as drafts. The catalogue tools read a staged set only when `Activation.json` names the owner's decision and the exact records by their hash. A change afterwards stops publishing. **165 species are staged and none is active.** | In effect (the CC-007I brief). Letting them in is the owner's decision |
 | D-CC-76 | 2026-12-29 | A size whose source doesn't say what was measured isn't recorded, and a hermit crab's shell shield is never given as its length. A hermit crab's borrowed shell is never a trait. | In effect |
 | D-CC-77 | 2026-12-29 | Questions and visual choices for an animal the catalogue doesn't have stay hidden. Questions look at the catalogue themselves; the visual builder has a list (`VisualTraits.awaited`) that a test compares with it. | In effect |
+| D-CC-78 | 2026-12-30 | **The staged species of CC-007I may be active as draft records in Debug and Internal builds.** Any whose identity, name or minimum evidence can't be established stays out. This is no Release approval, and nothing an agent checked counts as reviewed by a person. | Owner decided (CC-007I.1 brief) |
+| D-CC-79 | 2026-12-30 | CX-008 batches 074 to 082 may be in **Debug** builds for review, on the terms of D-CC-68: not a scientific, artwork or production approval, and not for Internal or Release. A later batch or revision needs a decision of its own. | Owner decided (CC-007I.1 brief) |
+| D-CC-80 | 2026-12-30 | CX-008-R29 to R36 may be investigated. A correction a source proves without doubt is made under the policy of D-CC-74. Anything disputed or uncertain waits for the owner. | Owner decided (CC-007I.1 brief) |
+| D-CC-81 | 2026-12-30 | Mantis shrimps and nudibranchs: only what shows that the catalogue can take them. No bulk intake yet. | Owner decided (CC-007I.1 brief) |
 
 ## Waiting for the owner
 
