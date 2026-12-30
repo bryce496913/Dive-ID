@@ -1,0 +1,93 @@
+{
+  "speciesId": "93973839-99ed-53e9-8e75-52d0a0304507",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4620",
+    "inaturalist:photo:358747122"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus punctatissimus (Peppered spinefoot), 93973839-99ed-53e9-8e75-52d0a0304507. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian and Pacific Oceans. Reaches about 35 cm standard length. Recorded at depths of 12–30 m.\n\nG — Biology\nadult. Deep elliptical brown rabbitfish with blunt tapered muzzle, tiny light lips, round eye, subtle fine white peppering among scattered dark stipples. Dark near pectoral, continuous low spinous dorsal and smoothly rounded rear dorsal and anal lobes. Strongly forked yellow tail with narrow brown edging. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "113f7177dbc86a95067082b0dc95204101e4a21eebb73e4bac96f0a3b6c41fe7",
+  "appearanceSHA256": "30d27092c4e20f6b9e39b44e77713c625f744bd24903dd6ed37e37c410eb1866",
+  "identitySHA256": "8705b2b784b9c054a2a3a5fff41b5498833df258654323e2f6e1216613e44ebe",
+  "promptSHA256": "55dd69b7faa6db43a92ada0eb8719316cec578494f5c2566f67c4bb784ed63f5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "93973839-99ed-53e9-8e75-52d0a0304507",
+    "scientificName": "Siganus punctatissimus",
+    "commonName": "Peppered spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Deep elliptical brown rabbitfish with blunt tapered muzzle, tiny light lips, round eye, subtle fine white peppering among scattered dark stipples. Dark near pectoral, continuous low spinous dorsal and smoothly rounded rear dorsal and anal lobes. Strongly forked yellow tail with narrow brown edging. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "Archive clearly shows dark near pectoral and yellow fork. Article supports brown ground and yellow brown-edged tail, Key confirms fork. Source supports fine pale spotting. Leave pelvic shade unaccented for review.",
+    "evidence": [
+      "FishBase:SpecCode:4620",
+      "inaturalist:photo:358747122"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Dim image. Check white spotting and dark pelvic colour in neutral light. inaturalist:photo:358747122",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4620",
+        "lineSHA256": "234fe19fb8c4d23c933f020021b00c1175a436664deba394bdc7b2ca11019bf2"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:366",
+        "lineSHA256": "c937c1d94d2da06630fd2d9f53f5568fc36c4103850408beaa005b7c463b3278"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Peppered spinefoot",
+        "lineSHA256": "97ae5e46dfc16f40f925be647070f6b356ea35b278fb45f652ebd4fe2a78b584"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Siganus punctatissimus",
+        "lineSHA256": "0ff185a1fdceba2755d247daa6d2f590f26ef59f408921fd5984bf07e0344819"
+      }
+    ]
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/93973839-99ed-53e9-8e75-52d0a0304507-inat-358747122.jpg",
+  "photoSHA256": "eb2f02d86da33bceb7757c863a9b522dec70f26ff3bb329edd9e0577e0e73d5a",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

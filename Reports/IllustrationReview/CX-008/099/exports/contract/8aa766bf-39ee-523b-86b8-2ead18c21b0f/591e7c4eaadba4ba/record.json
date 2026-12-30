@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8aa766bf-39ee-523b-86b8-2ead18c21b0f",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8aa766bf-39ee-523b-86b8-2ead18c21b0f",
+    "assetID": "illus:8aa766bf-39ee-523b-86b8-2ead18c21b0f:adult:lateral",
+    "scientificName": "Siganus luridus",
+    "commonName": "Dusky spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/8aa766bf-39ee-523b-86b8-2ead18c21b0f/native.png",
+    "nativeSHA256": "b76f46c8f36689fea00aed0b321b1654b8115667f766ddde1c01dea9227ea5b9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dark phase and tail shape plausible. Check cheek arc contrast, stripe strength and spine counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/8aa766bf-39ee-523b-86b8-2ead18c21b0f/generation.json",
+    "generationSHA256": "faa949b0406a2f0a6981107da4fca6868020a6fc89f8098e83561ef34e9dc53a",
+    "origin": "Reports/IllustrationReview/CX-008/099/8aa766bf-39ee-523b-86b8-2ead18c21b0f/generation.json",
+    "originSHA256": "faa949b0406a2f0a6981107da4fca6868020a6fc89f8098e83561ef34e9dc53a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "591e7c4eaadba4baaa19b160ac814ff3f12e5c42e891f62b526293cdc06c2d03",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/8aa766bf-39ee-523b-86b8-2ead18c21b0f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12452,
+  "format": "webp",
+  "sha256": "ef1d35e187799166877d9675c28c88fc376b1408fbe03f7f5828ee5ac51bd9a1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          241,
+          127
+        ],
+        "margins": [
+          17,
+          11,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          239,
+          125
+        ],
+        "margins": [
+          19,
+          13,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          239,
+          124
+        ],
+        "margins": [
+          19,
+          14,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 498,
+    "faint": 750,
+    "possibleMatte": 198
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3455,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:18:54.388878+00:00"
+}

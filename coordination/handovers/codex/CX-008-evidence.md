@@ -69,3 +69,9 @@ Checks passed with 712 structurally validated Q90 pairs. Continue from the next 
 ## Export reconciliation
 
 [CC-007I.1-R1](../../requests/completed/CC-007I.1-R1-codex-handover.md) handled after syncing main. All 42 tests and Debug checks for 20 pilots and 531 candidates passed. Keep 037 held. Use landscape for 075 Scarlet frogfish r1. [R44](../../requests/pending/CX-008-R44-reference-checks.md) records six outstanding source checks.
+
+## Batch 099
+
+Closer inspection supports S. luridus, S. punctatissimus and S. spinus. Review dark phase, spot density and facial lines. Both luridus exports flag strict margins. Debug inventory passed with 531 candidates.
+
+Checks passed with 715 structurally validated Q90 pairs. All release holds remain.
