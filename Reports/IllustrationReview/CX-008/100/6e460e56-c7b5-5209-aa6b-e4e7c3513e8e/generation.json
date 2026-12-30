@@ -1,0 +1,97 @@
+{
+  "speciesId": "6e460e56-c7b5-5209-aa6b-e4e7c3513e8e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1219",
+    "inaturalist:photo:462840877"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nArchosargus rhomboidalis (Western Atlantic seabream), 6e460e56-c7b5-5209-aa6b-e4e7c3513e8e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Sparidae (porgies), recorded from the Atlantic Ocean. Reaches about 33 cm total length. Recorded at depths of 1–40 m.\n\nG — Biology\nadult. Deep compressed silver porgy with high arched back, steep forehead, small projecting pale lips, dark eye with bronze iris. Fine parallel golden yellow horizontal stripes alternating with blue-silver scale rows. One small dark shoulder blotch just behind gill above pectoral base. Very subdued dusky vertical shading, avoid strong juvenile bars. Long pointed translucent straw pectoral, warm pale golden pelvic and anal fins, olive grey spiny dorsal and moderately forked gray olive tail. compressed. forked. Dorsal fin: 13 spines, 10–11 soft rays. Anal fin: 3 spines, 10–11 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "b682653f53fbdf7e1edef8ec5c5454fbb07edec371c9407a47669d8752a6480f",
+  "appearanceSHA256": "ea2b5a90cc016fe1155e9b1848152e05f53b794499ac39120db214c0677c3414",
+  "identitySHA256": "574ce5010f5c325e6d0c6128772b3823e81f017729c29d856b699238254e4a2e",
+  "promptSHA256": "623ff48e6774315e66d7eb217de37f822c9643abb020749ef260a78edca72583",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Female: orange."
+  ],
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "study": {
+    "speciesId": "6e460e56-c7b5-5209-aa6b-e4e7c3513e8e",
+    "scientificName": "Archosargus rhomboidalis",
+    "commonName": "Western Atlantic seabream",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Deep compressed silver porgy with high arched back, steep forehead, small projecting pale lips, dark eye with bronze iris. Fine parallel golden yellow horizontal stripes alternating with blue-silver scale rows. One small dark shoulder blotch just behind gill above pectoral base. Very subdued dusky vertical shading, avoid strong juvenile bars. Long pointed translucent straw pectoral, warm pale golden pelvic and anal fins, olive grey spiny dorsal and moderately forked gray olive tail. compressed. forked. Dorsal fin: 13 spines, 10–11 soft rays. Anal fin: 3 spines, 10–11 soft rays",
+    "reviewEvidence": "FishBase key 1038 supports one dark spot and yellow stripes. Article supports blue lines and vertical shading. Archived specimen supports profile, eye and fin colours. Check adult bar intensity and spot placement independently.",
+    "evidence": [
+      "FishBase:SpecCode:1219",
+      "inaturalist:photo:462840877"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Small hand-held specimen with bars. Confirm adult phase and spots. inaturalist:photo:462840877",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:1038",
+        "lineSHA256": "185bb76b8376d9d3251787dcc2e81bc9b9af9e8c74d66f079af06747964830e0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1219",
+        "lineSHA256": "2c49ffbc341046860bb8678c71d8401b0c042c01512fcecb3c1e4278ff318039"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Western Atlantic seabream",
+        "lineSHA256": "59f9ebb1efdb314510870c82369e012ae07959cfeb0651f596f85dca289a8684"
+      }
+    ]
+  },
+  "photo": "archive/legacy-species-images/Images/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e-inat-462840877.jpg",
+  "photoSHA256": "9a332827357e9686256679d14afb68cc3d740e1382f2c4fb11356ee02a863d99",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/100/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e/native.png",
+    "sha256": "54e0e3d0751bd75355068ec5239dd5c27fedf86f6a62bc2e8dbf8bd0fcc0247d"
+  }
+}
