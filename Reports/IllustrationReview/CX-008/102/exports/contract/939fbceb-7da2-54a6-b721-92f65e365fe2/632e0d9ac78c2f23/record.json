@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "939fbceb-7da2-54a6-b721-92f65e365fe2",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "939fbceb-7da2-54a6-b721-92f65e365fe2",
+    "assetID": "illus:939fbceb-7da2-54a6-b721-92f65e365fe2:adult:lateral",
+    "scientificName": "Amblyrhynchote honckenii",
+    "commonName": "Evileye blaasop",
+    "master": "Reports/IllustrationReview/CX-008/102/939fbceb-7da2-54a6-b721-92f65e365fe2/native.png",
+    "nativeSHA256": "5d5df2c7e85c4538fb3f91f910393e2793ffab4ef4958e2ecf8c0b972bd02342",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot sizes and body depth against uninflated adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/939fbceb-7da2-54a6-b721-92f65e365fe2/generation.json",
+    "generationSHA256": "e951d711d4c0f6bfef218eaa69915a6c9d6ab0d9f744f6f719ef28dd384aee74",
+    "origin": "Reports/IllustrationReview/CX-008/102/939fbceb-7da2-54a6-b721-92f65e365fe2/generation.json",
+    "originSHA256": "e951d711d4c0f6bfef218eaa69915a6c9d6ab0d9f744f6f719ef28dd384aee74"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "632e0d9ac78c2f232b443ccf1dd0554b6a3e88533cd10273e6054d51cdb8f0b8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/939fbceb-7da2-54a6-b721-92f65e365fe2-illus-adult-lateral-r1.webp",
+  "bytes": 106912,
+  "format": "webp",
+  "sha256": "d141670f6c58e5437bd59f919e8df7ad8e25688b0a56cace821875c01b6a4e87",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          72,
+          101,
+          963,
+          443
+        ],
+        "margins": [
+          72,
+          101,
+          61,
+          119
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.608540925266904
+        ],
+        "centerOffset": [
+          5.5,
+          -9.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          102,
+          962,
+          442
+        ],
+        "margins": [
+          72,
+          102,
+          62,
+          120
+        ],
+        "occupancy": [
+          0.869140625,
+          0.604982206405694
+        ],
+        "centerOffset": [
+          5.0,
+          -9.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 380,
+    "outsideLargest": 2217,
+    "enclosedTransparent": 1933,
+    "faint": 7343,
+    "possibleMatte": 3984
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8196,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:39.609043+00:00"
+}

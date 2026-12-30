@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "assetID": "illus:7e18bbb5-6a8e-5098-b530-f84d2c1a8d76:adult:lateral",
+    "scientificName": "Caracanthus maculatus",
+    "commonName": "Spotted coral croucher",
+    "master": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/native.png",
+    "nativeSHA256": "898cd80af547b0202160a40a31ad81b34b2a07fba7fc017d7e013cca10e9fed0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Incorrect scorpionfish-like tassels and exaggerated spines. Revise silhouette."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/generation.json",
+    "generationSHA256": "4d8a29b81608bbb43fba53ab3c84bb5fbc76bcfbcaa384d9d110123e1cf1d7a7",
+    "origin": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/generation.json",
+    "originSHA256": "4d8a29b81608bbb43fba53ab3c84bb5fbc76bcfbcaa384d9d110123e1cf1d7a7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5fbfe8a1d92477edf1dd96e43ffbe836ede34efe3e0f89017026c5613c3d0584",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76-illus-adult-lateral-r1.webp",
+  "bytes": 180444,
+  "format": "webp",
+  "sha256": "3e7d8ff1c761f345d0abf1975ca8741853560aaccd3ffc8d279033ca9a7b5003",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          56,
+          57,
+          969,
+          500
+        ],
+        "margins": [
+          56,
+          57,
+          55,
+          58
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7939068100358423
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          57,
+          57,
+          968,
+          499
+        ],
+        "margins": [
+          57,
+          57,
+          56,
+          59
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7921146953405018
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 277,
+    "outsideLargest": 1108,
+    "enclosedTransparent": 2801,
+    "faint": 12790,
+    "possibleMatte": 4936
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8064,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:38.078207+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d5571da5-36f5-5e47-a290-cc37c603b0cb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "d5571da5-36f5-5e47-a290-cc37c603b0cb",
+    "assetID": "illus:d5571da5-36f5-5e47-a290-cc37c603b0cb:adult:lateral",
+    "scientificName": "Terapon jarbua",
+    "commonName": "Jarbua terapon",
+    "master": "Reports/IllustrationReview/CX-008/102/d5571da5-36f5-5e47-a290-cc37c603b0cb/r2/native.png",
+    "nativeSHA256": "18796ae589b875033d14a0ffb3cd87ef57d45db5b7e37c1305fecbee5b8cc1b5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Lengthwise orientation restored. Check curvature against T. theraps and diagonal tail band placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/d5571da5-36f5-5e47-a290-cc37c603b0cb/r2/generation.json",
+    "generationSHA256": "5d133992907853999a76cef26eca7ef7d096907aa956f42b56a9f576df330e39",
+    "origin": "Reports/IllustrationReview/CX-008/102/d5571da5-36f5-5e47-a290-cc37c603b0cb/r2/generation.json",
+    "originSHA256": "5d133992907853999a76cef26eca7ef7d096907aa956f42b56a9f576df330e39"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d86bbd83838a3ef9cfc65d0094401043c82078dafa7e976e6b940142ab3426e6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1748,
+      871
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/d5571da5-36f5-5e47-a290-cc37c603b0cb-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11376,
+  "format": "webp",
+  "sha256": "5aff919868fc90fdb6c5326f431c2889d164a0ee86049c22cbe3df7551989e5c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          247,
+          129
+        ],
+        "margins": [
+          13,
+          12,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.9140625,
+          0.841726618705036
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          14,
+          245,
+          127
+        ],
+        "margins": [
+          15,
+          14,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          244,
+          126
+        ],
+        "margins": [
+          15,
+          15,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 21,
+    "enclosedTransparent": 440,
+    "faint": 746,
+    "possibleMatte": 270
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3887,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:56:28.909695+00:00"
+}

@@ -1,0 +1,78 @@
+{
+  "speciesId": "4636340a-22ac-5d25-a305-b233f597016a",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7905",
+    "inaturalist:photo:520642650"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPristigenys niphonia (Japanese bigeye), 4636340a-22ac-5d25-a305-b233f597016a. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Priacanthidae (bigeyes or catalufas), recorded from the Indian and Pacific Oceans. Reaches about 27.4 cm standard length. Recorded at depths of 1–250 m.\n\nG — Biology\nadult. Rounded deep brick red bigeye with broad faint lighter bars, huge dark centred round eye and strongly upturned mouth. High separate pointed black-tipped spines on continuous dorsal, rounded pale soft portion, dark edged long red pelvic fins and pink fan tail. Dorsal fin: 10 spines, 11 soft rays. Anal fin: 3 spines, 10 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "2aa98da043092722309f79ec2c8dd385e109d0a9073a2617ef0329d5edf9943f",
+  "appearanceSHA256": "6b648a10c7f957051e627701b3d78595bf343b37cf656627d78661083781f5e8",
+  "identitySHA256": "a5e7e77ef1a032648e9982a6aa6812a7d2513b6d824004190079359158ef4d7e",
+  "promptSHA256": "3623c4b31c0dd0a7421c79bf7eba0d16ebfddcbe93bd67ac494fd613c410bc2d",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: tail_shapes. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "4636340a-22ac-5d25-a305-b233f597016a",
+    "scientificName": "Pristigenys niphonia",
+    "commonName": "Japanese bigeye",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Rounded deep brick red bigeye with broad faint lighter bars, huge dark centred round eye and strongly upturned mouth. High separate pointed black-tipped spines on continuous dorsal, rounded pale soft portion, dark edged long red pelvic fins and pink fan tail. Dorsal fin: 10 spines, 11 soft rays. Anal fin: 3 spines, 10 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:7905",
+      "inaturalist:photo:520642650"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/4636340a-22ac-5d25-a305-b233f597016a-inat-520642650.jpg",
+  "photoSHA256": "5aeda1b150f76ecdb491fbc72bcb236c71adb115ce112608f6d7fdbc5641d249",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/native.png",
+    "sha256": "d9dfed2738b5c8608e8587033fe48f4f48f2f0e2e27f0bfb348a2a303444afe5"
+  }
+}

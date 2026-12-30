@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f7a83b6d-f095-5411-b625-0226d8189942",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f7a83b6d-f095-5411-b625-0226d8189942",
+    "assetID": "illus:f7a83b6d-f095-5411-b625-0226d8189942:adult:lateral",
+    "scientificName": "Pervagor melanocephalus",
+    "commonName": "Redtail filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/f7a83b6d-f095-5411-b625-0226d8189942/native.png",
+    "nativeSHA256": "70ba32bdd886150ddbbf249e101f4fe446f1030ef2731def903293ef49c58720",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Colour division clear. Check tail dots versus bands and angular head profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/f7a83b6d-f095-5411-b625-0226d8189942/generation.json",
+    "generationSHA256": "69d2ffd64d302bfc2be370b827e27580b4fd08809bcb2ee612601ec91f86930a",
+    "origin": "Reports/IllustrationReview/CX-008/090/f7a83b6d-f095-5411-b625-0226d8189942/generation.json",
+    "originSHA256": "69d2ffd64d302bfc2be370b827e27580b4fd08809bcb2ee612601ec91f86930a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9e70c4d05e5b9dc3eafb1607f34d57e779a6d46cdf7a18491f4d663a7c82c96a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      873
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/f7a83b6d-f095-5411-b625-0226d8189942-illus-adult-lateral-r1.webp",
+  "bytes": 127614,
+  "format": "webp",
+  "sha256": "21aef38114065a2c760c8698ad2b17a29bc79d86e84b3b82f54bce8e0ee1bae1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          976,
+          505
+        ],
+        "margins": [
+          46,
+          46,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8330308529945554
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          88,
+          52,
+          954,
+          500
+        ],
+        "margins": [
+          88,
+          52,
+          70,
+          51
+        ],
+        "occupancy": [
+          0.845703125,
+          0.8130671506352087
+        ],
+        "centerOffset": [
+          9.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          89,
+          53,
+          953,
+          499
+        ],
+        "margins": [
+          89,
+          53,
+          71,
+          52
+        ],
+        "occupancy": [
+          0.84375,
+          0.809437386569873
+        ],
+        "centerOffset": [
+          9.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 32,
+    "outsideLargest": 75,
+    "enclosedTransparent": 1656,
+    "faint": 4900,
+    "possibleMatte": 1332
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.346,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:39.606700+00:00"
+}

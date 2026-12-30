@@ -6,14 +6,14 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Coris julis | — | — | Initial-phase longitudinal stripes. Check locality against recently separated Atlantic forms and Pacific tag R14. inaturalist:photo:177909337
+Coris julis | — | — | Reconcile changed identity or appearance. Initial-phase longitudinal stripes. Check locality against recently separated Atlantic forms and Pacific tag R14. inaturalist:photo:177909337
 Coris pictoides | — | — | Prominent blue dorsal ocellus and tuxedo stripe. Need adult confirmation before using this possibly immature pattern. inaturalist:photo:277670272
 Cryptotomus roseus | — | — | Three distant pale fish. Cannot resolve beak and fine green marks. inaturalist:photo:162104045
 Cymolutes praetextatus | — | — | Pale fish nearly buried against sand. Need unobstructed adult outline. inaturalist:photo:419895134
 Cymolutes torquatus | — | — | Washed out side view loses collar and stripes. inaturalist:photo:634647630
 Decodon melasma | — | — | Specimen with collapsed fins. White anal fin and spot positions unresolved. inaturalist:photo:92491615
-Decodon puellaris | — | — | Net specimen. Verify geographic assignment R14 and live fin colours. inaturalist:photo:390205507
-Diproctacanthus xanthurus | — | — | Black tail export conflicts with yellow tail in archive R14. inaturalist:photo:458731225
+Decodon puellaris | — | — | Reconcile changed identity or appearance. Net specimen. Verify geographic assignment R14 and live fin colours. inaturalist:photo:390205507
+Diproctacanthus xanthurus | — | — | Reconcile changed identity or appearance. Black tail export conflicts with yellow tail in archive R14. inaturalist:photo:458731225
 [Doratonotus megalepis](a0070f10-b483-56a3-9caf-5c040a2b0ef5/) | 1 | [master](a0070f10-b483-56a3-9caf-5c040a2b0ef5/native.png) · [display](exports/contract/a0070f10-b483-56a3-9caf-5c040a2b0ef5/8af50344e9d29675/display/a0070f10-b483-56a3-9caf-5c040a2b0ef5-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/a0070f10-b483-56a3-9caf-5c040a2b0ef5/12599151a3839ce8/thumbnails/a0070f10-b483-56a3-9caf-5c040a2b0ef5-illus-adult-lateral-r1-thumb.webp) | Pair passes · Verify crest width and fin counts. Mottling stronger than in archive.
 Epibulus brevis | — | — | Yellow morph in murky exposure. Need clearer mouth profile to distinguish slingjaws. inaturalist:photo:601729829
 Epibulus insidiator | — | — | Dorsal view loses jaw projection and lower flank. inaturalist:photo:592129193

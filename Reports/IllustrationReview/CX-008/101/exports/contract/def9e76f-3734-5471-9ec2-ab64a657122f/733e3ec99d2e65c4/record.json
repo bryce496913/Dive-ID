@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 2,
+    "id": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "assetID": "illus:def9e76f-3734-5471-9ec2-ab64a657122f:adult:lateral",
+    "scientificName": "Synodus binotatus",
+    "commonName": "Twospot lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/native.png",
+    "nativeSHA256": "5357e1750f3cb9376175751a3e5a817b8487b77fd3e0305d490bd5af1dea0c0c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pectoral restored and bars retained. Check fin proportions and snout spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/generation.json",
+    "generationSHA256": "eee901af641f58e7488b3137755fcd9b3f47f9879e8c6761e781b069cd5e541a",
+    "origin": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/generation.json",
+    "originSHA256": "eee901af641f58e7488b3137755fcd9b3f47f9879e8c6761e781b069cd5e541a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "733e3ec99d2e65c47e07e1f27b346507406a1088f9dcd5a5e2367b70a37d0904",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      34,
+      9,
+      2138,
+      706
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/def9e76f-3734-5471-9ec2-ab64a657122f-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 8978,
+  "format": "webp",
+  "sha256": "12cbe1abee33158edc24686d743446a4db080c61eed0f7298c3a2fc33264fa66",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          13,
+          246,
+          88
+        ],
+        "margins": [
+          9,
+          13,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.92578125,
+          0.75
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          16,
+          244,
+          85
+        ],
+        "margins": [
+          12,
+          16,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90625,
+          0.69
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          16,
+          244,
+          84
+        ],
+        "margins": [
+          12,
+          16,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.90625,
+          0.68
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 33,
+    "enclosedTransparent": 293,
+    "faint": 610,
+    "possibleMatte": 122
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6653,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:47:47.195863+00:00"
+}

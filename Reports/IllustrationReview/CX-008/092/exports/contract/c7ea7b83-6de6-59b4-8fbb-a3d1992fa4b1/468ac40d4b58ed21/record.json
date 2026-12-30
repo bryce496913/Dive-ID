@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1",
+    "assetID": "illus:c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1:adult:lateral",
+    "scientificName": "Pempheris oualensis",
+    "commonName": "Blackspot sweeper",
+    "master": "Reports/IllustrationReview/CX-008/092/c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1/native.png",
+    "nativeSHA256": "844c265b249153e2a9d0ed12c30a591740bc392f10d0f7189c785e677105ecad",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot clear but dorsal much too long and belly too deep. Hold for correction."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/092/c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1/generation.json",
+    "generationSHA256": "6d75a0a8c03818b1786e13577aca1dd36d2e084892830d4d76f6a54b46a026e5",
+    "origin": "Reports/IllustrationReview/CX-008/092/c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1/generation.json",
+    "originSHA256": "6d75a0a8c03818b1786e13577aca1dd36d2e084892830d4d76f6a54b46a026e5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "468ac40d4b58ed21b05c175b61a48c39ba60cc762675cc119c8be8d52add6554",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1763,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/c7ea7b83-6de6-59b4-8fbb-a3d1992fa4b1-illus-adult-lateral-r1.webp",
+  "bytes": 131306,
+  "format": "webp",
+  "sha256": "dfdbcd47de7409df6d3d3cc05fd1bb86ca4580c76fb9fabc6b9d57439b2f84a8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          46,
+          977,
+          506
+        ],
+        "margins": [
+          59,
+          46,
+          47,
+          55
+        ],
+        "occupancy": [
+          0.896484375,
+          0.8199643493761141
+        ],
+        "centerOffset": [
+          6.0,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          56,
+          977,
+          492
+        ],
+        "margins": [
+          69,
+          56,
+          47,
+          69
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7771836007130125
+        ],
+        "centerOffset": [
+          11.0,
+          -6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          57,
+          974,
+          491
+        ],
+        "margins": [
+          69,
+          57,
+          50,
+          70
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7736185383244206
+        ],
+        "centerOffset": [
+          9.5,
+          -6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 438,
+    "outsideLargest": 4318,
+    "enclosedTransparent": 1909,
+    "faint": 9560,
+    "possibleMatte": 7411
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3918,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:50:49.375752+00:00"
+}

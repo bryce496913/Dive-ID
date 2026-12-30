@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 2,
+    "id": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "assetID": "illus:5e1834f8-29c2-543a-b5d3-e5d42e264a40:adult:lateral",
+    "scientificName": "Zenarchopterus dispar",
+    "commonName": "Feathered river-garfish",
+    "master": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/r2/native.png",
+    "nativeSHA256": "4b4ca7d5c51e5123766be3878d511314cd342cdf828432338ffdbc5df4a49288",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Paired fins now visible. Verify pelvic alignment and elongated anal fin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/r2/generation.json",
+    "generationSHA256": "9c0d9526e9ff7bf9f935fdb9adc2083ff8ca98a3c62e1c6354c5eb394e923e73",
+    "origin": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/r2/generation.json",
+    "originSHA256": "9c0d9526e9ff7bf9f935fdb9adc2083ff8ca98a3c62e1c6354c5eb394e923e73"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ff60374ca4552a9be92dad4a04776ff4195e1aafa5e79628bcb432dc305b1121",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      18,
+      35,
+      2148,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 393,
+  "path": "display/5e1834f8-29c2-543a-b5d3-e5d42e264a40-illus-adult-lateral-r2.webp",
+  "bytes": 40788,
+  "format": "webp",
+  "sha256": "4d7d6ea6eeedaaa4f2516e441fdd1646d05bd7b8b5fc054a996539495f917b42",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          63,
+          977,
+          304
+        ],
+        "margins": [
+          45,
+          63,
+          47,
+          89
+        ],
+        "occupancy": [
+          0.91015625,
+          0.6132315521628499
+        ],
+        "centerOffset": [
+          -1.0,
+          -13.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          47,
+          114,
+          975,
+          261
+        ],
+        "margins": [
+          47,
+          114,
+          49,
+          132
+        ],
+        "occupancy": [
+          0.90625,
+          0.37404580152671757
+        ],
+        "centerOffset": [
+          -1.0,
+          -9.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          115,
+          974,
+          260
+        ],
+        "margins": [
+          49,
+          115,
+          50,
+          133
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.36895674300254455
+        ],
+        "centerOffset": [
+          -0.5,
+          -9.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 130,
+    "outsideLargest": 799,
+    "enclosedTransparent": 1476,
+    "faint": 4125,
+    "possibleMatte": 1912
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4152,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:05:41.466177+00:00"
+}

@@ -1,0 +1,94 @@
+{
+  "speciesId": "43d11fbf-af3e-5ed9-959f-d88f601878c6",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6544",
+    "inaturalist:photo:214230843"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCanthigaster valentini (Valentin's sharpnose puffer), 43d11fbf-af3e-5ed9-959f-d88f601878c6. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Tetraodontidae (puffers), recorded from the Indian and Pacific Oceans. Reaches about 11 cm total length. Recorded at depths of 1–55 m.\n\nG — Biology\nadult. Uninflated sharpnose toby with blue grey head, orange lines around eye, white body speckled brown and four distinct dark brown saddles, central two extending down flanks toward belly. Translucent rear fins, rounded yellow tail. No pelvic fins. Dorsal fin: 9 soft rays. Anal fin: 9 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "85f28521185630259570769a09aae48d6730ff979c503aa34b69ca89fb11cea0",
+  "appearanceSHA256": "be56b24083fe1016d32ab36f95804dc8ddd99f054bce926bb353c169e5d8cd61",
+  "identitySHA256": "8405f7119174cc3a8fbaa085cc0512b9ac9142f87efb8a43a5ed2fbe28905117",
+  "promptSHA256": "87ae3b36cdf7758c486482c1d979d03fa8a806f532d44161a98ea1d273e34f5b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "43d11fbf-af3e-5ed9-959f-d88f601878c6",
+    "scientificName": "Canthigaster valentini",
+    "commonName": "Valentin's sharpnose puffer",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Uninflated sharpnose toby with blue grey head, orange lines around eye, white body speckled brown and four distinct dark brown saddles, central two extending down flanks toward belly. Translucent rear fins, rounded yellow tail. No pelvic fins. Dorsal fin: 9 soft rays. Anal fin: 9 soft rays",
+    "reviewEvidence": "Source, article and translated records agree on four dark saddles. Source supplies rounded caudal. Use uninflated subject on right for dot distribution, second fish for tail shade.",
+    "evidence": [
+      "FishBase:SpecCode:6544",
+      "inaturalist:photo:214230843"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "priorHold": "Two overlapping fish, one inflated. Need complete uninflated profile. inaturalist:photo:214230843",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6544",
+        "lineSHA256": "823974c8ba05b3b85bdd12f3462660f2b7b7280eea2457473472a552fadce585"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Valentin's sharpnose puffer",
+        "lineSHA256": "f14630420b59bca463a8beeb94ffb3cdcc9cbe248cc4c0857f6854bfd950a4e9"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Sattel-Spitzkopfkugelfisch, fr:Canthigaster valentini, es:Canthigaster valentini, it:Canthigaster valentini",
+        "lineSHA256": "79c526694dd235dc6283170f64f3b296c6f0b6516dab84ec70022eeac7557377"
+      }
+    ]
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/43d11fbf-af3e-5ed9-959f-d88f601878c6-inat-214230843.jpg",
+  "photoSHA256": "ce1dd485a86f7c91a9d66910d9070823f1e92f2baeb2926ac03c7fa871eba22e",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/103/43d11fbf-af3e-5ed9-959f-d88f601878c6/native.png",
+    "sha256": "cb9c31669ae8933201238188ea0d9db32c45106fcf975e423422f0af2f8603fb"
+  }
+}

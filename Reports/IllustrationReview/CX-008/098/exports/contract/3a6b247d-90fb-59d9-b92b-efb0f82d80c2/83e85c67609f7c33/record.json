@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+    "assetID": "illus:3a6b247d-90fb-59d9-b92b-efb0f82d80c2:adult:lateral",
+    "scientificName": "Sebastapistes coniorta",
+    "commonName": "Humpback nohu",
+    "master": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/native.png",
+    "nativeSHA256": "043c4197fac0c46f60189aa4b0c4fa4b3e09f35802194af0e63983d831a7a43c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check raised spines versus folded reference and coarse patches."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+    "generationSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6",
+    "origin": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+    "originSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "83e85c67609f7c337a38f7dbcc1347973cd09954a1cb243856f2fa026a611492",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      2,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3a6b247d-90fb-59d9-b92b-efb0f82d80c2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15750,
+  "format": "webp",
+  "sha256": "daa96236e856b935ad565bf9c6bbd8e953115466cb174e3423fffb34fa7a106f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          10,
+          237,
+          130
+        ],
+        "margins": [
+          21,
+          10,
+          19,
+          10
+        ],
+        "occupancy": [
+          0.84375,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          12,
+          235,
+          128
+        ],
+        "margins": [
+          23,
+          12,
+          21,
+          12
+        ],
+        "occupancy": [
+          0.828125,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          13,
+          234,
+          127
+        ],
+        "margins": [
+          24,
+          13,
+          22,
+          13
+        ],
+        "occupancy": [
+          0.8203125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 44,
+    "enclosedTransparent": 528,
+    "faint": 869,
+    "possibleMatte": 249
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6146,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:18.764695+00:00"
+}

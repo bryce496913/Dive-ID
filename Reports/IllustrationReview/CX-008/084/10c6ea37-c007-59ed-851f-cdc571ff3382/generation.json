@@ -1,0 +1,76 @@
+{
+  "speciesId": "10c6ea37-c007-59ed-851f-cdc571ff3382",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1063",
+    "inaturalist:photo:216335178"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMyripristis jacobus (Blackbar soldierfish), 10c6ea37-c007-59ed-851f-cdc571ff3382. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Holocentridae (squirrelfishes, soldierfishes), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 25 cm total length. Recorded at depths of 0–210 m.\n\nG — Biology\nadult. Blackbar soldierfish, elongated oval coral-red body with fine pale scale centres, large dark eye and short blunt muzzle. Narrow distinct oblique black bar descending behind gill cover. Low folded spinous dorsal then raised red soft dorsal opposite anal, thin white fin margins. Deeply forked red tail with narrow pale edges, pale pelvic fins. Dorsal fin: 11 spines, 14 soft rays. Anal fin: 4 spines, 13–14 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "e5fb49869772d4c58f7417237f3bac243997b8e26e0d4b416f8baef81d19f9ec",
+  "appearanceSHA256": "c7e6053e6b6a24f081e0756bf3e856b046496e75da922be711430460359c28df",
+  "identitySHA256": "2e510143edea1c61c83a040cbf176b6fb833c8dc2b2130682f493359f3481408",
+  "promptSHA256": "75aeb45a406bff0e33772bd1a08ba29f4345c442d04437a5a96cb517c7fa2201",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "10c6ea37-c007-59ed-851f-cdc571ff3382",
+    "scientificName": "Myripristis jacobus",
+    "commonName": "Blackbar soldierfish",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Blackbar soldierfish, elongated oval coral-red body with fine pale scale centres, large dark eye and short blunt muzzle. Narrow distinct oblique black bar descending behind gill cover. Low folded spinous dorsal then raised red soft dorsal opposite anal, thin white fin margins. Deeply forked red tail with narrow pale edges, pale pelvic fins. Dorsal fin: 11 spines, 14 soft rays. Anal fin: 4 spines, 13–14 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:1063",
+      "inaturalist:photo:216335178"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/10c6ea37-c007-59ed-851f-cdc571ff3382-inat-216335178.jpg",
+  "photoSHA256": "ca9a8b1403afa5f484950d17bbeb47bdcebccbee55bf38d2c9e286e04dde1e3b",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/084/10c6ea37-c007-59ed-851f-cdc571ff3382/native.png",
+    "sha256": "31c4deec3cf46f74f1dec387002e28a1ef3a15a2ef67fe9a274942483d2c09aa"
+  }
+}

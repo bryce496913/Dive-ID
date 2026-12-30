@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "47285cf9-8e00-5335-bd11-493da26b9036",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "47285cf9-8e00-5335-bd11-493da26b9036",
+    "assetID": "illus:47285cf9-8e00-5335-bd11-493da26b9036:adult:lateral",
+    "scientificName": "Pervagor aspricaudus",
+    "commonName": "Orangetail filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/native.png",
+    "nativeSHA256": "da39d179e32702e445bb012d8644da6cbcb5f2a9b726e56680153ab8edcd46b7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Yellow phase reflected. Check extent of dark mark and dorsal spine angle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/generation.json",
+    "generationSHA256": "bd4d1ccfe3ab8f7639ca5e064cd07905f51f1270e053f3388d8b5d2f161e319e",
+    "origin": "Reports/IllustrationReview/CX-008/090/47285cf9-8e00-5335-bd11-493da26b9036/generation.json",
+    "originSHA256": "bd4d1ccfe3ab8f7639ca5e064cd07905f51f1270e053f3388d8b5d2f161e319e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c3c5d7ad707586e993f3317a8b203dae05702d53b1210e4436713ace0ef8a2e8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1736,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/47285cf9-8e00-5335-bd11-493da26b9036-illus-adult-lateral-r1.webp",
+  "bytes": 122706,
+  "format": "webp",
+  "sha256": "8cb6788be0b75a9c7df374a76899e59e64fccc7e466467858154d22132e73ced",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          976,
+          511
+        ],
+        "margins": [
+          46,
+          46,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8348294434470377
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          71,
+          971,
+          480
+        ],
+        "margins": [
+          77,
+          71,
+          53,
+          77
+        ],
+        "occupancy": [
+          0.873046875,
+          0.7342908438061041
+        ],
+        "centerOffset": [
+          12.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          72,
+          971,
+          479
+        ],
+        "margins": [
+          77,
+          72,
+          53,
+          78
+        ],
+        "occupancy": [
+          0.873046875,
+          0.7307001795332136
+        ],
+        "centerOffset": [
+          12.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 178,
+    "enclosedTransparent": 1895,
+    "faint": 6155,
+    "possibleMatte": 3115
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2614,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:39.267388+00:00"
+}

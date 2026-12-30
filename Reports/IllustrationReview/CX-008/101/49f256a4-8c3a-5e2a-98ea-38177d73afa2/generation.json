@@ -1,0 +1,77 @@
+{
+  "speciesId": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+      "sha256": "b7778310e5bc30df3d1bc8413800c911cc4b914948fc4cf6fb6a4918117fd6ac"
+    }
+  ],
+  "evidence": [
+    "SeaLifeBase:SpecCode:2797",
+    "inaturalist:photo:106409164"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nTrace shell sculpture or spine roots with localized highlights. No fish skin.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nStrombus pugilis (Florida fighting conch), 49f256a4-8c3a-5e2a-98ea-38177d73afa2. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living mollusk of the family Strombidae (conchs), recorded from the Atlantic Ocean. Reaches about 11.2 cm disc length. Recorded at depths of 0–183 m.\n\nG — Biology\nadult. Single dextral fighting conch shell, spire uppermost, aperture facing viewer on right. Cream stepped pointed spire with small shoulder nodes above broad tawny orange and cream streaked body whorl. Flared pale orange thick outer lip, darker orange inner opening, narrow projecting anterior canal. No hand. \nCompare against verify whorl direction. Prevent wrong chirality and mirror copies. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nsquare, oblique, aperture toward viewer, resting. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "eda74fda0c193b670f471a212680e881c228e75eb5a0fd748f293be2ab1887e8",
+  "appearanceSHA256": "0c00e5e952b33ecb6e73f4a0cc6316470e78f48db69cd1f71323a9e72ba9e2c2",
+  "identitySHA256": "5d79a7495422db9329f9c696d791a5eae0d5c4875857c1b91ff5f0d8f5d8f124",
+  "promptSHA256": "7f37f13a8effb8b90034ef911d4605532cce6a16de047d1e0f074bfc7bb6d8b4",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "limited_description: Only one distinguishing feature: Colours: orange, white and yellow."
+  ],
+  "study": {
+    "speciesId": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+    "scientificName": "Strombus pugilis",
+    "commonName": "Florida fighting conch",
+    "group": "shell",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Single dextral fighting conch shell, spire uppermost, aperture facing viewer on right. Cream stepped pointed spire with small shoulder nodes above broad tawny orange and cream streaked body whorl. Flared pale orange thick outer lip, darker orange inner opening, narrow projecting anterior canal. No hand. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "SeaLifeBase:SpecCode:2797",
+      "inaturalist:photo:106409164"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+      "sha256": "b7778310e5bc30df3d1bc8413800c911cc4b914948fc4cf6fb6a4918117fd6ac",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shell"
+    }
+  },
+  "group": "shell",
+  "variant": "adult",
+  "view": "oblique",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/49f256a4-8c3a-5e2a-98ea-38177d73afa2-inat-106409164.jpg",
+  "photoSHA256": "5730e5d148fc789558e33ee03f0e44ef0ae109af7aa8a10d43069cf1b437b720",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/101/49f256a4-8c3a-5e2a-98ea-38177d73afa2/native.png",
+    "sha256": "8d49abbbe308d3725984c0c865cbd9038c955a687d36ce9b7137203f35daffa2"
+  }
+}

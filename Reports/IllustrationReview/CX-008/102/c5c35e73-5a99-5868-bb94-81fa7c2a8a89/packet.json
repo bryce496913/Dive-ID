@@ -1,0 +1,95 @@
+{
+  "speciesId": "c5c35e73-5a99-5868-bb94-81fa7c2a8a89",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5425",
+    "inaturalist:photo:57186472"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nArothron hispidus (White-spotted puffer), c5c35e73-5a99-5868-bb94-81fa7c2a8a89. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Tetraodontidae (puffers), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 50 cm total length. Recorded at depths of 1–50 m.\n\nG — Biology\nadult. Uninflated olive brown puffer with many small white spots, curved white lines radiating around eye and horizontal white striping on lower sides above white belly. Small translucent pectoral, short opposed rear fins and rounded spotted tail. No pelvic fins. Dorsal fin: 10–11 soft rays. Anal fin: 10–11 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "465af7293c5c93a59ca8e61b4fd3c724679c17ac39bedc38c89c29106c9e5de3",
+  "appearanceSHA256": "c613fa7cee29ff421d69bd873f60c1d3c93e19901662dc39404220a8133abd43",
+  "identitySHA256": "f31cf5c0dfd66cab809f990b44c8d4a8591800ea5b30035e5162daf7a06aacfa",
+  "promptSHA256": "399f9c0474f01730bd084925a1683285de1bba0c36c315fd88da47ee9be3fd7a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "c5c35e73-5a99-5868-bb94-81fa7c2a8a89",
+    "scientificName": "Arothron hispidus",
+    "commonName": "White-spotted puffer",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Uninflated olive brown puffer with many small white spots, curved white lines radiating around eye and horizontal white striping on lower sides above white belly. Small translucent pectoral, short opposed rear fins and rounded spotted tail. No pelvic fins. Dorsal fin: 10–11 soft rays. Anal fin: 10–11 soft rays",
+    "reviewEvidence": "Source confirms rounded caudal and white spots and stripes. Translated observations confirm white belly and spotted tail. Retain curved lines around face.",
+    "evidence": [
+      "FishBase:SpecCode:5425",
+      "inaturalist:photo:57186472"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "priorHold": "Frontal view hides flank markings and posterior fins. inaturalist:photo:57186472",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5425",
+        "lineSHA256": "abc13f97078009215e67b36356c2e8ae9024962e7a487dd369ee98aae26d56ef"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:77",
+        "lineSHA256": "4683eb586f9f90b738c6d8c2355dee256ebdce97d806a0d973127e193200148c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:White-spotted puffer",
+        "lineSHA256": "1e17b351fda1ec5f8c7f4b32bbedd73f23f6ae5156d051a8b017c69d8c47dcb4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Weißflecken-Kugelfisch, fr:Arothron hispidus, es:Arothron hispidus, it:Arothron hispidus",
+        "lineSHA256": "f92eadb4c4082ed2bc5f1996c86f5ce2a699c8532a0ac8f83f29de4aff9f1f22"
+      }
+    ]
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/c5c35e73-5a99-5868-bb94-81fa7c2a8a89-inat-57186472.jpg",
+  "photoSHA256": "6d345150e770f0c79c30e0090c99749d93b040507b9864496f6c193754bd9c41",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

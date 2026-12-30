@@ -1,0 +1,75 @@
+{
+  "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1756",
+    "inaturalist:photo:589511501"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPagrus pagrus (Red porgy), c5778e84-1e47-51ec-91e3-550e5e4d97c5. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Sparidae (porgies), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 91 cm total length. Recorded at depths of 0–250 m.\n\nG — Biology\nadult. Robust oval porgy with large round eye, short blunt snout, warm pink orange upper sides, silver pale underside and subtle pale vertical blotches. Continuous spiny dorsal with translucent rear, pointed pale pectoral and forked rose tail with darker edges and light tips. \nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "8d703134b4fef98e257b633bcf6c9194d090eae8660fb6b719da6d03e28ba68e",
+  "appearanceSHA256": "6d510f82f8bfe0a5df15f65887b39546a0ef589e442861ebea26762be443b965",
+  "identitySHA256": "24c43580cd427397458728c1404a847d4edf31a66bee09c3550c286e47eb5fc2",
+  "promptSHA256": "f88053166f11542cab448dbb40d9be86377da7bd497737d0f4df7e38e00d6c62",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: found in seagrass."
+  ],
+  "study": {
+    "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "scientificName": "Pagrus pagrus",
+    "commonName": "Red porgy",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Robust oval porgy with large round eye, short blunt snout, warm pink orange upper sides, silver pale underside and subtle pale vertical blotches. Continuous spiny dorsal with translucent rear, pointed pale pectoral and forked rose tail with darker edges and light tips. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:1756",
+      "inaturalist:photo:589511501"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    }
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/c5778e84-1e47-51ec-91e3-550e5e4d97c5-inat-589511501.jpg",
+  "photoSHA256": "8deabd66721dd7759dd58020ba635580e4fa586c3351c525823ca0d2c1c1cd42",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4bdc0cb2-1385-5609-80f7-0167b290676b",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4bdc0cb2-1385-5609-80f7-0167b290676b",
+    "assetID": "illus:4bdc0cb2-1385-5609-80f7-0167b290676b:adult:lateral",
+    "scientificName": "Rudarius minutus",
+    "commonName": "Minute leatherjacket",
+    "master": "Reports/IllustrationReview/CX-008/091/4bdc0cb2-1385-5609-80f7-0167b290676b/native.png",
+    "nativeSHA256": "ac77ffe34d65c9d30348b42a14072d77ecc36513795a3c82f30c2add5b14da19",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Rosettes present. Pectoral indistinct, secondary spine placement suspect. Hold for review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/4bdc0cb2-1385-5609-80f7-0167b290676b/generation.json",
+    "generationSHA256": "c2ebe0c3c94d4fab6b2160b243f4edaf7189a3049eeb26d7d144ebf736730dc2",
+    "origin": "Reports/IllustrationReview/CX-008/091/4bdc0cb2-1385-5609-80f7-0167b290676b/generation.json",
+    "originSHA256": "c2ebe0c3c94d4fab6b2160b243f4edaf7189a3049eeb26d7d144ebf736730dc2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fd80b85162a5cbe71c654e459e610c7c80cbd4e3f0b79e4e708a5e2b9808e3fc",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1730,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 570,
+  "path": "display/4bdc0cb2-1385-5609-80f7-0167b290676b-illus-adult-lateral-r1.webp",
+  "bytes": 131714,
+  "format": "webp",
+  "sha256": "fd41bf53a4928a2239946f1294f9f4e3818624f73bc4eea1b48d826df788d02c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          974,
+          524
+        ],
+        "margins": [
+          46,
+          46,
+          50,
+          46
+        ],
+        "occupancy": [
+          0.90625,
+          0.8385964912280702
+        ],
+        "centerOffset": [
+          -2.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          94,
+          53,
+          959,
+          514
+        ],
+        "margins": [
+          94,
+          53,
+          65,
+          56
+        ],
+        "occupancy": [
+          0.8447265625,
+          0.8087719298245614
+        ],
+        "centerOffset": [
+          14.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          54,
+          958,
+          513
+        ],
+        "margins": [
+          95,
+          54,
+          66,
+          57
+        ],
+        "occupancy": [
+          0.8427734375,
+          0.8052631578947368
+        ],
+        "centerOffset": [
+          14.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 295,
+    "outsideLargest": 1548,
+    "enclosedTransparent": 1528,
+    "faint": 11077,
+    "possibleMatte": 6617
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4153,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:41.490897+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "assetID": "illus:c5778e84-1e47-51ec-91e3-550e5e4d97c5:adult:lateral",
+    "scientificName": "Pagrus pagrus",
+    "commonName": "Red porgy",
+    "master": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/native.png",
+    "nativeSHA256": "3f1fe234244058c5eb7a77dd43d39a3beb4bafc4671365396a1e2e8edd8b1555",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check colour phase and contrast of bars against live adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+    "generationSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e",
+    "origin": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+    "originSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "623939f1a2d8f328835a76eb1512c805500361f3e1655dd613f9fe247d1feab2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/c5778e84-1e47-51ec-91e3-550e5e4d97c5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12512,
+  "format": "webp",
+  "sha256": "4f642875f1543ea7216b05a64bc76f3f81f4c213eb557028f88dc91aeba2e9ec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          246,
+          127
+        ],
+        "margins": [
+          16,
+          12,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          18,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          243,
+          125
+        ],
+        "margins": [
+          19,
+          15,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 26,
+    "enclosedTransparent": 474,
+    "faint": 741,
+    "possibleMatte": 213
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1889,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:35:01.712434+00:00"
+}

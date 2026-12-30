@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "697e7945-2085-50d5-971a-91add36181c7",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "697e7945-2085-50d5-971a-91add36181c7",
+    "assetID": "illus:697e7945-2085-50d5-971a-91add36181c7:adult:lateral",
+    "scientificName": "Acanthocybium solandri",
+    "commonName": "Wahoo",
+    "master": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/native.png",
+    "nativeSHA256": "6c7b0c67797ad4e99e905bac514820963ddf95135b4822f13d31fd45bde4aea4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check finlet count, pelvic visibility and dorsal height."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/generation.json",
+    "generationSHA256": "b86ab530aa18d3fe8e499abcb8fd49761a47bee81a6c74704a90049e17b6d4a6",
+    "origin": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/generation.json",
+    "originSHA256": "b86ab530aa18d3fe8e499abcb8fd49761a47bee81a6c74704a90049e17b6d4a6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cdd7d5e0af6deb71bb875e4b51f2f59c453304a65a313c51ac434ac100275f65",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      2161,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/697e7945-2085-50d5-971a-91add36181c7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7982,
+  "format": "webp",
+  "sha256": "cba26f8cd8a633e23d98b16ef11c21d7e07e38942d5d00a9b9dcd0299acd8be4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          23,
+          246,
+          82
+        ],
+        "margins": [
+          12,
+          23,
+          10,
+          17
+        ],
+        "occupancy": [
+          0.9140625,
+          0.5959595959595959
+        ],
+        "centerOffset": [
+          1.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          25,
+          244,
+          76
+        ],
+        "margins": [
+          14,
+          25,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.8984375,
+          0.5151515151515151
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          25,
+          243,
+          75
+        ],
+        "margins": [
+          15,
+          25,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.890625,
+          0.5050505050505051
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 78,
+    "enclosedTransparent": 252,
+    "faint": 584,
+    "possibleMatte": 149
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2804,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:37.350226+00:00"
+}

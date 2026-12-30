@@ -6,7 +6,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Caranx papuensis | — | — | Murky profile masks cheek and brass spotting. Confirm Atlantic range. inaturalist:photo:334208109
+Caranx papuensis | — | — | Reconcile changed identity or appearance. Murky profile masks cheek and brass spotting. Confirm Atlantic range. inaturalist:photo:334208109
 Caranx rhonchus | — | — | Substrate hides lateral marks and tail base. Need unobstructed scad. inaturalist:photo:222825891
 Caranx senegallus | — | — | Glare on held specimen obscures opercular spot and lateral line. inaturalist:photo:350302246
 Caranx sexfasciatus | — | — | Overlapping school. Need clear eye, fin edge and tail colour. inaturalist:photo:10940024
@@ -22,7 +22,7 @@ Elagatis bipinnulata | — | — | Oblique underside hides blue and yellow strip
 Ferdauia ferdau | — | — | Barred jellyfish associate. Verify adult markings before use. inaturalist:photo:391406212
 Ferdauia orthogrammus | — | — | Blue cast masks flank spots and cheek. Seek brighter profile. inaturalist:photo:519846898
 [Flavocaranx bajad](e0b70fdd-5f3e-5aa0-b540-649c39e4b34d/) | 1 | [master](e0b70fdd-5f3e-5aa0-b540-649c39e4b34d/native.png) · [display](exports/contract/e0b70fdd-5f3e-5aa0-b540-649c39e4b34d/903205c26064b345/display/e0b70fdd-5f3e-5aa0-b540-649c39e4b34d-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/e0b70fdd-5f3e-5aa0-b540-649c39e4b34d/546135a4f4b315a7/thumbnails/e0b70fdd-5f3e-5aa0-b540-649c39e4b34d-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check spot density and saturation in golden colour phase.
-Gnathanodon speciosus | — | — | Diver dominates with tiny barred juveniles. Verify adult fork versus truncate entry. inaturalist:photo:2510082
+Gnathanodon speciosus | — | — | Reconcile changed identity or appearance. Diver dominates with tiny barred juveniles. Verify adult fork versus truncate entry. inaturalist:photo:2510082
 Kaiwarinus equula | — | — | Small barred specimen on scale. Need mature unbarred or confirmed adult evidence. inaturalist:photo:594879352
 Megalaspis cordyla | — | — | Overlapping smaller fish masks underside and finlets. inaturalist:photo:264023012
 [Naucrates ductor](1f412c7c-6a08-5d6d-8daa-372a2d8ca46b/) | 1 | [master](1f412c7c-6a08-5d6d-8daa-372a2d8ca46b/native.png) · [display](exports/contract/1f412c7c-6a08-5d6d-8daa-372a2d8ca46b/00093c242211a141/display/1f412c7c-6a08-5d6d-8daa-372a2d8ca46b-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/1f412c7c-6a08-5d6d-8daa-372a2d8ca46b/deecc4799d6c8104/thumbnails/1f412c7c-6a08-5d6d-8daa-372a2d8ca46b-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check head bar placement, soft dorsal height and fin spine separation.

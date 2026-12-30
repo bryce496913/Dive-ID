@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3a6b247d-90fb-59d9-b92b-efb0f82d80c2",
+    "assetID": "illus:3a6b247d-90fb-59d9-b92b-efb0f82d80c2:adult:lateral",
+    "scientificName": "Sebastapistes coniorta",
+    "commonName": "Humpback nohu",
+    "master": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/native.png",
+    "nativeSHA256": "043c4197fac0c46f60189aa4b0c4fa4b3e09f35802194af0e63983d831a7a43c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check raised spines versus folded reference and coarse patches."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+    "generationSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6",
+    "origin": "Reports/IllustrationReview/CX-008/098/3a6b247d-90fb-59d9-b92b-efb0f82d80c2/generation.json",
+    "originSHA256": "8c68869d2d20034d83fdcd0802128934b58b17cb7936f6ef71bc7e65b00efdc6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "724021f86e5220dd7264b6398b29ced904287220b7078f0de82e4886767140dd",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      2,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/3a6b247d-90fb-59d9-b92b-efb0f82d80c2-illus-adult-lateral-r1.webp",
+  "bytes": 163504,
+  "format": "webp",
+  "sha256": "b52f71aa8f7a78fd0170be82829b873ab781487a5f065a023f3561d1afd99f28",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          515
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8360071301247772
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          94,
+          49,
+          938,
+          511
+        ],
+        "margins": [
+          94,
+          49,
+          86,
+          50
+        ],
+        "occupancy": [
+          0.82421875,
+          0.8235294117647058
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          50,
+          937,
+          510
+        ],
+        "margins": [
+          95,
+          50,
+          87,
+          51
+        ],
+        "occupancy": [
+          0.822265625,
+          0.8199643493761141
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 290,
+    "outsideLargest": 1094,
+    "enclosedTransparent": 2559,
+    "faint": 10462,
+    "possibleMatte": 3198
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.256,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:18.699484+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2f47ad01-da7c-58af-afd8-983b8733a0af",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2f47ad01-da7c-58af-afd8-983b8733a0af",
+    "assetID": "illus:2f47ad01-da7c-58af-afd8-983b8733a0af:adult:lateral",
+    "scientificName": "Paraluteres prionurus",
+    "commonName": "False puffer",
+    "master": "Reports/IllustrationReview/CX-008/090/2f47ad01-da7c-58af-afd8-983b8733a0af/native.png",
+    "nativeSHA256": "0a46c49b1ee584c2b82d5ce33fcdf0b33be104b9d567df32cee69ce60b0465bf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mimic pattern present. Check body depth and saddle boundaries."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/2f47ad01-da7c-58af-afd8-983b8733a0af/generation.json",
+    "generationSHA256": "962483e08d2730377061aa5cddd57a1f3da6e6422f4988c67fa92cb98ec1fb6d",
+    "origin": "Reports/IllustrationReview/CX-008/090/2f47ad01-da7c-58af-afd8-983b8733a0af/generation.json",
+    "originSHA256": "962483e08d2730377061aa5cddd57a1f3da6e6422f4988c67fa92cb98ec1fb6d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e116108ee3e14e6f78d1ac13c27e23f997784bdf452bdd588baeab587a2e69cb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/2f47ad01-da7c-58af-afd8-983b8733a0af-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11638,
+  "format": "webp",
+  "sha256": "a021a1e320c9426c15a1d7083c63ec748ac34dc3a388969d65ab0f9cd6f58c93",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          17,
+          240,
+          126
+        ],
+        "margins": [
+          18,
+          17,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          19,
+          238,
+          120
+        ],
+        "margins": [
+          20,
+          19,
+          18,
+          20
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          20,
+          238,
+          119
+        ],
+        "margins": [
+          21,
+          20,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7071428571428572
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 51,
+    "enclosedTransparent": 403,
+    "faint": 602,
+    "possibleMatte": 163
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3799,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:38.684110+00:00"
+}

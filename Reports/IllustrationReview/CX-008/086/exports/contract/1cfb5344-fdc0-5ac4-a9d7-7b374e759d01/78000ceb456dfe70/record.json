@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1cfb5344-fdc0-5ac4-a9d7-7b374e759d01",
+    "variant": "adult",
+    "group": "holothurian",
+    "view": "oblique",
+    "revision": 1,
+    "id": "1cfb5344-fdc0-5ac4-a9d7-7b374e759d01",
+    "assetID": "illus:1cfb5344-fdc0-5ac4-a9d7-7b374e759d01:adult:oblique",
+    "scientificName": "Holothuria edulis",
+    "commonName": "Pinkfish",
+    "master": "Reports/IllustrationReview/CX-008/086/1cfb5344-fdc0-5ac4-a9d7-7b374e759d01/native.png",
+    "nativeSHA256": "967277daf1488d7a36de92d95129e7aa692bc8262c62ad9fe0fac0f9471ef220",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check length, bend and dorsal texture."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/1cfb5344-fdc0-5ac4-a9d7-7b374e759d01/generation.json",
+    "generationSHA256": "f14870124d9a442ce681478f5a26ce30ecfb5b6ae5a90e9dc19e143dbf844eef",
+    "origin": "Reports/IllustrationReview/CX-008/086/1cfb5344-fdc0-5ac4-a9d7-7b374e759d01/generation.json",
+    "originSHA256": "f14870124d9a442ce681478f5a26ce30ecfb5b6ae5a90e9dc19e143dbf844eef"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "78000ceb456dfe70a151d77c26c49a2f5f89052b18e85d9e782edb0d8216297d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      26,
+      30,
+      1927,
+      771
+    ],
+    "pad": 94
+  },
+  "width": 1024,
+  "height": 455,
+  "path": "display/1cfb5344-fdc0-5ac4-a9d7-7b374e759d01-illus-adult-oblique-r1.webp",
+  "bytes": 112334,
+  "format": "webp",
+  "sha256": "462e004ca43d97108d8a9bad6629b8dc16b2db4f8b0b9d55ce7f1a31dd92339c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          45,
+          979,
+          408
+        ],
+        "margins": [
+          45,
+          45,
+          45,
+          47
+        ],
+        "occupancy": [
+          0.912109375,
+          0.7978021978021979
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          47,
+          977,
+          406
+        ],
+        "margins": [
+          47,
+          47,
+          47,
+          49
+        ],
+        "occupancy": [
+          0.908203125,
+          0.789010989010989
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          48,
+          976,
+          406
+        ],
+        "margins": [
+          48,
+          48,
+          48,
+          49
+        ],
+        "occupancy": [
+          0.90625,
+          0.7868131868131868
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 4,
+    "enclosedTransparent": 1858,
+    "faint": 3194,
+    "possibleMatte": 711
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2147,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:57.456722+00:00"
+}

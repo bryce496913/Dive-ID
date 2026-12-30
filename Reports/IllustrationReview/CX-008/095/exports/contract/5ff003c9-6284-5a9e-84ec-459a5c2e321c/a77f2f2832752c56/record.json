@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5ff003c9-6284-5a9e-84ec-459a5c2e321c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5ff003c9-6284-5a9e-84ec-459a5c2e321c",
+    "assetID": "illus:5ff003c9-6284-5a9e-84ec-459a5c2e321c:adult:lateral",
+    "scientificName": "Manonichthys paranox",
+    "commonName": "Midnight dottyback",
+    "master": "Reports/IllustrationReview/CX-008/095/5ff003c9-6284-5a9e-84ec-459a5c2e321c/native.png",
+    "nativeSHA256": "96dbc004f6eada0c247428734cbeac7eb678e4803a17e02208b18fb73a407de1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic visibility and colour under neutral light."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/5ff003c9-6284-5a9e-84ec-459a5c2e321c/generation.json",
+    "generationSHA256": "fd7963e200e34547355c22e0a4046217ae06a9d60822fa6d311a7baba3b6caf6",
+    "origin": "Reports/IllustrationReview/CX-008/095/5ff003c9-6284-5a9e-84ec-459a5c2e321c/generation.json",
+    "originSHA256": "fd7963e200e34547355c22e0a4046217ae06a9d60822fa6d311a7baba3b6caf6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a77f2f2832752c56d4dac7020e2d7f36ef9af3ef200110027a185a083837d0b1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1755,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5ff003c9-6284-5a9e-84ec-459a5c2e321c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8518,
+  "format": "webp",
+  "sha256": "703005e78fdde9edeb74558199b90cc3979226fcd90e9ad9f6d578204c6f29d9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          13,
+          244,
+          126
+        ],
+        "margins": [
+          14,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          19,
+          242,
+          116
+        ],
+        "margins": [
+          16,
+          19,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6928571428571428
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          242,
+          115
+        ],
+        "margins": [
+          17,
+          20,
+          14,
+          25
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6785714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 21,
+    "outsideLargest": 55,
+    "enclosedTransparent": 404,
+    "faint": 623,
+    "possibleMatte": 166
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9191,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:29.879391+00:00"
+}

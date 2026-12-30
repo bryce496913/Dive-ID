@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "616132ba-37f1-58d2-b175-fce0a0be31cb",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "616132ba-37f1-58d2-b175-fce0a0be31cb",
+    "assetID": "illus:616132ba-37f1-58d2-b175-fce0a0be31cb:adult:lateral",
+    "scientificName": "Pagellus erythrinus",
+    "commonName": "Common pandora",
+    "master": "Reports/IllustrationReview/CX-008/100/616132ba-37f1-58d2-b175-fce0a0be31cb/native.png",
+    "nativeSHA256": "e8e5abcf8a85cf1617015ae45a4ad8a3524d212585f72fd5d55260a50b1a651f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm snout angle and extended pectoral length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/616132ba-37f1-58d2-b175-fce0a0be31cb/generation.json",
+    "generationSHA256": "d7568cdc54a59564220233f032fe6cf4faff0cae79c59172a9100158098b3c36",
+    "origin": "Reports/IllustrationReview/CX-008/100/616132ba-37f1-58d2-b175-fce0a0be31cb/generation.json",
+    "originSHA256": "d7568cdc54a59564220233f032fe6cf4faff0cae79c59172a9100158098b3c36"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6350e84f6c719a56b42a5dff75131392a7952923fc58d54b8619274a90af1e9e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/616132ba-37f1-58d2-b175-fce0a0be31cb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12246,
+  "format": "webp",
+  "sha256": "972c0d4f9b05e7b95aac71c9a0c4a084dd186d5d224a5c8da160019230941b9c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          246,
+          128
+        ],
+        "margins": [
+          14,
+          11,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          17,
+          244,
+          126
+        ],
+        "margins": [
+          16,
+          17,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          18,
+          243,
+          125
+        ],
+        "margins": [
+          16,
+          18,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 61,
+    "outsideLargest": 221,
+    "enclosedTransparent": 470,
+    "faint": 1026,
+    "possibleMatte": 418
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9603,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:35:01.159449+00:00"
+}

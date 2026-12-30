@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1",
+    "assetID": "illus:ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1:adult:lateral",
+    "scientificName": "Siganus stellatus",
+    "commonName": "Brown-spotted spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1/native.png",
+    "nativeSHA256": "4502ef5783a128ff93deb879202ea8e74b0cb1f35ba4f4f7cdacafd41897e387",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saddle extent, spine count and tail streamers."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1/generation.json",
+    "generationSHA256": "d35320d338cd10170b2bd1b327aa189ef7ea8257ab1706f665039e81d342ccc9",
+    "origin": "Reports/IllustrationReview/CX-008/099/ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1/generation.json",
+    "originSHA256": "d35320d338cd10170b2bd1b327aa189ef7ea8257ab1706f665039e81d342ccc9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "784dd708575a2a414a3e719dc55632159dd0003fc570670d137d1e245c9c7fb5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/ae7053e2-0c00-5ec8-b8fc-3dbd0054f0a1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15802,
+  "format": "webp",
+  "sha256": "089e43440033d5504a5947ff856de53b722f6d75a243038363f974daf9cd17f1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          244,
+          129
+        ],
+        "margins": [
+          18,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          14,
+          242,
+          127
+        ],
+        "margins": [
+          21,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          15,
+          241,
+          126
+        ],
+        "margins": [
+          21,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 39,
+    "outsideLargest": 75,
+    "enclosedTransparent": 493,
+    "faint": 807,
+    "possibleMatte": 306
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9318,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:35:02.346204+00:00"
+}

@@ -25,7 +25,7 @@ Pteragogus enneacanthus | — | — | Tail cropped from spotted and lined specim
 Pteragogus guttatus | — | — | Camouflaged among reef with obscured tail. Need clear outline. inaturalist:photo:65637427
 Pteragogus pelycus | — | — | Dim soft view hides cheek markings and brown fin margins. inaturalist:photo:269359514
 Scarus coelestinus | — | — | Dark silhouette cannot establish blue lines or teeth. inaturalist:photo:546607633
-Scarus coeruleus | — | — | Hands obscure pelvic area. Check anal spine count R18 and adult blue phase. inaturalist:photo:565554931
+Scarus coeruleus | — | — | Reconcile changed identity or appearance. Hands obscure pelvic area. Check anal spine count R18 and adult blue phase. inaturalist:photo:565554931
 Scarus dimidiatus | — | — | Distant brown phase. Need clearer bars and beak. inaturalist:photo:708754150
 [Scarus festivus](17ac75e3-9f5b-5840-9208-d0cee6f567c9/) | 1 | [master](17ac75e3-9f5b-5840-9208-d0cee6f567c9/native.png) · [display](exports/contract/17ac75e3-9f5b-5840-9208-d0cee6f567c9/0c69690055779e8c/display/17ac75e3-9f5b-5840-9208-d0cee6f567c9-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/17ac75e3-9f5b-5840-9208-d0cee6f567c9/6992aa66ba309213/thumbnails/17ac75e3-9f5b-5840-9208-d0cee6f567c9-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check body depth, caudal indentation and beak profile.
 Scarus flavipectoralis | — | — | Overhead view amid branches obscures yellow pectoral and beak profile. inaturalist:photo:352556883

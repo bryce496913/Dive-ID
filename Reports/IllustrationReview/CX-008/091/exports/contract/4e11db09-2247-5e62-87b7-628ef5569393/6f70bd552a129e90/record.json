@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4e11db09-2247-5e62-87b7-628ef5569393",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4e11db09-2247-5e62-87b7-628ef5569393",
+    "assetID": "illus:4e11db09-2247-5e62-87b7-628ef5569393:adult:lateral",
+    "scientificName": "Moolgarda crenilabis",
+    "commonName": "Fringelip mullet",
+    "master": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/native.png",
+    "nativeSHA256": "a496598cc75b816bb30cb68fa3e77ec0e2e4f29887e411f8f1d0293405be79b1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail and spot clear. Check lip detail and scale counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/generation.json",
+    "generationSHA256": "dc9b51b4a6b19213304b41ca5a3118b8ab7295da46e9d28f9c21ee0fd26fdef7",
+    "origin": "Reports/IllustrationReview/CX-008/091/4e11db09-2247-5e62-87b7-628ef5569393/generation.json",
+    "originSHA256": "dc9b51b4a6b19213304b41ca5a3118b8ab7295da46e9d28f9c21ee0fd26fdef7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6f70bd552a129e908dc4e9067ab3069b10908d2580012e2b9e1138dc66557ece",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      39,
+      0,
+      2144,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 103,
+  "path": "thumbnails/4e11db09-2247-5e62-87b7-628ef5569393-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8986,
+  "format": "webp",
+  "sha256": "28991f9b84f72d084af1623f316e43d8a58994a94abd9a782a91adcc242e6f6a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          246,
+          92
+        ],
+        "margins": [
+          9,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.92578125,
+          0.7961165048543689
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          12,
+          244,
+          90
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.7572815533980582
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          243,
+          89
+        ],
+        "margins": [
+          12,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7378640776699029
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 14,
+    "enclosedTransparent": 421,
+    "faint": 651,
+    "possibleMatte": 190
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9723,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:42.122113+00:00"
+}

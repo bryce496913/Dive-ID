@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3be85af1-64f9-5129-9ea2-cc52b669e3a8",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3be85af1-64f9-5129-9ea2-cc52b669e3a8",
+    "assetID": "illus:3be85af1-64f9-5129-9ea2-cc52b669e3a8:adult:lateral",
+    "scientificName": "Arothron reticularis",
+    "commonName": "Reticulated pufferfish",
+    "master": "Reports/IllustrationReview/CX-008/102/3be85af1-64f9-5129-9ea2-cc52b669e3a8/native.png",
+    "nativeSHA256": "ab342be04be2130ad471332f618be4553da70affefa24f620b0b3d6bb4903e13",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check reticulation size and distinction from white-spotted puffer."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/3be85af1-64f9-5129-9ea2-cc52b669e3a8/generation.json",
+    "generationSHA256": "35306e1d9619cf7695f04ddedf66c209002df6d2d7e5280758a4a33d70620a22",
+    "origin": "Reports/IllustrationReview/CX-008/102/3be85af1-64f9-5129-9ea2-cc52b669e3a8/generation.json",
+    "originSHA256": "35306e1d9619cf7695f04ddedf66c209002df6d2d7e5280758a4a33d70620a22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3f78e0622cfc18569faa021aa4b81763de032934c7e2ba774ec48587c34de8eb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/3be85af1-64f9-5129-9ea2-cc52b669e3a8-illus-adult-lateral-r1.webp",
+  "bytes": 116120,
+  "format": "webp",
+  "sha256": "0b070c14544cd4e8b763299ecf3e40268efc1293e43d5a92c4a57ab45963a61a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          76,
+          109,
+          968,
+          441
+        ],
+        "margins": [
+          76,
+          109,
+          56,
+          121
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5907473309608541
+        ],
+        "centerOffset": [
+          10.0,
+          -6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          110,
+          967,
+          441
+        ],
+        "margins": [
+          77,
+          110,
+          57,
+          121
+        ],
+        "occupancy": [
+          0.869140625,
+          0.5889679715302492
+        ],
+        "centerOffset": [
+          10.0,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 345,
+    "outsideLargest": 1654,
+    "enclosedTransparent": 1961,
+    "faint": 8378,
+    "possibleMatte": 4745
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.242,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:39.570766+00:00"
+}

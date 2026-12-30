@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f926af9f-5402-560b-92f3-7e9e4fe9b6ae",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f926af9f-5402-560b-92f3-7e9e4fe9b6ae",
+    "assetID": "illus:f926af9f-5402-560b-92f3-7e9e4fe9b6ae:adult:lateral",
+    "scientificName": "Lactophrys trigonus",
+    "commonName": "Buffalo trunkfish",
+    "master": "Reports/IllustrationReview/CX-008/092/f926af9f-5402-560b-92f3-7e9e4fe9b6ae/native.png",
+    "nativeSHA256": "dbc63a285991f22a00909848773df4261b7e995a867fa430fd1265462b25efac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Upper spots clear. Review rounded belly versus angular carapace and caudal proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/092/f926af9f-5402-560b-92f3-7e9e4fe9b6ae/generation.json",
+    "generationSHA256": "13eb5b2f0a9db2ede7dc69c2699da961ecd1fd3d6bcd34976275c68081ebd8ee",
+    "origin": "Reports/IllustrationReview/CX-008/092/f926af9f-5402-560b-92f3-7e9e4fe9b6ae/generation.json",
+    "originSHA256": "13eb5b2f0a9db2ede7dc69c2699da961ecd1fd3d6bcd34976275c68081ebd8ee"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "512d778eed19b3d232ffee1f620d02ae62657f09e36a94c05f34eb9cc45f8d16",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f926af9f-5402-560b-92f3-7e9e4fe9b6ae-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12754,
+  "format": "webp",
+  "sha256": "10d4232bfe79d3999d2d9a6ee572a74dfe305e8dbee649196dc88d7419aa833b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          244,
+          123
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.90625,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          242,
+          121
+        ],
+        "margins": [
+          14,
+          14,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.890625,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          241,
+          121
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.8828125,
+          0.762589928057554
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 11,
+    "enclosedTransparent": 493,
+    "faint": 664,
+    "possibleMatte": 101
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0849,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:50:48.492470+00:00"
+}

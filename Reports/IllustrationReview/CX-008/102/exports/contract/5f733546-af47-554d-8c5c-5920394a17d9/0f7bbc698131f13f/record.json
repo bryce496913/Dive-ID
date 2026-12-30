@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5f733546-af47-554d-8c5c-5920394a17d9",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 2,
+    "id": "5f733546-af47-554d-8c5c-5920394a17d9",
+    "assetID": "illus:5f733546-af47-554d-8c5c-5920394a17d9:adult:lateral",
+    "scientificName": "Synodus foetens",
+    "commonName": "Inshore lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/102/5f733546-af47-554d-8c5c-5920394a17d9/r2/native.png",
+    "nativeSHA256": "a773e458fe1e2d94bbd7f323790dbbcae6eeec2d40d96d378f96cc787bdb7ca5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Haze removed. Pelvic fan appears too long and contiguous with anal fin. Hold for anatomy review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/5f733546-af47-554d-8c5c-5920394a17d9/r2/generation.json",
+    "generationSHA256": "ab717742c07992a73e866467a7820cc3fb3be4b4cff2725f6785839489ba1794",
+    "origin": "Reports/IllustrationReview/CX-008/102/5f733546-af47-554d-8c5c-5920394a17d9/r2/generation.json",
+    "originSHA256": "ab717742c07992a73e866467a7820cc3fb3be4b4cff2725f6785839489ba1794"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0f7bbc698131f13f9c519b1754face2653745c3a176e19a5c02e7c31fe9a8c90",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      32,
+      9,
+      2142,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 408,
+  "path": "display/5f733546-af47-554d-8c5c-5920394a17d9-illus-adult-lateral-r2.webp",
+  "bytes": 82162,
+  "format": "webp",
+  "sha256": "3d5b5bcd654fac2d8de650e97c911c16b9a37170b6aaea82b5a135d8f55d38c7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          44,
+          53,
+          979,
+          346
+        ],
+        "margins": [
+          44,
+          53,
+          45,
+          62
+        ],
+        "occupancy": [
+          0.9130859375,
+          0.7181372549019608
+        ],
+        "centerOffset": [
+          -0.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          47,
+          55,
+          977,
+          342
+        ],
+        "margins": [
+          47,
+          55,
+          47,
+          66
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7034313725490197
+        ],
+        "centerOffset": [
+          0.0,
+          -5.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          47,
+          56,
+          976,
+          341
+        ],
+        "margins": [
+          47,
+          56,
+          48,
+          67
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.6985294117647058
+        ],
+        "centerOffset": [
+          -0.5,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 31,
+    "enclosedTransparent": 1568,
+    "faint": 3516,
+    "possibleMatte": 1554
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7899,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:36.238516+00:00"
+}

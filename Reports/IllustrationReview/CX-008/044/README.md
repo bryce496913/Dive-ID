@@ -17,20 +17,20 @@ Scarus prasiognathos | — | — | Partly hidden among rocks. Need uninterrupted
 Scarus tricolor | — | — | Only mouth shown. Need lateral tricolour phase. inaturalist:photo:268483815
 Scarus xanthopleura | — | — | Cropped behind pectoral. Tail and posterior flank unknown. inaturalist:photo:256037966
 Scarus zelindae | — | — | Distant barred fish. Check phase and white anal margin. inaturalist:photo:8922622
-Sparisoma atomarium | — | — | Check anal II count and maturity of small striped individual. inaturalist:photo:238859274
+Sparisoma atomarium | — | — | Reconcile changed identity or appearance. Check anal II count and maturity of small striped individual. inaturalist:photo:238859274
 Sparisoma aurofrenatum | — | — | Deep short body with raised spiny dorsal. Check juvenile or different taxon against adult redband. inaturalist:photo:439077245
 Sparisoma axillare | — | — | Mottled fish under sediment cast. Black tail and yellow fins unresolved. inaturalist:photo:438088337
 Sparisoma chrysopterum | — | — | Cropped caudal and grey handled fish. Confirm red pelvic and saddle in water. inaturalist:photo:182925382
 [Sparisoma frondosum](f6c9e75d-7711-5355-97db-ea72936d19d6/) | 1 | [master](f6c9e75d-7711-5355-97db-ea72936d19d6/native.png) · [display](exports/contract/f6c9e75d-7711-5355-97db-ea72936d19d6/706ffe4e839bf396/display/f6c9e75d-7711-5355-97db-ea72936d19d6-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f6c9e75d-7711-5355-97db-ea72936d19d6/58dcca6f003a767a/thumbnails/f6c9e75d-7711-5355-97db-ea72936d19d6-illus-adult-lateral-r1-thumb.webp) | Pair passes · Patch placement consistent. Check depth of tail fork and red fin saturation.
 Sparisoma radians | — | — | Handled small specimen. Verify projecting teeth and black tail margin in mature individual. inaturalist:photo:668757504
 Sparisoma rubripinne | — | — | Distant shaded subject. Red fin extent unclear. inaturalist:photo:60795613
-Stethojulis interrupta | — | — | Check Atlantic range and stripe continuity against similar initial phases. inaturalist:photo:80787444
-Stethojulis strigiventer | — | — | Check Atlantic range and three stripe arrangement. Distant rock background. inaturalist:photo:281975525
+Stethojulis interrupta | — | — | Reconcile changed identity or appearance. Check Atlantic range and stripe continuity against similar initial phases. inaturalist:photo:80787444
+Stethojulis strigiventer | — | — | Reconcile changed identity or appearance. Check Atlantic range and three stripe arrangement. Distant rock background. inaturalist:photo:281975525
 [Suezichthys arquatus](771cc93f-09c9-5290-8874-2b250fc5315c/) | 1 | [master](771cc93f-09c9-5290-8874-2b250fc5315c/native.png) · [display](exports/contract/771cc93f-09c9-5290-8874-2b250fc5315c/8036ed6bbdc56121/display/771cc93f-09c9-5290-8874-2b250fc5315c-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/771cc93f-09c9-5290-8874-2b250fc5315c/16039e6301223ead/thumbnails/771cc93f-09c9-5290-8874-2b250fc5315c-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check blue pelvic tips, regular dot spacing and level of pale stripe relative to eye.
 [Suezichthys aylingi](0933c4a0-4250-5f3d-a562-a359ecbd0072/) | 1 | [master](0933c4a0-4250-5f3d-a562-a359ecbd0072/native.png) · [display](exports/contract/0933c4a0-4250-5f3d-a562-a359ecbd0072/bab827f2d29350de/display/0933c4a0-4250-5f3d-a562-a359ecbd0072-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/0933c4a0-4250-5f3d-a562-a359ecbd0072/356b899016c31d3e/thumbnails/0933c4a0-4250-5f3d-a562-a359ecbd0072-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · White streak prominent. Verify red phase maturity and width of translucent lower fins.
 Suezichthys cyanolaemus | — | — | Tiny subject. Need clear blue throat and stripe detail. inaturalist:photo:261605879
 Suezichthys gracilis | — | — | Oblique distant individual. Need intact fin margins and spot positions. inaturalist:photo:653195896
-Thalassoma amblycephalum | — | — | Check Atlantic range. Uniform green subject lacks resolvable head markings. inaturalist:photo:409513167
+Thalassoma amblycephalum | — | — | Reconcile changed identity or appearance. Check Atlantic range. Uniform green subject lacks resolvable head markings. inaturalist:photo:409513167
 
 [Margin and encoding flags](issues.jpg)
 

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57",
+    "assetID": "illus:3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57:adult:lateral",
+    "scientificName": "Siganus unimaculatus",
+    "commonName": "Blotched foxface",
+    "master": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/native.png",
+    "nativeSHA256": "8f6e019cafad3a32e2444cdf4f92873fdbc1a3cf4665ac2ca90b53cdba99bd8e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic visibility, spot position and tail fork."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/generation.json",
+    "generationSHA256": "e613bead072181304e2773a602f968a3e3c4e7ba07aa0ee5b2020f845cde0539",
+    "origin": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/generation.json",
+    "originSHA256": "e613bead072181304e2773a602f968a3e3c4e7ba07aa0ee5b2020f845cde0539"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d636aa8f2e8ac2c29536073ceacc4b94de60a55779b465e116a8abbd3edeb2a0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      37,
+      15,
+      1742,
+      871
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12916,
+  "format": "webp",
+  "sha256": "7336274db6a24638b821c5aba6450fb6e0c5099d9da0d907abd3605e166570e6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          9,
+          246,
+          130
+        ],
+        "margins": [
+          10,
+          9,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.8642857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          11,
+          244,
+          128
+        ],
+        "margins": [
+          12,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          12,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 8,
+    "enclosedTransparent": 543,
+    "faint": 807,
+    "possibleMatte": 69
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1028,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:10.001703+00:00"
+}

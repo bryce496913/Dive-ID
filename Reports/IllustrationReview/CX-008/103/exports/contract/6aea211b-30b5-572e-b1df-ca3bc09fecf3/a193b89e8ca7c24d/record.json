@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6aea211b-30b5-572e-b1df-ca3bc09fecf3",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6aea211b-30b5-572e-b1df-ca3bc09fecf3",
+    "assetID": "illus:6aea211b-30b5-572e-b1df-ca3bc09fecf3:adult:lateral",
+    "scientificName": "Canthigaster rivulata",
+    "commonName": "Brown-lined puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/native.png",
+    "nativeSHA256": "b2a9bfe851b1a802e21ad431314743492f4f2b6379030a8525576367f6da6dab",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe contrast and dark anal edging."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/generation.json",
+    "generationSHA256": "72817b350b30cc217ad819df314dd0574c51646feda0bf489fd7c3017b954601",
+    "origin": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/generation.json",
+    "originSHA256": "72817b350b30cc217ad819df314dd0574c51646feda0bf489fd7c3017b954601"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a193b89e8ca7c24d24aacfd16374a42b7926159113b1e41bc6a114f71edc5d93",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/6aea211b-30b5-572e-b1df-ca3bc09fecf3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10850,
+  "format": "webp",
+  "sha256": "c8fbe25c058d8825a62a764db1d717336022ac51e2c2a3ec341bd44989b22243",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          245,
+          121
+        ],
+        "margins": [
+          15,
+          12,
+          11,
+          19
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          17,
+          243,
+          119
+        ],
+        "margins": [
+          17,
+          17,
+          13,
+          21
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          2.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          18,
+          242,
+          118
+        ],
+        "margins": [
+          17,
+          18,
+          14,
+          22
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 75,
+    "enclosedTransparent": 378,
+    "faint": 635,
+    "possibleMatte": 132
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7833,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:56.387746+00:00"
+}

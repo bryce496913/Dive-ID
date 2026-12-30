@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3204dc75-c73b-5f39-af4c-78541c42e63a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "3204dc75-c73b-5f39-af4c-78541c42e63a",
+    "assetID": "illus:3204dc75-c73b-5f39-af4c-78541c42e63a:adult:lateral",
+    "scientificName": "Grammistes sexlineatus",
+    "commonName": "Goldenstriped soapfish",
+    "master": "Reports/IllustrationReview/CX-008/083/3204dc75-c73b-5f39-af4c-78541c42e63a/r2/native.png",
+    "nativeSHA256": "7054c94575c1a9f1059d127a3d33bad0268c9622d6b630cd070c43f8ccde3d00",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six lines visible. Review lower stripe spacing, tail endpoints and pelvic visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/083/3204dc75-c73b-5f39-af4c-78541c42e63a/r2/generation.json",
+    "generationSHA256": "2fa364d9be861d3bcf1c58cac383caa4d7608beb6fb896d1d5fe4ab84d29c53c",
+    "origin": "Reports/IllustrationReview/CX-008/083/3204dc75-c73b-5f39-af4c-78541c42e63a/r2/generation.json",
+    "originSHA256": "2fa364d9be861d3bcf1c58cac383caa4d7608beb6fb896d1d5fe4ab84d29c53c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8747587e270adc1d9f76cadc8b0037026aac3a0125bbd89c98f4279180e5876e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      35,
+      1747,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/3204dc75-c73b-5f39-af4c-78541c42e63a-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11536,
+  "format": "webp",
+  "sha256": "e1048bb21d5fe48760418c8e621066620c84a84d598d3a20213ba79477272a65",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          14,
+          247,
+          114
+        ],
+        "margins": [
+          13,
+          14,
+          9,
+          23
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7299270072992701
+        ],
+        "centerOffset": [
+          2.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          16,
+          245,
+          111
+        ],
+        "margins": [
+          15,
+          16,
+          11,
+          26
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6934306569343066
+        ],
+        "centerOffset": [
+          2.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          17,
+          244,
+          111
+        ],
+        "margins": [
+          15,
+          17,
+          12,
+          26
+        ],
+        "occupancy": [
+          0.89453125,
+          0.6861313868613139
+        ],
+        "centerOffset": [
+          1.5,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 15,
+    "enclosedTransparent": 408,
+    "faint": 615,
+    "possibleMatte": 168
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 8.8101,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:14:06.104576+00:00"
+}

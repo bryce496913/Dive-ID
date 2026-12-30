@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "32cb964a-aece-5494-84f7-e6296895606a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "32cb964a-aece-5494-84f7-e6296895606a",
+    "assetID": "illus:32cb964a-aece-5494-84f7-e6296895606a:adult:lateral",
+    "scientificName": "Priacanthus sagittarius",
+    "commonName": "Arrowfin bigeye",
+    "master": "Reports/IllustrationReview/CX-008/095/32cb964a-aece-5494-84f7-e6296895606a/native.png",
+    "nativeSHA256": "9a260b38c4bab6093580b7ce40758c018ec361c090539c4aa1831f570a5cf994",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check slight tail indentation against truncate record and pelvic markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/32cb964a-aece-5494-84f7-e6296895606a/generation.json",
+    "generationSHA256": "282cf9c0efaa5cb93639e68d14c8222f304e30322b939b5dbb3fd465e8db785c",
+    "origin": "Reports/IllustrationReview/CX-008/095/32cb964a-aece-5494-84f7-e6296895606a/generation.json",
+    "originSHA256": "282cf9c0efaa5cb93639e68d14c8222f304e30322b939b5dbb3fd465e8db785c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "aa4115032690a1f85a3a45cd7c2f7ff4e432f47326e443e7e370743f78942f8d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      33,
+      15,
+      1760,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/32cb964a-aece-5494-84f7-e6296895606a-illus-adult-lateral-r1.webp",
+  "bytes": 162874,
+  "format": "webp",
+  "sha256": "d4d6257908d8930eb076055ee2cb42a1100e2025f807868f55f54fdc8930f757",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          971,
+          506
+        ],
+        "margins": [
+          46,
+          45,
+          53,
+          56
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8202846975088968
+        ],
+        "centerOffset": [
+          -3.5,
+          -5.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          50,
+          46,
+          969,
+          503
+        ],
+        "margins": [
+          50,
+          46,
+          55,
+          59
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.8131672597864769
+        ],
+        "centerOffset": [
+          -2.5,
+          -6.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          51,
+          48,
+          968,
+          502
+        ],
+        "margins": [
+          51,
+          48,
+          56,
+          60
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.8078291814946619
+        ],
+        "centerOffset": [
+          -2.5,
+          -6.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 132,
+    "outsideLargest": 530,
+    "enclosedTransparent": 2369,
+    "faint": 5971,
+    "possibleMatte": 1129
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8297,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:28.357860+00:00"
+}

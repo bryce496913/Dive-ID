@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5c49f17f-75e6-55ed-b16f-a1e7c064143a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5c49f17f-75e6-55ed-b16f-a1e7c064143a",
+    "assetID": "illus:5c49f17f-75e6-55ed-b16f-a1e7c064143a:adult:lateral",
+    "scientificName": "Dentex maroccanus",
+    "commonName": "Morocco dentex",
+    "master": "Reports/IllustrationReview/CX-008/100/5c49f17f-75e6-55ed-b16f-a1e7c064143a/native.png",
+    "nativeSHA256": "6a4058fba032a0494af99902d6b81c182ad738c6e2453735d9c6b6d1f43689f3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation and jaw depth against live adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/5c49f17f-75e6-55ed-b16f-a1e7c064143a/generation.json",
+    "generationSHA256": "bb14c80c4c935e2307a6370a0b48d8d8e729b900f942ff491dd2b98efd32f360",
+    "origin": "Reports/IllustrationReview/CX-008/100/5c49f17f-75e6-55ed-b16f-a1e7c064143a/generation.json",
+    "originSHA256": "bb14c80c4c935e2307a6370a0b48d8d8e729b900f942ff491dd2b98efd32f360"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f153cd7d2647a1eef2882b7076e4f52022b45bb1a41ea72dbb0d4cc7ab9d2319",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      41,
+      0,
+      1753,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 575,
+  "path": "display/5c49f17f-75e6-55ed-b16f-a1e7c064143a-illus-adult-lateral-r1.webp",
+  "bytes": 142274,
+  "format": "webp",
+  "sha256": "54e4e9acfdf5744f361a25a00d3fed1ae2507951e7ac4bd8cf5b21b1924777f7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          529
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.84
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          55,
+          72,
+          977,
+          509
+        ],
+        "margins": [
+          55,
+          72,
+          47,
+          66
+        ],
+        "occupancy": [
+          0.900390625,
+          0.76
+        ],
+        "centerOffset": [
+          4.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          56,
+          73,
+          975,
+          508
+        ],
+        "margins": [
+          56,
+          73,
+          49,
+          67
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.7565217391304347
+        ],
+        "centerOffset": [
+          3.5,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 151,
+    "outsideLargest": 811,
+    "enclosedTransparent": 2293,
+    "faint": 6882,
+    "possibleMatte": 2983
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9109,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:41:14.379238+00:00"
+}

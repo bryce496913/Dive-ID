@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "86469bc1-8f0a-59db-b4ef-f884cae83e48",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "86469bc1-8f0a-59db-b4ef-f884cae83e48",
+    "assetID": "illus:86469bc1-8f0a-59db-b4ef-f884cae83e48:adult:lateral",
+    "scientificName": "Siganus puellus",
+    "commonName": "Masked spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/86469bc1-8f0a-59db-b4ef-f884cae83e48/native.png",
+    "nativeSHA256": "ed408a30bf345ea911423f39725064f65f3febea091d8bc0cd8ff90d6afcd362",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Mask and lines clear. Check dorsal and anal counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/86469bc1-8f0a-59db-b4ef-f884cae83e48/generation.json",
+    "generationSHA256": "4e5d9a4b8f30960fbbbbf2dac2e9c1eaf5e85607cb9a02506938c56df3aa381e",
+    "origin": "Reports/IllustrationReview/CX-008/099/86469bc1-8f0a-59db-b4ef-f884cae83e48/generation.json",
+    "originSHA256": "4e5d9a4b8f30960fbbbbf2dac2e9c1eaf5e85607cb9a02506938c56df3aa381e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "35e4ad0916c4418cb769443d6b79ef10ba68f05dfd4df212e602545e51c98d10",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/86469bc1-8f0a-59db-b4ef-f884cae83e48-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12404,
+  "format": "webp",
+  "sha256": "2ffbd3d35255d7320dab2ce96d6ffa4445198a75dfbcd521e0548c8f93e021a8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          22,
+          11,
+          241,
+          128
+        ],
+        "margins": [
+          22,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          14,
+          239,
+          126
+        ],
+        "margins": [
+          24,
+          14,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          15,
+          238,
+          126
+        ],
+        "margins": [
+          24,
+          15,
+          18,
+          15
+        ],
+        "occupancy": [
+          0.8359375,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 10,
+    "enclosedTransparent": 463,
+    "faint": 733,
+    "possibleMatte": 107
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.5073,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:08.872817+00:00"
+}

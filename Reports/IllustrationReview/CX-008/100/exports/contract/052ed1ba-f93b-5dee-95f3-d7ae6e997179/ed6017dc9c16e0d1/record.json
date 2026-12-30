@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "052ed1ba-f93b-5dee-95f3-d7ae6e997179",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "052ed1ba-f93b-5dee-95f3-d7ae6e997179",
+    "assetID": "illus:052ed1ba-f93b-5dee-95f3-d7ae6e997179:adult:lateral",
+    "scientificName": "Rhabdosargus holubi",
+    "commonName": "Cape stumpnose",
+    "master": "Reports/IllustrationReview/CX-008/100/052ed1ba-f93b-5dee-95f3-d7ae6e997179/native.png",
+    "nativeSHA256": "80ccf4fd08f7c35a16b2d718ad0262f399e4416b8ca2c3d6cc60bd7522080650",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify tail depth and extent of stripe."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/052ed1ba-f93b-5dee-95f3-d7ae6e997179/generation.json",
+    "generationSHA256": "f17a7c9fe403cec2d2053af645d33bd9fbde6e8ef5e8e0e8ab29fc00fcb1c951",
+    "origin": "Reports/IllustrationReview/CX-008/100/052ed1ba-f93b-5dee-95f3-d7ae6e997179/generation.json",
+    "originSHA256": "f17a7c9fe403cec2d2053af645d33bd9fbde6e8ef5e8e0e8ab29fc00fcb1c951"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ed6017dc9c16e0d134e998f280c3518588eba3ee87cd43ab802897af24f43bd2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/052ed1ba-f93b-5dee-95f3-d7ae6e997179-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12748,
+  "format": "webp",
+  "sha256": "25bc1a61ebdea66ec245d5f072ffe77759a2b67b82b11797147dae6b48e353f3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          10,
+          243,
+          131
+        ],
+        "margins": [
+          16,
+          10,
+          13,
+          10
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8581560283687943
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          241,
+          128
+        ],
+        "margins": [
+          18,
+          12,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          241,
+          128
+        ],
+        "margins": [
+          19,
+          14,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 7,
+    "enclosedTransparent": 414,
+    "faint": 691,
+    "possibleMatte": 201
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.692,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:41:16.541284+00:00"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "a955310a80496d61d226a269fd37ebef47fb77c5a438721428a65da9a076ed9b",
+      "usage": "standard candidate",
+      "processingID": "9e0f77805c374806bed318f8c70e31badf75ee24d09bfa228ac4fa0500b0bed2",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/100/exports/contract/c5778e84-1e47-51ec-91e3-550e5e4d97c5/9e0f77805c374806/display/c5778e84-1e47-51ec-91e3-550e5e4d97c5-illus-adult-lateral-r1.webp",
+      "bytes": 144898,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "4f642875f1543ea7216b05a64bc76f3f81f4c213eb557028f88dc91aeba2e9ec",
+      "usage": "standard candidate",
+      "processingID": "623939f1a2d8f328835a76eb1512c805500361f3e1655dd613f9fe247d1feab2",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/100/exports/contract/c5778e84-1e47-51ec-91e3-550e5e4d97c5/623939f1a2d8f328/thumbnails/c5778e84-1e47-51ec-91e3-550e5e4d97c5-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12512,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+      "assetID": "illus:c5778e84-1e47-51ec-91e3-550e5e4d97c5:adult:lateral",
+      "scientificName": "Pagrus pagrus",
+      "commonName": "Red porgy",
+      "master": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/native.png",
+      "nativeSHA256": "3f1fe234244058c5eb7a77dd43d39a3beb4bafc4671365396a1e2e8edd8b1555",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check colour phase and contrast of bars against live adults."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+      "generationSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e",
+      "origin": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+      "originSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2097554,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            7,
+            1746,
+            887
+          ],
+          "margins": [
+            0,
+            7,
+            28,
+            0
+          ],
+          "occupancy": [
+            0.9842164599774521,
+            0.992108229988726
+          ],
+          "centerOffset": [
+            -14.0,
+            3.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            53,
+            29,
+            1741,
+            861
+          ],
+          "margins": [
+            53,
+            29,
+            33,
+            26
+          ],
+          "occupancy": [
+            0.95152198421646,
+            0.9379932356257046
+          ],
+          "centerOffset": [
+            10.0,
+            1.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            54,
+            30,
+            1740,
+            860
+          ],
+          "margins": [
+            54,
+            30,
+            34,
+            27
+          ],
+          "occupancy": [
+            0.9503945885005637,
+            0.9357384441939121
+          ],
+          "centerOffset": [
+            10.0,
+            1.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 65,
+      "opaqueEdge": 0,
+      "components": 1217,
+      "outsideLargest": 4164,
+      "enclosedTransparent": 3358,
+      "faint": 31024,
+      "possibleMatte": 11388
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "100",
+  "processed": "2026-12-30",
+  "scientificReview": "Check colour phase and contrast of bars against live adults.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "revision": 1,
+    "text": "Red porgy with a blunt face, pale bars across a red flank and white tail tips.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "3f1fe234244058c5eb7a77dd43d39a3beb4bafc4671365396a1e2e8edd8b1555",
+    "hashes": [
+      "a955310a80496d61d226a269fd37ebef47fb77c5a438721428a65da9a076ed9b",
+      "4f642875f1543ea7216b05a64bc76f3f81f4c213eb557028f88dc91aeba2e9ec"
+    ]
+  }
+}

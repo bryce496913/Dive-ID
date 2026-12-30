@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "assetID": "illus:7e18bbb5-6a8e-5098-b530-f84d2c1a8d76:adult:lateral",
+    "scientificName": "Caracanthus maculatus",
+    "commonName": "Spotted coral croucher",
+    "master": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/native.png",
+    "nativeSHA256": "898cd80af547b0202160a40a31ad81b34b2a07fba7fc017d7e013cca10e9fed0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Incorrect scorpionfish-like tassels and exaggerated spines. Revise silhouette."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/generation.json",
+    "generationSHA256": "4d8a29b81608bbb43fba53ab3c84bb5fbc76bcfbcaa384d9d110123e1cf1d7a7",
+    "origin": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/generation.json",
+    "originSHA256": "4d8a29b81608bbb43fba53ab3c84bb5fbc76bcfbcaa384d9d110123e1cf1d7a7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cd7b2e3cb2d2378af27c36ef39df2dfd9f8fd3b2bad03d484f06b9bc44195f03",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16968,
+  "format": "webp",
+  "sha256": "ec31604df34b9c6ab7ef5fa59edcef1b367c1959d727813a828b54ba9f84fc4a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          245,
+          128
+        ],
+        "margins": [
+          12,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          14,
+          242,
+          126
+        ],
+        "margins": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.8
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          15,
+          242,
+          125
+        ],
+        "margins": [
+          14,
+          15,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 35,
+    "enclosedTransparent": 501,
+    "faint": 946,
+    "possibleMatte": 292
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.324,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:38.162672+00:00"
+}

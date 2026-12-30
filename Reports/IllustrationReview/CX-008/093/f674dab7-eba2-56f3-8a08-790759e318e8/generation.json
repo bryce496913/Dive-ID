@@ -1,0 +1,76 @@
+{
+  "speciesId": "f674dab7-eba2-56f3-8a08-790759e318e8",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7872",
+    "inaturalist:photo:437501556"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParapercis schauinslandii (Redspotted sandperch), f674dab7-eba2-56f3-8a08-790759e318e8. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pinguipedidae (sandperches), recorded from the Indian and Pacific Oceans. Reaches about 18 cm total length. Recorded at depths of 9–170 m.\n\nG — Biology\nadult. Slender low sandperch with yellowish cheek, fine dark dots along crown and pale pink silver flank. Long row of red blotches connected by fine reddish midline with white spaces below. Short black anterior dorsal followed by low spotted soft portion, clear pectoral, pale truncate tail. Dorsal fin: 5 spines, 21–22 soft rays. Anal fin: 1 spines, 17–18 soft rays. Black dorsal fin\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "22a8683bd0d104a07f35e86dbe693a7cc3e7461b1d837c76c16cbd69c80037eb",
+  "appearanceSHA256": "7bb871dcd7ae2346e2987654ea59d038f7a901abfa9489caa774260fee41a936",
+  "identitySHA256": "8f025a65750ad6d925fe7d68a666615cc4225842337d47df40833f5a5d1bf320",
+  "promptSHA256": "0bc49a4936e1a0136718832a8f1a707be6d67d9e3413446dde01bf3700d26130",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Uranoscopoidei."
+  ],
+  "study": {
+    "speciesId": "f674dab7-eba2-56f3-8a08-790759e318e8",
+    "scientificName": "Parapercis schauinslandii",
+    "commonName": "Redspotted sandperch",
+    "group": "benthic",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender low sandperch with yellowish cheek, fine dark dots along crown and pale pink silver flank. Long row of red blotches connected by fine reddish midline with white spaces below. Short black anterior dorsal followed by low spotted soft portion, clear pectoral, pale truncate tail. Dorsal fin: 5 spines, 21–22 soft rays. Anal fin: 1 spines, 17–18 soft rays. Black dorsal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:7872",
+      "inaturalist:photo:437501556"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    }
+  },
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/f674dab7-eba2-56f3-8a08-790759e318e8-inat-437501556.jpg",
+  "photoSHA256": "3cc1cd55b55cbdb374d7d620bcad8ca6e050fa926d48efde357dfd625b3074ef",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/093/f674dab7-eba2-56f3-8a08-790759e318e8/native.png",
+    "sha256": "320ed88bb9d44a23b82b2aa303d49d9a4d5940f75c97fd267ef60e3748ba2f2d"
+  }
+}

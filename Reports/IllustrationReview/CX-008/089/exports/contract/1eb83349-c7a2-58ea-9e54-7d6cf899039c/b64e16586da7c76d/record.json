@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1eb83349-c7a2-58ea-9e54-7d6cf899039c",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1eb83349-c7a2-58ea-9e54-7d6cf899039c",
+    "assetID": "illus:1eb83349-c7a2-58ea-9e54-7d6cf899039c:adult:lateral",
+    "scientificName": "Aluterus schoepfii",
+    "commonName": "Orange filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/1eb83349-c7a2-58ea-9e54-7d6cf899039c/native.png",
+    "nativeSHA256": "2358356729890711916eb45a1815b1e4ca30c9e54d87f805a41b1a522c1e50b4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Grey mottled form follows observation. Check phase, spot hue and anterior spine proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/1eb83349-c7a2-58ea-9e54-7d6cf899039c/generation.json",
+    "generationSHA256": "b52971b69d87eca1e5c8ae074dbcd4b3bdb6b4911bf58cdd0bf40fa9780e190f",
+    "origin": "Reports/IllustrationReview/CX-008/089/1eb83349-c7a2-58ea-9e54-7d6cf899039c/generation.json",
+    "originSHA256": "b52971b69d87eca1e5c8ae074dbcd4b3bdb6b4911bf58cdd0bf40fa9780e190f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b64e16586da7c76d7b7f34373eb5cd6c47c3d7199bbc0e5da7ff716f0a5039d2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/1eb83349-c7a2-58ea-9e54-7d6cf899039c-illus-adult-lateral-r1.webp",
+  "bytes": 119344,
+  "format": "webp",
+  "sha256": "180c28ef05c512db089da4fe5e6d7eb60163e24564b2d1290886543025774eb7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          971,
+          507
+        ],
+        "margins": [
+          46,
+          47,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8318264014466547
+        ],
+        "centerOffset": [
+          -3.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          69,
+          965,
+          480
+        ],
+        "margins": [
+          67,
+          69,
+          59,
+          73
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7432188065099458
+        ],
+        "centerOffset": [
+          4.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          70,
+          964,
+          479
+        ],
+        "margins": [
+          67,
+          70,
+          60,
+          74
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7396021699819169
+        ],
+        "centerOffset": [
+          3.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 123,
+    "outsideLargest": 255,
+    "enclosedTransparent": 1873,
+    "faint": 6103,
+    "possibleMatte": 3647
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8312,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:47:39.577722+00:00"
+}

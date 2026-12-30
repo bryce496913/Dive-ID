@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "45f51666-69b4-5b93-be65-8efcca83979f",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "45f51666-69b4-5b93-be65-8efcca83979f",
+    "assetID": "illus:45f51666-69b4-5b93-be65-8efcca83979f:adult:lateral",
+    "scientificName": "Canthigaster amboinensis",
+    "commonName": "Spider-eye puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/native.png",
+    "nativeSHA256": "d3c3290c4d2d77cfd95221c07b78e9d3ca3f9cca01edb94a0fc8bb1ab7dca965",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify intensity of orange and blue tail hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/generation.json",
+    "generationSHA256": "65efa23d95cf2f2ea9bc159c16ecf29397140f398622e035403816cee31ebf44",
+    "origin": "Reports/IllustrationReview/CX-008/103/45f51666-69b4-5b93-be65-8efcca83979f/generation.json",
+    "originSHA256": "65efa23d95cf2f2ea9bc159c16ecf29397140f398622e035403816cee31ebf44"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0ff57fa7dfb2dc0cab9da0b67864fcccef91d63bc62d0b459a52bfe6684dbae2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      60,
+      9,
+      1773,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 570,
+  "path": "display/45f51666-69b4-5b93-be65-8efcca83979f-illus-adult-lateral-r1.webp",
+  "bytes": 114166,
+  "format": "webp",
+  "sha256": "2293b8a45e6f4174fb05fe371075f347635974760a4787a5231f7ab60fa1feb1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          46,
+          978,
+          524
+        ],
+        "margins": [
+          45,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8385964912280702
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          116,
+          956,
+          430
+        ],
+        "margins": [
+          47,
+          116,
+          68,
+          140
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.5508771929824562
+        ],
+        "centerOffset": [
+          -10.5,
+          -12.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          117,
+          956,
+          430
+        ],
+        "margins": [
+          48,
+          117,
+          68,
+          140
+        ],
+        "occupancy": [
+          0.88671875,
+          0.5491228070175439
+        ],
+        "centerOffset": [
+          -10.0,
+          -11.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 127,
+    "outsideLargest": 881,
+    "enclosedTransparent": 1883,
+    "faint": 5062,
+    "possibleMatte": 1847
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.0348,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:39.871684+00:00"
+}

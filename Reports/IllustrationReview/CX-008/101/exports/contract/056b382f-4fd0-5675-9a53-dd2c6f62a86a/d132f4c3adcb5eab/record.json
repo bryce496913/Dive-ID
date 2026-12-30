@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "056b382f-4fd0-5675-9a53-dd2c6f62a86a",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "056b382f-4fd0-5675-9a53-dd2c6f62a86a",
+    "assetID": "illus:056b382f-4fd0-5675-9a53-dd2c6f62a86a:adult:lateral",
+    "scientificName": "Saurida gracilis",
+    "commonName": "Gracile lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/native.png",
+    "nativeSHA256": "d82b673fb884ac20ddc393020813c8893ca705fb6e9f9a57635345a693343de5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral visibility, stripe direction and adipose shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/generation.json",
+    "generationSHA256": "4d2899e6f1ab53a2e826a7982468582802218c097f7853c925b8ba4452cfaf60",
+    "origin": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/generation.json",
+    "originSHA256": "4d2899e6f1ab53a2e826a7982468582802218c097f7853c925b8ba4452cfaf60"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d132f4c3adcb5eab60352c24049b511613f02b6e5ad02f571d1f8fa268400d94",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      18,
+      19,
+      2154,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 400,
+  "path": "display/056b382f-4fd0-5675-9a53-dd2c6f62a86a-illus-adult-lateral-r1.webp",
+  "bytes": 70342,
+  "format": "webp",
+  "sha256": "9e7f123571acb9da95b87e57305097b134fcf7f0d34de751b16749b962e11bda",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          60,
+          979,
+          346
+        ],
+        "margins": [
+          45,
+          60,
+          45,
+          54
+        ],
+        "occupancy": [
+          0.912109375,
+          0.715
+        ],
+        "centerOffset": [
+          0.0,
+          3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          62,
+          977,
+          332
+        ],
+        "margins": [
+          47,
+          62,
+          47,
+          68
+        ],
+        "occupancy": [
+          0.908203125,
+          0.675
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          63,
+          975,
+          331
+        ],
+        "margins": [
+          48,
+          63,
+          49,
+          69
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.67
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 75,
+    "outsideLargest": 351,
+    "enclosedTransparent": 1732,
+    "faint": 3705,
+    "possibleMatte": 1228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0522,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:19.423478+00:00"
+}

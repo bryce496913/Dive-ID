@@ -1,0 +1,185 @@
+{
+  "id": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "b823abb749f66fb3e065d6dc36fa0c67430102f5416742d26994b3a40684e249",
+      "usage": "standard candidate",
+      "processingID": "a934c88095f6d25fcd7479e682ee3bea4ecc0d860eb78e0bd78c21e4490f6f9b",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/1700d66b-32f0-519b-a6f4-cfc1b27110a6/a934c88095f6d25f/display/1700d66b-32f0-519b-a6f4-cfc1b27110a6-illus-adult-lateral-r1.webp",
+      "bytes": 103080,
+      "size": [
+        1024,
+        545
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "d1ae29b558b327e984486e241c08e3dbd2c03afb8e5d1fcf8d4fed2a22623bb1",
+      "usage": "standard candidate",
+      "processingID": "ff6e6e21405bc0f6257696af7cab50d5d4f2b685f787d3955a1398dfe823f1d3",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/103/exports/contract/1700d66b-32f0-519b-a6f4-cfc1b27110a6/ff6e6e21405bc0f6/thumbnails/1700d66b-32f0-519b-a6f4-cfc1b27110a6-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11824,
+      "size": [
+        256,
+        136
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+      "variant": "adult",
+      "group": "puffer",
+      "view": "lateral",
+      "revision": 1,
+      "id": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+      "assetID": "illus:1700d66b-32f0-519b-a6f4-cfc1b27110a6:adult:lateral",
+      "scientificName": "Canthigaster solandri",
+      "commonName": "Spotted sharpnose",
+      "master": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/native.png",
+      "nativeSHA256": "e8c14267471fbef84ed82522231d228d7b00ac3765b9de32fba1c9ecf8914935",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check tail markings and extent of belly spots."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/generation.json",
+      "generationSHA256": "4864547f1cd6f253a219de10ea2552f7be1fd65b66752a23a41a7df796c3a5d9",
+      "origin": "Reports/IllustrationReview/CX-008/103/1700d66b-32f0-519b-a6f4-cfc1b27110a6/generation.json",
+      "originSHA256": "4864547f1cd6f253a219de10ea2552f7be1fd65b66752a23a41a7df796c3a5d9"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1705913,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            7,
+            1756,
+            861
+          ],
+          "margins": [
+            0,
+            7,
+            18,
+            26
+          ],
+          "occupancy": [
+            0.9898534385569335,
+            0.9627959413754228
+          ],
+          "centerOffset": [
+            -9.0,
+            -9.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            68,
+            83,
+            1719,
+            768
+          ],
+          "margins": [
+            68,
+            83,
+            55,
+            119
+          ],
+          "occupancy": [
+            0.9306651634723788,
+            0.7722660653889515
+          ],
+          "centerOffset": [
+            6.5,
+            -18.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            69,
+            84,
+            1717,
+            767
+          ],
+          "margins": [
+            69,
+            84,
+            57,
+            120
+          ],
+          "occupancy": [
+            0.9289740698985344,
+            0.770011273957159
+          ],
+          "centerOffset": [
+            6.0,
+            -18.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 20,
+      "opaqueEdge": 0,
+      "components": 469,
+      "outsideLargest": 1270,
+      "enclosedTransparent": 2912,
+      "faint": 18735,
+      "possibleMatte": 10946
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "103",
+  "processed": "2026-12-30",
+  "scientificReview": "Check tail markings and extent of belly spots.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "1700d66b-32f0-519b-a6f4-cfc1b27110a6",
+    "revision": 1,
+    "text": "Brown toby with blue-white dots, blue lines near the eye and a ringed dorsal spot.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "e8c14267471fbef84ed82522231d228d7b00ac3765b9de32fba1c9ecf8914935",
+    "hashes": [
+      "b823abb749f66fb3e065d6dc36fa0c67430102f5416742d26994b3a40684e249",
+      "d1ae29b558b327e984486e241c08e3dbd2c03afb8e5d1fcf8d4fed2a22623bb1"
+    ]
+  }
+}

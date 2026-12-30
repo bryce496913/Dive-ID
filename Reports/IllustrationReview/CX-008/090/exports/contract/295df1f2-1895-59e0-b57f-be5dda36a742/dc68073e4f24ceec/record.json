@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "295df1f2-1895-59e0-b57f-be5dda36a742",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "295df1f2-1895-59e0-b57f-be5dda36a742",
+    "assetID": "illus:295df1f2-1895-59e0-b57f-be5dda36a742:adult:lateral",
+    "scientificName": "Cantherhines macrocerus",
+    "commonName": "American whitespotted filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/295df1f2-1895-59e0-b57f-be5dda36a742/native.png",
+    "nativeSHA256": "fc463f4b22d7c73bb592b895e3fdadfb34046107ebb2ac2302b8f6313cea5ba8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spotted phase clear. Check spot scale, spine angle and tail shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/295df1f2-1895-59e0-b57f-be5dda36a742/generation.json",
+    "generationSHA256": "a1111ac2deb2a3f4e1d18612691bd77694d2d68383d0cd564a4888c48ede002e",
+    "origin": "Reports/IllustrationReview/CX-008/090/295df1f2-1895-59e0-b57f-be5dda36a742/generation.json",
+    "originSHA256": "a1111ac2deb2a3f4e1d18612691bd77694d2d68383d0cd564a4888c48ede002e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dc68073e4f24ceecd95ddc58c10a5286c63f357ddfa0542fc4d15dd35cc15d40",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/295df1f2-1895-59e0-b57f-be5dda36a742-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11618,
+  "format": "webp",
+  "sha256": "0323a53a1ce061fbe9d9bae9a0cf78ea9a8758c71526fefe526b250782739b75",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          244,
+          129
+        ],
+        "margins": [
+          17,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8368794326241135
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          19,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          20,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 19,
+    "enclosedTransparent": 373,
+    "faint": 578,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.455,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:42:38.014705+00:00"
+}

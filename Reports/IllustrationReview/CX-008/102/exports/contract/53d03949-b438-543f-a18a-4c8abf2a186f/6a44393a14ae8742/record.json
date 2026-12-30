@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "53d03949-b438-543f-a18a-4c8abf2a186f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "53d03949-b438-543f-a18a-4c8abf2a186f",
+    "assetID": "illus:53d03949-b438-543f-a18a-4c8abf2a186f:adult:lateral",
+    "scientificName": "Synodus isolatus",
+    "commonName": "Rapanui lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/102/53d03949-b438-543f-a18a-4c8abf2a186f/native.png",
+    "nativeSHA256": "2b72cb2cea8e0739cb7f85c3dc373ef0348f1f0e85e7d9d5a920574da094f80e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check thickness of mouth bars and orange distribution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/53d03949-b438-543f-a18a-4c8abf2a186f/generation.json",
+    "generationSHA256": "5bac6b6143ebecb28250b36bb4d1fd2ee21e323ccfb4c6d9f6a81f0eed71b096",
+    "origin": "Reports/IllustrationReview/CX-008/102/53d03949-b438-543f-a18a-4c8abf2a186f/generation.json",
+    "originSHA256": "5bac6b6143ebecb28250b36bb4d1fd2ee21e323ccfb4c6d9f6a81f0eed71b096"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6a44393a14ae8742e3036ba68dc369fcc81a90abbd56b6bb516b8da6cbe54937",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/53d03949-b438-543f-a18a-4c8abf2a186f-illus-adult-lateral-r1.webp",
+  "bytes": 80586,
+  "format": "webp",
+  "sha256": "b8ce34fa7aba091c9c34af1c3b54b6282a72a5e56bfbf9d162f94b60cad4eb88",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          974,
+          351
+        ],
+        "margins": [
+          46,
+          46,
+          50,
+          54
+        ],
+        "occupancy": [
+          0.90625,
+          0.7530864197530864
+        ],
+        "centerOffset": [
+          -2.0,
+          -4.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          58,
+          72,
+          972,
+          331
+        ],
+        "margins": [
+          58,
+          72,
+          52,
+          74
+        ],
+        "occupancy": [
+          0.892578125,
+          0.6395061728395062
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          59,
+          73,
+          971,
+          331
+        ],
+        "margins": [
+          59,
+          73,
+          53,
+          74
+        ],
+        "occupancy": [
+          0.890625,
+          0.6370370370370371
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 69,
+    "outsideLargest": 508,
+    "enclosedTransparent": 1758,
+    "faint": 4254,
+    "possibleMatte": 2137
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.59,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:34.960438+00:00"
+}

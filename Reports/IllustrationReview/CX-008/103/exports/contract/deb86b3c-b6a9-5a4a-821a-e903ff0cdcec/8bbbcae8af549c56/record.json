@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "deb86b3c-b6a9-5a4a-821a-e903ff0cdcec",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "deb86b3c-b6a9-5a4a-821a-e903ff0cdcec",
+    "assetID": "illus:deb86b3c-b6a9-5a4a-821a-e903ff0cdcec:adult:lateral",
+    "scientificName": "Canthigaster capistrata",
+    "commonName": "Macaronesian sharpnose-puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/native.png",
+    "nativeSHA256": "e5774cdbde72aafa3009374f98576128eef5c73cb59ccdce69c9a0d590371e5a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe extension onto snout and intensity of yellow."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/generation.json",
+    "generationSHA256": "314c601f4cfd0c7f31f40c4bf5f6b983c7015f42370915c447b90eaf4ef077eb",
+    "origin": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/generation.json",
+    "originSHA256": "314c601f4cfd0c7f31f40c4bf5f6b983c7015f42370915c447b90eaf4ef077eb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8bbbcae8af549c5642078e0b71e0fa0adc3adf2c6af464e7b9c6eca788b454bc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      2144,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9958,
+  "format": "webp",
+  "sha256": "d62c2cae07973853d4773411537acc75da17347031aef32026e726c89f91e5bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          246,
+          87
+        ],
+        "margins": [
+          15,
+          12,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.75
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          244,
+          84
+        ],
+        "margins": [
+          17,
+          15,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.88671875,
+          0.69
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          15,
+          243,
+          83
+        ],
+        "margins": [
+          17,
+          15,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.8828125,
+          0.68
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 30,
+    "enclosedTransparent": 410,
+    "faint": 620,
+    "possibleMatte": 102
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3207,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:53.747200+00:00"
+}

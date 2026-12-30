@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fc4a90c8-ca1c-5780-97f8-89fc885d7ab5",
+    "assetID": "illus:fc4a90c8-ca1c-5780-97f8-89fc885d7ab5:adult:lateral",
+    "scientificName": "Siganus guttatus",
+    "commonName": "Goldlined spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/native.png",
+    "nativeSHA256": "8f8d2bdeba20b080cc38b749f04106ce19b351a2d9db2ced154da24cef525241",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check gill marking and spine count. Review long template against deep body."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/generation.json",
+    "generationSHA256": "a99e3528bf9e17290d2c5035e67e7eeaf3e5b54cb85006f2dc36e54649cbd114",
+    "origin": "Reports/IllustrationReview/CX-008/098/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5/generation.json",
+    "originSHA256": "a99e3528bf9e17290d2c5035e67e7eeaf3e5b54cb85006f2dc36e54649cbd114"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a170f93b44f4216fa2dd7b32805f122091f12877f65c5cc020e9ce62a35a2887",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fc4a90c8-ca1c-5780-97f8-89fc885d7ab5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14598,
+  "format": "webp",
+  "sha256": "83f8e32a4afd70999373e6d83303420874767f1a2bc7ea01d3c46487bfda97f6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          11,
+          246,
+          129
+        ],
+        "margins": [
+          13,
+          11,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          13,
+          244,
+          127
+        ],
+        "margins": [
+          15,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          16,
+          14,
+          244,
+          127
+        ],
+        "margins": [
+          16,
+          14,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1,
+    "outsideLargest": 0,
+    "enclosedTransparent": 553,
+    "faint": 825,
+    "possibleMatte": 216
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.4101,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:22.053130+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "40d469d0-f328-5baa-a832-bde7fc04696f",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "40d469d0-f328-5baa-a832-bde7fc04696f",
+    "assetID": "illus:40d469d0-f328-5baa-a832-bde7fc04696f:adult:lateral",
+    "scientificName": "Canthigaster epilampra",
+    "commonName": "Lantern toby",
+    "master": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/native.png",
+    "nativeSHA256": "e6eb54c5fad27ad33643499c58a62b2015ae5f823b436f4c677f1b07ad02116f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation, line thickness and patch area."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/generation.json",
+    "generationSHA256": "3bea9701d5c240cb4302de30f9015dfd72102d0adc9d3d23c258dc78a44df14e",
+    "origin": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/generation.json",
+    "originSHA256": "3bea9701d5c240cb4302de30f9015dfd72102d0adc9d3d23c258dc78a44df14e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "946cd7c2b28c501cbfcfe4a52168802af94c6a6b360908806755075bf7c5f2d8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1797,
+      851
+    ],
+    "pad": 89
+  },
+  "width": 256,
+  "height": 132,
+  "path": "thumbnails/40d469d0-f328-5baa-a832-bde7fc04696f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10838,
+  "format": "webp",
+  "sha256": "4109c3c98ae7738e2230a22f9c907240a1d04cfb0af1f111a3fc5547486e9ebc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          244,
+          117
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7954545454545454
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          20,
+          240,
+          111
+        ],
+        "margins": [
+          19,
+          20,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6893939393939394
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          20,
+          239,
+          111
+        ],
+        "margins": [
+          19,
+          20,
+          17,
+          21
+        ],
+        "occupancy": [
+          0.859375,
+          0.6893939393939394
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 25,
+    "enclosedTransparent": 458,
+    "faint": 660,
+    "possibleMatte": 115
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.3318,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:54.788614+00:00"
+}

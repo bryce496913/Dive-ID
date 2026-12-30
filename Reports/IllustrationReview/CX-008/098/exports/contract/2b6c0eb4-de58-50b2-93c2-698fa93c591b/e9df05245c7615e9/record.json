@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2b6c0eb4-de58-50b2-93c2-698fa93c591b",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2b6c0eb4-de58-50b2-93c2-698fa93c591b",
+    "assetID": "illus:2b6c0eb4-de58-50b2-93c2-698fa93c591b:adult:lateral",
+    "scientificName": "Siganus argenteus",
+    "commonName": "Streamlined spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/2b6c0eb4-de58-50b2-93c2-698fa93c591b/native.png",
+    "nativeSHA256": "217de8a145a14dd22df3849a303b5eff64198d8431a1b5b5aed72e2ae2b574e2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extent of yellow on fins, gill line thickness and spine counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/2b6c0eb4-de58-50b2-93c2-698fa93c591b/generation.json",
+    "generationSHA256": "727f9548198a994f8efb70f3a246298ed1f52323ca27ea7cc811ecd67ccbf378",
+    "origin": "Reports/IllustrationReview/CX-008/098/2b6c0eb4-de58-50b2-93c2-698fa93c591b/generation.json",
+    "originSHA256": "727f9548198a994f8efb70f3a246298ed1f52323ca27ea7cc811ecd67ccbf378"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e9df05245c7615e994cb8b054358a22cd69e96bead4297a563bc12cf1bb8fe86",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/2b6c0eb4-de58-50b2-93c2-698fa93c591b-illus-adult-lateral-r1.webp",
+  "bytes": 131402,
+  "format": "webp",
+  "sha256": "7756ef14f30f829555a59a54b7f5a4c8e01ca36abbcc27bdaf70628c545bded0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          48,
+          977,
+          500
+        ],
+        "margins": [
+          46,
+          48,
+          47,
+          57
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8114901256732495
+        ],
+        "centerOffset": [
+          -0.5,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          58,
+          60,
+          973,
+          497
+        ],
+        "margins": [
+          58,
+          60,
+          51,
+          60
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.7845601436265709
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          59,
+          61,
+          972,
+          496
+        ],
+        "margins": [
+          59,
+          61,
+          52,
+          61
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7809694793536804
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 263,
+    "outsideLargest": 1306,
+    "enclosedTransparent": 2234,
+    "faint": 7976,
+    "possibleMatte": 2493
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4438,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:28:48.939960+00:00"
+}

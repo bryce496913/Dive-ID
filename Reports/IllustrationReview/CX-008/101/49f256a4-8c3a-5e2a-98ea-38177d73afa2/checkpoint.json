@@ -1,0 +1,185 @@
+{
+  "id": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "539660040d21a1b39312fa33d659159167bfc99edb4f2a11d232cb223e321744",
+      "usage": "standard candidate",
+      "processingID": "a8304b612d9e899a74ef391673feaa2c34ac07e08d6e4dcb7377e77ca5844007",
+      "historicalIssues": [],
+      "presentationGroup": "square",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/101/exports/contract/49f256a4-8c3a-5e2a-98ea-38177d73afa2/a8304b612d9e899a/display/49f256a4-8c3a-5e2a-98ea-38177d73afa2-illus-adult-oblique-r1.webp",
+      "bytes": 174848,
+      "size": [
+        1012,
+        1024
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "ad3e1c4cb4e23a5c44acdcb3dc53580959dfbd9c6ef2213f04f1c3a9c25c0b17",
+      "usage": "standard candidate",
+      "processingID": "b8113c8587a7e0be007cd907d342ee338fdac779b86db449c6b81c5a75f6a33d",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "square",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/101/exports/contract/49f256a4-8c3a-5e2a-98ea-38177d73afa2/b8113c8587a7e0be/thumbnails/49f256a4-8c3a-5e2a-98ea-38177d73afa2-illus-adult-oblique-r1-thumb.webp",
+      "bytes": 16204,
+      "size": [
+        253,
+        256
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+      "variant": "adult",
+      "group": "shell",
+      "view": "oblique",
+      "revision": 1,
+      "id": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+      "assetID": "illus:49f256a4-8c3a-5e2a-98ea-38177d73afa2:adult:oblique",
+      "scientificName": "Strombus pugilis",
+      "commonName": "Florida fighting conch",
+      "master": "Reports/IllustrationReview/CX-008/101/49f256a4-8c3a-5e2a-98ea-38177d73afa2/native.png",
+      "nativeSHA256": "8d49abbbe308d3725984c0c865cbd9038c955a687d36ce9b7137203f35daffa2",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Right aperture and stepped shoulder visible. Verify lip maturity, notch and orange saturation."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/101/49f256a4-8c3a-5e2a-98ea-38177d73afa2/generation.json",
+      "generationSHA256": "da1dd4524c01ad5f3d794e835d062a5cc3fb66f9bdde96131493ef6ea24a2dcd",
+      "origin": "Reports/IllustrationReview/CX-008/101/49f256a4-8c3a-5e2a-98ea-38177d73afa2/generation.json",
+      "originSHA256": "da1dd4524c01ad5f3d794e835d062a5cc3fb66f9bdde96131493ef6ea24a2dcd"
+    },
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 1432639,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1238,
+            1254
+          ],
+          "margins": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9872408293460925,
+            1.0
+          ],
+          "centerOffset": [
+            -8.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            163,
+            7,
+            1093,
+            1242
+          ],
+          "margins": [
+            163,
+            7,
+            161,
+            12
+          ],
+          "occupancy": [
+            0.7416267942583732,
+            0.9848484848484849
+          ],
+          "centerOffset": [
+            1.0,
+            -2.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            164,
+            8,
+            1092,
+            1242
+          ],
+          "margins": [
+            164,
+            8,
+            162,
+            12
+          ],
+          "occupancy": [
+            0.7400318979266348,
+            0.9840510366826156
+          ],
+          "centerOffset": [
+            1.0,
+            -2.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 108,
+      "opaqueEdge": 0,
+      "components": 758,
+      "outsideLargest": 3650,
+      "enclosedTransparent": 2115,
+      "faint": 13115,
+      "possibleMatte": 4747
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "separate native detail review",
+  "batch": "101",
+  "processed": "2026-12-30",
+  "scientificReview": "Right aperture and stepped shoulder visible. Verify lip maturity, notch and orange saturation.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "49f256a4-8c3a-5e2a-98ea-38177d73afa2",
+    "revision": 1,
+    "text": "Florida fighting conch shell with a stepped spire, cream bands and a flared orange opening on the right.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "8d49abbbe308d3725984c0c865cbd9038c955a687d36ce9b7137203f35daffa2",
+    "hashes": [
+      "539660040d21a1b39312fa33d659159167bfc99edb4f2a11d232cb223e321744",
+      "ad3e1c4cb4e23a5c44acdcb3dc53580959dfbd9c6ef2213f04f1c3a9c25c0b17"
+    ]
+  }
+}

@@ -23,7 +23,7 @@ Cirrhitichthys calliurus | — | — | Soft focus masks white tail boundaries an
 Cirrhitichthys guichenoti | — | — | Cave rock conceals rear outline and dorsal edge. inaturalist:photo:398634503
 Cirrhitichthys oxycephalus | — | — | Crevices conceal supporting fins and tail outline. Confirm range. inaturalist:photo:527785371
 [Cirrhitus pinnulatus](6c7cc134-c931-5275-a78f-77e5f6d3a3d2/) | 1 | [master](6c7cc134-c931-5275-a78f-77e5f6d3a3d2/native.png) · [display](exports/contract/6c7cc134-c931-5275-a78f-77e5f6d3a3d2/90c0b72b36226e60/display/6c7cc134-c931-5275-a78f-77e5f6d3a3d2-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/6c7cc134-c931-5275-a78f-77e5f6d3a3d2/bd3c1e3c8f21abe7/thumbnails/6c7cc134-c931-5275-a78f-77e5f6d3a3d2-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check regular bar spacing and pectoral support rays against specimen.
-Cirrhitus rivulatus | — | — | Distant fish beside reef unresolved. No counts provided. inaturalist:photo:759586988
+Cirrhitus rivulatus | — | — | Reconcile changed identity or appearance. Distant fish beside reef unresolved. No counts provided. inaturalist:photo:759586988
 Cristacirrhitus punctatus | — | — | Mottling merges with substrate. Need full fin margins. inaturalist:photo:15713081
 Cyprinocirrhites polyactis | — | — | Head only emerging from coral. Verify lunate tail. inaturalist:photo:341078324
 Oxycirrhites typus | — | — | Excellent face but cropped posterior. Need full lattice and tail. inaturalist:photo:32674967

@@ -1,0 +1,89 @@
+{
+  "speciesId": "49a77e18-9137-56d8-83ee-ec9cd2db3e8d",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5818",
+    "inaturalist:photo:619488878"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nScorpaenodes varipinnis (Blotchfin scorpionfish), 49a77e18-9137-56d8-83ee-ec9cd2db3e8d. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Scorpaenidae (scorpionfishes or rockfishes), recorded from the Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 0–200 m.\n\nG — Biology\nadult. Compact bright brick red scorpionfish with knobby head, large high eye, low ragged skin flaps and sparse pale flank flecks. One conspicuous dark blotch in rear part of spiny dorsal, white band on tail base and red bars on paler tail. Rounded red pectoral fan. Dorsal fin: 13 spines, 8–9 soft rays. Anal fin: 3 spines, 5 soft rays\nCompare against trace fin attachments. Prevent fused rays and invented fans. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ncomplex, lateral, left, fins naturally spread. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "5d5e2f85f540213e2017d1ee86cfb6a214a389bdba912d746e77750dc0598823",
+  "appearanceSHA256": "9b8d945ac35ec28887fc851e3fb4a72f5bdf42118dbc90182a68c57d49fef670",
+  "identitySHA256": "e821bca4cc079d50cba5f1431cf175dde23e42dabc5b60b66b3fab8f01389c6d",
+  "promptSHA256": "89a66fb8052f9b24af68bf889e8a3a4487041a4ddd088ca24ed4dc42efbcf892",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Scorpaenoidei."
+  ],
+  "study": {
+    "speciesId": "49a77e18-9137-56d8-83ee-ec9cd2db3e8d",
+    "scientificName": "Scorpaenodes varipinnis",
+    "commonName": "Blotchfin scorpionfish",
+    "group": "spiny",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Compact bright brick red scorpionfish with knobby head, large high eye, low ragged skin flaps and sparse pale flank flecks. One conspicuous dark blotch in rear part of spiny dorsal, white band on tail base and red bars on paler tail. Rounded red pectoral fan. Dorsal fin: 13 spines, 8–9 soft rays. Anal fin: 3 spines, 5 soft rays",
+    "reviewEvidence": "FishBase key 205 identifies one dark dorsal spot. Source adds red tail bands and white caudal base contrasting the red form. Archive confirms contrasting spot near rear spines.",
+    "evidence": [
+      "FishBase:SpecCode:5818",
+      "inaturalist:photo:619488878"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "spiny"
+    },
+    "priorHold": "Oblique red subject against rubble. Need distinct fin blotch evidence. inaturalist:photo:619488878",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5818",
+        "lineSHA256": "c3e4bcaf9f80b8c0e4e2b5296a3cc850774ad15069707e55f3fa340390ef09d5"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:205",
+        "lineSHA256": "e4d87b66235065dd30283ffd65df07b67b15040a69ed87ffc1ac16cbd594ec18"
+      }
+    ]
+  },
+  "group": "spiny",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/49a77e18-9137-56d8-83ee-ec9cd2db3e8d-inat-619488878.jpg",
+  "photoSHA256": "97ba3cb97ccf4a1c1da6869f95daac06c95671b4557b27003b128fcec63cdd0f",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/097/49a77e18-9137-56d8-83ee-ec9cd2db3e8d/native.png",
+    "sha256": "da1c4a61f2c8e8cf0a48471dc81225452dd68e6bd98829d3e368da18898bb1d4"
+  }
+}

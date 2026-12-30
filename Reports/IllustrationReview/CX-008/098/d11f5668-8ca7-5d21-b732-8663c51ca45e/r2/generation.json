@@ -1,0 +1,91 @@
+{
+  "speciesId": "d11f5668-8ca7-5d21-b732-8663c51ca45e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    },
+    {
+      "role": "preserve successful traits of this revision",
+      "path": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/native.png",
+      "sha256": "8b506322cf43d5d64081f4e5f6a71fbd419dfa4f3bd9f08a136335c236d183b2"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4623",
+    "inaturalist:photo:201456101"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Image 3: preserve successful traits of this revision Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus doliatus (Barred spinefoot), d11f5668-8ca7-5d21-b732-8663c51ca45e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian and Pacific Oceans. Reaches about 25 cm standard length. Recorded at depths of 0–15 m.\n\nG — Biology\nadult. Streamlined oval rabbitfish with pointed mouth, fine closely spaced narrow blue vertical bars on pale yellow silver sides, two strong oblique dark bars through eye and behind head. Yellow dorsal edge, yellow rear fins and deep forked golden tail. Single individual. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nEdit last image. Preserve oval compressed body and species markings, show exactly thirteen dorsal spines and seven anal spines followed by softer rays, full tips with clean transparency around all edges. Remove any glow or background haze.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "b985b2e324089255e7d0b3e1672cb85c944568a32e21e18770aefb399efdd994",
+  "appearanceSHA256": "ffc091d6fbde7c749c247d4e7bd5ac5cc00335aa4aff4490a7503fa335ee82e5",
+  "identitySHA256": "ef5c02e3ce8968b361c5a15082672349221581d535f4a82bce47fcdf4096a936",
+  "promptSHA256": "15c00723cf0d9925c01580dd64e1046b9117403fd920f3c934b8769f87329cd0",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: schooling."
+  ],
+  "study": {
+    "speciesId": "d11f5668-8ca7-5d21-b732-8663c51ca45e",
+    "scientificName": "Siganus doliatus",
+    "commonName": "Barred spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Streamlined oval rabbitfish with pointed mouth, fine closely spaced narrow blue vertical bars on pale yellow silver sides, two strong oblique dark bars through eye and behind head. Yellow dorsal edge, yellow rear fins and deep forked golden tail. Single individual. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:4623",
+      "inaturalist:photo:201456101"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "revisionSource": {
+      "source": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/native.png",
+      "sha256": "8b506322cf43d5d64081f4e5f6a71fbd419dfa4f3bd9f08a136335c236d183b2",
+      "speciesId": "d11f5668-8ca7-5d21-b732-8663c51ca45e",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 same species draft"
+    },
+    "correction": "Edit last image. Preserve oval compressed body and species markings, show exactly thirteen dorsal spines and seven anal spines followed by softer rays, full tips with clean transparency around all edges. Remove any glow or background haze."
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/d11f5668-8ca7-5d21-b732-8663c51ca45e-inat-201456101.jpg",
+  "photoSHA256": "9c4a79cf2e83de1bf7d08fc17b6e26d1f6aa0b30025188448c971f280d3da92b",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "R1 elongated group incompatible with oval body. Recheck meristics under deep-bodied presentation and remove edge haze.",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/r2/native.png",
+    "sha256": "1887946453cacb62d2a50bcbbba7e490bb259d835fc8bf67576784d61c32a2ca"
+  }
+}

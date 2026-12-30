@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+    "assetID": "illus:bf37b51d-e820-57de-8d7b-f28d97deb67b:adult:lateral",
+    "scientificName": "Pterois russelii",
+    "commonName": "Plaintail turkeyfish",
+    "master": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/native.png",
+    "nativeSHA256": "5b8cad0c38c37204a62c0f82aee9155b97326e8811a7a19b24fe39b421432820",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Unspotted tail clear. Check apparent low spine count and eye tentacles."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/generation.json",
+    "generationSHA256": "bc5db9dc58d7e6e79730ef2a55bcc5302ba1d938ced599bc45b94a0f3c55bd96",
+    "origin": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/generation.json",
+    "originSHA256": "bc5db9dc58d7e6e79730ef2a55bcc5302ba1d938ced599bc45b94a0f3c55bd96"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f15d07bee1d2b928f31977cd28dc97bf49b7999b04186b0cf4eadc63cd1b90e2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      17,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 182,
+  "path": "thumbnails/bf37b51d-e820-57de-8d7b-f28d97deb67b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 21864,
+  "format": "webp",
+  "sha256": "b69d96e80f4f13469997596d2f954b4f03f1452dc3f2626048b5901463c9beb9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          243,
+          170
+        ],
+        "margins": [
+          16,
+          11,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8736263736263736
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          241,
+          168
+        ],
+        "margins": [
+          19,
+          13,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8516483516483516
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          240,
+          167
+        ],
+        "margins": [
+          19,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8351648351648352
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 14,
+    "enclosedTransparent": 1062,
+    "faint": 1589,
+    "possibleMatte": 514
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1706,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:11:28.069362+00:00"
+}

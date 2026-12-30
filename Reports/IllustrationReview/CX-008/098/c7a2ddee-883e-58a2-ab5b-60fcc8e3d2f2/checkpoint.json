@@ -1,0 +1,185 @@
+{
+  "id": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "57f2829226446a45bed97462c56958a63ec05fe42f7105d2add2ccb11435ee9e",
+      "usage": "standard candidate",
+      "processingID": "39f9bafa7c7b4ad9b169146978cd875ec49bb6e81c914a4e543c4c2ca92c7b75",
+      "historicalIssues": [],
+      "presentationGroup": "complex",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/39f9bafa7c7b4ad9/display/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2-illus-adult-lateral-r1.webp",
+      "bytes": 175052,
+      "size": [
+        1024,
+        563
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "9127c548775c938d56974a295e98ea763c7decedd91b4d660432cd2eedcc1f49",
+      "usage": "standard candidate",
+      "processingID": "6dc3b26c8e3fa19f2ac37b702f56191e14eded63d406a9572e23d205654d0ecb",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "complex",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/6dc3b26c8e3fa19f/thumbnails/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 15832,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+      "variant": "adult",
+      "group": "spiny",
+      "view": "lateral",
+      "revision": 1,
+      "id": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+      "assetID": "illus:c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2:adult:lateral",
+      "scientificName": "Sebastapistes cyanostigma",
+      "commonName": "Yellowspotted scorpionfish",
+      "master": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/native.png",
+      "nativeSHA256": "21231b89aeca72daabebcf87a4fa52f5c4fdaf1eb2778422e4f947281cf89e3e",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check dot spacing, saturation and spine count."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/generation.json",
+      "generationSHA256": "eae2e1ceb0a3322dee3ca439b876be247f9aaa04faba9835830d1e9f351dea49",
+      "origin": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/generation.json",
+      "originSHA256": "eae2e1ceb0a3322dee3ca439b876be247f9aaa04faba9835830d1e9f351dea49"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2201690,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1756,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            18,
+            0
+          ],
+          "occupancy": [
+            0.9898534385569335,
+            1.0
+          ],
+          "centerOffset": [
+            -9.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            50,
+            24,
+            1726,
+            862
+          ],
+          "margins": [
+            50,
+            24,
+            48,
+            25
+          ],
+          "occupancy": [
+            0.9447576099210823,
+            0.9447576099210823
+          ],
+          "centerOffset": [
+            1.0,
+            -0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            50,
+            25,
+            1725,
+            861
+          ],
+          "margins": [
+            50,
+            25,
+            49,
+            26
+          ],
+          "occupancy": [
+            0.9441939120631342,
+            0.9425028184892897
+          ],
+          "centerOffset": [
+            0.5,
+            -0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 169,
+      "opaqueEdge": 0,
+      "components": 1858,
+      "outsideLargest": 7587,
+      "enclosedTransparent": 4466,
+      "faint": 39276,
+      "possibleMatte": 11334
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "098",
+  "processed": "2026-12-30",
+  "scientificReview": "Check dot spacing, saturation and spine count.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+    "revision": 1,
+    "text": "Rose-red scorpionfish with bright yellow patches, tiny blue-white dots and yellow fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "21231b89aeca72daabebcf87a4fa52f5c4fdaf1eb2778422e4f947281cf89e3e",
+    "hashes": [
+      "57f2829226446a45bed97462c56958a63ec05fe42f7105d2add2ccb11435ee9e",
+      "9127c548775c938d56974a295e98ea763c7decedd91b4d660432cd2eedcc1f49"
+    ]
+  }
+}

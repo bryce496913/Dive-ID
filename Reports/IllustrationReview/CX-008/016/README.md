@@ -9,7 +9,7 @@ Species | Revision | Files | Review
 Neoglyphidodon nigroris | — | — | Yellow with two black longitudinal stripes suggests juvenile. Need adult colour. inaturalist:photo:14810607
 Neoglyphidodon polyacanthus | — | — | Yellow with blue lines and eyespots. Confirm adult phase. inaturalist:photo:620507078
 [Neoglyphidodon thoracotaeniatus](2caffa55-4897-565d-aa7f-32f950102213/) | 1 | [master](2caffa55-4897-565d-aa7f-32f950102213/native.png) · [display](exports/contract/2caffa55-4897-565d-aa7f-32f950102213/fee3a5f5ca1fbe61/display/2caffa55-4897-565d-aa7f-32f950102213-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/2caffa55-4897-565d-aa7f-32f950102213/656c1dafd7c5d6ea/thumbnails/2caffa55-4897-565d-aa7f-32f950102213-illus-adult-lateral-r1-thumb.webp) | Pair passes · Verify slant and extension above eye against archive. Check black coverage on throat.
-Neopomacentrus anabatoides | — | — | Verify exported two dorsal spines against taxonomic description before drawing. inaturalist:photo:460707275
+Neopomacentrus anabatoides | — | — | Reconcile changed identity or appearance. Verify exported two dorsal spines against taxonomic description before drawing. inaturalist:photo:460707275
 Neopomacentrus azysron | — | — | Overhead school too small to resolve yellow anal. inaturalist:photo:736940420
 Neopomacentrus bankieri | — | — | Distant dark school. No discernible fin colour. inaturalist:photo:80217189
 Neopomacentrus cyanomos | — | — | Dark tail in catch. Resolve white and yellow tail traits against phase and geography. inaturalist:photo:604569962
@@ -26,7 +26,7 @@ Parma kermadecensis | — | — | High contrast pale bands on black. Check juven
 Parma mccullochi | — | — | Blue and yellow likely juvenile. Require adult. inaturalist:photo:468153709
 Parma microlepis | — | — | Blue-ringed ocellus and strong head lines. Verify transitional phase. inaturalist:photo:452568043
 Parma occidentalis | — | — | Distant against rock, no clear fin margins. inaturalist:photo:248942966
-Parma oligolepis | — | — | Two dorsal spines in export require confirmation. Oblique photo does not resolve. inaturalist:photo:181776572
+Parma oligolepis | — | — | Reconcile changed identity or appearance. Two dorsal spines in export require confirmation. Oblique photo does not resolve. inaturalist:photo:181776572
 Parma polylepis | — | — | Distant barred individual. Confirm maturity. inaturalist:photo:248668561
 Parma victoriae | — | — | Folded stranded specimen. Need live colour and open fin reference. inaturalist:photo:45587217
 Plectroglyphidodon altus | — | — | Tail-on. Cannot establish cheek and flank marks. inaturalist:photo:721753765

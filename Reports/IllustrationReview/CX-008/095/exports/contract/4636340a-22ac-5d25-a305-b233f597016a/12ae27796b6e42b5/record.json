@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4636340a-22ac-5d25-a305-b233f597016a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4636340a-22ac-5d25-a305-b233f597016a",
+    "assetID": "illus:4636340a-22ac-5d25-a305-b233f597016a:adult:lateral",
+    "scientificName": "Pristigenys niphonia",
+    "commonName": "Japanese bigeye",
+    "master": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/native.png",
+    "nativeSHA256": "d9dfed2738b5c8608e8587033fe48f4f48f2f0e2e27f0bfb348a2a303444afe5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bar contrast strong. Verify spine count and pelvic margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/generation.json",
+    "generationSHA256": "8cd87f5aea257fd4a4251a9993f9725d8d7e72e759f3f31339e8dab34b553d3e",
+    "origin": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/generation.json",
+    "originSHA256": "8cd87f5aea257fd4a4251a9993f9725d8d7e72e759f3f31339e8dab34b553d3e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "12ae27796b6e42b5c9b3d332ca95f571f2cd91461ca425fa9f176521456ed08d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/4636340a-22ac-5d25-a305-b233f597016a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12542,
+  "format": "webp",
+  "sha256": "760fbb2ce45b2ada24511842c1b26520e7d816ab50dedd3cf771ee104fe21e6b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          240,
+          132
+        ],
+        "margins": [
+          18,
+          11,
+          16,
+          10
+        ],
+        "occupancy": [
+          0.8671875,
+          0.852112676056338
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          238,
+          130
+        ],
+        "margins": [
+          22,
+          13,
+          18,
+          12
+        ],
+        "occupancy": [
+          0.84375,
+          0.823943661971831
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          13,
+          237,
+          129
+        ],
+        "margins": [
+          23,
+          13,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.8359375,
+          0.8169014084507042
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 115,
+    "enclosedTransparent": 526,
+    "faint": 846,
+    "possibleMatte": 298
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7445,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:28.944355+00:00"
+}

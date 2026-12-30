@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e1834f8-29c2-543a-b5d3-e5d42e264a40",
+    "assetID": "illus:5e1834f8-29c2-543a-b5d3-e5d42e264a40:adult:lateral",
+    "scientificName": "Zenarchopterus dispar",
+    "commonName": "Feathered river-garfish",
+    "master": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/native.png",
+    "nativeSHA256": "9ed153376b7a07520ad28a08c8789f53d1c532a6a6175845f0c3da15f9b30055",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Paired fins unresolved. Check anal fin length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/generation.json",
+    "generationSHA256": "10cfea52cd54936ddbecbef176a2ccb0ee8ae2888ed574fc1493f26657a94d25",
+    "origin": "Reports/IllustrationReview/CX-008/104/5e1834f8-29c2-543a-b5d3-e5d42e264a40/generation.json",
+    "originSHA256": "10cfea52cd54936ddbecbef176a2ccb0ee8ae2888ed574fc1493f26657a94d25"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b21c76da761905e64f7d571aa9ed044d7f3cc83e0e139180248737bf354c176d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/5e1834f8-29c2-543a-b5d3-e5d42e264a40-illus-adult-lateral-r1.webp",
+  "bytes": 48586,
+  "format": "webp",
+  "sha256": "ba3f5916e481927f320a055530804ef725f0f9ff980c179973f4e07c94bef88c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          49,
+          966,
+          350
+        ],
+        "margins": [
+          46,
+          49,
+          58,
+          53
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7468982630272953
+        ],
+        "centerOffset": [
+          -6.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          54,
+          131,
+          961,
+          268
+        ],
+        "margins": [
+          54,
+          131,
+          63,
+          135
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.3399503722084367
+        ],
+        "centerOffset": [
+          -4.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          55,
+          132,
+          960,
+          267
+        ],
+        "margins": [
+          55,
+          132,
+          64,
+          136
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.3349875930521092
+        ],
+        "centerOffset": [
+          -4.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 511,
+    "outsideLargest": 5566,
+    "enclosedTransparent": 1713,
+    "faint": 10126,
+    "possibleMatte": 7452
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3993,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:04:02.409141+00:00"
+}

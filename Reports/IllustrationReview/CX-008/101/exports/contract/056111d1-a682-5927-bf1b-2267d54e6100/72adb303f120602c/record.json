@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "056111d1-a682-5927-bf1b-2267d54e6100",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "056111d1-a682-5927-bf1b-2267d54e6100",
+    "assetID": "illus:056111d1-a682-5927-bf1b-2267d54e6100:adult:lateral",
+    "scientificName": "Saurida undosquamis",
+    "commonName": "Brushtooth lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/native.png",
+    "nativeSHA256": "ce71a9e8dadb37e7685acc60497ac449c014f58414f4c338927f06dd5ecba547",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot count and pectoral outline."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/generation.json",
+    "generationSHA256": "cfe055f898c2fd3356c2efcad4dd24a9a6baee837d6690521d6dd3762219b648",
+    "origin": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/generation.json",
+    "originSHA256": "cfe055f898c2fd3356c2efcad4dd24a9a6baee837d6690521d6dd3762219b648"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "72adb303f120602cfc26fd95309f465f80e59f96e23d7ab28a29b62c57bde744",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      17,
+      21,
+      2157,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/056111d1-a682-5927-bf1b-2267d54e6100-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8752,
+  "format": "webp",
+  "sha256": "cd8a98d4fb9f6971e7e95fcf80986d9cfb6fd7c01f72a13a365347b111ebbe79",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          13,
+          246,
+          82
+        ],
+        "margins": [
+          10,
+          13,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.921875,
+          0.69
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          15,
+          244,
+          80
+        ],
+        "margins": [
+          12,
+          15,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.90625,
+          0.65
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          15,
+          244,
+          79
+        ],
+        "margins": [
+          12,
+          15,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.90625,
+          0.64
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 33,
+    "enclosedTransparent": 306,
+    "faint": 605,
+    "possibleMatte": 161
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5661,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:20.680311+00:00"
+}

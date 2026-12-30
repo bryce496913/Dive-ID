@@ -1,0 +1,70 @@
+{
+  "speciesId": "54f255ec-1bfc-5dbd-9e30-c561a40189dd",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:23125",
+    "inaturalist:photo:349449886"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nArothron inconditus (Bellystriped blaasop), 54f255ec-1bfc-5dbd-9e30-c561a40189dd. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Tetraodontidae (puffers), recorded from the Atlantic Ocean. Reaches about 40 cm total length.\n\nG — Biology\nadult. Uninflated puffer with warm tan back fading to cream belly, tapered snout, blue around eye, dark mouth and bold black oval around pectoral base. Small opposite rear dorsal and anal fans, pale truncate caudal, no pelvics. Keep ventral lines subtle where underside turns away. Dorsal fin: 10–12 soft rays. Anal fin: 10–12 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "759fdf89931dc601397e1a35fb43efa1f6db751671ca1e0b7c3d618adec712eb",
+  "appearanceSHA256": "90302a6db47277123f61d9a9b4ae840448c56dea6cbc631d2f317e59ff1f5291",
+  "identitySHA256": "b37c94866b9a44baba0453a7b330bc4e753abdefbf026467f87f58f71f2d2cb0",
+  "promptSHA256": "f5bdf8788543a9cb14794a984765719725840120ec8ba09e50b97e9a15d70c65",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "54f255ec-1bfc-5dbd-9e30-c561a40189dd",
+    "scientificName": "Arothron inconditus",
+    "commonName": "Bellystriped blaasop",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Uninflated puffer with warm tan back fading to cream belly, tapered snout, blue around eye, dark mouth and bold black oval around pectoral base. Small opposite rear dorsal and anal fans, pale truncate caudal, no pelvics. Keep ventral lines subtle where underside turns away. Dorsal fin: 10–12 soft rays. Anal fin: 10–12 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:23125",
+      "inaturalist:photo:349449886"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    }
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/54f255ec-1bfc-5dbd-9e30-c561a40189dd-inat-349449886.jpg",
+  "photoSHA256": "01faa0e7631a9a49b8f800a7b5b05721d2d176d2ba0f83577c70810cc28829c6",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b",
+    "assetID": "illus:542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b:adult:lateral",
+    "scientificName": "Siganus trispilos",
+    "commonName": "Threeblotched rabbitfish",
+    "master": "Reports/IllustrationReview/CX-008/099/542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b/native.png",
+    "nativeSHA256": "f33f74af2700e6ce094a939fead4cd6710e9b6531d80bf7fb5309d119a9b0e62",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extent of front blotch and facial lines."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b/generation.json",
+    "generationSHA256": "cd8f127e7082576b2a5a81567efdcd60aca4501e7fe2b316c9be78a79148da8a",
+    "origin": "Reports/IllustrationReview/CX-008/099/542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b/generation.json",
+    "originSHA256": "cd8f127e7082576b2a5a81567efdcd60aca4501e7fe2b316c9be78a79148da8a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "271801ad76428c2b5acd5faca447e3f188a9e31d453dfddaedd8be68aea3adf2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/542ce9c9-f8a3-5c05-8e2a-1f9bccaf4a9b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12928,
+  "format": "webp",
+  "sha256": "c4009ff4ba49f08ca01d54ea088736848f6000b2df175780f81c3b5e8e0ca049",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          131
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.8828125,
+          0.851063829787234
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          240,
+          129
+        ],
+        "margins": [
+          18,
+          13,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          240,
+          129
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 13,
+    "enclosedTransparent": 482,
+    "faint": 754,
+    "possibleMatte": 64
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.3682,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:09.423336+00:00"
+}

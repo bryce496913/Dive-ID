@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3beb3fbc-8402-53ad-85ff-d7339aece637",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3beb3fbc-8402-53ad-85ff-d7339aece637",
+    "assetID": "illus:3beb3fbc-8402-53ad-85ff-d7339aece637:adult:lateral",
+    "scientificName": "Ostracion rhinorhynchos",
+    "commonName": "Horn-nosed boxfish",
+    "master": "Reports/IllustrationReview/CX-008/092/3beb3fbc-8402-53ad-85ff-d7339aece637/native.png",
+    "nativeSHA256": "08c31d96d54c8cb7db84bf3fcf04b2272accf1b7906dcac0343448d1e3a47481",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Projection and tracery present. Verify adult phase, tail colour and density of markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/092/3beb3fbc-8402-53ad-85ff-d7339aece637/generation.json",
+    "generationSHA256": "6b4b1a868cfe3a4ce167699d460ae42da8872109bac5485778a19e050295356e",
+    "origin": "Reports/IllustrationReview/CX-008/092/3beb3fbc-8402-53ad-85ff-d7339aece637/generation.json",
+    "originSHA256": "6b4b1a868cfe3a4ce167699d460ae42da8872109bac5485778a19e050295356e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8a197fcbefe4bf073e390879b4173ebb4258309f7803ad609c9c38c56f6716b2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      25,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/3beb3fbc-8402-53ad-85ff-d7339aece637-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13080,
+  "format": "webp",
+  "sha256": "ce5d91368bdcfe047c9ab155da88377b9c0cad21f9b75a2539b26cf0175882f0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          25,
+          244,
+          125
+        ],
+        "margins": [
+          15,
+          25,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7299270072992701
+        ],
+        "centerOffset": [
+          1.5,
+          6.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          27,
+          242,
+          106
+        ],
+        "margins": [
+          17,
+          27,
+          14,
+          31
+        ],
+        "occupancy": [
+          0.87890625,
+          0.5766423357664233
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          28,
+          241,
+          105
+        ],
+        "margins": [
+          18,
+          28,
+          15,
+          32
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5620437956204379
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 18,
+    "enclosedTransparent": 446,
+    "faint": 712,
+    "possibleMatte": 218
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0673,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:50:49.103838+00:00"
+}

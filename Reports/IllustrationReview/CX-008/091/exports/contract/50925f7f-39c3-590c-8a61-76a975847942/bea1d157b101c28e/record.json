@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "50925f7f-39c3-590c-8a61-76a975847942",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "50925f7f-39c3-590c-8a61-76a975847942",
+    "assetID": "illus:50925f7f-39c3-590c-8a61-76a975847942:adult:lateral",
+    "scientificName": "Acanthostracion polygonium",
+    "commonName": "Honeycomb cowfish",
+    "master": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/native.png",
+    "nativeSHA256": "2c069c937274a71e27a0de8aacecb488ca6191e325f114e86c0d5a7f73d97728",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Honeycomb clear but coarse. Check posterior spines, horn angle and tail pigmentation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/generation.json",
+    "generationSHA256": "16c41d9fe20f642f174b8482b3528757c08e2a1ec01b73e6f7389872025b51fa",
+    "origin": "Reports/IllustrationReview/CX-008/091/50925f7f-39c3-590c-8a61-76a975847942/generation.json",
+    "originSHA256": "16c41d9fe20f642f174b8482b3528757c08e2a1ec01b73e6f7389872025b51fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bea1d157b101c28e653561989b126f30f3e9c376eda30ae3fe64b1dde8f74d2b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/50925f7f-39c3-590c-8a61-76a975847942-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13792,
+  "format": "webp",
+  "sha256": "0a6508bcf1b71914192955996a3b076ead138d5b4bc080477b4de5a32baae1ba",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          241,
+          120
+        ],
+        "margins": [
+          17,
+          12,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.782608695652174
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          20,
+          239,
+          118
+        ],
+        "margins": [
+          19,
+          20,
+          17,
+          20
+        ],
+        "occupancy": [
+          0.859375,
+          0.7101449275362319
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          20,
+          239,
+          117
+        ],
+        "margins": [
+          19,
+          20,
+          17,
+          21
+        ],
+        "occupancy": [
+          0.859375,
+          0.7028985507246377
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 16,
+    "enclosedTransparent": 518,
+    "faint": 730,
+    "possibleMatte": 94
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.9277,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:42.443900+00:00"
+}

@@ -1,0 +1,76 @@
+{
+  "speciesId": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7873",
+    "inaturalist:photo:212403929"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCaracanthus maculatus (Spotted coral croucher), 7e18bbb5-6a8e-5098-b530-f84d2c1a8d76. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Scorpaenidae (scorpionfishes or rockfishes), recorded from the Indian and Pacific Oceans. Reaches about 5 cm total length. Recorded at depths of 3–15 m.\n\nG — Biology\nadult. Tiny compressed grey brown coral croucher with rounded blunt face, high dark eye, irregular scattered small dark reddish spots concentrated toward head, smooth arched back with low spiny anterior section and rounded rear dorsal, dark broad pectoral and narrow tail base ending in translucent fan. Dorsal fin: 7–8 spines, 12–13 soft rays. Anal fin: 2 spines, 11–12 soft rays\nCompare against trace fin attachments. Prevent fused rays and invented fans. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ncomplex, lateral, left, fins naturally spread. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "f4c4d251a0d7bb0f635a3288f3b14444a8dfe5d9ad7090a3f63bafe24a1b2838",
+  "appearanceSHA256": "1a3e0456ad9d646c72652cdc7feebb644ac89778c0055649a047897646d12f96",
+  "identitySHA256": "ce11b79fa18b460d8e3cfe7de265d618b6173781a6246425d6eb414eb7c28aee",
+  "promptSHA256": "7bdd47f7b2d8eaba56e03a34b49b694212e345eda2b1524215eee27f610f7d9f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Scorpaenoidei."
+  ],
+  "study": {
+    "speciesId": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "scientificName": "Caracanthus maculatus",
+    "commonName": "Spotted coral croucher",
+    "group": "spiny",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Tiny compressed grey brown coral croucher with rounded blunt face, high dark eye, irregular scattered small dark reddish spots concentrated toward head, smooth arched back with low spiny anterior section and rounded rear dorsal, dark broad pectoral and narrow tail base ending in translucent fan. Dorsal fin: 7–8 spines, 12–13 soft rays. Anal fin: 2 spines, 11–12 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:7873",
+      "inaturalist:photo:212403929"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "spiny"
+    }
+  },
+  "group": "spiny",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76-inat-212403929.jpg",
+  "photoSHA256": "1c3019306daf6c3e3858482455cbe3ebe3d6bdcaf5f87a4e659c1e4a5abf4ed0",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/native.png",
+    "sha256": "898cd80af547b0202160a40a31ad81b34b2a07fba7fc017d7e013cca10e9fed0"
+  }
+}

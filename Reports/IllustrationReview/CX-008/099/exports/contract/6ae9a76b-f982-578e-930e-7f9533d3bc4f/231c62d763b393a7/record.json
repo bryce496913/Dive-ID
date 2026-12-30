@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6ae9a76b-f982-578e-930e-7f9533d3bc4f",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6ae9a76b-f982-578e-930e-7f9533d3bc4f",
+    "assetID": "illus:6ae9a76b-f982-578e-930e-7f9533d3bc4f:adult:lateral",
+    "scientificName": "Siganus uspi",
+    "commonName": "Bicolored foxface",
+    "master": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/native.png",
+    "nativeSHA256": "7f3a5f2e9f1bbe1c17bda0f4f34788d8d3aa327214d35ca475cc8bcc21470c9c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check snout length, pelvic visibility and posterior boundary."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/generation.json",
+    "generationSHA256": "392b1b33a956694e18452df581bd5d3b9d0dfdc64ba20f99ed538bbf1d6dc645",
+    "origin": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/generation.json",
+    "originSHA256": "392b1b33a956694e18452df581bd5d3b9d0dfdc64ba20f99ed538bbf1d6dc645"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "231c62d763b393a7b1853fc4f0b23ff5cac4bfdad740d955d3f7d334d0206b30",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 708,
+  "path": "display/6ae9a76b-f982-578e-930e-7f9533d3bc4f-illus-adult-lateral-r1.webp",
+  "bytes": 123632,
+  "format": "webp",
+  "sha256": "04fd9a337394fd76962f20f0804a8b1717ea2a42a6ca4cfa2928f3bb1eb39d7f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          662
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.864406779661017
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          75,
+          104,
+          969,
+          560
+        ],
+        "margins": [
+          75,
+          104,
+          55,
+          148
+        ],
+        "occupancy": [
+          0.873046875,
+          0.6440677966101694
+        ],
+        "centerOffset": [
+          10.0,
+          -22.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          106,
+          969,
+          559
+        ],
+        "margins": [
+          75,
+          106,
+          55,
+          149
+        ],
+        "occupancy": [
+          0.873046875,
+          0.6398305084745762
+        ],
+        "centerOffset": [
+          10.0,
+          -21.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 184,
+    "outsideLargest": 727,
+    "enclosedTransparent": 2301,
+    "faint": 7654,
+    "possibleMatte": 2303
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0209,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:10.619713+00:00"
+}

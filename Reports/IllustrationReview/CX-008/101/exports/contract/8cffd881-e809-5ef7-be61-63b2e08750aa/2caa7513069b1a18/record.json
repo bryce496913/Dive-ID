@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8cffd881-e809-5ef7-be61-63b2e08750aa",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8cffd881-e809-5ef7-be61-63b2e08750aa",
+    "assetID": "illus:8cffd881-e809-5ef7-be61-63b2e08750aa:adult:lateral",
+    "scientificName": "Saurida tumbil",
+    "commonName": "Greater lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/8cffd881-e809-5ef7-be61-63b2e08750aa/native.png",
+    "nativeSHA256": "5bb941e6d8a49458fa5c451d0b7dbee8ece9f470f6da9a1047d5c9c4e00dc747",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify exaggerated tail bands and relative jaw length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/8cffd881-e809-5ef7-be61-63b2e08750aa/generation.json",
+    "generationSHA256": "259a9018dc1d399261b6c4a3c2066513c97e602f7158e7e416fdd497eff9c5b3",
+    "origin": "Reports/IllustrationReview/CX-008/101/8cffd881-e809-5ef7-be61-63b2e08750aa/generation.json",
+    "originSHA256": "259a9018dc1d399261b6c4a3c2066513c97e602f7158e7e416fdd497eff9c5b3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2caa7513069b1a1836ccde51a6611eb1f9f0cf1aa3f35ae6c3d5be1da2cd1803",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/8cffd881-e809-5ef7-be61-63b2e08750aa-illus-adult-lateral-r1.webp",
+  "bytes": 80806,
+  "format": "webp",
+  "sha256": "a24353fe6fd87b092c7ef282a0319bea3d6cfc6678cd275b697893c16fe7a5ae",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          52,
+          50,
+          978,
+          351
+        ],
+        "margins": [
+          52,
+          50,
+          46,
+          54
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7432098765432099
+        ],
+        "centerOffset": [
+          3.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          54,
+          60,
+          976,
+          344
+        ],
+        "margins": [
+          54,
+          60,
+          48,
+          61
+        ],
+        "occupancy": [
+          0.900390625,
+          0.7012345679012346
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          55,
+          61,
+          975,
+          344
+        ],
+        "margins": [
+          55,
+          61,
+          49,
+          61
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6987654320987654
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 255,
+    "outsideLargest": 2219,
+    "enclosedTransparent": 1652,
+    "faint": 6452,
+    "possibleMatte": 3736
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1202,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:19.968124+00:00"
+}

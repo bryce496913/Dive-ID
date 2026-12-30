@@ -1,0 +1,100 @@
+{
+  "speciesId": "a091b078-d998-51d9-9517-8811558ee89f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5827",
+    "inaturalist:photo:201118405"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNemapterois biocellatus (Twospot turkeyfish), a091b078-d998-51d9-9517-8811558ee89f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Scorpaenidae (scorpionfishes or rockfishes), recorded from the Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 1–40 m.\n\nG — Biology\nadult. Small dark reddish brown lionfish with orange flanks, pale bands and tiny dark spotting, two long banded feelers projecting forward from snout. Broad rounded black and cream banded pectoral fan, short spiny dorsal then two distinct black eyespots with pale rings on soft dorsal, fine spotted translucent tail. Dorsal fin: 13 spines, 9 soft rays. Anal fin: 3 spines, 5 soft rays\nCompare against trace fin attachments. Prevent fused rays and invented fans. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ncomplex, lateral, left, fins naturally spread. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "3a438093b7f4ce58edc452ee37d4019a6c9f03a79f7a4261c082eb2dca8175c6",
+  "appearanceSHA256": "8893bd2e41a35ac4fbea22f883dc1d07151132d8bd71646ad770e27796d63960",
+  "identitySHA256": "5b02a48d77dcbedd78cb6f4c79fe71d599e3f74f2b37a2cca30ff362cc77a855",
+  "promptSHA256": "429adc36a10bae36c9ffa0e06042c9c69c36d1f4e61caa5babec93d7b32a805b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Scorpaenoidei.",
+    "updated_scientific_name: First listed as Dendrochirus biocellatus."
+  ],
+  "study": {
+    "speciesId": "a091b078-d998-51d9-9517-8811558ee89f",
+    "scientificName": "Nemapterois biocellatus",
+    "commonName": "Twospot turkeyfish",
+    "group": "spiny",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Small dark reddish brown lionfish with orange flanks, pale bands and tiny dark spotting, two long banded feelers projecting forward from snout. Broad rounded black and cream banded pectoral fan, short spiny dorsal then two distinct black eyespots with pale rings on soft dorsal, fine spotted translucent tail. Dorsal fin: 13 spines, 9 soft rays. Anal fin: 3 spines, 5 soft rays",
+    "reviewEvidence": "FishBase morphology and keys both specify two dorsal eyespots, translated notes allow variation. Show two on visible soft dorsal. Archive supports broad banded pectorals and extended feelers.",
+    "evidence": [
+      "FishBase:SpecCode:5827",
+      "inaturalist:photo:201118405"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "spiny"
+    },
+    "priorHold": "Dorsal ocelli partly overlapping in overhead view. Need side profile and count. inaturalist:photo:201118405",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5827",
+        "lineSHA256": "f9e9fadf922de5f26291eb4d75ac5feb8ee0cdb50c7e111cd04d7766ded79472"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:205",
+        "lineSHA256": "4d6efd9738142c286324ee50ec96914108fa7bb2b793800b2cba7d1e3945a03f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Dendrochirus biocellatus",
+        "lineSHA256": "983aefa0f8aff77f64e4572f414e8136595c0711db4d6a834d6886e9dfc34079"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Pfauenaugen-Zwergfeuerfisch, fr:Ptérois ocellé, es:Dendrochirus biocellatus",
+        "lineSHA256": "0aa7df05183efa6f774a035f60fe24cafa2d035874563bd36129575359254074"
+      }
+    ]
+  },
+  "group": "spiny",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/a091b078-d998-51d9-9517-8811558ee89f-inat-201118405.jpg",
+  "photoSHA256": "dd483698fc66ab2b2d02baf6aed5e1a14609e78d096f0c6ca22eb2daf7d0ecc2",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/096/a091b078-d998-51d9-9517-8811558ee89f/native.png",
+    "sha256": "a7b409897d02e7bbc07a5ddfeb3bd7098d655c966e4b68de83d2abab33404229"
+  }
+}

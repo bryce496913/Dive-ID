@@ -11,7 +11,7 @@ Pomacentrus proteus | — | — | Blue line and posterior ring may represent you
 Pomacentrus similis | — | — | Oblique view hides yellow boundary and most fin outlines. Need lateral comparison to related blue damsels. inaturalist:photo:249635529
 Pomacentrus simsiang | — | — | Blue head stripe and dorsal eye mark need adult phase confirmation. inaturalist:photo:713006020
 Pomacentrus smithi | — | — | School partly hidden by coral. Cannot isolate a complete adult and resolve blue spots. inaturalist:photo:326743347
-Pomacentrus spilotoceps | — | — | Verify unusual eight dorsal spines in export and face spotting with clearer lateral evidence. inaturalist:photo:300020615
+Pomacentrus spilotoceps | — | — | Reconcile changed identity or appearance. Verify unusual eight dorsal spines in export and face spotting with clearer lateral evidence. inaturalist:photo:300020615
 [Pomacentrus stigma](eea1e204-5118-55a5-933c-4e3357675b2f/) | 1 | [master](eea1e204-5118-55a5-933c-4e3357675b2f/native.png) · [display](exports/contract/eea1e204-5118-55a5-933c-4e3357675b2f/e5c01955cbb2cc34/display/eea1e204-5118-55a5-933c-4e3357675b2f-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/eea1e204-5118-55a5-933c-4e3357675b2f/768570f797235782/thumbnails/eea1e204-5118-55a5-933c-4e3357675b2f-illus-adult-lateral-r1-thumb.webp) | Pair passes · Yellow and dark spot distinct. Verify spot position against spread tail.
 Pomacentrus sulfureus | — | — | Yellow silhouette too distant to resolve small spots or trim. inaturalist:photo:123406817
 Pomacentrus taeniometopon | — | — | Turbid water hides yellow tail and flank pattern. inaturalist:photo:644491137

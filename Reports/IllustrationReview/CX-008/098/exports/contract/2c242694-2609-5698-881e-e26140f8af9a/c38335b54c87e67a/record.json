@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2c242694-2609-5698-881e-e26140f8af9a",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2c242694-2609-5698-881e-e26140f8af9a",
+    "assetID": "illus:2c242694-2609-5698-881e-e26140f8af9a:adult:lateral",
+    "scientificName": "Taenianotus triacanthus",
+    "commonName": "Leaf scorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/098/2c242694-2609-5698-881e-e26140f8af9a/native.png",
+    "nativeSHA256": "4e1c1eef7411ef22a3a442cd048d41018802c33427de1a967eb478755b10b95c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check exaggerated filaments and dorsal height."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/2c242694-2609-5698-881e-e26140f8af9a/generation.json",
+    "generationSHA256": "f3506b96b35449f374853393c8b696faefe7de2b081f69845e78e3b786513d8b",
+    "origin": "Reports/IllustrationReview/CX-008/098/2c242694-2609-5698-881e-e26140f8af9a/generation.json",
+    "originSHA256": "f3506b96b35449f374853393c8b696faefe7de2b081f69845e78e3b786513d8b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c38335b54c87e67a7e98d83074372b3a405acbddc74608031816a3d3a67c0ea8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/2c242694-2609-5698-881e-e26140f8af9a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 19562,
+  "format": "webp",
+  "sha256": "9b1b1e5755c7b77df516309679e2e7e7ab6adc7ee8dfac917a67f73bcf32875c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          241,
+          167
+        ],
+        "margins": [
+          17,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8666666666666667
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          13,
+          239,
+          165
+        ],
+        "margins": [
+          19,
+          13,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.8444444444444444
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          14,
+          238,
+          163
+        ],
+        "margins": [
+          20,
+          14,
+          18,
+          17
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8277777777777777
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 36,
+    "outsideLargest": 101,
+    "enclosedTransparent": 521,
+    "faint": 1162,
+    "possibleMatte": 336
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7059,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:19.961420+00:00"
+}

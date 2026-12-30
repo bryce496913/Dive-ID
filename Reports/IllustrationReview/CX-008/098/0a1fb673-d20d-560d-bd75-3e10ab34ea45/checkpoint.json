@@ -1,0 +1,189 @@
+{
+  "id": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "ac7cc295ab10d19a08c277a0fa4c43a40824ebca1cfcc4575d4d5536e590463e",
+      "usage": "standard candidate",
+      "processingID": "a9115faa5eb1175f4d4f0d3ef3b39ec90064b8aa9df4f6f588829d4c4c565f99",
+      "historicalIssues": [
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/0a1fb673-d20d-560d-bd75-3e10ab34ea45/a9115faa5eb1175f/display/0a1fb673-d20d-560d-bd75-3e10ab34ea45-illus-adult-lateral-r1.webp",
+      "bytes": 174768,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "1b2589b2165c27ef2e4117e673d05f8df61c7727d8632cf28fab54e627f43901",
+      "usage": "standard candidate",
+      "processingID": "39bb5d4e8e3767d8e158a4401dcb7386ea4749fbc4b1296218d4fad5851d45d5",
+      "historicalIssues": [
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/098/exports/contract/0a1fb673-d20d-560d-bd75-3e10ab34ea45/39bb5d4e8e3767d8/thumbnails/0a1fb673-d20d-560d-bd75-3e10ab34ea45-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 18440,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+      "variant": "adult",
+      "group": "long",
+      "view": "lateral",
+      "revision": 1,
+      "id": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+      "assetID": "illus:0a1fb673-d20d-560d-bd75-3e10ab34ea45:adult:lateral",
+      "scientificName": "Siganus corallinus",
+      "commonName": "Blue-spotted spinefoot",
+      "master": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/native.png",
+      "nativeSHA256": "a38ecbdaafe8f4e7343ddbd6b983f9d645331b436bb8fecb626b5ae5da0f19b1",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check dorsal halo, crescent and spine count. Long template unsuitable for oval body."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/generation.json",
+      "generationSHA256": "3b5e9d0f57318a3873ee753fe1b112a4a6c7e045731ec556321e068d33ce3a7f",
+      "origin": "Reports/IllustrationReview/CX-008/098/0a1fb673-d20d-560d-bd75-3e10ab34ea45/generation.json",
+      "originSHA256": "3b5e9d0f57318a3873ee753fe1b112a4a6c7e045731ec556321e068d33ce3a7f"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2300601,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1774,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "occupancy": [
+            1.0,
+            1.0
+          ],
+          "centerOffset": [
+            0.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            42,
+            0,
+            1737,
+            858
+          ],
+          "margins": [
+            42,
+            0,
+            37,
+            29
+          ],
+          "occupancy": [
+            0.9554678692220969,
+            0.9673055242390078
+          ],
+          "centerOffset": [
+            2.5,
+            -14.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            44,
+            15,
+            1734,
+            857
+          ],
+          "margins": [
+            44,
+            15,
+            40,
+            30
+          ],
+          "occupancy": [
+            0.9526493799323562,
+            0.9492671927846674
+          ],
+          "centerOffset": [
+            2.0,
+            -7.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 1903,
+      "opaqueEdge": 0,
+      "components": 2070,
+      "outsideLargest": 5942,
+      "enclosedTransparent": 8401,
+      "faint": 265298,
+      "possibleMatte": 62427
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "098",
+  "processed": "2026-12-30",
+  "scientificReview": "Check dorsal halo, crescent and spine count. Long template unsuitable for oval body.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "0a1fb673-d20d-560d-bd75-3e10ab34ea45",
+    "revision": 1,
+    "text": "Blue-spotted spinefoot with a yellow back, blue dots, dark eye band and forked yellow tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "a38ecbdaafe8f4e7343ddbd6b983f9d645331b436bb8fecb626b5ae5da0f19b1",
+    "hashes": [
+      "ac7cc295ab10d19a08c277a0fa4c43a40824ebca1cfcc4575d4d5536e590463e",
+      "1b2589b2165c27ef2e4117e673d05f8df61c7727d8632cf28fab54e627f43901"
+    ]
+  }
+}

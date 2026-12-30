@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6aea211b-30b5-572e-b1df-ca3bc09fecf3",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6aea211b-30b5-572e-b1df-ca3bc09fecf3",
+    "assetID": "illus:6aea211b-30b5-572e-b1df-ca3bc09fecf3:adult:lateral",
+    "scientificName": "Canthigaster rivulata",
+    "commonName": "Brown-lined puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/native.png",
+    "nativeSHA256": "b2a9bfe851b1a802e21ad431314743492f4f2b6379030a8525576367f6da6dab",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe contrast and dark anal edging."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/generation.json",
+    "generationSHA256": "72817b350b30cc217ad819df314dd0574c51646feda0bf489fd7c3017b954601",
+    "origin": "Reports/IllustrationReview/CX-008/103/6aea211b-30b5-572e-b1df-ca3bc09fecf3/generation.json",
+    "originSHA256": "72817b350b30cc217ad819df314dd0574c51646feda0bf489fd7c3017b954601"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "127e941382f6ece4766665a769a69fff68d65ed58e9e5669b4d90ff06ad13f48",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/6aea211b-30b5-572e-b1df-ca3bc09fecf3-illus-adult-lateral-r1.webp",
+  "bytes": 105816,
+  "format": "webp",
+  "sha256": "cad402adcfb96bf82daa2b795c70a039590864ab92eede61e4b73b6cbc5eb363",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          69,
+          969,
+          472
+        ],
+        "margins": [
+          68,
+          69,
+          55,
+          86
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7222222222222222
+        ],
+        "centerOffset": [
+          6.5,
+          -8.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          70,
+          968,
+          471
+        ],
+        "margins": [
+          69,
+          70,
+          56,
+          87
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7186379928315412
+        ],
+        "centerOffset": [
+          6.5,
+          -8.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 148,
+    "outsideLargest": 790,
+    "enclosedTransparent": 1975,
+    "faint": 5356,
+    "possibleMatte": 1958
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5144,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:56.295485+00:00"
+}

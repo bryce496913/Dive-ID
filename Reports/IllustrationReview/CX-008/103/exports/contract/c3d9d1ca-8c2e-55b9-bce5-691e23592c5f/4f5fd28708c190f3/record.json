@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c3d9d1ca-8c2e-55b9-bce5-691e23592c5f",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c3d9d1ca-8c2e-55b9-bce5-691e23592c5f",
+    "assetID": "illus:c3d9d1ca-8c2e-55b9-bce5-691e23592c5f:adult:lateral",
+    "scientificName": "Canthigaster coronata",
+    "commonName": "Crowned puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/c3d9d1ca-8c2e-55b9-bce5-691e23592c5f/native.png",
+    "nativeSHA256": "af89cbd7e8cda99f0cb035bffc3b9b7348f738999357d83f56a6382f899da6fa",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check merged crown and first saddle against separate bars in photo."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/c3d9d1ca-8c2e-55b9-bce5-691e23592c5f/generation.json",
+    "generationSHA256": "1d7dc9351c4bccd605cfd41a8b7e45585a432266234f4106d6b5fa3cb1202b3b",
+    "origin": "Reports/IllustrationReview/CX-008/103/c3d9d1ca-8c2e-55b9-bce5-691e23592c5f/generation.json",
+    "originSHA256": "1d7dc9351c4bccd605cfd41a8b7e45585a432266234f4106d6b5fa3cb1202b3b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4f5fd28708c190f35f31ece0557308c1340a396b50f2c643a2131f740e8d330b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 565,
+  "path": "display/c3d9d1ca-8c2e-55b9-bce5-691e23592c5f-illus-adult-lateral-r1.webp",
+  "bytes": 105888,
+  "format": "webp",
+  "sha256": "59945831a3fdd6719f2cbb979fc7b8af9e9fa68cd63df3628811632bcf811a09",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          65,
+          46,
+          976,
+          515
+        ],
+        "margins": [
+          65,
+          46,
+          48,
+          50
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.8300884955752212
+        ],
+        "centerOffset": [
+          8.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          70,
+          60,
+          969,
+          491
+        ],
+        "margins": [
+          70,
+          60,
+          55,
+          74
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7628318584070797
+        ],
+        "centerOffset": [
+          7.5,
+          -7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          61,
+          968,
+          491
+        ],
+        "margins": [
+          70,
+          61,
+          56,
+          74
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7610619469026548
+        ],
+        "centerOffset": [
+          7.0,
+          -6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 141,
+    "outsideLargest": 995,
+    "enclosedTransparent": 2147,
+    "faint": 6458,
+    "possibleMatte": 4076
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3317,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:54.237274+00:00"
+}

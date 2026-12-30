@@ -1,0 +1,93 @@
+{
+  "speciesId": "94c42053-f4d3-5a4d-8208-e1fe16a156a7",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4457",
+    "inaturalist:photo:549289525"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus spinus (Little spinefoot), 94c42053-f4d3-5a4d-8208-e1fe16a156a7. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian and Pacific Oceans. Reaches about 28 cm total length. Recorded at depths of 1–50 m.\n\nG — Biology\nadult. Dark olive brown compressed oval rabbitfish patterned with very fine winding pale lines, pale curved tracks below eye toward lips, yellow iris. Four narrow whitish crossbars on caudal peduncle. Low continuous spiny dorsal, dark striped soft dorsal and anal, yellow olive truncate tail with faint bars. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "205f32318586fe9c9206cebcc40b5165735631526cc6f536c260aa7134ac5a7c",
+  "appearanceSHA256": "1f25a05865d1e5ea3f34a2a63b585ee7730fe2f2d83a92597541fef2f62aa484",
+  "identitySHA256": "9f675e18d46d7b07e4b23cc72066877c01b6516f0f63b4f88dfc0b6ca569c403",
+  "promptSHA256": "e44b27f4a8647c77511f7af150da535671085e65d9a23aebb49d3427a47cd67b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "94c42053-f4d3-5a4d-8208-e1fe16a156a7",
+    "scientificName": "Siganus spinus",
+    "commonName": "Little spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Dark olive brown compressed oval rabbitfish patterned with very fine winding pale lines, pale curved tracks below eye toward lips, yellow iris. Four narrow whitish crossbars on caudal peduncle. Low continuous spiny dorsal, dark striped soft dorsal and anal, yellow olive truncate tail with faint bars. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "Photo resolves pale winding network, yellowish straight tail and paired pale cheek lines. Source and translated observations identify peduncle bars. Article supports four to five and dark median fin stripes. Keep fine eye paths provisional.",
+    "evidence": [
+      "FishBase:SpecCode:4457",
+      "inaturalist:photo:549289525"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Small oblique view obscures eye lines and tail shape. inaturalist:photo:549289525",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4457",
+        "lineSHA256": "cc5138dbab8cdf26f886af281a301d58dd217a5e677204624a1789aaeb4ada02"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:366",
+        "lineSHA256": "a99d7cc9e568e841415698774f7fa418952aef5ed97d3dafce00d4335af4f162"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Siganus spinus",
+        "lineSHA256": "eb566f150f55eb7dda3284bd9a22d459c53fd50a33741c8099523927fdab5821"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Siganus spinus",
+        "lineSHA256": "d1c3cb2f680a88c9e321e362c5731a8068321d52dbffaac75467741b6bc23251"
+      }
+    ]
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/94c42053-f4d3-5a4d-8208-e1fe16a156a7-inat-549289525.jpg",
+  "photoSHA256": "d9b7b26d391ab74a620029c06855ed69fd97367672e114d2fb9f23650f05244f",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "83d2f12a-152a-5a2a-884b-6afe9f9f50b2",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "83d2f12a-152a-5a2a-884b-6afe9f9f50b2",
+    "assetID": "illus:83d2f12a-152a-5a2a-884b-6afe9f9f50b2:adult:lateral",
+    "scientificName": "Neochirus brachyptera",
+    "commonName": "Dwarf lionfish",
+    "master": "Reports/IllustrationReview/CX-008/096/83d2f12a-152a-5a2a-884b-6afe9f9f50b2/native.png",
+    "nativeSHA256": "bd38cd37a9b0518a1500a8531810bd12c06dce53570b633c30bb91482b22a830",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal count, pectoral size and separation from zebra turkeyfish."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/83d2f12a-152a-5a2a-884b-6afe9f9f50b2/generation.json",
+    "generationSHA256": "c1fcf700acda1a711b0d8ed050790821a71a9c8fbcd7f2648807fa2923f65eb0",
+    "origin": "Reports/IllustrationReview/CX-008/096/83d2f12a-152a-5a2a-884b-6afe9f9f50b2/generation.json",
+    "originSHA256": "c1fcf700acda1a711b0d8ed050790821a71a9c8fbcd7f2648807fa2923f65eb0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8f5015d9b06dd319dedfd2d62332843a7810b2c6d43baab82e66cee0504f0bbe",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 713,
+  "path": "display/83d2f12a-152a-5a2a-884b-6afe9f9f50b2-illus-adult-lateral-r1.webp",
+  "bytes": 301624,
+  "format": "webp",
+  "sha256": "c8e3c277b8daf0b673bb201a530b161c32c21c35fbe326e3cbc8338471966f0c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          667
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8709677419354839
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          68,
+          947,
+          647
+        ],
+        "margins": [
+          79,
+          68,
+          77,
+          66
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8120617110799438
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          69,
+          945,
+          646
+        ],
+        "margins": [
+          80,
+          69,
+          79,
+          67
+        ],
+        "occupancy": [
+          0.8447265625,
+          0.8092566619915849
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1817,
+    "outsideLargest": 9001,
+    "enclosedTransparent": 23165,
+    "faint": 198670,
+    "possibleMatte": 111918
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.835,
+  "issues": [
+    "byte cap"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:39.655857+00:00"
+}

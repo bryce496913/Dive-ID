@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4a81632b-6e58-5f46-b90c-1cf547c29751",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4a81632b-6e58-5f46-b90c-1cf547c29751",
+    "assetID": "illus:4a81632b-6e58-5f46-b90c-1cf547c29751:adult:lateral",
+    "scientificName": "Thamnaconus modestoides",
+    "commonName": "Modest filefish",
+    "master": "Reports/IllustrationReview/CX-008/091/4a81632b-6e58-5f46-b90c-1cf547c29751/native.png",
+    "nativeSHA256": "905195a3f80fd23cc807d45c19aaf5e4e345b45b085970b3c4a5a8a4955a6ddb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pattern and tail match broadly. Check spine thickness and spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/091/4a81632b-6e58-5f46-b90c-1cf547c29751/generation.json",
+    "generationSHA256": "dd2d653caaf4a29538c97a7cf6d8e719930235a2537944b90c405c8388ee590f",
+    "origin": "Reports/IllustrationReview/CX-008/091/4a81632b-6e58-5f46-b90c-1cf547c29751/generation.json",
+    "originSHA256": "dd2d653caaf4a29538c97a7cf6d8e719930235a2537944b90c405c8388ee590f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a8717abaa01bc4ce8756db7a0760e4251023c2d471913fcaf523b28b2ffcec2a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      15,
+      0,
+      1774,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/4a81632b-6e58-5f46-b90c-1cf547c29751-illus-adult-lateral-r1.webp",
+  "bytes": 125426,
+  "format": "webp",
+  "sha256": "4e98e180d576cccfdbc6aaa9ea814e03b78440f1695ef7e29f5aa6923a1f12b2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          47,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          50,
+          971,
+          502
+        ],
+        "margins": [
+          49,
+          50,
+          53,
+          60
+        ],
+        "occupancy": [
+          0.900390625,
+          0.8042704626334519
+        ],
+        "centerOffset": [
+          -2.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          50,
+          51,
+          970,
+          501
+        ],
+        "margins": [
+          50,
+          51,
+          54,
+          61
+        ],
+        "occupancy": [
+          0.8984375,
+          0.800711743772242
+        ],
+        "centerOffset": [
+          -2.0,
+          -5.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 118,
+    "outsideLargest": 455,
+    "enclosedTransparent": 1841,
+    "faint": 6387,
+    "possibleMatte": 3128
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1577,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T23:46:41.793090+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57",
+    "assetID": "illus:3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57:adult:lateral",
+    "scientificName": "Siganus unimaculatus",
+    "commonName": "Blotched foxface",
+    "master": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/native.png",
+    "nativeSHA256": "8f6e019cafad3a32e2444cdf4f92873fdbc1a3cf4665ac2ca90b53cdba99bd8e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic visibility, spot position and tail fork."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/generation.json",
+    "generationSHA256": "e613bead072181304e2773a602f968a3e3c4e7ba07aa0ee5b2020f845cde0539",
+    "origin": "Reports/IllustrationReview/CX-008/099/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57/generation.json",
+    "originSHA256": "e613bead072181304e2773a602f968a3e3c4e7ba07aa0ee5b2020f845cde0539"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "033cf4aae91794e1e84e8797bd0a65ba21f5e129015e594303ff67cf2a0ea5a0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      37,
+      15,
+      1742,
+      871
+    ],
+    "pad": 84
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/3fb56eb5-43b1-5eff-9bc6-2ae2d2526d57-illus-adult-lateral-r1.webp",
+  "bytes": 122112,
+  "format": "webp",
+  "sha256": "6a98c1cc248a7438d9ba98c15dac623b5e08354392319208fdd49b3d38dabf95",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          514
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8375
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          47,
+          976,
+          512
+        ],
+        "margins": [
+          48,
+          47,
+          48,
+          48
+        ],
+        "occupancy": [
+          0.90625,
+          0.8303571428571429
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          49,
+          48,
+          975,
+          511
+        ],
+        "margins": [
+          49,
+          48,
+          49,
+          49
+        ],
+        "occupancy": [
+          0.904296875,
+          0.8267857142857142
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 11,
+    "enclosedTransparent": 2339,
+    "faint": 6637,
+    "possibleMatte": 462
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9186,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:09.939741+00:00"
+}

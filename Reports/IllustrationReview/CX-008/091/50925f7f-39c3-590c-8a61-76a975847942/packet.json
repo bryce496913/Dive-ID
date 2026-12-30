@@ -1,0 +1,72 @@
+{
+  "speciesId": "50925f7f-39c3-590c-8a61-76a975847942",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4287",
+    "inaturalist:photo:138910866"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAcanthostracion polygonium (Honeycomb cowfish), 50925f7f-39c3-590c-8a61-76a975847942. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Ostraciidae (boxfishes), recorded from the Atlantic Ocean. Reaches about 50 cm total length. Recorded at depths of 3–80 m.\n\nG — Biology\nadult. Deep rigid triangular cowfish with short forward horns above high eyes and small protruding mouth. Golden brown carapace with intricate pale polygon outlines enclosing darker ringed centres, bluish pale spots above. Narrow projecting caudal stem, dark spotted truncate tail and small rear fins. \nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "111cc821a1e9778ef443f40f495ba7d362cdfc0c3146b032bc602f9da3d0eb23",
+  "appearanceSHA256": "a2677b22c81f1cb25fc1d0cb3eae7b22e7ad82f461683182e2f643c588f76b30",
+  "identitySHA256": "b734b961bdfd5ecf045edb55cffba987e82dc5d8475025615c3b8f49e5dbfe22",
+  "promptSHA256": "d1d405aeacf379411b5d58b46e89a0ba74d3d603271098fd86c3d9f1f107531d",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "updated_scientific_name: First listed as Acanthostracion polygonius."
+  ],
+  "study": {
+    "speciesId": "50925f7f-39c3-590c-8a61-76a975847942",
+    "scientificName": "Acanthostracion polygonium",
+    "commonName": "Honeycomb cowfish",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Deep rigid triangular cowfish with short forward horns above high eyes and small protruding mouth. Golden brown carapace with intricate pale polygon outlines enclosing darker ringed centres, bluish pale spots above. Narrow projecting caudal stem, dark spotted truncate tail and small rear fins. ",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:4287",
+      "inaturalist:photo:138910866"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    }
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/50925f7f-39c3-590c-8a61-76a975847942-inat-138910866.jpg",
+  "photoSHA256": "4e6d68bb8ab1ef376adc62e595d5b7387e1808cb760d990653d7933d4a73b3e4",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

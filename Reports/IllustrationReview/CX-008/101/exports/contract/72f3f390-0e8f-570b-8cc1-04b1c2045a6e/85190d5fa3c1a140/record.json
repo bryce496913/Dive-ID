@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "72f3f390-0e8f-570b-8cc1-04b1c2045a6e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72f3f390-0e8f-570b-8cc1-04b1c2045a6e",
+    "assetID": "illus:72f3f390-0e8f-570b-8cc1-04b1c2045a6e:adult:lateral",
+    "scientificName": "Spicara axillare",
+    "commonName": "Windtoy",
+    "master": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/native.png",
+    "nativeSHA256": "237ee572a09e202f2a277d26422641e1bc36514eeb86e9799707a82b724da0da",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral patch location and adult sex colours."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/generation.json",
+    "generationSHA256": "cb557a674480630235d8a4e017eb05cf6da5dca9800156a7a7ab5d813d763138",
+    "origin": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/generation.json",
+    "originSHA256": "cb557a674480630235d8a4e017eb05cf6da5dca9800156a7a7ab5d813d763138"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "85190d5fa3c1a14028db4ddce8742e3eecc251138c12f1d6705146a398f6938d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/72f3f390-0e8f-570b-8cc1-04b1c2045a6e-illus-adult-lateral-r1.webp",
+  "bytes": 133498,
+  "format": "webp",
+  "sha256": "f6959a6680c62d792d3113b8b260d9ee4be480e3a461d5c4f11a61da21bb85c8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          72,
+          77,
+          963,
+          496
+        ],
+        "margins": [
+          72,
+          77,
+          61,
+          62
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7508960573476703
+        ],
+        "centerOffset": [
+          5.5,
+          7.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          73,
+          78,
+          962,
+          495
+        ],
+        "margins": [
+          73,
+          78,
+          62,
+          63
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.7473118279569892
+        ],
+        "centerOffset": [
+          5.5,
+          7.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 635,
+    "outsideLargest": 3178,
+    "enclosedTransparent": 2283,
+    "faint": 15454,
+    "possibleMatte": 8467
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3621,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:18.149285+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7622ff5b-aee9-5935-9a3d-6987251c73d9",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7622ff5b-aee9-5935-9a3d-6987251c73d9",
+    "assetID": "illus:7622ff5b-aee9-5935-9a3d-6987251c73d9:adult:lateral",
+    "scientificName": "Siganus punctatus",
+    "commonName": "Goldspotted spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/099/7622ff5b-aee9-5935-9a3d-6987251c73d9/native.png",
+    "nativeSHA256": "96460ab83d9e47d82b9c8f3470ff0533098d03918f164dfcd3255d19b809f553",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal count appears low. Check spot size and distribution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/7622ff5b-aee9-5935-9a3d-6987251c73d9/generation.json",
+    "generationSHA256": "c6ee12b9b529e517c285237b149a2678c70b67b2774632666b5b3a06578ece87",
+    "origin": "Reports/IllustrationReview/CX-008/099/7622ff5b-aee9-5935-9a3d-6987251c73d9/generation.json",
+    "originSHA256": "c6ee12b9b529e517c285237b149a2678c70b67b2774632666b5b3a06578ece87"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a5e090e7ccf22cc8d6716e2e51180bfe9078399cf5062d1d820d801c3b0c2a3e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      44,
+      9,
+      1748,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/7622ff5b-aee9-5935-9a3d-6987251c73d9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15654,
+  "format": "webp",
+  "sha256": "01d0c6cfc7dbdcbcf4704043d0971127abfb41f075688bd0f8bb1b2ae627e80d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          246,
+          132
+        ],
+        "margins": [
+          9,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.92578125,
+          0.8531468531468531
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          12,
+          244,
+          130
+        ],
+        "margins": [
+          11,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8251748251748252
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          243,
+          129
+        ],
+        "margins": [
+          12,
+          13,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8111888111888111
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 16,
+    "enclosedTransparent": 528,
+    "faint": 834,
+    "possibleMatte": 158
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.383,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:35:00.072874+00:00"
+}

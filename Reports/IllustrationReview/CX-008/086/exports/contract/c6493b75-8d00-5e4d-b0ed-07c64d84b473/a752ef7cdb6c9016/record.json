@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c6493b75-8d00-5e4d-b0ed-07c64d84b473",
+    "variant": "adult",
+    "group": "holothurian",
+    "view": "oblique",
+    "revision": 1,
+    "id": "c6493b75-8d00-5e4d-b0ed-07c64d84b473",
+    "assetID": "illus:c6493b75-8d00-5e4d-b0ed-07c64d84b473:adult:oblique",
+    "scientificName": "Bohadschia argus",
+    "commonName": "Leopard fish",
+    "master": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/native.png",
+    "nativeSHA256": "5c84033942c6e912baf306362f6ff8903ae98a7111667cb29c066524596d66f1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify ring contrast and spacing, possibly oversized against archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/generation.json",
+    "generationSHA256": "01302b3cbb57833c220e524f8338bbfc07cfbd094c0ffbf6a9e801d5133ed8d7",
+    "origin": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/generation.json",
+    "originSHA256": "01302b3cbb57833c220e524f8338bbfc07cfbd094c0ffbf6a9e801d5133ed8d7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a752ef7cdb6c90164edb7b48fbba1407ff49377508adbb6b2bf9ac8b9739d276",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/c6493b75-8d00-5e4d-b0ed-07c64d84b473-illus-adult-oblique-r1-thumb.webp",
+  "bytes": 11558,
+  "format": "webp",
+  "sha256": "23863c20374042fb2ef4f09ccd4ad573c48e074f4112b077d1e3eafb27ff2c14",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          246,
+          91
+        ],
+        "margins": [
+          12,
+          10,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.9140625,
+          0.801980198019802
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          244,
+          89
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          12,
+          244,
+          88
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 41,
+    "enclosedTransparent": 307,
+    "faint": 531,
+    "possibleMatte": 108
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.936,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:57.210499+00:00"
+}

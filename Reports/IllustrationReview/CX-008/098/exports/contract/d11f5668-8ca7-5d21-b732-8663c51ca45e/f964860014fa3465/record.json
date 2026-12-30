@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d11f5668-8ca7-5d21-b732-8663c51ca45e",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d11f5668-8ca7-5d21-b732-8663c51ca45e",
+    "assetID": "illus:d11f5668-8ca7-5d21-b732-8663c51ca45e:adult:lateral",
+    "scientificName": "Siganus doliatus",
+    "commonName": "Barred spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/native.png",
+    "nativeSHA256": "8b506322cf43d5d64081f4e5f6a71fbd419dfa4f3bd9f08a136335c236d183b2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe spacing and spine counts. Review long template against deep body."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/generation.json",
+    "generationSHA256": "64c2e3e53541975ab0655cf2a0e7f668b66e107a352cef9bf4cffc9a28c9ad78",
+    "origin": "Reports/IllustrationReview/CX-008/098/d11f5668-8ca7-5d21-b732-8663c51ca45e/generation.json",
+    "originSHA256": "64c2e3e53541975ab0655cf2a0e7f668b66e107a352cef9bf4cffc9a28c9ad78"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f964860014fa346574555185ef7d971fedc6eb1fcfa2d5362356f1c2abe7fb7a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/d11f5668-8ca7-5d21-b732-8663c51ca45e-illus-adult-lateral-r1.webp",
+  "bytes": 139972,
+  "format": "webp",
+  "sha256": "277c7b0737fca7b878c46145577f5d4b682cd1fd2feed2f875bd2d977556f0b7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          62,
+          54,
+          974,
+          503
+        ],
+        "margins": [
+          62,
+          54,
+          50,
+          59
+        ],
+        "occupancy": [
+          0.890625,
+          0.798932384341637
+        ],
+        "centerOffset": [
+          6.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          55,
+          973,
+          503
+        ],
+        "margins": [
+          63,
+          55,
+          51,
+          59
+        ],
+        "occupancy": [
+          0.888671875,
+          0.797153024911032
+        ],
+        "centerOffset": [
+          6.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 147,
+    "outsideLargest": 705,
+    "enclosedTransparent": 2419,
+    "faint": 9366,
+    "possibleMatte": 865
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6282,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:21.028323+00:00"
+}

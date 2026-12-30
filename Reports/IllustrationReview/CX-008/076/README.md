@@ -27,9 +27,9 @@ Xenanthias winniensis | — | — | Cave shadow obscures red blotch boundaries a
 Anadara antiquata | — | — | Disarticulated valves. Confirm rib count and complete shell orientation. inaturalist:photo:189564724
 Tegillarca granosa | — | — | Partly buried valve. Need unobstructed hinge and ventral outline. inaturalist:photo:428140832
 Arctica islandica | — | — | Open edge-on shell. Verify external valve outline in profile. inaturalist:photo:20035779
-Atherinomorus endrachtensis | — | — | Hand obscures underside and caudal shape appears forked versus truncate record. inaturalist:photo:575329588
-Atherinomorus lacunosus | — | — | Tail appears forked despite truncate entry. Verify caudal morphology. inaturalist:photo:3685490
-Doboatherina duodecimalis | — | — | Anal count entered as 11–14 spines. Verify rays and black tail. inaturalist:photo:707029118
+Atherinomorus endrachtensis | — | — | Reconcile changed identity or appearance. Hand obscures underside and caudal shape appears forked versus truncate record. inaturalist:photo:575329588
+Atherinomorus lacunosus | — | — | Reconcile changed identity or appearance. Tail appears forked despite truncate entry. Verify caudal morphology. inaturalist:photo:3685490
+Doboatherina duodecimalis | — | — | Reconcile changed identity or appearance. Anal count entered as 11–14 spines. Verify rays and black tail. inaturalist:photo:707029118
 Doboatherina valenciennei | — | — | Tail blends into reflective background, fin origins unresolved. inaturalist:photo:4293053
 
 [Margin and encoding flags](issues.jpg)

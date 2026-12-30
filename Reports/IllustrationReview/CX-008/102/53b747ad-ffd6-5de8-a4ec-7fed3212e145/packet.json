@@ -1,0 +1,96 @@
+{
+  "speciesId": "53b747ad-ffd6-5de8-a4ec-7fed3212e145",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5398",
+    "inaturalist:photo:30808247"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSynodus variegatus (Variegated lizardfish), 53b747ad-ffd6-5de8-a4ec-7fed3212e145. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Synodontidae (lizardfishes), recorded from the Indian and Pacific Oceans. Reaches about 40 cm total length. Recorded at depths of 0–121 m.\n\nG — Biology\nadult. Variegated lizardfish with toothed jaws, high eye and intricate red brown spotting over pale head. Six dark blotches on grey white back with broken reddish brown and white stripes on lower flank. Pectoral and pelvic fins visible, patterned triangular dorsal, tiny adipose, forked caudal. Dorsal fin: 10–14 soft rays. Anal fin: 8–10 soft rays\nCompare against compare length to head. Prevent shortening and stretched snout. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a647710720c49e5d0aacbcf29b86ab43a69e4eaf2a69c7dafef18b7d0868017a",
+  "appearanceSHA256": "e9786e8309beb0c84d0ca618503e412bfb4b73c7db7c04b72a24d11234ddea74",
+  "identitySHA256": "1a2baa59d0b8e29679fdd3fdb5375fd2d9bd0fb3a73cd8287a29bad2d7875f84",
+  "promptSHA256": "117700f624583a0dd845742d883142edde1f695c364b2d1c008a630cba2441dd",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "53b747ad-ffd6-5de8-a4ec-7fed3212e145",
+    "scientificName": "Synodus variegatus",
+    "commonName": "Variegated lizardfish",
+    "group": "long",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Variegated lizardfish with toothed jaws, high eye and intricate red brown spotting over pale head. Six dark blotches on grey white back with broken reddish brown and white stripes on lower flank. Pectoral and pelvic fins visible, patterned triangular dorsal, tiny adipose, forked caudal. Dorsal fin: 10–14 soft rays. Anal fin: 8–10 soft rays",
+    "reviewEvidence": "Key supplies six upper spots. Source describes striped lower side and translated observations confirm red-brown spotting visible on face.",
+    "evidence": [
+      "FishBase:SpecCode:5398",
+      "inaturalist:photo:30808247"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "long"
+    },
+    "priorHold": "Frontal feeding view obscures flanks and tail. inaturalist:photo:30808247",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5398",
+        "lineSHA256": "9b290b424c463496053f4abba6bda939eb9488292a506f2369ee328cb86a92c1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:167,575",
+        "lineSHA256": "c59995fa9379328328da3e676aaec1a27f4982ee8fc1e7fc60bebea43a3f29bf"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Variegated lizardfish",
+        "lineSHA256": "24b8448f10abd2276c0ea069ee8b9b1d54aaa35f02a9e75aaa12d04ac510b943"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Synodus variegatus, fr:Synodus variegatus, es:Synodontidae",
+        "lineSHA256": "6fc7261874b1d3c190894edc484c6543a198f9111332b400adfbba1eed36148a"
+      }
+    ]
+  },
+  "group": "long",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/53b747ad-ffd6-5de8-a4ec-7fed3212e145-inat-30808247.jpg",
+  "photoSHA256": "1c78f0888f0ed43ea7171fc6751ae98b0b35781637c4ba1443736afc240935a4",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

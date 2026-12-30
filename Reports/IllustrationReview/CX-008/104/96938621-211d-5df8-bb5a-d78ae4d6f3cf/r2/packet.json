@@ -1,0 +1,78 @@
+{
+  "speciesId": "96938621-211d-5df8-bb5a-d78ae4d6f3cf",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/104/96938621-211d-5df8-bb5a-d78ae4d6f3cf/native.png",
+      "sha256": "52bb382c6ba5ac605d71d2870f767883f845fed80285bff1b6dd12c5e45f9a71",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:25701",
+    "inaturalist:photo:537331340"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAblabys macracanthus (Spiny waspfish), 96938621-211d-5df8-bb5a-d78ae4d6f3cf. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Tetrarogidae (wasp fishes), recorded from the Indian and Pacific Oceans. Reaches about 20 cm total length. Recorded at depths of 1–20 m.\n\nG — Biology\nadult. Strongly compressed leaflike waspfish with steep forehead, dark lower cheek and mouth, muted dusky reddish brown body. Tall triangular anterior spiny dorsal starts above face with visible separate supporting spines under continuous membrane, sloping down to low posterior rays. Rounded radiating pectoral and dark rounded tail. Dorsal fin: 15–16 spines, 8–10 soft rays. Anal fin: 3 spines, 7–8 soft rays. Tall front dorsal fin\nCompare against trace fin attachments. Prevent fused rays and invented fans. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ncomplex, lateral, left, fins naturally spread. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n\n EDIT last reference only. Rebuild silhouette as thin leaflike Ablabys macracanthus, smooth featureless muted dusky brown with dark cheek. Remove head filaments, bars and protruding spikes. Very steep straight forehead leading to tall fin over eye sloping down to tail, continuous sail membrane up to tips of 15 fine dorsal spines, small plain round pectoral less than half height of body. Elongated tapered rear. Ignore pilot anatomy. Fully transparent background.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "6f96dd6a4421de58615df86dd1650311a665440602ecf2395cc918aeb00a3842",
+  "appearanceSHA256": "508e943d063264172100dde7d7337a00875cf76d89e464ee57e9355638795e78",
+  "identitySHA256": "60e009c6cf1f5bf539bde3dcab464a9e940693bbae2283311509bfe0bd3bdfba",
+  "promptSHA256": "8069b766f23fd00d9673d21eba93ced309b7803ffc48dd88de2cec10cf611d20",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Scorpaenoidei."
+  ],
+  "study": {
+    "speciesId": "96938621-211d-5df8-bb5a-d78ae4d6f3cf",
+    "scientificName": "Ablabys macracanthus",
+    "commonName": "Spiny waspfish",
+    "group": "spiny",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Strongly compressed leaflike waspfish with steep forehead, dark lower cheek and mouth, muted dusky reddish brown body. Tall triangular anterior spiny dorsal starts above face with visible separate supporting spines under continuous membrane, sloping down to low posterior rays. Rounded radiating pectoral and dark rounded tail. Dorsal fin: 15–16 spines, 8–10 soft rays. Anal fin: 3 spines, 7–8 soft rays. Tall front dorsal fin",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:25701",
+      "inaturalist:photo:537331340"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "spiny"
+    }
+  },
+  "group": "spiny",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/96938621-211d-5df8-bb5a-d78ae4d6f3cf-inat-537331340.jpg",
+  "photoSHA256": "cc1de1f05ab84f1f58727d91c26596dc7f066f1c52d6252156773beca355b909",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "R1 resembles a scorpionfish with oversized pectoral, patterned face and insufficient dorsal spines."
+}

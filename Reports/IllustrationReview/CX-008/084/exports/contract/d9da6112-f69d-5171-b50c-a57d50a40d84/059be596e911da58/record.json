@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d9da6112-f69d-5171-b50c-a57d50a40d84",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d9da6112-f69d-5171-b50c-a57d50a40d84",
+    "assetID": "illus:d9da6112-f69d-5171-b50c-a57d50a40d84:adult:lateral",
+    "scientificName": "Myripristis botche",
+    "commonName": "Blacktip soldierfish",
+    "master": "Reports/IllustrationReview/CX-008/084/d9da6112-f69d-5171-b50c-a57d50a40d84/native.png",
+    "nativeSHA256": "2f8a5d244a4cecc2a5e3177be81f9e593386dbe932ba91bc213eaf0dc611e8e1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check black band position and white tail tip extent."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/084/d9da6112-f69d-5171-b50c-a57d50a40d84/generation.json",
+    "generationSHA256": "3dfe27bfcd8c5b778131f0a8096e261212b671fcb76fdf038cc8b89d0829d1d6",
+    "origin": "Reports/IllustrationReview/CX-008/084/d9da6112-f69d-5171-b50c-a57d50a40d84/generation.json",
+    "originSHA256": "3dfe27bfcd8c5b778131f0a8096e261212b671fcb76fdf038cc8b89d0829d1d6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "059be596e911da58816970aa7b6e186dc6793cd3bd81636706772922540a7bfa",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1750,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/d9da6112-f69d-5171-b50c-a57d50a40d84-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13622,
+  "format": "webp",
+  "sha256": "8817cb6547a38e44d40dc3bfa0bff8913d7f9c6f6eb2f6f0812292b35f9f825a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          14,
+          244,
+          125
+        ],
+        "margins": [
+          15,
+          14,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          20,
+          242,
+          123
+        ],
+        "margins": [
+          17,
+          20,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7304964539007093
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          21,
+          242,
+          122
+        ],
+        "margins": [
+          17,
+          21,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7163120567375887
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 37,
+    "enclosedTransparent": 481,
+    "faint": 739,
+    "possibleMatte": 217
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0553,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:20:33.257965+00:00"
+}

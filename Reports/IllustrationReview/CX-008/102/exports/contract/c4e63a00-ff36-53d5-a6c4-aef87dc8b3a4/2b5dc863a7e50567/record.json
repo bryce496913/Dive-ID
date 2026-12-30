@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4",
+    "assetID": "illus:c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4:adult:lateral",
+    "scientificName": "Synodus intermedius",
+    "commonName": "Sand diver",
+    "master": "Reports/IllustrationReview/CX-008/102/c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4/native.png",
+    "nativeSHA256": "457cd86083af617a6828c3fafc92184837c3b75a7344b165fa0bb95f112a584e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review long split pelvic tips and patch size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4/generation.json",
+    "generationSHA256": "ebcac8f95b5b8a5bc1663fd59be2787d235285c263e7ac871f694d4661e7e932",
+    "origin": "Reports/IllustrationReview/CX-008/102/c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4/generation.json",
+    "originSHA256": "ebcac8f95b5b8a5bc1663fd59be2787d235285c263e7ac871f694d4661e7e932"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2b5dc863a7e505673fd0c6093f62efcba4126d473cbb715392f6601e97c64ce1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      19,
+      19,
+      2172,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 397,
+  "path": "display/c4e63a00-ff36-53d5-a6c4-aef87dc8b3a4-illus-adult-lateral-r1.webp",
+  "bytes": 89576,
+  "format": "webp",
+  "sha256": "cb9b71d2ec7923c28b571a7401889bc96b1642a6a7958e03231583fdff3a57e2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          349
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          48
+        ],
+        "occupancy": [
+          0.91015625,
+          0.760705289672544
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          49,
+          976,
+          347
+        ],
+        "margins": [
+          48,
+          49,
+          48,
+          50
+        ],
+        "occupancy": [
+          0.90625,
+          0.7506297229219143
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          50,
+          975,
+          346
+        ],
+        "margins": [
+          48,
+          50,
+          49,
+          51
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.7455919395465995
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 33,
+    "enclosedTransparent": 2041,
+    "faint": 4328,
+    "possibleMatte": 1857
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8422,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:34.472801+00:00"
+}

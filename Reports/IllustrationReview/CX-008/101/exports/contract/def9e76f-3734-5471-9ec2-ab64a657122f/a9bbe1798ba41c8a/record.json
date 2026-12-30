@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "assetID": "illus:def9e76f-3734-5471-9ec2-ab64a657122f:adult:lateral",
+    "scientificName": "Synodus binotatus",
+    "commonName": "Twospot lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/native.png",
+    "nativeSHA256": "5ffaad6a8c5d72a31dac9aadac1b15d1fe47df1cfb330b07aca9dc343129aa0c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "No clear pectoral visible. Check edge haze and spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/generation.json",
+    "generationSHA256": "587ecdd064ebce25069175bd4529ee5182dd26f9b3d4f7a8648be540bd315322",
+    "origin": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/generation.json",
+    "originSHA256": "587ecdd064ebce25069175bd4529ee5182dd26f9b3d4f7a8648be540bd315322"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a9bbe1798ba41c8af709835d16015d6df61c244210b08470c0d0c5d1a1a0b3b1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2174,
+      723
+    ],
+    "pad": 108
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/def9e76f-3734-5471-9ec2-ab64a657122f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11808,
+  "format": "webp",
+  "sha256": "3feacc1fdee90a70a811b1756851cc29ae98f83b2994745bd45eec513964b563",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          245,
+          89
+        ],
+        "margins": [
+          12,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          240,
+          84
+        ],
+        "margins": [
+          15,
+          12,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          -0.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          17,
+          240,
+          83
+        ],
+        "margins": [
+          16,
+          17,
+          16,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.6534653465346535
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 75,
+    "outsideLargest": 323,
+    "enclosedTransparent": 836,
+    "faint": 5815,
+    "possibleMatte": 3658
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0631,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:21.564043+00:00"
+}

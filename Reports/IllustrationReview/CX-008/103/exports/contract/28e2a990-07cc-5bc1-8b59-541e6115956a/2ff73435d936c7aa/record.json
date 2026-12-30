@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "28e2a990-07cc-5bc1-8b59-541e6115956a",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "28e2a990-07cc-5bc1-8b59-541e6115956a",
+    "assetID": "illus:28e2a990-07cc-5bc1-8b59-541e6115956a:adult:lateral",
+    "scientificName": "Canthigaster compressa",
+    "commonName": "Compressed toby",
+    "master": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/native.png",
+    "nativeSHA256": "03b749c23e037bc36f83ac13259eac58144d6197494eb1c7e53c6abbee120a84",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe thickness, dorsal spot and tail saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/generation.json",
+    "generationSHA256": "0091d2fa22e0c29a4191f2a766376a7b8d663dfd1313ba7362affa10fb71f19e",
+    "origin": "Reports/IllustrationReview/CX-008/103/28e2a990-07cc-5bc1-8b59-541e6115956a/generation.json",
+    "originSHA256": "0091d2fa22e0c29a4191f2a766376a7b8d663dfd1313ba7362affa10fb71f19e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2ff73435d936c7aac9aaa98f443e7dfb43e55cf3483a7552306e68374cdb076c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/28e2a990-07cc-5bc1-8b59-541e6115956a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12406,
+  "format": "webp",
+  "sha256": "a01cc267156a7d33df88798c334d1416ac1d57aa51ddd7964ec92177eef63128",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          242,
+          123
+        ],
+        "margins": [
+          17,
+          12,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8102189781021898
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          23,
+          240,
+          113
+        ],
+        "margins": [
+          19,
+          23,
+          16,
+          24
+        ],
+        "occupancy": [
+          0.86328125,
+          0.656934306569343
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          23,
+          239,
+          112
+        ],
+        "margins": [
+          20,
+          23,
+          17,
+          25
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6496350364963503
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 27,
+    "enclosedTransparent": 398,
+    "faint": 644,
+    "possibleMatte": 118
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.6971,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:04:41.491956+00:00"
+}

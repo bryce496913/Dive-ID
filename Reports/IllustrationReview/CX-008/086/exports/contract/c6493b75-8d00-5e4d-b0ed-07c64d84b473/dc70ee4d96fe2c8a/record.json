@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c6493b75-8d00-5e4d-b0ed-07c64d84b473",
+    "variant": "adult",
+    "group": "holothurian",
+    "view": "oblique",
+    "revision": 1,
+    "id": "c6493b75-8d00-5e4d-b0ed-07c64d84b473",
+    "assetID": "illus:c6493b75-8d00-5e4d-b0ed-07c64d84b473:adult:oblique",
+    "scientificName": "Bohadschia argus",
+    "commonName": "Leopard fish",
+    "master": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/native.png",
+    "nativeSHA256": "5c84033942c6e912baf306362f6ff8903ae98a7111667cb29c066524596d66f1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify ring contrast and spacing, possibly oversized against archive."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/generation.json",
+    "generationSHA256": "01302b3cbb57833c220e524f8338bbfc07cfbd094c0ffbf6a9e801d5133ed8d7",
+    "origin": "Reports/IllustrationReview/CX-008/086/c6493b75-8d00-5e4d-b0ed-07c64d84b473/generation.json",
+    "originSHA256": "01302b3cbb57833c220e524f8338bbfc07cfbd094c0ffbf6a9e801d5133ed8d7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dc70ee4d96fe2c8a905a2a4a410b6a936e314514683f29ca9f3530fbf8ee994f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 405,
+  "path": "display/c6493b75-8d00-5e4d-b0ed-07c64d84b473-illus-adult-oblique-r1.webp",
+  "bytes": 114386,
+  "format": "webp",
+  "sha256": "2c17bfa68e4356e4505cb97c4d635c4cd9d6fabb6b070b4d43a05463b90d2edb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          977,
+          359
+        ],
+        "margins": [
+          46,
+          45,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.7753086419753087
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          46,
+          975,
+          355
+        ],
+        "margins": [
+          60,
+          46,
+          49,
+          50
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.762962962962963
+        ],
+        "centerOffset": [
+          5.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          60,
+          49,
+          974,
+          355
+        ],
+        "margins": [
+          60,
+          49,
+          50,
+          50
+        ],
+        "occupancy": [
+          0.892578125,
+          0.7555555555555555
+        ],
+        "centerOffset": [
+          5.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 44,
+    "outsideLargest": 273,
+    "enclosedTransparent": 1640,
+    "faint": 3321,
+    "possibleMatte": 834
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6885,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:57.160690+00:00"
+}

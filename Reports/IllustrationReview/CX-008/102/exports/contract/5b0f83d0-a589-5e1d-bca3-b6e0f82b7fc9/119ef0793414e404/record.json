@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9",
+    "assetID": "illus:5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9:adult:lateral",
+    "scientificName": "Synodus lucioceps",
+    "commonName": "California lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/native.png",
+    "nativeSHA256": "37a1663ec20d6ede284297e9d47f2be62affb138c217f2978fb74cfba933684b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check adult pattern and pectoral outline."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/generation.json",
+    "generationSHA256": "fc7003df1ef659bb0cbb53796248d086db18b1762d3d667c64d0b5c229b2e602",
+    "origin": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/generation.json",
+    "originSHA256": "fc7003df1ef659bb0cbb53796248d086db18b1762d3d667c64d0b5c229b2e602"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "119ef0793414e40443b8cb0e4eaec0432022a845356155fb5b28aeead1de5261",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      17,
+      21,
+      2160,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8948,
+  "format": "webp",
+  "sha256": "aaa77758f447d3384b1267708091101c2022218668379a84f49a79ca6b4f3e9f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          12,
+          247,
+          84
+        ],
+        "margins": [
+          9,
+          12,
+          9,
+          15
+        ],
+        "occupancy": [
+          0.9296875,
+          0.7272727272727273
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          14,
+          245,
+          82
+        ],
+        "margins": [
+          11,
+          14,
+          11,
+          17
+        ],
+        "occupancy": [
+          0.9140625,
+          0.6868686868686869
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          15,
+          244,
+          82
+        ],
+        "margins": [
+          12,
+          15,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.90625,
+          0.6767676767676768
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1,
+    "outsideLargest": 0,
+    "enclosedTransparent": 311,
+    "faint": 599,
+    "possibleMatte": 163
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6705,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:35.554543+00:00"
+}

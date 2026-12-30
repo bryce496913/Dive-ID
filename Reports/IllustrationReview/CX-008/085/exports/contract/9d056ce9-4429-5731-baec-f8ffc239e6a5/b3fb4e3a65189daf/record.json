@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "9d056ce9-4429-5731-baec-f8ffc239e6a5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "9d056ce9-4429-5731-baec-f8ffc239e6a5",
+    "assetID": "illus:9d056ce9-4429-5731-baec-f8ffc239e6a5:adult:lateral",
+    "scientificName": "Sargocentron violaceum",
+    "commonName": "Violet squirrelfish",
+    "master": "Reports/IllustrationReview/CX-008/085/9d056ce9-4429-5731-baec-f8ffc239e6a5/r2/native.png",
+    "nativeSHA256": "99ea7a798a068d2e14c3daaa9d019f141d44e90fbda6cae11f3aba5aab4c3607",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spine now follows rear ridge. Verify exact preopercular placement, length and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/085/9d056ce9-4429-5731-baec-f8ffc239e6a5/r2/generation.json",
+    "generationSHA256": "82000774a714c468c684b4e8e2cd77416f97f25b593a2a2ac12be833790581c2",
+    "origin": "Reports/IllustrationReview/CX-008/085/9d056ce9-4429-5731-baec-f8ffc239e6a5/r2/generation.json",
+    "originSHA256": "82000774a714c468c684b4e8e2cd77416f97f25b593a2a2ac12be833790581c2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b3fb4e3a65189daf85d1a72e23a336fea3b53c55cf73b230441fb5fd5079be0d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      35,
+      11,
+      1761,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 565,
+  "path": "display/9d056ce9-4429-5731-baec-f8ffc239e6a5-illus-adult-lateral-r2.webp",
+  "bytes": 130864,
+  "format": "webp",
+  "sha256": "589d4013d0bdbd74a04444187c247f12f0a5fb08498300afdb941b7d45a7edae",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          45,
+          979,
+          519
+        ],
+        "margins": [
+          45,
+          45,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.912109375,
+          0.8389380530973451
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          47,
+          977,
+          515
+        ],
+        "margins": [
+          47,
+          47,
+          47,
+          50
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8283185840707965
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          48,
+          977,
+          514
+        ],
+        "margins": [
+          48,
+          48,
+          47,
+          51
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8247787610619469
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 64,
+    "enclosedTransparent": 2412,
+    "faint": 4886,
+    "possibleMatte": 1255
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0546,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:25:47.959404+00:00"
+}

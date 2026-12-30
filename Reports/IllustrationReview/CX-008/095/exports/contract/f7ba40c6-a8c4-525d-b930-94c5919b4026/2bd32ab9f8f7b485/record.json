@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f7ba40c6-a8c4-525d-b930-94c5919b4026",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f7ba40c6-a8c4-525d-b930-94c5919b4026",
+    "assetID": "illus:f7ba40c6-a8c4-525d-b930-94c5919b4026:adult:lateral",
+    "scientificName": "Pseudochromis moorei",
+    "commonName": "Jaguar dottyback",
+    "master": "Reports/IllustrationReview/CX-008/095/f7ba40c6-a8c4-525d-b930-94c5919b4026/native.png",
+    "nativeSHA256": "7354594889bd05838c24cfa120aa7b1755cde5fd56a8e6677e3ed90b3495134a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bold eye line, pelvic visibility and gill spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/f7ba40c6-a8c4-525d-b930-94c5919b4026/generation.json",
+    "generationSHA256": "44fd34c960577756d2f1a739a99ac956f6d2ba90f93335a104825eb12b7f8aef",
+    "origin": "Reports/IllustrationReview/CX-008/095/f7ba40c6-a8c4-525d-b930-94c5919b4026/generation.json",
+    "originSHA256": "44fd34c960577756d2f1a739a99ac956f6d2ba90f93335a104825eb12b7f8aef"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2bd32ab9f8f7b4853119c963f09b102c0eb8e6c53938075f7db288d24c7d4602",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f7ba40c6-a8c4-525d-b930-94c5919b4026-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11928,
+  "format": "webp",
+  "sha256": "2a694e1e68209d388fe65e3647cb9cd43592282b29eb6e081ac5bd39524bee10",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          19,
+          243,
+          127
+        ],
+        "margins": [
+          14,
+          19,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          0.5,
+          3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          21,
+          241,
+          104
+        ],
+        "margins": [
+          17,
+          21,
+          15,
+          35
+        ],
+        "occupancy": [
+          0.875,
+          0.5971223021582733
+        ],
+        "centerOffset": [
+          1.0,
+          -7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          21,
+          241,
+          104
+        ],
+        "margins": [
+          18,
+          21,
+          15,
+          35
+        ],
+        "occupancy": [
+          0.87109375,
+          0.5971223021582733
+        ],
+        "centerOffset": [
+          1.5,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 140,
+    "enclosedTransparent": 358,
+    "faint": 791,
+    "possibleMatte": 155
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5324,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:10:00.915681+00:00"
+}

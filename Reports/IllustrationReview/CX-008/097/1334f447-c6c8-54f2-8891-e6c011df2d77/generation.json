@@ -1,0 +1,95 @@
+{
+  "speciesId": "1334f447-c6c8-54f2-8891-e6c011df2d77",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:59562",
+    "inaturalist:photo:350836197"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nScorpaenodes evides (Cheekspot scorpionfish), 1334f447-c6c8-54f2-8891-e6c011df2d77. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Scorpaenidae (scorpionfishes or rockfishes), recorded from the Indian and Pacific Oceans. Reaches about 10.5 cm total length. Recorded at depths of 1–40 m.\n\nG — Biology\nadult. Small compact scorpionfish, broad face, high pink rimmed eye with dark bands and slender reddish skin flaps over eye. Deep brown and dusty pink marbled sides with white flecks, red-brown cheek spots, broken spiny dorsal, red speckled fins, low fan pectoral. Dorsal fin: 13 spines, 9 soft rays. Anal fin: 3 spines, 5 soft rays\nCompare against trace fin attachments. Prevent fused rays and invented fans. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ncomplex, lateral, left, fins naturally spread. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "cc7939ca7d2b7bce6c0295d245f5e8fec1860c3f01a0fd329ce40cc914f858ae",
+  "appearanceSHA256": "1bb8a0b2771b384dfe07425a6e020244cd7c22a4597d1d93ba7b9cb378f793a5",
+  "identitySHA256": "e2d6ef8b2e69b5670d3b3ba9cf8966b417bc5da62db8b34cd429fa47c6a8d578",
+  "promptSHA256": "7e634b40f8d6d15cfbb001fe6e1501dbf4cea18d9d0c13bf0aa16556a476dbb6",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Scorpaenoidei.",
+    "updated_scientific_name: First listed as Scorpaenodes littoralis."
+  ],
+  "study": {
+    "speciesId": "1334f447-c6c8-54f2-8891-e6c011df2d77",
+    "scientificName": "Scorpaenodes evides",
+    "commonName": "Cheekspot scorpionfish",
+    "group": "spiny",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Small compact scorpionfish, broad face, high pink rimmed eye with dark bands and slender reddish skin flaps over eye. Deep brown and dusty pink marbled sides with white flecks, red-brown cheek spots, broken spiny dorsal, red speckled fins, low fan pectoral. Dorsal fin: 13 spines, 9 soft rays. Anal fin: 3 spines, 5 soft rays",
+    "reviewEvidence": "FishBase source gives white flank spots, dark eye bars and reddish gill spotting. Article adds red spotted fins and mottled brown pink body in line with dark archived specimen. Exact placement of fin patch uncertain.",
+    "evidence": [
+      "FishBase:SpecCode:59562",
+      "inaturalist:photo:350836197"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005A/08/r3/display/00000000-0000-0000-0000-000000000006-illus-adult-lateral-r3.webp",
+      "sha256": "7ed4b061128effc8167fdc48e44930680a3add9706a3f4657ab6e5b5e0951f59",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "spiny"
+    },
+    "priorHold": "Frontal portrait hides flank and fin spotting. inaturalist:photo:350836197",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:59562",
+        "lineSHA256": "8fd83a3445fc4a8a536a47d9b7ef30c59b0e8ffd67e8343e5c3fb5ebbb3c1162"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:205",
+        "lineSHA256": "7a83492d9bc82ebf907f138e4530aa20dba211e4687e3508965c969710fd7f98"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Scorpaenodes evides",
+        "lineSHA256": "cdd6a80662647583c541d3a783413825afe4a23644df418d32c643ee495fb81f"
+      }
+    ]
+  },
+  "group": "spiny",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/1334f447-c6c8-54f2-8891-e6c011df2d77-inat-350836197.jpg",
+  "photoSHA256": "46747febbbd4fbb31c55fe85f6ca4666f48299d549897b1dde628b4cb685812e",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/097/1334f447-c6c8-54f2-8891-e6c011df2d77/native.png",
+    "sha256": "035bdfd4172eeb80636b14ada5b97e5167eb9638940756ad45b94d5d92b3af86"
+  }
+}

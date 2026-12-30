@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "19e031ad-a383-536f-b8f0-aab537da538b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "19e031ad-a383-536f-b8f0-aab537da538b",
+    "assetID": "illus:19e031ad-a383-536f-b8f0-aab537da538b:adult:lateral",
+    "scientificName": "Calamus calamus",
+    "commonName": "Saucereye porgy",
+    "master": "Reports/IllustrationReview/CX-008/100/19e031ad-a383-536f-b8f0-aab537da538b/native.png",
+    "nativeSHA256": "1817a538d20c5205fdd03293e7d8742f39168472878448f341cd1f873e93dea4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify yellow extent, blue speckles and dorsal rays."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/19e031ad-a383-536f-b8f0-aab537da538b/generation.json",
+    "generationSHA256": "562027b6e2a0c57577f375c21dc29c0b54406b35a25dbce09bd3d456c4a50575",
+    "origin": "Reports/IllustrationReview/CX-008/100/19e031ad-a383-536f-b8f0-aab537da538b/generation.json",
+    "originSHA256": "562027b6e2a0c57577f375c21dc29c0b54406b35a25dbce09bd3d456c4a50575"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0c5b000fa995c5b0d1b4a44e883d49181cef83781f0282b786f636dab55b26b3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/19e031ad-a383-536f-b8f0-aab537da538b-illus-adult-lateral-r1.webp",
+  "bytes": 132296,
+  "format": "webp",
+  "sha256": "e49c22782b9fa7a023ed747629589253de183a62e88029061829d4af8d006215",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          513
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8354203935599285
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          56,
+          959,
+          505
+        ],
+        "margins": [
+          69,
+          56,
+          65,
+          54
+        ],
+        "occupancy": [
+          0.869140625,
+          0.8032200357781754
+        ],
+        "centerOffset": [
+          2.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          56,
+          958,
+          504
+        ],
+        "margins": [
+          69,
+          56,
+          66,
+          55
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.8014311270125224
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 247,
+    "outsideLargest": 883,
+    "enclosedTransparent": 1884,
+    "faint": 7876,
+    "possibleMatte": 4063
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5901,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:35:00.502788+00:00"
+}

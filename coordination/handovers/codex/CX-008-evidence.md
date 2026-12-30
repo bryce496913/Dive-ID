@@ -1,0 +1,77 @@
+# CX-008 · Evidence follow-up
+
+Codex · 2026-12-30 · codex/cx008-083
+
+The initial [queue](../../../Reports/IllustrationReview/CX-008/) reached only held rows after Batch 104. Revisit prior holds in order using additional observations in Data/Identification/Enrichment. Match UUID and taxon to the archived image. The study retains the earlier hold, source line hashes and reasoning. Extracted observations may share sources. Human verification remains open.
+
+Each entry updates its batch, review sheets, draft text, progress registers, dashboard, status and roadmap. Run the production report, 42 illustration tests and Debug check for 20 pilots and 492 candidates. No application changes, device testing, approvals or native exceptions. Keep D-CX-04, D-CX-05 and CX-007 checks in force.
+
+## Batch 095
+
+Two dottybacks added using key 234 and FishBase morphology. Check eye line, pelvic rays and tail edges.
+
+Checks passed with 660 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 096
+
+Five additions. Croaker r2 restores pointed caudal. Check mackerel finlets, twinspot feeler attachments and dorsal spine counts.
+
+Checks passed with 665 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 097
+
+Two Scorpaenodes drafts. Visible dorsal spine counts appear short. Keep scientific holds on both and verify cheek spotting and dorsal blotch size.
+
+Checks passed with 667 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 098
+
+Added two Sebastapistes and two Siganus. Verify spine counts, fin hues and similarity of S. canaliculatus to S. fuscescens.
+
+Checks passed with 671 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 099
+
+Six rabbitfish and one whiting added. Check spine counts, foxface mask and whiting scale rows.
+
+Checks passed with 678 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 100
+
+Six sparids added. Verify axillary spot placement in Pagellus acarne versus high shoulder mark in Pagellus bogaraveo.
+
+Checks passed with 684 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 101
+
+Seven additions. Salema r2 shows ten lines, Synodus binotatus r2 restores pectoral. Verify lizardfish fin outlines and spot counts.
+
+Checks passed with 691 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 102
+
+Eleven additions. Terapon r2 restores longitudinal stripes. Check curvature, puffer reticulation and lizardfish paired fins.
+
+Checks passed with 702 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 103
+
+Nine additions. Check possible fifth saddle on C. valentini, spot densities and all nine thumbnail margins.
+
+Checks passed with 711 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 104
+
+Added checkered puffer. Verify pattern scale and eye bar. All later rows lack photographs or require description review.
+
+Checks passed with 712 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Export reconciliation
+
+[CC-007I.1-R1](../../requests/completed/CC-007I.1-R1-codex-handover.md) handled after syncing main. All 42 tests and Debug checks for 20 pilots and 531 candidates passed. Keep 037 held. Use landscape for 075 Scarlet frogfish r1. [R44](../../requests/pending/CX-008-R44-reference-checks.md) records six outstanding source checks.
+
+## Batch 099
+
+Closer inspection supports S. luridus, S. punctatissimus and S. spinus. Review dark phase, spot density and facial lines. Both luridus exports flag strict margins. Debug inventory passed with 531 candidates.
+
+Checks passed with 715 structurally validated Q90 pairs. All release holds remain.

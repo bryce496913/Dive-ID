@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "35b960b7-697f-5d1a-bab3-994c4d40bb33",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "35b960b7-697f-5d1a-bab3-994c4d40bb33",
+    "assetID": "illus:35b960b7-697f-5d1a-bab3-994c4d40bb33:adult:lateral",
+    "scientificName": "Argyrosomus japonicus",
+    "commonName": "Japanese meagre",
+    "master": "Reports/IllustrationReview/CX-008/096/35b960b7-697f-5d1a-bab3-994c4d40bb33/native.png",
+    "nativeSHA256": "70b71cc853a075f3de416e43b4a89ae2170c919f7d34722b9cf7f98f54d01811",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal notch and jaw angle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/35b960b7-697f-5d1a-bab3-994c4d40bb33/generation.json",
+    "generationSHA256": "ba8e1aed18894b6edc844a756a66e29871068bd10b1a7a50ba05a6ce53b680b6",
+    "origin": "Reports/IllustrationReview/CX-008/096/35b960b7-697f-5d1a-bab3-994c4d40bb33/generation.json",
+    "originSHA256": "ba8e1aed18894b6edc844a756a66e29871068bd10b1a7a50ba05a6ce53b680b6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0a4a4db23f87759088d445313f18c5743cd45d29c02cdf2ba4ea99de63ad86b1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2148,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/35b960b7-697f-5d1a-bab3-994c4d40bb33-illus-adult-lateral-r1.webp",
+  "bytes": 98420,
+  "format": "webp",
+  "sha256": "aa1700f86de58190bd161bba1970082cecde14a6889d797303a50f4242f714b9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          68,
+          45,
+          965,
+          356
+        ],
+        "margins": [
+          68,
+          45,
+          59,
+          46
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7736318407960199
+        ],
+        "centerOffset": [
+          4.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          70,
+          47,
+          963,
+          352
+        ],
+        "margins": [
+          70,
+          47,
+          61,
+          50
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7587064676616916
+        ],
+        "centerOffset": [
+          4.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          48,
+          962,
+          351
+        ],
+        "margins": [
+          71,
+          48,
+          62,
+          51
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.753731343283582
+        ],
+        "centerOffset": [
+          4.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 42,
+    "outsideLargest": 150,
+    "enclosedTransparent": 1883,
+    "faint": 3919,
+    "possibleMatte": 1557
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2544,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:36.258994+00:00"
+}

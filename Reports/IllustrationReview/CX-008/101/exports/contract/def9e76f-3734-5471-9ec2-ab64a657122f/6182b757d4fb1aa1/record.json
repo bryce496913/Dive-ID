@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 2,
+    "id": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "assetID": "illus:def9e76f-3734-5471-9ec2-ab64a657122f:adult:lateral",
+    "scientificName": "Synodus binotatus",
+    "commonName": "Twospot lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/native.png",
+    "nativeSHA256": "5357e1750f3cb9376175751a3e5a817b8487b77fd3e0305d490bd5af1dea0c0c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pectoral restored and bars retained. Check fin proportions and snout spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/generation.json",
+    "generationSHA256": "eee901af641f58e7488b3137755fcd9b3f47f9879e8c6761e781b069cd5e541a",
+    "origin": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/r2/generation.json",
+    "originSHA256": "eee901af641f58e7488b3137755fcd9b3f47f9879e8c6761e781b069cd5e541a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6182b757d4fb1aa155f337078ace9abc3d9cbf9ac453b1a9708a650bb10b15f9",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      34,
+      9,
+      2138,
+      706
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 401,
+  "path": "display/def9e76f-3734-5471-9ec2-ab64a657122f-illus-adult-lateral-r2.webp",
+  "bytes": 77690,
+  "format": "webp",
+  "sha256": "a6cd09f267f1f1d6ab0e3ac1754d6ccfd00014784d6dc83989ee2bb0031a548a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          353
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          48
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7630922693266833
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          64,
+          976,
+          339
+        ],
+        "margins": [
+          48,
+          64,
+          48,
+          62
+        ],
+        "occupancy": [
+          0.90625,
+          0.685785536159601
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          65,
+          975,
+          338
+        ],
+        "margins": [
+          48,
+          65,
+          49,
+          63
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.6807980049875312
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 24,
+    "outsideLargest": 93,
+    "enclosedTransparent": 1613,
+    "faint": 3070,
+    "possibleMatte": 852
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3498,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:47:47.127710+00:00"
+}

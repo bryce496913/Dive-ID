@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9c305c03-8e06-5a09-8bbe-1a5c93097657",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9c305c03-8e06-5a09-8bbe-1a5c93097657",
+    "assetID": "illus:9c305c03-8e06-5a09-8bbe-1a5c93097657:adult:lateral",
+    "scientificName": "Sargocentron bullisi",
+    "commonName": "Deepwater squirrelfish",
+    "master": "Reports/IllustrationReview/CX-008/085/9c305c03-8e06-5a09-8bbe-1a5c93097657/native.png",
+    "nativeSHA256": "b146f2d9c67a15430c03a3256a8cfd1acc4200725f74fd6324bcd47472b3e3a3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek accent and stripe count against adult profile."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/085/9c305c03-8e06-5a09-8bbe-1a5c93097657/generation.json",
+    "generationSHA256": "c8aaf7353b92b633f22aa76c7f667044f48e0a6bdf8eeea3f234b50dd189ec1e",
+    "origin": "Reports/IllustrationReview/CX-008/085/9c305c03-8e06-5a09-8bbe-1a5c93097657/generation.json",
+    "originSHA256": "c8aaf7353b92b633f22aa76c7f667044f48e0a6bdf8eeea3f234b50dd189ec1e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e48ec67782a39972d3df7325709a569b4b0e564b95f888bf72601647af38b59d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      1752,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/9c305c03-8e06-5a09-8bbe-1a5c93097657-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11832,
+  "format": "webp",
+  "sha256": "fa1f6550981bd4939ac7f91a8425f51893c38147d58c5dc3691df175e881e4dc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          17,
+          244,
+          122
+        ],
+        "margins": [
+          16,
+          17,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.7608695652173914
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          21,
+          242,
+          120
+        ],
+        "margins": [
+          18,
+          21,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.717391304347826
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          22,
+          241,
+          119
+        ],
+        "margins": [
+          19,
+          22,
+          15,
+          19
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7028985507246377
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 36,
+    "enclosedTransparent": 468,
+    "faint": 705,
+    "possibleMatte": 222
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.2631,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:25:00.663790+00:00"
+}

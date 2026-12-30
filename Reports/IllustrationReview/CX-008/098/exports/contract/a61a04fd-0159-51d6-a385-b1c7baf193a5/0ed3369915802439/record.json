@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a61a04fd-0159-51d6-a385-b1c7baf193a5",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a61a04fd-0159-51d6-a385-b1c7baf193a5",
+    "assetID": "illus:a61a04fd-0159-51d6-a385-b1c7baf193a5:adult:lateral",
+    "scientificName": "Siganus fuscescens",
+    "commonName": "Mottled spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/a61a04fd-0159-51d6-a385-b1c7baf193a5/native.png",
+    "nativeSHA256": "1ec3fad04696fbdde0d0d2bab1256349f649909d0fa78b9698fc6747722c15ca",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check mottling and short snout. Review long template against oval body."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/a61a04fd-0159-51d6-a385-b1c7baf193a5/generation.json",
+    "generationSHA256": "67e3bcc22d435a6bccacc9d33f678602cd4b0e4f53dfa090ff2f0120bc3b30de",
+    "origin": "Reports/IllustrationReview/CX-008/098/a61a04fd-0159-51d6-a385-b1c7baf193a5/generation.json",
+    "originSHA256": "67e3bcc22d435a6bccacc9d33f678602cd4b0e4f53dfa090ff2f0120bc3b30de"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0ed33699158024391fe33f5229296bed308e1767332d47f671912dffa8d557db",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      33,
+      29,
+      1756,
+      863
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 543,
+  "path": "display/a61a04fd-0159-51d6-a385-b1c7baf193a5-illus-adult-lateral-r1.webp",
+  "bytes": 117836,
+  "format": "webp",
+  "sha256": "a98cdbbf02e4d53be3ca766a10c8fe3377c496f6b8a06d92bfea7c6c56caf753",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          496
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          47
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8287292817679558
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          64,
+          975,
+          482
+        ],
+        "margins": [
+          49,
+          64,
+          49,
+          61
+        ],
+        "occupancy": [
+          0.904296875,
+          0.7697974217311234
+        ],
+        "centerOffset": [
+          0.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          65,
+          974,
+          482
+        ],
+        "margins": [
+          49,
+          65,
+          50,
+          61
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.7679558011049724
+        ],
+        "centerOffset": [
+          -0.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 71,
+    "enclosedTransparent": 2039,
+    "faint": 5020,
+    "possibleMatte": 1315
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2377,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:19:21.475392+00:00"
+}

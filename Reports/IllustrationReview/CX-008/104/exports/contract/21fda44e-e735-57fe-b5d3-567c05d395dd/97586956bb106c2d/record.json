@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "21fda44e-e735-57fe-b5d3-567c05d395dd",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "21fda44e-e735-57fe-b5d3-567c05d395dd",
+    "assetID": "illus:21fda44e-e735-57fe-b5d3-567c05d395dd:adult:lateral",
+    "scientificName": "Sphoeroides testudineus",
+    "commonName": "Checkered puffer",
+    "master": "Reports/IllustrationReview/CX-008/104/21fda44e-e735-57fe-b5d3-567c05d395dd/native.png",
+    "nativeSHA256": "6dbdfc519fa3f433746228a1864b7b80fa0975e2b60394b3801d7e3e7f8d5680",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify exaggerated scale of network and strength of eye stripe."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/104/21fda44e-e735-57fe-b5d3-567c05d395dd/generation.json",
+    "generationSHA256": "c39c1de1cc80ff8a480c703d10220b0aef7fd9eac28d93caf6e9062328ef0790",
+    "origin": "Reports/IllustrationReview/CX-008/104/21fda44e-e735-57fe-b5d3-567c05d395dd/generation.json",
+    "originSHA256": "c39c1de1cc80ff8a480c703d10220b0aef7fd9eac28d93caf6e9062328ef0790"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "97586956bb106c2d9f3fd4dc79335e970abc432f931788f5097e2cb5ab154d88",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/21fda44e-e735-57fe-b5d3-567c05d395dd-illus-adult-lateral-r1.webp",
+  "bytes": 111044,
+  "format": "webp",
+  "sha256": "6d2150a279a3c7e6a8e60597ebf8dbf55452ed4324b77399506b3d2b3356c820",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          505
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          56
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          -1.5,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          84,
+          115,
+          951,
+          424
+        ],
+        "margins": [
+          84,
+          115,
+          73,
+          137
+        ],
+        "occupancy": [
+          0.8466796875,
+          0.5508021390374331
+        ],
+        "centerOffset": [
+          5.5,
+          -11.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          85,
+          115,
+          950,
+          424
+        ],
+        "margins": [
+          85,
+          115,
+          74,
+          137
+        ],
+        "occupancy": [
+          0.8447265625,
+          0.5508021390374331
+        ],
+        "centerOffset": [
+          5.5,
+          -11.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 105,
+    "outsideLargest": 407,
+    "enclosedTransparent": 1780,
+    "faint": 5057,
+    "possibleMatte": 1274
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4911,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T14:08:41.625718+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7e3387bf-d0ef-5182-a1b9-579b8b8f0d00",
+    "variant": "adult",
+    "group": "holothurian",
+    "view": "oblique",
+    "revision": 1,
+    "id": "7e3387bf-d0ef-5182-a1b9-579b8b8f0d00",
+    "assetID": "illus:7e3387bf-d0ef-5182-a1b9-579b8b8f0d00:adult:oblique",
+    "scientificName": "Holothuria fuscogilva",
+    "commonName": "White teatfish",
+    "master": "Reports/IllustrationReview/CX-008/086/7e3387bf-d0ef-5182-a1b9-579b8b8f0d00/native.png",
+    "nativeSHA256": "9d6cdea1ed2302746990b89aa759963684ab4e2be1516ab3f651649523543f1f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Specialist review required for reduced side projections, foot spacing and body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/086/7e3387bf-d0ef-5182-a1b9-579b8b8f0d00/generation.json",
+    "generationSHA256": "71d8e5523a4b4683477a2d4d87220e53d4e7cbb53e0390c182c24e4217995198",
+    "origin": "Reports/IllustrationReview/CX-008/086/7e3387bf-d0ef-5182-a1b9-579b8b8f0d00/generation.json",
+    "originSHA256": "71d8e5523a4b4683477a2d4d87220e53d4e7cbb53e0390c182c24e4217995198"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "18705b50204bff20f3b42ffa9d32fb8368ae34700a5c2eab99bc9dfcbead90d8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      1893,
+      825
+    ],
+    "pad": 94
+  },
+  "width": 1024,
+  "height": 487,
+  "path": "display/7e3387bf-d0ef-5182-a1b9-579b8b8f0d00-illus-adult-oblique-r1.webp",
+  "bytes": 140166,
+  "format": "webp",
+  "sha256": "1664d8f7a489414e52a5cfd534ba740630ba0aeed6d3ebef5b417302afebb8f3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          65,
+          50,
+          968,
+          432
+        ],
+        "margins": [
+          65,
+          50,
+          56,
+          55
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.784394250513347
+        ],
+        "centerOffset": [
+          4.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          68,
+          54,
+          964,
+          423
+        ],
+        "margins": [
+          68,
+          54,
+          60,
+          64
+        ],
+        "occupancy": [
+          0.875,
+          0.757700205338809
+        ],
+        "centerOffset": [
+          4.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          55,
+          963,
+          422
+        ],
+        "margins": [
+          69,
+          55,
+          61,
+          65
+        ],
+        "occupancy": [
+          0.873046875,
+          0.7535934291581109
+        ],
+        "centerOffset": [
+          4.0,
+          -5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 182,
+    "enclosedTransparent": 1632,
+    "faint": 3504,
+    "possibleMatte": 704
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0803,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-29T18:31:57.774840+00:00"
+}

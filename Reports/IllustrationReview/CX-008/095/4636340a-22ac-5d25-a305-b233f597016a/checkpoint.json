@@ -1,0 +1,185 @@
+{
+  "id": "4636340a-22ac-5d25-a305-b233f597016a",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "c35a481e672ee03bb3dd4c4bb4ff35da57647c0717e3b83ef1de7f682ff95ed5",
+      "usage": "standard candidate",
+      "processingID": "685e5bda0d1f8d713b64d125964419cae24aedc13d9f2df70de729f767cb3e34",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/095/exports/contract/4636340a-22ac-5d25-a305-b233f597016a/685e5bda0d1f8d71/display/4636340a-22ac-5d25-a305-b233f597016a-illus-adult-lateral-r1.webp",
+      "bytes": 140152,
+      "size": [
+        1024,
+        567
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "760fbb2ce45b2ada24511842c1b26520e7d816ab50dedd3cf771ee104fe21e6b",
+      "usage": "standard candidate",
+      "processingID": "12ae27796b6e42b5c9b3d332ca95f571f2cd91461ca425fa9f176521456ed08d",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/095/exports/contract/4636340a-22ac-5d25-a305-b233f597016a/12ae27796b6e42b5/thumbnails/4636340a-22ac-5d25-a305-b233f597016a-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12542,
+      "size": [
+        256,
+        142
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4636340a-22ac-5d25-a305-b233f597016a",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4636340a-22ac-5d25-a305-b233f597016a",
+      "assetID": "illus:4636340a-22ac-5d25-a305-b233f597016a:adult:lateral",
+      "scientificName": "Pristigenys niphonia",
+      "commonName": "Japanese bigeye",
+      "master": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/native.png",
+      "nativeSHA256": "d9dfed2738b5c8608e8587033fe48f4f48f2f0e2e27f0bfb348a2a303444afe5",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Bar contrast strong. Verify spine count and pelvic margins."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/generation.json",
+      "generationSHA256": "8cd87f5aea257fd4a4251a9993f9725d8d7e72e759f3f31339e8dab34b553d3e",
+      "origin": "Reports/IllustrationReview/CX-008/095/4636340a-22ac-5d25-a305-b233f597016a/generation.json",
+      "originSHA256": "8cd87f5aea257fd4a4251a9993f9725d8d7e72e759f3f31339e8dab34b553d3e"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2127374,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1742,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            32,
+            0
+          ],
+          "occupancy": [
+            0.9819616685456595,
+            1.0
+          ],
+          "centerOffset": [
+            -16.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            84,
+            10,
+            1690,
+            877
+          ],
+          "margins": [
+            84,
+            10,
+            84,
+            10
+          ],
+          "occupancy": [
+            0.9052987598647125,
+            0.9774520856820744
+          ],
+          "centerOffset": [
+            0.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            85,
+            11,
+            1688,
+            876
+          ],
+          "margins": [
+            85,
+            11,
+            86,
+            11
+          ],
+          "occupancy": [
+            0.9036076662908681,
+            0.9751972942502819
+          ],
+          "centerOffset": [
+            -0.5,
+            0.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 160,
+      "opaqueEdge": 0,
+      "components": 1816,
+      "outsideLargest": 10373,
+      "enclosedTransparent": 3952,
+      "faint": 33475,
+      "possibleMatte": 15230
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "095",
+  "processed": "2026-12-30",
+  "scientificReview": "Bar contrast strong. Verify spine count and pelvic margins.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4636340a-22ac-5d25-a305-b233f597016a",
+    "revision": 1,
+    "text": "Japanese bigeye with pale bars across a red flank and dark tips on the dorsal spines.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "d9dfed2738b5c8608e8587033fe48f4f48f2f0e2e27f0bfb348a2a303444afe5",
+    "hashes": [
+      "c35a481e672ee03bb3dd4c4bb4ff35da57647c0717e3b83ef1de7f682ff95ed5",
+      "760fbb2ce45b2ada24511842c1b26520e7d816ab50dedd3cf771ee104fe21e6b"
+    ]
+  }
+}
