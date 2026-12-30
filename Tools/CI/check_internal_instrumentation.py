@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Check that first-use instrumentation is in Debug/Internal app binaries and never in Release.
+"""Check that the actions which damage the search index are in Debug/Internal app binaries and never in Release.
 
-The instrumentation (signpost intervals, the Internal diagnostics row and the stored-index
-delete/corrupt actions) is compiled only under `DEBUG || DIVEID_INTERNAL`. This scans the
-Mach-O (or ELF) files of a built .app, or the given binaries, for strings that only the
-instrumentation contains.
+The Internal diagnostics row, with its delete and corrupt actions on the stored index, is
+compiled only under `DEBUG || DIVEID_INTERNAL`. This scans the Mach-O (or ELF) files of a
+built .app, or the given binaries, for strings that only it contains. The app health report
+is in every build (D-CC-86), and `--health present` checks that it is.
 
-    check_internal_instrumentation.py --expect absent  path/to/Release-iphonesimulator/DiveID.app
+    check_internal_instrumentation.py --expect absent --health present  path/to/Release-iphonesimulator/DiveID.app
     check_internal_instrumentation.py --expect present path/to/Internal-iphonesimulator/DiveID.app
 
-`present` requires every string literal marker, which proves the scan can see them;
-`absent` rejects those and the signpost API names too.
+`present` requires every marker, which proves the scan can see them; `absent` rejects any.
 """
 import argparse
 import os
@@ -19,23 +18,15 @@ import sys
 # String literals compiled only with the instrumentation (all longer than 15 bytes, so
 # Swift stores them as C strings rather than inline small strings).
 LITERAL_MARKERS = [
-    'com.brycecameron.DiveID.performance',
-    'rebuilt after invalid store',
-    'loaded from store',
-    'Background preparation',
-    'Query to first result',
-    'Index load from store',
     'Delete stored index',
     'Corrupt stored index',
     'Internal search diagnostics',
 ]
-# The app health report is for Debug alone (AppHealthReport.swift): never in Internal or Release.
-DEBUG_MARKERS = [
+# The app health report (AppHealthReport.swift).
+HEALTH_MARKERS = [
     'DIVE ID HEALTH REPORT',
     'diveid-app-health',
 ]
-# API names that optimized builds may inline away, so they are only checked for absence.
-API_MARKERS = ['OSSignposter', 'os_signpost']
 
 BINARY_MAGICS = (
     b'\xcf\xfa\xed\xfe', b'\xce\xfa\xed\xfe', b'\xfe\xed\xfa\xcf', b'\xfe\xed\xfa\xce',  # Mach-O
@@ -84,26 +75,24 @@ def check(paths, expect, health=None):
         if missing:
             raise ValueError(f'instrumentation expected but missing: {missing}')
     else:
-        found = markers_in(files, LITERAL_MARKERS + API_MARKERS)
+        found = markers_in(files, LITERAL_MARKERS)
         if found:
             raise ValueError(f'instrumentation must not be in this build, found: {found}')
-    if health:
-        found = markers_in(files, DEBUG_MARKERS)
-        if health == 'present' and found != DEBUG_MARKERS:
-            raise ValueError(f'the app health report is expected but missing: {sorted(set(DEBUG_MARKERS) - set(found))}')
-        if health == 'absent' and found:
-            raise ValueError(f'the app health report is for Debug only, found: {found}')
+    if health == 'present':
+        found = markers_in(files, HEALTH_MARKERS)
+        if found != HEALTH_MARKERS:
+            raise ValueError(f'the app health report is expected but missing: {sorted(set(HEALTH_MARKERS) - set(found))}')
     return files
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('--expect', choices=('present', 'absent'), required=True)
-    parser.add_argument('--health', choices=('present', 'absent'), help='the Debug-only app health report')
+    parser.add_argument('--health', choices=('present',), help='also require the app health report')
     parser.add_argument('paths', nargs='+')
     args = parser.parse_args(argv)
     try:
-        files = check(args.paths, args.expect, args.health or ('absent' if args.expect == 'absent' else None))
+        files = check(args.paths, args.expect, args.health)
     except ValueError as error:
         print(f'FAIL: {error}', file=sys.stderr)
         return 1

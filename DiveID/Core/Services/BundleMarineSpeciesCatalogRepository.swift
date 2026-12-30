@@ -89,10 +89,8 @@ actor BundleMarineSpeciesCatalogRepository: MarineSpeciesCatalogRepository {
 
     func loadPack(id: OfflineIdentificationPackID) async throws -> OfflineIdentificationPack {
         if let cached = cachedPacks[id] { return cached }
-#if DEBUG || DIVEID_INTERNAL
         let interval = SearchSignposts.begin(.catalogueLoad, id.rawValue)
         defer { SearchSignposts.end(interval) }
-#endif
         if case .publication = access, let definition = registry.definition(for: id),
            !definition.availableInRelease || !definition.isListed {
             throw failure(id, .publicationUnavailable, .publicationUnavailable, nil, .validation)

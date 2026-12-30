@@ -4,7 +4,7 @@ import os
 import tempfile
 import unittest
 
-from check_internal_instrumentation import API_MARKERS, DEBUG_MARKERS, LITERAL_MARKERS, check, main
+from check_internal_instrumentation import HEALTH_MARKERS, LITERAL_MARKERS, check, main
 
 MACHO = b'\xcf\xfa\xed\xfe'
 
@@ -24,7 +24,7 @@ class InstrumentationCheckTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             clean = self.app(directory, b'release code only')
             check([clean], 'absent')
-            for marker in LITERAL_MARKERS + API_MARKERS:
+            for marker in LITERAL_MARKERS:
                 with self.subTest(marker=marker):
                     dirty = self.app(directory, b'code ' + marker.encode() + b' more')
                     with self.assertRaises(ValueError):
@@ -58,20 +58,14 @@ class InstrumentationCheckTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check([directory], 'absent')
 
-    def test_the_health_report_is_for_debug_alone(self):
-        with tempfile.TemporaryDirectory() as directory:
-            debug = self.app(directory, self.all_literals() + b'\0' + b'\0'.join(marker.encode() for marker in DEBUG_MARKERS))
-            check([debug], 'present', 'present')
-            with self.assertRaises(ValueError):
-                check([debug], 'present', 'absent')
-        with tempfile.TemporaryDirectory() as directory:
-            internal = self.app(directory, self.all_literals())
-            check([internal], 'present', 'absent')
-            with self.assertRaises(ValueError):
-                check([internal], 'present', 'present')
-        with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stderr(io.StringIO()):
-            release = self.app(directory, DEBUG_MARKERS[0].encode())
-            self.assertEqual(main(['--expect', 'absent', release]), 1, 'Release without being asked')
+    def test_the_health_report_is_required_where_asked(self):
+        report = b'\0'.join(marker.encode() for marker in HEALTH_MARKERS)
+        for contents, expect in ((report, 'absent'), (self.all_literals() + b'\0' + report, 'present')):
+            with tempfile.TemporaryDirectory() as directory:
+                check([self.app(directory, contents)], expect, 'present')
+        for contents in (b'release code only', HEALTH_MARKERS[0].encode()):
+            with tempfile.TemporaryDirectory() as directory, self.assertRaises(ValueError):
+                check([self.app(directory, contents)], 'absent', 'present')
 
     def test_main_exit_status(self):
         with tempfile.TemporaryDirectory() as directory:

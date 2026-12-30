@@ -16,7 +16,7 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
     let catalogRepository: any MarineSpeciesCatalogRepository
     let searchEngine: any DescriptionSearching
     let diagnosticsReporter: any CatalogueDiagnosticsReporting
-    /// Nil, or ignored, unless `features` enables photo identification (never in Release).
+    /// Nil, or ignored, unless `features` enables photo identification.
     let photoIdentification: PhotoIdentificationService?
     let features: FeatureAvailability
 
@@ -66,7 +66,7 @@ struct LocalMarineLifeIdentificationService: MarineLifeIdentificationService {
     }
 
     private func identifyPhoto(request: IdentificationRequest, processedPhoto: ProcessedPhoto?) async throws -> IdentificationOutcome {
-        // Release never gets here: the service is nil there, and the flag is checked as well.
+        // Where it is switched off the service is nil, and the flag is checked as well.
         guard features.photoIdentificationEnabled, let photoIdentification else { throw LocalIdentificationError.unsupportedSource }
         guard let processedPhoto else { throw IdentificationSessionStoreError.photoNotFound }
         let pack = try await loadPack(request.context.region ?? DefaultDiveRegion.forNewInstalls)

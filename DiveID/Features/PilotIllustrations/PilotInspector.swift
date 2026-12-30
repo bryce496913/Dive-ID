@@ -1,4 +1,3 @@
-#if DEBUG
 import SwiftUI
 
 /// One candidate filling the screen: pinch to zoom, drag to move, double-tap to zoom or
@@ -122,4 +121,3 @@ private struct PilotZoomArea<Content: View>: View {
 
     private func fromCentre(_ point: CGPoint, _ size: CGSize) -> CGSize { CGSize(width: point.x - size.width / 2, height: point.y - size.height / 2) }
 }
-#endif

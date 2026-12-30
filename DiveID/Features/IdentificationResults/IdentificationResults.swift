@@ -97,15 +97,11 @@ struct IdentificationResultsView: View {
                     .padding()
                 }
                 .accessibilityIdentifier("resultsEmpty")
-#if DEBUG || DIVEID_INTERNAL
                     .onAppear { InternalSearchDiagnostics.shared.queryFinished(.noResults) }
-#endif
             case .failed(let message, let retryable):
                 ErrorStateView(message: message, retry: retryable ? { Task { await viewModel.retry() } } : nil)
                     .accessibilityIdentifier("resultsFailure")
-#if DEBUG || DIVEID_INTERNAL
                     .onAppear { InternalSearchDiagnostics.shared.queryFinished(.failed) }
-#endif
             case .loaded(let matches):
                 ScrollView {
                     // At most ten results, so a plain stack: every result exists (and keeps its identifier
@@ -181,9 +177,7 @@ struct IdentificationResultsView: View {
                 }
                 // Records the results as displayed; it never changes them.
                 .task(id: matches.map(\.id)) { if viewModel.guided?.answers.isEmpty ?? true { feedback?.recordShown(matches, photo: viewModel.photoSummary) } }
-#if DEBUG || DIVEID_INTERNAL
                 .onAppear { InternalSearchDiagnostics.shared.queryFinished(.results) }
-#endif
             }
         }
         .appScreenBackground()

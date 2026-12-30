@@ -39,13 +39,8 @@ struct DiveIDApp: App {
         let searchEngine = ConfiguredDescriptionSearchEngine(selection: retrievalEngine)
         #endif
         let features = FeatureAvailability.current
-        // Photo identification: Debug and Internal only. Release never builds the photo service.
-#if DEBUG || DIVEID_INTERNAL
         let photoIdentification = PhotoIdentificationService.forApp(
             features: features, searchEngine: searchEngine, recognizers: Self.makePhotoRecognizers())
-#else
-        let photoIdentification: PhotoIdentificationService? = nil
-#endif
         identificationService = LocalMarineLifeIdentificationService(
             catalogRepository: catalogRepository,
             searchEngine: searchEngine,
@@ -61,7 +56,6 @@ struct DiveIDApp: App {
         illustrations = Self.makeIllustrationStore()
     }
 
-#if DEBUG || DIVEID_INTERNAL
     /// Vision feature prints against the bundled reference index, loaded on first use. A
     /// missing or stale index is reported, never replaced by other results. UI tests use
     /// the deterministic test recognizer (-uiTestingSamplePhoto, Debug only).
@@ -71,7 +65,6 @@ struct DiveIDApp: App {
 #endif
         return ConfiguredPhotoRecognizerProvider(bundled: BundledPhotoIndexProvider.bundled(), fallback: nil)
     }
-#endif
 
     /// UI tests pass -resetDiveLogForUITests for an empty dive log in a temporary file (Debug
     /// only), so real saved identifications are never touched. -keepDiveLogForUITests reopens
@@ -88,9 +81,9 @@ struct DiveIDApp: App {
         return PersistentSavedIdentificationRepository()
     }
 
-    /// The app's approved illustrations. A Debug build adds the unapproved ones for species
-    /// that have none, unless they are switched off (PilotIllustrations.isEnabled). UI tests can
-    /// point it at a folder of test shapes instead. Release and Internal have only the first.
+    /// The app's approved illustrations, then the ones the owner let in without an approval
+    /// (D-CC-86) for species that have none, unless they are switched off
+    /// (PilotIllustrations.isEnabled). UI tests can point it at a folder of test shapes instead.
     private static func makeIllustrationStore() -> SpeciesIllustrationStore {
 #if DEBUG
         if let folder = ProcessInfo.processInfo.environment["DIVEID_TEST_ILLUSTRATIONS"] {
@@ -99,8 +92,8 @@ struct DiveIDApp: App {
                                   cataloguePackVersion: IllustrationPack.bundled().cataloguePackVersion, eligibility: .testFixtures())]
             })
         }
-        if PilotIllustrations.isEnabled { return SpeciesIllustrationStore(packs: { [.bundled()] + IllustrationPack.unapproved() }) }
 #endif
+        if PilotIllustrations.isEnabled { return SpeciesIllustrationStore(packs: { [.bundled()] + IllustrationPack.unapproved() }) }
         return SpeciesIllustrationStore()
     }
 

@@ -2,7 +2,6 @@ import Foundation
 import XCTest
 @testable import DiveID
 
-#if DEBUG
 /// The pilot gallery's trials, notes and export: what is compared is what was asked for, a
 /// note never moves to another picture, and the export says only what it should.
 final class PilotReviewTests: XCTestCase {
@@ -431,4 +430,3 @@ final class PilotReviewTests: XCTestCase {
         return folder
     }
 }
-#endif

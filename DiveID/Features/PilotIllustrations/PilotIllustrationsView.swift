@@ -1,14 +1,13 @@
-#if DEBUG
 import SwiftUI
 
-/// Debug only: whether the app shows the pilot candidates. On unless switched off here, or
+/// Whether the app shows the unapproved illustrations. On unless switched off here, or
 /// for one run with the launch argument `-pilotIllustrations NO`.
 enum PilotIllustrations {
     static let settingKey = "pilotIllustrations"
     static var isEnabled: Bool { UserDefaults.standard.object(forKey: settingKey) == nil || UserDefaults.standard.bool(forKey: settingKey) }
 }
 
-/// Debug only: every unapproved illustration in the reviewers' order, drawn by the same view
+/// Every unapproved illustration in the reviewers' order, drawn by the same view
 /// and store as the rest of the app, with filters, notes and an export. It changes no review
 /// record, and its settings reach no other screen.
 struct PilotIllustrationsView: View {
@@ -290,4 +289,3 @@ struct PilotControls: View {
         .accessibilityIdentifier(identifier)
     }
 }
-#endif

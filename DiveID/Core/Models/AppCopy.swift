@@ -96,7 +96,7 @@ enum AppCopy {
         "AI-generated illustration" + (variant.map { " · \($0)" } ?? "") + (pilot.map { " · \($0), not approved" } ?? "")
     }
     static let illustrationNotice = "Species illustrations are AI-generated and approved one by one. They are a guide to appearance, not photographs or evidence of an identification."
-    static let pilotIllustrationNotice = "This development build shows AI-generated illustrations for review. They are not approved, and their anatomy is still being checked."
+    static let pilotIllustrationNotice = "Species illustrations are AI-generated. They have not been approved, and their anatomy and colours are still being checked. They are a guide to appearance, not photographs or evidence of an identification."
     static let describeItInstead = "Describe It Instead"
     static let photoMatchingUnavailable = "Photo matching is unavailable in this build. Try describing the animal instead."
     /// Draft records have not been human-verified.

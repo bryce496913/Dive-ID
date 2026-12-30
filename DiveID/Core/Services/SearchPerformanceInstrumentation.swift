@@ -1,14 +1,13 @@
-#if DEBUG || DIVEID_INTERNAL
 import Foundation
 import Observation
 #if canImport(os)
 import os
 #endif
 
-// First-use performance instrumentation for Debug and the Internal configuration only.
-// Nothing in this file, and none of its call sites, is compiled into Release: every
-// use is inside `#if DEBUG || DIVEID_INTERNAL`. `InternalInstrumentationTests` checks the
-// SwiftPM binaries and `Tools/CI/check_internal_instrumentation.py` checks the built apps.
+// Times what a diver waits for: opening the catalogue, preparing the index, and a search.
+// Every build has it, because the app health report shows it (D-CC-86). It holds times and
+// outcomes, never what was searched for. The actions that delete or damage the stored index
+// stay out of Release: `Tools/CI/check_internal_instrumentation.py` checks the built apps.
 
 /// Signpost intervals, shown in Instruments' Points of Interest track (subsystem
 /// `com.brycecameron.DiveID.performance`). A no-op where `os` is unavailable (Linux).
@@ -146,7 +145,6 @@ final class InternalSearchDiagnostics {
         return index + " · " + query
     }
 
-#if DEBUG
     func healthSummary(for packID: OfflineIdentificationPackID) -> AppHealthReport.Search {
         // The regions are drawn from one catalogue; whichever was prepared says what is wanted here.
         let ready = readiness[packID] ?? readiness.min { $0.key.rawValue < $1.key.rawValue }?.value
@@ -160,7 +158,6 @@ final class InternalSearchDiagnostics {
         summary.medianMilliseconds = times.isEmpty ? nil : times[times.count / 2]
         return summary
     }
-#endif
 
     /// The parts of readiness, for example "Catalogue 0.74 s + index 0.17 s".
     func breakdown(for packID: OfflineIdentificationPackID) -> String? {
@@ -173,6 +170,7 @@ final class InternalSearchDiagnostics {
     }
 }
 
+#if DEBUG || DIVEID_INTERNAL
 /// Internal testing actions on the stored index, so recovery can be tried on a device.
 /// They change the Caches file only; the in-memory index stays until the next launch.
 extension SearchIndexStore {
@@ -199,6 +197,7 @@ extension SearchIndexStore {
         return corrupted
     }
 }
+#endif
 
 extension SearchIndexPreparation {
     /// `start`, plus a background-preparation interval and the readiness record for the
@@ -227,4 +226,3 @@ extension SearchIndexPreparation {
         }
     }
 }
-#endif

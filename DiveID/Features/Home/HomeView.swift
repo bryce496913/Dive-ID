@@ -61,13 +61,13 @@ struct HomeView: View {
                 LazyVGrid(columns: gridColumns, spacing: AppTheme.Spacing.m) {
                     HomeTile(
                         title: "Identify From Photo",
-                        subtitle: features.photoIdentificationEnabled ? "Development builds only" : "Coming later",
+                        subtitle: features.photoIdentificationEnabled ? "From your camera or library" : "Coming later",
                         symbol: "camera.fill"
                     ) {
                         if features.photoIdentificationEnabled { router.navigate(to: .photoIdentification) }
                     }
                     .disabled(!features.photoIdentificationEnabled)
-                    .accessibilityHint(features.photoIdentificationEnabled ? "Opens photo identification. Development builds only." : "Photo identification is not yet available.")
+                    .accessibilityHint(features.photoIdentificationEnabled ? "Opens photo identification." : "Photo identification is not yet available.")
                     .accessibilityIdentifier("photoAction")
                     HomeTile(title: "Dive Log", subtitle: "Your dives and sightings", symbol: "book.fill") {
                         router.navigate(to: .savedIdentifications)
@@ -77,14 +77,12 @@ struct HomeView: View {
                 HomeLinkRow(title: "Field Guide", symbol: "book.closed.fill") { router.navigate(to: .fieldGuide) }
                     .accessibilityIdentifier("fieldGuideAction")
                     .appCard()
-#if DEBUG
-                HomeLinkRow(title: "Illustration Review (Debug)", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
+                HomeLinkRow(title: "Illustration Review", symbol: "paintpalette.fill") { router.navigate(to: .pilotIllustrations) }
                     .accessibilityIdentifier("pilotIllustrationsAction")
                     .appCard()
-                HomeLinkRow(title: "App Health Report (Debug)", symbol: "stethoscope") { router.navigate(to: .appHealth) }
+                HomeLinkRow(title: "App Health Report", symbol: "stethoscope") { router.navigate(to: .appHealth) }
                     .accessibilityIdentifier("appHealthAction")
                     .appCard()
-#endif
                 HomeLinkRow(title: "Browse All Species", symbol: "list.bullet.rectangle") {
                     if viewModel.canSearch { router.navigate(to: .speciesCatalogue) }
                 }

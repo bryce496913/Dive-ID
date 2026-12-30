@@ -9,7 +9,7 @@ struct SpeciesIllustrations: Sendable {
 
     var speciesIDs: Set<UUID> { Set(primaries.keys) }
     var isEmpty: Bool { primaries.isEmpty }
-    /// Unapproved candidates are on show, in a development build.
+    /// Unapproved candidates are on show.
     var hasPilots: Bool { primaries.values.contains { $0.pilot != nil } }
     func contains(_ species: Species) -> Bool { primaries[species.id] != nil }
 }
@@ -37,9 +37,7 @@ struct SpeciesIllustrationsProvider: ViewModifier {
             .environment(\.speciesIllustrations, illustrations)
             .task { illustrations.primaries = await illustrations.store.primaries() }
             .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
-#if DEBUG
                 AppHealthEvents.shared.memoryWarning()
-#endif
                 let store = illustrations.store
                 Task { await store.releaseMemory() }
             }
@@ -59,10 +57,8 @@ struct SpeciesIllustrationView: View {
         /// The species page: full width, as tall as the animal's shape needs, with a caption
         /// and a description.
         case page
-#if DEBUG
         /// The pilot's full-screen view: the whole space, always from the display file.
         case fill
-#endif
 
         /// Rows are 4:3, because most animals are wider than tall: in a square a shark is a
         /// thin line. They stop growing here, or the largest text would leave no room for names.
@@ -87,25 +83,19 @@ struct SpeciesIllustrationView: View {
     @Environment(\.displayScale) private var displayScale
     @Environment(\.colorSchemeContrast) private var contrast
     @State private var slot = IllustrationSlot()
-#if DEBUG
     @Environment(\.pilotPresentation) private var trial
     fileprivate var onLoad: (@MainActor (SpeciesIllustrationRequest, SpeciesIllustrationState) -> Void)?
-#endif
 
     private var request: SpeciesIllustrationRequest {
         let pixels: Double = switch presentation {
         // A tenth of enlargement can't be seen, and lets ordinary rows use the thumbnail file.
         case .row(let height): Double((Presentation.rowSize(height).width - 2 * Self.rowPadding) * displayScale) / 1.1
         case .page: Double(IllustrationRendition.full.rawValue)
-#if DEBUG
         case .fill: Double(IllustrationRendition.full.rawValue)
-#endif
         }
-#if DEBUG
         if presentation != .fill, let rendition = trial?.rendition.rendition {
             return SpeciesIllustrationRequest(speciesID: speciesID, variant: variant, allowsLabelledPrimary: true, rendition: rendition, exact: true)
         }
-#endif
         return SpeciesIllustrationRequest(speciesID: speciesID, variant: variant, allowsLabelledPrimary: true,
                                           rendition: .fitting(pixels: pixels))
     }
@@ -127,9 +117,7 @@ struct SpeciesIllustrationView: View {
             }
         case .page:
             if let primary = illustrations.primaries[speciesID] { page(primary) }
-#if DEBUG
         case .fill: plate(radius: 0, padding: Self.pagePadding)
-#endif
         }
     }
 
@@ -189,9 +177,7 @@ struct SpeciesIllustrationView: View {
             let result = await illustrations.store.load(request)
             guard !Task.isCancelled else { return }
             slot.finish(request, result)
-#if DEBUG
             onLoad?(request, result)
-#endif
         }
         // Lists may keep a row's state after it scrolls away, and the gallery its visited pages.
         // Without this, every picture passed would stay in memory, outside the cache's limit.
@@ -202,17 +188,11 @@ struct SpeciesIllustrationView: View {
 
     private var dropsPictureWhenHidden: Bool {
         if case .row = presentation { return true }
-#if DEBUG
         return trial != nil
-#else
-        return false
-#endif
     }
 
     private var background: AnyShapeStyle {
-#if DEBUG
         if let trial { return trial.background.style }
-#endif
         return AnyShapeStyle(LinearGradient.appIllustrationPlate)
     }
 
@@ -223,7 +203,6 @@ struct SpeciesIllustrationView: View {
     }
 }
 
-#if DEBUG
 extension SpeciesIllustrationView {
     /// Tells the pilot's diagnostics what was asked for and what came, each time that changes.
     func onLoad(_ action: @escaping @MainActor (SpeciesIllustrationRequest, SpeciesIllustrationState) -> Void) -> Self {
@@ -256,4 +235,3 @@ extension PilotPresentation.Background {
         }
     }
 }
-#endif

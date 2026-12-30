@@ -339,7 +339,7 @@ final class PhotoEvaluationTests: XCTestCase {
         guard let recognizer = try await provider.recognizer(for: pack) else { return XCTFail("no recognizer for Global") }
         let service = LocalMarineLifeIdentificationService(catalogRepository: repository,
                                                            photoIdentification: PhotoIdentificationService(recognizers: provider),
-                                                           features: .forChannel(.debug))
+                                                           features: .everything)
         var outcomes: [Outcome] = [], missing: [String] = []
         let similar = Dictionary(pack.profiles.map { ($0.id, Set($0.similarSpecies.map(\.speciesID))) }, uniquingKeysWith: { first, _ in first })
         var inputs: [(photo: Photo, data: Data)] = []

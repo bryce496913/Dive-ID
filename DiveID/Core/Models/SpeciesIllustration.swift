@@ -138,19 +138,15 @@ enum IllustrationEligibility: Hashable, Sendable {
     /// Tests and Debug previews: an `example` manifest whose entries claim no approval.
     /// `withheld` stands in for "not approved", so that path can be tested too.
     case testFixtures(withheld: Set<String> = [])
-#if DEBUG
-    /// The owner's look at unapproved candidates in a Debug build: a `pilot` manifest, whose
-    /// entries say they are not approved. Release and Internal can't express this.
+    /// Candidates the owner let into the app without approving them (D-CC-86): a `pilot`
+    /// manifest, whose entries say they are not approved.
     case pilot
-#endif
 
     var purpose: String {
         switch self {
         case .production: "production"
         case .testFixtures: "example"
-#if DEBUG
         case .pilot: "pilot"
-#endif
         }
     }
 
@@ -161,9 +157,7 @@ enum IllustrationEligibility: Hashable, Sendable {
         switch self {
         case .production: asset.productionEligible
         case .testFixtures(let withheld): !asset.productionEligible && !withheld.contains(asset.assetID)
-#if DEBUG
         case .pilot: !asset.productionEligible && asset.pilot != nil
-#endif
         }
     }
 }

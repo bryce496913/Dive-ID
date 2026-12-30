@@ -171,9 +171,7 @@ struct PhotoIdentificationView: View {
     @State private var pickerItem: PhotosPickerItem?
     @State private var showsCamera = false
     @State private var camera = CameraAvailability.current()
-#if DEBUG || DIVEID_INTERNAL
     @AppStorage(UnderwaterColourCorrection.settingKey) private var colourCorrection = false
-#endif
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @Environment(\.openURL) private var openURL
     let router: AppRouter
@@ -211,19 +209,15 @@ struct PhotoIdentificationView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding()
                 .appCard()
-#if DEBUG || DIVEID_INTERNAL
                 Toggle("Experimental: underwater colour correction", isOn: $colourCorrection)
                     .font(.footnote)
                     .accessibilityIdentifier("colourCorrectionToggle")
-#endif
-                Text("Development builds only. Your photo is compared with the reference photos bundled in the app; species without one can't be matched from a photo.")
+                Text("Your photo is compared with the reference photos bundled in the app; species without one can't be matched from a photo.")
                     .font(.footnote).foregroundStyle(Color.appTextSecondary)
                 if let error = viewModel.selectionError { Text(error.message).foregroundStyle(Color.appError) }
                 PrimaryActionButton(title: "Identify Photo", isLoading: viewModel.isCreatingSession, disabled: !viewModel.canSubmit) {
                     Task {
-#if DEBUG || DIVEID_INTERNAL
                         viewModel.colourCorrection = colourCorrection
-#endif
                         await router.waitForSessionUpdates()
                         if let sessionID = await viewModel.submit() {
                             router.navigate(to: .identificationResults(sessionID: sessionID), from: .photoIdentification)

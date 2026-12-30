@@ -336,16 +336,12 @@ struct VisualIdentificationView: View {
             PrimaryActionButton(title: AppCopy.visualSearch, isLoading: session.isCreatingSession, disabled: !session.canSearch) {
                 isTyping = false
                 Task {
-#if DEBUG || DIVEID_INTERNAL
                     if let pack = session.pack { InternalSearchDiagnostics.shared.querySubmitted(packID: pack.id) }
-#endif
                     await router.waitForSessionUpdates()
                     if let id = await session.submit() {
                         router.navigate(to: .identificationResults(sessionID: id), from: .visualIdentification)
                     } else {
-#if DEBUG || DIVEID_INTERNAL
                         InternalSearchDiagnostics.shared.queryFinished(.failed)
-#endif
                     }
                 }
             }

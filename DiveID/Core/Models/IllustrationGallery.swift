@@ -1,7 +1,6 @@
-#if DEBUG
 import Foundation
 
-// What the Debug review gallery lists and counts. Nothing here approves or changes a picture.
+// What the review gallery lists and counts. Nothing here approves or changes a picture.
 
 /// Which pictures, or which species without one, the gallery shows.
 struct GalleryFilter: Hashable, Sendable {
@@ -106,4 +105,3 @@ struct IllustrationGallery: Sendable {
     private static func folded(_ text: String) -> String { text.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: nil) }
     private static func words(_ text: String) -> [String] { folded(text).split(whereSeparator: \.isWhitespace).map(String.init) }
 }
-#endif

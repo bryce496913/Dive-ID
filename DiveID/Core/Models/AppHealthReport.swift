@@ -1,8 +1,7 @@
-#if DEBUG
 import Foundation
 import Observation
 
-/// What a Debug build says about itself after a session on a phone, so nothing has to be copied
+/// What the app says about itself after a session on a phone, so nothing has to be copied
 /// out of Xcode by hand. Only counts, times, versions and fixed codes. It has no field for what
 /// a diver wrote, saw, photographed or logged, or where, and nothing sends it: the owner shares
 /// the file.
@@ -278,4 +277,3 @@ enum Device {
 #endif
     }
 }
-#endif

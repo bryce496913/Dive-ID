@@ -2,7 +2,7 @@ import Foundation
 import XCTest
 @testable import DiveID
 
-/// The pilot candidates, read from the folder Xcode copies into Debug builds: every
+/// The pilot candidates, read from the folder Xcode copies into every build: every
 /// one is found, loads and stays marked unapproved, and nothing else in the app changes.
 final class PilotIllustrationTests: XCTestCase {
     private typealias JSON = [String: Any]
@@ -12,7 +12,7 @@ final class PilotIllustrationTests: XCTestCase {
     private let tang = UUID(uuidString: "00000000-0000-0000-0000-000000000003")!  // not a pilot
     private let mandarinfish = UUID(uuidString: "057a4730-aac2-5a14-8aac-5ac8b76e32a3")!
 
-    /// Release and Internal have no other eligibility than this one and the test shapes'.
+    /// An approved picture and one that was only let in stay two different things, in every build.
     func testProductionRefusesThePilotManifestEvenIfItSaysItIsApproved() throws {
         var manifest = try manifest()
         XCTAssertEqual(try library(manifest, .production).status, .invalid)
@@ -22,7 +22,6 @@ final class PilotIllustrationTests: XCTestCase {
         XCTAssertEqual(library.diagnostics.map(\.code), Array(repeating: .entryNotEligible, count: 20))
     }
 
-#if DEBUG
     func testEveryPilotIsFoundInOrderForACatalogueSpecies() async throws {
         let store = SpeciesIllustrationStore(packs: { [Self.pack()] }, decoder: CountingDecoder(), log: { _ in })
         let pilots = await store.pilots()
@@ -47,7 +46,7 @@ final class PilotIllustrationTests: XCTestCase {
         try Data(#"{"packVersion": 29}"#.utf8).write(to: global.appendingPathComponent("PackManifest.json"))
         let bundle = try XCTUnwrap(Bundle(url: app))
         let packs: @Sendable () -> [IllustrationPack] = { [.bundled(in: bundle)] + IllustrationPack.unapproved(in: bundle) }
-        // As in Release and Internal: no folder, no pilots, and nothing found in the repository instead.
+        // Without the folder: no pilots, and nothing found in the repository instead.
         let without = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), none = await without.pilots()
         XCTAssertEqual(none, [])
         let state = await without.load(.init(speciesID: lionfish)), reported = await without.diagnostics
@@ -57,7 +56,7 @@ final class PilotIllustrationTests: XCTestCase {
         // A link, because the folder is large. Xcode copies it.
         try FileManager.default.createSymbolicLink(at: app.appendingPathComponent("PilotIllustrations"), withDestinationURL: Self.folder)
         let with = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), pilots = await with.pilots()
-        XCTAssertEqual(pilots.count, 551)
+        XCTAssertEqual(pilots.count, 735)
         let picture = await with.load(.init(speciesID: lionfish, rendition: .full))
         XCTAssertEqual(picture.image?.asset.revision, 3)
     }
@@ -161,7 +160,7 @@ final class PilotIllustrationTests: XCTestCase {
         let before = try await results()
         let store = SpeciesIllustrationStore(packs: { [Self.pack(), Self.candidates()] }, decoder: CountingDecoder(), log: { _ in })
         let illustrated = Set(await store.primaries().keys)
-        XCTAssertEqual(illustrated.count, 551)
+        XCTAssertEqual(illustrated.count, 735)
         for species in Set(before.joined().map(\.species.id)).intersection(illustrated) { _ = await store.load(.init(speciesID: species, rendition: .full)) }
         let after = try await results()
         // Each run gives its matches new IDs, so compare everything a diver sees.
@@ -245,7 +244,6 @@ final class PilotIllustrationTests: XCTestCase {
     private static func candidates() -> IllustrationPack {
         IllustrationPack(directory: folder.appendingPathComponent("Candidates", isDirectory: true), cataloguePackVersion: 29, eligibility: .pilot)
     }
-#endif
 
     // MARK: Helpers
 
