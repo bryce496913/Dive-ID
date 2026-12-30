@@ -59,3 +59,9 @@ Checks passed with 702 structurally validated Q90 pairs. Continue from the next 
 Nine additions. Check possible fifth saddle on C. valentini, spot densities and all nine thumbnail margins.
 
 Checks passed with 711 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 104
+
+Added checkered puffer. Verify pattern scale and eye bar. All later rows lack photographs or require description review.
+
+Checks passed with 712 structurally validated Q90 pairs. Continue from the next held batch.
