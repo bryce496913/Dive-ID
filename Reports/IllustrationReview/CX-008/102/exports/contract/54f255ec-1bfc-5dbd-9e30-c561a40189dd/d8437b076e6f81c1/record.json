@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "54f255ec-1bfc-5dbd-9e30-c561a40189dd",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "54f255ec-1bfc-5dbd-9e30-c561a40189dd",
+    "assetID": "illus:54f255ec-1bfc-5dbd-9e30-c561a40189dd:adult:lateral",
+    "scientificName": "Arothron inconditus",
+    "commonName": "Bellystriped blaasop",
+    "master": "Reports/IllustrationReview/CX-008/102/54f255ec-1bfc-5dbd-9e30-c561a40189dd/native.png",
+    "nativeSHA256": "c907422e9183ea60c09398dfaf78ad710fc549b263bf7f150e1778401c975b29",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check warm hue and underside striping obscured in lateral view."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/54f255ec-1bfc-5dbd-9e30-c561a40189dd/generation.json",
+    "generationSHA256": "025e4ad7ba56ad6f6887fe429371468f8ce66fae7f1279c1df242abf0acc7052",
+    "origin": "Reports/IllustrationReview/CX-008/102/54f255ec-1bfc-5dbd-9e30-c561a40189dd/generation.json",
+    "originSHA256": "025e4ad7ba56ad6f6887fe429371468f8ce66fae7f1279c1df242abf0acc7052"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d8437b076e6f81c1446b56f2cdd4fb1a60fd4102b2be3d66bfbca5a1726b9a52",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/54f255ec-1bfc-5dbd-9e30-c561a40189dd-illus-adult-lateral-r1.webp",
+  "bytes": 95222,
+  "format": "webp",
+  "sha256": "39d96f19ea2a8eeb8218325a63c830dd2bcc45801563530abc42f3c6b6aa8a9d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          108,
+          960,
+          438
+        ],
+        "margins": [
+          74,
+          108,
+          64,
+          124
+        ],
+        "occupancy": [
+          0.865234375,
+          0.5871886120996441
+        ],
+        "centerOffset": [
+          5.0,
+          -8.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          109,
+          959,
+          437
+        ],
+        "margins": [
+          75,
+          109,
+          65,
+          125
+        ],
+        "occupancy": [
+          0.86328125,
+          0.5836298932384342
+        ],
+        "centerOffset": [
+          5.0,
+          -8.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 215,
+    "outsideLargest": 1273,
+    "enclosedTransparent": 1998,
+    "faint": 5815,
+    "possibleMatte": 2425
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0913,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:40.424080+00:00"
+}

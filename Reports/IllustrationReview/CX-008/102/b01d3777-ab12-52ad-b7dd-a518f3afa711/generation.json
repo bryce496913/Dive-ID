@@ -1,0 +1,77 @@
+{
+  "speciesId": "b01d3777-ab12-52ad-b7dd-a518f3afa711",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:64927",
+    "inaturalist:photo:510864965"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSynodus fasciapelvicus (Synodus fasciapelvicus), b01d3777-ab12-52ad-b7dd-a518f3afa711. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Synodontidae (lizardfishes), recorded from the Pacific Ocean. Recorded at depths of 26–29 m.\n\nG — Biology\nadult. Slender lizardfish with long jaw, reddish ring around high eye, cream throat, rust-speckled head and back. Narrow blue-grey stripe crossed by broken red-brown bars, orange dashed line below, banded pelvic rays. Triangular mid dorsal, tiny adipose near tail. Dorsal fin: 11–12 soft rays. Anal fin: 9 soft rays\nCompare against compare length to head. Prevent shortening and stretched snout. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.1",
+  "researchDigest": "d105aa3a0add914e76605a2dae0aedc56eb448863816c5af4e4e1ffc8b0936e8",
+  "appearanceSHA256": "f4a04f6c317dd81a9c7e66a2052b7f5669facf80eeda35592cc715373d1fe192",
+  "identitySHA256": "0e99a764f8ad4b73c62aaf4558e93a6d6287b54c30aba432e3d7b48704e5c335",
+  "promptSHA256": "61644ce3de70d538b8e2be21fe2976bcebfa7aa5a007263511b176d4b4ccf64a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_common_name: No English common name is recorded; the scientific name stands in for it.",
+    "missing_size: No maximum size is recorded."
+  ],
+  "study": {
+    "speciesId": "b01d3777-ab12-52ad-b7dd-a518f3afa711",
+    "scientificName": "Synodus fasciapelvicus",
+    "commonName": "Synodus fasciapelvicus",
+    "group": "long",
+    "variant": "adult",
+    "researchRevision": "cx008.1",
+    "diagnostics": "adult. Slender lizardfish with long jaw, reddish ring around high eye, cream throat, rust-speckled head and back. Narrow blue-grey stripe crossed by broken red-brown bars, orange dashed line below, banded pelvic rays. Triangular mid dorsal, tiny adipose near tail. Dorsal fin: 11–12 soft rays. Anal fin: 9 soft rays",
+    "reviewEvidence": "AI comparison of archived observation and FishBase-derived export",
+    "evidence": [
+      "FishBase:SpecCode:64927",
+      "inaturalist:photo:510864965"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "long"
+    }
+  },
+  "group": "long",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/b01d3777-ab12-52ad-b7dd-a518f3afa711-inat-510864965.jpg",
+  "photoSHA256": "4ba19debec7f9e4908306dd26d1ae97a39c5d91d737a4d354ce41d5d019c50ea",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/102/b01d3777-ab12-52ad-b7dd-a518f3afa711/native.png",
+    "sha256": "3d064e1d534c7af615a54a50d9b551159f000217fa9a3c2f31e4e573205235e0"
+  }
+}

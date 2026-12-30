@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "23ea1ba0-8770-5942-afac-4656fd60440c",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "23ea1ba0-8770-5942-afac-4656fd60440c",
+    "assetID": "illus:23ea1ba0-8770-5942-afac-4656fd60440c:adult:lateral",
+    "scientificName": "Arothron meleagris",
+    "commonName": "Guineafowl puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/native.png",
+    "nativeSHA256": "b7449dceedf37ab2d09d561e66105c963909b66b636cc989a43314f187cbc50f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check regularity of spots and caudal proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/generation.json",
+    "generationSHA256": "d024fb36e467758fa2a38524ea9cbc6ff0a2fb37fd84ec2dbb82e6ee377ad59e",
+    "origin": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/generation.json",
+    "originSHA256": "d024fb36e467758fa2a38524ea9cbc6ff0a2fb37fd84ec2dbb82e6ee377ad59e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "41d28cb0f930dd4b1e4cbed804ae5e3da3a2c0ce982805ce9dee2f86570c5ef6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/23ea1ba0-8770-5942-afac-4656fd60440c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14950,
+  "format": "webp",
+  "sha256": "34a9728fd84293ede94c988473efa65060c226b00e284f2075dd5caf3f72d26c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          20,
+          244,
+          124
+        ],
+        "margins": [
+          14,
+          20,
+          12,
+          16
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          22,
+          242,
+          120
+        ],
+        "margins": [
+          16,
+          22,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          23,
+          241,
+          119
+        ],
+        "margins": [
+          17,
+          23,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.6857142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 9,
+    "enclosedTransparent": 476,
+    "faint": 693,
+    "possibleMatte": 224
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9504,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:41.284572+00:00"
+}

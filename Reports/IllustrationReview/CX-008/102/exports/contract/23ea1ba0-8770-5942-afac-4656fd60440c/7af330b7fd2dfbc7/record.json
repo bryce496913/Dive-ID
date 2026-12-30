@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "23ea1ba0-8770-5942-afac-4656fd60440c",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "23ea1ba0-8770-5942-afac-4656fd60440c",
+    "assetID": "illus:23ea1ba0-8770-5942-afac-4656fd60440c:adult:lateral",
+    "scientificName": "Arothron meleagris",
+    "commonName": "Guineafowl puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/native.png",
+    "nativeSHA256": "b7449dceedf37ab2d09d561e66105c963909b66b636cc989a43314f187cbc50f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check regularity of spots and caudal proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/generation.json",
+    "generationSHA256": "d024fb36e467758fa2a38524ea9cbc6ff0a2fb37fd84ec2dbb82e6ee377ad59e",
+    "origin": "Reports/IllustrationReview/CX-008/102/23ea1ba0-8770-5942-afac-4656fd60440c/generation.json",
+    "originSHA256": "d024fb36e467758fa2a38524ea9cbc6ff0a2fb37fd84ec2dbb82e6ee377ad59e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7af330b7fd2dfbc78df5e8e8e556a6ffc35355aa4970a5b8f5e39e23361daa75",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/23ea1ba0-8770-5942-afac-4656fd60440c-illus-adult-lateral-r1.webp",
+  "bytes": 119826,
+  "format": "webp",
+  "sha256": "7380e52582558a15af5d6af88a9c6695c164a051abdabcc9c89d7a4030b7c502",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          51,
+          972,
+          504
+        ],
+        "margins": [
+          59,
+          51,
+          52,
+          56
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.8089285714285714
+        ],
+        "centerOffset": [
+          3.5,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          90,
+          966,
+          477
+        ],
+        "margins": [
+          66,
+          90,
+          58,
+          83
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6910714285714286
+        ],
+        "centerOffset": [
+          4.0,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          91,
+          965,
+          476
+        ],
+        "margins": [
+          67,
+          91,
+          59,
+          84
+        ],
+        "occupancy": [
+          0.876953125,
+          0.6875
+        ],
+        "centerOffset": [
+          4.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 43,
+    "outsideLargest": 193,
+    "enclosedTransparent": 1892,
+    "faint": 4340,
+    "possibleMatte": 2453
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8702,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:41.191160+00:00"
+}

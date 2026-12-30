@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3994805f-494f-5c71-9f2f-7105615c6a27",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3994805f-494f-5c71-9f2f-7105615c6a27",
+    "assetID": "illus:3994805f-494f-5c71-9f2f-7105615c6a27:adult:lateral",
+    "scientificName": "Arothron nigropunctatus",
+    "commonName": "Blackspotted puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/3994805f-494f-5c71-9f2f-7105615c6a27/native.png",
+    "nativeSHA256": "a7d167ae7f453a1681ab89d3e4b181dd18abea61f2a742d08cc62fcaa4d7fd9d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check increased spot density and fin colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/3994805f-494f-5c71-9f2f-7105615c6a27/generation.json",
+    "generationSHA256": "f3811de5e5e987ad9c4901a749312d508f9706477f152dbe21dc7bea6082133a",
+    "origin": "Reports/IllustrationReview/CX-008/102/3994805f-494f-5c71-9f2f-7105615c6a27/generation.json",
+    "originSHA256": "f3811de5e5e987ad9c4901a749312d508f9706477f152dbe21dc7bea6082133a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f026466ad5f940f4ab33d15ce8b6bacc2d164ac1a3bcf247066caf25a911f6f2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/3994805f-494f-5c71-9f2f-7105615c6a27-illus-adult-lateral-r1.webp",
+  "bytes": 114324,
+  "format": "webp",
+  "sha256": "2a086f20e96325b717718c10f2d34554c938f4bf63c820bd76a2eec2c3ea4431",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          101,
+          966,
+          441
+        ],
+        "margins": [
+          60,
+          101,
+          58,
+          117
+        ],
+        "occupancy": [
+          0.884765625,
+          0.6093189964157706
+        ],
+        "centerOffset": [
+          1.0,
+          -8.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          61,
+          102,
+          965,
+          440
+        ],
+        "margins": [
+          61,
+          102,
+          59,
+          118
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6057347670250897
+        ],
+        "centerOffset": [
+          1.0,
+          -8.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 643,
+    "outsideLargest": 4915,
+    "enclosedTransparent": 2446,
+    "faint": 12333,
+    "possibleMatte": 8236
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.139,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:51:42.077649+00:00"
+}
