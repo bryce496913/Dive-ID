@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "27ae3135-a307-5d29-938d-23bbcb71f590",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "27ae3135-a307-5d29-938d-23bbcb71f590",
+    "assetID": "illus:27ae3135-a307-5d29-938d-23bbcb71f590:adult:lateral",
+    "scientificName": "Canthigaster papua",
+    "commonName": "Papuan toby",
+    "master": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/native.png",
+    "nativeSHA256": "bc122bafd5aa2ac424c71600a75d57d9fd3c7b801d5594304a0e0e2c0d27303c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spread tail hue and density of spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/generation.json",
+    "generationSHA256": "b477e338c4633de7772f3447f462767c08bb5afea5a51ec73a0c26cafc5ed494",
+    "origin": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/generation.json",
+    "originSHA256": "b477e338c4633de7772f3447f462767c08bb5afea5a51ec73a0c26cafc5ed494"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "df228e4e3098427497316d723b8e7349f7a2c54084340433b4e93b97c942d404",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/27ae3135-a307-5d29-938d-23bbcb71f590-illus-adult-lateral-r1.webp",
+  "bytes": 109592,
+  "format": "webp",
+  "sha256": "5bd46827d29a16ccc367e75ca19da7f71aa3a65e81b1a76dd859bff0367123c3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          978,
+          506
+        ],
+        "margins": [
+          46,
+          51,
+          46,
+          47
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8227848101265823
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          85,
+          974,
+          457
+        ],
+        "margins": [
+          67,
+          85,
+          50,
+          96
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.6726943942133815
+        ],
+        "centerOffset": [
+          8.5,
+          -5.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          86,
+          973,
+          456
+        ],
+        "margins": [
+          67,
+          86,
+          51,
+          97
+        ],
+        "occupancy": [
+          0.884765625,
+          0.6690777576853526
+        ],
+        "centerOffset": [
+          8.0,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 130,
+    "outsideLargest": 594,
+    "enclosedTransparent": 2052,
+    "faint": 5335,
+    "possibleMatte": 1763
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8504,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:55.717087+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "882df870-a332-5000-9b5f-293ce7f488c7",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "882df870-a332-5000-9b5f-293ce7f488c7",
+    "assetID": "illus:882df870-a332-5000-9b5f-293ce7f488c7:adult:lateral",
+    "scientificName": "Canthigaster janthinoptera",
+    "commonName": "Honeycomb toby",
+    "master": "Reports/IllustrationReview/CX-008/103/882df870-a332-5000-9b5f-293ce7f488c7/native.png",
+    "nativeSHA256": "c79c06d36bcf3b1eb5456b4c5afac148c316fd77d8fdf138661e735d82bbca95",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check enlarged cells and missing fine cheek stripes."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/882df870-a332-5000-9b5f-293ce7f488c7/generation.json",
+    "generationSHA256": "a99a28054e9a28df94f4b9eeeda36aeeb0bcc83e19726ad4dffb54b052d3dfa0",
+    "origin": "Reports/IllustrationReview/CX-008/103/882df870-a332-5000-9b5f-293ce7f488c7/generation.json",
+    "originSHA256": "a99a28054e9a28df94f4b9eeeda36aeeb0bcc83e19726ad4dffb54b052d3dfa0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "72305c597e3f748114153e694adc544645d9454bb3de445e559f7eccab29f309",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      22,
+      1774,
+      863
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 134,
+  "path": "thumbnails/882df870-a332-5000-9b5f-293ce7f488c7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13370,
+  "format": "webp",
+  "sha256": "7113bdaa1829effa90b5e6c54fdde74df3a9c25cdcbd9d394c23a3c6b811cca4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          244,
+          119
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7985074626865671
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          20,
+          242,
+          110
+        ],
+        "margins": [
+          15,
+          20,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6716417910447762
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          21,
+          241,
+          110
+        ],
+        "margins": [
+          16,
+          21,
+          15,
+          24
+        ],
+        "occupancy": [
+          0.87890625,
+          0.664179104477612
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 26,
+    "enclosedTransparent": 462,
+    "faint": 645,
+    "possibleMatte": 149
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.0901,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:55.301430+00:00"
+}

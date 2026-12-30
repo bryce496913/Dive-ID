@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "40d469d0-f328-5baa-a832-bde7fc04696f",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "40d469d0-f328-5baa-a832-bde7fc04696f",
+    "assetID": "illus:40d469d0-f328-5baa-a832-bde7fc04696f:adult:lateral",
+    "scientificName": "Canthigaster epilampra",
+    "commonName": "Lantern toby",
+    "master": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/native.png",
+    "nativeSHA256": "e6eb54c5fad27ad33643499c58a62b2015ae5f823b436f4c677f1b07ad02116f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saturation, line thickness and patch area."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/generation.json",
+    "generationSHA256": "3bea9701d5c240cb4302de30f9015dfd72102d0adc9d3d23c258dc78a44df14e",
+    "origin": "Reports/IllustrationReview/CX-008/103/40d469d0-f328-5baa-a832-bde7fc04696f/generation.json",
+    "originSHA256": "3bea9701d5c240cb4302de30f9015dfd72102d0adc9d3d23c258dc78a44df14e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6f6bc6bef1b044f0dfd8502e1a1b2c6a5d367832dc847bfa5090a85784520d67",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1797,
+      851
+    ],
+    "pad": 89
+  },
+  "width": 1024,
+  "height": 530,
+  "path": "display/40d469d0-f328-5baa-a832-bde7fc04696f-illus-adult-lateral-r1.webp",
+  "bytes": 100114,
+  "format": "webp",
+  "sha256": "117fd0295129205c282a0c8dd2fe5dec2148510b04fcb734a9d86cfa7797acc6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          484
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8264150943396227
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          76,
+          81,
+          958,
+          446
+        ],
+        "margins": [
+          76,
+          81,
+          66,
+          84
+        ],
+        "occupancy": [
+          0.861328125,
+          0.6886792452830188
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          82,
+          958,
+          445
+        ],
+        "margins": [
+          76,
+          82,
+          66,
+          85
+        ],
+        "occupancy": [
+          0.861328125,
+          0.6849056603773584
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 149,
+    "outsideLargest": 682,
+    "enclosedTransparent": 1961,
+    "faint": 6343,
+    "possibleMatte": 1921
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1266,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:54.721542+00:00"
+}

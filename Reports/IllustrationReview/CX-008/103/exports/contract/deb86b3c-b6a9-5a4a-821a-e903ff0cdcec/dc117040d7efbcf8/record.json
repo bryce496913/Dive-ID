@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "deb86b3c-b6a9-5a4a-821a-e903ff0cdcec",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "deb86b3c-b6a9-5a4a-821a-e903ff0cdcec",
+    "assetID": "illus:deb86b3c-b6a9-5a4a-821a-e903ff0cdcec:adult:lateral",
+    "scientificName": "Canthigaster capistrata",
+    "commonName": "Macaronesian sharpnose-puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/native.png",
+    "nativeSHA256": "e5774cdbde72aafa3009374f98576128eef5c73cb59ccdce69c9a0d590371e5a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe extension onto snout and intensity of yellow."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/generation.json",
+    "generationSHA256": "314c601f4cfd0c7f31f40c4bf5f6b983c7015f42370915c447b90eaf4ef077eb",
+    "origin": "Reports/IllustrationReview/CX-008/103/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec/generation.json",
+    "originSHA256": "314c601f4cfd0c7f31f40c4bf5f6b983c7015f42370915c447b90eaf4ef077eb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dc117040d7efbcf868bea178b71a213351265e9d335768e4b2c683e951e8fca5",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      2144,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 400,
+  "path": "display/deb86b3c-b6a9-5a4a-821a-e903ff0cdcec-illus-adult-lateral-r1.webp",
+  "bytes": 86820,
+  "format": "webp",
+  "sha256": "c936c818a152076ae5dbb716112165d7a45bd464241a83731ddca8f18e950c3e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          978,
+          354
+        ],
+        "margins": [
+          46,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7675
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          60,
+          975,
+          333
+        ],
+        "margins": [
+          68,
+          60,
+          49,
+          67
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.6825
+        ],
+        "centerOffset": [
+          9.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          61,
+          974,
+          333
+        ],
+        "margins": [
+          68,
+          61,
+          50,
+          67
+        ],
+        "occupancy": [
+          0.884765625,
+          0.68
+        ],
+        "centerOffset": [
+          9.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 85,
+    "outsideLargest": 421,
+    "enclosedTransparent": 1978,
+    "faint": 5243,
+    "possibleMatte": 1395
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.697,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:53.686223+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "bf596683-65ae-58c9-93e7-a7de15e2f0e8",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "bf596683-65ae-58c9-93e7-a7de15e2f0e8",
+    "assetID": "illus:bf596683-65ae-58c9-93e7-a7de15e2f0e8:adult:lateral",
+    "scientificName": "Canthigaster supramacula",
+    "commonName": "West African sharpnose-puffer",
+    "master": "Reports/IllustrationReview/CX-008/103/bf596683-65ae-58c9-93e7-a7de15e2f0e8/native.png",
+    "nativeSHA256": "877fc5806377030fe6ec7f57fb9018038692b3f9def746660abf6406a8798306",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail shape, belly speckling and size of dorsal spot."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/bf596683-65ae-58c9-93e7-a7de15e2f0e8/generation.json",
+    "generationSHA256": "2be2987f56c750e675e80ec26c931c83c6756891dde319d3261c246a51faed53",
+    "origin": "Reports/IllustrationReview/CX-008/103/bf596683-65ae-58c9-93e7-a7de15e2f0e8/generation.json",
+    "originSHA256": "2be2987f56c750e675e80ec26c931c83c6756891dde319d3261c246a51faed53"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c373cf73b6fe85e1002329b42532c67eb8dc2cc00fa7f8b20f75d435148bc5cf",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1932,
+      809
+    ],
+    "pad": 96
+  },
+  "width": 1024,
+  "height": 478,
+  "path": "display/bf596683-65ae-58c9-93e7-a7de15e2f0e8-illus-adult-lateral-r1.webp",
+  "bytes": 108726,
+  "format": "webp",
+  "sha256": "32259099d3f7783d0896ef9ece9d119cc22d7fd907b64691e0096cd71fcd85f6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          55,
+          977,
+          414
+        ],
+        "margins": [
+          46,
+          55,
+          47,
+          64
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.7510460251046025
+        ],
+        "centerOffset": [
+          -0.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          63,
+          63,
+          974,
+          403
+        ],
+        "margins": [
+          63,
+          63,
+          50,
+          75
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7112970711297071
+        ],
+        "centerOffset": [
+          6.5,
+          -6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          64,
+          973,
+          402
+        ],
+        "margins": [
+          63,
+          64,
+          51,
+          76
+        ],
+        "occupancy": [
+          0.888671875,
+          0.7071129707112971
+        ],
+        "centerOffset": [
+          6.0,
+          -6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 34,
+    "outsideLargest": 116,
+    "enclosedTransparent": 1875,
+    "faint": 4540,
+    "possibleMatte": 1734
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0357,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:56.980468+00:00"
+}

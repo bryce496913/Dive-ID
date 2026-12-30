@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "27ae3135-a307-5d29-938d-23bbcb71f590",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "27ae3135-a307-5d29-938d-23bbcb71f590",
+    "assetID": "illus:27ae3135-a307-5d29-938d-23bbcb71f590:adult:lateral",
+    "scientificName": "Canthigaster papua",
+    "commonName": "Papuan toby",
+    "master": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/native.png",
+    "nativeSHA256": "bc122bafd5aa2ac424c71600a75d57d9fd3c7b801d5594304a0e0e2c0d27303c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spread tail hue and density of spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/generation.json",
+    "generationSHA256": "b477e338c4633de7772f3447f462767c08bb5afea5a51ec73a0c26cafc5ed494",
+    "origin": "Reports/IllustrationReview/CX-008/103/27ae3135-a307-5d29-938d-23bbcb71f590/generation.json",
+    "originSHA256": "b477e338c4633de7772f3447f462767c08bb5afea5a51ec73a0c26cafc5ed494"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "45fae0e01c558e4aeef2613ba46e91d162fa6c59d7be66a2eee39e67859b8dbe",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/27ae3135-a307-5d29-938d-23bbcb71f590-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11830,
+  "format": "webp",
+  "sha256": "fb170b8d3c6a8a2440f9c7637d05c6c0ce1e456af83799695ff2a7a25d93dc8b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          14,
+          246,
+          116
+        ],
+        "margins": [
+          14,
+          14,
+          10,
+          22
+        ],
+        "occupancy": [
+          0.90625,
+          0.7391304347826086
+        ],
+        "centerOffset": [
+          2.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          21,
+          244,
+          114
+        ],
+        "margins": [
+          16,
+          21,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.890625,
+          0.6739130434782609
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          22,
+          243,
+          114
+        ],
+        "margins": [
+          17,
+          22,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 25,
+    "enclosedTransparent": 443,
+    "faint": 652,
+    "possibleMatte": 125
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.8812,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:59:55.793892+00:00"
+}
