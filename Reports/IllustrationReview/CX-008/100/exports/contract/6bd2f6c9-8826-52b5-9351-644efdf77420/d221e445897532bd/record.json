@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6bd2f6c9-8826-52b5-9351-644efdf77420",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6bd2f6c9-8826-52b5-9351-644efdf77420",
+    "assetID": "illus:6bd2f6c9-8826-52b5-9351-644efdf77420:adult:lateral",
+    "scientificName": "Cheimerius nufar",
+    "commonName": "Santer seabream",
+    "master": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/native.png",
+    "nativeSHA256": "060e7235bc33ad7be32f15d95279fcd6b84092adb364fde86ebd85243a12054d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic insertion obscured in photo, red saturation, dorsal spine count and tight lower margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/generation.json",
+    "generationSHA256": "b581553db329c692cadbf5e052619c3388425ac9bd1313df49ed64aca9d814fa",
+    "origin": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/generation.json",
+    "originSHA256": "b581553db329c692cadbf5e052619c3388425ac9bd1313df49ed64aca9d814fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d221e445897532bde6669fa58143659311e1e437574b4620ac0d29c4cd003d43",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1763,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 556,
+  "path": "display/6bd2f6c9-8826-52b5-9351-644efdf77420-illus-adult-lateral-r1.webp",
+  "bytes": 136652,
+  "format": "webp",
+  "sha256": "b19b6519de572014e7615a32dc9eaeca5c2539f49dc359391d93de3688dee076",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          979,
+          503
+        ],
+        "margins": [
+          46,
+          51,
+          45,
+          53
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          56,
+          977,
+          502
+        ],
+        "margins": [
+          70,
+          56,
+          47,
+          54
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.802158273381295
+        ],
+        "centerOffset": [
+          11.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          57,
+          976,
+          501
+        ],
+        "margins": [
+          70,
+          57,
+          48,
+          55
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7985611510791367
+        ],
+        "centerOffset": [
+          11.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 184,
+    "outsideLargest": 956,
+    "enclosedTransparent": 2196,
+    "faint": 6062,
+    "possibleMatte": 2208
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9161,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:09:32.281924+00:00"
+}

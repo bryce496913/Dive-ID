@@ -81,3 +81,11 @@ Checks passed with 715 structurally validated Q90 pairs. All release holds remai
 Added Archosargus rhomboidalis r1 using FishBase key 1038, the article observations and archived specimen 462840877. Check adult bar intensity, spot position and dorsal spines. Native resolution and thumbnail clearance require review. No approval or app change.
 
 Argyrops spinifer remains held. FishBase keys 747 and 845 support streamers, but the 9 cm specimen in observation 177121907 cannot establish adult filament length or bar retention. Resume with Calamus arctifrons in batch 100.
+
+## Batch 100 · Santer
+
+Added Cheimerius nufar r1. FishBase 444 supports the silver flank and red lines visible in observation 520001937. Check the partly obscured pelvic insertion, red intensity and dorsal spines. Native 1774 × 887 requires individual review. All 42 tests passed.
+
+Rechecked the remaining batch 100 photo holds. Key 1038 does not reconstruct the missing flank of C. arctifrons. The blue eye stripe evidence for C. bajonado leaves its jaw unresolved. For D. macrophthalmus the translated observations support white tail edging but the stacked fish still hide the outline. Retain remaining holds.
+
+Batch 101 starts with R. sarba (fork supported, gold pigment uncertain) and S. aurata (R44 caudal conflict). Continue at Thelenota ananas, then proceed in order. Keep deferred records separate.

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6bd2f6c9-8826-52b5-9351-644efdf77420",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6bd2f6c9-8826-52b5-9351-644efdf77420",
+    "assetID": "illus:6bd2f6c9-8826-52b5-9351-644efdf77420:adult:lateral",
+    "scientificName": "Cheimerius nufar",
+    "commonName": "Santer seabream",
+    "master": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/native.png",
+    "nativeSHA256": "060e7235bc33ad7be32f15d95279fcd6b84092adb364fde86ebd85243a12054d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic insertion obscured in photo, red saturation, dorsal spine count and tight lower margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/generation.json",
+    "generationSHA256": "b581553db329c692cadbf5e052619c3388425ac9bd1313df49ed64aca9d814fa",
+    "origin": "Reports/IllustrationReview/CX-008/100/6bd2f6c9-8826-52b5-9351-644efdf77420/generation.json",
+    "originSHA256": "b581553db329c692cadbf5e052619c3388425ac9bd1313df49ed64aca9d814fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1d0a630f493371db9f17446cce3432282cbf165b83c98d10e6e0efd9b83303db",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1763,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/6bd2f6c9-8826-52b5-9351-644efdf77420-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12504,
+  "format": "webp",
+  "sha256": "c95317734add4130bd7eec55c2f7b33340d9331a084a0672c030728ab2133273",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          246,
+          128
+        ],
+        "margins": [
+          15,
+          12,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          17,
+          14,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          243,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 37,
+    "enclosedTransparent": 474,
+    "faint": 772,
+    "possibleMatte": 187
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3723,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:09:32.325151+00:00"
+}
