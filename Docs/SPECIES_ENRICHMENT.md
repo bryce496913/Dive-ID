@@ -15,7 +15,7 @@ species record. Written for whoever adds evidence next, including Codex.
 
 | File | What it is |
 |---|---|
-| `Data/GlobalMarine/Expansion1/Observations.jsonl` | The same for the species staged in CC-007I. Read only once the owner lets them in ([how](../Tools/Expansion/README.md)) |
+| `Data/GlobalMarine/Expansion1/Observations.jsonl` | The same for the species staged in CC-007I. Read only once the owner lets them in ([how](../Tools/Expansion/README.md)). `Expansion2` holds those of CC-007J, not let in yet |
 | `Data/Identification/Enrichment/SourceObservations.jsonl` | What FishBase and SeaLifeBase say, one line per species |
 | `…/ArticleObservations.jsonl` | What English Wikipedia says |
 | `…/KeyObservations.jsonl`, `IdentificationKeys.json` | What FishBase's identification keys say on the way to the species, and the title of each key |

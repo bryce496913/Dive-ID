@@ -76,8 +76,9 @@ identification data. The two never share a record field or a folder. See the
 | CC-007G | Debug candidates 003 to 073 and faster first use | Merged 2026-12-29. Not yet built in Xcode or tried on an iPhone | – |
 | CC-007H | [Stabilisation](../Reports/Identification/CC-007H.md), a one-command Mac check and a short phone test | Merged 2026-12-29. **The Mac check and the phone test are the owner's next step** | – |
 | CC-007I | [Corrections, and 165 staged invertebrates, sharks and rays](../Reports/Identification/CC-007I.md) | Merged 2026-12-29 | – |
-| CC-007I.1 | [The 165 species in Debug and Internal](../Reports/Identification/CC-007I.1.md), identification checked with them, Codex batches 074 to 082 | Done on Linux, in review. Not built in Xcode | The owner's review, the Mac check and the phone test |
-| CC-007J | Suggested: faults from the phone test, then the owner's review of batch 22 | Not started | Results from the Mac and the iPhone |
+| CC-007I.1 | [The 165 species in Debug and Internal](../Reports/Identification/CC-007I.1.md), identification checked with them, Codex batches 074 to 082 | Merged 2026-12-30. Not built in Xcode | The Mac check and the phone test |
+| CC-007J | [25 mantis shrimps and 40 nudibranchs staged](../Reports/Identification/CC-007J.md), and the search that reads them | Done on Linux, in review. **Not active** | The owner's decision on set 2 |
+| CC-007K | Suggested: faults from the phone test, then set 2 into Debug and Internal, and the five answered corrections | Not started | Results from the Mac and the iPhone |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

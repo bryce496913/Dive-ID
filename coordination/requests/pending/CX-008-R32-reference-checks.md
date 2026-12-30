@@ -16,3 +16,10 @@ Please check Batch 078 against identified adult references. Source records uncha
 - *Caranx melampygus*: corrected. The source table says "more or less truncate". The guide gives every jack and trevally a forked tail, and it covers this species. Artwork: a drawing needs a forked tail.
 - *Caranx heberi*: **still open.** The guide and Wikipedia (revision 1366881886) give only the Indian and western Pacific Oceans, but two record cells from 1993 lie at Cape Town, on the edge of the Atlantic area. Next source: the museum entries behind those records.
 - Photo only, *Bothus ocellatus*, *Alepes djedaba*: nothing to change in the record, which rests on no photo. Keep not using the photo. Its fingerprint is in the photo search's index, which Release doesn't use; whether to take it out is with the owner.
+
+## Response, CC-007J · 2026-12-30
+
+The held questions again. **No record has changed yet: the owner decides first.** Checked by an agent, not by a person. [Sources and recommendations](../../../Reports/Identification/CC-007J/ScientificCorrections.md)
+
+- *Caranx heberi*: **still open.** Nothing read settles the Atlantic. No effect on a drawing.
+- The questioned photos: kept out of the next photo index, and still in the bundled one until it is rebuilt on a Mac. [List](../../../Reports/Identification/CC-007J/PhotoReferenceReview.md)

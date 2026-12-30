@@ -21,3 +21,11 @@ Please check Batch 077 against identified adult references. Source records uncha
 - *Xanthichthys auromarginatus*: **still open.** The source says "rounded to truncate, emarginate, and slightly double emarginate", so a slightly hollow tail fits too. It does not say which form adults have. Next source: Randall, Matsuura and Zama 1978.
 - *Rhinecanthus aculeatus*: **still open.** Sources disagree. Two guides give only the Indian and Pacific Oceans. FishBase lists it as native to the eastern Atlantic, and one old record cell lies off Angola. Next source: the FAO guide to the Eastern Central Atlantic, Vol. 4, triggerfishes.
 - Photo only, *Balistes vetula*: nothing to change in the record, which rests on no photo. Keep not using the photo. Its fingerprint is in the photo search's index, which Release doesn't use; whether to take it out is with the owner.
+
+## Response, CC-007J · 2026-12-30
+
+The held questions again. **No record has changed yet: the owner decides first.** Checked by an agent, not by a person. [Sources and recommendations](../../../Reports/Identification/CC-007J/ScientificCorrections.md)
+
+- *Rhinecanthus aculeatus*: **range kept.** A checklist of 2019 gives the eastern Atlantic too. Nothing for a drawing to change.
+- *Xanthichthys auromarginatus*: **still open.** The source allows a slightly hollow tail, and none read says which form adults have. Yellow fin edges belong to the male.
+- The questioned photos: kept out of the next photo index, and still in the bundled one until it is rebuilt on a Mac. [List](../../../Reports/Identification/CC-007J/PhotoReferenceReview.md)
