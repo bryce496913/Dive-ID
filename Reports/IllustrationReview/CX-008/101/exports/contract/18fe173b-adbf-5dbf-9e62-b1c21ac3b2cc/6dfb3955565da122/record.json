@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+    "assetID": "illus:18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc:adult:lateral",
+    "scientificName": "Sarpa salpa",
+    "commonName": "Salema",
+    "master": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/r2/native.png",
+    "nativeSHA256": "8b75134dc9730cbef3c1b399a8c2b75d158cf3f20430d6f643605237c42a796f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Ten narrow lines distinguishable mid-body. Check extent on face and lower flank."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/r2/generation.json",
+    "generationSHA256": "39d6a560c0161311b19b24f95a1bbd0d3ad7c21bb3cbbc53c812a3618c4cc868",
+    "origin": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/r2/generation.json",
+    "originSHA256": "39d6a560c0161311b19b24f95a1bbd0d3ad7c21bb3cbbc53c812a3618c4cc868"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6dfb3955565da12237592bd35c68055d21dca19179473456183b6e2440927594",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      35,
+      41,
+      1735,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10998,
+  "format": "webp",
+  "sha256": "9191542eed285b2e7e4cfa1b232a99c084f96776dacd4f59326368f37f2d20a5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          13,
+          246,
+          123
+        ],
+        "margins": [
+          10,
+          13,
+          10,
+          16
+        ],
+        "occupancy": [
+          0.921875,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          15,
+          244,
+          121
+        ],
+        "margins": [
+          12,
+          15,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.90625,
+          0.762589928057554
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          13,
+          16,
+          244,
+          120
+        ],
+        "margins": [
+          13,
+          16,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 1,
+    "enclosedTransparent": 418,
+    "faint": 651,
+    "possibleMatte": 179
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.5614,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:47:43.889345+00:00"
+}

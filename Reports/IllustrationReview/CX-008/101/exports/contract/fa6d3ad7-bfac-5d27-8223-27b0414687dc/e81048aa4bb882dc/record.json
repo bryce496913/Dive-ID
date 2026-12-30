@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fa6d3ad7-bfac-5d27-8223-27b0414687dc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fa6d3ad7-bfac-5d27-8223-27b0414687dc",
+    "assetID": "illus:fa6d3ad7-bfac-5d27-8223-27b0414687dc:adult:lateral",
+    "scientificName": "Spondyliosoma cantharus",
+    "commonName": "Black seabream",
+    "master": "Reports/IllustrationReview/CX-008/101/fa6d3ad7-bfac-5d27-8223-27b0414687dc/native.png",
+    "nativeSHA256": "2394811a25ef0dd54964453f8b689932293dd50a15a95bd13fd39f34bafc2fe3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm adult colour phase and forehead slope."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/fa6d3ad7-bfac-5d27-8223-27b0414687dc/generation.json",
+    "generationSHA256": "9df67a9a0d3a8cd7defdb2136e3de0bf897709cf79a858d93ccd83c2152e32cd",
+    "origin": "Reports/IllustrationReview/CX-008/101/fa6d3ad7-bfac-5d27-8223-27b0414687dc/generation.json",
+    "originSHA256": "9df67a9a0d3a8cd7defdb2136e3de0bf897709cf79a858d93ccd83c2152e32cd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e81048aa4bb882dc42955561b4fc3b64f9e65f38b8c6f5d3419853a0e34e57e4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/fa6d3ad7-bfac-5d27-8223-27b0414687dc-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12884,
+  "format": "webp",
+  "sha256": "b514801d5375826107c49b05e8c24b2380a3427f75a3dbb2834036573e614152",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          246,
+          131
+        ],
+        "margins": [
+          14,
+          11,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.851063829787234
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          244,
+          129
+        ],
+        "margins": [
+          16,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          14,
+          243,
+          128
+        ],
+        "margins": [
+          17,
+          14,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 7,
+    "enclosedTransparent": 450,
+    "faint": 710,
+    "possibleMatte": 230
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9267,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:18.921221+00:00"
+}

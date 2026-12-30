@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "assetID": "illus:def9e76f-3734-5471-9ec2-ab64a657122f:adult:lateral",
+    "scientificName": "Synodus binotatus",
+    "commonName": "Twospot lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/native.png",
+    "nativeSHA256": "5ffaad6a8c5d72a31dac9aadac1b15d1fe47df1cfb330b07aca9dc343129aa0c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "No clear pectoral visible. Check edge haze and spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/generation.json",
+    "generationSHA256": "587ecdd064ebce25069175bd4529ee5182dd26f9b3d4f7a8648be540bd315322",
+    "origin": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/generation.json",
+    "originSHA256": "587ecdd064ebce25069175bd4529ee5182dd26f9b3d4f7a8648be540bd315322"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ca13a0330064761bf68b07f70d17ad769091dcfe778f7f006e19399abaa80ff4",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2174,
+      723
+    ],
+    "pad": 108
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/def9e76f-3734-5471-9ec2-ab64a657122f-illus-adult-lateral-r1.webp",
+  "bytes": 116728,
+  "format": "webp",
+  "sha256": "924e9214b47572b58e119b6dbad0f23447eebb26a936c8cc664e7d9d2d9ac991",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          356
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7711442786069652
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          47,
+          961,
+          333
+        ],
+        "margins": [
+          63,
+          47,
+          63,
+          69
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7114427860696517
+        ],
+        "centerOffset": [
+          0.0,
+          -11.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          68,
+          960,
+          333
+        ],
+        "margins": [
+          63,
+          68,
+          64,
+          69
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.6592039800995025
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 694,
+    "outsideLargest": 7031,
+    "enclosedTransparent": 9248,
+    "faint": 102746,
+    "possibleMatte": 60220
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7331,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:21.454214+00:00"
+}

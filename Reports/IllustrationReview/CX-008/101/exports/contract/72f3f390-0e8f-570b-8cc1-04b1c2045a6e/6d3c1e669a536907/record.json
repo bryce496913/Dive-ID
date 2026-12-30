@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "72f3f390-0e8f-570b-8cc1-04b1c2045a6e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "72f3f390-0e8f-570b-8cc1-04b1c2045a6e",
+    "assetID": "illus:72f3f390-0e8f-570b-8cc1-04b1c2045a6e:adult:lateral",
+    "scientificName": "Spicara axillare",
+    "commonName": "Windtoy",
+    "master": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/native.png",
+    "nativeSHA256": "237ee572a09e202f2a277d26422641e1bc36514eeb86e9799707a82b724da0da",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral patch location and adult sex colours."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/generation.json",
+    "generationSHA256": "cb557a674480630235d8a4e017eb05cf6da5dca9800156a7a7ab5d813d763138",
+    "origin": "Reports/IllustrationReview/CX-008/101/72f3f390-0e8f-570b-8cc1-04b1c2045a6e/generation.json",
+    "originSHA256": "cb557a674480630235d8a4e017eb05cf6da5dca9800156a7a7ab5d813d763138"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6d3c1e669a53690738812829912455264a53c9c5e8b14c1857706f640a0ab305",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/72f3f390-0e8f-570b-8cc1-04b1c2045a6e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11974,
+  "format": "webp",
+  "sha256": "230052493f2ad86208f05c4975474145db2fe2b747a44a3a08305d5166080cf8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          243,
+          128
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          19,
+          241,
+          125
+        ],
+        "margins": [
+          18,
+          19,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          20,
+          240,
+          124
+        ],
+        "margins": [
+          18,
+          20,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 42,
+    "outsideLargest": 108,
+    "enclosedTransparent": 416,
+    "faint": 858,
+    "possibleMatte": 336
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1446,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:18.244768+00:00"
+}

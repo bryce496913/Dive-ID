@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "056b382f-4fd0-5675-9a53-dd2c6f62a86a",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "056b382f-4fd0-5675-9a53-dd2c6f62a86a",
+    "assetID": "illus:056b382f-4fd0-5675-9a53-dd2c6f62a86a:adult:lateral",
+    "scientificName": "Saurida gracilis",
+    "commonName": "Gracile lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/native.png",
+    "nativeSHA256": "d82b673fb884ac20ddc393020813c8893ca705fb6e9f9a57635345a693343de5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral visibility, stripe direction and adipose shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/generation.json",
+    "generationSHA256": "4d2899e6f1ab53a2e826a7982468582802218c097f7853c925b8ba4452cfaf60",
+    "origin": "Reports/IllustrationReview/CX-008/101/056b382f-4fd0-5675-9a53-dd2c6f62a86a/generation.json",
+    "originSHA256": "4d2899e6f1ab53a2e826a7982468582802218c097f7853c925b8ba4452cfaf60"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2382d62d9988c2704184bf3bf681e77e4a2274ef091b213a85845dbd14079be9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      18,
+      19,
+      2154,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/056b382f-4fd0-5675-9a53-dd2c6f62a86a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8364,
+  "format": "webp",
+  "sha256": "e7c28394e8a4d725d53982b68e58f3a9215ef5aeabde3868d8a2831b642bc046",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          13,
+          246,
+          85
+        ],
+        "margins": [
+          9,
+          13,
+          10,
+          15
+        ],
+        "occupancy": [
+          0.92578125,
+          0.72
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          15,
+          244,
+          83
+        ],
+        "margins": [
+          11,
+          15,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.91015625,
+          0.68
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          16,
+          244,
+          83
+        ],
+        "margins": [
+          12,
+          16,
+          12,
+          17
+        ],
+        "occupancy": [
+          0.90625,
+          0.67
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 39,
+    "enclosedTransparent": 349,
+    "faint": 620,
+    "possibleMatte": 151
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1668,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:19.509380+00:00"
+}

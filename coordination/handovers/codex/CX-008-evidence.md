@@ -41,3 +41,9 @@ Checks passed with 678 structurally validated Q90 pairs. Continue from the next 
 Six sparids added. Verify axillary spot placement in Pagellus acarne versus high shoulder mark in Pagellus bogaraveo.
 
 Checks passed with 684 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 101
+
+Seven additions. Salema r2 shows ten lines, Synodus binotatus r2 restores pectoral. Verify lizardfish fin outlines and spot counts.
+
+Checks passed with 691 structurally validated Q90 pairs. Continue from the next held batch.

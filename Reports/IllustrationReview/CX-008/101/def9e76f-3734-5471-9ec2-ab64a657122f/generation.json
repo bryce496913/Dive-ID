@@ -1,0 +1,94 @@
+{
+  "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7292",
+    "inaturalist:photo:425382470"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSynodus binotatus (Twospot lizardfish), def9e76f-3734-5471-9ec2-ab64a657122f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Synodontidae (lizardfishes), recorded from the Indian and Pacific Oceans. Reaches about 27.6 cm fork length. Recorded at depths of 1–88 m.\n\nG — Biology\nadult. Slender brown and cream lizardfish with high eye, dark spot on near side of snout, long mouth, six broad red brown bars over pale flanks. Finer dark speckles below, thin stripes across triangular dorsal and pelvic fins, tiny adipose before forked caudal. Dorsal fin: 12–14 soft rays. Anal fin: 8–10 soft rays\nCompare against compare length to head. Prevent shortening and stretched snout. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f6095489ea074972ba0bf58a859cf8ae4d1dc9120956d4c2a792f6f591a61f7f",
+  "appearanceSHA256": "166485e344ae2037538f7ddaa3a69cc360a63d17eaf516d22678e6c8293f2cdf",
+  "identitySHA256": "19dec59d2704bd01b5d864f727fcb012e263f05eded469513d8c3e1b49790183",
+  "promptSHA256": "117ec9f39156aa18821febb5fc9fb11a92e96639daf5d2812db0edc30b135a5e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "def9e76f-3734-5471-9ec2-ab64a657122f",
+    "scientificName": "Synodus binotatus",
+    "commonName": "Twospot lizardfish",
+    "group": "long",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Slender brown and cream lizardfish with high eye, dark spot on near side of snout, long mouth, six broad red brown bars over pale flanks. Finer dark speckles below, thin stripes across triangular dorsal and pelvic fins, tiny adipose before forked caudal. Dorsal fin: 12–14 soft rays. Anal fin: 8–10 soft rays",
+    "reviewEvidence": "Source and key confirm dark snout spots. Use paired placement with near side visible. Source supplies six or seven brownish red bands, matching broad marks in photograph.",
+    "evidence": [
+      "FishBase:SpecCode:7292",
+      "inaturalist:photo:425382470"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "long"
+    },
+    "priorHold": "Head and tail outlines merge with rock. Need both diagnostic spots. inaturalist:photo:425382470",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7292",
+        "lineSHA256": "0567caff22530b57228a73459e22ab19e375131927d36a74c4912252a86fd13a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:167,575",
+        "lineSHA256": "68e0eb4bd68700c839a84bf7835a78718d567bc8cd2d0f7c629da57da2ddd7c1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Two-spot lizardfish",
+        "lineSHA256": "ba0785de263932b95adfa01529f946eca9e99a93c0d65bfaed1f8f1558fd5117"
+      }
+    ]
+  },
+  "group": "long",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/def9e76f-3734-5471-9ec2-ab64a657122f-inat-425382470.jpg",
+  "photoSHA256": "fa6fdc26b1f759a7d810bead1c7209b5245575f42ed1f6003041be4ddae954ff",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/101/def9e76f-3734-5471-9ec2-ab64a657122f/native.png",
+    "sha256": "5ffaad6a8c5d72a31dac9aadac1b15d1fe47df1cfb330b07aca9dc343129aa0c"
+  }
+}

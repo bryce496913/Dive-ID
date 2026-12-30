@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "056111d1-a682-5927-bf1b-2267d54e6100",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "056111d1-a682-5927-bf1b-2267d54e6100",
+    "assetID": "illus:056111d1-a682-5927-bf1b-2267d54e6100:adult:lateral",
+    "scientificName": "Saurida undosquamis",
+    "commonName": "Brushtooth lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/native.png",
+    "nativeSHA256": "ce71a9e8dadb37e7685acc60497ac449c014f58414f4c338927f06dd5ecba547",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot count and pectoral outline."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/generation.json",
+    "generationSHA256": "cfe055f898c2fd3356c2efcad4dd24a9a6baee837d6690521d6dd3762219b648",
+    "origin": "Reports/IllustrationReview/CX-008/101/056111d1-a682-5927-bf1b-2267d54e6100/generation.json",
+    "originSHA256": "cfe055f898c2fd3356c2efcad4dd24a9a6baee837d6690521d6dd3762219b648"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "215fc3e869b8e726e4afbce9dd6c7dbeeb644d626834fc2e1c17c54180f49d47",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      17,
+      21,
+      2157,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 398,
+  "path": "display/056111d1-a682-5927-bf1b-2267d54e6100-illus-adult-lateral-r1.webp",
+  "bytes": 77708,
+  "format": "webp",
+  "sha256": "5d4ef5bce13dc2b56fe95d157dde336567ee3ec4007486088d15709cec6b535e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          57,
+          978,
+          352
+        ],
+        "margins": [
+          46,
+          57,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7412060301507538
+        ],
+        "centerOffset": [
+          0.0,
+          5.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          59,
+          976,
+          316
+        ],
+        "margins": [
+          48,
+          59,
+          48,
+          82
+        ],
+        "occupancy": [
+          0.90625,
+          0.6457286432160804
+        ],
+        "centerOffset": [
+          0.0,
+          -11.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          60,
+          976,
+          316
+        ],
+        "margins": [
+          49,
+          60,
+          48,
+          82
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.6432160804020101
+        ],
+        "centerOffset": [
+          0.5,
+          -11.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 116,
+    "enclosedTransparent": 1785,
+    "faint": 3911,
+    "possibleMatte": 1512
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4544,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:20.604545+00:00"
+}

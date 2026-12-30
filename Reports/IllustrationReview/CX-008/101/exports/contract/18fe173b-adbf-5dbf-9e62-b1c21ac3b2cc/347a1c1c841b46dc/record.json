@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+    "assetID": "illus:18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc:adult:lateral",
+    "scientificName": "Sarpa salpa",
+    "commonName": "Salema",
+    "master": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/native.png",
+    "nativeSHA256": "874c613fd75d86c01447761dfb15f828bd92e34866678b5580696b3a778040ab",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Only seven strong lines apparent against expected ten."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/generation.json",
+    "generationSHA256": "cbdb437d55dd2e3f13ee5437cc0a0569cd93f2f620df7d3dccce7416ac194974",
+    "origin": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/generation.json",
+    "originSHA256": "cbdb437d55dd2e3f13ee5437cc0a0569cd93f2f620df7d3dccce7416ac194974"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "347a1c1c841b46dc36d83e2e6720752851d4bf4b455c194c25298f2934ff1bad",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11534,
+  "format": "webp",
+  "sha256": "80bd9f72ff0ffbf235da796aa9156c9702fa8061e67b74611b1de3bfbb193eac",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          243,
+          124
+        ],
+        "margins": [
+          15,
+          11,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.890625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          20,
+          241,
+          122
+        ],
+        "margins": [
+          17,
+          20,
+          15,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          21,
+          240,
+          121
+        ],
+        "margins": [
+          17,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 6,
+    "enclosedTransparent": 425,
+    "faint": 641,
+    "possibleMatte": 178
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.5145,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:46:17.561473+00:00"
+}

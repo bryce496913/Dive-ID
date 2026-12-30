@@ -1,0 +1,105 @@
+{
+  "speciesId": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    },
+    {
+      "path": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/native.png",
+      "sha256": "874c613fd75d86c01447761dfb15f828bd92e34866678b5580696b3a778040ab",
+      "role": "same species r1"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:204",
+    "inaturalist:photo:267794511"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSarpa salpa (Salema), 18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Sparidae (porgies), recorded from the Atlantic and Indian Oceans and the Mediterranean and Black Sea. Reaches about 51 cm standard length. Recorded at depths of 5–70 m.\n\nG — Biology\nadult. Oval salema with blue-grey silver flank and ten fine parallel yellow horizontal stripes running from behind head to tail base. Gold iris, small mouth and single black spot at upper pectoral base. Low continuous spiny dorsal and grey forked tail. Dorsal fin: 11–12 spines, 14–17 soft rays. Anal fin: 3 spines, 13–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n\n EDIT last reference only. Keep head, black shoulder spot, outline and fins unchanged. Replace broad yellow lines with ten thinner parallel gold longitudinal stripes evenly distributed between dorsal base and belly, five above midline, five below. Fully transparent background.",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "ea1544564120c73ca5f68cfc9d0d665233bbab26d290da3f7346704860ecfbf9",
+  "appearanceSHA256": "7e0bc70b8af54b683b265987cfb4a79e3e2c0a9d9e98e1db1795de6475473ee2",
+  "identitySHA256": "882bb0e91e3324d56c392b6f4065e7e270ed40f563c1700c46c1ba5c5447cf95",
+  "promptSHA256": "3bc83d4708573f043d9d53f6a005307e46056cb077e77a4c5516a4d103a53c00",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "study": {
+    "speciesId": "18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc",
+    "scientificName": "Sarpa salpa",
+    "commonName": "Salema",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Oval salema with blue-grey silver flank and ten fine parallel yellow horizontal stripes running from behind head to tail base. Gold iris, small mouth and single black spot at upper pectoral base. Low continuous spiny dorsal and grey forked tail. Dorsal fin: 11–12 spines, 14–17 soft rays. Anal fin: 3 spines, 13–15 soft rays",
+    "reviewEvidence": "Source and identification key agree on ten yellow stripes. Translated observations provide eye colour, grey fins and fork. Distant school supports silvery appearance.",
+    "evidence": [
+      "FishBase:SpecCode:204",
+      "inaturalist:photo:267794511"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "priorHold": "Distant school. Need stripe count and pectoral spot evidence. inaturalist:photo:267794511",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:204",
+        "lineSHA256": "ce3f3077e4664d12f0163e30e259a1744e4e38d6e2625b92c13039d3798017e3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:61",
+        "lineSHA256": "9dc22ff65c9b639063c18419322431d0be792f12c8b9122de6b694b420d09f70"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Salema porgy",
+        "lineSHA256": "720d3d9d543ffafc1ccf6491e4b60ac64a1cbe98929d057a91850e58f00ec442"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Goldstrieme, fr:Saupe, es:Sarpa salpa, it:Sarpa salpa",
+        "lineSHA256": "9be3d91a126045139e8ca3e24c66ebf30db08da2c0ed0647a4dca546a76d5087"
+      }
+    ]
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 2,
+  "photo": "archive/legacy-species-images/Images/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc-inat-267794511.jpg",
+  "photoSHA256": "9629f0dca76a904889e1ca8534ae1a0a36495afda84848d383605c38589360bd",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "reason": "Seven distinct stripes rather than ten.",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/101/18fe173b-adbf-5dbf-9e62-b1c21ac3b2cc/r2/native.png",
+    "sha256": "8b75134dc9730cbef3c1b399a8c2b75d158cf3f20430d6f643605237c42a796f"
+  }
+}
