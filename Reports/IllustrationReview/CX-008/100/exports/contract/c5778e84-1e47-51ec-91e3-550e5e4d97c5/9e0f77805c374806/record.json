@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c5778e84-1e47-51ec-91e3-550e5e4d97c5",
+    "assetID": "illus:c5778e84-1e47-51ec-91e3-550e5e4d97c5:adult:lateral",
+    "scientificName": "Pagrus pagrus",
+    "commonName": "Red porgy",
+    "master": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/native.png",
+    "nativeSHA256": "3f1fe234244058c5eb7a77dd43d39a3beb4bafc4671365396a1e2e8edd8b1555",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check colour phase and contrast of bars against live adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+    "generationSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e",
+    "origin": "Reports/IllustrationReview/CX-008/100/c5778e84-1e47-51ec-91e3-550e5e4d97c5/generation.json",
+    "originSHA256": "102c888839a5903ae1f2b67077e257c4ebc3a18b86d7c6de908550b0ec77013e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9e0f77805c374806bed318f8c70e31badf75ee24d09bfa228ac4fa0500b0bed2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/c5778e84-1e47-51ec-91e3-550e5e4d97c5-illus-adult-lateral-r1.webp",
+  "bytes": 144898,
+  "format": "webp",
+  "sha256": "a955310a80496d61d226a269fd37ebef47fb77c5a438721428a65da9a076ed9b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          72,
+          51,
+          978,
+          509
+        ],
+        "margins": [
+          72,
+          51,
+          46,
+          53
+        ],
+        "occupancy": [
+          0.884765625,
+          0.8149466192170819
+        ],
+        "centerOffset": [
+          13.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          74,
+          57,
+          975,
+          503
+        ],
+        "margins": [
+          74,
+          57,
+          49,
+          59
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7935943060498221
+        ],
+        "centerOffset": [
+          12.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          75,
+          58,
+          975,
+          502
+        ],
+        "margins": [
+          75,
+          58,
+          49,
+          60
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7900355871886121
+        ],
+        "centerOffset": [
+          13.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 268,
+    "outsideLargest": 990,
+    "enclosedTransparent": 2040,
+    "faint": 7983,
+    "possibleMatte": 3002
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1152,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:35:01.640737+00:00"
+}

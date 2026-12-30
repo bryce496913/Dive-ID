@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "21428b76-dee9-55d3-b5b8-6eb69246403d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "21428b76-dee9-55d3-b5b8-6eb69246403d",
+    "assetID": "illus:21428b76-dee9-55d3-b5b8-6eb69246403d:adult:lateral",
+    "scientificName": "Acanthopagrus berda",
+    "commonName": "Goldsilk seabream",
+    "master": "Reports/IllustrationReview/CX-008/100/21428b76-dee9-55d3-b5b8-6eb69246403d/native.png",
+    "nativeSHA256": "eabce49b5a64eb1433a73b8a57a9164294e8a4d09612ab0987add12cda319199",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check scale size and dorsal proportions against live adults."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/21428b76-dee9-55d3-b5b8-6eb69246403d/generation.json",
+    "generationSHA256": "b2ce85d524614fb10c43afdb7a3bc0a89a00ce1cd5886ef7924185762ba7a4d5",
+    "origin": "Reports/IllustrationReview/CX-008/100/21428b76-dee9-55d3-b5b8-6eb69246403d/generation.json",
+    "originSHA256": "b2ce85d524614fb10c43afdb7a3bc0a89a00ce1cd5886ef7924185762ba7a4d5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "138b0063591bb39c35e919f4a072faf555b0ed62e28ad09cfac19ed8fb84f29f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/21428b76-dee9-55d3-b5b8-6eb69246403d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13656,
+  "format": "webp",
+  "sha256": "6e055530645b631fc433b9e7f72a6bea3c073691efab085fb6e865a62a7c1adc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          246,
+          129
+        ],
+        "margins": [
+          12,
+          10,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.9140625,
+          0.85
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          243,
+          127
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 2,
+    "enclosedTransparent": 499,
+    "faint": 756,
+    "possibleMatte": 227
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1835,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:34:59.544980+00:00"
+}

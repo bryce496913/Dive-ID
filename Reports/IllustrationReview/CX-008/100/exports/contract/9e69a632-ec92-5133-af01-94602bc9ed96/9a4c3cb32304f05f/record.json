@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "9e69a632-ec92-5133-af01-94602bc9ed96",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9e69a632-ec92-5133-af01-94602bc9ed96",
+    "assetID": "illus:9e69a632-ec92-5133-af01-94602bc9ed96:adult:lateral",
+    "scientificName": "Acanthopagrus bifasciatus",
+    "commonName": "Twobar seabream",
+    "master": "Reports/IllustrationReview/CX-008/100/9e69a632-ec92-5133-af01-94602bc9ed96/native.png",
+    "nativeSHA256": "bffa2a3c27211cdad93b6e2add8deee2ec8e3d976d351da2f750697228f5fccd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Bars clear. Check pectoral length and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/9e69a632-ec92-5133-af01-94602bc9ed96/generation.json",
+    "generationSHA256": "c7e17fc637da6f7a927b80af1238636d7b9d8f584349304da66a95de06d061c5",
+    "origin": "Reports/IllustrationReview/CX-008/100/9e69a632-ec92-5133-af01-94602bc9ed96/generation.json",
+    "originSHA256": "c7e17fc637da6f7a927b80af1238636d7b9d8f584349304da66a95de06d061c5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9a4c3cb32304f05f1e2c1e0aa03dabb53c876f29a23e95fe1b13919fcc77b6bd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/9e69a632-ec92-5133-af01-94602bc9ed96-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12488,
+  "format": "webp",
+  "sha256": "2574ba9cc406d8422417a929fc961581cceb8dcc23acb0082550a6dca525e1a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          10,
+          241,
+          128
+        ],
+        "margins": [
+          16,
+          10,
+          15,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8489208633093526
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          12,
+          239,
+          126
+        ],
+        "margins": [
+          18,
+          12,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          13,
+          238,
+          125
+        ],
+        "margins": [
+          18,
+          13,
+          18,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 8,
+    "enclosedTransparent": 471,
+    "faint": 715,
+    "possibleMatte": 128
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4078,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:35:00.055540+00:00"
+}
