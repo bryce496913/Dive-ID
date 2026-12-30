@@ -75,3 +75,9 @@ Checks passed with 712 structurally validated Q90 pairs. Continue from the next 
 Closer inspection supports S. luridus, S. punctatissimus and S. spinus. Review dark phase, spot density and facial lines. Both luridus exports flag strict margins. Debug inventory passed with 531 candidates.
 
 Checks passed with 715 structurally validated Q90 pairs. All release holds remain.
+
+## Batch 100 · Western Atlantic seabream
+
+Added Archosargus rhomboidalis r1 using FishBase key 1038, the article observations and archived specimen 462840877. Check adult bar intensity, spot position and dorsal spines. Native resolution and thumbnail clearance require review. No approval or app change.
+
+Argyrops spinifer remains held. FishBase keys 747 and 845 support streamers, but the 9 cm specimen in observation 177121907 cannot establish adult filament length or bar retention. Resume with Calamus arctifrons in batch 100.

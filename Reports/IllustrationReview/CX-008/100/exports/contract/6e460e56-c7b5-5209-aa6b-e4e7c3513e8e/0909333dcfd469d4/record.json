@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6e460e56-c7b5-5209-aa6b-e4e7c3513e8e",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6e460e56-c7b5-5209-aa6b-e4e7c3513e8e",
+    "assetID": "illus:6e460e56-c7b5-5209-aa6b-e4e7c3513e8e:adult:lateral",
+    "scientificName": "Archosargus rhomboidalis",
+    "commonName": "Western Atlantic seabream",
+    "master": "Reports/IllustrationReview/CX-008/100/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e/native.png",
+    "nativeSHA256": "54e0e3d0751bd75355068ec5239dd5c27fedf86f6a62bc2e8dbf8bd0fcc0247d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify adult bar intensity, shoulder spot position, scale contrast and dorsal spine count. Small archived specimen may differ from adult."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/100/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e/generation.json",
+    "generationSHA256": "47595acbf84d6b2411b1560dd0a1877cbb9a81ce95d537a1c1c252aa581a1d86",
+    "origin": "Reports/IllustrationReview/CX-008/100/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e/generation.json",
+    "originSHA256": "47595acbf84d6b2411b1560dd0a1877cbb9a81ce95d537a1c1c252aa581a1d86"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0909333dcfd469d416750dcdf41018fee9bbeb1bb10151d9f42ddf2cf55d142e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/6e460e56-c7b5-5209-aa6b-e4e7c3513e8e-illus-adult-lateral-r1.webp",
+  "bytes": 175538,
+  "format": "webp",
+  "sha256": "c1e77ed6a30dc7fef1db9c398407af35832f39cbacf89c955f7ec26fb5004f40",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          672
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          69,
+          964,
+          655
+        ],
+        "margins": [
+          79,
+          69,
+          60,
+          63
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.8161559888579387
+        ],
+        "centerOffset": [
+          9.5,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          71,
+          962,
+          654
+        ],
+        "margins": [
+          80,
+          71,
+          62,
+          64
+        ],
+        "occupancy": [
+          0.861328125,
+          0.8119777158774373
+        ],
+        "centerOffset": [
+          9.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 443,
+    "outsideLargest": 1554,
+    "enclosedTransparent": 2298,
+    "faint": 10454,
+    "possibleMatte": 4730
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2687,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T19:59:52.987762+00:00"
+}
