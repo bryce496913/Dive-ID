@@ -12,6 +12,9 @@ upload and the invitations.
   Release, which defines neither `DEBUG` nor `DIVEID_INTERNAL`. The diagnostics strip,
   the internal banner and the draft catalogue are compiled out, and Release offers only
   approved records.
+- **Before sending it to anyone:** since D-CC-86 Release also holds 735 illustrations nobody has approved, photo
+  identification that hasn't passed its accuracy gates, the illustration review and the app health report. The owner
+  asked for them to test on their own iPhone. Decide on each before a build leaves it.
 - **Export compliance:** `ITSAppUsesNonExemptEncryption = NO` in `Info.plist`. Dive ID
   makes no network connections and uses no encryption; its only cryptographic code is a
   SHA-256 content hash. App Store Connect then won't ask about encryption per build.
