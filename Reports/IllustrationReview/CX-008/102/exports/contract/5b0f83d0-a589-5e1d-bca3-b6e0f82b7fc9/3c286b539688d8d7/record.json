@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9",
+    "assetID": "illus:5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9:adult:lateral",
+    "scientificName": "Synodus lucioceps",
+    "commonName": "California lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/native.png",
+    "nativeSHA256": "37a1663ec20d6ede284297e9d47f2be62affb138c217f2978fb74cfba933684b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check adult pattern and pectoral outline."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/generation.json",
+    "generationSHA256": "fc7003df1ef659bb0cbb53796248d086db18b1762d3d667c64d0b5c229b2e602",
+    "origin": "Reports/IllustrationReview/CX-008/102/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9/generation.json",
+    "originSHA256": "fc7003df1ef659bb0cbb53796248d086db18b1762d3d667c64d0b5c229b2e602"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3c286b539688d8d75edb33a5d910c11072d527f659d28ad71b98c3ef4f420c9c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      17,
+      21,
+      2160,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 398,
+  "path": "display/5b0f83d0-a589-5e1d-bca3-b6e0f82b7fc9-illus-adult-lateral-r1.webp",
+  "bytes": 76270,
+  "format": "webp",
+  "sha256": "445294c8d94aca6546574651649417b5ee957a5dd9531eaa8997b11f42fb8979",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          50,
+          979,
+          332
+        ],
+        "margins": [
+          45,
+          50,
+          45,
+          66
+        ],
+        "occupancy": [
+          0.912109375,
+          0.7085427135678392
+        ],
+        "centerOffset": [
+          0.0,
+          -8.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          47,
+          59,
+          977,
+          329
+        ],
+        "margins": [
+          47,
+          59,
+          47,
+          69
+        ],
+        "occupancy": [
+          0.908203125,
+          0.678391959798995
+        ],
+        "centerOffset": [
+          0.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          60,
+          976,
+          328
+        ],
+        "margins": [
+          48,
+          60,
+          48,
+          70
+        ],
+        "occupancy": [
+          0.90625,
+          0.6733668341708543
+        ],
+        "centerOffset": [
+          0.0,
+          -5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 104,
+    "enclosedTransparent": 1637,
+    "faint": 3967,
+    "possibleMatte": 1854
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2543,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:35.488707+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c5c35e73-5a99-5868-bb94-81fa7c2a8a89",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c5c35e73-5a99-5868-bb94-81fa7c2a8a89",
+    "assetID": "illus:c5c35e73-5a99-5868-bb94-81fa7c2a8a89:adult:lateral",
+    "scientificName": "Arothron hispidus",
+    "commonName": "White-spotted puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/c5c35e73-5a99-5868-bb94-81fa7c2a8a89/native.png",
+    "nativeSHA256": "d01efbf6dfa376cc53827b0f43fc8ddd4c084f425353ddaf37462d4a8624f052",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify white line course and fin opacity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/c5c35e73-5a99-5868-bb94-81fa7c2a8a89/generation.json",
+    "generationSHA256": "ad6882c37f06270735c9d1bec41655fd7df2b57d21be2b8410a5b91c506b21f8",
+    "origin": "Reports/IllustrationReview/CX-008/102/c5c35e73-5a99-5868-bb94-81fa7c2a8a89/generation.json",
+    "originSHA256": "ad6882c37f06270735c9d1bec41655fd7df2b57d21be2b8410a5b91c506b21f8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4dc3c5d84dd83f3c524cab0c53a303909f74f3fbb1d04a8f1bb647311a2e534c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      41,
+      0,
+      1754,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 575,
+  "path": "display/c5c35e73-5a99-5868-bb94-81fa7c2a8a89-illus-adult-lateral-r1.webp",
+  "bytes": 121652,
+  "format": "webp",
+  "sha256": "07546d855acb7a85c8258a07b32c2597488ebf9d721960176eb109b193e793bc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          529
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.84
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          92,
+          972,
+          464
+        ],
+        "margins": [
+          48,
+          92,
+          52,
+          111
+        ],
+        "occupancy": [
+          0.90234375,
+          0.6469565217391304
+        ],
+        "centerOffset": [
+          -2.0,
+          -9.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          93,
+          971,
+          463
+        ],
+        "margins": [
+          49,
+          93,
+          53,
+          112
+        ],
+        "occupancy": [
+          0.900390625,
+          0.6434782608695652
+        ],
+        "centerOffset": [
+          -2.0,
+          -9.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 78,
+    "outsideLargest": 327,
+    "enclosedTransparent": 1957,
+    "faint": 4812,
+    "possibleMatte": 2067
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4872,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:37.767681+00:00"
+}

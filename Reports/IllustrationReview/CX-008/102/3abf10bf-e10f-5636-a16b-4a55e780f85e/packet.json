@@ -1,0 +1,98 @@
+{
+  "speciesId": "3abf10bf-e10f-5636-a16b-4a55e780f85e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7187",
+    "inaturalist:photo:609145820"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nArothron manilensis (Narrowlined puffer), 3abf10bf-e10f-5636-a16b-4a55e780f85e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Tetraodontidae (puffers), recorded from the Indian and Pacific Oceans. Reaches about 31 cm total length. Recorded at depths of 2–20 m.\n\nG — Biology\nadult. Narrowlined puffer uninflated with yellow iris, brown grey upper body, fine parallel horizontal brown lines on creamy sides, pale belly and distinct black patch at pectoral base. Yellow translucent fins and rounded yellow tail. No pelvic fins. Dorsal fin: 9–11 soft rays. Anal fin: 9–10 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "4af0d183b65a5591ccad4c3178b156ddaaf2d800b59731ef6abee05f2067bcb8",
+  "appearanceSHA256": "dbc96952f87df3ca8660152335c29307b301a6240e66159ca2142cde3c672ec9",
+  "identitySHA256": "b1a77df4a7d56a2dc2523774e3ce9a1c0b30f2de7f6ffec872075a82c81bf3e5",
+  "promptSHA256": "87a8282e1efde40bba488463d16882199e0572a77870fea625d3e398d980aef8",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: markings. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: found in mangroves."
+  ],
+  "study": {
+    "speciesId": "3abf10bf-e10f-5636-a16b-4a55e780f85e",
+    "scientificName": "Arothron manilensis",
+    "commonName": "Narrowlined puffer",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Narrowlined puffer uninflated with yellow iris, brown grey upper body, fine parallel horizontal brown lines on creamy sides, pale belly and distinct black patch at pectoral base. Yellow translucent fins and rounded yellow tail. No pelvic fins. Dorsal fin: 9–11 soft rays. Anal fin: 9–10 soft rays",
+    "reviewEvidence": "Article and translated record supply horizontal stripes, dark pectoral patch and yellow fins obscured by sediment. Source supplies rounded tail.",
+    "evidence": [
+      "FishBase:SpecCode:7187",
+      "inaturalist:photo:609145820"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "priorHold": "Frontal animal partially buried. Need lateral line pattern. inaturalist:photo:609145820",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7187",
+        "lineSHA256": "df48b5d3f742eaa2ba7178288dd6430a68be78e7f14262d68993e815cb88682c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:77",
+        "lineSHA256": "8b8380ba581d8aa1347335e7928ccfc00b9a58e1cd063fec24dd884a8ad29e84"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Narrow-lined puffer",
+        "lineSHA256": "12d8f95c3dcbc27883b130ae940e14bd50cdd8b637107cf639ff13083a9dd894"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Manilakugelfisch, fr:Arothron manilensis, es:Arothron manilensis",
+        "lineSHA256": "fa47212a341735642af910c9961c778622eab4738f59b787161b003a14576d19"
+      }
+    ]
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/3abf10bf-e10f-5636-a16b-4a55e780f85e-inat-609145820.jpg",
+  "photoSHA256": "e1a431ce50d327733dc64b20a79e5b7bbd3daa062d6a495f02ac9bfc49069a40",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

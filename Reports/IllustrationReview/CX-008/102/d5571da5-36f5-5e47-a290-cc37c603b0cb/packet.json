@@ -1,0 +1,96 @@
+{
+  "speciesId": "d5571da5-36f5-5e47-a290-cc37c603b0cb",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4458",
+    "inaturalist:photo:434547443"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nTerapon jarbua (Jarbua terapon), d5571da5-36f5-5e47-a290-cc37c603b0cb. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Terapontidae (grunters or tigerperches), recorded from the Atlantic, Indian and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 36 cm total length. Recorded at depths of 20–350 m.\n\nG — Biology\nadult. Silvery white terapon with three broad black stripes curving down on flank before rising toward tail. Large black patch on spiny front dorsal, shorter soft dorsal, translucent pointed pectoral. Crescent forked tail with bold diagonal black stripes across lobes. Dorsal fin: 11–12 spines, 9–11 soft rays. Anal fin: 3 spines, 7–10 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "38b3ed24dfe175ef0ed1d5f262ea16c710488d756ae6859674cfdc6f4d4e6ce0",
+  "appearanceSHA256": "289d6aa616b4ad7b3f40276f608b576173419b945aaf22b80a88d2a52796b5d1",
+  "identitySHA256": "23482125466e82770bbd1147b7f43b6259ec0f6a7dd5cd0c6b59d88b67c5049a",
+  "promptSHA256": "2367cf3c9416c4b5c62af30691451fc2564f0531a30f31a5f3be79707a20d6da",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: found on sand."
+  ],
+  "study": {
+    "speciesId": "d5571da5-36f5-5e47-a290-cc37c603b0cb",
+    "scientificName": "Terapon jarbua",
+    "commonName": "Jarbua terapon",
+    "group": "reef",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Silvery white terapon with three broad black stripes curving down on flank before rising toward tail. Large black patch on spiny front dorsal, shorter soft dorsal, translucent pointed pectoral. Crescent forked tail with bold diagonal black stripes across lobes. Dorsal fin: 11–12 spines, 9–11 soft rays. Anal fin: 3 spines, 7–10 soft rays",
+    "reviewEvidence": "Source and article agree on three to four longitudinal bands, dark dorsal mark and crescent tail. Key supports diagonal tail bands. Confirm arch depth.",
+    "evidence": [
+      "FishBase:SpecCode:4458",
+      "inaturalist:photo:434547443"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "priorHold": "Shadow obscures curved flank stripes. Confirm adult pattern. inaturalist:photo:434547443",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4458",
+        "lineSHA256": "2ce56ff5d862ca6a15536a0811b5335aab584ed83c5079971a4e9dce8b837e5d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:767",
+        "lineSHA256": "ebe044f950184036ba62e600c657fcad955cf1a2493451e93f6059ff334f206b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Terapon jarbua",
+        "lineSHA256": "e2bffedcb2963746e35e8adba89f97ada4f34eed9810dac0d73f244249ba750c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Dreistreifen-Tigerbarsch",
+        "lineSHA256": "1bd79bd985748aed43fc8ea84dbbab391190603ad928d0368949343243b5227a"
+      }
+    ]
+  },
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/d5571da5-36f5-5e47-a290-cc37c603b0cb-inat-434547443.jpg",
+  "photoSHA256": "bfcd0740e753b91307d1a08c26fe1fc83bd7db38a8de06aa2c698ee0335c7881",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}

@@ -1,0 +1,97 @@
+{
+  "speciesId": "d09ab890-6397-5ce6-a794-041033ff8228",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:13051",
+    "inaturalist:photo:433665001"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nArothron caeruleopunctatus (Blue-spotted puffer (Arothron caeruleopunctatus)), d09ab890-6397-5ce6-a794-041033ff8228. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Tetraodontidae (puffers), recorded from the Indian and Pacific Oceans. Reaches about 80 cm total length. Recorded at depths of 2–50 m.\n\nG — Biology\nadult. Uninflated broad brown puffer with fine pale spots, blue rings around eye, dark spotted pectoral with white marks at base, fine dark network on lower cheek. Rounded caudal, dorsal and anal fins with blue dots. No pelvic fins. Dorsal fin: 11–12 soft rays. Anal fin: 10–12 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "1b31a0685187119e78a1b7dd15ceb4bc5fd7e19262813b896a043a1572050517",
+  "appearanceSHA256": "9ecc43258d96415778bd63f1396f2c6b67cd53c1c82d2e4bddebf26fcb7b5a2f",
+  "identitySHA256": "01e622993fcef2125af8e115fe0557dc814cbb200739e242261355e98b4e6671",
+  "promptSHA256": "c67d6f8df0c223110026275ca96c0f370a8f86be6d8899afea4ba98c65805e40",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "study": {
+    "speciesId": "d09ab890-6397-5ce6-a794-041033ff8228",
+    "scientificName": "Arothron caeruleopunctatus",
+    "commonName": "Blue-spotted puffer (Arothron caeruleopunctatus)",
+    "group": "puffer",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Uninflated broad brown puffer with fine pale spots, blue rings around eye, dark spotted pectoral with white marks at base, fine dark network on lower cheek. Rounded caudal, dorsal and anal fins with blue dots. No pelvic fins. Dorsal fin: 11–12 soft rays. Anal fin: 10–12 soft rays",
+    "reviewEvidence": "Source specifies blue spots on all rear fins and rounded tail. Key supports alternating blue and brown around eye. Use photographed finely spotted face.",
+    "evidence": [
+      "FishBase:SpecCode:13051",
+      "inaturalist:photo:433665001"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "priorHold": "Head detail only. Need rear pattern and tail. inaturalist:photo:433665001",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:13051",
+        "lineSHA256": "4314d232eb2e313326305cc9cd379d9bcefa80c42a3f220222c40025a84c8377"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:77",
+        "lineSHA256": "aea452ff014ab7dde56ad8df1ab8a46d98e6e9baaef243a3d043074da38cbcff"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Arothron caeruleopunctatus",
+        "lineSHA256": "aee022e1310425309c92a39941ced7e2c05f23b7329f7fe790affd57a27dd2b5"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Arothron caeruleopunctatus, es:Arothron caeruleopunctatus",
+        "lineSHA256": "9ee9c3e36f32b41f657762e5a063946f22f970e4d4eb305625ce123d1ebcb8a6"
+      }
+    ]
+  },
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/d09ab890-6397-5ce6-a794-041033ff8228-inat-433665001.jpg",
+  "photoSHA256": "226f62f691b5532aa75e2a9d7237974487956f0bc642ae31b6a985b4ce6be485",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/102/d09ab890-6397-5ce6-a794-041033ff8228/native.png",
+    "sha256": "bf896747ae86156cfb1deaf08f3aef5827d4056d9b01628f439ad2c95a094474"
+  }
+}

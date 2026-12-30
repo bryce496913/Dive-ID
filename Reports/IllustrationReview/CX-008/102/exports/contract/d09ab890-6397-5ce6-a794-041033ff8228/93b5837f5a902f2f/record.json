@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d09ab890-6397-5ce6-a794-041033ff8228",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d09ab890-6397-5ce6-a794-041033ff8228",
+    "assetID": "illus:d09ab890-6397-5ce6-a794-041033ff8228:adult:lateral",
+    "scientificName": "Arothron caeruleopunctatus",
+    "commonName": "Blue-spotted puffer (Arothron caeruleopunctatus)",
+    "master": "Reports/IllustrationReview/CX-008/102/d09ab890-6397-5ce6-a794-041033ff8228/native.png",
+    "nativeSHA256": "bf896747ae86156cfb1deaf08f3aef5827d4056d9b01628f439ad2c95a094474",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check blue eye rings and size of fin spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/d09ab890-6397-5ce6-a794-041033ff8228/generation.json",
+    "generationSHA256": "30ac7b9493c9751213d9cdf35e6ce1c09275702577484008f4f9d115c7c03d48",
+    "origin": "Reports/IllustrationReview/CX-008/102/d09ab890-6397-5ce6-a794-041033ff8228/generation.json",
+    "originSHA256": "30ac7b9493c9751213d9cdf35e6ce1c09275702577484008f4f9d115c7c03d48"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "93b5837f5a902f2faa1f6e1cf6586d09256dd8bac97f8bfb622dc402f577ae08",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1761,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/d09ab890-6397-5ce6-a794-041033ff8228-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13998,
+  "format": "webp",
+  "sha256": "8344383a3c08e958e23ad6c8002e0188565ad6839933dfa8a995b806a65d8621",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          18,
+          246,
+          120
+        ],
+        "margins": [
+          12,
+          18,
+          10,
+          19
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7338129496402878
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          20,
+          244,
+          116
+        ],
+        "margins": [
+          14,
+          20,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6906474820143885
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          21,
+          243,
+          115
+        ],
+        "margins": [
+          15,
+          21,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.890625,
+          0.6762589928057554
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 18,
+    "enclosedTransparent": 437,
+    "faint": 669,
+    "possibleMatte": 119
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.5623,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:37.272105+00:00"
+}

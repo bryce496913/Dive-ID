@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "53b747ad-ffd6-5de8-a4ec-7fed3212e145",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "53b747ad-ffd6-5de8-a4ec-7fed3212e145",
+    "assetID": "illus:53b747ad-ffd6-5de8-a4ec-7fed3212e145:adult:lateral",
+    "scientificName": "Synodus variegatus",
+    "commonName": "Variegated lizardfish",
+    "master": "Reports/IllustrationReview/CX-008/102/53b747ad-ffd6-5de8-a4ec-7fed3212e145/native.png",
+    "nativeSHA256": "7646765cedbf05cd7adc74599ed510f779a2654e225d03da4ec311d88b84d7ce",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm saddle count, stripe continuity and mouth length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/53b747ad-ffd6-5de8-a4ec-7fed3212e145/generation.json",
+    "generationSHA256": "f37765d9715370b2e0bd9216e2118a0964da9e9b77984690016b4bf1256bfa1b",
+    "origin": "Reports/IllustrationReview/CX-008/102/53b747ad-ffd6-5de8-a4ec-7fed3212e145/generation.json",
+    "originSHA256": "f37765d9715370b2e0bd9216e2118a0964da9e9b77984690016b4bf1256bfa1b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7b32065df2860e98737a01c5b5f667311427231a6c30c9b0efb984c413653546",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      2142,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/53b747ad-ffd6-5de8-a4ec-7fed3212e145-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9976,
+  "format": "webp",
+  "sha256": "7b62a8d45644266dadc826fc800d853a3f2fe0d5ed2c43b4b82c2e127cc119bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          13,
+          246,
+          89
+        ],
+        "margins": [
+          14,
+          13,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          15,
+          244,
+          87
+        ],
+        "margins": [
+          16,
+          15,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.7128712871287128
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          16,
+          243,
+          86
+        ],
+        "margins": [
+          16,
+          16,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.88671875,
+          0.693069306930693
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 58,
+    "enclosedTransparent": 365,
+    "faint": 627,
+    "possibleMatte": 160
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.3464,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:36.011206+00:00"
+}

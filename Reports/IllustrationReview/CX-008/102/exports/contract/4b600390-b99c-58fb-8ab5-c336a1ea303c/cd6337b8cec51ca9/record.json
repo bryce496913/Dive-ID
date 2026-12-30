@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4b600390-b99c-58fb-8ab5-c336a1ea303c",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b600390-b99c-58fb-8ab5-c336a1ea303c",
+    "assetID": "illus:4b600390-b99c-58fb-8ab5-c336a1ea303c:adult:lateral",
+    "scientificName": "Arothron mappa",
+    "commonName": "Map puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/4b600390-b99c-58fb-8ab5-c336a1ea303c/native.png",
+    "nativeSHA256": "702bf02d3418fae7cce272c33056c7e6724a8f41f474960aa2a3f350a33e8947",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check maze density, tail spots and belly pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/4b600390-b99c-58fb-8ab5-c336a1ea303c/generation.json",
+    "generationSHA256": "87d59ad74500effb7be1bd5975abb44b1a19df025985d30831ca56ae84ecb93b",
+    "origin": "Reports/IllustrationReview/CX-008/102/4b600390-b99c-58fb-8ab5-c336a1ea303c/generation.json",
+    "originSHA256": "87d59ad74500effb7be1bd5975abb44b1a19df025985d30831ca56ae84ecb93b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cd6337b8cec51ca9365f8c4e2c754ec8ff8ed8cb0d3ac2ff4d0132c737c194bd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      25,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/4b600390-b99c-58fb-8ab5-c336a1ea303c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15354,
+  "format": "webp",
+  "sha256": "bf8980dbc3d2a75313354191cae8a7dcdc3b5f4275ec5318382a7d06e6ee8491",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          243,
+          113
+        ],
+        "margins": [
+          15,
+          13,
+          13,
+          24
+        ],
+        "occupancy": [
+          0.890625,
+          0.7299270072992701
+        ],
+        "centerOffset": [
+          1.0,
+          -5.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          19,
+          241,
+          111
+        ],
+        "margins": [
+          17,
+          19,
+          15,
+          26
+        ],
+        "occupancy": [
+          0.875,
+          0.6715328467153284
+        ],
+        "centerOffset": [
+          1.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          241,
+          110
+        ],
+        "margins": [
+          17,
+          20,
+          15,
+          27
+        ],
+        "occupancy": [
+          0.875,
+          0.656934306569343
+        ],
+        "centerOffset": [
+          1.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 20,
+    "enclosedTransparent": 429,
+    "faint": 628,
+    "possibleMatte": 140
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2681,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:38.932457+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3abf10bf-e10f-5636-a16b-4a55e780f85e",
+    "variant": "adult",
+    "group": "puffer",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3abf10bf-e10f-5636-a16b-4a55e780f85e",
+    "assetID": "illus:3abf10bf-e10f-5636-a16b-4a55e780f85e:adult:lateral",
+    "scientificName": "Arothron manilensis",
+    "commonName": "Narrowlined puffer",
+    "master": "Reports/IllustrationReview/CX-008/102/3abf10bf-e10f-5636-a16b-4a55e780f85e/native.png",
+    "nativeSHA256": "529b5edc00fac94316045a31769e2702213b2e1fa13aeaf167310c02b459dd18",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe endpoints and yellow intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/102/3abf10bf-e10f-5636-a16b-4a55e780f85e/generation.json",
+    "generationSHA256": "d7f07db9ac7e067fc5aed0c3b3c9f7134eeb0601d75e739317987840bbc5cd50",
+    "origin": "Reports/IllustrationReview/CX-008/102/3abf10bf-e10f-5636-a16b-4a55e780f85e/generation.json",
+    "originSHA256": "d7f07db9ac7e067fc5aed0c3b3c9f7134eeb0601d75e739317987840bbc5cd50"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0b53ba6948c82a6a1659a6284f11d17b079603ed9eabef147f987c38f91a3435",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3abf10bf-e10f-5636-a16b-4a55e780f85e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11816,
+  "format": "webp",
+  "sha256": "6f31360e568d4ad9692ff55b0dedfdf03e2a97fcdc3ee4e70b2b169802851062",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          243,
+          126
+        ],
+        "margins": [
+          13,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          22,
+          241,
+          116
+        ],
+        "margins": [
+          15,
+          22,
+          15,
+          24
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6714285714285714
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          22,
+          240,
+          115
+        ],
+        "margins": [
+          16,
+          22,
+          16,
+          25
+        ],
+        "occupancy": [
+          0.875,
+          0.6642857142857143
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 24,
+    "enclosedTransparent": 476,
+    "faint": 698,
+    "possibleMatte": 100
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5671,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:55:38.368782+00:00"
+}
