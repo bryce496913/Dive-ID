@@ -10,7 +10,7 @@ _Updated 2026-12-30 by CC-007K._
 
 | | |
 |---|---|
-| Current pass | CC-005 to CC-007J are merged. [CC-007K](handovers/claude/CC-007K.md) puts every picture, photo identification, the illustration review and the health report in the production app (D-CC-86). On `claude/vigilant-goodall-ccz4ki`, PRLINK |
+| Current pass | CC-005 to CC-007J are merged. [CC-007K](handovers/claude/CC-007K.md) puts every picture, photo identification, the illustration review and the health report in the production app (D-CC-86). On `claude/vigilant-goodall-ccz4ki`, [PR 220](https://github.com/bryce496913/Dive-ID/pull/220) |
 | New species | Set 1, 165 sea stars, sea anemones, hermit crabs, sharks and rays: **drafts nobody has reviewed; Release leaves them out.** Set 2, 65: **staged, not in the app** ([plan](../Reports/Identification/CC-007J/ActivationPlan.md)) |
 | Illustrations | **Every build, Release too, shows 735 species:** 20 pilots and 715 candidates from batches 001 to 104. **None is approved**, and the app says so. [Rules](../Docs/assets/PILOT_ILLUSTRATIONS.md) |
 | Waiting for the owner | The Mac check and the phone test, now on the production app. Whether the 165 drafts join it. Then [set 2, five corrections, two missing species and 15 photos](../Reports/Identification/CC-007J.md#what-needs-you) |
