@@ -30,7 +30,7 @@ struct VisualIdentificationView: View {
                         VisualSelectionSummary(session: session) { section in open(section, proxy) }.id(Self.summaryID)
                         ForEach(VisualDescription.Section.allCases, id: \.self) { section in
                             // A turtle or an octopus has no shapes to choose between.
-                            if section != .shape || !VisualTraits.offered(.shape, for: visual.animals).isEmpty { traitSection(section).id(section) }
+                            if section != .shape || !VisualTraits.offered(.shape, for: visual.animals, without: session.absentAnimals).isEmpty { traitSection(section).id(section) }
                         }
                         noteSection.id(Self.noteID)
                         region
@@ -92,7 +92,7 @@ struct VisualIdentificationView: View {
     }
 
     private func grid(_ section: VisualDescription.Section) -> some View {
-        let options = VisualTraits.offered(section, for: visual.animals, showsAll: showsAll.contains(section))
+        let options = VisualTraits.offered(section, for: visual.animals, without: session.absentAnimals, showsAll: showsAll.contains(section))
         return VStack(alignment: .leading, spacing: AppTheme.Spacing.s) {
             VisualTileGrid {
                 ForEach(options) { option in
@@ -104,7 +104,7 @@ struct VisualIdentificationView: View {
                     }
                 }
             }
-            if VisualTraits.hidesMore(section, for: visual.animals) {
+            if VisualTraits.hidesMore(section, for: visual.animals, without: session.absentAnimals) {
                 let isOpen = showsAll.contains(section)
                 Button(isOpen ? "Show Fewer" : "Show More") { if showsAll.remove(section) == nil { showsAll.insert(section) } }
                     .font(.subheadline.weight(.semibold)).frame(minHeight: 44)

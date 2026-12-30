@@ -17,6 +17,7 @@ import checks  # noqa: E402
 import import_pilot as P  # noqa: E402
 
 GOBY = "10121d30-981b-5060-b3f1-1d7d1c451251"  # batch 003
+FROGFISH = "17532f45-593e-5a9d-8147-f0e6e0072f0c"  # batch 075: taller than its slot
 # The first question still waiting for the owner.
 OPEN = re.search(r"^\| (D-CC-\d+) \|", (C.ROOT / "coordination/DECISIONS.md").read_text().split("## Waiting for the owner")[1], re.M)[1]
 PINS = C.authorised()
@@ -34,12 +35,12 @@ class AuthorisedTests(unittest.TestCase):
 
     def test_every_authorised_candidate_is_there_once_under_its_own_species(self):
         self.assertEqual((self.unreadable, self.problems), ([], []))
-        self.assertEqual(len(self.assets), 492)
+        self.assertEqual(len(self.assets), 531)
         species = [asset["speciesID"] for asset in self.assets]
-        self.assertEqual(len(set(species)), 492)
+        self.assertEqual(len(set(species)), 531)
         self.assertFalse(set(species) & self.pilots)
         self.assertEqual({(a["speciesID"], a["revision"], a["display"]["sha256"], a["thumbnail"]["sha256"]) for a in self.assets},
-                         {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items()})
+                         {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items() if not pin.get("hold")})
         records = checks.species_records()
         for asset in self.assets:
             self.assertEqual(records[asset["speciesID"]]["scientificName"], asset["scientificName"])
@@ -47,8 +48,16 @@ class AuthorisedTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(self.files["Candidates/" + asset["display"]["path"]]).hexdigest(), asset["display"]["sha256"])
 
     def test_only_the_batches_the_owner_named_are_allowed(self):
-        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-69" if n < 3 else "D-CC-68") for n in range(1, 74)})
-        self.assertEqual({a["pilot"]["batch"] for a in self.assets}, {f"{n:03}" for n in range(1, 74)})
+        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-69" if n < 3 else "D-CC-68" if n < 74 else "D-CC-79") for n in range(1, 83)})
+        self.assertEqual({a["pilot"]["batch"] for a in self.assets}, {f"{n:03}" for n in range(1, 83)})
+
+    def test_a_held_picture_is_authorised_and_stays_out(self):
+        held = [(key, pin["hold"]) for key, (pin, _) in PINS.items() if pin.get("hold")]
+        self.assertEqual(held, [((FROGFISH, 1), "doesn't fit presentation group 'square'")])
+        self.assertNotIn(FROGFISH, {a["speciesID"] for a in self.assets})
+        self.assertFalse([name for name in self.files if FROGFISH in name])
+        row = next(r for r in csv.DictReader(io.StringIO(self.inventory)) if r["speciesID"] == FROGFISH)
+        self.assertNotIn(row["integration"], ("DEBUG_ONLY", "BLOCKED"))
 
     def test_nothing_says_it_is_approved_and_every_hold_is_kept(self):
         for asset in self.assets:
@@ -61,7 +70,7 @@ class AuthorisedTests(unittest.TestCase):
         self.assertTrue(checks.contract.validate_manifest(manifest, checks.catalogue())[0], "the contract has no `pilot` purpose")
 
     def test_only_finished_pairs_and_the_manifest_are_packaged(self):
-        self.assertEqual(len(self.files), 2 * 492 + 1)
+        self.assertEqual(len(self.files), 2 * 531 + 1)
         self.assertEqual({name.split("/")[1] for name in self.files}, {"display", "thumbnails", "IllustrationManifest.json"})
         self.assertEqual({asset["revision"] for asset in self.assets} - {1, 2, 3}, set())
         for asset in self.assets: self.assertFalse([n for n in self.files if asset["speciesID"] in n and f"-r{asset['revision']}" not in n])

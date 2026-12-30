@@ -188,6 +188,34 @@ From an answer to the new list and the next question: median 65 ms, 95% within 1
 the same hour), on a 4-core Linux
 machine in Release. **Not an iPhone:** the device steps ask for that. No second index is built.
 
+## Questions about sea stars, sea anemones and hermit crabs (CC-007I)
+
+| Animal | Questions |
+|---|---|
+| Something with arms | What did it look like? A star, a flower fixed to one place, a jellyfish, or something else |
+| Sea star | How many arms? What were they like? What was its surface like? |
+| Sea anemone | What were its tentacles like? Their tips? Was anything living in it? |
+| Something with legs or claws | Was it living inside a snail's shell? |
+| Hermit crab | Was one claw much bigger? Were its legs or claws hairy? |
+
+They compete with every other question by the same value, and are weighed up only when the catalogue has such an animal
+(`RefinementTopic.isAbout`). Since CC-007I.1 Debug and Internal have them and ask. **Release has no such species and never asks.**
+"No fish in it" only means that none was seen, so it counts for nothing. Claws "about the same" are something seen, so that answer does count. [What each question did](../Reports/Identification/CC-007I.1/BenchmarkResults.md). For new sharks and rays the existing questions are enough:
+nose, spots, back fins, shape of the disc, length and markings of the tail.
+
+## Questions about sea slugs and mantis shrimps (CC-007J)
+
+| Animal | Questions |
+|---|---|
+| No kind of animal named yet | Did it have two soft horns on its head? |
+| Sea slug | What colour were the horns? Was anything growing on its back? Did the edge have another colour? Was its body broad or narrow? |
+| Mantis shrimp | What were its large front arms like? Did its tail have spots? |
+| A shrimp or lobster | Were its eyes on stalks? |
+| Both | About how long was it? Seven small sizes, of which the four most telling are shown |
+
+**None is asked yet in any build:** the catalogue has neither animal until set 2 is let in. "No" to horns, spots, stalks or an edge only means that none was seen, so it counts for nothing.
+[What they do](../Reports/Identification/CC-007J/BenchmarkResults.md)
+
 ## What limits it
 
 - **Records.** Tail, fin and head colours, stripe direction and counts are missing for many species, so

@@ -21,6 +21,7 @@ REPO = Path(__file__).resolve().parents[2]
 PACK = REPO / "DiveID/Resources/IdentificationPacks/Global"
 SIDECAR = REPO / "Data/PhotoIndex/Global.json"
 REFERENCES = REPO / "archive/legacy-species-images/legacy_image_manifest.json"
+QUARANTINE = REPO / "Data/PhotoIndex/Quarantine.json"
 
 
 def fnv1a64_hex(data):
@@ -30,11 +31,17 @@ def fnv1a64_hex(data):
     return f"{value:016x}"
 
 
-def reference_problems(sidecar, references, species_ids, root=REPO):
-    """Every way the indexed photos differ from the archived reference photos."""
+def quarantined(path=QUARANTINE):
+    """File names of the photos held back from the next index."""
+    return {p["fileName"] for p in json.loads(Path(path).read_text())["photos"]}
+
+
+def reference_problems(sidecar, references, species_ids, root=REPO, held=frozenset()):
+    """Every way the indexed photos differ from the archived reference photos. A photo in `held`
+    may be in the index, until it is built again, or out of it."""
     listed = {(e["speciesID"].upper(), Path(e["archivedPath"]).name): e for e in references["images"]}
     indexed = {(e["speciesID"].upper(), e["fileName"]): e for e in sidecar["entries"]}
-    found = [f"{name} (species {species}) is a reference photo but not in the index" for species, name in sorted(listed.keys() - indexed.keys())]
+    found = [f"{name} (species {species}) is a reference photo but not in the index" for species, name in sorted(listed.keys() - indexed.keys()) if name not in held]
     found += [f"{name} (species {species}) is indexed but not a reference photo" for species, name in sorted(indexed.keys() - listed.keys())]
     known = {i.upper() for i in species_ids}
     for key in sorted(listed.keys() & indexed.keys()):
@@ -57,7 +64,7 @@ def restamped(index_data, version):
 def main():
     species = (PACK / "Creatures.json").read_bytes()
     sidecar = json.loads(SIDECAR.read_text())
-    found = reference_problems(sidecar, json.loads(REFERENCES.read_text()), [r["id"] for r in json.loads(species)])
+    found = reference_problems(sidecar, json.loads(REFERENCES.read_text()), [r["id"] for r in json.loads(species)], held=quarantined())
     if found:
         print("Rebuild the index on a Mac; it can't be restamped:\n" + "\n".join(found[:20]), file=sys.stderr)
         return 1
@@ -73,6 +80,8 @@ def main():
         text = text.replace(json.dumps(sidecar[field]), json.dumps(new))
     (PACK / "PhotoIndex.bin").write_bytes(data)
     SIDECAR.write_text(text)
+    still = sum(e["fileName"] in quarantined() for e in sidecar["entries"])
+    if still: print(f"{still} photos in Data/PhotoIndex/Quarantine.json are still in the index; building it again on a Mac takes them out.")
     print(f"PhotoIndex.bin names {version}; {sidecar['count']} vectors unchanged.")
     return 0
 

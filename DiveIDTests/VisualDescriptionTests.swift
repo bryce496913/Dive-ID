@@ -56,6 +56,48 @@ final class VisualDescriptionTests: XCTestCase {
         }
     }
 
+    /// A build offers an animal, and what only it can have, exactly when its catalogue has one.
+    func testAnAnimalIsOfferedOnlyWhereTheCatalogueHasIt() async throws {
+        let pack = try await global(), groups = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab", "slug": "sea slug", "mantis": "mantis shrimp"]
+        XCTAssertEqual(VisualTraits.uncertainAnimals, Set(groups.keys))
+        // Set 2 (CC-007J) is staged, so nudibranchs and mantis shrimps may still be missing here; the others are in.
+        let all = SpeciesProfileIndex(pack: pack)
+        XCTAssertEqual(VisualTraits.absentAnimals(from: pack.profiles), Set(groups.filter { all.groupSizes[$0.value] == nil }.keys))
+        XCTAssertTrue(VisualTraits.absentAnimals(from: pack.profiles).isDisjoint(with: ["star", "anemone", "hermit"]))
+        let approved = pack.profiles.filter { $0.review?.status == .verified }, index = SpeciesProfileIndex(pack: OfflineIdentificationPack(metadata: pack.metadata, profiles: approved))
+        XCTAssertEqual(VisualTraits.absentAnimals(from: approved), Set(groups.filter { index.groupSizes[$0.value] == nil }.keys), "as the search sees it")
+        for absent in [VisualTraits.uncertainAnimals, ["star"], ["anemone", "hermit"], []] as [Set<String>] {
+            for section in VisualDescription.Section.allCases where section != .colors {
+                let all = VisualTraits.options(section), needy = Set(all.filter { section == .animal ? absent.contains($0.key) : $0.kinds?.isSubset(of: absent) ?? false }.map(\.key))
+                XCTAssertEqual(Set(VisualTraits.offered(section, for: [], without: absent, showsAll: true).map(\.key)), Set(all.map(\.key)).subtracting(needy), "\(section)")
+                for animals in [["other"], ["crustacean"], ["fish"]] { XCTAssertTrue(Set(VisualTraits.offered(section, for: animals, without: absent).map(\.key)).isDisjoint(with: needy), "\(section)") }
+            }
+        }
+        XCTAssertFalse(VisualTraits.offered(.features, for: ["star"], without: []).isEmpty)
+    }
+
+    func testANewAnimalIsAskedOnlyWhatItHas() {
+        func features(_ animal: String) -> Set<String> { Set(VisualTraits.options(.features).filter { $0.suits([animal]) }.map(\.key)) }
+        XCTAssertEqual(features("star"), ["fiveArms", "manyArms", "longArms", "shortArms", "cushion", "smoothSkin", "bumpy", "longSpines"])
+        XCTAssertEqual(features("anemone"), ["longTentacles", "shortTentacles", "carpet", "feathery", "bubbleTips", "hostsFish", "hostsShrimp"])
+        XCTAssertEqual(features("hermit"), ["oneBigClaw", "hairy", "carriesAnemone"], "never its borrowed shell")
+        func parts(_ animal: String) -> [String] { VisualTraits.parts.filter { $0.suits([animal]) }.map(\.key) }
+        XCTAssertEqual(parts("star"), ["body", "arms", "middle"]); XCTAssertEqual(parts("anemone"), ["body", "arms", "middle", "stalk"]); XCTAssertEqual(parts("hermit"), ["body", "head", "legs"])
+        XCTAssertEqual(parts("fish"), ["body", "tail", "fins", "head"]); XCTAssertEqual(parts("urchin"), ["body", "head"], "as before")
+        XCTAssertEqual(VisualTraits.places.filter { $0.suits(["star"]) }.map(\.key), ["arms", "middle"])
+        // One number of arms, one shape of arms, one kind of tentacles.
+        let star = visual { value in for key in ["fiveArms", "manyArms", "longArms", "cushion", "bumpy", "smoothSkin"] { value.toggle(key, in: .features) } }
+        XCTAssertEqual(Set(star.features), ["manyArms", "cushion", "smoothSkin"])
+        XCTAssertEqual(visual { $0.toggle("carpet", in: .features); $0.toggle("longTentacles", in: .features) }.features, ["longTentacles"])
+    }
+
+    func testAPictureOfASeaStarSaysWhatItsWordsSay() {
+        let picture = visual { $0.toggle("star", in: .animal); $0.toggleColor("blue", part: "body"); $0.toggle("fiveArms", in: .features); $0.toggle("longArms", in: .features) }
+        XCTAssertEqual(Set(picture.observations.map(\.kind)), Set(parse("blue starfish with five long arms")))
+        XCTAssertTrue(picture.answered.isSuperset(of: [.animal, .armCount, .armShape, .bodyColor]))
+        XCTAssertEqual(visual { $0.toggle("crustacean", in: .animal); $0.toggle("hermit", in: .animal) }.observations.map(\.kind), [.group("crustacean")])
+    }
+
     func testColoursMeanWhatTheirWordsMean() {
         XCTAssertGreaterThanOrEqual(VisualTraits.colors.count, 17)
         // "Dark grey" is the one choice that says more than its words do: a record may call it grey or black.
@@ -197,16 +239,16 @@ final class VisualDescriptionTests: XCTestCase {
     }
 
     func testOffersFollowTheAnimal() {
-        func labels(_ section: VisualDescription.Section, _ animals: [String]) -> Set<String> { Set(VisualTraits.offered(section, for: animals).map(\.key)) }
+        func labels(_ section: VisualDescription.Section, _ animals: [String]) -> Set<String> { Set(VisualTraits.offered(section, for: animals, without: []).map(\.key)) }
         XCTAssertEqual(labels(.shape, ["crustacean"]), ["crab", "lobster", "shrimp"])
         XCTAssertEqual(labels(.shape, ["ray"]), ["flat", "guitar", "roundDisc", "diamondDisc", "wideDisc"])
         XCTAssertEqual(labels(.shape, ["turtle"]), [], "a turtle has no choice of shapes")
         XCTAssertTrue(labels(.features, ["crustacean"]).isSuperset(of: ["claws", "antennae"]))
         XCTAssertTrue(labels(.features, ["crustacean"]).isDisjoint(with: VisualTraits.tailKeys))
         XCTAssertFalse(labels(.features, ["ray"]).contains("tail-forked"))
-        XCTAssertTrue(labels(.shape, []).contains("tall")); XCTAssertTrue(VisualTraits.hidesMore(.features, for: []))
-        XCTAssertEqual(VisualTraits.offered(.shape, for: [], showsAll: true).count, VisualTraits.shapes.count)
-        for animal in VisualTraits.animals where animal.key != "other" { XCTAssertFalse(VisualTraits.offered(.features, for: [animal.key]).isEmpty && ["fish", "shark", "ray", "eel", "crustacean", "turtle"].contains(animal.key)) }
+        XCTAssertTrue(labels(.shape, []).contains("tall")); XCTAssertTrue(VisualTraits.hidesMore(.features, for: [], without: []))
+        XCTAssertEqual(VisualTraits.offered(.shape, for: [], without: [], showsAll: true).count, VisualTraits.shapes.count)
+        for animal in VisualTraits.animals where animal.key != "other" { XCTAssertFalse(VisualTraits.offered(.features, for: [animal.key], without: []).isEmpty && ["fish", "shark", "ray", "eel", "crustacean", "turtle"].contains(animal.key)) }
     }
 
     func testANarrowerShapeSaysTheAnimalOnce() {

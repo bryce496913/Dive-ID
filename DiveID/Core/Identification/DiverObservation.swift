@@ -73,6 +73,11 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
     /// Crustaceans', octopuses' and sea slugs' parts. `antennae` includes a sea slug's horns, and
     /// `arms` an octopus's or a jellyfish's tentacles.
     case claws, legs, antennae, arms, mantleEdge
+    /// CC-007I. The middle of a sea star or of a sea anemone's upper side, and an anemone's stalk.
+    case disc, column
+    /// CC-007J. A sea slug's two horns, the tuft of gills on the back of some, and the finger-like growths on the
+    /// back of others. Words for these are read this way only where a sea slug is described.
+    case rhinophores, gillPlume, cerata
 
     /// The part's plain name.
     var name: String {
@@ -86,6 +91,11 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
         case .front: "front half"
         case .antennae: "feelers"
         case .mantleEdge: "edge of the mantle"
+        case .disc: "middle"
+        case .column: "stalk"
+        case .rhinophores: "horns"
+        case .gillPlume: "feathery gills"
+        case .cerata: "finger-like growths"
         default: String(describing: self)
         }
     }
@@ -99,7 +109,8 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
     private static let related: [Set<BodyRegion>] = [
         [.head, .face, .forehead, .cheek, .snout, .chin, .mouth], [.face, .eye, .cheek, .head], [.gill, .cheek, .side, .front],
         [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin], [.back, .dorsalFin], [.belly, .pelvicFin, .analFin],
-        [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back], [.claws, .legs],
+        [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back], [.claws, .legs], [.body, .column],
+        [.rhinophores, .antennae], [.rhinophores, .head], [.gillPlume, .gill], [.cerata, .back], [.cerata, .arms],
     ]
 }
 
@@ -170,9 +181,17 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
     case squareTail, longTail, whipTail, tailSpine, cheekSpine, upturnedMouth, projectingJaw, bigTeeth, shell, flippers, humpHead
     case bluntHead, horns, headTufts, wings, claws, antennae, arms, bigEyes, thickLips, inflates, ridges, hammerHead, saw, smallMouth
     case eyesOneSide, bigMouth, fanFins, sucker, legs, pointedHead, stinger, frill
-    // CC-007E. New ones go at the end: a raw value is a position in a set. The set holds 64.
+    // CC-007E. New ones go at the end: a raw value is a position in a set. The set holds 128.
     case diamondDisc, roundDisc, wideDisc, shortTail, tailFlap, projectingHead, thorny, equalDorsals, smallSecondDorsal, transparent, decorated
     case paddleLegs, longLegs, longClaws, stalkedEyes, spiralShell, hingedShell, earShell, bumpySkin
+    // CC-007I. Sea stars: how many arms and what they are like.
+    case fiveArms, manyArms, longArms, shortArms, cushion, smoothSkin
+    // Sea anemones: their tentacles, and who lives in them.
+    case longTentacles, shortTentacles, bubbleTips, carpet, feathery, hostsFish, hostsShrimp
+    // Hermit crabs.
+    case borrowedShell, oneBigClaw, hairy, carriesAnemone
+    // CC-007J. Sea slugs: what they have on their backs. Mantis shrimps: what they strike with.
+    case gillPlume, cerata, clubs, spears
 
     var name: String {
         switch self {
@@ -228,6 +247,27 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
         case .hingedShell: "shell in two halves"
         case .earShell: "ear-shaped shell"
         case .bumpySkin: "bumpy skin"
+        case .fiveArms: "five arms"
+        case .manyArms: "more than five arms"
+        case .longArms: "long, thin arms"
+        case .shortArms: "short, thick arms"
+        case .cushion: "hardly any arms"
+        case .smoothSkin: "smooth skin"
+        case .longTentacles: "long tentacles"
+        case .shortTentacles: "short tentacles"
+        case .bubbleTips: "tentacles with swollen tips"
+        case .carpet: "wide and flat, like a carpet"
+        case .feathery: "feathery top"
+        case .hostsFish: "fish living in it"
+        case .hostsShrimp: "shrimps or crabs living in it"
+        case .borrowedShell: "lives in a borrowed shell"
+        case .oneBigClaw: "one claw much larger"
+        case .hairy: "hairy legs or claws"
+        case .carriesAnemone: "sea anemones on its shell"
+        case .gillPlume: "feathery tuft on its back"
+        case .cerata: "finger-like growths on its back"
+        case .clubs: "front arms like clubs"
+        case .spears: "front arms like spears"
         case .hammerHead: "hammer-shaped head"
         case .saw: "saw-like snout"
         case .smallMouth: "small mouth"
@@ -238,16 +278,52 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
         case .legs: "legs or leg-like fins"
         case .pointedHead: "pointed head"
         case .stinger: "stinging tentacles"
-        case .frill: "frilly fin around the body"
+        case .frill: "frilly edge around the body"
         }
     }
 }
 
-struct FeatureSet: OptionSet, Hashable, Sendable {
-    let rawValue: UInt64
-    init(rawValue: UInt64) { self.rawValue = rawValue }
-    init(_ feature: AnatomyFeature) { rawValue = 1 << UInt64(feature.rawValue) }
-    init(_ features: [AnatomyFeature]) { rawValue = features.reduce(0) { $0 | 1 << UInt64($1.rawValue) } }
+/// A set of features in two words. Every species is compared with every clue, so this stays as
+/// cheap as the single word it was until there were more than 64 (CC-007I).
+struct FeatureSet: SetAlgebra, Hashable, Sendable {
+    private var low: UInt64 = 0, high: UInt64 = 0
+
+    init() {}
+    private init(low: UInt64, high: UInt64) { self.low = low; self.high = high }
+    init(_ feature: AnatomyFeature) {
+        if feature.rawValue < 64 { low = 1 << UInt64(feature.rawValue) } else { high = 1 << UInt64(feature.rawValue - 64) }
+    }
+    init(_ features: [AnatomyFeature]) { for feature in features { formUnion(FeatureSet(feature)) } }
+    init(arrayLiteral elements: FeatureSet...) { for element in elements { formUnion(element) } }
+
+    var isEmpty: Bool { low | high == 0 }
+    /// All of `other`, as an option set takes it.
+    func contains(_ other: FeatureSet) -> Bool { low & other.low == other.low && high & other.high == other.high }
+    func isDisjoint(with other: FeatureSet) -> Bool { low & other.low | high & other.high == 0 }
+    func union(_ other: FeatureSet) -> FeatureSet { FeatureSet(low: low | other.low, high: high | other.high) }
+    func intersection(_ other: FeatureSet) -> FeatureSet { FeatureSet(low: low & other.low, high: high & other.high) }
+    func symmetricDifference(_ other: FeatureSet) -> FeatureSet { FeatureSet(low: low ^ other.low, high: high ^ other.high) }
+    mutating func formUnion(_ other: FeatureSet) { self = union(other) }
+    mutating func formIntersection(_ other: FeatureSet) { self = intersection(other) }
+    mutating func formSymmetricDifference(_ other: FeatureSet) { self = symmetricDifference(other) }
+    @discardableResult
+    mutating func insert(_ new: FeatureSet) -> (inserted: Bool, memberAfterInsert: FeatureSet) {
+        let known = contains(new)
+        formUnion(new)
+        return (!known, new)
+    }
+    @discardableResult
+    mutating func remove(_ member: FeatureSet) -> FeatureSet? {
+        let known = intersection(member)
+        self = FeatureSet(low: low & ~member.low, high: high & ~member.high)
+        return known.isEmpty ? nil : known
+    }
+    @discardableResult
+    mutating func update(with new: FeatureSet) -> FeatureSet? {
+        let known = intersection(new)
+        formUnion(new)
+        return known.isEmpty ? nil : known
+    }
 }
 
 /// A range of centimetres or metres; how it was given decides how much it is trusted.

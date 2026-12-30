@@ -27,6 +27,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(REPO / "Tools/Expansion"), str(REPO / "Tools/CatalogReview")]
+import staged  # noqa: E402
 PACKS = REPO / "DiveID/Resources/IdentificationPacks"
 RISK = REPO / "Data/GlobalMarine/FishBase/RiskReport.json"
 LEGACY = REPO / "archive/legacy-species-images/legacy_image_manifest.json"
@@ -471,7 +473,7 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args(argv)
     legacy = json.loads(LEGACY.read_text())
-    master, queue, rows = build(*load_catalogue(), json.loads(RISK.read_text())["records"], legacy)
+    master, queue, rows = build(*load_catalogue(), {**json.loads(RISK.read_text())["records"], **staged.risk()}, legacy)
     current = args.out / "species_master_export.json"
     previous = json.loads(current.read_text()) if current.is_file() else None
     stamp = previous["provenance"] if previous else {"exportDate": "", "sourceRevision": "", "sourceWorkingTree": ""}

@@ -56,6 +56,13 @@ lists it as not used, VoiceOver announces it, and it returns when the animal cha
 a flap on the tail, a head that sticks out, thorns; two equal back fins or a small second one; see-through, covered in weed, long legs or claws, paddle legs, eyes on stalks,
 bumpy skin and an ear-shaped shell. Markings can be on the legs. They mean exactly what the same words mean. No new screen.
 
+**For sea stars, sea anemones and hermit crabs** (CC-007I) there are tiles, parts and features of their own. A tile shows only where
+the build's catalogue has such an animal (`VisualTraits.absentAnimals(from:)`): in Debug and Internal since CC-007I.1, not in Release. Until the catalogue has loaded they stay hidden. They use the existing sections, cards and
+line drawings. The screen takes one more value, the animals to leave out. A borrowed shell isn't offered as a feature. Of number of arms, shape of arms, tentacles and surface, one choice each.
+
+**For sea slugs and mantis shrimps** (CC-007J) the tiles, parts and features are ready: horns, gill tuft, soft fingers, their tips and the edge; clubs, spears and eyes on stalks;
+and seven sizes from under 5 mm to over 20 cm. **They stay hidden** until the build's catalogue has such species. They use the line drawings the builder has always used, and no artwork.
+
 ## With a description, answers and details
 
 - **A note or description** is read as before and kept exactly as written. The app never writes one for the diver, so a saved
@@ -107,7 +114,7 @@ Left out, because the engine or the records can't use them:
 | Colour of a shell | Read as the body's colour. No separate place for it |
 | Following a diver or another fish | No record has it |
 | Straight tail edge | The records' word for it can't be trusted (D-CC-46) |
-| Starfish, corals, sponges, sea slugs | None is in the catalogue. "Something else" says only that it wasn't a fish |
+| Corals, sponges, sea slugs | None is in the catalogue. "Something else" says only that it wasn't a fish |
 
 The records decide the rest: many species have few colours and no part colours. [What each question knows](../Reports/Identification/TopicCoverage.md),
 and [what to research next](SPECIES_ENRICHMENT.md#what-the-visual-builder-would-gain-from).

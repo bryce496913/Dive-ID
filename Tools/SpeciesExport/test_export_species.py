@@ -18,9 +18,10 @@ import export_species as E  # noqa: E402
 import legacy_images  # noqa: E402
 
 OCELLARIS = "7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207"
-# The catalogue on aeb377d, before the images went: every record without its image field.
-RECORDS_WITHOUT_IMAGES = "20cf133d70ade9881eb51f8f13c389ff200070fb7c1746086cd55903c4d1dcd1"
-SPECIES = 4798
+# Every record without its image field, as on aeb377d before the images went. Set anew only for an edit on record:
+# last for the 165 drafts and the 12 corrections of CC-007I.1 (D-CC-78, D-CC-80).
+RECORDS_WITHOUT_IMAGES = "5a14cfb8424d90631031620afe83a2a649220e3942d745257f80ac007ae4b764"
+SPECIES = 4963
 
 
 def load_all():

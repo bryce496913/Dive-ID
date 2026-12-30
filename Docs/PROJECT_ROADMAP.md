@@ -13,7 +13,7 @@ TestFlight group; nothing in the repository records an upload.
 
 **Finished**
 
-- Description search over 4,798 approved species (BM25 retrieval, then biological ranking),
+- Description search over 4,798 approved species (and 165 drafts in Debug and Internal) (BM25 retrieval, then biological ranking),
   with abstention and capped confidence.
 - Add Details: optional questions that refine a search. Since CC-007, one follow-up question at a time as well.
 - Visual description, since CC-007C: choices of animal, shape, colours, markings and more, without typing.
@@ -72,7 +72,13 @@ identification data. The two never share a record field or a folder. See the
 | CC-007C | [Visual description](VISUAL_IDENTIFICATION.md): identify by tapping colours, shapes and markings | Merged 2026-12-28. Not yet built in Xcode or tried on an iPhone | – |
 | CC-007D | [Colour by body part](../Reports/Identification/CC-007D.md): more colour evidence, and better use of it, for all three ways to identify | Merged 2026-12-28. Not yet built in Xcode or tried on an iPhone | – |
 | CC-007E | [Sharks, rays and invertebrates](../Reports/Identification/CC-007E.md): traits, questions and sourced evidence that tell them apart | Merged 2026-12-28. Not yet built in Xcode or tried on an iPhone | – |
-| CC-007F | [Evidence checked, matches made stricter](../Reports/Identification/CC-007F.md), and one [device test plan](DEVICE_TESTING.md) for everything since CC-004B | Done on Linux, in review. Not yet built in Xcode or tried on an iPhone | [PR 210](https://github.com/bryce496913/Dive-ID/pull/210) |
+| CC-007F | [Evidence checked, matches made stricter](../Reports/Identification/CC-007F.md), and one [device test plan](DEVICE_TESTING.md) for everything since CC-004B | Merged 2026-12-29. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007G | Debug candidates 003 to 073 and faster first use | Merged 2026-12-29. Not yet built in Xcode or tried on an iPhone | – |
+| CC-007H | [Stabilisation](../Reports/Identification/CC-007H.md), a one-command Mac check and a short phone test | Merged 2026-12-29. **The Mac check and the phone test are the owner's next step** | – |
+| CC-007I | [Corrections, and 165 staged invertebrates, sharks and rays](../Reports/Identification/CC-007I.md) | Merged 2026-12-29 | – |
+| CC-007I.1 | [The 165 species in Debug and Internal](../Reports/Identification/CC-007I.1.md), identification checked with them, Codex batches 074 to 082 | Merged 2026-12-30. Not built in Xcode | The Mac check and the phone test |
+| CC-007J | [25 mantis shrimps and 40 nudibranchs staged](../Reports/Identification/CC-007J.md), and the search that reads them | Done on Linux, in review. **Not active** | The owner's decision on set 2 |
+| CC-007K | Suggested: faults from the phone test, then set 2 into Debug and Internal, and the five answered corrections | Not started | Results from the Mac and the iPhone |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

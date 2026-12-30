@@ -2,7 +2,7 @@
 
 Made by `Tools/Identification/look_alikes.py`; don't edit it by hand. Every pair is in `Data/Identification/Enrichment/Distinctions.jsonl`.
 
-2,949 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
+2,973 pairs of similar species have a recorded difference. A trait missing from either is never called one: the other may have it too.
 The search gives no pair a bonus. The same traits are compared with what a diver describes. Nobody has reviewed these.
 
 | Group | Species | Pairs told apart | Most often by |
@@ -15,10 +15,10 @@ The search gives no pair a bonus. The same traits are compared with what a diver
 | Wrasses | 459 | 322 | body stripes direction (50), body stripes colour (41), body stripes count (39), body spots colour (37) |
 | Parrotfish | 88 | 20 | tail stripes colour (5), body spots colour (3), body colour (3), body stripes colour (3) |
 | Triggerfish | 37 | 15 | tail colour (5), body stripes count (3), dorsal fin colour (2), side stripes colour (2) |
-| Reef sharks | 39 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
-| Stingrays | 21 | 0 | – |
+| Reef sharks | 40 | 30 | tail edge colour (10), side stripes count (9), pectoralFin edge colour (8), dorsalFin edge colour (8) |
+| Stingrays | 23 | 0 | – |
 | Moray eels | 158 | 113 | body spots colour (54), body colour (26), body stripes direction (13), head colour (6) |
-| Crustaceans | 133 | 22 | body colour (8), body stripes colour (4), antennae colour (4), body stripes count (3) |
+| Crustaceans | 168 | 39 | body colour (12), eye colour (7), antennae colour (5), legs stripes colour (4) |
 
 ## Often confused by divers
 

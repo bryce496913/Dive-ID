@@ -136,6 +136,7 @@ struct IdentificationRefinementService: Sendable {
         if knowsGroupShape, trace.parsed.observations.contains(where: { if case .group(let id) = $0.kind { return $0.isPresent && MarineGroups.byID[id].map { !$0.shapes.isEmpty && !$0.isBroad } ?? false }; return false }) { asked.insert(.shape) }
         var isUnrecorded = false
         for topic in RefinementTopic.allCases where !omitted.contains(topic) && !asked.contains(topic) && !setAside.contains(topic) && topic.applies(to: trace.parsed) {
+            if let kinds = topic.isAbout, !kinds.contains(where: { index.groupSizes[$0] != nil }) { continue }
             let assessment = assess(topic, candidates, index)
             result.assessments.append(assessment)
             switch assessment.outcome {
@@ -247,7 +248,8 @@ struct IdentificationRefinementService: Sendable {
             values = values.map { $0 * sure + (1 - sure) * floor }
             guard ignoresEmptyNo, topic.noSaysNothing else { return values }
             // One diver in three saw no markings, whatever the record says.
-            let no = answers - 1, others = 1 - values[no]
+            // "None" stands last where the list is complete, and among the choices where a colour may be missing.
+            let no = topic.isExhaustive ? answers - 1 : slots.firstIndex { topic.choices[$0].observations.isEmpty } ?? answers - 1, others = 1 - values[no]
             return values.indices.map { $0 == no ? 0.33 : values[$0] * 0.67 / others }
         }
         var before = 0.0, after = [Double](repeating: 0, count: answers), totals = [Double](repeating: 0, count: answers)
@@ -317,6 +319,8 @@ struct TopicReading {
 
     init(_ topic: RefinementTopic, _ profile: SpeciesIdentificationProfile) {
         let look = profile.appearances[0]
+        let isFixed = !profile.groups.isDisjoint(with: ["starfish", "sea anemone"])
+        let isSlug = profile.groups.contains("sea slug"), isMantis = profile.groups.contains("mantis shrimp")
         let finless = profile.groups.contains(MarineGroups.notFish), hasFins = !finless && !profile.groups.contains("eel") && !profile.groups.contains("ray")
         switch topic {
         case .animal:
@@ -336,7 +340,7 @@ struct TopicReading {
             else if !look.nameColors.isEmpty { set(Self.palette(look.nameColors), 0.8) }
             // A list of every colour somewhere on the animal says less the longer it is.
             else if look.hasColors { set(Self.palette(look.colors), 0.75) }
-        case .tailColor: isSuited = !finless; set(Self.palette(Self.region([.tail], look)), 0.95)
+        case .tailColor: isSuited = !finless || isMantis; set(Self.palette(Self.region([.tail], look)), 0.95)
         case .finColor: isSuited = hasFins; set(Self.palette(Self.region([.fins, .dorsalFin, .pectoralFin], look)), 0.8)
         case .finTips:
             // Mentioned only where they are there, so a record without them says nothing.
@@ -386,10 +390,11 @@ struct TopicReading {
             isSuited = !finless
             presence(profile, [(.longSnout, 0), (.tubeMouth, 1)], otherwise: 2)
         case .whiskers: isSuited = !finless; presence(profile, [(.barbels, 0)], otherwise: 1)
-        case .spines: presence(profile, [(.longSpines, 0)], otherwise: 1)
+        // A sea star's surface has a question of its own.
+        case .spines: isSuited = !profile.groups.contains("starfish"); presence(profile, [(.longSpines, 0)], otherwise: 1)
         case .head: isSuited = !finless; presence(profile, [(.humpHead, 0), (.horns, 1), (.headTufts, 2)], otherwise: 3)
-        case .antennae: isSuited = finless; presence(profile, [(.antennae, 0)], otherwise: 1)
-        case .claws: isSuited = finless; presence(profile, [(.claws, 0)], otherwise: 1)
+        case .antennae: isSuited = finless && !isFixed; presence(profile, [(.antennae, 0)], otherwise: 1)
+        case .claws: isSuited = finless && !isFixed; presence(profile, [(.claws, 0)], otherwise: 1)
         case .discShape:
             isSuited = profile.groups.contains("ray")
             if !profile.groups.isDisjoint(with: ["guitarfish", "sawfish"]) { set([3], 0.85) }
@@ -420,12 +425,44 @@ struct TopicReading {
             if look.patterns.contains(where: { $0.kind == .stripes && [.legs, .claws].contains($0.region) }) { set([0], 0.8) } else { set([1], 0.3) }
         case .seeThrough: isSuited = finless; presence(profile, [(.transparent, 0)], otherwise: 1)
         case .shellKind:
-            isSuited = profile.groups.contains("mollusk") && !profile.groups.contains("cuttlefish")
+            isSuited = profile.groups.contains("mollusk") && !profile.groups.contains("cuttlefish") && !isSlug
             either(profile, [(.spiralShell, 0), (.hingedShell, 1), (.earShell, 2)])
         case .skin:
             isSuited = !profile.groups.isDisjoint(with: ["octopus", "cuttlefish", "sea cucumber", "sea slug"])
-            presence(profile, [(.bumpySkin, 1)], otherwise: 0)
-        case .size:
+            presence(profile, [(.bumpySkin, 1), (.smoothSkin, 0)], otherwise: 0)
+        case .armedKind:
+            isSuited = finless
+            set([profile.groups.contains("starfish") ? 0 : profile.groups.contains("sea anemone") ? 1 : profile.groups.contains("jellyfish") ? 2 : 3], 1)
+        case .armCount: isSuited = profile.groups.contains("starfish"); either(profile, [(.fiveArms, 0), (.manyArms, 1)])
+        case .armShape: isSuited = profile.groups.contains("starfish"); either(profile, [(.longArms, 0), (.shortArms, 1), (.cushion, 2)])
+        case .surface: isSuited = profile.groups.contains("starfish"); either(profile, [(.smoothSkin, 0), (.bumpySkin, 1), (.longSpines, 2)])
+        case .tentacles: isSuited = profile.groups.contains("sea anemone"); either(profile, [(.longTentacles, 0), (.shortTentacles, 1), (.carpet, 2), (.feathery, 3)])
+        case .tentacleTips:
+            // Mentioned only where they are there, as fin tips are.
+            isSuited = profile.groups.contains("sea anemone")
+            let found = [profile.features.contains(FeatureSet(.bubbleTips)) ? 0 : nil, look.regional.contains { $0.isEdge && $0.region == .arms } ? 1 : nil].compactMap { $0 }
+            if found.isEmpty { set([2], 0.3) } else { set(found, 0.8) }
+        case .guests: isSuited = profile.groups.contains("sea anemone"); presence(profile, [(.hostsFish, 0), (.hostsShrimp, 1)], otherwise: 2)
+        case .homeShell: isSuited = profile.groups.contains("crustacean"); set([profile.groups.contains("hermit crab") ? 0 : 1], 1)
+        case .clawSize: isSuited = profile.groups.contains("hermit crab"); presence(profile, [(.oneBigClaw, 0)], otherwise: 1)
+        case .hairy: isSuited = profile.groups.contains("hermit crab"); presence(profile, [(.hairy, 0)], otherwise: 1)
+        case .headHorns: isSuited = finless; set([isSlug ? 0 : 1], 1)
+        case .hornColor: isSuited = isSlug; set(Self.palette(Self.region([.rhinophores], look)), 0.9)
+        case .backGrowth: isSuited = isSlug; presence(profile, [(.gillPlume, 0), (.cerata, 1)], otherwise: 2)
+        case .edgeColor:
+            // Mentioned only where it is another colour.
+            isSuited = isSlug
+            let found = Self.palette(look.regional.reduce(into: ColorSet()) { if $1.region == .mantleEdge { $0.formUnion($1.colors) } })
+            if found.isEmpty { set([RefinementTopic.palette.count], 0.3) } else { set(found, 0.85) }
+        case .slugShape:
+            isSuited = isSlug
+            set(Array(Set(profile.shapes.map { [.elongated, .torpedo, .serpentine].contains($0) ? 1 : 0 })), 0.85)
+        case .eyeStalks: isSuited = profile.groups.contains("crustacean"); presence(profile, [(.stalkedEyes, 0)], otherwise: 1)
+        case .clawKind: isSuited = isMantis; either(profile, [(.clubs, 0), (.spears, 1)])
+        case .tailSpots:
+            isSuited = isMantis
+            if look.patterns.contains(where: { ($0.kind == .spots || $0.kind == .eyespot) && $0.region == .tail }) { set([0], 0.8) } else { set([1], 0.3) }
+        case .size, .smallSize:
             guard let maximum = profile.maximumSize, !profile.sizeIsWidth, !profile.sizeIsPart else { return }
             sizes(topic, maximum)
         case .place:
@@ -527,6 +564,6 @@ struct TopicReading {
 extension RefinementTopic {
     /// Traits records mention only when they are there.
     var isPresence: Bool {
-        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin: true; default: false }
+        switch self { case .snout, .whiskers, .spines, .head, .antennae, .claws, .finTips, .tailMarks, .rough, .backFinTip, .tailEdge, .limbBands, .seeThrough, .skin, .tentacleTips, .guests, .clawSize, .hairy, .backGrowth, .edgeColor, .eyeStalks, .tailSpots: true; default: false }
     }
 }

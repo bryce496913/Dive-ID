@@ -1,0 +1,2494 @@
+{
+ "schemaVersion": 1,
+ "note": "Corrections laid over the FishBase and SeaLifeBase drafts when the pack is published. The drafts and the pinned source tables are never changed. See Tools/FishBaseIntake/corrections.py.",
+ "sets": [
+  {
+   "id": "CC-007I",
+   "date": "2026-12-29",
+   "authorisedBy": "Bryce",
+   "authorisation": "Pass CC-007I, section 5: the owner authorised groups A, B, C and F, and research into D and E, on these conditions.",
+   "corrections": [
+    {
+     "speciesID": "472746b8-9082-5ebb-8178-b3363cbf5c2a",
+     "scientificName": "Chaetodon hoefleri",
+     "commonName": "Four-banded butterflyfish",
+     "request": "CX-008-R9",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 11 spines, 1–24 soft rays.",
+       "to": "Dorsal fin: 11 spines, 21–24 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 11 spines, 1–24 soft rays",
+       "to": "Dorsal fin: 11 spines, 21–24 soft rays"
+      }
+     ],
+     "reason": "The first digit of the lower number was lost.",
+     "sources": [
+      {
+       "citation": "Fishes of the NE Atlantic and Mediterranean (Naturalis), Chaetodon hoefleri",
+       "url": "https://fishes-fnam.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=109572",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Chaetodon hoefleri\", revision 1372892720",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1372892720",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "783760fb-55d4-56e4-9602-37efba61e0ce",
+     "scientificName": "Bodianus pulchellus",
+     "commonName": "Spotfin hogfish",
+     "request": "CX-008-R12",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 9 spines, 10 soft rays.",
+       "to": "Dorsal fin: 11–12 spines, 9–11 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 9 spines, 10 soft rays",
+       "to": "Dorsal fin: 11–12 spines, 9–11 soft rays"
+      }
+     ],
+     "reason": "Nine spines is wrong. The guide gives 11 or 12 spines and 9 to 11 rays.",
+     "sources": [
+      {
+       "citation": "Westneat in Carpenter (ed.) 2002, FAO Living Marine Resources of the Western Central Atlantic, vol. 3, p. 1706",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e39.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail: a drawing must not show nine spines."
+    },
+    {
+     "speciesID": "cbe71b88-8fa3-5770-993f-aa7a92b54b83",
+     "scientificName": "Choerodon fasciatus",
+     "commonName": "Harlequin tuskfish",
+     "request": "CX-008-R12",
+     "group": "A",
+     "changes": [
+      {
+       "field": "markings",
+       "from": "barbels",
+       "to": null
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Markings: barbels, fin edge and stripes.",
+       "to": "Markings: fin edge and stripes."
+      }
+     ],
+     "reason": "Two full descriptions name lips, teeth, bands and fins, and no barbels.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, p. 3420",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e05.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Bray, Fishes of Australia, Choerodon fasciatus",
+       "url": "https://fishesofaustralia.net.au/home/species/1923",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Small: \"whiskers\" no longer fits this fish.",
+     "illustrationImpact": "None: barbels must not be drawn."
+    },
+    {
+     "speciesID": "4255dcd1-4813-5a9d-a1f9-3956eb114acb",
+     "scientificName": "Cirrhilabrus joanallenae",
+     "commonName": "Joan's fairy-warsse",
+     "request": "CX-008-R13",
+     "group": "A",
+     "changes": [
+      {
+       "field": "commonName",
+       "from": "Joan's fairy-warsse",
+       "to": "Joan's fairy-wrasse"
+      }
+     ],
+     "reason": "Two letters were swapped. \"Wrasse\" is the name of the family, and is spelled so in every other record.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, family Labridae, \"Wrasses\"",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e02.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent compared the spelling with the family name. No person has checked it.",
+     "searchImpact": "A search for the right spelling now finds it by name.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "cba847ac-3dcb-5a24-b006-0a2c15e0b0ca",
+     "scientificName": "Halichoeres trispilus",
+     "commonName": "Triplespot wrasse",
+     "request": "CX-008-R16",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 21 spines, 12 soft rays.",
+       "to": "Dorsal fin: 9 spines, 12 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 21 spines, 12 soft rays",
+       "to": "Dorsal fin: 9 spines, 12 soft rays"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 15 spines, 12 soft rays.",
+       "to": "Anal fin: 3 spines, 12 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 15 spines, 12 soft rays",
+       "to": "Anal fin: 3 spines, 12 soft rays"
+      }
+     ],
+     "reason": "The totals stood in the spine fields: 21 = 9 + 12 and 15 = 3 + 12. The guide's key gives nine dorsal spines for the genus, rarely eight, and three anal spines in every Halichoeres it describes.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, key to the genera of Labridae, couplet 26",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e02.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, species of Halichoeres",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e07.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the key to the genus and the accounts of its species. No page for this one species was found. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "2fa29148-5347-58de-936f-62a47cbae5b1",
+     "scientificName": "Scarus coeruleus",
+     "commonName": "Blue parrotfish",
+     "request": "CX-008-R18",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 2 spines, 9 soft rays.",
+       "to": "Anal fin: 3 spines, 9 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 2 spines, 9 soft rays",
+       "to": "Anal fin: 3 spines, 9 soft rays"
+      }
+     ],
+     "reason": "The guide gives every parrotfish of the region three anal spines and nine rays.",
+     "sources": [
+      {
+       "citation": "Westneat in Carpenter (ed.) 2002, FAO Living Marine Resources of the Western Central Atlantic, vol. 3, p. 1723, family Scaridae",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e42.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "e7b86872-41a1-5c81-9fff-35373c4b3057",
+     "scientificName": "Sparisoma atomarium",
+     "commonName": "Greenblotch parrotfish",
+     "request": "CX-008-R19",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 2 spines, 9 soft rays.",
+       "to": "Anal fin: 3 spines, 9 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 2 spines, 9 soft rays",
+       "to": "Anal fin: 3 spines, 9 soft rays"
+      }
+     ],
+     "reason": "The guide gives every parrotfish of the region three anal spines and nine rays.",
+     "sources": [
+      {
+       "citation": "Westneat in Carpenter (ed.) 2002, FAO Living Marine Resources of the Western Central Atlantic, vol. 3, p. 1723, family Scaridae",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e42.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "ee7bb8e1-3b19-55b2-82e3-ef0e0479d7c7",
+     "scientificName": "Acanthurus monroviae",
+     "commonName": "Monrovia doctorfish",
+     "request": "CX-008-R21",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 6 spines, 24–26 soft rays.",
+       "to": "Anal fin: 3 spines, 23–26 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 6 spines, 24–26 soft rays",
+       "to": "Anal fin: 3 spines, 23–26 soft rays"
+      }
+     ],
+     "reason": "Surgeonfishes have two or three anal spines; the page for this species gives three.",
+     "sources": [
+      {
+       "citation": "Fishes of the NE Atlantic and Mediterranean (Naturalis), Acanthurus monroviae",
+       "url": "https://fishes-fnam.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=109319",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, family Acanthuridae",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e29.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "fea77130-8788-5b0a-91a2-8baeb20a99ce",
+     "scientificName": "Naso vlamingii",
+     "commonName": "Bignose unicornfish",
+     "request": "CX-008-R22",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 3 spines, 27–29 soft rays.",
+       "to": "Anal fin: 2 spines, 27–29 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 3 spines, 27–29 soft rays",
+       "to": "Anal fin: 2 spines, 27–29 soft rays"
+      }
+     ],
+     "reason": "Unicornfishes (Naso) have two anal spines.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, key to the genera of Acanthuridae, couplet 5b",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e29.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Naso vlamingii\", revision 1367802708",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1367802708",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "8775da1c-eae9-538f-bebd-0b631129e94d",
+     "scientificName": "Cephalopholis hemistiktos",
+     "commonName": "Yellowfin hind",
+     "request": "CX-008-R22",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 9 spines, 8–10 soft rays.",
+       "to": "Dorsal fin: 9 spines, 14–15 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 9 spines, 8–10 soft rays",
+       "to": "Dorsal fin: 9 spines, 14–15 soft rays"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: truncate.",
+       "to": "Tail: rounded."
+      },
+      {
+       "field": "tailShape",
+       "from": "truncate",
+       "to": "rounded"
+      }
+     ],
+     "reason": "The anal count stood in the dorsal field. The tail is \"well rounded\".",
+     "sources": [
+      {
+       "citation": "Heemstra & Randall 1993, FAO Groupers of the World",
+       "url": "https://www.fao.org/docrep/pdf/009/t0540e/t0540e07.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "A rounded tail now fits this fish.",
+     "illustrationImpact": "The tail must be drawn rounded."
+    },
+    {
+     "speciesID": "e2b25593-5db3-5e18-b3a4-5507dbb02236",
+     "scientificName": "Centropyge argi",
+     "commonName": "Cherubfish",
+     "request": "CX-008-R10",
+     "group": "B",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Atlantic and Pacific Oceans. Reaches about 8 cm total length. Recorded at depths of 5–80 m.",
+       "to": "A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Atlantic Ocean. Reaches about 8 cm total length. Recorded at depths of 5–80 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Western Central Pacific. Recorded from 36 countries and territories.",
+       "to": "Atlantic Ocean. FAO areas: Western Central Atlantic."
+      },
+      {
+       "field": "subregions",
+       "from": "Western Central Pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "indo-pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "pacific",
+       "to": null
+      }
+     ],
+     "reason": "The source lists the Pacific, with Indonesia, as native range. Two descriptions give only the western Atlantic; 330 of 333 record cells are there, and the other three are scattered.",
+     "sources": [
+      {
+       "citation": "Burgess in Carpenter (ed.) 2002, FAO Living Marine Resources of the Western Central Atlantic, vol. 3, p. 1677",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e34.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Cherubfish\", revision 1367879429",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1367879429",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves the Indo-Pacific search.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "1a2db6db-4bf2-5b0a-9312-07c6fe9ceddc",
+     "scientificName": "Coris julis",
+     "commonName": "Mediterranean rainbow wrasse",
+     "request": "CX-008-R14",
+     "group": "B",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 30 cm standard length. Recorded at depths of 0–120 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 30 cm standard length. Recorded at depths of 0–120 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic and Pacific Oceans and the Mediterranean and Black Sea. FAO areas: Northeast Atlantic; Eastern Central Atlantic; Mediterranean and Black Sea; Southwest Atlantic; Western Central Pacific. Recorded from 38 countries and territories.",
+       "to": "Atlantic Ocean and the Mediterranean and Black Sea. FAO areas: Northeast Atlantic; Eastern Central Atlantic; Mediterranean and Black Sea; Southwest Atlantic."
+      },
+      {
+       "field": "subregions",
+       "from": "Western Central Pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "indo-pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "pacific",
+       "to": null
+      }
+     ],
+     "reason": "The source lists the Pacific, with Indonesia, as native range. The descriptions give the Mediterranean and eastern Atlantic, and no record cell is in the Pacific.",
+     "sources": [
+      {
+       "citation": "Fishes of the NE Atlantic and Mediterranean (Naturalis), Coris julis",
+       "url": "https://fishes-fnam.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=109594",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Mediterranean rainbow wrasse\", revision 1393635522",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1393635522",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves the Indo-Pacific search.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "a72027cd-b299-5ca7-ac75-0be7a69c355e",
+     "scientificName": "Decodon puellaris",
+     "commonName": "Red hogfish",
+     "request": "CX-008-R14",
+     "group": "B",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 18–275 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic Ocean. Reaches about 30 cm total length. Recorded at depths of 18–275 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Southeast Pacific. Recorded from 28 countries and territories.",
+       "to": "Atlantic Ocean. FAO areas: Western Central Atlantic. Recorded from 28 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "pacific",
+       "to": null
+      }
+     ],
+     "reason": "The source lists the Southeast Pacific. The guide gives southern Florida to northern South America; 335 of 336 record cells are in the western Atlantic and none in the Southeast Pacific.",
+     "sources": [
+      {
+       "citation": "Westneat in Carpenter (ed.) 2002, FAO Living Marine Resources of the Western Central Atlantic, vol. 3, p. 1721",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e41.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Decodon puellaris\", revision 1366545953",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1366545953",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves the Pacific Coast search.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "4f2f87f1-11d4-5d2c-8e62-c1d8cbbcaec5",
+     "scientificName": "Acanthurus guttatus",
+     "commonName": "Whitespotted surgeonfish",
+     "request": "CX-008-R20",
+     "group": "B",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 26 cm total length. Recorded at depths of 0–10 m.",
+       "to": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 26 cm total length. Recorded at depths of 0–10 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Western Central Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 40 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific."
+      },
+      {
+       "field": "subregions",
+       "from": "Western Central Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "western atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic entry is marked as introduced in the source. It rests on one sighting off Florida in 2003: the only Atlantic record cell.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Acanthurus guttatus\", revision 1386056241",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386056241",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves the Tropical Atlantic search.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "59e8568d-d79d-5206-92a6-89458dd0c5c2",
+     "scientificName": "Epinephelus itajara",
+     "commonName": "Atlantic goliath grouper",
+     "request": "CX-008-R23",
+     "group": "B",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Epinephelidae (groupers), recorded from the Atlantic and Pacific Oceans. Reaches about 250 cm total length. Recorded at depths of 0–100 m.",
+       "to": "A reef-associated fish of the family Epinephelidae (groupers), recorded from the Atlantic Ocean. Reaches about 250 cm total length. Recorded at depths of 0–100 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic and Pacific Oceans. FAO areas: Western Central Atlantic; Eastern Central Atlantic; Southwest Atlantic; Southeast Atlantic; Eastern Central Pacific; Southeast Pacific. Recorded from 56 countries and territories.",
+       "to": "Atlantic Ocean. FAO areas: Western Central Atlantic; Eastern Central Atlantic; Southwest Atlantic; Southeast Atlantic."
+      },
+      {
+       "field": "subregions",
+       "from": "Eastern Central Pacific",
+       "to": null
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Pacific",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "pacific",
+       "to": null
+      }
+     ],
+     "reason": "The Pacific fish is now a species of its own, Epinephelus quinquefasciatus. The 1993 FAO guide still joined them, with the Pacific name as a synonym.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Atlantic goliath grouper\", revision 1393679309",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1393679309",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Pacific goliath grouper\", revision 1392750369",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392750369",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Heemstra & Randall 1993, FAO Groupers of the World, p. 171",
+       "url": "https://www.fao.org/docrep/pdf/009/t0540e/t0540e25.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves the Pacific Coast search. The Pacific species is not in the catalogue.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "5444daae-f71a-5f48-a0f1-7264b6540c54",
+     "scientificName": "Amblypomacentrus clarus",
+     "commonName": "Banggai damselfish",
+     "request": "CX-008-R3",
+     "group": "C",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 2 spines, 12–2 soft rays.",
+       "to": "Anal fin: 2 spines."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 2 spines, 12–2 soft rays",
+       "to": "Anal fin: 2 spines"
+      }
+     ],
+     "reason": "A range cannot fall from 12 to 2. The number is taken out, not replaced; damselfishes have two anal spines.",
+     "sources": [
+      {
+       "citation": "Allen in Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 5, p. 3337, family Pomacentridae",
+       "url": "https://www.fao.org/docrep/pdf/009/y0770e/y0770e56.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "The range is impossible by itself. The original description was not read.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "A drawing can be held until the count is known."
+    },
+    {
+     "speciesID": "e06021d8-f9b4-5b87-a0bf-63ce2a3570df",
+     "scientificName": "Neopomacentrus anabatoides",
+     "commonName": "Silver demoiselle",
+     "request": "CX-008-R4",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 2 spines, 10–11 soft rays.",
+       "to": "Dorsal fin: 10–11 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 2 spines, 10–11 soft rays",
+       "to": "Dorsal fin: 10–11 soft rays"
+      }
+     ],
+     "reason": "The family key gives 12 to 15 dorsal spines (17 in one genus) and always two anal spines. Two dorsal spines cannot be right, so the number is withheld. The right one is not known.",
+     "sources": [
+      {
+       "citation": "Allen in Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 5, pp. 3337–3341, family Pomacentridae and key to its genera",
+       "url": "https://www.fao.org/docrep/pdf/009/y0770e/y0770e56.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the family key, which rules the number out. No page with this species' own count was found.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "bea3a66c-c1f0-5710-9ab8-362d9b10e16a",
+     "scientificName": "Parma oligolepis",
+     "commonName": "Big-scale parma",
+     "request": "CX-008-R4",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 2 spines, 17–20 soft rays.",
+       "to": "Dorsal fin: 17–20 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 2 spines, 17–20 soft rays",
+       "to": "Dorsal fin: 17–20 soft rays"
+      }
+     ],
+     "reason": "The family key gives 12 to 15 dorsal spines (17 in one genus) and always two anal spines. Two dorsal spines cannot be right, so the number is withheld. The right one is not known.",
+     "sources": [
+      {
+       "citation": "Allen in Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 5, pp. 3337–3341, family Pomacentridae and key to its genera",
+       "url": "https://www.fao.org/docrep/pdf/009/y0770e/y0770e56.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the family key, which rules the number out. No page with this species' own count was found.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "8ec65769-c2a0-571c-9e0f-a5d82cb98013",
+     "scientificName": "Pomacentrus opisthostigma",
+     "commonName": "Brown damsel",
+     "request": "CX-008-R5",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 14 spines.",
+       "to": null
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 14 spines",
+       "to": null
+      }
+     ],
+     "reason": "The family key gives 12 to 15 dorsal spines (17 in one genus) and always two anal spines. Fourteen anal spines cannot be right, so the count is withheld. It may be a count of rays.",
+     "sources": [
+      {
+       "citation": "Allen in Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 5, pp. 3337–3341, family Pomacentridae and key to its genera",
+       "url": "https://www.fao.org/docrep/pdf/009/y0770e/y0770e56.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the family key, which rules the number out. No page with this species' own count was found.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "65b348e5-a842-5aac-9335-e350434e279f",
+     "scientificName": "Pomacentrus spilotoceps",
+     "commonName": "Orange spotted damselfish",
+     "request": "CX-008-R6",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 8 spines, 14–15 soft rays.",
+       "to": "Dorsal fin: 14–15 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 8 spines, 14–15 soft rays",
+       "to": "Dorsal fin: 14–15 soft rays"
+      }
+     ],
+     "reason": "The family key gives 12 to 15 dorsal spines (17 in one genus) and always two anal spines. Eight dorsal spines cannot be right, so the number is withheld. The right one is not known.",
+     "sources": [
+      {
+       "citation": "Allen in Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 5, pp. 3337–3341, family Pomacentridae and key to its genera",
+       "url": "https://www.fao.org/docrep/pdf/009/y0770e/y0770e56.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the family key, which rules the number out. No page with this species' own count was found.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "80491e55-3f42-50be-b6ac-e5bc877ca41f",
+     "scientificName": "Epinephelus daemelii",
+     "commonName": "Saddletail grouper",
+     "request": "CX-008-R23",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Dorsal fin: 9 spines, 14 soft rays.",
+       "to": "Dorsal fin: 11 spines, 14 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Dorsal fin: 9 spines, 14 soft rays",
+       "to": "Dorsal fin: 11 spines, 14 soft rays"
+      }
+     ],
+     "reason": "The guide's account of the species gives XI spines and 14 rays.",
+     "sources": [
+      {
+       "citation": "Heemstra & Randall 1993, FAO Groupers of the World, Epinephelus daemelii",
+       "url": "https://www.fao.org/docrep/pdf/009/t0540e/t0540e21.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "98c8f995-c9ff-5841-bdca-365e9e98dbae",
+     "scientificName": "Lotilia graciliosa",
+     "commonName": "Whitecap goby",
+     "request": "CX-008-R26",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 1–9 spines, 9 soft rays.",
+       "to": "Anal fin: 1 spine, 9 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 1–9 spines, 9 soft rays",
+       "to": "Anal fin: 1 spine, 9 soft rays"
+      }
+     ],
+     "reason": "\"I,9\" had been read as a range. Gobies have one anal spine.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, family Gobiidae",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e24.pdf",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the family account. No person has checked it. The range question stays open.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only."
+    },
+    {
+     "speciesID": "68577542-cd39-5214-b2ad-bc521f5ef3be",
+     "scientificName": "Diproctacanthus xanthurus",
+     "commonName": "Yellowtail tubelip",
+     "request": "CX-008-R14",
+     "group": "E",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Black tail.",
+       "to": "Yellow tail."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Black tail",
+       "to": "Yellow tail"
+      },
+      {
+       "field": "appearanceVariants",
+       "id": "juvenile",
+       "key": "distinguishingFeatures",
+       "from": null,
+       "to": "Black tail"
+      },
+      {
+       "field": "appearanceVariants",
+       "id": "juvenile",
+       "key": "description",
+       "from": "Juvenile: black; stripes; black stripes.",
+       "to": "Juvenile: black; stripes; black stripes; black tail."
+      }
+     ],
+     "reason": "The tail is bright yellow in adults and black in the young. The record gave the young fish's tail to all.",
+     "sources": [
+      {
+       "citation": "Carpenter & Niem (eds) 2001, FAO Living Marine Resources of the Western Central Pacific, vol. 6, p. 3430",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e06.pdf",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Bray, Fishes of Australia, Diproctacanthus xanthurus",
+       "url": "https://fishesofaustralia.net.au/home/species/227",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Yellow tail\" now fits the adult, and \"black tail\" the young.",
+     "illustrationImpact": "An adult is drawn with a yellow tail."
+    },
+    {
+     "speciesID": "dd55dd5f-8a17-5291-aeac-6118b9d7b167",
+     "scientificName": "Chaetodontoplus conspicillatus",
+     "commonName": "Conspicuous angelfish",
+     "request": "CX-008-R11",
+     "group": "E",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Yellow pectoral fins and tail.",
+       "to": "Pectoral fins and tail yellow at the base."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Yellow pectoral fins and tail",
+       "to": "Pectoral fins and tail yellow at the base"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Black pectoral fins and tail.",
+       "to": "Outer half of the pectoral fins and tail black."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Black pectoral fins and tail",
+       "to": "Outer half of the pectoral fins and tail black"
+      }
+     ],
+     "reason": "Both colours are right: each has its own part of the fin.",
+     "sources": [
+      {
+       "citation": "Bray, Fishes of Australia, Chaetodontoplus conspicillatus",
+       "url": "https://fishesofaustralia.net.au/home/species/645",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None expected: both colours still fit.",
+     "illustrationImpact": "Says which half of the fins and tail is black."
+    },
+    {
+     "speciesID": "29dae23e-479e-54b6-90d8-3fee3c59f28b",
+     "scientificName": "Centropyge colini",
+     "commonName": "Cocos-Keeling angelfish",
+     "request": "CX-008-R10",
+     "group": "E",
+     "changes": [
+      {
+       "field": "colors",
+       "from": null,
+       "to": "blue"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Colours: yellow.",
+       "to": "Colours: blue and yellow."
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": null,
+       "to": "Broad purplish-blue patch on the back and dorsal fin."
+      }
+     ],
+     "reason": "The record gave only yellow. Both descriptions give a broad blue to purple patch along the back and dorsal fin.",
+     "sources": [
+      {
+       "citation": "Bray, Fishes of Australia, Centropyge colini",
+       "url": "https://fishesofaustralia.net.au/home/species/4836",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "Wikipedia, \"Cocos-Keeling angelfish\", revision 1355342167",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1355342167",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Yellow and blue\" now fits this fish.",
+     "illustrationImpact": "Says where the blue is."
+    },
+    {
+     "speciesID": "da2e4523-5cb9-5ab7-808e-2e5f625dfcf0",
+     "scientificName": "Halichoeres nebulosus",
+     "commonName": "Nebulous wrasse",
+     "request": "CX-008-R15",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 12 cm total length. Recorded at depths of 1–40 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 12 cm total length. Recorded at depths of 1–40 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 35 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 35 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Nebulous wrasse\", revision 1314894631",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1314894631",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "20d7d30e-adce-57c6-8896-145b80e9d70e",
+     "scientificName": "Labroides dimidiatus",
+     "commonName": "Bluestreak cleaner wrasse",
+     "request": "CX-008-R16",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 0–100 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 0–100 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 68 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 68 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Bluestreak cleaner wrasse\", revision 1391098062",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391098062",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "a122c2be-356d-5d2e-a69f-80f4a7711e12",
+     "scientificName": "Stethojulis interrupta",
+     "commonName": "Cutribbon wrasse",
+     "request": "CX-008-R19",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 15.6 cm total length.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 15.6 cm total length."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 28 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 28 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Stethojulis\", revision 1366829234",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1366829234",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "eef40f00-da28-5fbe-bbd5-2920d40fe066",
+     "scientificName": "Stethojulis strigiventer",
+     "commonName": "Three-ribbon wrasse",
+     "request": "CX-008-R19",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 15 cm total length. Recorded at depths of 2–15 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 15 cm total length. Recorded at depths of 2–15 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 33 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 33 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Stethojulis strigiventer\", revision 1355373055",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1355373055",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "280a3c60-b127-5895-8ed1-bbda6f8713ca",
+     "scientificName": "Thalassoma amblycephalum",
+     "commonName": "Blunthead wrasse",
+     "request": "CX-008-R19",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 16.5 cm standard length. Recorded at depths of 0–15 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 16.5 cm standard length. Recorded at depths of 0–15 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 50 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 50 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Thalassoma amblycephalum\", revision 1349059845",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1349059845",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "c56fde9c-d351-53c6-96de-9d2357b1ca21",
+     "scientificName": "Thalassoma hardwicke",
+     "commonName": "Sixbar wrasse",
+     "request": "CX-008-R20",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 25 cm total length. Recorded at depths of 0–15 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 25 cm total length. Recorded at depths of 0–15 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 49 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 49 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Sixbar wrasse\", revision 1330297526",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1330297526",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "cb635aff-baf7-5198-a150-feb4f04f904d",
+     "scientificName": "Thalassoma lunare",
+     "commonName": "Moon wrasse",
+     "request": "CX-008-R20",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 1–20 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 1–20 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Moon wrasse\", revision 1387346646",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387346646",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "ee2d8a18-3c74-513d-97ab-1e0c9f1dc7d1",
+     "scientificName": "Thalassoma quinquevittatum",
+     "commonName": "Fivestripe wrasse",
+     "request": "CX-008-R20",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 17 cm total length. Recorded at depths of 0–40 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 17 cm total length. Recorded at depths of 0–40 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 38 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 38 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Fivestripe wrasse\", revision 1362494794",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1362494794",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "940cb829-1442-51ac-bc1c-a79c21d4aa4a",
+     "scientificName": "Thalassoma trilobatum",
+     "commonName": "Christmas wrasse",
+     "request": "CX-008-R20",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–10 m.",
+       "to": "A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–10 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Christmas wrasse\", revision 1355311155",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1355311155",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "5e247efe-3b89-56a7-81be-13dd291ad573",
+     "scientificName": "Acanthurus dussumieri",
+     "commonName": "Eyestripe surgeonfish",
+     "request": "CX-008-R20",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 54 cm total length. Recorded at depths of 4–131 m.",
+       "to": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 54 cm total length. Recorded at depths of 4–131 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 46 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Acanthurus dussumieri\", revision 1338076457",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1338076457",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "b6e817e3-7c9c-51ed-a8ce-192bc9adb7d6",
+     "scientificName": "Acanthurus nigrofuscus",
+     "commonName": "Brown surgeonfish",
+     "request": "CX-008-R21",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 21 cm total length. Recorded at depths of 0–25 m.",
+       "to": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 21 cm total length. Recorded at depths of 0–25 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 60 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Acanthurus nigrofuscus\", revision 1387006846",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387006846",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    },
+    {
+     "speciesID": "2ac7a63e-58ee-5e5b-a222-40e638be8fc6",
+     "scientificName": "Acanthurus triostegus",
+     "commonName": "Convict surgeonfish",
+     "request": "CX-008-R21",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 27 cm total length. Recorded at depths of 0–90 m.",
+       "to": "A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 27 cm total length. Recorded at depths of 0–90 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific; Southeast Pacific. Recorded from 79 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific; Southeast Pacific. Recorded from 79 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The article gives the Indian and Pacific Oceans, and no record cell lies on the Atlantic coast of southern Africa.",
+     "sources": [
+      {
+       "citation": "Wikipedia, \"Acanthurus triostegus\", revision 1387139851",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387139851",
+       "accessedDate": "2026-12-29"
+      },
+      {
+       "citation": "OBIS speciesgrids, snapshot 2026-10-14 (record cells of about 10 km)",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-29"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: no regional search uses that area.",
+     "illustrationImpact": "None."
+    }
+   ],
+   "open": [
+    {
+     "speciesID": "016e4ddd-9c9e-596e-9595-7a09c74b0add",
+     "scientificName": "Labropsis polynesica",
+     "commonName": "Labropsis polynesica",
+     "request": "CX-008-R17",
+     "group": "D",
+     "disposition": "held",
+     "reason": "Two anal spines is right: the FAO key gives II for Labropsis. \"8–10\" dorsal spines is not impossible, and no description with the count could be opened (Randall 1981)."
+    },
+    {
+     "speciesID": "40eaa39d-4c1d-597c-8f83-ebbe77e1a793",
+     "scientificName": "Leptoscarus vaigiensis",
+     "commonName": "Marbled parrotfish",
+     "request": "CX-008-R17",
+     "group": "F",
+     "disposition": "held",
+     "reason": "Sources disagree. The article read gives the Southeast Atlantic as part of its range, but no record cell lies there. It stays until a regional source settles it."
+    },
+    {
+     "speciesID": "6b5dc148-c044-52f4-b968-0589ce0cde6a",
+     "scientificName": "Thalassoma purpureum",
+     "commonName": "Surge wrasse",
+     "request": "CX-008-R20",
+     "group": "F",
+     "disposition": "held",
+     "reason": "Sources disagree. The article read gives the Southeast Atlantic as part of its range, but no record cell lies there. It stays until a regional source settles it."
+    },
+    {
+     "speciesID": "6de2af00-8cfb-5f30-9636-c8e771d1d1ae",
+     "scientificName": "Neopomacentrus cyanomos",
+     "commonName": "Regal demoiselle",
+     "request": "CX-008-R4",
+     "group": "E",
+     "disposition": "held",
+     "reason": "The page read names no colour for the tail by place or form."
+    },
+    {
+     "speciesID": "9dd85b0c-3361-59b4-a87d-45b8ac6db4c5",
+     "scientificName": "Centropyge fisheri",
+     "commonName": "Orange angelfish",
+     "request": "CX-008-R11",
+     "group": "E",
+     "disposition": "held",
+     "reason": "The page read says the colour varies, with a whitish to pale yellow tail in Australia. No source read says where the blue or orange tail belongs."
+    },
+    {
+     "speciesID": "82b40c2d-3b7f-5202-b895-766a32fdc8f6",
+     "scientificName": "Halichoeres socialis",
+     "commonName": "Halichoeres socialis",
+     "request": "CX-008-R15",
+     "group": "E",
+     "disposition": "held",
+     "reason": "The article read does not describe the tail."
+    },
+    {
+     "speciesID": "3f6d6327-2c2f-5c06-971c-9e8d1b36653b",
+     "scientificName": "Haemulon aurolineatum",
+     "commonName": "Tomtate grunt",
+     "request": "CX-008-R2",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "30d4a8c3-aff3-583f-b08b-82d27d2a1c1b",
+     "scientificName": "Squalus acanthias",
+     "commonName": "Piked dogfish",
+     "request": "CX-008-R7",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "e0044d03-18e7-502e-96ca-c3b9a9130ac1",
+     "scientificName": "Leucoraja naevus",
+     "commonName": "Cuckoo ray",
+     "request": "CX-008-R8",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "3c06e2e3-3eba-5a31-9dc0-11a58960837b",
+     "scientificName": "Raja clavata",
+     "commonName": "Thornback ray",
+     "request": "CX-008-R8",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "49f72321-adce-572e-a0ea-7b739e1acaaf",
+     "scientificName": "Zearaja chilensis",
+     "commonName": "Yellownose skate",
+     "request": "CX-008-R8",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "3012a742-eeef-5592-bf7b-9cbc917b1359",
+     "scientificName": "Chaetodon humeralis",
+     "commonName": "Threebanded butterflyfish",
+     "request": "CX-008-R9",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "d4efa718-46af-55b9-803c-bb10f4a41f4e",
+     "scientificName": "Centropyge ferrugata",
+     "commonName": "Rusty angelfish",
+     "request": "CX-008-R10",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "b6e817e3-7c9c-51ed-a8ce-192bc9adb7d6",
+     "scientificName": "Acanthurus nigrofuscus",
+     "commonName": "Brown surgeonfish",
+     "request": "CX-008-R21",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "77f1f434-bbaa-5d3a-99f4-c9ac966793ce",
+     "scientificName": "Epinephelus morio",
+     "commonName": "Red grouper",
+     "request": "CX-008-R24",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "b93fec92-c684-5fbd-882a-4f604910e356",
+     "scientificName": "Hippocampus capensis",
+     "commonName": "Knysna seahorse",
+     "request": "CX-008-R27",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "811f5efd-ae52-5ea7-998b-2fc75c21cebf",
+     "scientificName": "Hippocampus erectus",
+     "commonName": "Lined seahorse",
+     "request": "CX-008-R27",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "118aa939-29b8-5c54-ae38-3cd431bd8320",
+     "scientificName": "Hippocampus guttulatus",
+     "commonName": "Long-snouted seahorse",
+     "request": "CX-008-R28",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "11ae4b08-c8b2-540e-9dff-fd23456c13b8",
+     "scientificName": "Hippocampus ingens",
+     "commonName": "Pacific seahorse",
+     "request": "CX-008-R28",
+     "group": "G",
+     "disposition": "held",
+     "reason": "The photo stays unused. No photo is in the app, and the record itself is not in question."
+    },
+    {
+     "speciesID": "fa543287-dce6-5618-b388-490e1d1ddeed",
+     "scientificName": "Lutjanus boutton",
+     "commonName": "Moluccan snapper",
+     "request": "CX-008-R25",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: the record says \"truncate\", and the search sets that word aside for every species (D-CC-46)."
+    },
+    {
+     "speciesID": "b7e2a91e-a4a7-5e45-a4ef-e54b9cd2fa3b",
+     "scientificName": "Lutjanus coeruleolineatus",
+     "commonName": "Blueline snapper",
+     "request": "CX-008-R25",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: the record says \"truncate\", and the search sets that word aside for every species (D-CC-46)."
+    },
+    {
+     "speciesID": "038b7c99-b641-5d4b-bb66-3e26b3b1a2c7",
+     "scientificName": "Lutjanus dodecacanthoides",
+     "commonName": "Sunbeam snapper",
+     "request": "CX-008-R25",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: the record says \"truncate\", and the search sets that word aside for every species (D-CC-46)."
+    },
+    {
+     "speciesID": "1e47ce96-2cae-52ff-b122-eace100e73a2",
+     "scientificName": "Lutjanus ehrenbergii",
+     "commonName": "Blackspot snapper",
+     "request": "CX-008-R25",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: the record says \"truncate\", and the search sets that word aside for every species (D-CC-46)."
+    },
+    {
+     "speciesID": "8efd4937-5f3b-515e-8ea1-947d1be5862c",
+     "scientificName": "Lutjanus quinquelineatus",
+     "commonName": "Five-lined snapper",
+     "request": "CX-008-R25",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: the record says \"truncate\", and the search sets that word aside for every species (D-CC-46)."
+    },
+    {
+     "speciesID": "fc757c5c-b5ef-5874-9a48-e57b55f73e55",
+     "scientificName": "Bodianus parrae",
+     "commonName": "Creole wrasse",
+     "request": "CX-008-R12",
+     "group": "H",
+     "disposition": "closed",
+     "reason": "Confirmed: \"Clepticus parrae\" is among its other names, and either name finds it."
+    }
+   ]
+  },
+  {
+   "id": "CC-007I.1",
+   "date": "2026-12-30",
+   "authorisedBy": "Bryce",
+   "authorisation": "Pass CC-007I.1, sections 3C and 13 (D-CC-80): corrections that are objectively verified and unambiguous. Disputed or uncertain ones wait for the owner.",
+   "corrections": [
+    {
+     "speciesID": "7278b4a1-f9ff-5272-bcf4-a17a5e003cdc",
+     "scientificName": "Konosirus punctatus",
+     "commonName": "Dotted gizzard shad",
+     "request": "CX-008-R36",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 192–27 soft rays.",
+       "to": "Anal fin: 19–27 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 192–27 soft rays",
+       "to": "Anal fin: 19–27 soft rays"
+      }
+     ],
+     "reason": "A stray digit: 192 cannot be the lower end of a range that stops at 27. The guide gives 19 to 27 rays.",
+     "sources": [
+      {
+       "citation": "FAO Species Catalogue Vol. 7, Clupeoid fishes, Konosirus",
+       "url": "https://www.fao.org/docrep/pdf/009/ac482e/ac482e31.pdf",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only.",
+     "concern": "Impossible anal range 192–27. Check transcription and dorsal formula.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "15a3874b-29ad-5a55-a3eb-754a79391de6",
+     "scientificName": "Doboatherina duodecimalis",
+     "commonName": "Tropical silverside",
+     "request": "CX-008-R30",
+     "group": "A",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": "Anal fin: 11–14 spines.",
+       "to": "Anal fin: 1 spines, 11–14 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Anal fin: 11–14 spines",
+       "to": "Anal fin: 1 spines, 11–14 soft rays"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Black tail.",
+       "to": "Black margins on the tail."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": "Black tail",
+       "to": "Black margins on the tail"
+      }
+     ],
+     "reason": "The rays stood in the column for spines: silversides have one weak anal spine, and the guide gives this one I spine and 12 or 13 rays. The source text blackens only the rear edge of the tail, not the tail.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Atherinidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e06.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "FishBase v26.06, morphology table, Doboatherina duodecimalis (the pinned copy)",
+       "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=1302",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "It no longer answers \"black tail\".",
+     "illustrationImpact": "A drawing needs a clear tail with a dark rear edge, and one weak spine before the anal rays.",
+     "concern": "Anal count entered as 11–14 spines. Verify rays and black tail.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "c7d77e9a-9578-589b-bf4b-22be6121e46b",
+     "scientificName": "Rhinecanthus lunula",
+     "commonName": "Halfmoon picassofish",
+     "request": "CX-008-R31",
+     "group": "A",
+     "changes": [
+      {
+       "field": "tailShape",
+       "from": "lunate",
+       "to": null
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: lunate.",
+       "to": "Black crescent on the tail."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": null,
+       "to": "Black crescent on the tail"
+      }
+     ],
+     "reason": "The source says \"caudal fin with black crescent\": a mark on the tail. It was read as a crescent-shaped tail. The guide's key uses the same mark to tell this species apart.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 6, Balistidae",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e54.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "FishBase v26.06, morphology table, Rhinecanthus lunula (the pinned copy)",
+       "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=13774",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "It no longer answers \"crescent-shaped tail\". The black crescent can be found.",
+     "illustrationImpact": "A drawing needs a black crescent on the tail, not a crescent-shaped tail.",
+     "concern": "Lunate entry uncertain against short yellow caudal fan. Verify counts.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "c51a3ea1-4c82-58da-8fcf-b0fde5a62fa3",
+     "scientificName": "Caranx melampygus",
+     "commonName": "Bluefin trevally",
+     "request": "CX-008-R32",
+     "group": "C",
+     "changes": [
+      {
+       "field": "tailShape",
+       "from": "truncate",
+       "to": "forked"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: truncate.",
+       "to": "Tail: forked."
+      }
+     ],
+     "reason": "The source table says \"more or less truncate\". The guide gives every jack and trevally a forked tail, and it covers this species.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Carangidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e51.pdf",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Forked tail\" now fits. The old word was set aside for every species, so nobody was misled.",
+     "illustrationImpact": "A drawing needs a forked tail.",
+     "concern": "Distant reef lacks clear subject. Truncate tail record needs review.",
+     "evidence": "Medium: the guide states it for the family"
+    },
+    {
+     "speciesID": "525bf47e-3fe8-5954-b354-b608a7bad062",
+     "scientificName": "Gnathanodon speciosus",
+     "commonName": "Golden trevally",
+     "request": "CX-008-R33",
+     "group": "C",
+     "changes": [
+      {
+       "field": "tailShape",
+       "from": "truncate",
+       "to": "forked"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: truncate.",
+       "to": "Tail: forked."
+      }
+     ],
+     "reason": "The source table says \"more or less truncate\". The guide gives every jack and trevally a forked tail, and it covers this species.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Carangidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e51.pdf",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Forked tail\" now fits. The old word was set aside for every species, so nobody was misled.",
+     "illustrationImpact": "A drawing needs a forked tail.",
+     "concern": "Diver dominates with tiny barred juveniles. Verify adult fork versus truncate entry.",
+     "evidence": "Medium: the guide states it for the family"
+    },
+    {
+     "speciesID": "6d1342dd-fd9a-5cc2-bbba-a7637b571fb7",
+     "scientificName": "Atherinomorus endrachtensis",
+     "commonName": "Eendracht Land silverside",
+     "request": "CX-008-R30",
+     "group": "C",
+     "changes": [
+      {
+       "field": "tailShape",
+       "from": "truncate",
+       "to": "forked"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: truncate.",
+       "to": "Tail: forked."
+      }
+     ],
+     "reason": "The source table says \"more or less truncate\". The guide gives every silverside a moderately forked tail, and it covers this species.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Atherinidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e06.pdf",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Forked tail\" now fits. The old word was set aside for every species, so nobody was misled.",
+     "illustrationImpact": "A drawing needs a moderately forked tail.",
+     "concern": "Hand obscures underside and caudal shape appears forked versus truncate record.",
+     "evidence": "Medium: the guide states it for the family"
+    },
+    {
+     "speciesID": "f395a51b-705d-5a46-958f-ebf3c56bcb8a",
+     "scientificName": "Atherinomorus lacunosus",
+     "commonName": "Hardyhead silverside",
+     "request": "CX-008-R30",
+     "group": "C",
+     "changes": [
+      {
+       "field": "tailShape",
+       "from": "truncate",
+       "to": "forked"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": "Tail: truncate.",
+       "to": "Tail: forked."
+      }
+     ],
+     "reason": "The source table says \"more or less truncate\". The guide gives every silverside a moderately forked tail, and it covers this species.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Atherinidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e06.pdf",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "\"Forked tail\" now fits. The old word was set aside for every species, so nobody was misled.",
+     "illustrationImpact": "A drawing needs a moderately forked tail.",
+     "concern": "Tail appears forked despite truncate entry. Verify caudal morphology.",
+     "evidence": "Medium: the guide states it for the family"
+    },
+    {
+     "speciesID": "f632fa7a-877f-582d-9cab-839181656efd",
+     "scientificName": "Caranx papuensis",
+     "commonName": "Brassy trevally",
+     "request": "CX-008-R33",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 88 cm total length. Recorded at depths of 1–50 m.",
+       "to": "A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Indian and Pacific Oceans. Reaches about 88 cm total length. Recorded at depths of 1–50 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 32 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific. Recorded from 32 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The guide gives the Indian and Pacific Oceans. The one record cell outside them lies on land in Libya.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Carangidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e54.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "OBIS and GBIF species grids, 2026-10-14",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves a search limited to the Atlantic.",
+     "illustrationImpact": "None.",
+     "concern": "Murky profile masks cheek and brass spotting. Confirm Atlantic range.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "1ed69ae9-7908-5c6c-a862-fb0c44624635",
+     "scientificName": "Scomberoides commersonnianus",
+     "commonName": "Talang queenfish",
+     "request": "CX-008-R34",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 120 cm total length.",
+       "to": "A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Indian and Pacific Oceans. Reaches about 120 cm total length."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 46 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Southwest Pacific. Recorded from 46 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. The guide gives the Indian and Pacific Oceans. The one record cell outside them has no real position (0° N, 0° E).",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 4, Carangidae",
+       "url": "https://www.fao.org/docrep/pdf/009/x2400e/x2400e55.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "Wikipedia, \"Scomberoides commersonnianus\", revision 1388172206",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388172206",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "OBIS and GBIF species grids, 2026-10-14",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves a search limited to the Atlantic.",
+     "illustrationImpact": "None.",
+     "concern": "Please confirm Atlantic occurrence in export. Draft remains under review.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "dcede37f-54e9-5e70-86ec-89419fea87e9",
+     "scientificName": "Rhinecanthus rectangulus",
+     "commonName": "Wedgetail triggerfish",
+     "request": "CX-008-R31",
+     "group": "F",
+     "changes": [
+      {
+       "field": "summary",
+       "from": "A reef-associated fish of the family Balistidae (triggerfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–20 m.",
+       "to": "A reef-associated fish of the family Balistidae (triggerfishes), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–20 m."
+      },
+      {
+       "field": "geographicRange",
+       "from": "Atlantic, Indian and Pacific Oceans. FAO areas: Southeast Atlantic; Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 48 countries and territories.",
+       "to": "Indian and Pacific Oceans. FAO areas: Western Indian Ocean; Eastern Indian Ocean; Northwest Pacific; Western Central Pacific; Eastern Central Pacific; Southwest Pacific. Recorded from 48 countries and territories."
+      },
+      {
+       "field": "subregions",
+       "from": "Southeast Atlantic",
+       "to": null
+      },
+      {
+       "field": "regions",
+       "from": "atlantic",
+       "to": null
+      }
+     ],
+     "reason": "The Atlantic rested only on a listing for the Southeast Atlantic, by way of South Africa. Two guides give the Indian and Pacific Oceans, and none of 1,374 record cells is in the Atlantic.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Pacific Vol. 6, Balistidae",
+       "url": "https://www.fao.org/docrep/pdf/009/y0870e/y0870e56.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "Fishes of Australia, Rhinecanthus rectangulus",
+       "url": "https://fishesofaustralia.net.au/home/species/770",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "OBIS and GBIF species grids, 2026-10-14",
+       "url": "https://github.com/iobis/speciesgrids",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "Leaves a search limited to the Atlantic.",
+     "illustrationImpact": "None.",
+     "concern": "Hand covers head and dorsal trigger. Check geographic range.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "66d32ba5-31c6-5324-90b6-68ae20c96326",
+     "scientificName": "Cirrhitus rivulatus",
+     "commonName": "Giant hawkfish",
+     "request": "CX-008-R35",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": null,
+       "to": "Dorsal fin: 10 spines, 11–12 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": null,
+       "to": "Dorsal fin: 10 spines, 11–12 soft rays"
+      },
+      {
+       "field": "distinguishingFeatures",
+       "from": null,
+       "to": "Anal fin: 3 spines, 5–7 soft rays."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": null,
+       "to": "Anal fin: 3 spines, 5–7 soft rays"
+      }
+     ],
+     "reason": "The counts were missing. The source text gives the dorsal fin in words, \"10 thick spines and 11 to 12 soft rays\", and its number columns are empty. The article gives the same, and the anal fin.",
+     "sources": [
+      {
+       "citation": "FishBase v26.06, morphology table, Cirrhitus rivulatus (the pinned copy)",
+       "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=6408",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "Wikipedia, \"Giant hawkfish\", revision 1387043889",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387043889",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None: the search does not compare spine and ray counts.",
+     "illustrationImpact": "Fin detail only.",
+     "concern": "Distant fish beside reef unresolved. No counts provided.",
+     "evidence": "High"
+    },
+    {
+     "speciesID": "ded990cc-3044-5f31-98d4-d388267b0167",
+     "scientificName": "Melichthys niger",
+     "commonName": "Black triggerfish",
+     "request": "CX-008-R31",
+     "group": "D",
+     "changes": [
+      {
+       "field": "distinguishingFeatures",
+       "from": null,
+       "to": "Tail corners slightly longer."
+      },
+      {
+       "field": "finAndSpineClues",
+       "from": null,
+       "to": "Tail corners slightly longer"
+      }
+     ],
+     "reason": "\"Rounded\" is one end of what the source says: \"slightly rounded to double emarginate\". The guide adds that the rays at the top and bottom of the tail are slightly longer.",
+     "sources": [
+      {
+       "citation": "FAO Living Marine Resources of the Western Central Atlantic Vol. 3, Balistidae",
+       "url": "https://www.fao.org/docrep/pdf/009/y4162e/y4162e67.pdf",
+       "accessedDate": "2026-12-30"
+      },
+      {
+       "citation": "FishBase v26.06, morphology table, Melichthys niger (the pinned copy)",
+       "url": "https://www.fishbase.se/summary/SpeciesSummary.php?ID=966",
+       "accessedDate": "2026-12-30"
+      }
+     ],
+     "verification": "An agent read the passage in the source named. No person has checked it.",
+     "searchImpact": "None expected: \"rounded\" still fits.",
+     "illustrationImpact": "A drawing needs slightly longer tail corners.",
+     "concern": "Recorded rounded tail conflicts with extended pointed corners. Hand obscures head markings.",
+     "evidence": "High"
+    }
+   ],
+   "open": [
+    {
+     "speciesID": "29cd49e9-f13a-57cc-be48-154373cf038f",
+     "scientificName": "Acanthistius patachonicus",
+     "commonName": "Patagonian grouper",
+     "request": "CX-008-R29",
+     "group": "D",
+     "disposition": "held",
+     "reason": "Two anal spines would be odd for this family, which has three, but no source for this species was reachable. The rounded tail and the bands are as the source says. Next source: the revision of Acanthistius from Argentina, or the FAO guide to the Southwest Atlantic.",
+     "concern": "Overlapping frontal fish. Check reported two anal spines and side pattern against specimen records.",
+     "evidence": "Not enough"
+    },
+    {
+     "speciesID": "3e59a514-58ae-5608-b5e3-ae0332061696",
+     "scientificName": "Aepysomanthias randalli",
+     "commonName": "Aepysomanthias randalli",
+     "request": "CX-008-R29",
+     "group": "D",
+     "disposition": "held",
+     "reason": "The source holds only \"17 soft rays\"; the spine count is missing, not zero. Next source: the original description of the genus.",
+     "concern": "Spiny dorsal visible but catalogue lists only soft rays. Verify anterior dorsal formula.",
+     "evidence": "Not enough"
+    },
+    {
+     "speciesID": "1b18cde6-8227-5ae4-8559-385d09a12a7b",
+     "scientificName": "Nemanthias ignitus",
+     "commonName": "Flame anthias",
+     "request": "CX-008-R30",
+     "group": "E",
+     "disposition": "held",
+     "reason": "Sources disagree. FishBase: yellow tail with a broad pinkish streak along each edge. Wikipedia: orange at the base, redder on the lobes. It may be sex or place. Next source: Randall and Lubbock 1981, or a labelled series of photos of both sexes.",
+     "concern": "Photographed orange-red tail conflicts with recorded yellow. Verify phase.",
+     "evidence": "Sources disagree"
+    },
+    {
+     "speciesID": "f372d8a6-0ed8-5078-9e67-9547cb3a754c",
+     "scientificName": "Pseudanthias flavicauda",
+     "commonName": "Yellowtail anthias",
+     "request": "CX-008-R30",
+     "group": "E",
+     "disposition": "closed",
+     "reason": "Confirmed: the source says \"deeply emarginate to lunate\", so deep lobes fit the record.",
+     "concern": "Forked yellow lobes appear deeper than recorded emarginate tail. Check sex and identification.",
+     "evidence": "Sources agree"
+    },
+    {
+     "speciesID": "fd845ad9-7f82-57de-8af0-f553b7ed0f70",
+     "scientificName": "Xanthichthys auromarginatus",
+     "commonName": "Gilded triggerfish",
+     "request": "CX-008-R31",
+     "group": "D",
+     "disposition": "held",
+     "reason": "The source says \"rounded to truncate, emarginate, and slightly double emarginate\", so a slightly hollow tail fits too. It does not say which form adults have. Next source: Randall, Matsuura and Zama 1978.",
+     "concern": "Yellow-edged tail appears concave versus rounded record. Check male phase.",
+     "evidence": "Not enough"
+    },
+    {
+     "speciesID": "960d211b-31e9-5ec3-9d6e-764f2eca50c1",
+     "scientificName": "Rhinecanthus aculeatus",
+     "commonName": "White-banded triggerfish",
+     "request": "CX-008-R31",
+     "group": "F",
+     "disposition": "held",
+     "reason": "Sources disagree. Two guides give only the Indian and Pacific Oceans. FishBase lists it as native to the eastern Atlantic, and one old record cell lies off Angola. Next source: the FAO guide to the Eastern Central Atlantic, Vol. 4, triggerfishes.",
+     "concern": "Oblique foreshortening masks tail bands and eye stripe. Verify range.",
+     "evidence": "Sources disagree"
+    },
+    {
+     "speciesID": "d3161056-da41-5120-b96e-01c0cb4cbec0",
+     "scientificName": "Caranx heberi",
+     "commonName": "Blacktip trevally",
+     "request": "CX-008-R32",
+     "group": "F",
+     "disposition": "held",
+     "reason": "The guide and Wikipedia (revision 1366881886) give only the Indian and western Pacific Oceans, but two record cells from 1993 lie at Cape Town, on the edge of the Atlantic area. Next source: the museum entries behind those records.",
+     "concern": "Distant fish lack resolved black fin tips. Check Atlantic range.",
+     "evidence": "Sources disagree"
+    },
+    {
+     "speciesID": "d7b91b5f-e72a-5c06-b5d7-9570898e52c9",
+     "scientificName": "Seriola peruana",
+     "commonName": "Fortune jack",
+     "request": "CX-008-R34",
+     "group": "E",
+     "disposition": "held",
+     "reason": "The yellowish fins are as the source says, for living fish. The spine and ray counts are missing. Next source: the FAO guide to the Eastern Central Pacific, Vol. 2, Carangidae.",
+     "concern": "Red brown preserved appearance conflicts with yellow fins. Verify live colours and counts.",
+     "evidence": "Not enough"
+    },
+    {
+     "speciesID": "b01bf994-2a95-5c27-b97f-4916166ff37a",
+     "scientificName": "Trachinotus ovatus",
+     "commonName": "Pompano",
+     "request": "CX-008-R34",
+     "group": "F",
+     "disposition": "held",
+     "reason": "The source's own text gives the eastern Atlantic and the Mediterranean, yet it lists the western Atlantic and northwest Pacific as native. Records exist in both; those off China may use this name for another pompano. Next source: the Carangidae pages of the FAO guides to the Western Central Atlantic and Eastern Central Atlantic.",
+     "concern": "Green haze hides flank spots and mouth. Confirm range.",
+     "evidence": "Sources disagree"
+    },
+    {
+     "speciesID": "cd0c51f1-b075-5b35-a11e-605c5f4b339f",
+     "scientificName": "Chanos chanos",
+     "commonName": "Milkfish",
+     "request": "CX-008-R35",
+     "group": "D",
+     "disposition": "closed",
+     "reason": "Confirmed: Fishes of Australia gives the same formula, dorsal II, 13–17 and anal II, 8–10.",
+     "concern": "Overexposure masks dorsal. Check reported spines against milkfish formula.",
+     "evidence": "Sources agree"
+    },
+    {
+     "speciesID": "00000000-0000-0000-0000-000000000003",
+     "scientificName": "Acanthurus coeruleus",
+     "commonName": "Atlantic Blue Tang",
+     "request": "CX-008-R29",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Yellow juvenile appearance conflicts with adult blue target. Source adult phase.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "18a2db4b-5edb-552b-98e3-fb681516609c",
+     "scientificName": "Anomalops katoptron",
+     "commonName": "Splitfin flashlightfish",
+     "request": "CX-008-R29",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "School of pale red-striped fish does not establish dark flashlightfish with subocular organ. Verify identification.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "f5844c7b-7ae4-5711-8628-fcf3c77c3f08",
+     "scientificName": "Caprodon longimanus",
+     "commonName": "Pink maomao",
+     "request": "CX-008-R29",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Yellow and magenta blotched individual. Confirm phase and attribution against identified adult pink maomao.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "8e7606d3-7c68-5884-af54-06f6f2cf81c6",
+     "scientificName": "Luzonichthys whitleyi",
+     "commonName": "Whitley's splitfin",
+     "request": "CX-008-R30",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Reef closeup lacks identifiable splitfin profile. Check association.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "e1b498e9-8539-5b26-85de-85e80c14dacc",
+     "scientificName": "Balistes vetula",
+     "commonName": "Queen triggerfish",
+     "request": "CX-008-R31",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Ray dominates scene and fish in silhouette. Need diagnostic lateral adult.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "f6347a87-8da0-5dde-9e5d-9f981fb1788d",
+     "scientificName": "Bothus ocellatus",
+     "commonName": "Eyed flounder",
+     "request": "CX-008-R32",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Transparent early stage unsuitable for settled adult.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "7c387f52-59fe-51a4-8e8a-e454981839fb",
+     "scientificName": "Alepes djedaba",
+     "commonName": "Shrimp scad",
+     "request": "CX-008-R32",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Jellyfish dominates. Need diagnostic adult scad profile.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "98dbd785-4425-595d-a621-a263285036fd",
+     "scientificName": "Decapterus macarellus",
+     "commonName": "Mackerel scad",
+     "request": "CX-008-R33",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Shark dominates. Need isolated scad with clear finlets.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "02205eb9-4a5a-5766-984f-ba405e0de1c1",
+     "scientificName": "Pseudocaranx dentex",
+     "commonName": "White trevally",
+     "request": "CX-008-R33",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "School with strong yellow stripes. Verify identity and phase against adult white trevally.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "544e20e5-ad41-5484-85ae-95251f22e8ee",
+     "scientificName": "Trachinotus falcatus",
+     "commonName": "Permit",
+     "request": "CX-008-R34",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Tiny early stage. Need adult body and fin colour.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "4de025e2-ac57-5fe9-a161-40e8e169ff08",
+     "scientificName": "Turrum coeruleopinnatum",
+     "commonName": "Coastal trevally",
+     "request": "CX-008-R35",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Subject aligned with larger fish, tail obscured. Verify photo association.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "e6962491-2081-514a-a932-02b039bab10a",
+     "scientificName": "Uraspis helvola",
+     "commonName": "Whitetongue jack",
+     "request": "CX-008-R35",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Jellyfish associate with bars. Verify age before adult rendering.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "8bd545ad-e7b7-5a7f-8dd4-a44ecdfc7e58",
+     "scientificName": "Coryphaena hippurus",
+     "commonName": "Common dolphinfish",
+     "request": "CX-008-R35",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Small barred juvenile with large yellow pelvic fins. Verify adult forehead and dorsal.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "7e3c646f-0595-5e4a-89fe-cef0fd3740ea",
+     "scientificName": "Diodon hystrix",
+     "commonName": "Spotted porcupinefish",
+     "request": "CX-008-R36",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Bird perched on inflated fish. Need living adult profile and fin spots.",
+     "evidence": "None needed"
+    },
+    {
+     "speciesID": "14e2f4aa-7f1c-5ed1-83d2-b95c84a70fa6",
+     "scientificName": "Sardinella gibbosa",
+     "commonName": "Goldstripe sardinella",
+     "request": "CX-008-R36",
+     "group": "H",
+     "disposition": "held",
+     "reason": "The record rests on no photo, and no screen shows one. The photo's fingerprint is in the photo search's index; taking it out needs a new index, built on a Mac.",
+     "concern": "Bucket obscures fish and lateral gold stripe. Check photo association.",
+     "evidence": "None needed"
+    }
+   ]
+  }
+ ]
+}
