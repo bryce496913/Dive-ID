@@ -10,7 +10,7 @@ _Updated 2026-12-30 by CC-007J._
 
 | | |
 |---|---|
-| Current pass | CC-005 to CC-007I.1 are merged. [CC-007J](../Reports/Identification/CC-007J.md) stages 25 mantis shrimps and 40 nudibranchs and lets the search read them. On `claude/vigilant-goodall-ccz4ki`, PRLINK |
+| Current pass | CC-005 to CC-007I.1 are merged. [CC-007J](../Reports/Identification/CC-007J.md) stages 25 mantis shrimps and 40 nudibranchs and lets the search read them. On `claude/vigilant-goodall-ccz4ki`, [PR 217](https://github.com/bryce496913/Dive-ID/pull/217) |
 | New species | Set 1, 165 sea stars, sea anemones, hermit crabs, sharks and rays: **drafts nobody has reviewed; Release leaves them out.** Set 2, 65: **staged, not in the app** ([plan](../Reports/Identification/CC-007J/ActivationPlan.md)) |
 | Illustrations | Debug shows 551 of 4,963 species: 20 pilots and 531 candidates from batches 001 to 082. One is held for a technical fault. **None approved, none in Release or Internal** |
 | Waiting for the owner | The Mac check and the [phone test](../Reports/Identification/CC-007I.1/DeviceAcceptance.md). Then [set 2, five corrections, two missing species and 15 photos](../Reports/Identification/CC-007J.md#what-needs-you) |
