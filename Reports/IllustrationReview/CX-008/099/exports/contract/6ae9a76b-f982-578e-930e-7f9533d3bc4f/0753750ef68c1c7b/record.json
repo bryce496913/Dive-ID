@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6ae9a76b-f982-578e-930e-7f9533d3bc4f",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6ae9a76b-f982-578e-930e-7f9533d3bc4f",
+    "assetID": "illus:6ae9a76b-f982-578e-930e-7f9533d3bc4f:adult:lateral",
+    "scientificName": "Siganus uspi",
+    "commonName": "Bicolored foxface",
+    "master": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/native.png",
+    "nativeSHA256": "7f3a5f2e9f1bbe1c17bda0f4f34788d8d3aa327214d35ca475cc8bcc21470c9c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check snout length, pelvic visibility and posterior boundary."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/generation.json",
+    "generationSHA256": "392b1b33a956694e18452df581bd5d3b9d0dfdc64ba20f99ed538bbf1d6dc645",
+    "origin": "Reports/IllustrationReview/CX-008/099/6ae9a76b-f982-578e-930e-7f9533d3bc4f/generation.json",
+    "originSHA256": "392b1b33a956694e18452df581bd5d3b9d0dfdc64ba20f99ed538bbf1d6dc645"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0753750ef68c1c7b4551541f3b3baa187b520db6becb18989d0a46cd3ff06a6f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/6ae9a76b-f982-578e-930e-7f9533d3bc4f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11880,
+  "format": "webp",
+  "sha256": "7ba43a3eff71f72863f6fe762034ff742e128c5048c9ff5ab74f5c8d4845fe31",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          24,
+          245,
+          163
+        ],
+        "margins": [
+          16,
+          24,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7853107344632768
+        ],
+        "centerOffset": [
+          2.5,
+          5.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          26,
+          243,
+          140
+        ],
+        "margins": [
+          18,
+          26,
+          13,
+          37
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6440677966101694
+        ],
+        "centerOffset": [
+          2.5,
+          -5.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          27,
+          242,
+          139
+        ],
+        "margins": [
+          19,
+          27,
+          14,
+          38
+        ],
+        "occupancy": [
+          0.87109375,
+          0.632768361581921
+        ],
+        "centerOffset": [
+          2.5,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 23,
+    "enclosedTransparent": 513,
+    "faint": 765,
+    "possibleMatte": 140
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3268,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:29:10.704495+00:00"
+}
