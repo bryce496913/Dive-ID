@@ -173,7 +173,7 @@ enum MarineVocabulary {
         (.feature(.paddleLegs), "paddle leg|paddle like leg|paddle like back leg|paddle shaped leg|paddle shaped back leg|back legs like paddles|swimming leg|flat back leg|flattened back leg|paddles for back legs"),
         (.feature(.longLegs), "long leg|really long leg|very long leg|long thin leg|long skinny leg|long spindly leg|spindly leg|spidery leg|leggy"),
         (.feature(.longClaws), "long claw|really long claw|very long claw|long thin claw|long skinny claw|long slender claw"),
-        (.feature(.stalkedEyes), "eyes on stalks|eyes on long stalks|stalked eye|stalk eye|eyes on sticks|eyes on top of stalks"),
+        (.feature(.stalkedEyes), "eyes on stalks|eyes on long stalks|stalked eye|stalk eye|eyes on sticks|eyes on top of stalks|eyes moving independently|eyes moved independently|eyes that moved independently|eyes that move independently|eyes moving separately|eyes moved separately|swiveling eye|swivelling eye|periscope eye|eyes like periscopes"),
         (.feature(.spiralShell), "spiral shell|coiled shell|curly shell|twisted shell|twirly shell|spiraling shell|cone shaped shell|snail shell"),
         (.feature(.hingedShell), "two shells|shell in two halves|two part shell|two halves|hinged shell|two half shell|clam shell|shell opened and closed|shell opening and closing"),
         (.feature(.earShell), "ear shaped shell|ear shaped|shell like an ear|row of holes in its shell|row of holes along its shell|row of holes along the shell|holes in a row on its shell"),
@@ -188,6 +188,14 @@ enum MarineVocabulary {
         (.feature(.oneBigClaw), "one big claw|one large claw|one massive claw|one huge claw|one giant claw|one enormous claw|one really big claw|one bigger claw|one big white claw|one claw bigger|one claw much bigger|one claw larger|one claw much larger|one claw bigger than the other|one claw larger than the other|one oversized claw|one big pincer|one huge pincer|one massive pincer"),
         (.feature(.hairy), "hairy|hairy leg|hairy claw|hairy arm|furry|furry leg|fuzzy|fuzzy leg|bristly leg|covered in hair|covered in hairs|hair on its legs|hairs on its legs"),
         (.feature(.carriesAnemone), "anemone on its shell|anemone on the shell|anemone stuck to its shell|anemone on its back|carrying an anemone|carrying anemone|anemone wrapped around its shell|wrapped in an anemone|wrapped in a cloak anemone|cloak anemone"),
+
+        // Sea slugs and mantis shrimps. Words that need the animal to be known first ("horns", "fingers", "clubs")
+        // are read in `MarineObservationParser.adapt`.
+        (.region(.rhinophores), "rhinophore|rhinopore"),
+        (.feature(.gillPlume), "gill plume|gill tuft|gill flower|feathery gill|feather like gill|flower like gill|fluffy gill|gills on its back|tuft on its back|feathery tuft on its back|tuft of feathers on its back|feathers on its back|feather on its back|plume on its back|feathery plume|feathery plume on its back|flower on its back|naked gill"),
+        (.feature(.cerata), "cerata|cera|finger like projection|finger like growth|finger like appendage|fingers on its back|fingers all over its back|fingers along its back|tentacles on its back|tentacles all over its back|tentacles along its back"),
+        (.feature(.clubs), "boxing glove|club like arm|club like claw|club like front arm|club like appendage|clubs for arms|clubs for claws|clubs for hands|club arm|smashing claw|punching claw|hammer like claw|hammer claw"),
+        (.feature(.spears), "spear like arm|spear like claw|spear like front arm|spear like appendage|spears for arms|spears for claws|spearing claw|spearing arm|arms like a praying mantis|claws like a praying mantis|praying mantis arm|praying mantis claw|spiny front arm|spiny front claw"),
 
         // Places.
         (.habitat("anemone"), "in an anemone|in anemone|in the anemone|in its anemone|living in an anemone|anemone|bubble tip anemone|sea anemone"),

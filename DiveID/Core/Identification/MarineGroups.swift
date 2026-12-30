@@ -15,19 +15,25 @@ struct MarineGroup: Sendable {
     var genera: Set<String> = []
     var excludedGenera: Set<String> = []
     var categories: Set<String> = []
+    /// Orders, where a group is one: every family of it belongs, also those a later record brings.
+    var orders: Set<String> = []
     var shapes: [ShapeClass] = []
     var features: [AnatomyFeature] = []
     /// Features every member has, by definition of the group.
     var defining: [AnatomyFeature] = []
     var habitats: Set<String> = []
     var behaviors: Set<String> = []
+    /// How many species there are, where a catalogue can hold only a few of them: most animals of the group a
+    /// diver meets are then missing from it. Counted in the OBIS and GBIF grids of 2026-10-14, by order.
+    var knownSpecies: Int? = nil
     /// Too broad to identify anything on its own.
     var isBroad = false
 
-    func contains(genus: String, family: String?, categories own: Set<String>) -> Bool {
+    func contains(genus: String, family: String?, order: String? = nil, categories own: Set<String>) -> Bool {
         if excludedGenera.contains(genus) { return false }
         if genera.contains(genus) { return true }
         if let family, families.contains(family) { return true }
+        if let order, orders.contains(order) { return true }
         return !categories.isDisjoint(with: own)
     }
 }
@@ -38,6 +44,12 @@ enum MarineGroups {
 
     static let sharkOrRay = "shark or ray", notFish = "not a fish"
     private static let finlessCategories: Set<String> = ["turtle", "octopus", "squid", "crustacean", "mollusk", "sea cucumber", "sea urchin", "jellyfish", "worm", "sea squirt", "horseshoe crab", "sea star", "sea anemone"]
+
+    /// The kinds of sea slug, by the orders of the world register.
+    private static let slugOrders: [String: Set<String>] = ["nudibranch": ["Nudibranchia", "Doridida"], "sea hare": ["Aplysiida"], "leaf slug": ["Sacoglossa"], "headshield slug": ["Cephalaspidea"]]
+    /// The register gives these no order, only families.
+    private static let sapSuckers: Set<String> = ["Costasiellidae", "Plakobranchidae", "Caliphyllidae", "Limapontiidae", "Oxynoidae"]
+    static let slugs: Set<String> = Set(slugOrders.keys).union(["sea slug"])
 
     static let all: [MarineGroup] = [
         // Whole categories.
@@ -192,7 +204,14 @@ enum MarineGroups {
         .init(id: "hermit crab", plural: "hermit crabs", words: ["hermit crab", "hermitcrab", "hermit"], families: ["Diogenidae", "Paguridae"], features: [.claws, .legs, .antennae, .borrowedShell], defining: [.claws, .legs, .borrowedShell], behaviors: ["crawling"]),
 
         // Known to divers, and outside the catalogue unless a record is added.
-        .init(id: "sea slug", plural: "sea slugs", words: ["nudibranch", "sea slug", "slug", "nudi", "sea hare", "flatworm"], families: ["Chromodorididae", "Phyllidiidae", "Aplysiidae"]),
+        .init(id: "sea slug", plural: "sea slugs", words: ["sea slug", "slug"], families: sapSuckers, orders: Set(slugOrders.values.joined()), features: [.horns], behaviors: ["crawling"], knownSpecies: 3368),
+        // WoRMS keeps the dorids in an order of their own; divers call them nudibranchs all the same.
+        .init(id: "nudibranch", plural: "nudibranchs", words: ["nudibranch", "nudi"], orders: slugOrders["nudibranch"]!, features: [.horns], behaviors: ["crawling"], knownSpecies: 2211),
+        .init(id: "sea hare", plural: "sea hares", words: ["sea hare"], orders: slugOrders["sea hare"]!, features: [.horns], behaviors: ["crawling"]),
+        .init(id: "leaf slug", plural: "sap-sucking sea slugs", words: ["leaf sheep", "sea sheep", "leaf slug", "sap sucking slug", "sacoglossan"], families: sapSuckers, orders: slugOrders["leaf slug"]!),
+        .init(id: "headshield slug", plural: "headshield slugs", words: ["headshield slug", "head shield slug", "bubble snail"], orders: slugOrders["headshield slug"]!),
+        // Taken for a nudibranch more often than anything else: flat, bright, and without horns or gills.
+        .init(id: "flatworm", plural: "flatworms", words: ["flatworm", "flat worm"], orders: ["Polycladida"], shapes: [.flat]),
         .init(id: "starfish", plural: "starfishes", words: ["starfish", "star fish", "sea star", "seastar", "star shaped", "star like", "starlike", "like a star", "shaped like a star", "cushion star", "sun star"], categories: ["sea star"], features: [.arms], defining: [.arms], behaviors: ["crawling", "resting"]),
         .init(id: "brittle star", plural: "brittle stars", words: ["brittle star", "brittlestar", "basket star"], families: ["Ophiotrichidae"]),
         .init(id: "feather star", plural: "feather stars", words: ["crinoid", "feather star", "featherstar", "sea lily"], families: ["Comatulidae"]),
@@ -204,14 +223,14 @@ enum MarineGroups {
         .init(id: "coral", plural: "corals", words: ["coral", "sea fan", "sea whip", "gorgonian"], families: ["Acroporidae"]),
         .init(id: "sea anemone", plural: "sea anemones", words: ["anemone", "sea anemone", "carpet anemone"], categories: ["sea anemone"], features: [.arms], defining: [.arms], behaviors: ["resting"]),
         .init(id: "sponge", plural: "sponges", words: ["sponge"], families: ["Spongiidae"]),
-        .init(id: "mantis shrimp", plural: "mantis shrimps", words: ["mantis shrimp", "stomatopod"], families: ["Odontodactylidae"]),
+        .init(id: "mantis shrimp", plural: "mantis shrimps", words: ["mantis shrimp", "mantis prawn", "stomatopod", "thumb splitter"], orders: ["Stomatopoda"], features: [.stalkedEyes, .legs, .antennae, .claws], defining: [.stalkedEyes], behaviors: ["hiding", "burrowing"], knownSpecies: 455),
         .init(id: "bird", plural: "birds", words: ["bird", "seagull", "gull", "pelican", "cormorant", "penguin", "tern", "heron"], families: ["Laridae"]),
         .init(id: "land animal", plural: "land animals", words: ["dog", "cat", "crocodile", "alligator", "frog", "toad", "monkey", "horse", "cow", "pig", "lizard", "iguana", "human", "diver", "spider"], families: ["Crocodylidae"]),
     ]
 
     /// Animals without the fins and tail of a fish, which are never asked about them.
     static func isFinless(_ id: String) -> Bool { finless.contains(id) }
-    private static let finless: Set<String> = finlessCategories.union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "coiled shell", "bivalve", "abalone", "swimming crab", "spider crab", "ghost crab", "sea slug", "hermit crab", "starfish", "brittle star", "sea anemone", "feather star", "coral", "sponge", "mantis shrimp"])
+    private static let finless: Set<String> = finlessCategories.union(slugs).union([notFish, "crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "cuttlefish", "conch", "coiled shell", "bivalve", "abalone", "swimming crab", "spider crab", "ghost crab", "hermit crab", "flatworm", "starfish", "brittle star", "sea anemone", "feather star", "coral", "sponge", "mantis shrimp"])
 
     /// Groups whose name already says what the body looks like from above.
     static let kindsWithOutline: Set<String> = ["guitarfish", "sawfish", "butterfly ray", "electric ray"]
@@ -231,6 +250,8 @@ enum MarineGroups {
         if chosen == "fish" { return isFinless(written) || outside.contains(written) ? .excludes : .covers }
         if chosen == notFish { return isFinless(written) || outside.contains(written) ? .covers : .excludes }
         if chosen == sharkOrRay { return ["shark", "ray"].contains(kind(of: written)) ? .covers : .excludes }
+        if chosen == "sea slug", slugs.contains(written) { return .covers }
+        if written == "sea slug", slugs.contains(chosen) { return .refines }
         let own = kind(of: chosen), other = kind(of: written)
         if own != other { return .excludes }
         return own == chosen ? .covers : own == written ? .refines : .excludes
@@ -240,7 +261,7 @@ enum MarineGroups {
         "shark": ["whale shark", "hammerhead", "thresher", "nurse shark", "zebra shark", "bamboo shark", "angel shark", "requiem shark", "mackerel shark", "horn shark", "wobbegong", "sand tiger"],
         "ray": ["sawfish", "guitarfish", "manta", "eagle ray", "electric ray", "skate", "butterfly ray", "cownose ray", "whiptail stingray", "round stingray"],
         "crustacean": ["crab", "lobster", "spiny lobster", "slipper lobster", "clawed lobster", "shrimp", "mantis shrimp", "swimming crab", "spider crab", "ghost crab", "hermit crab"],
-        "mollusk": ["conch", "coiled shell", "bivalve", "abalone", "sea slug"],
+        "mollusk": slugs.union(["conch", "coiled shell", "bivalve", "abalone"]),
     ]
     /// The main group a narrower one belongs to; itself when it is a main group.
     private static func kind(of id: String) -> String { kinds.first { $0.value.contains(id) }?.key ?? (byID[id]?.categories.isEmpty == false || isFinless(id) || outside.contains(id) ? id : "fish") }

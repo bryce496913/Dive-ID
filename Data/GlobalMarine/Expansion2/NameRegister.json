@@ -1,0 +1,995 @@
+{
+ "note": "Written by Tools/Expansion/register.py. The names, numbers and families WoRMS accepts, and in how many cells of each FAO area each species is recorded.",
+ "source": {
+  "name": "OBIS and GBIF species grids",
+  "release": "2026-10-14",
+  "url": "https://github.com/iobis/speciesgrids",
+  "file": "https://obis-products.s3.amazonaws.com/speciesgrids/20261014/h3_7/data.parquet",
+  "accessedDate": "2026-12-30"
+ },
+ "species": {
+  "Jorunna parva": {
+   "acceptedName": "Jorunna parva",
+   "aphiaID": 534396,
+   "family": "Discodorididae",
+   "order": "Doridida",
+   "cells": 190,
+   "faoCells": {
+    "61": 105,
+    "71": 26,
+    "81": 22,
+    "57": 18,
+    "51": 16,
+    "77": 3
+   }
+  },
+  "Thecacera pacifica": {
+   "acceptedName": "Thecacera pacifica",
+   "aphiaID": 420618,
+   "family": "Polyceridae",
+   "order": "Doridida",
+   "cells": 201,
+   "faoCells": {
+    "61": 81,
+    "57": 54,
+    "71": 33,
+    "51": 14,
+    "77": 12,
+    "81": 5,
+    "31": 2
+   }
+  },
+  "Hexabranchus sanguineus": {
+   "acceptedName": "Hexabranchus sanguineus",
+   "aphiaID": 220381,
+   "family": "Hexabranchidae",
+   "order": "Doridida",
+   "cells": 589,
+   "faoCells": {
+    "51": 230,
+    "71": 161,
+    "57": 90,
+    "61": 40,
+    "81": 34,
+    "77": 26,
+    "37": 3,
+    "31": 2,
+    "34": 2
+   }
+  },
+  "Glaucus atlanticus": {
+   "acceptedName": "Glaucus atlanticus",
+   "aphiaID": 140022,
+   "family": "Glaucidae",
+   "order": "Nudibranchia",
+   "cells": 662,
+   "faoCells": {
+    "81": 309,
+    "31": 66,
+    "77": 49,
+    "51": 44,
+    "41": 32,
+    "47": 28,
+    "87": 26,
+    "57": 25,
+    "61": 23,
+    "21": 19,
+    "37": 15,
+    "71": 14,
+    "34": 11,
+    "67": 1
+   }
+  },
+  "Chromodoris annae": {
+   "acceptedName": "Chromodoris annae",
+   "aphiaID": 558229,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 650,
+   "faoCells": {
+    "71": 505,
+    "57": 88,
+    "61": 48,
+    "81": 4,
+    "51": 3,
+    "77": 1,
+    "87": 1
+   }
+  },
+  "Chromodoris magnifica": {
+   "acceptedName": "Chromodoris magnifica",
+   "aphiaID": 558230,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 486,
+   "faoCells": {
+    "71": 295,
+    "57": 128,
+    "61": 44,
+    "51": 8,
+    "81": 8,
+    "27": 1,
+    "77": 1,
+    "87": 1
+   }
+  },
+  "Chromodoris lochi": {
+   "acceptedName": "Chromodoris lochi",
+   "aphiaID": 558198,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 753,
+   "faoCells": {
+    "71": 600,
+    "51": 74,
+    "77": 31,
+    "61": 18,
+    "57": 15,
+    "81": 14,
+    "87": 1
+   }
+  },
+  "Chromodoris willani": {
+   "acceptedName": "Chromodoris willani",
+   "aphiaID": 558217,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 440,
+   "faoCells": {
+    "71": 335,
+    "61": 88,
+    "81": 6,
+    "51": 4,
+    "57": 4,
+    "77": 2,
+    "37": 1
+   }
+  },
+  "Chromodoris elisabethina": {
+   "acceptedName": "Chromodoris elisabethina",
+   "aphiaID": 527354,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 371,
+   "faoCells": {
+    "71": 235,
+    "57": 65,
+    "81": 41,
+    "51": 17,
+    "61": 12,
+    "87": 1
+   }
+  },
+  "Doriprismatica atromarginata": {
+   "acceptedName": "Doriprismatica atromarginata",
+   "aphiaID": 558499,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 942,
+   "faoCells": {
+    "71": 383,
+    "57": 245,
+    "81": 165,
+    "61": 126,
+    "51": 14,
+    "77": 8,
+    "37": 1
+   }
+  },
+  "Goniobranchus kuniei": {
+   "acceptedName": "Goniobranchus kuniei",
+   "aphiaID": 597339,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 542,
+   "faoCells": {
+    "71": 383,
+    "61": 72,
+    "57": 65,
+    "77": 12,
+    "81": 6,
+    "51": 3,
+    "37": 1
+   }
+  },
+  "Goniobranchus geminus": {
+   "acceptedName": "Goniobranchus geminus",
+   "aphiaID": 597335,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 170,
+   "faoCells": {
+    "51": 83,
+    "57": 82,
+    "71": 4,
+    "31": 1
+   }
+  },
+  "Goniobranchus splendidus": {
+   "acceptedName": "Goniobranchus splendidus",
+   "aphiaID": 771431,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 141,
+   "faoCells": {
+    "81": 130,
+    "71": 6,
+    "57": 3,
+    "51": 1,
+    "77": 1
+   }
+  },
+  "Hypselodoris tryoni": {
+   "acceptedName": "Hypselodoris tryoni",
+   "aphiaID": 558646,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 743,
+   "faoCells": {
+    "71": 464,
+    "57": 133,
+    "61": 91,
+    "81": 34,
+    "77": 14,
+    "51": 5,
+    "31": 1,
+    "37": 1
+   }
+  },
+  "Phyllidia varicosa": {
+   "acceptedName": "Phyllidia varicosa",
+   "aphiaID": 212835,
+   "family": "Phyllidiidae",
+   "order": "Doridida",
+   "cells": 1793,
+   "faoCells": {
+    "71": 680,
+    "51": 423,
+    "57": 409,
+    "77": 125,
+    "61": 109,
+    "81": 38,
+    "37": 3,
+    "27": 2,
+    "31": 2,
+    "34": 1,
+    "87": 1
+   }
+  },
+  "Phyllidia coelestis": {
+   "acceptedName": "Phyllidia coelestis",
+   "aphiaID": 212836,
+   "family": "Phyllidiidae",
+   "order": "Doridida",
+   "cells": 959,
+   "faoCells": {
+    "71": 598,
+    "57": 185,
+    "61": 87,
+    "51": 64,
+    "77": 14,
+    "37": 4,
+    "81": 4,
+    "31": 1,
+    "34": 1,
+    "87": 1
+   }
+  },
+  "Phyllidia ocellata": {
+   "acceptedName": "Phyllidia ocellata",
+   "aphiaID": 536623,
+   "family": "Phyllidiidae",
+   "order": "Doridida",
+   "cells": 1231,
+   "faoCells": {
+    "71": 653,
+    "57": 232,
+    "61": 157,
+    "51": 124,
+    "81": 54,
+    "77": 8,
+    "31": 2,
+    "87": 1
+   }
+  },
+  "Phyllidiella pustulosa": {
+   "acceptedName": "Phyllidiella pustulosa",
+   "aphiaID": 536574,
+   "family": "Phyllidiidae",
+   "order": "Doridida",
+   "cells": 1521,
+   "faoCells": {
+    "71": 737,
+    "57": 281,
+    "77": 190,
+    "61": 168,
+    "51": 93,
+    "81": 48,
+    "31": 2,
+    "34": 1,
+    "37": 1
+   }
+  },
+  "Nembrotha kubaryana": {
+   "acceptedName": "Nembrotha kubaryana",
+   "aphiaID": 527322,
+   "family": "Polyceridae",
+   "order": "Doridida",
+   "cells": 562,
+   "faoCells": {
+    "71": 391,
+    "57": 122,
+    "61": 26,
+    "51": 22,
+    "27": 1
+   }
+  },
+  "Nembrotha cristata": {
+   "acceptedName": "Nembrotha cristata",
+   "aphiaID": 527320,
+   "family": "Polyceridae",
+   "order": "Doridida",
+   "cells": 394,
+   "faoCells": {
+    "71": 259,
+    "57": 103,
+    "61": 18,
+    "51": 12,
+    "31": 1,
+    "81": 1
+   }
+  },
+  "Tambja morosa": {
+   "acceptedName": "Tambja morosa",
+   "aphiaID": 531173,
+   "family": "Polyceridae",
+   "order": "Doridida",
+   "cells": 519,
+   "faoCells": {
+    "71": 211,
+    "61": 102,
+    "57": 78,
+    "77": 70,
+    "81": 29,
+    "51": 27,
+    "47": 2
+   }
+  },
+  "Dendrodoris nigra": {
+   "acceptedName": "Dendrodoris nigra",
+   "aphiaID": 139519,
+   "family": "Dendrodorididae",
+   "order": "Doridida",
+   "cells": 705,
+   "faoCells": {
+    "71": 173,
+    "81": 163,
+    "57": 139,
+    "61": 79,
+    "51": 77,
+    "77": 71,
+    "87": 2,
+    "37": 1
+   }
+  },
+  "Halgerda batangas": {
+   "acceptedName": "Halgerda batangas",
+   "aphiaID": 457014,
+   "family": "Discodorididae",
+   "order": "Doridida",
+   "cells": 336,
+   "faoCells": {
+    "71": 262,
+    "57": 66,
+    "61": 8
+   }
+  },
+  "Notodoris minor": {
+   "acceptedName": "Notodoris minor",
+   "aphiaID": 531090,
+   "family": "Aegiridae",
+   "order": "Doridida",
+   "cells": 247,
+   "faoCells": {
+    "71": 206,
+    "51": 26,
+    "57": 10,
+    "81": 3,
+    "37": 1,
+    "87": 1
+   }
+  },
+  "Pteraeolidia ianthina": {
+   "acceptedName": "Pteraeolidia ianthina",
+   "aphiaID": 213527,
+   "family": "Facelinidae",
+   "order": "Nudibranchia",
+   "cells": 465,
+   "faoCells": {
+    "71": 164,
+    "81": 129,
+    "57": 69,
+    "51": 44,
+    "77": 32,
+    "61": 24,
+    "31": 2,
+    "37": 1
+   }
+  },
+  "Pteraeolidia semperi": {
+   "acceptedName": "Pteraeolidia semperi",
+   "aphiaID": 764917,
+   "family": "Facelinidae",
+   "order": "Nudibranchia",
+   "cells": 1160,
+   "faoCells": {
+    "71": 623,
+    "57": 217,
+    "61": 127,
+    "51": 85,
+    "77": 85,
+    "81": 22,
+    "21": 1
+   }
+  },
+  "Ceratosoma amoenum": {
+   "acceptedName": "Ceratosoma amoenum",
+   "aphiaID": 533898,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 473,
+   "faoCells": {
+    "81": 353,
+    "57": 116,
+    "51": 2,
+    "71": 1,
+    "87": 1
+   }
+  },
+  "Flabellina affinis": {
+   "acceptedName": "Flabellina affinis",
+   "aphiaID": 139988,
+   "family": "Flabellinidae",
+   "order": "Nudibranchia",
+   "cells": 760,
+   "faoCells": {
+    "37": 691,
+    "27": 42,
+    "34": 26,
+    "51": 1
+   }
+  },
+  "Edmundsella pedata": {
+   "acceptedName": "Edmundsella pedata",
+   "aphiaID": 1047602,
+   "family": "Flabellinidae",
+   "order": "Nudibranchia",
+   "cells": 1559,
+   "faoCells": {
+    "27": 1183,
+    "37": 374,
+    "34": 1,
+    "51": 1
+   }
+  },
+  "Felimare picta": {
+   "acceptedName": "Felimare picta",
+   "aphiaID": 597522,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 863,
+   "faoCells": {
+    "37": 573,
+    "31": 133,
+    "34": 99,
+    "27": 57,
+    "77": 1
+   }
+  },
+  "Felimare cantabrica": {
+   "acceptedName": "Felimare cantabrica",
+   "aphiaID": 597543,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 224,
+   "faoCells": {
+    "27": 114,
+    "37": 109,
+    "34": 1
+   }
+  },
+  "Cratena peregrina": {
+   "acceptedName": "Cratena peregrina",
+   "aphiaID": 146862,
+   "family": "Facelinidae",
+   "order": "Nudibranchia",
+   "cells": 718,
+   "faoCells": {
+    "37": 687,
+    "27": 24,
+    "34": 4,
+    "31": 2,
+    "57": 1
+   }
+  },
+  "Peltodoris atromaculata": {
+   "acceptedName": "Peltodoris atromaculata",
+   "aphiaID": 509315,
+   "family": "Discodorididae",
+   "order": "Doridida",
+   "cells": 694,
+   "faoCells": {
+    "37": 645,
+    "27": 35,
+    "34": 11,
+    "41": 1,
+    "51": 1,
+    "57": 1
+   }
+  },
+  "Limacia clavigera": {
+   "acceptedName": "Limacia clavigera",
+   "aphiaID": 140830,
+   "family": "Polyceridae",
+   "order": "Doridida",
+   "cells": 1551,
+   "faoCells": {
+    "27": 1503,
+    "37": 29,
+    "47": 15,
+    "51": 3,
+    "41": 1
+   }
+  },
+  "Flabellinopsis iodinea": {
+   "acceptedName": "Flabellinopsis iodinea",
+   "aphiaID": 1047483,
+   "family": "Flabellinopsidae",
+   "order": "Nudibranchia",
+   "cells": 496,
+   "faoCells": {
+    "77": 480,
+    "67": 12,
+    "87": 3,
+    "37": 1
+   }
+  },
+  "Hermissenda crassicornis": {
+   "acceptedName": "Hermissenda crassicornis",
+   "aphiaID": 367883,
+   "family": "Myrrhinidae",
+   "order": "Nudibranchia",
+   "cells": 2199,
+   "faoCells": {
+    "67": 1898,
+    "77": 282,
+    "57": 5,
+    "61": 5,
+    "37": 4,
+    "21": 2,
+    "51": 2,
+    "27": 1
+   }
+  },
+  "Chromolaichma sedna": {
+   "acceptedName": "Chromolaichma sedna",
+   "aphiaID": 558502,
+   "family": "Chromodorididae",
+   "order": "Doridida",
+   "cells": 259,
+   "faoCells": {
+    "77": 219,
+    "87": 26,
+    "31": 13,
+    "41": 1
+   }
+  },
+  "Diaulula sandiegensis": {
+   "acceptedName": "Diaulula sandiegensis",
+   "aphiaID": 536817,
+   "family": "Discodorididae",
+   "order": "Doridida",
+   "cells": 1214,
+   "faoCells": {
+    "77": 987,
+    "67": 213,
+    "61": 9,
+    "21": 2,
+    "57": 2,
+    "71": 1
+   }
+  },
+  "Melibe leonina": {
+   "acceptedName": "Melibe leonina",
+   "aphiaID": 575441,
+   "family": "Tethydidae",
+   "order": "Nudibranchia",
+   "cells": 731,
+   "faoCells": {
+    "67": 458,
+    "77": 269,
+    "21": 2,
+    "51": 1,
+    "71": 1
+   }
+  },
+  "Dondice occidentalis": {
+   "acceptedName": "Dondice occidentalis",
+   "aphiaID": 181246,
+   "family": "Myrrhinidae",
+   "order": "Nudibranchia",
+   "cells": 107,
+   "faoCells": {
+    "31": 106,
+    "77": 1
+   }
+  },
+  "Odontodactylus scyllarus": {
+   "acceptedName": "Odontodactylus scyllarus",
+   "aphiaID": 220297,
+   "family": "Odontodactylidae",
+   "order": "Stomatopoda",
+   "cells": 803,
+   "faoCells": {
+    "71": 374,
+    "57": 193,
+    "51": 157,
+    "61": 34,
+    "81": 20,
+    "27": 18,
+    "77": 3,
+    "47": 2,
+    "34": 1,
+    "41": 1
+   }
+  },
+  "Odontodactylus brevirostris": {
+   "acceptedName": "Odontodactylus brevirostris",
+   "aphiaID": 220296,
+   "family": "Odontodactylidae",
+   "order": "Stomatopoda",
+   "cells": 51,
+   "faoCells": {
+    "77": 26,
+    "31": 14,
+    "71": 4,
+    "51": 3,
+    "47": 1,
+    "57": 1,
+    "61": 1,
+    "81": 1
+   }
+  },
+  "Odontodactylus cultrifer": {
+   "acceptedName": "Odontodactylus cultrifer",
+   "aphiaID": 408963,
+   "family": "Odontodactylidae",
+   "order": "Stomatopoda",
+   "cells": 87,
+   "faoCells": {
+    "71": 59,
+    "57": 16,
+    "81": 9,
+    "31": 2,
+    "61": 1
+   }
+  },
+  "Lysiosquilla maculata": {
+   "acceptedName": "Lysiosquilla maculata",
+   "aphiaID": 211183,
+   "family": "Lysiosquillidae",
+   "order": "Stomatopoda",
+   "cells": 231,
+   "faoCells": {
+    "71": 147,
+    "57": 36,
+    "51": 16,
+    "77": 15,
+    "81": 10,
+    "31": 5,
+    "61": 2
+   }
+  },
+  "Lysiosquilla sulcata": {
+   "acceptedName": "Lysiosquilla sulcata",
+   "aphiaID": 409777,
+   "family": "Lysiosquillidae",
+   "order": "Stomatopoda",
+   "cells": 40,
+   "faoCells": {
+    "71": 25,
+    "77": 7,
+    "51": 4,
+    "57": 4
+   }
+  },
+  "Lysiosquilla scabricauda": {
+   "acceptedName": "Lysiosquilla scabricauda",
+   "aphiaID": 409037,
+   "family": "Lysiosquillidae",
+   "order": "Stomatopoda",
+   "cells": 145,
+   "faoCells": {
+    "31": 116,
+    "41": 23,
+    "21": 3,
+    "34": 1,
+    "47": 1,
+    "77": 1
+   }
+  },
+  "Gonodactylus smithii": {
+   "acceptedName": "Gonodactylus smithii",
+   "aphiaID": 210245,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 156,
+   "faoCells": {
+    "71": 117,
+    "51": 18,
+    "57": 13,
+    "81": 6,
+    "61": 1,
+    "77": 1
+   }
+  },
+  "Gonodactylus chiragra": {
+   "acceptedName": "Gonodactylus chiragra",
+   "aphiaID": 210242,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 386,
+   "faoCells": {
+    "71": 187,
+    "57": 87,
+    "51": 44,
+    "61": 37,
+    "77": 15,
+    "31": 12,
+    "81": 3,
+    "41": 1
+   }
+  },
+  "Gonodactylaceus falcatus": {
+   "acceptedName": "Gonodactylaceus falcatus",
+   "aphiaID": 394941,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 277,
+   "faoCells": {
+    "71": 125,
+    "77": 46,
+    "57": 45,
+    "51": 27,
+    "81": 20,
+    "61": 7,
+    "27": 4,
+    "31": 2,
+    "67": 1
+   }
+  },
+  "Neogonodactylus oerstedii": {
+   "acceptedName": "Neogonodactylus oerstedii",
+   "aphiaID": 408949,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 404,
+   "faoCells": {
+    "31": 317,
+    "77": 49,
+    "87": 24,
+    "41": 12,
+    "71": 2
+   }
+  },
+  "Neogonodactylus bredini": {
+   "acceptedName": "Neogonodactylus bredini",
+   "aphiaID": 408938,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 522,
+   "faoCells": {
+    "31": 500,
+    "41": 20,
+    "77": 2
+   }
+  },
+  "Squilla mantis": {
+   "acceptedName": "Squilla mantis",
+   "aphiaID": 136137,
+   "family": "Squillidae",
+   "order": "Stomatopoda",
+   "cells": 615,
+   "faoCells": {
+    "37": 477,
+    "34": 71,
+    "47": 48,
+    "27": 13,
+    "57": 2,
+    "71": 2,
+    "41": 1,
+    "51": 1
+   }
+  },
+  "Squilla empusa": {
+   "acceptedName": "Squilla empusa",
+   "aphiaID": 158466,
+   "family": "Squillidae",
+   "order": "Stomatopoda",
+   "cells": 684,
+   "faoCells": {
+    "31": 621,
+    "21": 60,
+    "71": 1,
+    "77": 1,
+    "87": 1
+   }
+  },
+  "Pseudosquilla ciliata": {
+   "acceptedName": "Pseudosquilla ciliata",
+   "aphiaID": 210232,
+   "family": "Pseudosquillidae",
+   "order": "Stomatopoda",
+   "cells": 621,
+   "faoCells": {
+    "31": 243,
+    "71": 167,
+    "77": 78,
+    "57": 37,
+    "41": 36,
+    "51": 27,
+    "81": 20,
+    "61": 9,
+    "34": 3,
+    "21": 1
+   }
+  },
+  "Haptosquilla trispinosa": {
+   "acceptedName": "Haptosquilla trispinosa",
+   "aphiaID": 408996,
+   "family": "Protosquillidae",
+   "order": "Stomatopoda",
+   "cells": 93,
+   "faoCells": {
+    "71": 89,
+    "47": 1,
+    "51": 1,
+    "57": 1,
+    "61": 1
+   }
+  },
+  "Hemisquilla californiensis": {
+   "acceptedName": "Hemisquilla californiensis",
+   "aphiaID": 408961,
+   "family": "Hemisquillidae",
+   "order": "Stomatopoda",
+   "cells": 56,
+   "faoCells": {
+    "77": 56
+   }
+  },
+  "Heterosquilla tricarinata": {
+   "acceptedName": "Heterosquilla tricarinata",
+   "aphiaID": 409110,
+   "family": "Tetrasquillidae",
+   "order": "Stomatopoda",
+   "cells": 65,
+   "faoCells": {
+    "81": 63,
+    "31": 1,
+    "57": 1
+   }
+  },
+  "Odontodactylus japonicus": {
+   "acceptedName": "Odontodactylus japonicus",
+   "aphiaID": 408967,
+   "family": "Odontodactylidae",
+   "order": "Stomatopoda",
+   "cells": 46,
+   "faoCells": {
+    "57": 17,
+    "81": 10,
+    "61": 8,
+    "71": 6,
+    "51": 5
+   }
+  },
+  "Odontodactylus latirostris": {
+   "acceptedName": "Odontodactylus latirostris",
+   "aphiaID": 408968,
+   "family": "Odontodactylidae",
+   "order": "Stomatopoda",
+   "cells": 63,
+   "faoCells": {
+    "71": 45,
+    "57": 15,
+    "31": 1,
+    "51": 1,
+    "77": 1
+   }
+  },
+  "Lysiosquilla glabriuscula": {
+   "acceptedName": "Lysiosquilla glabriuscula",
+   "aphiaID": 1579720,
+   "family": "Lysiosquillidae",
+   "order": "Stomatopoda",
+   "cells": 70,
+   "faoCells": {
+    "31": 66,
+    "41": 3,
+    "34": 1
+   }
+  },
+  "Lysiosquilla lisa": {
+   "acceptedName": "Lysiosquilla lisa",
+   "aphiaID": 1579719,
+   "family": "Lysiosquillidae",
+   "order": "Stomatopoda",
+   "cells": 149,
+   "faoCells": {
+    "71": 89,
+    "57": 41,
+    "51": 15,
+    "61": 2,
+    "77": 2
+   }
+  },
+  "Gonodactylaceus ternatensis": {
+   "acceptedName": "Gonodactylaceus ternatensis",
+   "aphiaID": 408897,
+   "family": "Gonodactylidae",
+   "order": "Stomatopoda",
+   "cells": 25,
+   "faoCells": {
+    "71": 18,
+    "57": 4,
+    "51": 1,
+    "77": 1,
+    "81": 1
+   }
+  },
+  "Oratosquilla oratoria": {
+   "acceptedName": "Oratosquilla oratoria",
+   "aphiaID": 395015,
+   "family": "Squillidae",
+   "order": "Stomatopoda",
+   "cells": 516,
+   "faoCells": {
+    "61": 456,
+    "81": 40,
+    "71": 8,
+    "51": 4,
+    "57": 4,
+    "77": 3,
+    "34": 1
+   }
+  },
+  "Echinosquilla guerinii": {
+   "acceptedName": "Echinosquilla guerinii",
+   "aphiaID": 220298,
+   "family": "Protosquillidae",
+   "order": "Stomatopoda",
+   "cells": 36,
+   "faoCells": {
+    "71": 18,
+    "77": 12,
+    "51": 3,
+    "57": 3
+   }
+  },
+  "Pseudosquillana richeri": {
+   "acceptedName": "Pseudosquillana richeri",
+   "aphiaID": 409004,
+   "family": "Pseudosquillidae",
+   "order": "Stomatopoda",
+   "cells": 53,
+   "faoCells": {
+    "71": 35,
+    "77": 10,
+    "61": 4,
+    "51": 3,
+    "57": 1
+   }
+  }
+ }
+}

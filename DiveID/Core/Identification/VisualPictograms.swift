@@ -56,6 +56,9 @@ struct VisualPictogram: Sendable, Equatable {
     private static let ray = "M 24 4 C 32 7 42 13 45 18 C 38 20 32 23 26 26 L 22 26 C 16 23 10 20 3 18 C 6 13 16 7 24 4 Z"
     private static let crab = "E 24 21 10 6.5 M 16 17 C 12 15 11 12 12 9 C 7 7 5 12 9 15 M 12 9 C 16 6 18 11 15 13 M 32 17 C 36 15 37 12 36 9 C 41 7 43 12 39 15 M 36 9 C 32 6 30 11 33 13 M 15 23 L 7 22 L 4 26 M 16 26 L 10 28 L 8 32 M 33 23 L 41 22 L 44 26 M 32 26 L 38 28 L 40 32"
     private static let snail = "M 8 28 C 6 14 17 5 28 8 C 39 11 39 27 28 27 C 19 27 17 17 24 16 C 29 15.5 30 21 26 22 M 4 28 L 43 28"
+    /// A sea slug, facing left, and the front of a mantis shrimp.
+    private static let slug = "M 4 27 C 3 20 9 17 16 17 C 26 15 38 19 45 28 C 34 31 14 31 4 27 Z", slugHorns = "M 9 18 L 6 9 M 13 17 L 13 8"
+    private static let mantis = "M 45 13 L 22 13 C 15 13 12 17 13 22 L 45 22 M 29 13 L 29 22 M 35 13 L 35 22 M 41 13 L 41 22"
     private static let face = "M 44 6 L 30 5 C 16 5 6 11 5 18 C 6 26 16 31 30 31 L 44 30"
     private static let faceEye = "O 17 14 2"
     private static let tailStem = "M 4 13 L 24 15 M 4 23 L 24 21"
@@ -87,6 +90,8 @@ struct VisualPictogram: Sendable, Equatable {
         "cucumber": .init(line: "M 7 25 C 2 18 7 12 15 14 C 24 16 30 8 38 11 C 46 14 44 24 36 24 C 27 24 21 31 13 29 C 10 28.5 8.5 27 7 25 Z", fill: "O 13 19 1.2 O 19 22 1.2 O 25 17 1.2 O 31 20 1.2 O 36 15 1.2 O 14 25 1.2"),
         "worm": .init(line: "O 5.5 25 2.6 O 10 21.5 2.6 O 15 18.5 2.6 O 20.5 18 2.6 O 25.5 20.5 2.6 O 30.5 23 2.6 O 35.5 22 2.6 O 39.5 18 2.6 O 41.5 12.5 2.6"),
         "hermit": .init(line: "M 6 28 C 3 14 14 5 25 9 C 32 12 33 21 28 27 Z M 12 26 C 12 18 18 14 24 17 M 29 22 L 37 20 L 41 27 M 29 25 L 35 26 L 37 32 M 28 27 L 30 32 M 31 18 L 35 12 M 33 19 L 38 14", fill: "O 35.3 11.2 1.3 O 38.5 13.2 1.3"),
+        "mantis": .init(line: "M 14 14 C 20 10 32 10 38 14 L 45 9 L 46 18 L 44 26 L 38 21 C 32 23 22 23 15 21 C 11 20 11 16 14 14 Z M 23 11.3 L 23 22.3 M 28 11 L 28 22.5 M 33 11.8 L 33 22 M 14 14 L 11 7 M 18 12.3 L 17 5 M 15 21 L 6 23 L 12 30 M 22 22.3 L 20 30 M 27 22.5 L 26 31 M 32 22 L 32 30", fill: "O 10.6 5.6 2 O 17 3.8 2"),
+        "slug": .init(line: slug + " " + slugHorns + " M 32 18 L 29 9 M 33 18 L 34 7 M 34 19 L 39 10", fill: "O 18 22 1.3 O 25 21 1.3 O 32 24 1.3 O 24 26 1.3"),
         "star": .init(line: "M 24 3 L 27.8 13.7 L 39.2 14.1 L 30.2 21 L 33.4 31.9 L 24 25.5 L 14.6 31.9 L 17.8 21 L 8.8 14.1 L 20.2 13.7 Z"),
         "anemone": .init(line: "M 14 31 C 16 26 16 23 14 19 L 34 19 C 32 23 32 26 34 31 Z M 15 19 C 14 15.3333 6 11.6667 6 8 M 19 19 C 18 14 14 9 14 4 M 23 19 C 22 13.6667 22 8.33333 22 3 M 27 19 C 26 14 31 9 31 4 M 33 19 C 32 15.3333 42 11.6667 42 8"),
         "other": .init(base: "O 24 18 14", line: "M 19 14 C 19 7.5 29 7.5 29 14 C 29 18 24 17.5 24 22", fill: "O 24 26.5 1.7"),
@@ -114,6 +119,8 @@ struct VisualPictogram: Sendable, Equatable {
         "diamondDisc": .init(line: "M 24 2 L 42 15 L 27 27 L 21 27 L 6 15 Z M 23 27 L 24 35 L 25 27", fill: "O 21 11 1.2 O 27 11 1.2"),
         "wideDisc": .init(line: "M 24 9 C 32 10 40 13 47 19 C 39 20 32 22 26 25 L 22 25 C 16 22 9 20 1 19 C 8 13 16 10 24 9 Z M 24 25 L 24 30", fill: "O 21 13.5 1.1 O 27 13.5 1.1"),
         "ear": .init(line: "M 7 20 C 7 7 34 3 42 14 C 46 24 32 32 20 31 C 12 30 7 26 7 20 Z M 13 22 C 13 27 20 26 19 22 C 18 19 14 19 13 22", fill: "O 40 18 1.3 O 37 22.5 1.4 O 33 26 1.4 O 28.5 28 1.3"),
+        "broad": .init(line: "E 24 19 18 12 M 13 10 L 10 3 M 18 7.5 L 17 1"),
+        "narrow": .init(line: "M 3 21 C 6 15 34 15 46 21 C 34 26 6 27 3 21 Z M 8 17.5 L 5 9 M 12 16.8 L 11 8"),
     ]
 
     // MARK: Markings
@@ -185,6 +192,12 @@ struct VisualPictogram: Sendable, Equatable {
         "paddleLegs": .init(base: "E 24 15 10 6.5 M 15 12 L 7 8 L 3 13 M 33 12 L 41 8 L 45 13", line: "M 16 19 L 10 23 M 32 19 L 38 23", fill: "E 7 27 4 5.5 E 41 27 4 5.5"),
         "longClaws": .init(base: "E 24 24 10 6.5 M 15 27 L 7 31 M 33 27 L 41 31", line: "M 17 19 L 8 16 L 5 3 M 8 16 L 10 4 M 31 19 L 40 16 L 43 3 M 40 16 L 38 4"),
         "stalkedEyes": .init(base: "M 8 22 L 40 22 L 36 33 L 12 33 Z", line: "M 18 22 L 16 10 M 30 22 L 32 10", fill: "E 16 7 2.6 4 E 32 7 2.6 4"),
+        "slugHorns": .init(base: slug, bold: slugHorns),
+        "gillPlume": .init(base: slug, line: "M 33 19 L 33 7 M 33 19 C 31 15 27 14 25 9 M 33 19 C 35 15 39 14 41 10 M 33 14 L 30 10 M 33 14 L 36 10 M 29 14.5 L 28.5 10 M 37 14.5 L 37.5 10"),
+        "cerata": .init(base: slug, bold: "M 17 17 L 15 9 M 21 16.5 L 20 7 M 25 16.5 L 25 6 M 29 17 L 31 7 M 33 18.5 L 36 9 M 37 21 L 41 13"),
+        "frillyEdge": .init(base: "E 24 18 13 7", line: "M 8 18 C 5 14 9 12 11 13 C 11 8 16 8 18 10 C 19 5 25 5 26 9 C 28 5 34 7 33 11 C 38 9 41 13 38 16 C 43 17 42 22 38 22 C 38 26 33 27 31 25 C 30 30 24 30 23 27 C 20 31 15 29 15 25 C 10 27 7 23 10 21 C 7 21 6 19 8 18 Z"),
+        "clubs": .init(base: mantis, line: "M 15 21 L 10 28 L 17 27", fill: "O 20 26 3.6"),
+        "spears": .init(base: mantis, line: "M 15 21 L 8 24 L 24 32 M 8 24 L 4 34 M 12 26 L 10 31 M 16 28 L 14 33 M 20 30 L 18 35"),
         "fiveArms": .init(line: "M 24 3 L 27.8 13.7 L 39.2 14.1 L 30.2 21 L 33.4 31.9 L 24 25.5 L 14.6 31.9 L 17.8 21 L 8.8 14.1 L 20.2 13.7 Z", fill: "O 24 6.5 1.2 O 35.5 15 1.2 O 31.2 29 1.2 O 16.8 29 1.2 O 12.5 15 1.2"),
         "manyArms": .init(line: "M 24 2 L 26.4 9.8 L 32.7 4.5 L 30.4 12.4 L 38.6 11.4 L 32.4 16.8 L 39.8 20.3 L 31.7 21.5 L 36.1 28.5 L 28.6 25.2 L 28.5 33.4 L 24 26.5 L 19.5 33.4 L 19.4 25.2 L 11.9 28.5 L 16.3 21.5 L 8.2 20.3 L 15.6 16.8 L 9.4 11.4 L 17.6 12.4 L 15.3 4.5 L 21.6 9.8 Z"),
         "longArms": .init(line: "M 24 2 L 25.9 16.4 L 40.2 13.7 L 27 20 L 34 32.8 L 24 22.2 L 14 32.8 L 21 20 L 7.8 13.7 L 22.1 16.4 Z"),
@@ -208,9 +221,18 @@ struct VisualPictogram: Sendable, Equatable {
 
     private static let arm = "M 3 11 L 20 12 L 31 13 C 34 10 37 11 38 12.5 L 45 14 L 45 16 L 38 16.5 C 37 21 33 21 31 19.5 L 20 20 L 3 22"
     private static let diver = "O 7 12 3.4 M 10.5 13 L 25 13 L 36 11 L 46 13 M 25 17.5 L 36 18.5 L 46 17 M 10.5 17 L 25 17.5 M 13 17 L 20 23"
+    private static let thumb = "M 16 36 L 16 18 C 17 9 31 9 32 18 L 32 36 M 19 17 C 20 13 28 13 29 17 L 29 23 C 27 26 21 26 19 23 Z"
+    private static let pointer = "M 46 13 L 32 16 L 29 18 L 6 18 C 2 18 2 25 6 25 L 29 25 L 32 33 L 46 33 M 15 18 L 15 25"
     private static func measure(_ from: Double, _ to: Double) -> String { "M \(from) 29 L \(to) 29 M \(from) 26 L \(from) 32 M \(to) 26 L \(to) 32" }
 
     private static let sizes: [String: VisualPictogram] = [
+        "mm5": .init(base: thumb, fill: "O 24 9 0.9"),
+        "mm10": .init(base: thumb, fill: "E 24 9 2.6 1"),
+        "cm2": .init(base: thumb, line: "M 18 5 L 18 11 M 30 5 L 30 11 M 18 8 L 30 8", fill: "M 19 17 C 20 13 28 13 29 17 L 29 23 C 27 26 21 26 19 23 Z"),
+        "cm5": .init(base: pointer, line: "M 3 10 L 15 10 M 3 7 L 3 13 M 15 7 L 15 13", fill: "M 15 18 L 6 18 C 2 18 2 25 6 25 L 15 25 Z"),
+        "cm10": .init(base: pointer, line: "M 3 10 L 29 10 M 3 7 L 3 13 M 29 7 L 29 13", fill: "M 29 18 L 6 18 C 2 18 2 25 6 25 L 29 25 Z"),
+        "cm20": .init(base: arm, line: measure(31, 45), fill: "M 31 13 L 45 14 L 45 16 L 31 19 Z"),
+        "over20": .init(base: arm, line: measure(24, 45), fill: "M 24 12.5 L 45 14 L 45 16 L 24 18 Z"),
         "tiny": .init(base: arm, line: "M 41 29 L 45 29 M 41 26 L 41 32 M 45 26 L 45 32", fill: "M 41 13 L 45 14 L 45 16 L 41 16.3 Z"),
         "finger": .init(base: arm, line: measure(37.5, 45), fill: "M 38 12.5 L 45 14 L 45 16 L 38 16.5 Z"),
         "hand": .init(base: arm, line: measure(31, 45), fill: "M 31 13 C 34 10 37 11 38 12.5 L 45 14 L 45 16 L 38 16.5 C 37 21 33 21 31 19.5 Z"),

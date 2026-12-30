@@ -157,7 +157,7 @@ struct EvidenceIdentificationEngine: DescriptionSearching {
         let results = shown.enumerated().map { position, item -> DescriptionSearchCandidate in
             let record = pack.profiles[item.index]
             let own = IdentificationConfidenceEvaluator.confidence(item, best: first.total, runnerUp: shown.count > 1 ? shown[1].total : nil, level: level, decisiveNames: decisive, isDisputed: isDisputed,
-                                                                   rules: confidence, standing: position == 0 ? standing : nil)
+                                                                   rules: confidence, standing: position == 0 ? standing : nil, isFromThinGroup: confidence.isThin(index.profiles[item.index], index))
             // Never more confident than the result above it.
             previous = min(previous, own)
             var evidence = IdentificationExplanationBuilder.evidence(item)

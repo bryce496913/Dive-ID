@@ -5,7 +5,7 @@ that the activation changes nothing else, can be undone, and gives this reposito
 
 Every step is the real tool, run in the copy: `activate`, then publish, regions, the photo
 index's stamp, the search evidence, the species export and the illustration check. Nothing in
-this repository changes. The result is Data/GlobalMarine/Expansion1/Trial.json.
+this repository changes. The result is the Trial.json of the set. Other active sets stay in, before and after.
 """
 import hashlib
 import json
@@ -19,8 +19,6 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 PACKS = "DiveID/Resources/IdentificationPacks"
-RESULT = REPO / "Data/GlobalMarine/Expansion1/Trial.json"
-DECISION = "Data/GlobalMarine/Expansion1/Activation.json"
 EXPORTS = ("exports/species/species_master_export.json", "exports/species/image_generation_queue.json")
 LINKED = ("Reports/IllustrationReview", "archive")  # large, and only read. Data/SpeciesIllustrations is written by the sync, so it is copied
 STEPS = (("publish", ["Tools/FishBaseIntake/publish_global.py"]), ("regions", ["Tools/FishBaseIntake/derive_regions.py"]), ("photo index", ["Tools/PhotoIndex/restamp.py"]),
@@ -71,7 +69,10 @@ def unstamped(path):
     return {k: v for k, v in json.loads(path.read_text()).items() if k != "provenance"}
 
 
-def run(where=None):
+def run(where=None, number=1):
+    global RESULT, DECISION, RECORDS, SET
+    SET, home = ["--set", str(number)], f"Data/GlobalMarine/Expansion{number}"
+    RESULT, DECISION, RECORDS = REPO / home / "Trial.json", f"{home}/Activation.json", REPO / home / "Records.json"
     folder = Path(tempfile.mkdtemp(prefix="dive-id-trial-", dir=where)) / "Dive-ID"
     folder.mkdir()
     try:
@@ -87,14 +88,14 @@ def compare(folder):
     everything(folder)
     idle = {n for n, h in hashes(folder).items() if start.get(n) != h}
     if here.is_file():
-        tool(folder, ["Tools/Expansion/expansion.py", "deactivate"])
+        tool(folder, ["Tools/Expansion/expansion.py", *SET, "deactivate"])
         everything(folder)
     start, old, old_looks = hashes(folder), catalogue(folder), looks(folder)
     old_exports = {n: unstamped(folder / n) for n in EXPORTS}
     if here.is_file():
         shutil.copyfile(here, folder / DECISION)
     else:
-        tool(folder, ["Tools/Expansion/expansion.py", "activate", "--authorized-by", "trial import", "--decision", "A trial in a separate copy. Not an authorisation.", "--date", "2026-12-29"])
+        tool(folder, ["Tools/Expansion/expansion.py", *SET, "activate", "--authorized-by", "trial import", "--decision", "A trial in a separate copy. Not an authorisation.", "--date", "2026-12-29"])
     said = everything(folder)
     new, new_looks = catalogue(folder), looks(folder)
     added = [r for i, r in new.items() if i not in old]
@@ -110,12 +111,12 @@ def compare(folder):
         "speciesExport": said["species export"], "illustrationCheck": said["illustrations"][-2:], "changedWithoutActivation": sorted(idle)}
     if here.is_file():
         result["sameAsHere"] = {"catalogue": new == catalogue(REPO), "searchEvidence": new_looks == looks(REPO), "exports": all(unstamped(folder / n) == unstamped(REPO / n) for n in EXPORTS)}
-    tool(folder, ["Tools/Expansion/expansion.py", "deactivate"])
+    tool(folder, ["Tools/Expansion/expansion.py", *SET, "deactivate"])
     everything(folder)
     back = hashes(folder)
     result["afterRollback"] = {"differentFiles": sorted(n for n in set(start) | set(back) if start.get(n) != back.get(n)), "sameCatalogue": catalogue(folder) == old, "sameSearchEvidence": looks(folder) == old_looks,
                                "exportDiffersOnlyInItsStamp": all(unstamped(folder / n) == old_exports[n] for n in EXPORTS)}
-    result["staged"] = hashlib.sha256((REPO / "Data/GlobalMarine/Expansion1/Records.json").read_bytes()).hexdigest()
+    result["staged"] = hashlib.sha256(RECORDS.read_bytes()).hexdigest()
     RESULT.write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=1, ensure_ascii=False))
     ok = all(result[k] for k in ("existingIDsKept", "existingRecordsUnchanged", "existingSearchEvidenceUnchanged", "addedAreAllDrafts")) and not idle and result["afterRollback"]["sameCatalogue"] and result["afterRollback"]["sameSearchEvidence"] and result["afterRollback"]["exportDiffersOnlyInItsStamp"] and all(result.get("sameAsHere", {}).values())

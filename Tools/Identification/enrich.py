@@ -76,7 +76,7 @@ RUNTIME_SCHEMA = 1
 
 COLOURS = {"black", "blue", "brown", "gray", "green", "olive", "orange", "red", "silver", "white", "yellow", "pink", "purple", "dark"}
 REGIONS = {"body", "head", "face", "eye", "mouth", "snout", "forehead", "chin", "cheek", "gill", "back", "belly", "side", "front", "rear", "dorsalFin", "pectoralFin",
-           "pelvicFin", "analFin", "fins", "tail", "tailBase", "claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column"}
+           "pelvicFin", "analFin", "fins", "tail", "tailBase", "claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column", "rhinophores", "gillPlume", "cerata"}
 FIN_REGIONS = {"dorsalFin", "pectoralFin", "pelvicFin", "analFin", "fins", "tail"}
 KINDS = {"stripes", "spots", "eyespot", "patches", "saddles", "net", "marks"}
 DIRECTIONS = {"vertical", "horizontal", "diagonal", "ring"}
@@ -99,7 +99,9 @@ FEATURES = {name for name, _ in describe.FEATURES} | {"beak", "longSpines", "big
             "forkedTail", "crescentTail", "roundedTail", "pointedTail", "squareTail", "tallDorsal", "smallSecondDorsal", "hammerHead", "saw", "pointedHead", "stinger", "frill", "cheekSpine", "inflates", "upturnedMouth", "eyesOneSide",
             # CC-007I: sea stars, sea anemones and hermit crabs.
             "fiveArms", "manyArms", "longArms", "shortArms", "cushion", "smoothSkin", "longTentacles", "shortTentacles", "bubbleTips", "carpet", "feathery", "hostsFish", "hostsShrimp",
-            "borrowedShell", "oneBigClaw", "hairy", "carriesAnemone"}
+            "borrowedShell", "oneBigClaw", "hairy", "carriesAnemone",
+            # CC-007J: nudibranchs and mantis shrimps.
+            "gillPlume", "cerata", "clubs", "spears", "transparent"}
 HABITATS = {value for kind, value, _ in describe.LIVES if kind == "habitat"} | {"reef", "deep", "shallow"}
 BEHAVIOURS = {value for kind, value, _ in describe.LIVES if kind == "behaviour"} | {"swaying", "attacking", "flying", "hunting", "clinging", "swimming", "feeding"}
 FAMILIES = [{"red", "orange", "pink"}, {"brown", "olive", "dark", "black"}, {"gray", "silver", "white"}, {"blue", "green", "purple"}, {"yellow", "orange", "brown"}, {"gray", "dark", "brown", "olive"},
@@ -110,8 +112,8 @@ MISSING_PARTS = {"sea urchin": FIN_REGIONS | {"tail", "tailBase", "snout", "fore
                  "sea cucumber": FIN_REGIONS | {"tail", "tailBase", "gill", "cheek"}, "jellyfish": FIN_REGIONS | {"tail", "head", "gill"}, "octopus": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "tail"},
                  "turtle": {"dorsalFin", "analFin", "pelvicFin", "gill"}, "crustacean": {"dorsalFin", "analFin", "pelvicFin", "pectoralFin", "gill"}}
 # The other way round: parts only these animals have.
-LIMBS = {"claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column"}
-LIMBS_OF = {"crustacean": {"claws", "legs", "antennae"}, "horseshoe crab": {"legs"}, "mollusk": {"antennae", "arms", "mantleEdge"}, "octopus": {"arms", "mantleEdge"}, "squid": {"arms"},
+LIMBS = {"claws", "legs", "antennae", "arms", "mantleEdge", "disc", "column", "rhinophores", "gillPlume", "cerata"}
+LIMBS_OF = {"crustacean": {"claws", "legs", "antennae"}, "horseshoe crab": {"legs"}, "mollusk": {"antennae", "arms", "mantleEdge", "rhinophores", "gillPlume", "cerata"}, "octopus": {"arms", "mantleEdge"}, "squid": {"arms"},
             "jellyfish": {"arms"}, "sea cucumber": {"arms"}, "sea star": {"arms", "disc"}, "sea anemone": {"arms", "disc", "column"}, "worm": {"arms"}}
 WANTED = {"colour": "Main body colour", "part_colour": "Colour of the tail, a fin or another part", "pattern": "A marking with its colour and place", "shape": "Body shape", "feature": "A feature of the anatomy",
           "life": "Behaviour or habitat beyond the reef"}
@@ -254,7 +256,10 @@ def wording(record, text):
 
 def can_have(feature, record):
     """Whether the word that gave this feature means it in this kind of animal."""
-    return feature not in describe.FEATURES_OF or bool(describe.FEATURES_OF[feature] & set(record["categories"]))
+    kinds = set(record["categories"])
+    if (record.get("taxonomy") or {}).get("order") in {"Nudibranchia", "Doridida"}:
+        kinds.add("nudibranch")  # a sea slug can be warty; a clam's or snail's text says that of its shell
+    return feature not in describe.FEATURES_OF or bool(describe.FEATURES_OF[feature] & kinds)
 
 
 def fitting(rows, record):
@@ -1081,7 +1086,7 @@ def row_errors(row, record):
         check(region not in lacking, f"a {record['categories'][0] if record['categories'] else 'animal'} has no {region}")
     if kind == "colour":
         check(bool(row.get("colours")), "it names no colour")
-        check(not row.get("edge") or region in FIN_REGIONS | {"claws", "legs", "arms", "disc", "column"}, f"an edge colour on {region}")
+        check(not row.get("edge") or region in FIN_REGIONS | {"claws", "legs", "arms", "disc", "column", "mantleEdge", "rhinophores", "gillPlume", "cerata"}, f"an edge colour on {region}")
     elif kind == "pattern":
         check(row.get("pattern") in KINDS, f"pattern {row.get('pattern')!r} is unknown")
         check(row.get("direction") in DIRECTIONS | {None}, f"direction {row.get('direction')!r} is unknown")

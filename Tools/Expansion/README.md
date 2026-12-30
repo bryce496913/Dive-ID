@@ -6,12 +6,22 @@ Research a set of species, check it against the catalogue, try it in a copy, and
 |---|---|
 | `expansion.py` | `facts`, `build`, `check`, `reports`, `trial`, `activate`, `deactivate`. Its opening lines say what each does |
 | `staged.py` | What the catalogue tools read. **Empty until a set has an `Activation.json`.** Expansion1 has had one since 2026-12-30 (D-CC-78) |
-| `reports.py` | The tables in `Reports/Identification/CC-007I.1/` |
+| `rosters.py` | The tables of a set that isn't active yet |
+| `reports.py` | The tables in the reports of each set's pass |
 | `register.py` | Compares every name with WoRMS and OBIS, and writes `NameRegister.json` |
 | `trial.py` | The whole import and rollback in a separate copy |
-| `test_expansion.py` | `python3 -m unittest discover -s Tools/Expansion -p 'test_*.py'` |
+| `test_expansion.py`, `test_sets.py` | `python3 -m unittest discover -s Tools/Expansion -p 'test_*.py'` |
 
-The data is in [Data/GlobalMarine/Expansion1](../../Data/GlobalMarine/Expansion1). `Species.txt` and `Rejected.txt` are written by hand; everything else there is made.
+**Every command takes `--set`.** Without it, set 1.
+
+A new set starts with a folder and an entry in `SETS`, in `expansion.py`.
+
+| Set | Species | State |
+|---|---|---|
+| [Expansion1](../../Data/GlobalMarine/Expansion1) | 165: sea stars, sea anemones, hermit crabs, sharks, rays | Active as drafts |
+| [Expansion2](../../Data/GlobalMarine/Expansion2) | 65: nudibranchs and mantis shrimps | **Staged, not active** ([plan](../../Reports/Identification/CC-007J/ActivationPlan.md)) |
+
+In each folder, `Species.txt` and `Rejected.txt` are written by hand; everything else there is made.
 
 ## Changing a staged species
 
@@ -41,4 +51,4 @@ The data is in [Data/GlobalMarine/Expansion1](../../Data/GlobalMarine/Expansion1
 - The records are drafts. Release shows only records a person has approved in a batch, so an activated set appears in Debug and Internal first.
 - An ID rests on the source's number for the species, not on its name. A renamed species keeps it.
 
-How to let a set in, and how to take it out: [ActivationPlan.md](../../Reports/Identification/CC-007I/ActivationPlan.md).
+How to let a set in, and how to take it out: [set 1](../../Reports/Identification/CC-007I/ActivationPlan.md), [set 2](../../Reports/Identification/CC-007J/ActivationPlan.md). Each set has an `Activation.json` of its own, so one can go without the other.

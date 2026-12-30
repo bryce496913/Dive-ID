@@ -108,7 +108,7 @@ def coverage(catalogue, entries, records):
             "- The other gaps, species by species: [species_data_issues.csv](../../../exports/species/species_data_issues.csv).", "", "No record was changed for any of these gaps: this pass corrects only the questions Codex sent.", ""]
     out += ["## The added species", "", f"**{len(records)} species**, all drafts: in Debug and Internal, never in Release.", ""]
     rows = []
-    for group in X.GROUPS:
+    for group in X.SET["groups"]:
         own = [(e, r) for e, r in zip(entries, records) if e["group"] == group]
         has = lambda test: sum(bool(test(e, r)) for e, r in own)
         rows.append((group.capitalize() + "s", len(own), has(lambda e, r: X.colours_of(e)), has(lambda e, r: X.patterns_of(e)), has(lambda e, r: X.words_of(e, "f")), has(lambda e, r: r["maximumSizeCentimeters"]), has(lambda e, r: r["maximumDepthMeters"] is not None),
@@ -116,7 +116,7 @@ def coverage(catalogue, entries, records):
     out += markdown(["Group", "Species", "Colour", "Marking", "Feature", "Size", "Depth", "Look-alikes", "English name", "Uncertainty noted"], rows + [("All", *(sum(r[i] for r in rows) for i in range(1, 10)))])
     out += ["", "### Where they live", ""] + markdown(["Area", "Added", "Approved"], [(k, v, n(areas[k])) for k, v in Counter(a for r in records for a in r["subregions"]).most_common()])
     used = Counter((e["group"], f) for e in entries for f in X.words_of(e, "f"))
-    out += ["", "### Traits the new words and questions rest on", "", "A trait was added only where these records have it.", ""] + markdown(["Group", "Trait", "Species"], [(g, FEATURE_WORDS.get(f, f), v) for (g, f), v in sorted(used.items(), key=lambda i: (list(X.GROUPS).index(i[0][0]), -i[1])) if f in FEATURE_WORDS])
+    out += ["", "### Traits the new words and questions rest on", "", "A trait was added only where these records have it.", ""] + markdown(["Group", "Trait", "Species"], [(g, FEATURE_WORDS.get(f, f), v) for (g, f), v in sorted(used.items(), key=lambda i: (X.SET["groups"].index(i[0][0]), -i[1])) if f in FEATURE_WORDS])
     return "\n".join(out) + "\n"
 
 
@@ -199,7 +199,7 @@ def outputs():
     handover = table(["speciesId", "active", "scientificName", "commonName", "group", "state", "why", "looks", "features", "whatTellsItApart", "variation", "uncertainty", "ownerDecisionNeeded", "sources"],
                      sorted(((r["id"], "draft" if decisions()[1] and r["id"] not in decisions()[0] else "no", r["scientificName"], r["commonName"], e["group"], s, why, looks_text(e), feature_text(e), " ".join(X.sentences(e, "t")), e.get("v", ""), e.get("u", ""),
                               "yes" if s == ILLUSTRATION[2] else "no", " ; ".join(d["sourceURL"] for d in r["dataSources"])) for (e, r), (s, why) in zip(both, states)),
-                            key=lambda row: (ILLUSTRATION.index(row[5]), list(X.GROUPS).index(row[4]), row[2])))
+                            key=lambda row: (ILLUSTRATION.index(row[5]), X.SET["groups"].index(row[4]), row[2])))
     return {"ActivationRegister.csv": activation(entries, records, sources, names), "ExpansionIllustrations.csv": handover,
             "IdentificationCoverage.md": coverage(catalogue, entries, records), "TaxonomyReview.md": taxonomy(entries, records, sources, names, found)}, Counter(s for s, _ in states)
 

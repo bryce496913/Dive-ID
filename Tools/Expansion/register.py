@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Check the staged names and places against the World Register of Marine Species (WoRMS).
 
-    python3 -I Tools/Expansion/register.py GRID.parquet [--packages DIR]
+    python3 -I Tools/Expansion/register.py GRID.parquet [--packages DIR] [--set N]
 
 GRID.parquet is one file of the OBIS species grids, about 1.5 GB: every place where OBIS or GBIF
 has a species, under the name, number (AphiaID) and family WoRMS accepts. The link is in SOURCE.
-Needs pyarrow (--packages names a folder that holds it). Writes
-Data/GlobalMarine/Expansion1/NameRegister.json, which `expansion.py build` reads: names, numbers
+Needs pyarrow (--packages names a folder that holds it). Writes the
+set's NameRegister.json, which `expansion.py build` reads: names, numbers
 and counts of cells only. The big file itself is never kept.
 
 A cell is a hexagon a few kilometres wide. Its FAO area comes from the plain boxes in `fao_area`,
@@ -20,7 +20,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-FOLDER = Path(__file__).resolve().parents[2] / "Data/GlobalMarine/Expansion1"
+ROOT = Path(__file__).resolve().parents[2] / "Data/GlobalMarine"
 SOURCE = {"name": "OBIS and GBIF species grids", "release": "2026-10-14", "url": "https://github.com/iobis/speciesgrids",
           "file": "https://obis-products.s3.amazonaws.com/speciesgrids/20261014/h3_7/data.parquet", "accessedDate": "2026-12-30"}
 # WoRMS writes the subgenus into these names. It is the same animal.
@@ -76,29 +76,31 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("grid", type=Path)
     parser.add_argument("--packages", type=Path, help="a folder that holds pyarrow")
+    parser.add_argument("--set", type=int, default=1, help="which staged set (default 1)")
     options = parser.parse_args(argv)
+    folder = ROOT / f"Expansion{options.set}"
     if options.packages:
         sys.path.insert(0, str(options.packages))
     import pyarrow.parquet as parquet
-    names = [line[2:].split("|")[0].strip() for line in (FOLDER / "Species.txt").read_text().splitlines() if line.startswith("@ ")]
+    names = [line[2:].split("|")[0].strip() for line in (folder / "Species.txt").read_text().splitlines() if line.startswith("@ ")]
     wanted = {WITH_SUBGENUS.get(n, n): n for n in names}
-    rows = parquet.read_table(options.grid, columns=["species", "AphiaID", "family", "geometry"], filters=[("species", "in", list(wanted))]).to_pylist()
+    rows = parquet.read_table(options.grid, columns=["species", "AphiaID", "family", "order", "geometry"], filters=[("species", "in", list(wanted))]).to_pylist()
     taxa, areas = defaultdict(set), defaultdict(Counter)
     for row in rows:
         name = wanted[row["species"]]
-        taxa[name].add((row["AphiaID"], row["family"]))
+        taxa[name].add((row["AphiaID"], row["family"], row["order"]))
         areas[name][fao_area(*centre(row["geometry"]))] += 1
     out = {}
     for name in names:
         if len(taxa[name]) != 1:
             print(f"{name}: {len(taxa[name])} entries in the register; left out", file=sys.stderr)
             continue
-        (number, family), = taxa[name]
-        out[name] = {"acceptedName": WITH_SUBGENUS.get(name, name), "aphiaID": number, "family": family, "cells": sum(areas[name].values()),
+        (number, family, order), = taxa[name]
+        out[name] = {"acceptedName": WITH_SUBGENUS.get(name, name), "aphiaID": number, "family": family, **({"order": order} if options.set > 1 else {}), "cells": sum(areas[name].values()),
                      "faoCells": {str(a): n for a, n in sorted(areas[name].items(), key=lambda p: (-p[1], str(p[0]))) if a}}
     text = json.dumps({"note": "Written by Tools/Expansion/register.py. The names, numbers and families WoRMS accepts, and in how many cells of each FAO area each species is recorded.",
                        "source": SOURCE, "species": out}, indent=1, ensure_ascii=False) + "\n"
-    (FOLDER / "NameRegister.json").write_text(text)
+    (folder / "NameRegister.json").write_text(text)
     print(f"{len(out)} of {len(names)} staged species found in the register")
     return 0 if len(out) == len(names) else 1
 
