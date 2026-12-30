@@ -1,0 +1,185 @@
+{
+  "id": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "4f7ae6fa22ce304d1dc55f8f267569f9874d1e1597d07736b93cd06b06dda60e",
+      "usage": "standard candidate",
+      "processingID": "9cd6ded043a6cea0da8458250c7ebe902d0dab2cadcdf79ba8cbfaa1c01fd3d5",
+      "historicalIssues": [],
+      "presentationGroup": "complex",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/097/exports/contract/bf37b51d-e820-57de-8d7b-f28d97deb67b/9cd6ded043a6cea0/display/bf37b51d-e820-57de-8d7b-f28d97deb67b-illus-adult-lateral-r1.webp",
+      "bytes": 212664,
+      "size": [
+        1024,
+        726
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "b69d96e80f4f13469997596d2f954b4f03f1452dc3f2626048b5901463c9beb9",
+      "usage": "standard candidate",
+      "processingID": "f15d07bee1d2b928f31977cd28dc97bf49b7999b04186b0cf4eadc63cd1b90e2",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "complex",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/097/exports/contract/bf37b51d-e820-57de-8d7b-f28d97deb67b/f15d07bee1d2b928/thumbnails/bf37b51d-e820-57de-8d7b-f28d97deb67b-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 21864,
+      "size": [
+        256,
+        182
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+      "variant": "adult",
+      "group": "spiny",
+      "view": "lateral",
+      "revision": 1,
+      "id": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+      "assetID": "illus:bf37b51d-e820-57de-8d7b-f28d97deb67b:adult:lateral",
+      "scientificName": "Pterois russelii",
+      "commonName": "Plaintail turkeyfish",
+      "master": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/native.png",
+      "nativeSHA256": "5b8cad0c38c37204a62c0f82aee9155b97326e8811a7a19b24fe39b421432820",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Unspotted tail clear. Check apparent low spine count and eye tentacles."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/generation.json",
+      "generationSHA256": "bc5db9dc58d7e6e79730ef2a55bcc5302ba1d938ced599bc45b94a0f3c55bd96",
+      "origin": "Reports/IllustrationReview/CX-008/097/bf37b51d-e820-57de-8d7b-f28d97deb67b/generation.json",
+      "originSHA256": "bc5db9dc58d7e6e79730ef2a55bcc5302ba1d938ced599bc45b94a0f3c55bd96"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2682718,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            17,
+            0,
+            1522,
+            1024
+          ],
+          "margins": [
+            17,
+            0,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.9798177083333334,
+            1.0
+          ],
+          "centerOffset": [
+            1.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            66,
+            15,
+            1494,
+            1004
+          ],
+          "margins": [
+            66,
+            15,
+            42,
+            20
+          ],
+          "occupancy": [
+            0.9296875,
+            0.9658203125
+          ],
+          "centerOffset": [
+            12.0,
+            -2.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            67,
+            16,
+            1493,
+            1003
+          ],
+          "margins": [
+            67,
+            16,
+            43,
+            21
+          ],
+          "occupancy": [
+            0.9283854166666666,
+            0.9638671875
+          ],
+          "centerOffset": [
+            12.0,
+            -2.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 44,
+      "opaqueEdge": 0,
+      "components": 957,
+      "outsideLargest": 1706,
+      "enclosedTransparent": 5136,
+      "faint": 74213,
+      "possibleMatte": 329
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "097",
+  "processed": "2026-12-30",
+  "scientificReview": "Unspotted tail clear. Check apparent low spine count and eye tentacles.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "bf37b51d-e820-57de-8d7b-f28d97deb67b",
+    "revision": 1,
+    "text": "Plaintail turkeyfish with chestnut bars on cream, spotted brown pectoral fan and plain tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "5b8cad0c38c37204a62c0f82aee9155b97326e8811a7a19b24fe39b421432820",
+    "hashes": [
+      "4f7ae6fa22ce304d1dc55f8f267569f9874d1e1597d07736b93cd06b06dda60e",
+      "b69d96e80f4f13469997596d2f954b4f03f1452dc3f2626048b5901463c9beb9"
+    ]
+  }
+}

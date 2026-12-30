@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3d28a34d-953c-55f6-9d8d-57ee399bab5c",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3d28a34d-953c-55f6-9d8d-57ee399bab5c",
+    "assetID": "illus:3d28a34d-953c-55f6-9d8d-57ee399bab5c:adult:lateral",
+    "scientificName": "Scorpaena plumieri",
+    "commonName": "Spotted scorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/097/3d28a34d-953c-55f6-9d8d-57ee399bab5c/native.png",
+    "nativeSHA256": "4d55873f37988b501ff93869a03466beae9495e38096c0d53f8433213be20375",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check elevated spine posture, tail contrast and concealed inner pectoral marks."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/097/3d28a34d-953c-55f6-9d8d-57ee399bab5c/generation.json",
+    "generationSHA256": "e9e98ed80422a69e982dc8a686dba1b286be72a79078509b41ce2fd9e262656b",
+    "origin": "Reports/IllustrationReview/CX-008/097/3d28a34d-953c-55f6-9d8d-57ee399bab5c/generation.json",
+    "originSHA256": "e9e98ed80422a69e982dc8a686dba1b286be72a79078509b41ce2fd9e262656b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9f6714ebe1be0b3a584eb1a144a31cb325636269598806a828d52f0f1d110ddb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3d28a34d-953c-55f6-9d8d-57ee399bab5c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 16920,
+  "format": "webp",
+  "sha256": "288961d68074cc46f96b05bd8fa6655554bcc477277779a428e23a3f2f101803",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          11,
+          244,
+          129
+        ],
+        "margins": [
+          13,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          13,
+          242,
+          127
+        ],
+        "margins": [
+          15,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          16,
+          14,
+          241,
+          126
+        ],
+        "margins": [
+          16,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 59,
+    "outsideLargest": 177,
+    "enclosedTransparent": 449,
+    "faint": 991,
+    "possibleMatte": 365
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8747,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:11:31.314968+00:00"
+}
