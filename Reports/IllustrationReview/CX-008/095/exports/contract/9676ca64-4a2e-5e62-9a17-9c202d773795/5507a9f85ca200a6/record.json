@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "9676ca64-4a2e-5e62-9a17-9c202d773795",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "9676ca64-4a2e-5e62-9a17-9c202d773795",
+    "assetID": "illus:9676ca64-4a2e-5e62-9a17-9c202d773795:adult:lateral",
+    "scientificName": "Pictichromis porphyrea",
+    "commonName": "Magenta dottyback",
+    "master": "Reports/IllustrationReview/CX-008/095/9676ca64-4a2e-5e62-9a17-9c202d773795/native.png",
+    "nativeSHA256": "767646328f32aa43caf966ecea582bdd07f02d6230e5e05e7e730fa022d0f8a0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic visibility and hue against violet observation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/9676ca64-4a2e-5e62-9a17-9c202d773795/generation.json",
+    "generationSHA256": "203a3793eedd2ff39d0b3ba76644af5456376a32164f8493e52fd594fdcb87bc",
+    "origin": "Reports/IllustrationReview/CX-008/095/9676ca64-4a2e-5e62-9a17-9c202d773795/generation.json",
+    "originSHA256": "203a3793eedd2ff39d0b3ba76644af5456376a32164f8493e52fd594fdcb87bc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5507a9f85ca200a66fc22808975a59486183c85198e4d976134871cb8e3d1bae",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2166,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 404,
+  "path": "display/9676ca64-4a2e-5e62-9a17-9c202d773795-illus-adult-lateral-r1.webp",
+  "bytes": 94340,
+  "format": "webp",
+  "sha256": "fd0db01d76f5c1bdc8129f1c45eb20e5f7cd95ec95eb6df5d522afc1305d2c1b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          973,
+          349
+        ],
+        "margins": [
+          46,
+          46,
+          51,
+          55
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.75
+        ],
+        "centerOffset": [
+          -2.5,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          73,
+          61,
+          955,
+          336
+        ],
+        "margins": [
+          73,
+          61,
+          69,
+          68
+        ],
+        "occupancy": [
+          0.861328125,
+          0.6806930693069307
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          73,
+          62,
+          955,
+          335
+        ],
+        "margins": [
+          73,
+          62,
+          69,
+          69
+        ],
+        "occupancy": [
+          0.861328125,
+          0.6757425742574258
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 119,
+    "outsideLargest": 828,
+    "enclosedTransparent": 1820,
+    "faint": 4313,
+    "possibleMatte": 1563
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.783,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:31.288717+00:00"
+}

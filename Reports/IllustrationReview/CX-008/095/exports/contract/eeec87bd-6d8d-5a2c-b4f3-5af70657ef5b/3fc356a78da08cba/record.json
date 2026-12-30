@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b",
+    "assetID": "illus:eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b:adult:lateral",
+    "scientificName": "Congrogadus spinifer",
+    "commonName": "Spiny eel blenny",
+    "master": "Reports/IllustrationReview/CX-008/095/eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b/native.png",
+    "nativeSHA256": "74157a7fdbe46348ef80df9228576199d3fa6d864d8779aa1fe72a976ca045d0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot trail visible. Check tail termination and head proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b/generation.json",
+    "generationSHA256": "8c061f642182aa62f3f510e0fa7bea39a8142e3c594273fff656e3b8b0655745",
+    "origin": "Reports/IllustrationReview/CX-008/095/eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b/generation.json",
+    "originSHA256": "8c061f642182aa62f3f510e0fa7bea39a8142e3c594273fff656e3b8b0655745"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3fc356a78da08cbafe3f7c2379d2f506bb35f1413df6b61edfc1055e31304992",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      35,
+      9,
+      2142,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/eeec87bd-6d8d-5a2c-b4f3-5af70657ef5b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6850,
+  "format": "webp",
+  "sha256": "cd88eef32eb75b34c62828ac087a2ae54303551d10f4ed881aba3ba8d666e4a1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          22,
+          247,
+          88
+        ],
+        "margins": [
+          9,
+          22,
+          9,
+          14
+        ],
+        "occupancy": [
+          0.9296875,
+          0.6470588235294118
+        ],
+        "centerOffset": [
+          0.0,
+          4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          24,
+          245,
+          70
+        ],
+        "margins": [
+          11,
+          24,
+          11,
+          32
+        ],
+        "occupancy": [
+          0.9140625,
+          0.45098039215686275
+        ],
+        "centerOffset": [
+          0.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          24,
+          244,
+          69
+        ],
+        "margins": [
+          12,
+          24,
+          12,
+          33
+        ],
+        "occupancy": [
+          0.90625,
+          0.4411764705882353
+        ],
+        "centerOffset": [
+          0.0,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 52,
+    "enclosedTransparent": 296,
+    "faint": 525,
+    "possibleMatte": 124
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7843,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:29.362672+00:00"
+}

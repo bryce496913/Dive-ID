@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "60ed229f-97b6-59e0-9d81-4f5b68100913",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "60ed229f-97b6-59e0-9d81-4f5b68100913",
+    "assetID": "illus:60ed229f-97b6-59e0-9d81-4f5b68100913:adult:lateral",
+    "scientificName": "Pseudochromis perspicillatus",
+    "commonName": "Southeast Asian blackstripe dottyback",
+    "master": "Reports/IllustrationReview/CX-008/095/60ed229f-97b6-59e0-9d81-4f5b68100913/native.png",
+    "nativeSHA256": "63ead80be2cc83ff25cb6dc994d54b350a534e24fdf8b084f0f869eca107301a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Stripe alignment plausible. Check rear extent and pectoral detail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/095/60ed229f-97b6-59e0-9d81-4f5b68100913/generation.json",
+    "generationSHA256": "a4e487825f34d015240a0f972469c9105cb21a4424dda83cf784d91c6e62c50a",
+    "origin": "Reports/IllustrationReview/CX-008/095/60ed229f-97b6-59e0-9d81-4f5b68100913/generation.json",
+    "originSHA256": "a4e487825f34d015240a0f972469c9105cb21a4424dda83cf784d91c6e62c50a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1187c7e037da2397ca8f7281601f22b2ff9476790bba9b7dda64fd8c8093724c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 406,
+  "path": "display/60ed229f-97b6-59e0-9d81-4f5b68100913-illus-adult-lateral-r1.webp",
+  "bytes": 86358,
+  "format": "webp",
+  "sha256": "a54751da5b2adf23332feb90adacaff0a5afa9a1b45cc67e47dcf1c9a180f3c7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          46,
+          976,
+          360
+        ],
+        "margins": [
+          63,
+          46,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7733990147783252
+        ],
+        "centerOffset": [
+          7.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          67,
+          68,
+          965,
+          338
+        ],
+        "margins": [
+          67,
+          68,
+          59,
+          68
+        ],
+        "occupancy": [
+          0.876953125,
+          0.6650246305418719
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          69,
+          964,
+          337
+        ],
+        "margins": [
+          68,
+          69,
+          60,
+          69
+        ],
+        "occupancy": [
+          0.875,
+          0.6600985221674877
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 360,
+    "outsideLargest": 3956,
+    "enclosedTransparent": 2117,
+    "faint": 9499,
+    "possibleMatte": 6544
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.025,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T01:55:31.782143+00:00"
+}
