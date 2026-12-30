@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4b6c5590-d8e2-5d51-99a1-a701721a0290",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b6c5590-d8e2-5d51-99a1-a701721a0290",
+    "assetID": "illus:4b6c5590-d8e2-5d51-99a1-a701721a0290:adult:lateral",
+    "scientificName": "Dendrochirus zebra",
+    "commonName": "Zebra turkeyfish",
+    "master": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/native.png",
+    "nativeSHA256": "77905a30aa8cdfdec666ebb8ca626b755a24a9a81b851b27e43a464bfd0bb533",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal spine count, apparently low, and tail proportion."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/generation.json",
+    "generationSHA256": "ec81a29131dcd3b8e9bb25f83863df25ac92fd3f9e84b199a2322037d9e8060c",
+    "origin": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/generation.json",
+    "originSHA256": "ec81a29131dcd3b8e9bb25f83863df25ac92fd3f9e84b199a2322037d9e8060c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ae60fa1c58989ed28fd5906bcae3e043b527f6d5cbeafef8a8e904cd50090d09",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/4b6c5590-d8e2-5d51-99a1-a701721a0290-illus-adult-lateral-r1.webp",
+  "bytes": 232882,
+  "format": "webp",
+  "sha256": "d1a74d455490a59def91005ba6b2a8e1f26228d63160a69fb02b96211ea00b68",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          672
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          51,
+          964,
+          665
+        ],
+        "margins": [
+          68,
+          51,
+          60,
+          53
+        ],
+        "occupancy": [
+          0.875,
+          0.8551532033426184
+        ],
+        "centerOffset": [
+          4.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          52,
+          963,
+          665
+        ],
+        "margins": [
+          69,
+          52,
+          61,
+          53
+        ],
+        "occupancy": [
+          0.873046875,
+          0.8537604456824512
+        ],
+        "centerOffset": [
+          4.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 286,
+    "outsideLargest": 853,
+    "enclosedTransparent": 4540,
+    "faint": 25079,
+    "possibleMatte": 4886
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3399,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:16:41.045945+00:00"
+}

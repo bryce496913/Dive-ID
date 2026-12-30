@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5d82f427-5312-549b-91f7-ea07cd82868b",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5d82f427-5312-549b-91f7-ea07cd82868b",
+    "assetID": "illus:5d82f427-5312-549b-91f7-ea07cd82868b:adult:lateral",
+    "scientificName": "Parascorpaena aurita",
+    "commonName": "Golden scorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/096/5d82f427-5312-549b-91f7-ea07cd82868b/native.png",
+    "nativeSHA256": "0d66064ed25880a11a906fea7df0e198fbe463e07f9ad577a7138f4f8543a471",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify oversized fin and facial flaps, dorsal spine count and band spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/5d82f427-5312-549b-91f7-ea07cd82868b/generation.json",
+    "generationSHA256": "674c71089da2f69aba5ca9b3672f240c7ce3147fec83c540deb81c3632fc32c9",
+    "origin": "Reports/IllustrationReview/CX-008/096/5d82f427-5312-549b-91f7-ea07cd82868b/generation.json",
+    "originSHA256": "674c71089da2f69aba5ca9b3672f240c7ce3147fec83c540deb81c3632fc32c9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f4f56d9233d1facedf1a94bbc22f44e01b7da85bbbc9a730857d6c4eea8057eb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5d82f427-5312-549b-91f7-ea07cd82868b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 18448,
+  "format": "webp",
+  "sha256": "a2047c256da030e6b10878f6abd7ff0938a2c52784db15f8b8364c32d56026c3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          244,
+          129
+        ],
+        "margins": [
+          12,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.90625,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          239,
+          126
+        ],
+        "margins": [
+          17,
+          13,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          13,
+          238,
+          125
+        ],
+        "margins": [
+          18,
+          13,
+          18,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.8
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 73,
+    "outsideLargest": 251,
+    "enclosedTransparent": 673,
+    "faint": 2610,
+    "possibleMatte": 1133
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.126,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:16:42.397410+00:00"
+}

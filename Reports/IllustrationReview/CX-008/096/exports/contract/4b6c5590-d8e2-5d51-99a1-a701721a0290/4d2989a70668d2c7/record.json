@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4b6c5590-d8e2-5d51-99a1-a701721a0290",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4b6c5590-d8e2-5d51-99a1-a701721a0290",
+    "assetID": "illus:4b6c5590-d8e2-5d51-99a1-a701721a0290:adult:lateral",
+    "scientificName": "Dendrochirus zebra",
+    "commonName": "Zebra turkeyfish",
+    "master": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/native.png",
+    "nativeSHA256": "77905a30aa8cdfdec666ebb8ca626b755a24a9a81b851b27e43a464bfd0bb533",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal spine count, apparently low, and tail proportion."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/generation.json",
+    "generationSHA256": "ec81a29131dcd3b8e9bb25f83863df25ac92fd3f9e84b199a2322037d9e8060c",
+    "origin": "Reports/IllustrationReview/CX-008/096/4b6c5590-d8e2-5d51-99a1-a701721a0290/generation.json",
+    "originSHA256": "ec81a29131dcd3b8e9bb25f83863df25ac92fd3f9e84b199a2322037d9e8060c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4d2989a70668d2c7b1957c49646c7a999071c4c94baf2f4511155264023a3944",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/4b6c5590-d8e2-5d51-99a1-a701721a0290-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 23822,
+  "format": "webp",
+  "sha256": "87745bac67c542535754a96ee1ac028e7091a8709ebed726c1485c81bcd2b3cf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          243,
+          169
+        ],
+        "margins": [
+          15,
+          11,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.890625,
+          0.8777777777777778
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          12,
+          241,
+          167
+        ],
+        "margins": [
+          17,
+          12,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8611111111111112
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          14,
+          241,
+          166
+        ],
+        "margins": [
+          17,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8444444444444444
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 16,
+    "enclosedTransparent": 1037,
+    "faint": 1547,
+    "possibleMatte": 348
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.6648,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T03:16:41.111144+00:00"
+}

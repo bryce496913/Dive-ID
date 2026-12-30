@@ -11,3 +11,9 @@ Each entry updates its batch, review sheets, draft text, progress registers, das
 Two dottybacks added using key 234 and FishBase morphology. Check eye line, pelvic rays and tail edges.
 
 Checks passed with 660 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 096
+
+Five additions. Croaker r2 restores pointed caudal. Check mackerel finlets, twinspot feeler attachments and dorsal spine counts.
+
+Checks passed with 665 structurally validated Q90 pairs. Continue from the next held batch.
