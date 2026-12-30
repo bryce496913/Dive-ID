@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7e18bbb5-6a8e-5098-b530-f84d2c1a8d76",
+    "assetID": "illus:7e18bbb5-6a8e-5098-b530-f84d2c1a8d76:adult:lateral",
+    "scientificName": "Caracanthus maculatus",
+    "commonName": "Spotted coral croucher",
+    "master": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/r2/native.png",
+    "nativeSHA256": "630417c4069dc40a340fcab45b2785d7ca1d33bcf9c52b1e4fe2cb52c3114cc5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Smooth forehead and low dorsal improved. Verify dorsal notch, pelvic size and distribution of spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/r2/generation.json",
+    "generationSHA256": "29a6bf22e1d321346efeee25e9a0fc46ac7af57a2e1a917450ee9592bb4ff512",
+    "origin": "Reports/IllustrationReview/CX-008/096/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76/r2/generation.json",
+    "originSHA256": "29a6bf22e1d321346efeee25e9a0fc46ac7af57a2e1a917450ee9592bb4ff512"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5e4691ba81ca37e3f28483715d46c96b3fe4f0ec509de23b729b5fdfb23ce3da",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1756,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/7e18bbb5-6a8e-5098-b530-f84d2c1a8d76-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10382,
+  "format": "webp",
+  "sha256": "82d6cd075f4807e7102a3e5f065c67e1cfc3bc11ae1231bd40aefcd7f10f5fb3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          25,
+          242,
+          123
+        ],
+        "margins": [
+          18,
+          25,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7101449275362319
+        ],
+        "centerOffset": [
+          2.0,
+          5.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          27,
+          240,
+          121
+        ],
+        "margins": [
+          20,
+          27,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.6811594202898551
+        ],
+        "centerOffset": [
+          2.0,
+          5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          28,
+          239,
+          120
+        ],
+        "margins": [
+          20,
+          28,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          1.5,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 32,
+    "enclosedTransparent": 343,
+    "faint": 569,
+    "possibleMatte": 146
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1132,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:03:46.425478+00:00"
+}

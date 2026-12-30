@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "697e7945-2085-50d5-971a-91add36181c7",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "697e7945-2085-50d5-971a-91add36181c7",
+    "assetID": "illus:697e7945-2085-50d5-971a-91add36181c7:adult:lateral",
+    "scientificName": "Acanthocybium solandri",
+    "commonName": "Wahoo",
+    "master": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/native.png",
+    "nativeSHA256": "6c7b0c67797ad4e99e905bac514820963ddf95135b4822f13d31fd45bde4aea4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check finlet count, pelvic visibility and dorsal height."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/generation.json",
+    "generationSHA256": "b86ab530aa18d3fe8e499abcb8fd49761a47bee81a6c74704a90049e17b6d4a6",
+    "origin": "Reports/IllustrationReview/CX-008/096/697e7945-2085-50d5-971a-91add36181c7/generation.json",
+    "originSHA256": "b86ab530aa18d3fe8e499abcb8fd49761a47bee81a6c74704a90049e17b6d4a6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "46cbef8a5ae03a881a77eebcfa08299fdedd97e3b0fe9c0eaace237ff8c87792",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      2161,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 396,
+  "path": "display/697e7945-2085-50d5-971a-91add36181c7-illus-adult-lateral-r1.webp",
+  "bytes": 63980,
+  "format": "webp",
+  "sha256": "fb355da35fa913dcfdde876970f07248bade88d144366a0453527d31598b35bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          54,
+          54,
+          979,
+          344
+        ],
+        "margins": [
+          54,
+          54,
+          45,
+          52
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.7323232323232324
+        ],
+        "centerOffset": [
+          4.5,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          56,
+          99,
+          977,
+          302
+        ],
+        "margins": [
+          56,
+          99,
+          47,
+          94
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.5126262626262627
+        ],
+        "centerOffset": [
+          4.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          57,
+          100,
+          976,
+          301
+        ],
+        "margins": [
+          57,
+          100,
+          48,
+          95
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.5075757575757576
+        ],
+        "centerOffset": [
+          4.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 99,
+    "outsideLargest": 424,
+    "enclosedTransparent": 1651,
+    "faint": 3974,
+    "possibleMatte": 1699
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8746,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T02:02:37.295668+00:00"
+}
