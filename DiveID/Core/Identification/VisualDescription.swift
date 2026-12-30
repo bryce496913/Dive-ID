@@ -289,12 +289,12 @@ extension VisualDescription {
         if habitats.contains(where: { isUsed($0, .habitat) }) { topics.insert(.place) }
         for section in unsure {
             switch section {
-            case .animal: topics.formUnion([.animal, .bodyPlan, .armedKind, .homeShell])
-            case .shape: topics.formUnion([.shape, .discShape])
-            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .finTips, .backFinTip, .tailEdge, .headColor, .limbColor])
-            case .markings: topics.formUnion([.markings, .tailMarks, .limbBands])
-            case .features: topics.formUnion([.tailShape, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailLength, .rough, .backFins, .seeThrough, .shellKind, .skin, .armCount, .armShape, .surface, .tentacles, .tentacleTips, .guests, .clawSize, .hairy])
-            case .size: topics.formUnion([.size, .width])
+            case .animal: topics.formUnion([.animal, .bodyPlan, .armedKind, .homeShell, .headHorns])
+            case .shape: topics.formUnion([.shape, .discShape, .slugShape])
+            case .colors: topics.formUnion([.bodyColor, .tailColor, .finColor, .finTips, .backFinTip, .tailEdge, .headColor, .limbColor, .hornColor, .edgeColor])
+            case .markings: topics.formUnion([.markings, .tailMarks, .limbBands, .tailSpots])
+            case .features: topics.formUnion([.backGrowth, .clawKind, .eyeStalks, .tailShape, .snout, .whiskers, .spines, .head, .antennae, .claws, .tailLength, .rough, .backFins, .seeThrough, .shellKind, .skin, .armCount, .armShape, .surface, .tentacles, .tentacleTips, .guests, .clawSize, .hairy])
+            case .size: topics.formUnion([.size, .width, .smallSize])
             case .habitat: topics.insert(.place)
             case .behavior: topics.formUnion([.activity, .company])
             case .depth: topics.insert(.depth)

@@ -21,3 +21,10 @@ Please check Batch 076 against identified adult references. Source records uncha
 - *Pseudanthias flavicauda*: nothing to change. Confirmed: the source says "deeply emarginate to lunate", so deep lobes fit the record.
 - *Nemanthias ignitus*: **still open.** Sources disagree. FishBase: yellow tail with a broad pinkish streak along each edge. Wikipedia: orange at the base, redder on the lobes. It may be sex or place. Next source: Randall and Lubbock 1981, or a labelled series of photos of both sexes.
 - Photo only, *Luzonichthys whitleyi*: nothing to change in the record, which rests on no photo. Keep not using the photo. Its fingerprint is in the photo search's index, which Release doesn't use; whether to take it out is with the owner.
+
+## Response, CC-007J · 2026-12-30
+
+The held questions again. **No record has changed yet: the owner decides first.** Checked by an agent, not by a person. [Sources and recommendations](../../../Reports/Identification/CC-007J/ScientificCorrections.md)
+
+- *Nemanthias ignitus*: **a fair case, not applied.** Wikipedia, citing the paper that named it: tail orange at the base, redder on the lobes, in both sexes. That fits the photo. Treat the yellow tail as uncertain.
+- The questioned photos: kept out of the next photo index, and still in the bundled one until it is rebuilt on a Mac. [List](../../../Reports/Identification/CC-007J/PhotoReferenceReview.md)

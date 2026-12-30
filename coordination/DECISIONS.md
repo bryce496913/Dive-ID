@@ -87,6 +87,10 @@ Decisions made before 2026-12-26 are in `README.md`, `Docs/` and `Data/CatalogRe
 | D-CC-79 | 2026-12-30 | CX-008 batches 074 to 082 may be in **Debug** builds for review, on the terms of D-CC-68: not a scientific, artwork or production approval, and not for Internal or Release. A later batch or revision needs a decision of its own. | Owner decided (CC-007I.1 brief) |
 | D-CC-80 | 2026-12-30 | CX-008-R29 to R36 may be investigated. A correction a source proves without doubt is made under the policy of D-CC-74. Anything disputed or uncertain waits for the owner. | Owner decided (CC-007I.1 brief) |
 | D-CC-81 | 2026-12-30 | Mantis shrimps and nudibranchs: only what shows that the catalogue can take them. No bulk intake yet. | Owner decided (CC-007I.1 brief) |
+| D-CC-82 | 2026-12-30 | 25 mantis shrimps and 40 nudibranchs may be researched and staged as set 2. **Set 2 isn't active, and activating it needs a decision of its own.** No approval for Release, and nothing goes to Codex's production queue. | Owner decided (CC-007J brief) |
+| D-CC-83 | 2026-12-30 | The held questions, the *Lotilia* split and *Epinephelus quinquefasciatus* are looked into and end in [recommendations](../Reports/Identification/CC-007J/ScientificCorrections.md). Nothing is applied without the owner. | Owner decided (CC-007J brief) |
+| D-CC-84 | 2026-12-30 | The 15 questioned reference photos stay out of the next photo index, by a list that can be undone: `Data/PhotoIndex/Quarantine.json`. No file is deleted. The bundled index changes only when it is rebuilt on a Mac. | Claude Code, within the CC-007J brief. The owner may undo it |
+| D-CC-85 | 2026-12-30 | Where the catalogue holds less than a tenth of a group's known species, a match is "good" only with two telling clues of its own. A lesser name that only says a colour or marking and the kind of animal settles nothing. | Claude Code (implementation) |
 
 ## Waiting for the owner
 

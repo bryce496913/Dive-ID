@@ -58,9 +58,12 @@ final class VisualDescriptionTests: XCTestCase {
 
     /// A build offers an animal, and what only it can have, exactly when its catalogue has one.
     func testAnAnimalIsOfferedOnlyWhereTheCatalogueHasIt() async throws {
-        let pack = try await global(), groups = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"]
+        let pack = try await global(), groups = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab", "slug": "sea slug", "mantis": "mantis shrimp"]
         XCTAssertEqual(VisualTraits.uncertainAnimals, Set(groups.keys))
-        XCTAssertEqual(VisualTraits.absentAnimals(from: pack.profiles), [])
+        // Set 2 (CC-007J) is staged, so nudibranchs and mantis shrimps may still be missing here; the others are in.
+        let all = SpeciesProfileIndex(pack: pack)
+        XCTAssertEqual(VisualTraits.absentAnimals(from: pack.profiles), Set(groups.filter { all.groupSizes[$0.value] == nil }.keys))
+        XCTAssertTrue(VisualTraits.absentAnimals(from: pack.profiles).isDisjoint(with: ["star", "anemone", "hermit"]))
         let approved = pack.profiles.filter { $0.review?.status == .verified }, index = SpeciesProfileIndex(pack: OfflineIdentificationPack(metadata: pack.metadata, profiles: approved))
         XCTAssertEqual(VisualTraits.absentAnimals(from: approved), Set(groups.filter { index.groupSizes[$0.value] == nil }.keys), "as the search sees it")
         for absent in [VisualTraits.uncertainAnimals, ["star"], ["anemone", "hermit"], []] as [Set<String>] {

@@ -263,6 +263,8 @@ struct SpeciesEvidenceRanker: Sendable {
         .longArms: [(.cushion, 1.5), (.shortArms, 0.9)], .shortArms: [(.longArms, 0.9), (.cushion, 0.4)], .cushion: [(.longArms, 1.5), (.shortArms, 0.6)],
         .smoothSkin: [(.longSpines, 1.2), (.bumpySkin, 0.9)], .bumpySkin: [(.smoothSkin, 0.9)],
         .carpet: [(.longTentacles, 1)], .longTentacles: [(.carpet, 1), (.shortTentacles, 0.6)], .shortTentacles: [(.longTentacles, 0.6)], .feathery: [(.carpet, 0.6)],
+        // A sea slug has one or the other, and a mantis shrimp smashes or spears.
+        .gillPlume: [(.cerata, 1.5)], .cerata: [(.gillPlume, 1.5)], .clubs: [(.spears, 1.2)], .spears: [(.clubs, 1.2)],
     ]
     /// An outline that whole families share: right for the animal, and no sign of which of them it is.
     static let outlines = Set(alternatives.keys.map(\.name) + [ShapeClass.flat.name])
@@ -272,6 +274,9 @@ struct SpeciesEvidenceRanker: Sendable {
         guard !own.contains(FeatureSet(feature)) else { return nil }
         return others.first { own.contains(FeatureSet($0.0)) }?.1
     }
+
+    /// Animals a word is also used for, and how much less it fits them than the ones it is for.
+    private static let loosely: [String: (kind: String, cost: Double)] = ["crab": ("hermit crab", 1.2), "shrimp": ("mantis shrimp", 1.2), "lobster": ("mantis shrimp", 2.5)]
 
     /// Traits all forms of the species share.
     private func structural(_ item: DiverObservation, _ prepared: Prepared, _ profile: SpeciesIdentificationProfile, _ index: SpeciesProfileIndex, _ result: inout SpeciesEvidence) {
@@ -296,8 +301,9 @@ struct SpeciesEvidenceRanker: Sendable {
             let share = SpeciesProfileIndex.share(index.groupSizes[id] ?? 0, index.profiles.count)
             // A hermit crab is a crab, but divers say "hermit crab" or "in a shell", so the plain word fits
             // it less: "a crab with a brown shell" has a shell of its own.
-            let isLoosely = id == "crab" && profile.groups.contains("hermit crab")
-            add(.group, isMember ? "\(article(id)) \(id)" : id, max(-4.5, ratio(fit: isMember ? 1 : 0, share: share, hit: weights.groupHit, noise: weights.groupNoise) - (isMember ? isLoosely ? 1.2 : 0 : 2.5)), isMember ? .recordField : nil)
+            // In the same way a mantis shrimp is no shrimp, and is called one, or taken for a small lobster.
+            let loosely = Self.loosely[id].flatMap { profile.groups.contains($0.kind) ? $0.cost : nil }, fits = isMember || loosely != nil
+            add(.group, fits ? "\(article(id)) \(id)" : id, max(-4.5, ratio(fit: fits ? 1 : 0, share: share, hit: weights.groupHit, noise: weights.groupNoise) - (fits ? loosely ?? 0 : 2.5)), fits ? .recordField : nil)
 
         case .shape(let shape):
             let recorded = profile.shapes.map { shape.fit($0) }.max(), known = profile.groupShapes.map { shape.fit($0) }.max() ?? 0
@@ -565,7 +571,7 @@ struct SpeciesEvidenceRanker: Sendable {
     /// Colours the record gives only to a part or a marking.
     private func elsewhere(_ look: SpeciesIdentificationProfile.Appearance) -> ColorSet {
         var set = ColorSet()
-        for fact in look.regional where [.tail, .tailBase, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .fins, .eye, .mouth].contains(fact.region) || fact.isEdge { set.formUnion(fact.colors) }
+        for fact in look.regional where [.tail, .tailBase, .dorsalFin, .pectoralFin, .pelvicFin, .analFin, .fins, .eye, .mouth, .mantleEdge, .rhinophores, .gillPlume, .cerata].contains(fact.region) || fact.isEdge { set.formUnion(fact.colors) }
         for fact in look.patterns { set.formUnion(fact.colors) }
         return set
     }
@@ -605,7 +611,9 @@ struct SpeciesEvidenceRanker: Sendable {
             // Two different animals named: neither is certain.
             // One word that is a name to someone ("chunk") is one here only on its own or as "a …".
             let isLoose = item.range.count == 1 && !(item.range.lowerBound > 0 && ["a", "an", "the"].contains(words[item.range.lowerBound - 1].1))
-            let isDecisive = isWhole || !isPlain && !isLoose
+            // "A blue dragon-like slug" resembles one; "clownfish like a small …" still names it.
+            let after = words.dropFirst(item.range.upperBound).prefix(2).map(\.1), isResemblance = after.count == 2 && after[0] == "like" && !["a", "an", "the", "this", "that"].contains(after[1])
+            let isDecisive = isWhole || !isPlain && !isLoose && !isResemblance
             // "A starfish … like a comet": a likeness to another kind of animal, not the fish of that name.
             let isLikeness = !query.subjectGroups.isEmpty && item.range.lowerBound > 1 && words[..<item.range.lowerBound].suffix(2).contains { $0.1 == "like" }
             for owner in item.owners where !(isLikeness && index.profiles[owner].groups.isDisjoint(with: query.subjectGroups)) && result[owner].map({ !$0.1 }) ?? true {
@@ -614,6 +622,11 @@ struct SpeciesEvidenceRanker: Sendable {
                 let names = isDecisive && !isShared && index.describingNames[item.key]?.contains(owner) != true
                 result[owner] = (item.key, names, isShared, names ? 8 : isShared ? 3 : item.range.count > 2 ? 2 : 0.5)
             }
+        }
+        // "Nembrotha", "a chromodoris something": half of a scientific name leads to all that share it, and settles none.
+        let said = words.map(\.1).filter { !ignorable.contains($0) }
+        if result.isEmpty, said.count <= 2, let genus = said.first, MarineVocabulary.lexicon[genus] == nil {
+            for owner in index.genera[genus] ?? [] { result[owner] = (genus, false, false, 2) }
         }
         return result
     }

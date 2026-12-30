@@ -1,0 +1,703 @@
+# Marine invertebrate expansion, set 2 (CC-007J): what was read about each species, in our own words.
+# `python3 Tools/Expansion/expansion.py --set 2 build` turns this file and SourceFacts.json into Records.json
+# and Observations.jsonl. Not in the app, and not active: see ActivationPlan.md in Reports/Identification/CC-007J.
+#
+# @ accepted name | common name | other names; …
+# z largest size in cm, measurement type [, usual size in cm]        d depth in metres
+# c colours by part: "body:white; rhinophores!:orange" (! is the edge or tips; "body" is the whole look)
+# p markings: kind[:colours][:part][:direction][:count]              f features    o outline    h habitats    b behaviour
+# t what tells it apart, a sentence each                             k similar species = how they differ; …
+# v variation    u what is uncertain or missing    n why a value differs from SeaLifeBase
+# g FAO areas from the pages read, for a species SeaLifeBase lacks: areas | family | order | class | authority
+# s sources read: w Wikipedia, b SeaLifeBase, r Reef Life Survey, o FAO species identification guides,
+#   c Roy's List of Stomatopods (Roy Caldwell, University of California), h Sea Slugs of Hawaii, d DORIS (French divers' federation)
+#
+# Parts of a nudibranch: rhinophores (the two horns on the head), gillPlume (the tuft on the back of a dorid), cerata (the
+# finger-like growths on the back of an aeolid), mantleEdge (the rim of the back or of the foot), back.
+# Parts of a mantis shrimp: claws (the folded front arms), antennae (with their paddle-like scales), legs, tail (the fan), eye.
+# clubs or spears is written only where a page says which. A species whose sources give no English name keeps its scientific name.
+
+== nudibranch
+@ Jorunna parva | Sea bunny |
+z 2.5 bodyLength
+c body:white,yellow,green; rhinophores:black,white; gillPlume:black
+p spots:black
+f gillPlume bumpySkin hairy
+h reef
+t Looks furry, like a tiny rabbit, because the body is covered in small fleshy bumps. | The two horns on its head are black, or black and white, and stand up like ears. | Small black bumps are scattered among bumps of the body colour.
+v White, yellow and green forms exist; green is rarely photographed. A black spot or stripe can show on the foot.
+u It is disputed whether the colour forms are one species.
+s w b r
+@ Thecacera pacifica | Pacific thecacera | Pikachu nudibranch; Orange sea slug
+z 3.5 bodyLength
+c body:orange; rhinophores!:black; gillPlume!:black; tail!:blue,black
+p marks:blue,black
+f gillPlume transparent
+h reef seagrass
+t See-through orange, with black tips on the horns and gills. | The sheaths around the horns have a black edge with a blue patch. | The tip of the tail and of the two growths beside the gills is blue, set off from the orange by a black band.
+v Some have black lines with blue middles on the body.
+s w b r
+@ Hexabranchus sanguineus | Spanish dancer | Spanish dancer nudibranch
+z 40 bodyLength 25
+c body:red,orange
+p patches:red
+f gillPlume frill
+o flat
+h reef
+b night swimming
+t One of the largest sea slugs, often over 20 cm. | When disturbed it unrolls the wide edge of its mantle and swims by rippling it like a skirt. | At rest the edge is rolled upward.
+v From plain orange to mottled red.
+u A study of 2023 showed that at least five species were known under this name, so older sizes and places may belong to another.
+n SeaLifeBase gives 25 cm and the page read 40 cm in the Red Sea. The 60 cm of Reef Life Survey is not used.
+s w b r
+@ Glaucus atlanticus | Blue glaucus | Blue dragon; Blue sea dragon; Sea swallow
+z 4 bodyLength 3
+c body:blue,silver,gray; cerata:blue
+p stripes:blue:head
+f cerata
+o flat
+h open_water
+t Floats upside down at the surface of the open sea. | Six short limbs branch out into rays of finger-like growths. | Dark and pale blue on the side it shows upward, silvery grey on the other.
+k Pteraeolidia ianthina = it is long and thin and crawls on the bottom
+x It can give a painful sting: it stores the stinging cells of the animals it eats.
+s w b
+@ Chromodoris annae | Anna's chromodoris | Anna's magnificent sea slug
+z 5 bodyLength
+c body:blue,black; rhinophores:orange,yellow; gillPlume:orange,yellow; mantleEdge:orange,yellow,white
+p stripes:black:back:horizontal | spots:black
+f gillPlume
+o elongated
+h reef
+t Blue, finely speckled with black, with a black line all round the blue. | A short black dash sits between the two horns. | The edge is white with an orange to yellow line; horns and gills are orange to yellow.
+k Chromodoris elisabethina = it has a black line down the middle and fine short lines beside it; Chromodoris magnifica = it has a broad white edge with an orange line in its middle
+v The blue runs from grey-blue to deep blue, and the black line can be broken.
+n Its page gives 5 cm, SeaLifeBase 2 cm.
+s w b
+@ Chromodoris magnifica | Magnificent chromodoris | Magnificent sea slug; Magnificent nudibranch
+z 9 bodyLength 6
+c body:blue,white,black; rhinophores:orange,red; gillPlume:orange,red; mantleEdge:white,orange
+p stripes:black:back:horizontal
+f gillPlume
+o elongated
+h reef
+t Bluish white with black lines along the back, one of them down the middle. | A broad white border has an orange line in its middle, away from the very edge. | Horns and gills are orange to red.
+k Chromodoris elisabethina = its yellow or orange line is at the edge, with only a thin white band; Chromodoris annae = it has no black line down the middle
+s w b r
+@ Chromodoris lochi | Loch's chromodoris | Loch's magnificent slug
+z 4 bodyLength 3
+c body:blue,white,black; rhinophores:yellow,pink,orange; gillPlume:yellow,pink,orange; mantleEdge:white
+p stripes:black:back:horizontal
+f gillPlume
+h reef
+t Pale blue with a plain white border and no orange or yellow band. | A black line runs round the back outside the horns, and a second down the middle, which can be broken. | Horns and gills are one even colour, from straw to pink or light orange, without white specks.
+k Chromodoris willani = its horns and gills carry clear white specks
+u More than one species is still mixed up under this name.
+s w b r
+@ Chromodoris willani | Willan's chromodoris |
+z 2.5 bodyLength
+c body:blue,white,black; mantleEdge:white
+p stripes:black:back:horizontal | spots:white:rhinophores
+f gillPlume
+t Clear white specks on the horns and gills. | Blue to see-through white with black stripes; the middle one is usually broken.
+k Chromodoris lochi = its horns and gills are one even colour, without white specks
+v From dark blue to see-through white.
+s w b
+@ Chromodoris elisabethina | Elisabeth's chromodoris | Elizabeth's chromodoris
+z 5 bodyLength 4.6
+c body:blue,black; rhinophores:orange,yellow; gillPlume:orange,yellow; mantleEdge:yellow,white,orange
+p stripes:black:back:horizontal
+f gillPlume
+o elongated
+h reef
+t Bright blue with a black line down the middle and fine short lines beside it. | The border is yellow to orange with a thin white band on either side. | Horns and gills are orange.
+k Chromodoris annae = it has no line down the middle and a black dash between the horns; Chromodoris magnifica = its border is mostly white
+n The page read gives 5 cm; Reef Life Survey says both 3 and 7 cm.
+s w b r
+@ Doriprismatica atromarginata | Black-margined nudibranch | Cheesecake nudibranch; Black-margined glossodoris; Black-margined doriprismatica; Glossodoris atromarginata
+z 9 bodyLength 6
+c body:white,yellow,brown; rhinophores:black; gillPlume!:black; mantleEdge:black
+f gillPlume frill
+h reef
+t A thin black line runs along the edge of a strongly folded, wavy mantle. | Cream, lemon or pale brown without other markings. | The clubs of the horns are black.
+v From creamy white through yellow to pale brown; darker brown in Hawaii.
+s w b r h
+@ Goniobranchus kuniei | Kune's chromodoris | Chromodoris kuniei
+z 5 bodyLength 4
+c body:white,yellow; mantleEdge:purple,blue
+p spots:blue,purple
+f gillPlume
+t Dark blue to purple spots, each with a pale blue ring, on a cream back. | A double border, purple and blue.
+k Goniobranchus geminus = its border has four lines, white, grey, white and golden yellow; Hypselodoris tryoni = it has only a thin blue or purple line at the edge and a taller, longer body
+s w b
+@ Goniobranchus geminus | Gem sea slug | Chromodoris geminus
+z 6 bodyLength 5
+c body:brown,yellow; rhinophores:yellow,purple; gillPlume:white; mantleEdge:white,gray,yellow
+p spots:purple
+f gillPlume
+h reef
+t Four lines round the edge, from outside: white, greyish purple, white and golden yellow. | Mauve spots with white rings on a light brown to yellowish back.
+k Goniobranchus kuniei = its border is purple and blue; Hypselodoris tryoni = it has only a thin blue or purple line at the edge
+s w b r
+@ Goniobranchus splendidus | Goniobranchus splendidus | Chromodoris splendidus
+z 5 bodyLength
+d 0 25
+c body:white; rhinophores:red; gillPlume:red,white; mantleEdge:yellow
+p spots:red:back
+f gillPlume
+h reef
+t White with large red spots and a yellow edge. | Horns and gills are red.
+v In the north the red spots join and can form one large patch on the back.
+u Several red-spotted slugs of south-eastern Australia look like it.
+g 57,81,71 | Chromodorididae | Doridida | Gastropoda | (Angas, 1864)
+s w r
+@ Hypselodoris tryoni | Tryon's hypselodoris | Tryon's risbecia; Risbecia tryoni
+z 10 bodyLength
+c body:brown,white; rhinophores:brown; gillPlume:white,brown; mantleEdge:blue,purple
+p spots:purple
+f gillPlume
+h reef
+b pairs
+t Brown with purple spots, each with a white or light ring. | Only a thin blue or purple line at the edge. | Often two or more follow each other closely, touching.
+k Goniobranchus kuniei = it is lower and rounder and has a wide purple border; Goniobranchus geminus = its border has four lines
+s w b r
+@ Phyllidia varicosa | Varicose phyllidia | Swollen phyllidia
+z 12 bodyLength 7
+c body:blue,black,gray
+p spots:yellow:back | stripes:black,blue:back:horizontal
+f bumpySkin
+h reef
+t Rows of bumps with yellow caps on blue-grey ridges that run along the back, with black between them. | A black line runs along the underside of the foot.
+k Phyllidia coelestis = its black line splits into a Y in front of the horns and its foot has no line; Phyllidia ocellata = it is yellow or gold with black rings
+n Its page gives 11.5 cm and Reef Life Survey 12 cm; SeaLifeBase 7 cm.
+s w b r h
+@ Phyllidia coelestis | Celestial phyllidia | Sky blue phyllidia
+z 6 bodyLength
+c body:blue,black,gray; rhinophores:yellow
+p spots:yellow:back | stripes:black:back:horizontal
+f bumpySkin
+o elongated
+h reef lagoon
+t Blue-grey with three black lines; the middle one splits into a Y in front of the horns. | Bigger bumps with yellow caps run down the middle, small ones along the edge.
+k Phyllidia varicosa = it has more ridges and a black line under its foot
+s w b r
+@ Phyllidia ocellata | Ocellate phyllidia |
+z 7 bodyLength 3.5
+c body:yellow,orange,black; rhinophores:orange,yellow
+p spots:white:back | patches:black:back
+f bumpySkin
+h reef
+t Yellow, orange or gold with black rings or blotches around white or grey bumps. | A row of bumps runs down the middle of the back.
+k Phyllidia varicosa = it is blue-grey and black with yellow caps
+v The black rings can be edged with white, and their number grows with the animal.
+s w b r
+@ Phyllidiella pustulosa | Pustulose wart slug | Pimpled phyllidiella; Pustulose phyllidiella; Phyllidia pustulosa
+z 6 bodyLength 5
+c body:black; rhinophores:black; mantleEdge:pink
+p spots:pink,green,white:back
+f bumpySkin
+h reef
+t A hard black body with clusters of pink, green or white bumps. | The horns are black. | The edge is pale pink.
+k Phyllidia varicosa = its bumps have yellow caps on blue ridges
+v The bumps join or separate as it grows, and their colour runs from pink through green to white.
+u Genetic work shows several species under this name.
+s w b r h
+@ Nembrotha kubaryana | Variable neon slug | Dusky nembrotha; Kubaryana's nembrotha
+z 12 bodyLength 6
+c body:black,green; rhinophores:red,green,orange; gillPlume:red,green,orange; mantleEdge:orange,red
+p stripes:green:back:horizontal | spots:green:back
+f gillPlume bumpySkin
+h reef
+t Black with green stripes along the body or green raised spots. | The edge of the foot and the head is bright red-orange.
+k Nembrotha cristata = it has no red or orange edge on its foot
+v Green lines or green bumps; horns and gills red or green.
+n Its page and Reef Life Survey give 12 cm; SeaLifeBase 6 cm.
+s w b r
+@ Nembrotha cristata | Crested nembrotha |
+z 12 bodyLength 5
+d 3 20
+c body:black,green; rhinophores:black,green; gillPlume:black,green
+p spots:green:back
+f gillPlume bumpySkin
+h reef rock
+t Black and covered in raised green bumps. | Horns and gills are black with green edges. | No red or orange edge on its foot.
+k Nembrotha kubaryana = the edge of its foot and head is bright red-orange; Tambja morosa = its spots and edge are blue
+s w b
+@ Tambja morosa | Gloomy nudibranch | Morose tambja; Morose nudibranch; Nembrotha morosa
+z 7 bodyLength
+c body:black,green; mantleEdge:blue
+p spots:blue:back:5 | stripes:blue:head
+f gillPlume
+h reef
+t Black or very dark green with about five round blue spots on the back. | A blue band round the head and a bright blue edge. | The skin is wrinkled.
+k Nembrotha cristata = its markings are green and raised
+v Dark green animals are found in the cooler waters of New South Wales and northern New Zealand.
+s w b
+@ Dendrodoris nigra | Black dendrodoris |
+z 8 bodyLength 5
+c body:black; rhinophores!:white; mantleEdge:red,pink,black
+p spots:white
+f gillPlume frill smoothSkin
+h reef rock rubble
+b hiding
+t Black, very soft and slimy, with a frilly edge. | The tip of each horn is a long white knob. | Often under rocks.
+v Young ones are often bright orange-red, and turn black with a red band inside the edge. At times with white or cream spots.
+u It is probably more than one species.
+s w b r h
+@ Halgerda batangas | Halgerda batangas |
+z 4 bodyLength
+c body:white; mantleEdge:white,orange
+p net:orange:back | spots:orange:back | spots:brown:rhinophores
+f gillPlume bumpySkin
+h reef
+t White with a fine net of orange lines and many orange-tipped bumps. | A row of small orange bumps runs round the pale edge. | Horns and gills are pale with many brown spots.
+s w b r
+@ Notodoris minor | Banana nudibranch | Minor notodoris; Aegires minor
+z 14 bodyLength 9
+c body:yellow,black; rhinophores:yellow; gillPlume:yellow
+p net:black | stripes:black:diagonal
+f gillPlume bumpySkin
+h reef
+t A stiff yellow body with a net of black lines all over. | The gills are partly hidden by three large lobes. | Small, smooth horns.
+u Another species of the genus is yellow with black spots, not lines.
+v Young animals can have some black on the gills and horns.
+n Its page gives 14 cm, SeaLifeBase 9 cm.
+s w b
+@ Pteraeolidia ianthina | Blue dragon nudibranch | Serpent pteraeolidia
+z 20 bodyLength 15
+c body:brown,white; cerata:purple,blue,brown; rhinophores!:purple
+f cerata
+o elongated
+h reef rock
+t A very long body with many clusters of finger-like growths, like a Chinese dragon. | Only two dark purple bands on each long feeler of the mouth. | No white bars or spots on its sides.
+k Pteraeolidia semperi = it has more than two bands on its mouth feelers, and lives in the tropics; Glaucus atlanticus = it floats at the surface of the open sea
+v The growths run from dark purple through lavender to golden brown.
+x It can give a painful sting.
+n Its page gives 20 cm, SeaLifeBase 15 cm.
+u Records from the tropics may belong to Pteraeolidia semperi, which was split from it.
+s w b r
+@ Pteraeolidia semperi | Pteraeolidia semperi |
+d 2 55
+z 21.6 bodyLength
+c body:brown,white; cerata:purple,blue,brown; rhinophores!:purple
+f cerata
+o elongated
+h reef
+t A very long body with many clusters of finger-like growths. | Three or more purple bands on each long feeler of the mouth.
+k Pteraeolidia ianthina = it has only two bands on its mouth feelers, and lives in eastern Australia
+u It was counted with Pteraeolidia ianthina until lately, and is probably more than one species.
+g 51,57,61,71 | Facelinidae | Nudibranchia | Gastropoda | (Bergh, 1870)
+v The growths run from dark purple through lavender to golden brown.
+s w r h
+@ Ceratosoma amoenum | Clown nudibranch | Sweet ceratosoma
+z 6 bodyLength
+d 0 30
+c body:white; rhinophores:red; gillPlume:red
+p spots:orange,purple:back
+f gillPlume
+h reef
+t White with orange and purple spots. | Horns and gills are crimson and white. | Purple marks run along the edge.
+v The spots are largest in New Zealand and finest in the west of Australia.
+s w b r
+@ Flabellina affinis | Mediterranean flabellina | Affinis seaslug
+d 5 50
+z 5 bodyLength
+c body:purple; rhinophores:purple; cerata:purple,red
+p rings:white:cerata
+f cerata
+t Violet all over, with clusters of finger-like growths. | The growths are solid violet below a white ring near the tip.
+k Edmundsella pedata = its growths show a red core and join in bunches at the base
+s w b d
+@ Edmundsella pedata | Violet sea slug | Flabellina pedata; Coryphella pedata
+z 5 bodyLength 2
+c body:pink,purple; rhinophores!:white; cerata!:white; cerata:red,pink
+p rings:white:cerata
+f cerata
+h rock
+t Pink-purple all over, with white tips. | The growths have a white ring near the tip, stand in bunches joined at the base, and usually show a red core.
+k Flabellina affinis = the violet of its growths hides the core
+v Up to 5 cm in the Atlantic, about 2 cm in the Mediterranean.
+s w b d
+@ Felimare picta | Regal sea goddess | Giant doris; Florida regal doris; Hypselodoris picta
+z 13 bodyLength 8
+c body:blue,purple,yellow; mantleEdge:yellow
+p stripes:yellow:back:horizontal | spots:yellow
+f gillPlume
+h rock
+t A large dark blue slug with yellow lines or spots and a yellow edge.
+k Felimare cantabrica = its edge has a light blue band inside the yellow line, and each gill carries a yellow V upside down
+v From almost black in the Atlantic to pale, violet blue in old Mediterranean animals. Small ones have a white edge.
+n Its page gives 13 cm, SeaLifeBase 6.4 cm.
+s w b
+@ Felimare cantabrica | Felimare cantabrica | Hypselodoris cantabrica
+v Small ones have few spots. They grow more, and the middle line breaks up, as it grows.
+h rock
+d 0 30
+z 6.5 bodyLength
+c body:blue,yellow; rhinophores:blue,yellow; gillPlume:blue,yellow; mantleEdge:yellow,blue
+p stripes:yellow:back:horizontal | spots:yellow
+f gillPlume
+t Dark blue with yellow lines and spots; a yellow line runs down the middle. | A fine yellow edge with a light blue band inside it. | Horns nearly black-blue with a dotted yellow line behind; each gill carries a yellow V upside down.
+k Felimare picta = it grows larger and its edge is all yellow
+g 27 | Chromodorididae | Doridida | Gastropoda | (Bouchet & Ortea, 1980)
+n DORIS gives 6.5 cm, and up to 11 cm from another book; its Wikipedia page calls horns and gills purple.
+s w d
+@ Cratena peregrina | Pilgrim hervia | Tricolor nudibranch
+z 5 bodyLength 3
+d 5 50
+c body:white; rhinophores:orange; cerata:red,purple,brown,blue; cerata!:blue
+f cerata
+o elongated
+h rock
+t Milky white with bright orange horns. | Eight to ten clusters of red, purple or brown growths with glowing blue tips. | A long, pointed tail.
+s w b
+@ Peltodoris atromaculata | Dotted sea slug | Discodoris atromaculata
+z 12 bodyLength 6
+c body:white,brown; rhinophores:white; gillPlume:white
+p spots:brown | patches:brown
+f gillPlume
+h rock wall
+t White with dark brown blotches of all sizes, like the coat of a cow. | Horns and gills are white. | Usually on the hard sponge it eats, in shade or caves.
+v More of the animal is brown in the east of the Mediterranean.
+s w b d
+@ Limacia clavigera | Orange-clubbed sea slug | Orange-clubbed nudibranch
+z 2 bodyLength
+c body:white; rhinophores!:orange; gillPlume!:orange; mantleEdge!:orange
+p spots:orange:back
+f gillPlume bumpySkin
+t White with many orange-tipped growths round its body. | Raised orange spots on the back; horns and gills have orange tips.
+u Animals from the Mediterranean and South Africa are now other species.
+s w b
+@ Flabellinopsis iodinea | Spanish shawl |
+z 7 bodyLength
+d 0 40
+c body:purple; rhinophores:red; cerata:orange
+f cerata
+t Purple body with a cloak of bright orange growths. | The horns are deep red.
+g 67,77,87 | Flabellinopsidae | Nudibranchia | Gastropoda | (J. G. Cooper, 1863)
+s w
+@ Hermissenda crassicornis | Opalescent nudibranch | Thick-horned nudibranch; Horned aeolid; Opalescent sea slug
+z 7 bodyLength 5
+c body:white,brown; cerata:brown,orange
+p stripes:orange:head:horizontal | stripes:white:cerata | stripes:white:back:horizontal
+f cerata
+h rock seagrass
+t An orange stripe on the head and white lines along the back. | White lines on the finger-like growths, too.
+v Its colours differ from place to place.
+u South of northern California it is replaced by Hermissenda opalescens, which looks much the same.
+n Its page gives 5 cm, SeaLifeBase 7 cm.
+s w b
+@ Chromolaichma sedna | Chromolaichma sedna | Glossodoris sedna; Chromodoris sedna
+z 6.5 bodyLength
+d 1 29
+c body:white; rhinophores!:red; gillPlume!:red; mantleEdge:yellow,red,white
+f gillPlume frill
+h mangrove
+t White with a red and a yellow line round its wavy edge. | The upper half of the horns and the tips of the gills are red.
+u Its home is the eastern Pacific; it has been brought to the western Atlantic.
+g 77,87,31 | Chromodorididae | Doridida | Gastropoda | (Ev. Marcus & Er. Marcus, 1967)
+s w
+@ Diaulula sandiegensis | San Diego dorid | Ringed nudibranch; Ringed dorid; Leopard dorid
+z 10 bodyLength 8
+d 0 35
+c body:white,yellow,brown
+p rings:brown:back | spots:brown:back
+f gillPlume
+h rock sand
+t Pale with a few dark brown rings and spots scattered over the back. | The back looks like velvet.
+n Its page gives 10 cm, SeaLifeBase 8 cm.
+s w b
+@ Melibe leonina | Hooded nudibranch | Lion nudibranch; Lion's mane nudibranch
+z 10 bodyLength
+c body:white,yellow,green
+f cerata transparent
+t A big round hood with a double fringe, which it throws like a net. | The body is see-through, without colour or pale yellow or green. | Two rows of flat growths like paddles on its back.
+u Its order puts it with the aeolids, but its growths are flat, not finger-like.
+n Its page gives an average of 10.2 cm, SeaLifeBase 9 cm.
+s w b
+@ Dondice occidentalis | Fringe-back nudibranch | Western dondice
+z 5 bodyLength
+c body:gray,white; cerata:gray,blue,white
+p stripes:orange,yellow:back:horizontal | stripes:blue,white:cerata
+f cerata transparent
+o elongated
+h seagrass
+t See-through grey with a yellow or orange line down the middle, from the head back. | Clusters of growths, often with blue or white bands.
+v A broken white or blue line and white spots can show on the back.
+s w b
+== mantis shrimp
+@ Odontodactylus scyllarus | Peacock mantis shrimp | Harlequin mantis shrimp; Painted mantis shrimp; Clown mantis shrimp
+z 18 totalLength
+c body:green,blue,red; legs:orange,red; tail:blue,red
+p spots:black,white:front
+f clubs
+h reef sand rubble
+b hiding burrowing
+t Green to blue-green with orange legs and spots like a leopard's on the front of its shell. | Deep blue tail fan and bright red fringes. | It strikes with rounded clubs, and is out by day.
+k Odontodactylus brevirostris = it is mottled brown with a pink tail fan and red and white banded arms
+x Also called thumb splitter: its strike can injure a finger.
+s w b r o c
+@ Odontodactylus brevirostris | Shortnose mantis shrimp |
+d 10 50
+z 7 totalLength
+c body:brown; tail:pink
+p stripes:red,white:claws | patches:brown
+f clubs
+h sand rubble
+b burrowing
+t Mottled brown with a pink tail fan. | Red and white bands on the folded front arms, which end in clubs.
+k Odontodactylus scyllarus = it is green with orange legs and spots on its shell; Odontodactylus cultrifer = it is olive with a blue and red tail fan and a thin keel on the tail; Odontodactylus latirostris = it looks almost the same, with bluish purple or red scales by the feelers, and is recorded from the Indian Ocean to New Caledonia
+n No source table gives a size; its page gives 2.5 to 7 cm.
+s w b c
+@ Odontodactylus cultrifer | Pastel odontodactylid mantis shrimp |
+p stripes:red:tail:horizontal:1
+z 12.5 totalLength
+c body:green,brown; tail:blue,red; antennae:yellow,purple
+f clubs
+h sand mud
+b burrowing
+t Pale olive to brown with a bluish shine. | Its tail fan is blue at the base and red further out. | The scales by its feelers are yellow with purple tips. | A thin upright keel stands on the middle of its tail, larger in males.
+k Odontodactylus scyllarus = it is deep green and blue with spots on its shell; Odontodactylus brevirostris = it is brown with red and white banded arms
+n The FAO guide calls the body "pastels" and the tail fan pink or purple; Roy's List, which is followed, names the colours.
+s b o c
+@ Lysiosquilla maculata | Zebra mantis shrimp | Striped mantis shrimp; Common banded mantis shrimp; Razor mantis
+v The dark bands run from tan to nearly black. A ripe female shows a pink line along the body.
+z 40 totalLength
+c body:white,dark; tail!:black
+p stripes:dark:body:vertical
+f spears
+h sand mud
+b burrowing hiding night
+t Light and dark bands across the whole body, like a zebra. | The largest mantis shrimp. | It waits in a sand burrow and strikes with spears.
+k Lysiosquilla sulcata = the inner blade of its tail fan is pale to the tip, not half dark; Lysiosquilla scabricauda = it lives in the western Atlantic; Lysiosquilla lisa = its bands are reddish brown and its legs have orange fringes
+s w b o c
+@ Lysiosquilla sulcata | Lysiosquilla sulcata |
+z 15.3 totalLength
+c body:white,dark; tail!:white
+p stripes:dark:body:vertical
+f spears
+h sand
+b burrowing
+t Light and dark bands across the body. | The inner blade of the tail fan is pale to its tip.
+k Lysiosquilla maculata = the outer half of the inner blade of its tail fan is dark, and it grows much larger
+u The bands are described for its whole family in the guide read, not for it alone.
+s b o
+@ Lysiosquilla scabricauda | Smooth mantis shrimp |
+z 30 totalLength
+c body:white,dark
+p stripes:dark:body:vertical
+f spears
+h mud sand
+b burrowing
+t A smooth body with clear dark and light bands. | Very large front arms with nine or ten long, sharp spines. | The end of the tail is prickly with small bumps.
+k Lysiosquilla maculata = it lives in the Indian and Pacific Oceans; Lysiosquilla glabriuscula = the scales by its feelers carry a yellow spot
+n No source table gives a size; the FAO guide gives 30 cm.
+s b o
+@ Gonodactylus smithii | Purple spot mantis shrimp | Smith's mantis shrimp
+v Below 10 m many are maroon.
+z 9 totalLength
+c body:green,red; antennae:yellow; claws:green,red
+p spots:purple,red:claws
+f clubs
+h reef rubble seagrass
+b hiding
+t Green to dark green, with a maroon to purple spot ringed in white on the inside of each front arm. | The scales by the feelers are yellow. | The striking part of the arm is red.
+k Gonodactylus chiragra = the spot on its front arm is white; Gonodactylaceus falcatus = its spot is orange to greenish yellow
+n Roy's List gives 9 cm. Its Wikipedia page names 38 cm as the largest, which can't be right for this animal.
+s w b c
+@ Gonodactylus chiragra | Clubfoot mantis shrimp |
+p spots:white:claws
+z 10.5 totalLength
+c body:brown,green,gray,white
+f clubs
+h reef
+b hiding crawling
+t Males are brown to dark green, females grey-green to white. | A white spot on the inside of each front arm. | Stout clubs with a much thickened heel. | It lives in holes of the shallow reef flat.
+k Gonodactylus smithii = its spot is purple with a white ring, not white
+v Males are darker than females.
+s w b c
+@ Gonodactylaceus falcatus | Philippine mantis shrimp | Gonodactylus falcatus
+z 8 totalLength
+c body:green,brown; antennae:red,orange,blue; legs:yellow,orange
+p spots:orange,yellow,green:claws
+f clubs
+h reef rubble
+b hiding
+t Dark green with red or orange feelers and a coloured spot on the front arm. | The legs run from bright yellow to dull orange. | Pairs of black spots near the tail.
+k Gonodactylus smithii = its spot is maroon to purple with a white ring; Gonodactylaceus ternatensis = it has red lines between the body rings
+v Males are darker with red bands; females are lighter and reddish brown.
+n Roy's List gives 8 cm, SeaLifeBase 6.2 cm.
+u Its Wikipedia page gives the spot on the front arm as orange, Roy's List as greenish yellow.
+s w b c
+@ Neogonodactylus oerstedii | Neogonodactylus oerstedii | Gonodactylus oerstedii
+z 7 totalLength
+c body:green,white
+p net:green | patches:green | spots:purple:claws
+f clubs
+h reef rubble
+b hiding
+t From light cream to a green checkered pattern. | A purple spot on the inside of each front arm, darker in males. | It lives in holes of the reef and returns to the same one.
+k Neogonodactylus bredini = the spot on its front arm is white
+s w b c
+@ Neogonodactylus bredini | Split-thumb mantis shrimp | Gonodactylus bredini
+p spots:white:claws
+z 7.5 totalLength
+d 0 15
+c body:green,red,blue; legs:yellow,orange; claws:pink
+f clubs
+h reef rubble rock
+b hiding
+t Usually light green with yellow or orange walking legs. | The striking part of the front arm is pink, and the spot on the inside of the arm is white.
+k Neogonodactylus oerstedii = the spot on its front arm is purple
+v Reddish, dark green and blue animals occur.
+s w b c
+@ Squilla mantis | Spot-tail mantis shrimp | Spottail mantis shrimp; Canocchia
+z 20 totalLength
+c body:brown
+p eyespot:brown,white:tail:2
+f spears
+h sand mud
+b burrowing night
+t Dull brown with two brown spots ringed in white at the base of the tail. | Long front arms like spiny combs. | It lives in a burrow on sand or mud.
+s w b
+@ Squilla empusa | Rough mantis shrimp |
+z 18.5 totalLength
+c body:brown; eye:green; tail:yellow,black
+f spears ridges
+p patches:black:back
+h mud sand
+b burrowing night
+t A ridged brown body with a yellow and black tail fan and shining green eyes. | Each front arm has six sharp teeth. | It lives in a U-shaped burrow in mud.
+n Its page gives 30 cm; the FAO guide, which is followed, 18.5 cm.
+s w b o c
+@ Pseudosquilla ciliata | False mantis shrimp | Common mantis shrimp; Rainbow mantis shrimp; Ciliated mantis shrimp
+z 9.5 totalLength
+c body:yellow,green,red,brown,black
+p patches:black:back | stripes
+h sand mud seagrass rubble
+b burrowing night
+t Of one colour, marbled or striped, and very variable. | Often a dark patch where the body meets the tail, and another at the edge of the tail. | Its eyes are long, with a rounded end.
+v It turns green among seagrass and red among red algae; from yellowish to almost black.
+s w b c
+@ Haptosquilla trispinosa | Haptosquilla trispinosa |
+v Cream and white on sand, mottled green or brown on the reef flat.
+z 5 totalLength 3.5
+c body:gray,green,brown,white; antennae:yellow,red
+f clubs
+p marks:blue
+h reef rubble
+b hiding
+t Tiny, and coloured like the rubble it lives in. | Its long feelers are striped yellow and red. | Shining blue patches near the mouth show when it threatens.
+n Its page gives 4 to 5 cm, SeaLifeBase 4.3 cm.
+s w b c
+@ Hemisquilla californiensis | Blueleg mantis shrimp |
+v Adult males have red patches on the shell.
+d 10 50
+z 32 totalLength
+c body:brown; legs:blue; claws:yellow; tail:blue,red; antennae:blue
+p eyespot:tail:2
+f clubs
+h sand mud
+b burrowing
+t A large brown animal with blue legs, yellow front arms and a blue tail fan with a red fringe. | Two bright eye-like spots under the tail, which it flashes. | It strikes with the heel of its long front arms.
+n Roy's List gives 32 cm; its Wikipedia page 25 cm.
+s w b c
+@ Heterosquilla tricarinata | Heterosquilla tricarinata |
+c body:brown,white,green
+p stripes:red:back:horizontal:1
+h mud
+b burrowing
+t Light beige to greenish; females often have a clear red stripe along the back. | It lives in burrows on tidal mud flats.
+u No page that could be read gives a size, or says whether its front arms are clubs or spears; one calls them sharp.
+s w b
+@ Odontodactylus japonicus | Odontodactylus japonicus |
+z 17.5 totalLength
+c body:pink,orange,green; tail:yellow,red; antennae:white,purple,orange
+p patches:brown:front
+f clubs
+h sand
+b burrowing
+t Males are salmon pink; females have a greenish tint towards the tail. | A yellow tail fan with a red fringe. | Brown patches on the front of the shell.
+k Odontodactylus scyllarus = it is green with spots like a leopard's on its shell; Odontodactylus brevirostris = it is mottled brown with a pink tail fan
+v Male and female differ in colour.
+u It lives at 30 to 100 m, so few divers meet it. Its evidence rests on one specialist's page.
+s b c
+@ Odontodactylus latirostris | Pink tail mantis shrimp |
+z 8 totalLength
+d 15 50
+c body:brown; claws:red,white; tail:pink; antennae:blue,purple,red
+p stripes:red,white:claws | patches:brown
+f clubs
+h sand rubble
+b burrowing
+t Mottled brown with red and white front arms and a pink tail fan. | The scales by the feelers are bluish purple in females and red in males.
+k Odontodactylus brevirostris = it looks almost the same, and is recorded from Hawaii and the central Pacific
+v Male and female differ in the colour of the scales by the feelers.
+u Odontodactylus brevirostris has the same body, arm and tail colours; only the scales by the feelers and the place tell them apart.
+n Roy's List gives 8 cm; SeaLifeBase has no size.
+s b c
+@ Lysiosquilla glabriuscula | Caribbean striped mantis shrimp | Lysiosquillina glabriuscula
+z 22 totalLength
+d 0 40
+c body:white,brown; antennae:dark,yellow
+p stripes:brown:body:vertical | patches:yellow:front | spots:yellow:antennae
+f spears
+h sand reef
+b burrowing
+t Bands of pale cream and tan to brown across the whole body. | The scales by its feelers are dark with a yellow spot in the middle. | Yellow patches on the shell.
+k Lysiosquilla scabricauda = no yellow spot is given for its scales, and its tail is prickly with small bumps; Lysiosquilla maculata = it lives in the Indian and Pacific Oceans
+s b c
+@ Lysiosquilla lisa | Giant spearing mantis shrimp | Lysiosquillina lisa
+z 32 totalLength
+d 10 30
+c body:red,brown,white; legs:orange; eye:white
+p stripes:red,brown:body:vertical | spots:white:eye | patches:brown:tail
+f spears
+h sand
+b burrowing
+t Reddish brown and cream bands across the whole body. | Orange fringes on the legs. | It lives in burrows in dark volcanic sand.
+k Lysiosquilla maculata = its bands are tan to dark brown, without the red
+s b c
+@ Gonodactylaceus ternatensis | Gonodactylaceus ternatensis |
+z 12 totalLength
+d 0 10
+c body:green; antennae:blue,orange,yellow; tail:blue,orange,yellow
+p stripes:red:body:vertical | spots:orange:claws
+f clubs
+h reef
+b hiding
+t Dark green with red lines between the rings of its body. | A bright orange spot on the inside of each front arm. | It lives among finely branched live coral.
+k Gonodactylaceus falcatus = it has no red lines between the rings of its body; Gonodactylus smithii = the spot on its front arm is purple with a white ring
+v Males have a blue tail fan and blue scales by the feelers; in females both are orange or yellow.
+n Roy's List gives 12 cm, SeaLifeBase 8.7 cm.
+s b c
+@ Oratosquilla oratoria | Japanese mantis shrimp | Shako
+z 18.5 totalLength
+c body:gray; tail:blue,yellow
+p stripes:red:back:horizontal | stripes:green:body:vertical | spots:yellow:claws
+f spears ridges
+h mud sand
+b burrowing
+t Light grey, with red ridges along the body and a green rear edge to each ring. | The tail fan is dark blue and yellow. | It lives in burrows in muddy bays.
+k Squilla mantis = it has two eye-like spots on its tail, and lives in the eastern Atlantic and Mediterranean
+s b c
+@ Echinosquilla guerinii | Urchin mantis shrimp | Urchin-tail mantis shrimp
+z 8 totalLength
+c body:red,orange,yellow; tail:white
+p spots:white | stripes:white:front:vertical
+f clubs
+h reef wall
+b hiding
+t Its last tail plate is covered in white spines and looks like a small sea urchin in a hole. | Red, or orange to yellow, with white spots that join to a band across the shell and front arms.
+u Divers usually see only the spiny tail that closes its hole. Its evidence rests on one specialist's page.
+s b c
+@ Pseudosquillana richeri | Pseudosquillana richeri |
+z 8.7 totalLength
+d 0 15
+c body:brown,red; claws:purple
+p spots:blue,white | spots:orange:claws | eyespot:dark:tail
+f spears
+h reef rubble
+b hiding
+t Brown to maroon with many bluish-white spots. | The striking part of the front arm is purple, and the spot on its inside is bright orange. | A dark spot in the middle of the shell, and dark eye-like spots on the sides near the tail.
+k Pseudosquilla ciliata = no pale spots or purple arms are given for it
+s b c

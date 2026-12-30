@@ -75,6 +75,9 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
     case claws, legs, antennae, arms, mantleEdge
     /// CC-007I. The middle of a sea star or of a sea anemone's upper side, and an anemone's stalk.
     case disc, column
+    /// CC-007J. A sea slug's two horns, the tuft of gills on the back of some, and the finger-like growths on the
+    /// back of others. Words for these are read this way only where a sea slug is described.
+    case rhinophores, gillPlume, cerata
 
     /// The part's plain name.
     var name: String {
@@ -90,6 +93,9 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
         case .mantleEdge: "edge of the mantle"
         case .disc: "middle"
         case .column: "stalk"
+        case .rhinophores: "horns"
+        case .gillPlume: "feathery gills"
+        case .cerata: "finger-like growths"
         default: String(describing: self)
         }
     }
@@ -104,6 +110,7 @@ enum BodyRegion: Int, CaseIterable, Codable, Sendable {
         [.head, .face, .forehead, .cheek, .snout, .chin, .mouth], [.face, .eye, .cheek, .head], [.gill, .cheek, .side, .front],
         [.fins, .dorsalFin, .pectoralFin, .pelvicFin, .analFin], [.back, .dorsalFin], [.belly, .pelvicFin, .analFin],
         [.tail, .tailBase, .rear], [.front, .head], [.body, .side, .back], [.claws, .legs], [.body, .column],
+        [.rhinophores, .antennae], [.rhinophores, .head], [.gillPlume, .gill], [.cerata, .back], [.cerata, .arms],
     ]
 }
 
@@ -183,6 +190,8 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
     case longTentacles, shortTentacles, bubbleTips, carpet, feathery, hostsFish, hostsShrimp
     // Hermit crabs.
     case borrowedShell, oneBigClaw, hairy, carriesAnemone
+    // CC-007J. Sea slugs: what they have on their backs. Mantis shrimps: what they strike with.
+    case gillPlume, cerata, clubs, spears
 
     var name: String {
         switch self {
@@ -255,6 +264,10 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
         case .oneBigClaw: "one claw much larger"
         case .hairy: "hairy legs or claws"
         case .carriesAnemone: "sea anemones on its shell"
+        case .gillPlume: "feathery tuft on its back"
+        case .cerata: "finger-like growths on its back"
+        case .clubs: "front arms like clubs"
+        case .spears: "front arms like spears"
         case .hammerHead: "hammer-shaped head"
         case .saw: "saw-like snout"
         case .smallMouth: "small mouth"
@@ -265,7 +278,7 @@ enum AnatomyFeature: Int, CaseIterable, Codable, Sendable {
         case .legs: "legs or leg-like fins"
         case .pointedHead: "pointed head"
         case .stinger: "stinging tentacles"
-        case .frill: "frilly fin around the body"
+        case .frill: "frilly edge around the body"
         }
     }
 }

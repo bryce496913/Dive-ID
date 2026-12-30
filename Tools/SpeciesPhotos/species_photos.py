@@ -28,6 +28,7 @@ OUT = ROOT / "Data/SpeciesPhotos"
 CACHE = OUT / "cache"
 REPORT = ROOT / "Reports/SpeciesPhotoCoverage.json"
 CHOICES = OUT / "PhotoChoices.json"
+QUARANTINE = OUT.parent / "PhotoIndex/Quarantine.json"
 
 RESOLVED, SYNONYM, AMBIGUOUS, UNMATCHED = "resolved", "synonym", "ambiguous", "unmatched"
 
@@ -125,13 +126,15 @@ def load_choices(path=CHOICES):
     """({speciesID: [chosen photo IDs]}, {excluded photo IDs}). A choice still has to pass every
     filter; it only moves to the front. Excluding a photo is how a rejection sticks across runs."""
     path = Path(path)
+    # Photos held back from the photo index are never picked again either, until they are released.
+    held = {p["photoID"] for p in json.loads(QUARANTINE.read_text())["photos"]} if path == Path(CHOICES) else set()
     if not path.exists():
-        return {}, set()
+        return {}, held
     document = json.loads(path.read_text())
     chosen = {}
     for entry in document.get("chosen", []):
         chosen.setdefault(entry["speciesID"].lower(), []).append(entry["photoID"])
-    return chosen, {entry["photoID"] for entry in document.get("excluded", [])}
+    return chosen, {entry["photoID"] for entry in document.get("excluded", [])} | held
 
 
 def select(client, resolved, policy, choices=({}, set())):

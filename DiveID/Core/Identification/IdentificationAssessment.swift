@@ -58,7 +58,8 @@ struct IdentificationConfidenceEvaluator: Sendable {
     static let minimumInformation = 1.95
 
     private static let telling: Set<AnatomyFeature> = [.saw, .hammerHead, .horns, .shell, .flippers, .claws, .arms, .wings, .inflates, .eyesOneSide, .stinger, .tubeMouth, .sucker,
-                                                      .carpet, .bubbleTips, .borrowedShell, .manyArms]
+                                                      .carpet, .bubbleTips, .borrowedShell, .manyArms,
+                                                      .gillPlume, .cerata, .clubs, .spears]
 
     /// How much a description says, whatever it matches: colour, size and "fish" say little.
     static func information(_ parsed: ParsedDescription) -> Double {
@@ -120,7 +121,7 @@ struct IdentificationConfidenceEvaluator: Sendable {
     /// 0...1 for one candidate, against the totals of the others. `standing` is what the leader's lead
     /// over them rests on; nil for the others, which never stand above the leader.
     static func confidence(_ item: SpeciesEvidence, best: Double, runnerUp: Double?, level: ObservationInformationLevel, decisiveNames: Int, isDisputed: Bool = false,
-                           rules: ConfidenceRules = .standard, standing: LeaderStanding? = nil) -> Double {
+                           rules: ConfidenceRules = .standard, standing: LeaderStanding? = nil, isFromThinGroup: Bool = false) -> Double {
         if item.namesSpecies {
             if decisiveNames == 1 { return 0.95 }
             // Two species share the name, so the name alone can't say which: the rest of the description has to.
@@ -137,6 +138,8 @@ struct IdentificationConfidenceEvaluator: Sendable {
         if margin < 0.35 { value = min(value, 0.58) } else if margin < 0.9 { value = min(value, 0.64) } else if margin < 1.8 { value = min(value, 0.8) }
         if kinds.count < 3 || telling < 2 { value = min(value, 0.64) }
         if kinds.count < 4 || telling < 3 || against > 1.2 { value = min(value, 0.84) }
+        // Of a group the catalogue holds little of, the animal is more likely one it lacks: being of that group is then no clue to the species.
+        if isFromThinGroup, support.filter({ distinctive.contains($0.kind) && $0.kind != .group && $0.value >= 0.9 && !SpeciesEvidenceRanker.outlines.contains($0.summary) }).count < rules.thinGroupClues { value = min(value, 0.64) }
         // Family knowledge alone can't single out a species.
         let own = support.filter { $0.source != .groupKnowledge && $0.kind != .group && !SpeciesEvidenceRanker.outlines.contains($0.summary) }.reduce(0) { $0 + $1.value }
         if own < 2 { value = min(value, 0.6) }
@@ -164,9 +167,16 @@ struct ConfidenceRules: Sendable, Equatable {
     /// Statements nobody could check with their source help to rank, and never make a match look sure.
     var ignoresUnconfirmed = true
 
+    /// Where a catalogue has less than this share of a group's species, a good match needs this many telling clues of its own.
+    var thinGroupShare = 0.1, thinGroupClues = 2
+
     static let standard = ConfidenceRules()
     /// As it was before CC-007F, for comparison.
     static let cc007E = ConfidenceRules(lead: -.infinity, ignoresNames: false, ignoresUnconfirmed: false)
+
+    func isThin(_ profile: SpeciesIdentificationProfile, _ index: SpeciesProfileIndex) -> Bool {
+        profile.groups.contains { id in MarineGroups.byID[id]?.knownSpecies.map { Double(index.groupSizes[id] ?? 0) < Double($0) * thinGroupShare } ?? false }
+    }
 
     func isDecisive(_ item: EvidenceContribution) -> Bool { !(ignoresUnconfirmed && item.source == .unconfirmed) }
 

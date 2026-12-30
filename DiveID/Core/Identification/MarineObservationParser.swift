@@ -140,7 +140,7 @@ struct MarineObservationParser: Sendable {
     /// side, and something of their own for an animal that is flat or soft.
     private static func readOutline(_ result: inout ParsedDescription) {
         let kinds = result.observations.compactMap { item -> String? in if item.isPresent, case .group(let id) = item.kind { return id }; return nil }
-        let isRay = kinds.contains(where: MarineGroups.isDiscShaped), isSoft = kinds.contains { ["octopus", "cuttlefish", "sea cucumber", "sea slug", "starfish"].contains($0) }
+        let isRay = kinds.contains(where: MarineGroups.isDiscShaped), isSoft = kinds.contains { ["octopus", "cuttlefish", "sea cucumber", "starfish"].contains($0) || MarineGroups.slugs.contains($0) }
         // "A squid looking thing" may well not be one.
         for (position, item) in result.observations.enumerated() {
             guard item.isPresent, case .group = item.kind, result.normalized.contains("\(item.phrase) looking ") else { continue }
@@ -163,7 +163,7 @@ struct MarineObservationParser: Sendable {
     // MARK: Words that depend on the animal
 
     /// Animals whose parts go by everyday words that mean something else on a fish.
-    private enum Kind { case star, anemone, hermit }
+    private enum Kind { case star, anemone, hermit, slug, mantis }
 
     /// Where an anemone is what was seen: "green anemone with bubble tips", not "a fish in an anemone".
     /// Most descriptions that name one are of a fish, so it has to come before any other animal.
@@ -220,12 +220,40 @@ struct MarineObservationParser: Sendable {
         if isHome { units[crab].concepts = [.group("hermit crab")] }
     }
 
+    // What divers call the parts of a sea slug, whose real names few know.
+    private static let slugHorns: Set<String> = ["horn", "horned", "ear", "bunny ear", "rabbit ear", "antenna", "antennae", "feeler", "antler", "stalk", "rhinophore", "eye stalk"]
+    private static let slugTufts: Set<String> = ["gill", "tuft", "feather", "feathery", "plume", "fluff", "fluffy", "flower", "pompom", "rosette", "bush", "tree"]
+    private static let slugFingers: Set<String> = ["finger", "tentacle", "projection", "growth", "tassel", "frond", "noodle", "spike", "spine", "spiky", "appendage", "outgrowth", "arm", "leg"]
+    private static let slugFrills: Set<String> = ["frilly", "frilled", "ruffled", "ruffle", "ruffly", "frill", "skirt", "wavy", "flap"]
+    private static let slugEdges: Set<String> = ["edge", "edged", "edging", "border", "bordered", "margin", "margined", "rim", "rimmed", "trim", "trimmed", "outline", "outlined", "fringe", "frilly edge", "wavy edge"]
+    private static let bumps: Set<String> = ["bump", "knob", "wart", "lump", "nodule", "tubercle", "stud", "papilla", "papillae", "pimple"]
+
+    /// A sea slug, named or not: only they have a tuft of gills or finger-like growths on their backs.
+    private static func isSlug(_ first: String?, _ units: [Unit]) -> Bool {
+        if let first { return MarineGroups.slugs.contains(first) }
+        return units.contains { $0.region == .rhinophores || $0.feature == .gillPlume || $0.feature == .cerata }
+    }
+    /// A mantis shrimp, or a "shrimp" with what only those have.
+    private static func isMantis(_ first: String?, _ units: [Unit]) -> Bool {
+        if first == "mantis shrimp" { return true }
+        guard first == nil || ["shrimp", "lobster", "crustacean"].contains(first) else { return false }
+        return units.contains { $0.feature == .clubs || $0.feature == .spears || first != nil && ["club", "glove", "spear", "sword"].contains($0.words) }
+    }
+
+    /// "Big" and "tiny" for an animal of a few centimetres.
+    private static func resize(_ units: inout [Unit], _ sizes: [(like: String, Double, Double)]) {
+        for index in units.indices where units[index].size != nil {
+            guard let own = sizes.first(where: { size in MarineVocabulary.lexicon[size.like]!.contains { if case .size(let low, let high) = $0 { return units[index].size! == (low, high) }; return false } }) else { continue }
+            units[index].concepts = units[index].concepts.map { if case .size = $0 { return .size(own.1, own.2) }; return $0 }
+        }
+    }
+
     /// Gives words the meaning they have for the animal named: a starfish's "legs" are its arms, and
     /// an anemone's "feelers" its tentacles.
     private static func adapt(_ units: inout [Unit]) -> Kind? {
         nameStar(&units); nameHermit(&units)
         let first = units.first { unit in unit.group.map { !sceneGroups.contains($0) } ?? false }?.group
-        let kind: Kind? = anemone(units) != nil ? .anemone : first == "starfish" ? .star : first == "hermit crab" ? .hermit : nil
+        let kind: Kind? = anemone(units) != nil ? .anemone : first == "starfish" ? .star : first == "hermit crab" ? .hermit : isSlug(first, units) ? .slug : isMantis(first, units) ? .mantis : nil
         switch kind {
         case .star:
             for index in units.indices {
@@ -257,6 +285,41 @@ struct MarineObservationParser: Sendable {
                 default: break
                 }
             }
+        case .slug:
+            for index in units.indices {
+                let word = units[index].words, next = index + 1 < units.count ? units[index + 1].words : ""
+                if slugHorns.contains(word) { units[index].concepts = [.region(.rhinophores)] }
+                // "Feathery horns" are horns, and a back that is fluffy all over is covered in growths, not one tuft.
+                else if slugTufts.contains(word) { units[index].concepts = slugHorns.contains(next) ? [.skip] : [.region(["fluffy", "feathery"].contains(word) && next == "back" ? .cerata : .gillPlume)] }
+                else if slugFingers.contains(word) || word == "spike on its back" || units[index].feature == .longSpines { units[index].concepts = [.region(.cerata)] }
+                // "Orange tipped cerata", "white feathers on its back": the part has a colour as well as being there.
+                else if units[index].feature == .cerata { units[index].concepts = [.region(.cerata)] }
+                else if units[index].feature == .gillPlume { units[index].concepts = [.region(.gillPlume), .feature(.gillPlume)] }
+                else if bumps.contains(word) { units[index].concepts = [.pattern(.spots, nil, nil)] }
+                else if slugEdges.contains(word) { units[index].concepts = [.region(.mantleEdge)] }
+                else if slugFrills.contains(word) { units[index].concepts = [.feature(.frill)] }
+                else {
+                    switch word {
+                    case "mantle", "foot", "body", "back": if slugEdges.contains(next) { units[index].concepts = [.skip] } else if word == "mantle" { units[index].concepts = [.region(.back)] } else if word == "foot" { units[index].concepts = [.region(.mantleEdge)] }
+                    case "smooth": units[index].concepts = [.feature(.smoothSkin)]
+                    case "oval", "round", "oval shaped": units[index].concepts = [.shape(.flat)]
+                    default: break
+                    }
+                }
+            }
+            resize(&units, [("tiny", 0.3, 2.5), ("small", 0.8, 5), ("big", 7, 40), ("huge", 15, 60)])
+        case .mantis:
+            for index in units.indices {
+                switch units[index].words {
+                case "club", "glove", "hammer", "fist", "mallet", "boxer", "smasher": units[index].concepts = [.feature(.clubs)]
+                case "spear", "sword", "scythe", "comb", "harpoon", "blade", "knife", "saw", "spearer": units[index].concepts = [.feature(.spears)]
+                case "arm", "front leg", "front arm", "front claw", "front limb", "dactyl": units[index].concepts = [.region(.claws)]
+                case "fan", "tail fan", "fan tail", "fan shaped tail", "uropod", "telson": units[index].concepts = [.region(.tail)]
+                case "paddle", "ear", "flap", "antennal", "scale", "eyebrow", "eyelash": units[index].concepts = [.region(.antennae)]
+                default: break
+                }
+            }
+            resize(&units, [("tiny", 1, 5), ("small", 2, 9), ("big", 13, 40), ("huge", 20, 50)])
         case nil: break
         }
         return kind
@@ -279,6 +342,30 @@ struct MarineObservationParser: Sendable {
         func isLong(_ words: [Unit]) -> Bool { words.contains { $0.adjective == .long || $0.adjective == .thin || $0.shape == .elongated || $0.shape == .serpentine } }
         func isShort(_ words: [Unit]) -> Bool { words.contains { $0.adjective == .short || $0.adjective == .thick || $0.adjective == .blunt || $0.words == "fat" || $0.words == "chubby" } }
 
+        if kind == .slug {
+            for unit in units {
+                if slugTufts.contains(unit.words), let region = unit.region { add(region == .cerata ? .cerata : .gillPlume, unit, unit.words) }
+                else if unit.feature == .gillPlume { add(.gillPlume, unit, unit.words) }
+                else if unit.region == .cerata { add(.cerata, unit, unit.words) }
+                else if bumps.contains(unit.words) { add(.bumpySkin, unit, unit.words) }
+                else if slugFrills.contains(unit.words) || unit.words == "frilly edge" || unit.words == "wavy edge" { add(.frill, unit, unit.words) }
+            }
+            // Nothing else has these parts, so they name the animal nearly as well as its name does.
+            if result.subjectGroups.isEmpty, let unit = units.first(where: { $0.isPresent && ($0.region == .rhinophores || $0.region == .gillPlume || $0.feature == .gillPlume || $0.feature == .cerata) }) {
+                result.observations.append(DiverObservation(kind: .group("sea slug"), certainty: 0.8, phrase: unit.words)); result.subjectGroups.append("sea slug")
+            }
+            // "With a yellow edge" is the edge of its mantle: it has no fins.
+            for (position, item) in result.observations.enumerated() {
+                guard case .color(let color, let region, let isEdge) = item.kind, region == .mantleEdge || region == .fins && isEdge else { continue }
+                result.observations[position].kind = .color(color, region: .mantleEdge, edge: false)
+            }
+            return
+        }
+        if kind == .mantis {
+            // Every mantis shrimp has these, so they say no more than its name.
+            if result.subjectGroups.contains("mantis shrimp") { drop { item in [.claws, .legs, .antennae, .shell].contains { item.kind == .feature($0) } } }
+            return
+        }
         if kind != .hermit {
             for (index, unit) in units.enumerated() where unit.feature == .arms {
                 let words = described(index), phrase = (words.reversed().filter { !$0.isFiller }.map(\.words) + [unit.words]).joined(separator: " ")
@@ -818,7 +905,7 @@ struct MarineObservationParser: Sendable {
         .tailSpine: .tailBase, .longSpines: .dorsalFin, .tallDorsal: .dorsalFin, .streamer: .dorsalFin, .beak: .mouth, .longSnout: .snout, .tubeMouth: .mouth, .thickLips: .mouth,
         .forkedTail: .tail, .crescentTail: .tail, .roundedTail: .tail, .pointedTail: .tail, .squareTail: .tail, .longTail: .tail, .whipTail: .tail, .shortTail: .tail, .tailFlap: .tail, .equalDorsals: .dorsalFin, .smallSecondDorsal: .dorsalFin, .humpHead: .forehead, .bigEyes: .eye, .fanFins: .pectoralFin, .wings: .pectoralFin,
     ].merging(limbs) { own, _ in own }
-    private static let limbs: [AnatomyFeature: BodyRegion] = [.claws: .claws, .legs: .legs, .antennae: .antennae, .arms: .arms, .frill: .mantleEdge, .longLegs: .legs, .paddleLegs: .legs, .longClaws: .claws]
+    private static let limbs: [AnatomyFeature: BodyRegion] = [.claws: .claws, .legs: .legs, .antennae: .antennae, .arms: .arms, .frill: .mantleEdge, .longLegs: .legs, .paddleLegs: .legs, .longClaws: .claws, .clubs: .claws, .spears: .claws, .gillPlume: .gillPlume, .cerata: .cerata]
 
     // MARK: Which animal it was
 

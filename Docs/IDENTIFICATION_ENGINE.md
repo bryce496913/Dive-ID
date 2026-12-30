@@ -397,6 +397,23 @@ sea star still ends in "the catalogue has none", no question about one is asked 
 
 Results, on synthetic scenarios: [BenchmarkResults.md](../Reports/Identification/CC-007I.1/BenchmarkResults.md) and [ConfidenceEvaluation.md](../Reports/Identification/CC-007I.1/ConfidenceEvaluation.md).
 
+## Sea slugs and mantis shrimps (CC-007J)
+
+**The app has none yet.** 40 nudibranchs and 25 mantis shrimps are [staged](../Reports/Identification/CC-007J/ActivationPlan.md), not active. The search understands the words now, so
+"nudibranch" ends in "the catalogue has none" as before, and works on the day a set is let in. Nothing is switched by hand.
+
+- **Groups.** A sea slug is a nudibranch, a sap-sucking slug, a headshield slug or a sea hare. "Nudi" is a nudibranch and "slug" any of them. "Sea bunny" and "Spanish dancer" are names of staged species, and are understood once they are in. A mantis shrimp
+  is no shrimp, so "shrimp" doesn't bring one up first.
+- **Parts of a slug:** horns (rhinophores), the feathery tuft of gills, the soft fingers on the back (cerata), the edge. Each keeps its own colour: orange horns
+  are no orange body. The tips are kept apart from the rest. Divers' words mean the same: "feathers on its back", "bunny ears", "frilly skirt".
+- **The same word for another animal keeps its meaning.** "Spikes on its back" are cerata on a slug and spines on a fish.
+- **Mantis shrimps:** clubs or spears, eyes on stalks, spots on the front arms and the tail, the scales by the feelers. Bright eyes, a burrow or two front arms fit them all, and choose no species.
+- **A name after which "like" follows** describes. "Pikachu like slug" is a clue and no name.
+- **Few of a group known: be modest.** Where the catalogue holds less than a tenth of a group's species, a match is "good" only with two telling clues of its own (`IdentificationAssessment.isThin`).
+  About 2,200 nudibranchs and 455 mantis shrimps have been recorded. A look-alike the app doesn't know is likelier than for fish.
+
+More: [MacroIdentification.md](../Reports/Identification/CC-007J/MacroIdentification.md) and [LookalikeAnalysis.md](../Reports/Identification/CC-007J/LookalikeAnalysis.md).
+
 ## What limits it now
 
 Of the 45 development and tuning descriptions still not answered first, 20 fit several species

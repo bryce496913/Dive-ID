@@ -26,6 +26,10 @@ struct VisualPart: Sendable, Identifiable {
     let label: String
     let region: BodyRegion
     var kinds: Set<String>? = nil
+    /// Its tips, not all of it.
+    var isEdge = false
+    /// In a sentence, where the key isn't the word for it.
+    var noun: String? = nil
     var id: String { key }
     func suits(_ animals: [String]) -> Bool { VisualTraits.suits(kinds, animals) }
 }
@@ -81,16 +85,18 @@ enum VisualTraits {
     private static let limbed: Set<String> = ["crustacean", "hermit", "other"]
     /// Nobody speaks of a sea star's head or belly.
     private static let headed: Set<String> = Set(animals.map(\.key)).subtracting(["star", "anemone"])
+    /// Animals of a few centimetres, measured in smaller steps.
+    private static let small: Set<String> = ["slug", "mantis"]
 
     /// Animals that a build's catalogue may lack, and the group that shows whether it has them.
     /// Their first species are drafts, which Release leaves out, so Release must not offer them.
-    private static let groupOfAnimal = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab"]
+    private static let groupOfAnimal = ["star": "starfish", "anemone": "sea anemone", "hermit": "hermit crab", "slug": "sea slug", "mantis": "mantis shrimp"]
     static let uncertainAnimals = Set(groupOfAnimal.keys)
     /// Those of them with no species in the catalogue as this build shows it.
     static func absentAnimals(from species: [LocalSpeciesProfile]) -> Set<String> {
         Set(groupOfAnimal.filter { _, id in
             guard let group = MarineGroups.byID[id] else { return true }
-            return !species.contains { group.contains(genus: SpeciesProfileBuilder.genus($0), family: $0.taxonomy?.family, categories: Set($0.categories)) }
+            return !species.contains { group.contains(genus: SpeciesProfileBuilder.genus($0), family: $0.taxonomy?.family, order: $0.taxonomy?.order, categories: Set($0.categories)) }
         }.keys)
     }
 
@@ -113,6 +119,8 @@ enum VisualTraits {
         .init(key: "turtle", label: "Turtle", observations: [group("turtle")]),
         .init(key: "crustacean", label: "Crab, lobster or shrimp", observations: [group("crustacean")]),
         .init(key: "hermit", label: "Hermit crab", observations: [group("hermit crab")]),
+        .init(key: "mantis", label: "Mantis shrimp", observations: [group("mantis shrimp")]),
+        .init(key: "slug", label: "Nudibranch or sea slug", observations: [group("sea slug", "nudibranch or sea slug")]),
         .init(key: "star", label: "Sea star", observations: [group("starfish", "sea star")]),
         .init(key: "anemone", label: "Sea anemone", observations: [group("sea anemone")]),
         .init(key: "octopus", label: "Octopus", observations: [group("octopus")]),
@@ -134,7 +142,8 @@ enum VisualTraits {
         let chosen = Set(known)
         if chosen.isSubset(of: fishes) { return [group("fish")] }
         if chosen.isSubset(of: ["shark", "ray"]) { return [group(MarineGroups.sharkOrRay)] }
-        if chosen.isSubset(of: ["crustacean", "hermit"]) { return [group("crustacean")] }
+        if chosen.isSubset(of: ["crustacean", "hermit", "mantis"]) { return [group("crustacean")] }
+        if chosen.isSubset(of: ["mollusk", "slug"]) { return [group("mollusk", "snail, shell or slug")] }
         if chosen.isDisjoint(with: finned) { return [group(MarineGroups.notFish)] }
         return []
     }
@@ -164,6 +173,8 @@ enum VisualTraits {
             .init(key: "shrimp", label: "Slim, like a shrimp", kinds: ["crustacean"], isCommon: false, observations: [group("shrimp")]),
             .init(key: "snail", label: "One coiled or domed shell", kinds: ["mollusk"], isCommon: false, observations: [group("conch", "sea snail")]),
             .init(key: "clam", label: "Two-part shell", kinds: ["mollusk"], isCommon: false, observations: [group("bivalve", "two-part shell")]),
+            .init(key: "broad", label: "Broad or oval", kinds: ["slug"], isCommon: false, observations: [seen(.shape(.flat), "broad body")]),
+            .init(key: "narrow", label: "Long and narrow", kinds: ["slug"], isCommon: false, observations: [seen(.shape(.elongated), "long, narrow body")]),
             .init(key: "ear", label: "Flat, like an ear", kinds: ["mollusk"], isCommon: false, observations: [group("abalone", "ear-shaped shell")]),
         ]
     }()
@@ -193,20 +204,28 @@ enum VisualTraits {
 
     static let parts: [VisualPart] = [
         .init(key: "body", label: "Body", region: .body),
-        .init(key: "tail", label: "Tail", region: .tail, kinds: finned),
+        .init(key: "tail", label: "Tail", region: .tail, kinds: finned.union(["mantis"])),
         .init(key: "fins", label: "Fins", region: .fins, kinds: ["fish", "seahorse", "shark"]),
-        .init(key: "head", label: "Head", region: .head, kinds: headed),
+        .init(key: "head", label: "Head", region: .head, kinds: headed.subtracting(["slug"])),
         .init(key: "legs", label: "Legs or claws", region: .legs, kinds: limbed),
         .init(key: "arms", label: "Arms or tentacles", region: .arms, kinds: ["star", "anemone"]),
         .init(key: "middle", label: "Middle", region: .disc, kinds: ["star", "anemone"]),
         .init(key: "stalk", label: "Stalk", region: .column, kinds: ["anemone"]),
+        .init(key: "horns", label: "Horns", region: .rhinophores, kinds: ["slug"]),
+        .init(key: "hornTips", label: "Horn tips", region: .rhinophores, kinds: ["slug"], isEdge: true, noun: "horn tips"),
+        .init(key: "plume", label: "Feathery tuft", region: .gillPlume, kinds: ["slug"], noun: "feathery tuft"),
+        .init(key: "edge", label: "Edge of the body", region: .mantleEdge, kinds: ["slug"]),
+        .init(key: "growths", label: "Fingers on the back", region: .cerata, kinds: ["slug"], noun: "fingers on the back"),
+        .init(key: "growthTips", label: "Tips of the fingers", region: .cerata, kinds: ["slug"], isEdge: true, noun: "tips of the fingers on its back"),
+        .init(key: "eyes", label: "Eyes", region: .eye, kinds: ["mantis"]),
+        .init(key: "claws", label: "Front claws", region: .claws, kinds: ["mantis"], noun: "front claws"),
     ]
 
     static func observations(_ value: VisualDescription.PartColors, _ part: VisualPart) -> [DiverObservation] {
         let known = value.colors.compactMap(color)
         guard let first = known.first else { return [] }
         func seen(_ color: ColorDescription) -> DiverObservation {
-            Self.seen(.color(color, region: part.region, edge: false), part.key == "body" ? color.words : "\(color.words) \(part.key == "legs" ? "legs or claws" : part.key)")
+            Self.seen(.color(color, region: part.region, edge: part.isEdge), part.key == "body" ? color.words : "\(color.words) \(part.noun ?? (part.key == "legs" ? "legs or claws" : part.key))")
         }
         guard value.isEither, known.count > 1 else { return known.map { seen($0.color) } }
         // One colour the diver can't settle on: a record with any of them fits, and none counts twice.
@@ -250,7 +269,8 @@ enum VisualTraits {
         .init(key: "belly", label: "Belly", region: .belly, kinds: headed), .init(key: "arms", label: "Arms or tentacles", region: .arms, kinds: ["star", "anemone"]), .init(key: "middle", label: "Middle", region: .disc, kinds: ["star", "anemone"]),
         .init(key: "gill", label: "Behind the head", region: .gill, kinds: finned),
         .init(key: "backFin", label: "Back fin", region: .dorsalFin, kinds: ["fish", "seahorse", "shark"]), .init(key: "fins", label: "Fins", region: .fins, kinds: ["fish", "seahorse", "shark", "ray"]),
-        .init(key: "tailBase", label: "Near the tail", region: .tailBase, kinds: finned), .init(key: "tail", label: "Tail", region: .tail, kinds: finned.union(["crustacean"])),
+        .init(key: "tailBase", label: "Near the tail", region: .tailBase, kinds: finned), .init(key: "tail", label: "Tail", region: .tail, kinds: finned.union(["crustacean", "mantis"])),
+        .init(key: "edge", label: "Edge of the body", region: .mantleEdge, kinds: ["slug"]), .init(key: "claws", label: "Front claws", region: .claws, kinds: ["mantis"]),
         .init(key: "legs", label: "Legs or claws", region: .legs, kinds: limbed),
     ]
     static func hasPlaces(_ key: String) -> Bool { entryByKey[key]?.places ?? false }
@@ -298,7 +318,7 @@ enum VisualTraits {
     }
     static let tailKeys: Set<String> = ["tail-forked", "tail-rounded", "tail-pointed"]
     /// Of each of these an animal has one: choosing another takes the first back.
-    static let exclusive: [Set<String>] = [tailKeys, ["fiveArms", "manyArms"], ["longArms", "shortArms", "cushion"], ["longTentacles", "shortTentacles", "carpet", "feathery"], ["smoothSkin", "bumpy"]]
+    static let exclusive: [Set<String>] = [tailKeys, ["fiveArms", "manyArms"], ["longArms", "shortArms", "cushion"], ["longTentacles", "shortTentacles", "carpet", "feathery"], ["smoothSkin", "bumpy"], ["gillPlume", "cerata"], ["clubs", "spears"]]
 
     static let features: [VisualOption] = [
         feature(.longSnout, "Long, pointed nose", ["fish", "shark", "ray"]),
@@ -339,19 +359,25 @@ enum VisualTraits {
         feature(.thorny, "Thorns along the back", ["ray", "shark"], common: false),
         feature(.equalDorsals, "Two back fins the same size", ["shark"], common: false),
         feature(.smallSecondDorsal, "Tiny second back fin", ["shark"], common: false),
-        feature(.transparent, "See-through body", ["crustacean", "squid", "jellyfish", "fish", "other"], common: false),
+        feature(.transparent, "See-through body", ["slug", "crustacean", "squid", "jellyfish", "fish", "other"], common: false),
         feature(.decorated, "Covered in seaweed or sponge", ["crustacean", "urchin"], common: false),
         feature(.longLegs, "Long, thin legs", ["crustacean"], common: false),
         feature(.paddleLegs, "Back legs like paddles", ["crustacean"], common: false),
         feature(.longClaws, "Long, thin claws", ["crustacean"], common: false),
-        feature(.stalkedEyes, "Eyes on stalks", ["crustacean"], common: false),
-        .init(key: "bumpy", label: "Bumpy skin", kinds: ["octopus", "cuttlefish", "cucumber", "other", "star"], isCommon: false, observations: [seen(.feature(.bumpySkin), AnatomyFeature.bumpySkin.name)]),
+        feature(.stalkedEyes, "Eyes on stalks", ["crustacean", "mantis"], common: false),
+        .init(key: "bumpy", label: "Bumpy skin", kinds: ["octopus", "cuttlefish", "cucumber", "other", "star", "slug"], isCommon: false, observations: [seen(.feature(.bumpySkin), AnatomyFeature.bumpySkin.name)]),
+        .init(key: "slugHorns", label: "Two horns on its head", kinds: ["slug"], isCommon: false, observations: [seen(.feature(.horns), "horns on its head")]),
+        feature(.gillPlume, "Feathery tuft on its back", ["slug"], common: false),
+        feature(.cerata, "Soft fingers on its back", ["slug"], common: false),
+        .init(key: "frillyEdge", label: "Frilly edge", kinds: ["slug"], isCommon: false, observations: [seen(.feature(.frill), "frilly edge")]),
+        feature(.clubs, "Front arms like clubs", ["mantis"], common: false),
+        feature(.spears, "Front arms like spears", ["mantis"], common: false),
         feature(.fiveArms, "Five arms", ["star"]),
         feature(.manyArms, "More than five arms", ["star"]),
         feature(.longArms, "Long, thin arms", ["star"]),
         feature(.shortArms, "Short or thick arms", ["star"]),
         feature(.cushion, "Hardly any arms, a cushion", ["star"]),
-        feature(.smoothSkin, "Smooth surface", ["star"]),
+        feature(.smoothSkin, "Smooth surface", ["star", "slug"]),
         feature(.longTentacles, "Long tentacles", ["anemone"]),
         feature(.shortTentacles, "Short tentacles", ["anemone"]),
         feature(.carpet, "Like a carpet", ["anemone"]),
@@ -368,10 +394,18 @@ enum VisualTraits {
 
     /// The lengths a description's "smaller than my finger" or "the size of my hand" gives.
     static let sizes: [VisualOption] = {
-        func size(_ key: String, _ label: String, _ lower: Double, _ upper: Double, _ metric: String, _ imperial: String) -> VisualOption {
-            .init(key: key, label: label, metric: metric, imperial: imperial, observations: [seen(.size(.init(lower: lower, upper: upper, basis: .comparison)), label.lowercased(), certainty: 0.8)])
+        let large = Set(animals.map { $0.key }).subtracting(small)
+        func size(_ key: String, _ label: String, _ lower: Double, _ upper: Double, _ metric: String, _ imperial: String, _ own: Set<String>? = nil) -> VisualOption {
+            .init(key: key, label: label, kinds: own ?? large, isCommon: own == nil, metric: metric, imperial: imperial, observations: [seen(.size(.init(lower: lower, upper: upper, basis: .comparison)), label.lowercased(), certainty: 0.8)])
         }
         return [
+            size("mm5", "Smaller than a grain of rice", 0.2, 0.5, "under 5 mm", "under ¼ in", small),
+            size("mm10", "About a grain of rice", 0.5, 1, "5–10 mm", "¼–⅜ in", small),
+            size("cm2", "About a fingernail", 1, 2, "1–2 cm", "⅜–¾ in", small),
+            size("cm5", "Up to half a finger", 2, 5, "2–5 cm", "¾–2 in", small),
+            size("cm10", "Up to a finger", 5, 10, "5–10 cm", "2–4 in", small),
+            size("cm20", "Up to a hand", 10, 20, "10–20 cm", "4–8 in", small),
+            size("over20", "Longer than a hand", 20, 45, "over 20 cm", "over 8 in", small),
             size("tiny", "Smaller than a finger", 8 * 0.3, 8 * 0.95, "under 8 cm", "under 3 in"),
             size("finger", "Finger length", 8 * 0.7, 8 * 1.4, "6–11 cm", "2–4 in"),
             size("hand", "Hand length", 18 * 0.7, 18 * 1.4, "13–25 cm", "5–10 in"),

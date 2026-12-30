@@ -10,7 +10,9 @@
     python3 Tools/Expansion/expansion.py activate --authorized-by NAME --decision "WORDS" [--exclude ID ...]
     python3 Tools/Expansion/expansion.py deactivate
 
-Data/GlobalMarine/Expansion1/
+These work on set 1. `--set 2` before the command chooses another; a new batch needs a line in SETS and its own folder.
+
+Data/GlobalMarine/Expansion<n>/
     Species.txt         what was read about each species, in our own words. The only file written by hand
     Sources.json        the page behind each source letter in Species.txt, with its revision
     SourceFacts.json    name, family, size, depth and places from the pinned tables. No prose is copied
@@ -47,19 +49,34 @@ import enrich  # noqa: E402
 import fetch  # noqa: E402
 import staged  # noqa: E402
 
-FOLDER = REPO / "Data/GlobalMarine/Expansion1"
-SPECIES, SOURCES, FACTS, REGISTER, RECORDS, OBSERVATIONS, LOOKS = (
-    FOLDER / n for n in ("Species.txt", "Sources.json", "SourceFacts.json", "NameRegister.json", "Records.json", "Observations.jsonl", "Looks.json"))
 PACK = REPO / "DiveID/Resources/IdentificationPacks/Global"
-REPORTS = REPO / "Reports/Identification/CC-007I.1"
+# One line for each staged set. A new batch gets a new number, and its own folder, review batch and IDs;
+# what an earlier set wrote never changes.
+SETS = {1: {"reports": "CC-007I.1", "batch": 22, "pass": "CC-007I", "read": "2026-12-29", "groups": ("sea anemone", "sea star", "hermit crab", "shark", "ray")},
+        2: {"reports": "CC-007J", "batch": 23, "pass": "CC-007J", "read": "2026-12-30", "groups": ("nudibranch", "mantis shrimp")}}
+
+
+def use(number):
+    """Work on this staged set from here on."""
+    global NUMBER, SET, FOLDER, SPECIES, SOURCES, FACTS, REGISTER, RECORDS, OBSERVATIONS, LOOKS, REPORTS, BATCH
+    NUMBER, SET = number, SETS[number]
+    FOLDER = REPO / f"Data/GlobalMarine/Expansion{number}"
+    SPECIES, SOURCES, FACTS, REGISTER, RECORDS, OBSERVATIONS, LOOKS = (
+        FOLDER / n for n in ("Species.txt", "Sources.json", "SourceFacts.json", "NameRegister.json", "Records.json", "Observations.jsonl", "Looks.json"))
+    REPORTS = REPO / "Reports/Identification" / SET["reports"]
+    BATCH = SET["batch"]  # the owner's review batch these records go to
+
+
+use(1)
 NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, "https://github.com/bryce496913/Dive-ID/global-marine")  # the one intake.py uses
-BATCH = 22  # the owner's review batch these records go to, after the 21 there are
-FIELDS = "zdcpfhbtxkvungs"
+FIELDS = "zdcpfohbtxkvungs"
 GROUPS = {"sea anemone": ("sea anemone", "sea anemone"), "sea star": ("sea star", "sea star"), "hermit crab": ("crustacean", "hermit crab"),
-          "shark": ("shark", "shark"), "ray": ("ray", "ray")}
+          "shark": ("shark", "shark"), "ray": ("ray", "ray"), "nudibranch": ("mollusk", "nudibranch"), "mantis shrimp": ("crustacean", "mantis shrimp")}
 # What a species of each group must be classed as. SeaLifeBase has at least one hermit crab in a family of parasites.
 CLASSED = {"sea anemone": ("Order", {"Actiniaria"}), "sea star": ("Class", {"Asteroidea"}), "hermit crab": ("Family", {"Diogenidae", "Paguridae"}),
-           "shark": ("Class", {"Elasmobranchii"}), "ray": ("Class", {"Elasmobranchii"})}
+           "shark": ("Class", {"Elasmobranchii"}), "ray": ("Class", {"Elasmobranchii"}),
+           # WoRMS keeps the dorids in an order of their own. Divers and field guides call them nudibranchs all the same.
+           "nudibranch": ("Order", {"Nudibranchia", "Doridida"}), "mantis shrimp": ("Order", {"Stomatopoda"})}
 RECORD_COLOURS = catalogue_validation.VOCABULARY["colors"]
 NEAREST = {"purple": "blue", "pink": "red", "dark": "black"}  # as in every other record; the real colour goes to the evidence
 RECORD_HABITATS = catalogue_validation.VOCABULARY["habitats"]
@@ -83,7 +100,7 @@ def read_species(text):
             continue
         if line.startswith("== "):
             group = line[3:]
-            if group not in GROUPS:
+            if group not in SET["groups"]:
                 raise ExpansionError(f"line {number}: no group {group!r}")
         elif line.startswith("@ "):
             parts = [p.strip() for p in line[2:].split("|")]
@@ -142,7 +159,7 @@ def patterns_of(entry):
 
 
 def words_of(entry, key):
-    return entry.get(key, "").split()
+    return [w.replace("_", " ") for w in entry.get(key, "").split()]
 
 
 def sentences(entry, key):
@@ -165,7 +182,7 @@ def look_alikes(entry):
 def species_id(entry, source):
     """The same ID every time. It rests on the source's own number, so a renamed species keeps it."""
     key = f"{source['server']}:{source['code']}" if source else f"name:{entry['name']}"
-    return str(uuid.uuid5(NAMESPACE, f"expansion-1:{key}"))
+    return str(uuid.uuid5(NAMESPACE, f"expansion-{NUMBER}:{key}"))
 
 
 def source_of(name, sources):
@@ -285,6 +302,8 @@ def make_record(entry, facts_file, sources, ids, register):
     family_note = None
     if category not in ("shark", "ray") and family["Family"] != listed["family"]:  # fish follow FishBase, as in the whole catalogue
         family_note, family = f"WoRMS puts it in {listed['family']}, the source table in {family['Family']}.", {**family, "Family": listed["family"], "CommonName": None}
+    if "order" in listed:  # sets after the first take the order from the register too
+        family = {**family, "Order": listed["order"]}
     if "d" in entry:
         depth = tuple(float(v) for v in entry["d"].split())
     shallow, deep = (round(float(v), 2) if v is not None else None for v in depth)
@@ -307,7 +326,7 @@ def make_record(entry, facts_file, sources, ids, register):
     where = intake.basins_phrase(basins)
     genus = entry["name"].split()[0]
     similar = [{"speciesID": ids[n], "distinguishingText": f"{n}: {t}." } for n, t in look_alikes(entry) if n in ids]
-    notes = ["Staged in CC-007I from the sources listed. Written and checked by an agent against those pages; no person has reviewed it."]
+    notes = [f"Staged in {SET['pass']} from the sources listed. Written and checked by an agent against those pages; no person has reviewed it."]
     notes += [f"Uncertain: {entry['u']}"] if "u" in entry else []
     notes += [f"Differs from the source table: {entry['n']}"] if "n" in entry else []
     notes += [f"Family: {family_note}"] if family_note else []
@@ -358,9 +377,10 @@ def make_observations(entry, record):
             rows.append({**base, "kind": "colour", "colours": colours, "region": part, **({"edge": True} if edge else {})})
     rows += [{**base, "kind": "pattern", **row} for row in patterns_of(entry)]
     rows += [{**base, "kind": "feature", "value": f} for f in words_of(entry, "f")]
+    rows += [{**base, "kind": "shape", "value": o} for o in words_of(entry, "o")]
     rows += [{**base, "kind": "habitat", "value": h} for h in words_of(entry, "h") if h not in record["habitats"]]
     rows += [{**base, "kind": "behaviour", "value": b} for b in words_of(entry, "b") if b not in record["behaviors"] and b != "night"]
-    return {"id": record["id"], "name": record["scientificName"], "source": "Expansion1/Species.txt", "read": "2026-12-29", "batch": "expansion-1", "observations": rows}
+    return {"id": record["id"], "name": record["scientificName"], "source": f"{FOLDER.name}/Species.txt", "read": SET["read"], "batch": f"expansion-{NUMBER}", "observations": rows}
 
 
 def assemble():
@@ -450,7 +470,7 @@ def problems(entries, records, rows, catalogue):
         shapes = [f for f in ("fiveArms", "manyArms") if f in words_of(entry, "f")]
         if entry["group"] == "sea star" and not shapes and "cushion" not in words_of(entry, "f"):
             say(name, "contradiction", "a sea star needs its number of arms, or to be a cushion")
-        for pair in (("fiveArms", "manyArms"), ("longArms", "shortArms"), ("longTentacles", "shortTentacles"), ("smoothSkin", "longSpines")):
+        for pair in (("fiveArms", "manyArms"), ("longArms", "shortArms"), ("longTentacles", "shortTentacles"), ("smoothSkin", "longSpines"), ("gillPlume", "cerata"), ("clubs", "spears"), ("smoothSkin", "bumpySkin")):
             if set(pair) <= set(words_of(entry, "f")):
                 say(name, "contradiction", f"it has both {pair[0]} and {pair[1]}")
         if record["bundledImage"] or record["imageAssetName"]:
@@ -463,7 +483,7 @@ def problems(entries, records, rows, catalogue):
         size, kind, usual = size_of(entry)
         if size is not None and not 0 < size <= 2000:
             say(name, "range", f"{size} cm is no size")
-        if size and kind == "totalLength" and record["categories"][0] in ("sea star", "sea anemone", "crustacean"):
+        if size and kind == "totalLength" and entry["group"] in ("sea star", "sea anemone", "hermit crab"):
             say(name, "measurement", f"{kind} doesn't fit its group")
         if usual and usual > size:
             say(name, "measurement", "its usual size is above its largest")
@@ -545,6 +565,7 @@ def cmd_deactivate(options):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--set", type=int, default=1, choices=sorted(SETS), help="which staged set (default 1)")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("facts").add_argument("--cache", default=fetch.DEFAULT_CACHE)
     commands.add_parser("build").add_argument("--check", action="store_true")
@@ -559,12 +580,19 @@ def main(argv=None):
     trial = commands.add_parser("trial")
     trial.add_argument("folder", nargs="?", type=Path)
     options = parser.parse_args(argv)
+    use(options.set)
     if options.command == "reports":
+        if options.set > 1:
+            # Run as a script this module has two copies; the reports read the one imported by name.
+            import expansion
+            expansion.use(NUMBER)
+            import rosters
+            return rosters.write()
         import reports
         return reports.write()
     if options.command == "trial":
         import trial as runner
-        return runner.run(options.folder)
+        return runner.run(options.folder, options.set)
     return globals()[f"cmd_{options.command}"](options)
 
 

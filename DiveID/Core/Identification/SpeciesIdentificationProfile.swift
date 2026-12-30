@@ -26,7 +26,7 @@ enum TraitSource: String, Codable, Sendable, Comparable {
 /// One species as the search compares it: derived from its record, never edited by hand, and
 /// rebuilt whenever the catalogue's content changes. `version` changes when the derivation does.
 struct SpeciesIdentificationProfile: Sendable {
-    static let version = 6
+    static let version = 7
 
     struct RegionalColor: Hashable, Sendable { let region: BodyRegion; let colors: ColorSet; let isEdge: Bool; let source: TraitSource }
     struct Pattern: Hashable, Sendable {
@@ -104,6 +104,8 @@ struct SpeciesProfileIndex: Sendable {
     let positions: [UUID: Int]
     /// Normalized names, with compounds split, to the species they name.
     let names: [String: [Int]]
+    /// Species by the first half of their scientific names, in small letters.
+    let genera: [String: [Int]]
     /// Lesser names that only say a colour and a kind of animal ("Grey shark" for the spot-tail shark),
     /// with the species they were given to. Whoever writes one is describing, so it doesn't name.
     let describingNames: [String: Set<Int>]
@@ -165,8 +167,11 @@ struct SpeciesProfileIndex: Sendable {
         return endings.map { name.dropLast(ending.count) + $0 }.filter { $0 != name && !onlyDescribes($0.split(separator: " ")) }
     }
 
+    private static let kindsOfTwoWords = Set(MarineGroups.all.flatMap(\.words).map { DescriptionNormalizer.tokens($0).filter(\.isWord).map(\.word) }.filter { $0.count == 2 }.map { $0.joined(separator: " ") })
     private static func onlyDescribes(_ words: [Substring]) -> Bool {
         guard words.count > 1 else { return false }
+        // "Striped mantis shrimp" and "brown moray eel": the last two words are the kind of animal.
+        if words.count > 2, kindsOfTwoWords.contains(words.suffix(2).joined(separator: " ")) { return onlyDescribes(words.dropLast(2) + words.suffix(1)) }
         return words.enumerated().allSatisfy { offset, word in
             if offset < words.count - 1, markingWords[String(word)] != nil || word == "sea" && offset == words.count - 2 { return true }
             return (MarineVocabulary.lexicon[String(word)] ?? []).contains { concept in
@@ -189,10 +194,11 @@ struct SpeciesProfileIndex: Sendable {
         profiles = built
         positions = Dictionary(built.enumerated().map { ($1.id, $0) }, uniquingKeysWith: { first, _ in first })
 
-        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>(), describing: [String: Set<Int>] = [:], plain: [String: Set<Int>] = [:]
+        var names: [String: [Int]] = [:], owners: [String: [Int]] = [:], known = Set<String>(), describing: [String: Set<Int>] = [:], plain: [String: Set<Int>] = [:], genera: [String: [Int]] = [:]
         for (index, record) in pack.profiles.enumerated() {
             let isGroupName = { (name: String) in pack.groupNames.contains(LocalObservationParser.normalize(name)) }
             var own = Set<String>(), words = Set<String>()
+            if let genus = DescriptionNormalizer.tokens(SpeciesProfileBuilder.genus(record)).first(where: \.isWord)?.word { genera[genus, default: []].append(index) }
             // "Round stingray (Urobatis halleri)" is a round stingray too, as the other species of that name is.
             let shared = record.commonName.hasSuffix(" (\(record.scientificName))") ? [String(record.commonName.dropLast(record.scientificName.count + 3))] : []
             for name in [record.scientificName, record.commonName] + shared + record.aliases {
@@ -216,7 +222,7 @@ struct SpeciesProfileIndex: Sendable {
             for key in own { names[key, default: []].append(index) }
             for word in words where word.count > 2 { owners[word, default: []].append(index) }
         }
-        self.names = names; describingNames = describing; plainNames = plain; nameWordOwners = owners; knownWords = known
+        self.names = names; self.genera = genera; describingNames = describing; plainNames = plain; nameWordOwners = owners; knownWords = known
         nameWords = Dictionary(grouping: known.filter { $0.count >= 6 && $0.allSatisfy(\.isLetter) }.sorted()) { $0.first! }.mapValues { $0.map { Array($0.utf8) } }
 
         let count = Double(max(built.count, 1))
@@ -294,7 +300,7 @@ final class SpeciesProfileBuilder {
         // "Sand diver" is a fish: groups of nothing in a catalogue ("diver", "dog") are never read from a name.
         let names = family == nil ? ([record.commonName] + record.aliases).map { " " + DescriptionNormalizer.key($0) } : []
         let groups = MarineGroups.all.filter { group in
-            group.contains(genus: genus, family: family, categories: Set(record.categories))
+            group.contains(genus: genus, family: family, order: record.taxonomy?.order, categories: Set(record.categories))
                 || !(group.families.isEmpty && group.genera.isEmpty && group.categories.isEmpty) && group.id != "land animal" && names.contains { name in group.words.contains { name.hasSuffix(" " + $0) } }
         }
         var result = SpeciesIdentificationProfile(id: record.id, genus: genus, family: family, groups: Set(groups.map(\.id)))

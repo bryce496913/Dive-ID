@@ -30,9 +30,9 @@ final class PhotoIndexBuilderTests: XCTestCase {
     }
 
     /// A fake print from the file's bytes: deterministic and different per file.
-    private func builder() throws -> PhotoIndexBuilder {
+    private func builder(quarantine: URL? = nil) throws -> PhotoIndexBuilder {
         try PhotoIndexBuilder(packDirectory: directory, packID: "global", referencesURL: directory.appendingPathComponent("references.json"),
-                              referencesRoot: directory, policyURL: policy) { url in
+                              referencesRoot: directory, policyURL: policy, quarantineURL: quarantine) { url in
             let bytes = Array(try Data(contentsOf: url))
             return (0..<8).map { Float(bytes[$0 % bytes.count]) + Float($0) }
         }
@@ -56,6 +56,22 @@ final class PhotoIndexBuilderTests: XCTestCase {
         XCTAssertEqual(decoded, index)
         let sidecarData = try Data(contentsOf: directory.appendingPathComponent("PhotoIndex.json"))
         XCTAssertEqual(try JSONDecoder().decode(PhotoIndexBuilder.Sidecar.self, from: sidecarData), sidecar)
+    }
+
+    /// A held-back photo is never printed or indexed; taking its name off the list brings it back.
+    func testAQuarantinedPhotoStaysOutUntilItIsReleased() throws {
+        try writePack([(ray, "ray.jpg", "CC BY 4.0"), (eel, "eel.jpg", "CC BY 4.0")], photos: ["ray.jpg", "eel.jpg"])
+        let list = directory.appendingPathComponent("Quarantine.json")
+        func hold(_ names: String) throws { try Data(#"{"photos": [\#(names)]}"#.utf8).write(to: list) }
+        try hold(#"{"fileName": "ray.jpg"}"#)
+        let (index, sidecar) = try builder(quarantine: list).build()
+        XCTAssertEqual(index.entries.map(\.speciesID), [eel])
+        XCTAssertEqual(sidecar.entries.map(\.fileName), ["eel.jpg"])
+        XCTAssertFalse(index.nearestSpecies(to: Array(repeating: 1, count: index.dimension), limit: 10).contains { $0.speciesID == ray })
+        try hold("")
+        XCTAssertEqual(try builder(quarantine: list).build().index.entries.map(\.speciesID), [ray, eel])
+        try hold(#"{"fileName": "rey.jpg"}"#)
+        XCTAssertThrowsError(try builder(quarantine: list).build()) { XCTAssertTrue("\($0)".contains("rey.jpg is not a reference photo"), "\($0)") }
     }
 
     func testFailsWhenAnApprovedPhotoIsMissing() throws {

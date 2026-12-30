@@ -732,7 +732,7 @@ FEATURES = [(name, re.compile(pattern)) for name, pattern in [*FEATURES, *TAILS.
 # are not a sea cucumber's. A reading outside these animals is dropped.
 SHELLFISH = {"crustacean", "mollusk", "octopus", "squid", "sea cucumber", "jellyfish", "sea star", "sea anemone", "sea urchin", "worm", "sea squirt", "horseshoe crab"}
 FEATURES_OF = {**{name: {"ray"} for name in ("diamondDisc", "roundDisc", "wideDisc", "shortTail", "tailFlap", "projectingHead")}, "thorny": {"ray", "shark"},
-               "equalDorsals": {"shark"}, "smallSecondDorsal": {"shark"}, "transparent": SHELLFISH, "bumpySkin": {"octopus", "sea cucumber", "sea star", "sea anemone"},
+               "equalDorsals": {"shark"}, "smallSecondDorsal": {"shark"}, "transparent": SHELLFISH, "bumpySkin": {"octopus", "sea cucumber", "sea star", "sea anemone", "nudibranch"},
                **{name: {"crustacean", "horseshoe crab"} for name in ("decorated", "paddleLegs", "longLegs", "longClaws", "stalkedEyes")}, "frill": {"squid", "mollusk"}}
 FEATURES_OF["decorated"] = {"crustacean", "sea urchin"}
 

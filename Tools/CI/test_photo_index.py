@@ -61,7 +61,7 @@ def problems(pack_directory, sidecar_path, pack_id, references, root=ROOT):
     _, revision, dimension, count, version, _ = read_header(index_data)
     if (revision, dimension, count, version) != (sidecar["requestRevision"], sidecar["dimension"], sidecar["count"], sidecar["catalogueContentVersion"]):
         found.append("PhotoIndex.bin header doesn't match its sidecar")
-    return found + restamp.reference_problems(sidecar, references, [r["id"] for r in json.loads(species_data)], root)
+    return found + restamp.reference_problems(sidecar, references, [r["id"] for r in json.loads(species_data)], root, restamp.quarantined())
 
 
 class PhotoIndexIsCurrentTests(unittest.TestCase):
@@ -72,6 +72,25 @@ class PhotoIndexIsCurrentTests(unittest.TestCase):
     def test_global_photo_index_is_current(self):
         found = problems(PACKS / "Global", SIDECARS / "Global.json", "global", self.references)
         self.assertEqual(found, [], REBUILD + "\n" + "\n".join(found[:20]))
+
+    def test_quarantined_photos_are_kept_and_named_exactly(self):
+        """Held back, not lost: each is still archived with its credit and its species, byte for byte."""
+        held = json.loads(restamp.QUARANTINE.read_text())["photos"]
+        archived = {e["imageID"]: e for e in self.references["images"]}
+        self.assertEqual(len({p["photoID"] for p in held}), len(held))
+        for photo in held:
+            entry = archived[photo["photoID"]]
+            self.assertEqual((photo["speciesID"], photo["scientificName"], photo["fileName"], photo["sha256"], photo["attribution"]),
+                             (entry["speciesID"], entry["scientificName"], Path(entry["archivedPath"]).name, entry["sha256"], entry["attribution"]))
+            self.assertEqual(hashlib.sha256((ROOT / entry["archivedPath"]).read_bytes()).hexdigest(), photo["sha256"])
+            self.assertTrue(photo["request"] and photo["concern"])
+
+    def test_an_index_without_the_quarantined_photos_is_current_too(self):
+        sidecar, held = json.loads((SIDECARS / "Global.json").read_text()), restamp.quarantined()
+        species = [e["speciesID"] for e in self.references["images"]]
+        rebuilt = {"entries": [e for e in sidecar["entries"] if e["fileName"] not in held]}
+        self.assertEqual(restamp.reference_problems(rebuilt, self.references, species, held=held), [])
+        self.assertEqual(len(restamp.reference_problems(rebuilt, self.references, species)), len(held), "only a listed photo may be missing")
 
     def test_the_app_keeps_only_the_photo_its_parity_check_reads(self):
         """BundledPhotoIndexProvider.checkParity compares the index's first photo."""
