@@ -220,7 +220,7 @@ xcodebuild -project DiveID.xcodeproj -scheme DiveID -showdestinations
 ```
 
 **Build configurations.** The shared scheme runs and archives **Release**, and tests **Debug**. Every
-build holds 735 [illustrations nobody has approved yet](Docs/assets/PILOT_ILLUSTRATIONS.md) (98 MB), a gallery to
+build holds 736 [illustrations nobody has approved yet](Docs/assets/PILOT_ILLUSTRATIONS.md) (98 MB), a gallery to
 [review them](Docs/assets/PILOT_REVIEW.md), photo identification and the app health report (owner decision, D-CC-86).
 
 | Configuration | Catalogue | Optimized | `DEBUG` | Bundle ID / name |

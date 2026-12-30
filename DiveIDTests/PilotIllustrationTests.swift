@@ -56,7 +56,7 @@ final class PilotIllustrationTests: XCTestCase {
         // A link, because the folder is large. Xcode copies it.
         try FileManager.default.createSymbolicLink(at: app.appendingPathComponent("PilotIllustrations"), withDestinationURL: Self.folder)
         let with = SpeciesIllustrationStore(packs: packs, decoder: CountingDecoder(), log: { _ in }), pilots = await with.pilots()
-        XCTAssertEqual(pilots.count, 735)
+        XCTAssertEqual(pilots.count, 736)
         let picture = await with.load(.init(speciesID: lionfish, rendition: .full))
         XCTAssertEqual(picture.image?.asset.revision, 3)
     }
@@ -160,7 +160,7 @@ final class PilotIllustrationTests: XCTestCase {
         let before = try await results()
         let store = SpeciesIllustrationStore(packs: { [Self.pack(), Self.candidates()] }, decoder: CountingDecoder(), log: { _ in })
         let illustrated = Set(await store.primaries().keys)
-        XCTAssertEqual(illustrated.count, 735)
+        XCTAssertEqual(illustrated.count, 736)
         for species in Set(before.joined().map(\.species.id)).intersection(illustrated) { _ = await store.load(.init(speciesID: species, rendition: .full)) }
         let after = try await results()
         // Each run gives its matches new IDs, so compare everything a diver sees.

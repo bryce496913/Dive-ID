@@ -7,8 +7,8 @@ scientific, technical and accessibility hold stands, the app says "not approved"
 | Set | Pictures | Allowed by | Folder in the build |
 |---|---|---|---|
 | Pilots, CX-005 and lionfish r3 | 20 | [D-CC-29, D-CX-03, D-CX-05, D-CC-86](../../coordination/DECISIONS.md) | `PilotIllustrations/` |
-| CX-008 candidates, batches 001–104 | 715 | [D-CC-68, 69, 79 and 86](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
-| **Species with a picture** | **735 of 4,798 in Release** (4,963 in Debug and Internal) | | |
+| CX-008 candidates, batches 001–104 | 716 | [D-CC-68, 69, 79 and 86](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
+| **Species with a picture** | **736 of 4,798 in Release** (4,963 in Debug and Internal) | | |
 
 The whole path from Codex to the phone: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 To review them: [PILOT_REVIEW.md](PILOT_REVIEW.md) and [phase O of the iPhone tests](../DEVICE_TESTING.md#phase-o-the-new-illustrations).

@@ -1,11 +1,11 @@
 # Review the illustrations on an iPhone
 
-Written in CC-004A (2026-12-27) for the 20 pilots, updated since for 715 more. In every build since D-CC-86. You try sizes, pictures and backgrounds in the
+Written in CC-004A (2026-12-27) for the 20 pilots, updated since for 716 more. In every build since D-CC-86. You try sizes, pictures and backgrounds in the
 app, note what you see and share the result. **A good note is not an approval**, and no setting
 here changes the rest of the app.
 
 **The owner has accepted all 20 pictures and the app's own size, picture, background and positioning
-(2026-12-27, D-CC-37),** so leave those settings alone and judge the **715 candidates**. Which to look at first, with IDs: [64 of them](../../Reports/Identification/CC-007G/IllustrationDeviceReview.md).
+(2026-12-27, D-CC-37),** so leave those settings alone and judge the **716 candidates**. Which to look at first, with IDs: [64 of them](../../Reports/Identification/CC-007G/IllustrationDeviceReview.md).
 The numbered steps to tick off are in [phase O of the iPhone testing guide](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
 
 ## Steps
@@ -13,7 +13,7 @@ The numbered steps to tick off are in [phase O of the iPhone testing guide](../D
 1. **Build.** On the Mac, open `DiveID.xcodeproj`, choose the scheme **DiveID** and your iPhone, and
    press Run. *Expected: the app opens
    with your dive log unchanged.*
-2. **Open the gallery.** Home > scroll down > **Illustration Review**. *Expected: "735 of 4,798 species illustrated",
+2. **Open the gallery.** Home > scroll down > **Illustration Review**. *Expected: "736 of 4,798 species illustrated",
    the pilots first and then batch by batch.* Controls stay at the top; swipe that line sideways to see all of them.
 3. **Compare row sizes.** Tap **Row size** and try each. *Expected: the list changes at once and the names
    stay.* The line below the controls gives the picture frame's size. Turn on **Details** to see each
@@ -105,7 +105,7 @@ Three files with the same review: `DiveID-pilot-review-<time>.json`, `.md` and `
 |---|---|
 | Phone model and iOS version | The phone's name, or yours |
 | App version, build and configuration | Photos |
-| All 735 with batch, revision, checksums and review status (JSON) | Dives, sightings, feedback |
+| All 736 with batch, revision, checksums and review status (JSON) | Dives, sightings, feedback |
 | Your notes, and separately any on earlier revisions | Places |
 | Loading times, picture memory, failures | Anything about other species |
 

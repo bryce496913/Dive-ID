@@ -2,7 +2,7 @@
 
 Written in CC-003 (2026-12-26). The [asset contract](ASSET_CONTRACT.md) says what an
 illustration is; this says what the app does with one. No approved one exists yet. Every build
-shows 735 [unapproved ones](PILOT_ILLUSTRATIONS.md). How a new batch gets there: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
+shows 736 [unapproved ones](PILOT_ILLUSTRATIONS.md). How a new batch gets there: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 
 | Part | File | Job |
 |---|---|---|

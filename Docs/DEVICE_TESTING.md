@@ -7,7 +7,7 @@ built in Xcode or run on a phone by an agent.
 | Plan | What | Time |
 |---|---|---|
 | [**Smoke test**](#smoke-test) | T01 to T20. Is the app sound enough to go on? If one fails, stop and send it to Claude Code | About 35 minutes |
-| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) has the 715 new illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
+| [**Extended test**](#extended-test) | T21 to T113, in fifteen phases, A to O. **[Phase O](#phase-o-the-new-illustrations) has the 716 new illustrations.** Do the phases in any order after A, over several days if you like | About four hours, and one to two for O |
 | [Reference lists](#reference-lists) | The lists from earlier passes: pilot pictures, and 89 example animals to judge. The plan sends you there when needed | |
 
 You need your Mac with Xcode 26 or later, an iPhone with iOS 18 or later, a cable, and about 300 MB free (98 MB of it is illustrations).
@@ -196,17 +196,17 @@ and still sure when you say enough. Each match in a list carries a label: **Stro
 
 ### Phase O: The new illustrations
 
-735 species have a picture, in every build: the 20 pilots you accepted and 715 candidates from Codex's batches 001 to 104 (083 to 104 since CC-007K).
-**None is approved, and saying one looks good doesn't approve it.** The other 4,063 species have no picture, and that is normal.
+736 species have a picture, in every build: the 20 pilots you accepted and 716 candidates from Codex's batches 001 to 104 (083 to 104 since CC-007K).
+**None is approved, and saying one looks good doesn't approve it.** The other 4,062 species have no picture, and that is normal.
 You need the list of [64 to look at](../Reports/Identification/CC-007G/IllustrationDeviceReview.md), with names and IDs.
 
 **A. Coverage**
 
 | ID | Do this | Expected |
 |---|---|---|
-| **T86** | Home > **Illustration Review**. Open the first line 📷 | "735 of 4,798 species illustrated (15.3%)". New candidates 715, Pilots 20, Without an illustration 4,063, **Could not be used 0** |
-| **T87** | Tap **Load every picture listed (735)**. Wait 📷 | "1,470 of 1,470 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
-| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 735" beside **Clear filters** |
+| **T86** | Home > **Illustration Review**. Open the first line 📷 | "736 of 4,798 species illustrated (15.3%)". New candidates 716, Pilots 20, Without an illustration 4,062, **Could not be used 0** |
+| **T87** | Tap **Load every picture listed (736)**. Wait 📷 | "1,472 of 1,472 pictures loaded", and no line starting "Failed". Write down the times and memory. This is the only time the app loads them all |
+| **T88** | Show > **New candidates**, then Batch > 023, then Group > ray | Shorter lists, and "… of 736" beside **Clear filters** |
 | **T89** | Search "eagle", then "aetobatus", then "023-12" | Spotted Eagle Ray each time |
 | **T90** | Show > **Species without one**. Search "triggerfish". Open one | A page that starts with the name. No empty box |
 
@@ -258,7 +258,7 @@ You need the list of [64 to look at](../Reports/Identification/CC-007G/Illustrat
 | ID | Do this | Expected |
 |---|---|---|
 | **T114** | Home > **App Health Report** 📷 | A page of counts, times and versions. Every line under CHECKS says PASS. Nothing you typed, no dive, no place |
-| **T115** | Tap **Check Every Picture**, wait | "1470 of 1470 files fine". This is the test on Apple's own decoder that no agent could run |
+| **T115** | Tap **Check Every Picture**, wait | "1472 of 1472 files fine". This is the test on Apple's own decoder that no agent could run |
 | **T116** | **Share Report** > Save to Files, and send the text file to Claude Code | Two files, `.txt` and `.json` |
 | **T117** | Open a sighting with a note, tap **Remove** | It asks first. Cancel keeps it. A bookmark without notes goes at once |
 | **T118** | Dive Log, swipe a sighting left, **Remove** | It asks first |
@@ -356,7 +356,7 @@ If Illustration Review is missing in A3, the project is older than CC-007K: run 
 
 ## B. Pilot resources
 
-Home > Illustration Review. It now holds 735 pictures: set **Show** to **Pilots** for this list.
+Home > Illustration Review. It now holds 736 pictures: set **Show** to **Pilots** for this list.
 
 | ID | Do this | Expected |
 |---|---|---|
@@ -684,7 +684,7 @@ In every row the app showed possible matches at most, never a good or strong one
 ## Not faults
 
 - Every pilot says it is not approved. All 20 still have open science and technical checks.
-- 735 of 4,798 species have a picture. The others show a wave symbol in lists, and their page starts with the name.
+- 736 of 4,798 species have a picture. The others show a wave symbol in lists, and their page starts with the name.
 - Descriptions can miss. "huge shark with white spots" lists the whale shark fifth, and "orange fish with three white bars living in an
   anemone" lists the Clown anemonefish fourth, among its close relatives. This was so before the pictures.
 - B, "Display at 512 px", is made in memory. There is no such file.

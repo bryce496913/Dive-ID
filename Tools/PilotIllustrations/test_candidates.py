@@ -35,9 +35,9 @@ class AuthorisedTests(unittest.TestCase):
 
     def test_every_authorised_candidate_is_there_once_under_its_own_species(self):
         self.assertEqual((self.unreadable, self.problems), ([], []))
-        self.assertEqual(len(self.assets), 715)
+        self.assertEqual(len(self.assets), 716)
         species = [asset["speciesID"] for asset in self.assets]
-        self.assertEqual(len(set(species)), 715)
+        self.assertEqual(len(set(species)), 716)
         self.assertFalse(set(species) & self.pilots)
         self.assertEqual({(a["speciesID"], a["revision"], a["display"]["sha256"], a["thumbnail"]["sha256"]) for a in self.assets},
                          {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items()})
@@ -78,7 +78,7 @@ class AuthorisedTests(unittest.TestCase):
         self.assertTrue(checks.contract.validate_manifest(manifest, checks.catalogue())[0], "the contract has no `pilot` purpose")
 
     def test_only_finished_pairs_and_the_manifest_are_packaged(self):
-        self.assertEqual(len(self.files), 2 * 715 + 1)
+        self.assertEqual(len(self.files), 2 * 716 + 1)
         self.assertEqual({name.split("/")[1] for name in self.files}, {"display", "thumbnails", "IllustrationManifest.json"})
         self.assertEqual({asset["revision"] for asset in self.assets} - {1, 2, 3}, set())
         for asset in self.assets: self.assertFalse([n for n in self.files if asset["speciesID"] in n and f"-r{asset['revision']}" not in n])
