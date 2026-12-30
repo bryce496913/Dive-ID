@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Whether a built app carries the unapproved illustrations: Debug must, Release and Internal must not.
+"""Whether a built app carries the prepared illustrations, byte for byte. Every build must (D-CC-86).
 
     python3 Tools/PilotIllustrations/check_build.py --expect present|absent path/to/DiveID.app
 """

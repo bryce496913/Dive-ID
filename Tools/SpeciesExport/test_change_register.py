@@ -29,7 +29,7 @@ class ChangeRegisterTests(unittest.TestCase):
 
     def test_every_picture_is_known_by_its_batch(self):
         shown = R.pictures()
-        self.assertEqual(len(shown), 551)
+        self.assertEqual(len(shown), 735)
         self.assertEqual(sum(where == "pilot" for where, _ in shown.values()), 20)
 
 

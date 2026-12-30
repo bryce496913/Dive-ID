@@ -22,7 +22,7 @@ COVERAGE = ["speciesID", "commonName", "scientificName", "family", "group", "sta
 
 
 def assets():
-    """[(pilot or candidate entry)] a Debug build shows, pilots first."""
+    """[(pilot or candidate entry)] the app shows, pilots first."""
     return [a for name in (MANIFEST, f"{candidates.FOLDER}/{MANIFEST}") for a in json.loads((DEBUG / name).read_text())["assets"]]
 
 
@@ -36,9 +36,9 @@ def dispositions():
     for (species, revision), c in sorted(found.items(), key=lambda item: (item[1].batch, item[0])):
         shown = next((r for s, r in pins if s == species), None)
         invalid = ""
-        try: candidates.check(c, records)
+        try: candidates.check(c, records, accepted=pins.get((species, revision), ({}, ""))[0].get("accepts", ""))
         except (Blocked, KeyError, ValueError, OSError) as error: invalid = str(error)
-        if revision == shown: disposition, reason = ("EXCLUDED", invalid) if invalid else ("INTEGRATED", f"Debug only, {pins[species, revision][1]}")
+        if revision == shown: disposition, reason = ("EXCLUDED", invalid) if invalid else ("INTEGRATED", f"in the app without approval, {pins[species, revision][1]}")
         elif revision < max(latest[species], shown or 0): disposition, reason = "SUPERSEDED", f"by r{latest[species]}"
         elif invalid: disposition, reason = "AWAITING_CORRECTION", invalid
         else: disposition, reason = "AWAITING_AUTHORISATION", "no owner decision names it"
@@ -56,14 +56,14 @@ def dispositions():
         if a["pilot"].get("batch"): continue
         species = records[a["speciesID"]]
         rows.insert(0, {"speciesID": a["speciesID"], "commonName": species["commonName"], "scientificName": species["scientificName"], "group": a["pilot"]["group"], "collection": "CX-005", "batch": "pilot",
-                        "number": a["pilot"]["number"], "revision": a["revision"], "disposition": "ALREADY_INTEGRATED", "reason": "pilot, Debug only", "production": "AWAITING_APPROVAL",
+                        "number": a["pilot"]["number"], "revision": a["revision"], "disposition": "ALREADY_INTEGRATED", "reason": "pilot, in the app without approval", "production": "AWAITING_APPROVAL",
                         **{f"{kind}{n}": a[kind][k] for kind in ("display", "thumbnail") for n, k in (("Bytes", "bytes"), ("SHA256", "sha256"))}, "source": a["pilot"]["source"]})
     rows.sort(key=lambda r: (r["batch"] != "pilot", r["batch"], str(r.get("number", "~")), r["revision"]))
     return rows
 
 
 def coverage(rows):
-    """One row for every species in the catalogue: what a Debug build shows, or why it shows nothing."""
+    """One row for every species in the catalogue: what the app shows, or why it shows nothing."""
     register, current = candidates.register(), {}
     for row in rows:
         if row["disposition"] not in ("SUPERSEDED",): current[row["speciesID"]] = row
@@ -121,10 +121,10 @@ def report(folder):
         ["Illustration revisions with an app-ready pair of files", sum(bool(r.get("displaySHA256")) for r in rows)],
         ["Originals Codex rejected before making files", sum(not r.get("displaySHA256") for r in rows)],
         ["Species with an illustration", len(drawn)],
-        ["… pilots, already in Debug builds", status["PILOT"]],
-        ["… CX-008 candidates, new in Debug builds", status["CANDIDATE"]],
+        ["… pilots, in the app", status["PILOT"]],
+        ["… CX-008 candidates, in the app", status["CANDIDATE"]],
         ["… waiting for the owner's authorisation", status["AWAITING_AUTHORISATION"]],
-        ["Species a Debug build shows", f"{len(current)} ({len(current) / len(species):.2%})"],
+        ["Species the app shows", f"{len(current)} ({len(current) / len(species):.2%})"],
         ["Species with more than one revision on disk", sum(len(v) > 1 for v in revisions.values())],
         ["Superseded revisions, including rejected originals", count["SUPERSEDED"]],
         ["Missing display or thumbnail files", reasons["the display file is missing"] + reasons["the thumbnail file is missing"]],
@@ -173,7 +173,7 @@ Sizes are bytes in the files, in millions (MB). A phone rounds each file up to i
         ["New candidates, display", len(parts["new"]), mb(total(parts["new"], "display"))],
         ["New candidates, thumbnails", len(parts["new"]), mb(total(parts["new"], "thumbnail"))],
         ["Two manifests", 2, f"{sum(manifests.values()) / 1000:,.0f} KB"],
-        ["**The whole Debug folder**", 2 * len(shown) + 2, f"**{mb(size(DEBUG))}**"],
+        ["**The whole folder**", 2 * len(shown) + 2, f"**{mb(size(DEBUG))}**"],
         ["Release and Internal, unapproved", 0, "0"],
         ["Release and Internal, approved", 0, mb(size(PRODUCTION)) if size(PRODUCTION) else "0"],
         ["Merged but in no build (superseded or not authorised)", 2 * len(left_out), mb(sum(r["displayBytes"] + r["thumbnailBytes"] for r in left_out))]]) + "\n" +
