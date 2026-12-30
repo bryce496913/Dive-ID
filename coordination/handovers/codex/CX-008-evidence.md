@@ -23,3 +23,9 @@ Checks passed with 665 structurally validated Q90 pairs. Continue from the next 
 Two Scorpaenodes drafts. Visible dorsal spine counts appear short. Keep scientific holds on both and verify cheek spotting and dorsal blotch size.
 
 Checks passed with 667 structurally validated Q90 pairs. Continue from the next held batch.
+
+## Batch 098
+
+Added two Sebastapistes and two Siganus. Verify spine counts, fin hues and similarity of S. canaliculatus to S. fuscescens.
+
+Checks passed with 671 structurally validated Q90 pairs. Continue from the next held batch.

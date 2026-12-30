@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fce30641-92b9-5a00-b2bd-97aa7cfdaec0",
+    "variant": "adult",
+    "group": "deep",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fce30641-92b9-5a00-b2bd-97aa7cfdaec0",
+    "assetID": "illus:fce30641-92b9-5a00-b2bd-97aa7cfdaec0:adult:lateral",
+    "scientificName": "Siganus canaliculatus",
+    "commonName": "White-spotted spinefoot",
+    "master": "Reports/IllustrationReview/CX-008/098/fce30641-92b9-5a00-b2bd-97aa7cfdaec0/native.png",
+    "nativeSHA256": "c3a818bf24f075e643d10a5f07961fe4f4b1db33bbae26ff1eb4a5d37cb021a4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Confirm faint blue head dots and distinguish from grey Siganus fuscescens. Check spines."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/fce30641-92b9-5a00-b2bd-97aa7cfdaec0/generation.json",
+    "generationSHA256": "aef95a4487b469e141e003e95efa0246165ac70ac020eff1f455958f2a9daa54",
+    "origin": "Reports/IllustrationReview/CX-008/098/fce30641-92b9-5a00-b2bd-97aa7cfdaec0/generation.json",
+    "originSHA256": "aef95a4487b469e141e003e95efa0246165ac70ac020eff1f455958f2a9daa54"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "90cd4fb44bfffe8b2460cc3d2325f034b6f9e8a77d484e1f83c03f00be351d60",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/fce30641-92b9-5a00-b2bd-97aa7cfdaec0-illus-adult-lateral-r1.webp",
+  "bytes": 137546,
+  "format": "webp",
+  "sha256": "24308a5c09c90dfedc35c884a34db0ef476639434569df5829815c2c7eb7e4bf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          56,
+          975,
+          509
+        ],
+        "margins": [
+          71,
+          56,
+          49,
+          54
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8046181172291297
+        ],
+        "centerOffset": [
+          11.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          57,
+          974,
+          508
+        ],
+        "margins": [
+          72,
+          57,
+          50,
+          55
+        ],
+        "occupancy": [
+          0.880859375,
+          0.8010657193605684
+        ],
+        "centerOffset": [
+          11.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 96,
+    "outsideLargest": 318,
+    "enclosedTransparent": 2198,
+    "faint": 5766,
+    "possibleMatte": 1193
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0971,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:28:49.556102+00:00"
+}

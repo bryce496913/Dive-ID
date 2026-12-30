@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2",
+    "assetID": "illus:c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2:adult:lateral",
+    "scientificName": "Sebastapistes cyanostigma",
+    "commonName": "Yellowspotted scorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/native.png",
+    "nativeSHA256": "21231b89aeca72daabebcf87a4fa52f5c4fdaf1eb2778422e4f947281cf89e3e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dot spacing, saturation and spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/generation.json",
+    "generationSHA256": "eae2e1ceb0a3322dee3ca439b876be247f9aaa04faba9835830d1e9f351dea49",
+    "origin": "Reports/IllustrationReview/CX-008/098/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2/generation.json",
+    "originSHA256": "eae2e1ceb0a3322dee3ca439b876be247f9aaa04faba9835830d1e9f351dea49"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6dc3b26c8e3fa19f2ac37b702f56191e14eded63d406a9572e23d205654d0ecb",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/c7a2ddee-883e-58a2-ab5b-60fcc8e3d2f2-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15832,
+  "format": "webp",
+  "sha256": "9127c548775c938d56974a295e98ea763c7decedd91b4d660432cd2eedcc1f49",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          243,
+          129
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8297872340425532
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          18,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          18,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 24,
+    "outsideLargest": 60,
+    "enclosedTransparent": 546,
+    "faint": 895,
+    "possibleMatte": 233
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.0708,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T13:28:47.739159+00:00"
+}

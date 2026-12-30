@@ -1,0 +1,95 @@
+{
+  "speciesId": "fce30641-92b9-5a00-b2bd-97aa7cfdaec0",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4456",
+    "inaturalist:photo:661907795"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nSiganus canaliculatus (White-spotted spinefoot), fce30641-92b9-5a00-b2bd-97aa7cfdaec0. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Siganidae (rabbitfishes), recorded from the Indian and Pacific Oceans. Reaches about 40 cm total length. Recorded at depths of 1–50 m.\n\nG — Biology\nadult. Oval rabbitfish with short snout, small mouth and dusky gill mark. Olive brown camouflage overlaid with small white spots on sides and fine blue dots on head. Paler underside. Forked tail and translucent tan fins. Continuous dorsal with thirteen distinct spines and anal with seven before rounded soft portions. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays\nCompare against measure depth ratio. Prevent lengthened trunk and cut filaments. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "5d0e178a586f4729fca6eb2bc464cc3f6d45b2ead3b5d5cd0155f8956b02bb53",
+  "appearanceSHA256": "492c35fa3576400cef7103a588c2e3ec38f19b37e334493af9231823d6990d4b",
+  "identitySHA256": "2f812409880ef9b856dd8732223f4743fe3df46c9e58f1cacd90f118c327fba9",
+  "promptSHA256": "fa149fefcaef32996937f5ceacc8876d02421440b213845ecb5293c4968cb612",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "study": {
+    "speciesId": "fce30641-92b9-5a00-b2bd-97aa7cfdaec0",
+    "scientificName": "Siganus canaliculatus",
+    "commonName": "White-spotted spinefoot",
+    "group": "deep",
+    "variant": "adult",
+    "researchRevision": "cx008.2",
+    "diagnostics": "adult. Oval rabbitfish with short snout, small mouth and dusky gill mark. Olive brown camouflage overlaid with small white spots on sides and fine blue dots on head. Paler underside. Forked tail and translucent tan fins. Continuous dorsal with thirteen distinct spines and anal with seven before rounded soft portions. Dorsal fin: 13 spines, 10 soft rays. Anal fin: 7 spines, 9 soft rays",
+    "reviewEvidence": "Key observations support forked tail and fine head spots. Translated observations supply white spots. Retain photographed brown mottled phase. Confirm tail depth independently.",
+    "evidence": [
+      "FishBase:SpecCode:4456",
+      "inaturalist:photo:661907795"
+    ],
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "deep"
+    },
+    "priorHold": "Camouflaged and partially covered by sand. Need clear margins. inaturalist:photo:661907795",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4456",
+        "lineSHA256": "8f3b653be3ff7ce744b28acdb0f483954fce73191f08e0aa4c21a41c96aa2fc3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:366,858",
+        "lineSHA256": "0aba80729a32ff8fbec254f4c29f5723646a09eccd62afdffdfb64b0fc6bc295"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Siganus canaliculatus",
+        "lineSHA256": "c76f6156e75f65e7c6b101cf80fed143fbc1c05364ff0e588cd134a98c57d056"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Siganus canaliculatus",
+        "lineSHA256": "7c737199228e5062bd4d70620081b48e9297c7dcc7d364e1d66f980ff7da6d64"
+      }
+    ]
+  },
+  "group": "deep",
+  "variant": "adult",
+  "view": "lateral",
+  "revision": 1,
+  "photo": "archive/legacy-species-images/Images/fce30641-92b9-5a00-b2bd-97aa7cfdaec0-inat-661907795.jpg",
+  "photoSHA256": "6cd568b9a773f6507ea68b94da7ca07a0d4c5d3fa9140d78c2f84d68a3d615ba",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null
+}
