@@ -148,7 +148,7 @@ class BuildIndependentSourceTests(unittest.TestCase):
 
     def test_the_real_catalogue_loads_scientific_names(self):
         catalogue = b.load_catalogue()
-        self.assertEqual(len(catalogue), 4798)
+        self.assertEqual(len(catalogue), 4963)
         self.assertTrue(all(name and name == name.casefold() for name in catalogue.values()))
 
 

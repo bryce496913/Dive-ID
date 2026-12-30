@@ -160,6 +160,14 @@ class Activation(unittest.TestCase):
             self.assertTrue(item["decision"]["authorizedBy"] and item["decision"]["decision"])
             self.assertNotEqual(item["decision"]["authorizedBy"], "trial import")
 
+    def test_the_set_is_in_as_drafts_and_nobody_has_approved_it(self):
+        ids = {r["id"] for r in json.loads(X.RECORDS.read_text())}
+        shown = {r["id"]: r for r in json.loads((X.PACK / "Creatures.json").read_text())}
+        self.assertEqual(ids - set(shown), {i for item in staged.activated() for i in item["decision"]["exclude"]})
+        self.assertEqual({shown[i]["review"]["status"] for i in ids & set(shown)}, {"draft"})
+        manifest = json.loads((X.PACK / "PackManifest.json").read_text())
+        self.assertEqual(manifest["publicationEligibleRecordCount"], len(set(shown) - ids))
+
     def test_the_trial_was_of_these_records(self):
         import hashlib
         trial = json.loads((X.FOLDER / "Trial.json").read_text())
@@ -167,6 +175,7 @@ class Activation(unittest.TestCase):
         self.assertTrue(trial["existingIDsKept"] and trial["existingRecordsUnchanged"] and trial["existingSearchEvidenceUnchanged"])
         self.assertEqual(trial["changedWithoutActivation"], [])
         self.assertTrue(trial["afterRollback"]["sameCatalogue"] and trial["afterRollback"]["sameSearchEvidence"])
+        self.assertTrue(all(trial.get("sameAsHere", {}).values()))
 
 
 if __name__ == "__main__":
