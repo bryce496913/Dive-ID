@@ -1,4 +1,3 @@
-#if DEBUG
 import SwiftUI
 
 /// One candidate at species-page size and in a row, its open issues, and the owner's notes.
@@ -114,7 +113,7 @@ struct PilotDetails: View {
                 if let review = pilot.pilot {
                     item("Science", Self.science(review))
                     item("Technical", "\(Self.words(review.technicalQA)): \(review.technicalIssues)")
-                    item("Status", "In this Debug build for review. Not approved, and not in Release or Internal.")
+                    item("Status", "In the app for review. Not approved.")
                     if let batch = review.batch { item("Batch", "\(review.collection ?? "") \(batch)" + (review.group.map { ", \($0) group" } ?? "")) }
                 }
                 item("\(pilot.pilot?.title ?? ""), revision \(pilot.revision)", "\(species?.commonName ?? "Not in the catalogue"), \(species?.scientificName ?? "")\n\(pilot.variant.label), \(pilot.view.rawValue) view\nSpecies ID \(pilot.speciesID.uuidString.lowercased())")
@@ -214,4 +213,3 @@ struct PilotNotes: View {
         }
     }
 }
-#endif

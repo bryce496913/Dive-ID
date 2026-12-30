@@ -2,43 +2,11 @@ import Foundation
 import XCTest
 @testable import DiveID
 
-/// First-use instrumentation (signposts, the diagnostics row's data and the stored-index
-/// actions) exists in Debug and Internal and never in Release. The binary check runs in
-/// SwiftPM on macOS, where the app module is linked into the test bundle; CI checks the
-/// built Xcode apps with Tools/CI/check_internal_instrumentation.py.
+/// What the search screens time, and the actions that delete or damage the stored index. The
+/// timing is in every build, because the health report shows it. The actions aren't in Release:
+/// they don't compile there, and Tools/CI/check_internal_instrumentation.py checks the built app.
 @MainActor
 final class InternalInstrumentationTests: XCTestCase {
-    /// Strings only the instrumentation contains, stored reversed so this file's own
-    /// literals can never match them.
-    private static let reversedMarkers = [
-        "ecnamrofrep.DIeviD.noremacecyrb.moc", // signpost subsystem
-        "erots dilavni retfa tliuber",         // index source shown in the row
-        "erots morf dedaol"
-    ]
-    private static var markers: [String] { reversedMarkers.map { String($0.reversed()) } }
-
-    /// Darwin only: on Linux the SwiftPM test runner does not carry these strings even in
-    /// Debug (found on CI), so a scan there could not tell Release from Debug and would
-    /// prove nothing. Linux still runs every behaviour test; the Release absence proof is
-    /// this test on macOS and the CI check of the built Release app.
-    func testReleaseBinariesContainNoInstrumentation() throws {
-#if SWIFT_PACKAGE && canImport(Darwin)
-        let binary = try XCTUnwrap(Bundle(for: InternalInstrumentationTests.self).executableURL)
-        let data = try Data(contentsOf: binary)
-        let foundInOrder = Self.markers.filter { data.range(of: Data($0.utf8)) != nil }
-#if DEBUG || DIVEID_INTERNAL
-        XCTAssertEqual(foundInOrder, Self.markers, "the check finds the instrumentation where it is compiled in; scanned \(binary.path)")
-#else
-        XCTAssertEqual(foundInOrder, [], "Release must not contain instrumentation; scanned \(binary.path)")
-        XCTAssertEqual(BuildChannel.current, .release)
-#endif
-#elseif SWIFT_PACKAGE
-        throw XCTSkip("Linux test binaries cannot show the instrumentation strings; macOS SwiftPM and the Xcode app check prove Release excludes them")
-#else
-        throw XCTSkip("Xcode app binaries are checked by Tools/CI/check_internal_instrumentation.py")
-#endif
-    }
-
 #if DEBUG || DIVEID_INTERNAL
     private var directory: URL!
 

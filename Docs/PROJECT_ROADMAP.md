@@ -23,7 +23,7 @@ TestFlight group; nothing in the repository records an upload.
 - Licensed reference photos for 3,926 species: fetched, reviewed and credited. Shown until
   CC-002A, now archived.
 - Export of every species, with one image request each ([exports/species](../exports/species/README.md)).
-- Photo identification code (camera, crop, Vision matching) in Debug and Internal builds only.
+- Photo identification code (camera, crop, Vision matching) in every build since D-CC-86.
 - Batch review with fingerprints, for records and photos.
 - Physical iPhone validation of an earlier 0.5 build (2026-10-25).
 
@@ -38,7 +38,7 @@ the owner chooses the order. All belong to Claude Code unless marked.
 | TestFlight upload and invitations | Prepared; owner's action | [TestFlight](TestFlight.md) |
 | Device validation of the current regions and of builds since 2026-10-25 | Not run | [Device validation](DeviceValidation-2026-10-25.md) |
 | Photo identification: select and freeze the evaluation photos, calibrate, run the held-out test, choose a model | The photo fetch it waited for has finished; both splits still have no species photos | [Model selection](PhotoModelSelection.md) |
-| Photo identification: Release decision | Stays off until the gates pass and the owner agrees | [Plan](PhotoIdentificationPlan.md) |
+| Photo identification: accuracy | **In Release since D-CC-86, for the owner's test.** Its gates haven't passed. Decide again before anyone else gets a build | [Plan](PhotoIdentificationPlan.md) |
 | Record corrections: 8 carried Caribbean records and several missing traits | Listed for the owner's review | [Records to review](GlobalRankingImprovement.md#catalogue-records-to-review) |
 | Two search cases that miss the top ten | Each lacks a trait in its record | [Global evaluation](GlobalPackEvaluation.md) |
 | Core ML text search | Experimental, Debug only | [Ranking contract](HybridRankingContract.md) |
@@ -77,8 +77,9 @@ identification data. The two never share a record field or a folder. See the
 | CC-007H | [Stabilisation](../Reports/Identification/CC-007H.md), a one-command Mac check and a short phone test | Merged 2026-12-29. **The Mac check and the phone test are the owner's next step** | – |
 | CC-007I | [Corrections, and 165 staged invertebrates, sharks and rays](../Reports/Identification/CC-007I.md) | Merged 2026-12-29 | – |
 | CC-007I.1 | [The 165 species in Debug and Internal](../Reports/Identification/CC-007I.1.md), identification checked with them, Codex batches 074 to 082 | Merged 2026-12-30. Not built in Xcode | The Mac check and the phone test |
-| CC-007J | [25 mantis shrimps and 40 nudibranchs staged](../Reports/Identification/CC-007J.md), and the search that reads them | Done on Linux, in review. **Not active** | The owner's decision on set 2 |
-| CC-007K | Suggested: faults from the phone test, then set 2 into Debug and Internal, and the five answered corrections | Not started | Results from the Mac and the iPhone |
+| CC-007J | [25 mantis shrimps and 40 nudibranchs staged](../Reports/Identification/CC-007J.md), and the search that reads them | Merged 2026-12-30. **Not active** | The owner's decision on set 2 |
+| CC-007K | [Every picture and tested feature in the production app](../coordination/handovers/claude/CC-007K.md) | Done on Linux, in review. Not built in Xcode | The Mac check and the phone test |
+| CC-007L | Suggested: faults from the phone test, then set 2 into Debug and Internal, and the five answered corrections | Not started | Results from the Mac and the iPhone |
 | CC-008 | Manifest generation and integration of **approved** art (planned as CC-005 until 2026-12-27) | Not started | Approved records from Codex. The validator exists; the tool that builds the manifest and copies files does not |
 | CC-010 | Offline storage and image performance review (planned as CC-006 until 2026-12-27) | Not started | CC-004 for real measurements |
 | CC-009 | Add accepted traits to the catalogue, in batches, and measure again | Not started | Research on the [enrichment queue](../Data/Identification/EnrichmentQueue.json), and the owner's acceptance of each trait |

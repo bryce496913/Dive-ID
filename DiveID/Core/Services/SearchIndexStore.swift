@@ -45,9 +45,7 @@ actor SearchIndexStore {
     private var order: [String] = []
     private var pendingWrites: [Task<Void, Never>] = []
     private(set) var statistics = Statistics()
-#if DEBUG || DIVEID_INTERNAL
     private var outcomes: [String: SearchIndexOutcome] = [:]
-#endif
 
     init(directory: URL?, appBuild: String = SearchIndexStore.currentAppBuild, capacity: Int = 6) {
         self.directory = directory
@@ -101,7 +99,6 @@ actor SearchIndexStore {
         indexTask(pack: pack, builder: builder, priority: .utility)
     }
 
-#if DEBUG || DIVEID_INTERNAL
     /// How this content's index was obtained on this launch (Internal diagnostics).
     func indexOutcome(pack: OfflineIdentificationPack, builder: any SpeciesSearchDocumentBuilding) -> SearchIndexOutcome? {
         outcomes[key(pack, builder)]
@@ -117,7 +114,6 @@ actor SearchIndexStore {
         return ((try? FileManager.default.contentsOfDirectory(at: directory, includingPropertiesForKeys: nil)) ?? [])
             .filter { $0.lastPathComponent.hasPrefix(packID.rawValue + "-") && $0.pathExtension == "bm25" }
     }
-#endif
 
     /// Waits for archive writes started by earlier builds (tests).
     func waitForPendingWrites() async {
@@ -133,14 +129,10 @@ actor SearchIndexStore {
         let header = archiveHeader(pack, builder)
         let url = header.flatMap { archiveURL(pack, $0) }
         let task = Task.detached(priority: priority) { [weak self] () -> BM25Index in
-#if DEBUG || DIVEID_INTERNAL
             let started = ContinuousClock.now
-#endif
             if let stored = Self.storedIndex(url, header: header, pack: pack, builder: builder) {
                 await self?.record(\.archiveLoads)
-#if DEBUG || DIVEID_INTERNAL
                 await self?.recordOutcome(.loadedFromStore, since: started, key: key)
-#endif
                 return stored
             }
             let invalidStore = url.map { FileManager.default.fileExists(atPath: $0.path) } ?? false
@@ -150,9 +142,7 @@ actor SearchIndexStore {
             }
             let index = Self.build(pack: pack, builder: builder)
             await self?.record(\.builds)
-#if DEBUG || DIVEID_INTERNAL
             await self?.recordOutcome(invalidStore ? .rebuiltAfterInvalidStore : .built, since: started, key: key)
-#endif
             if let url, let header { await self?.write(index, header: header, to: url, packID: pack.metadata.id) }
             return index
         }
@@ -165,21 +155,15 @@ actor SearchIndexStore {
     /// The validated stored index, or nil when there is none or it is not valid.
     private static func storedIndex(_ url: URL?, header: String?, pack: OfflineIdentificationPack, builder: any SpeciesSearchDocumentBuilding) -> BM25Index? {
         guard let url, let header, FileManager.default.fileExists(atPath: url.path) else { return nil }
-#if DEBUG || DIVEID_INTERNAL
         let interval = SearchSignposts.begin(.indexLoadFromStore, pack.metadata.id.rawValue)
         let stored = SearchIndexArchive.read(url, header: header, pack: pack, builder: builder)
         SearchSignposts.end(interval, stored == nil ? "rejected" : "loaded")
         return stored
-#else
-        return SearchIndexArchive.read(url, header: header, pack: pack, builder: builder)
-#endif
     }
 
     private static func build(pack: OfflineIdentificationPack, builder: any SpeciesSearchDocumentBuilding) -> BM25Index {
-#if DEBUG || DIVEID_INTERNAL
         let interval = SearchSignposts.begin(.indexBuild, pack.metadata.id.rawValue)
         defer { SearchSignposts.end(interval) }
-#endif
         return BM25Index(entries: pack.profiles.concurrentMap { BM25Index.entry(builder.document(from: $0, pack: pack.metadata)) })
     }
 

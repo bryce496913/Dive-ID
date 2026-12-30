@@ -102,7 +102,7 @@ enum PhotoImageTools {
 /// white balance (scale each channel so the photo's average is neutral), with the red gain
 /// capped, which restores some of the red water absorbs. Off unless the toggle is on.
 enum UnderwaterColourCorrection {
-    /// UserDefaults key for the Debug and Internal toggle.
+    /// UserDefaults key for the toggle on the photo screen.
     static let settingKey = "DiveIDExperimentalColourCorrection"
     static let maximumGain = 3.0
 

@@ -95,7 +95,7 @@ final class PhotoIndexTests: XCTestCase {
             let recognizers = ConfiguredPhotoRecognizerProvider(bundled: provider, fallback: StubPhotoRecognizerProvider())
             let service = LocalMarineLifeIdentificationService(
                 catalogRepository: repository(),
-                photoIdentification: PhotoIdentificationService(recognizers: recognizers), features: .forChannel(.debug))
+                photoIdentification: PhotoIdentificationService(recognizers: recognizers), features: .everything)
             do {
                 _ = try await service.identifyOutcome(request: .init(source: .processedPhoto(photo.reference), context: .init(region: .global)), processedPhoto: photo)
                 XCTFail("expected photo matching to be unavailable")
@@ -169,7 +169,7 @@ final class PhotoIndexTests: XCTestCase {
         let photo = ProcessedPhoto(id: UUID(), previewData: data, uploadData: data, pixelWidth: 400, pixelHeight: 400, format: .jpeg)
         let service = LocalMarineLifeIdentificationService(
             catalogRepository: repository(),
-            photoIdentification: PhotoIdentificationService(recognizers: Self.provider(try indexData())), features: .forChannel(.debug))
+            photoIdentification: PhotoIdentificationService(recognizers: Self.provider(try indexData())), features: .everything)
         let outcome = try await service.identifyOutcome(request: .init(source: .processedPhoto(photo.reference), context: .init(region: .global)), processedPhoto: photo)
         XCTAssertEqual(outcome.matches.first?.species.id, entry.speciesID)
         XCTAssertEqual(outcome.matches.first?.photoEvidence?.referenceFileName, entry.fileName)

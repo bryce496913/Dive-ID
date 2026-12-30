@@ -133,15 +133,11 @@ final class IdentificationResultsViewModel {
                 if loadID == id { state = .idle }
             } catch let error as LocalIdentificationError {
                 guard loadID == id, !Task.isCancelled else { return }
-#if DEBUG
                 AppHealthEvents.shared.record(error.healthCode)
-#endif
                 state = .failed(Self.message(for: error), retryable: error != .unsupportedSource && error != .photoRecognizerUnavailable && { if case .photoMatchingUnavailable = error { return false }; return true }() && { if case .regionMismatch = error { return false }; return true }())
             } catch {
                 guard loadID == id, !Task.isCancelled else { return }
-#if DEBUG
                 AppHealthEvents.shared.record("searchFailed")
-#endif
                 state = .failed("Identification could not be completed locally. Please try again.", retryable: true)
             }
         }
@@ -372,9 +368,7 @@ final class IdentificationResultsViewModel {
 
     // Owned by the navigation route, not the results view's temporary visibility.
     func cancel() {
-#if DEBUG || DIVEID_INTERNAL
         if case .loading = state { InternalSearchDiagnostics.shared.queryFinished(.cancelled) }
-#endif
         loadID = nil
         loadTask?.cancel()
         loadTask = nil

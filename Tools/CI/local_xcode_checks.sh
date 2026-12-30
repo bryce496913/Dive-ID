@@ -13,9 +13,9 @@
 # 1. Says what is missing if Xcode, its licence or a simulator is (needs Xcode 26 or later).
 # 2. Resolves Debug, Release and Internal settings and validates them (validate_xcode_settings.py).
 # 3. Builds Debug for testing, runs the unit tests, and the UI tests.
-# 4. Builds Release and Internal, and checks that instrumentation is absent from Release and present
-#    in the others (check_internal_instrumentation.py), and that the app health report and the
-#    unapproved illustrations are in Debug only (Tools/PilotIllustrations/check_build.py).
+# 4. Builds Release and Internal, and checks that the actions which damage the search index are
+#    absent from Release and present in the others, that every build has the app health report
+#    (check_internal_instrumentation.py), and every picture (Tools/PilotIllustrations/check_build.py).
 # Builds go to a temporary directory that is removed at the end. Logs are kept only on failure.
 # Nothing is signed, installed on a phone or uploaded.
 set -o pipefail  # no -u: macOS bash 3.2 treats an empty array as unbound
@@ -160,14 +160,14 @@ run release-build xcodebuild "${COMMON[@]}" "${DEST[@]}" -configuration Release 
 run internal-build xcodebuild "${COMMON[@]}" "${DEST[@]}" -configuration Internal -derivedDataPath "$WORK/internal" build
 
 step "What each build contains"
-contents() {  # contents NAME CONFIGURATION instrumentation health pilots
+contents() {  # contents NAME CONFIGURATION instrumentation
   local app="$WORK/$1/Build/Products/$2-iphonesimulator/DiveID.app"
   if [ ! -d "$app" ]; then skip "contents-$1" "it wasn't built"; return; fi
-  run "instrumentation-$1" python3 -B Tools/CI/check_internal_instrumentation.py --expect "$3" --health "$4" "$app"
-  run "pilots-$1" python3 -B Tools/PilotIllustrations/check_build.py --expect "$5" "$app"
+  run "instrumentation-$1" python3 -B Tools/CI/check_internal_instrumentation.py --expect "$3" --health present "$app"
+  run "pilots-$1" python3 -B Tools/PilotIllustrations/check_build.py --expect present "$app"
 }
-contents release Release absent absent absent
-contents internal Internal present absent absent
-contents debug Debug present present present
+contents release Release absent
+contents internal Internal present
+contents debug Debug present
 
 finish

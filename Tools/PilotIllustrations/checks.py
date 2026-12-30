@@ -1,4 +1,4 @@
-"""The checks every illustration passes before a Debug build may show it, whichever batch it came from."""
+"""The checks every illustration passes before the app may show it, whichever batch it came from."""
 import csv
 import functools
 import hashlib
@@ -50,8 +50,10 @@ def derivative(source, kind, path, digests):
     return {"path": path, "width": width, "height": height, "format": "webp", "bytes": len(data), "hasAlpha": alpha, "sha256": digest}, data
 
 
-def manifest_entry(species, record, revision, presentation, images):
-    """A contract entry that claims no approval, or `Blocked` with the contract's reason."""
+def manifest_entry(species, record, revision, presentation, images, accepted=""):
+    """A contract entry that claims no approval, or `Blocked` with the contract's reason.
+
+    `accepted` is a rule the owner let this one picture break. Any other fault still blocks it."""
     variant = variant_of(record["variant"])
     entry = {
         "assetID": contract.asset_id(record["speciesId"], variant, record["view"]), "speciesID": record["speciesId"], "scientificName": species["scientificName"],
@@ -60,6 +62,7 @@ def manifest_entry(species, record, revision, presentation, images):
         "alternativeText": f"Illustration of {species['commonName']}, {record['variant'].replace('_', ' ')}, seen {VIEWS[record['view']]}.",
         **images, "productionEligible": False}
     errors, _ = contract.validate_manifest(manifest([entry], record["style"], example=True), catalogue())
+    errors = [error for error in errors if not (accepted and accepted in error)]
     need(not errors, "; ".join(errors))
     return entry
 

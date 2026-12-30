@@ -38,10 +38,13 @@ class StaticProjectSettingsTests(unittest.TestCase):
                 with self.subTest(owner=owner, flag=flag), self.assertRaises(ValueError):
                     self.check(text)
 
-    def test_pilot_illustrations_must_be_excluded_outside_debug(self):
-        line = '\t\t\t\tEXCLUDED_SOURCE_FILE_NAMES = PilotIllustrations;\n'
-        self.assertEqual(self.text.count(line), 2, 'Release and Internal')
-        for text in (self.text.replace(line, '', 1), self.text.replace(line, ''), self.text.replace('name = PilotIllustrations;', 'name = Other;')):
+    def test_every_build_must_include_the_illustrations(self):
+        self.assertNotIn('EXCLUDED_SOURCE_FILE_NAMES', self.text)
+        texts = [self.text.replace('name = PilotIllustrations;', 'name = Other;')]
+        for owner in ('<project>', 'DiveID'):
+            texts.append(self.edit_release(owner, lambda b: b.replace('buildSettings = {\n', 'buildSettings = {\n\t\t\t\tEXCLUDED_SOURCE_FILE_NAMES = PilotIllustrations;\n', 1)))
+        for text in texts:
+            self.assertNotEqual(text, self.text)
             with self.assertRaises(ValueError):
                 self.check(text)
 

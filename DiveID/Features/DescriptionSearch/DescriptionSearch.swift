@@ -13,9 +13,7 @@ final class DescriptionSearchViewModel {
     /// Records each search for diver feedback; it never changes the search itself.
     private let feedback: DiverFeedbackService?
     private var lastFeedbackAttempt: FeedbackSearchAttempt?
-#if DEBUG || DIVEID_INTERNAL
     let diagnostics = InternalSearchDiagnostics.shared
-#endif
 
     init(sessionStore: any IdentificationSessionStore, catalog: any MarineSpeciesCatalogRepository, regionRepository: any SelectedDiveRegionRepository,
          feedback: DiverFeedbackService? = nil) {
@@ -27,11 +25,7 @@ final class DescriptionSearchViewModel {
     func load() async {
         packState = await packLoader.load()
         guard let pack else { return }
-#if DEBUG || DIVEID_INTERNAL
         SearchIndexPreparation.start(packID: pack.id, catalog: packLoader.catalog, diagnostics: diagnostics)
-#else
-        SearchIndexPreparation.start(packID: pack.id, catalog: packLoader.catalog)
-#endif
     }
 
     /// Stores a suggested replacement for a retired region, then loads it as `load` does.
@@ -189,16 +183,12 @@ struct DescriptionSearchView: View {
             // One tap both dismisses the keyboard and submits.
             isEditorFocused = false
             Task {
-#if DEBUG || DIVEID_INTERNAL
                 if let pack = viewModel.pack { viewModel.diagnostics.querySubmitted(packID: pack.id) }
-#endif
                 await router.waitForSessionUpdates()
                 if let sessionID = await viewModel.submit() {
                     router.navigate(to: .identificationResults(sessionID: sessionID), from: .descriptionSearch)
                 } else {
-#if DEBUG || DIVEID_INTERNAL
                     viewModel.diagnostics.queryFinished(.failed)
-#endif
                 }
             }
         }

@@ -35,12 +35,12 @@ class AuthorisedTests(unittest.TestCase):
 
     def test_every_authorised_candidate_is_there_once_under_its_own_species(self):
         self.assertEqual((self.unreadable, self.problems), ([], []))
-        self.assertEqual(len(self.assets), 531)
+        self.assertEqual(len(self.assets), 716)
         species = [asset["speciesID"] for asset in self.assets]
-        self.assertEqual(len(set(species)), 531)
+        self.assertEqual(len(set(species)), 716)
         self.assertFalse(set(species) & self.pilots)
         self.assertEqual({(a["speciesID"], a["revision"], a["display"]["sha256"], a["thumbnail"]["sha256"]) for a in self.assets},
-                         {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items() if not pin.get("hold")})
+                         {(*key, pin["display"], pin["thumbnail"]) for key, (pin, _) in PINS.items()})
         records = checks.species_records()
         for asset in self.assets:
             self.assertEqual(records[asset["speciesID"]]["scientificName"], asset["scientificName"])
@@ -48,16 +48,24 @@ class AuthorisedTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(self.files["Candidates/" + asset["display"]["path"]]).hexdigest(), asset["display"]["sha256"])
 
     def test_only_the_batches_the_owner_named_are_allowed(self):
-        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-69" if n < 3 else "D-CC-68" if n < 74 else "D-CC-79") for n in range(1, 83)})
-        self.assertEqual({a["pilot"]["batch"] for a in self.assets}, {f"{n:03}" for n in range(1, 83)})
+        self.assertEqual({(pin["batch"], decision) for pin, decision in PINS.values()}, {(f"{n:03}", "D-CC-69" if n < 3 else "D-CC-68" if n < 74 else "D-CC-79" if n < 83 else "D-CC-86") for n in range(1, 105)})
+        self.assertEqual({a["pilot"]["batch"] for a in self.assets}, {f"{n:03}" for n in range(1, 105)})
 
-    def test_a_held_picture_is_authorised_and_stays_out(self):
-        held = [(key, pin["hold"]) for key, (pin, _) in PINS.items() if pin.get("hold")]
-        self.assertEqual(held, [((FROGFISH, 1), "doesn't fit presentation group 'square'")])
-        self.assertNotIn(FROGFISH, {a["speciesID"] for a in self.assets})
-        self.assertFalse([name for name in self.files if FROGFISH in name])
-        row = next(r for r in csv.DictReader(io.StringIO(self.inventory)) if r["speciesID"] == FROGFISH)
-        self.assertNotIn(row["integration"], ("DEBUG_ONLY", "BLOCKED"))
+    def test_a_broken_rule_is_accepted_only_where_it_is_named(self):
+        accepted = {key: pin["accepts"] for key, (pin, _) in PINS.items() if pin.get("accepts")}
+        self.assertEqual(len(accepted), 4)
+        self.assertEqual(accepted[FROGFISH, 1], "doesn't fit presentation group 'square'")
+        rows = {r["speciesID"]: r for r in csv.DictReader(io.StringIO(self.inventory))}
+        for (species, revision), rule in accepted.items():
+            self.assertIn(rule, C.fault(self.found[species, revision], checks.species_records()), "it does break that rule, and Codex's file is unchanged")
+            self.assertEqual((rows[species]["integration"], rows[species]["problem"]), ("IN_APP", rule))
+            pin, decision = PINS[species, revision]
+            for wrong in ({k: v for k, v in pin.items() if k != "accepts"}, pin | {"accepts": "another rule"}):
+                files, _, problems = C.build({(species, revision): (wrong, decision)}, self.pilots)
+                self.assertEqual((len(files), len(problems)), (1, 1))
+        # One that breaks nothing can't claim to: the note would outlive its reason.
+        key, (pin, decision) = next((k, v) for k, v in PINS.items() if "accepts" not in v[0])
+        self.assertIn("passes every check now", C.build({key: (pin | {"accepts": "x"}, decision)}, self.pilots)[2][0])
 
     def test_nothing_says_it_is_approved_and_every_hold_is_kept(self):
         for asset in self.assets:
@@ -70,7 +78,7 @@ class AuthorisedTests(unittest.TestCase):
         self.assertTrue(checks.contract.validate_manifest(manifest, checks.catalogue())[0], "the contract has no `pilot` purpose")
 
     def test_only_finished_pairs_and_the_manifest_are_packaged(self):
-        self.assertEqual(len(self.files), 2 * 531 + 1)
+        self.assertEqual(len(self.files), 2 * 716 + 1)
         self.assertEqual({name.split("/")[1] for name in self.files}, {"display", "thumbnails", "IllustrationManifest.json"})
         self.assertEqual({asset["revision"] for asset in self.assets} - {1, 2, 3}, set())
         for asset in self.assets: self.assertFalse([n for n in self.files if asset["speciesID"] in n and f"-r{asset['revision']}" not in n])

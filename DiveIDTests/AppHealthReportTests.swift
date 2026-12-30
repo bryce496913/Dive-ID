@@ -1,9 +1,8 @@
-#if DEBUG
 import Foundation
 import XCTest
 @testable import DiveID
 
-/// The Debug health report: what it counts, and that nothing a diver wrote can get into it.
+/// The health report: what it counts, and that nothing a diver wrote can get into it.
 @MainActor
 final class AppHealthReportTests: XCTestCase {
     private static let art = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
@@ -92,4 +91,3 @@ private extension AppHealthReport {
         return try decoder.decode(AppHealthReport.self, from: data)
     }
 }
-#endif

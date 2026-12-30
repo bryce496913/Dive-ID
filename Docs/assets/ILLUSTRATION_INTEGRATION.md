@@ -3,18 +3,18 @@
 Written in CC-007G (2026-12-29). How a batch of illustrations reaches the owner's iPhone, and later
 a release. The [asset contract](ASSET_CONTRACT.md) says what an illustration is, the
 [loader](ILLUSTRATION_LOADER.md) how the app draws one, and [PILOT_ILLUSTRATIONS.md](PILOT_ILLUSTRATIONS.md)
-how Debug builds hold unapproved ones. This page joins them up.
+how the app holds unapproved ones. This page joins them up.
 
 | Who | Does | Never does |
 |---|---|---|
-| Codex | Draws, checks, revises, keeps the production records | Edits the app or its Debug folder |
+| Codex | Draws, checks, revises, keeps the production records | Edits the app or its prepared folder |
 | Claude Code | Finds, checks, copies and shows what the owner allowed | Edits, recompresses or invents a picture, or changes a review |
-| The owner | Allows Debug batches, judges the art, approves for release | |
+| The owner | Allows batches into the app, judges the art, approves for release | |
 
 **After a new batch is merged and the owner has allowed it, one command does the rest:**
 
 ```bash
-python3 Tools/PilotIllustrations/import_pilot.py --authorise 074-080 --decision D-CC-NN
+python3 Tools/PilotIllustrations/import_pilot.py --authorise 105-110 --decision D-CC-NN
 ```
 
 ## 1. Codex delivers
@@ -26,7 +26,7 @@ or inside it. Three records matter:
 | Record | Says | Role |
 |---|---|---|
 | `checkpoint.json`, one per revision | Species ID, revision, file checksums and sizes, technical and visual checks | **The source of truth for a picture** |
-| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared: all 531 agree with it. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
+| `Data/SpeciesIllustrations/Progress/primary.csv` | The current revision and the state of each species, and any decision by a person | Compared with each picture. A `REVISE`, `REGENERATE` or `REJECT` there blocks the picture |
 | `review.csv`, contact sheets, plates | For people to read | Never read by the importer to decide anything |
 
 ## 2. The importer finds it
@@ -39,18 +39,17 @@ points out any with a faint veil left around the animal (Pillow needed).
 
 ## 3. Authorise
 
-`Tools/PilotIllustrations/authorised.json` lists what may be in a Debug build: species ID, batch, revision and both
-checksums, under the decision that allowed it. `--authorise 074-080 --decision D-CC-NN` adds the pictures now in those batches.
+`Tools/PilotIllustrations/authorised.json` lists what the app may show, in every build: species ID, batch, revision and both
+checksums, under the decision that allowed it. `--authorise 105-110 --decision D-CC-NN` adds the pictures now in those batches.
 The decision must already be in `coordination/DECISIONS.md`, and it must be the owner's.
 
 - A batch that isn't named stays out, however good it is.
 - A **new revision** of an allowed species stays out too, because its checksum differs. The allowed one keeps showing
   until someone adds `--revisions` with a decision.
-- Batches 001 and 002 (34 species) came in with CC-007H (D-CC-69). Batches 074 to 082 came in with CC-007I.1 (D-CC-79):
-  40 authorized, 39 shown. **Batches 083 on are not authorized.**
-- **An authorized picture can be held.** Its entry in `authorised.json` then has a `hold` with the reason. It is listed as HELD in
-  the inventory, isn't packaged, and isn't an error. One is: the Scarlet frogfish `17532f45`, batch 075, is taller than its
-  presentation slot allows. Codex fits it or changes its group; nobody here crops it. Then remove the `hold` and sync.
+- Batches 001 to 082 came in with D-CC-68, 69 and 79, for Debug only. **D-CC-86 added 083 to 104 and put them all in every build.
+  Batches 105 on are not authorized.**
+- **A picture may break one named rule.** Its entry then has `accepts` with that rule, on the owner's word, and any other fault still blocks it.
+  Four do: [the list](PILOT_ILLUSTRATIONS.md#pictures-that-break-a-rule). Nobody here crops or shrinks a picture to fit.
 
 ## 4. The files are checked
 
@@ -70,7 +69,7 @@ A missing thumbnail is reported to Codex, not made here.
 ## 5. The app is updated
 
 The command writes `Data/SpeciesIllustrations/Integration/PilotIllustrations/Candidates/` (pictures and manifest) and
-`candidate-inventory.csv`. Commit them. Xcode copies the folder into Debug builds, so a clean checkout builds with all the pictures:
+`candidate-inventory.csv`. Commit them. Xcode copies the folder into every build, so a clean checkout builds with all the pictures:
 nothing to drag, no script to run, no project change. Running the command twice changes nothing.
 
 Saved sightings store the species' ID, so an old one shows a new picture by itself.
@@ -87,14 +86,14 @@ One view draws them all, `SpeciesIllustrationView`, so a species looks the same 
 | "Compared with" and "Similar species" on a species page | Thumbnail |
 | Species page | Display image |
 | Dive log: a dive's sightings, unassigned sightings | Thumbnail |
-| Illustration gallery (Debug) | Any of the three, as chosen |
+| Illustration Review | Any of the three, as chosen |
 
 The app has no favourites and no separate history screen: the dive log is the history. Two places show names only,
 by design: the species chooser in Feedback, and Credits.
 
 ## 6. The owner reviews on an iPhone
 
-Home > **Illustration Review (Debug)**. Filter by set, batch, group, issues or notes, search by either name, swipe through, and
+Home > **Illustration Review**. Filter by set, batch, group, issues or notes, search by either name, swipe through, and
 choose what is wrong. Steps: [DEVICE_TESTING.md, phase O](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
 
 ## 7. Feedback goes back to Codex
@@ -112,7 +111,7 @@ Different path, and nothing here can start it:
 3. Claude Code's production tool writes `DiveID/Resources/IdentificationPacks/Global/Illustrations/` and its manifest.
 4. Every build, Debug too, then prefers it to a candidate. Species can be approved one at a time.
 
-No illustration has been through this. Release and Internal builds hold none.
+No illustration has been through this. What Release shows today came in under D-CC-86, unapproved and labelled so.
 
 ## 9. Replacing a bad picture
 
@@ -125,6 +124,6 @@ No illustration has been through this. Release and Internal builds hold none.
 
 Superseded files stay in Codex's folders as history. They are never in a build.
 
-## Release can't contain candidates
+## Candidates and approved art stay apart
 
-Several barriers, most of them checked in GitHub CI: [the list](PILOT_ILLUSTRATIONS.md#why-release-cant-contain-them).
+Both can be in Release. [What keeps them apart](PILOT_ILLUSTRATIONS.md#what-still-keeps-them-apart-from-approved-art).

@@ -4,8 +4,8 @@ import XCTest
 /// Photo identification with the test recognizer (Docs/HybridRankingContract.md#photo-evidence).
 final class PhotoIdentificationTests: XCTestCase {
     private let photo = ProcessedPhoto(id: UUID(), previewData: Data([1]), uploadData: Data([1, 2, 3]), pixelWidth: 64, pixelHeight: 64, format: .jpeg)
-    private let debug = FeatureAvailability.forChannel(.debug)
-    private let release = FeatureAvailability.forChannel(.release)
+    private let everything = FeatureAvailability.everything
+    private let without = FeatureAvailability(photoIdentificationEnabled: false)
 
     private func repository(_ access: BundleMarineSpeciesCatalogRepository.CatalogueAccess = .experimentalDevelopment) -> BundleMarineSpeciesCatalogRepository {
 #if SWIFT_PACKAGE
@@ -101,7 +101,7 @@ final class PhotoIdentificationTests: XCTestCase {
         let draft = full.profiles[5]
         let service = LocalMarineLifeIdentificationService(
             catalogRepository: SubsetCatalog(pack: subset),
-            photoIdentification: photoService(stub([candidate(draft.id, 0.95), candidate(approved[1].id, 0.9)])), features: debug)
+            photoIdentification: photoService(stub([candidate(draft.id, 0.95), candidate(approved[1].id, 0.9)])), features: everything)
         let outcome = try await service.identifyOutcome(request: photoRequest(), processedPhoto: photo)
         XCTAssertEqual(outcome.matches.map(\.species.id), [approved[1].id], "a record the catalogue didn't return never appears")
         XCTAssertEqual(outcome.photoSummary?.catalogueSpeciesCount, 2)
@@ -120,7 +120,7 @@ final class PhotoIdentificationTests: XCTestCase {
 
     func testRecognizerAbstentionWinsOverHighScores() async throws {
         let pack = try await caribbean()
-        let outcome = try await identificationService(stub([candidate(pack.profiles[0].id, 0.99)], abstained: true), features: debug)
+        let outcome = try await identificationService(stub([candidate(pack.profiles[0].id, 0.99)], abstained: true), features: everything)
             .identifyOutcome(request: photoRequest(), processedPhoto: photo)
         XCTAssertTrue(outcome.matches.isEmpty)
         XCTAssertEqual(outcome.photoSummary?.abstained, true)
@@ -132,7 +132,7 @@ final class PhotoIdentificationTests: XCTestCase {
         let store = InMemoryIdentificationSessionStore()
         let request = photoRequest()
         _ = try await store.createSession(for: request, photo: photo)
-        let model = IdentificationResultsViewModel(sessionID: request.id, service: identificationService(stub([]), features: debug),
+        let model = IdentificationResultsViewModel(sessionID: request.id, service: identificationService(stub([]), features: everything),
                                                    sessionStore: store, catalog: repository())
         await model.loadIfNeeded()
         guard case .empty = model.state else { return XCTFail("expected no results, got \(model.state)") }
@@ -144,7 +144,7 @@ final class PhotoIdentificationTests: XCTestCase {
 
     func testCancellingStopsTheRecognizer() async throws {
         let pack = try await caribbean()
-        let service = identificationService(stub([candidate(pack.profiles[0].id, 0.9)], delay: .seconds(30)), features: debug)
+        let service = identificationService(stub([candidate(pack.profiles[0].id, 0.9)], delay: .seconds(30)), features: everything)
         let request = photoRequest(), photo = self.photo
         let task = Task { try await service.identifyOutcome(request: request, processedPhoto: photo) }
         try await Task.sleep(for: .milliseconds(50))
@@ -164,35 +164,33 @@ final class PhotoIdentificationTests: XCTestCase {
         XCTAssertFalse(onMain)
     }
 
-    // MARK: Release exclusion
+    // MARK: Switched on and off
 
-    func testReleaseCannotReachPhotoRecognition() async throws {
+    func testSwitchedOffNothingReachesPhotoRecognition() async throws {
         let pack = try await caribbean()
         let calls = CallCounter()
-        let service = identificationService(stub([candidate(pack.profiles[0].id, 0.9)], calls: calls), features: release)
+        let service = identificationService(stub([candidate(pack.profiles[0].id, 0.9)], calls: calls), features: without)
         do {
             _ = try await service.identifyOutcome(request: photoRequest(), processedPhoto: photo)
-            XCTFail("Release must not run photo recognition")
+            XCTFail("switched off, photo recognition must not run")
         } catch {
             XCTAssertEqual(error as? LocalIdentificationError, .unsupportedSource)
         }
         XCTAssertEqual(calls.value, 0, "the recognizer never ran")
-        XCTAssertNil(PhotoIdentificationService.forApp(features: release, searchEngine: HybridDescriptionSearchEngine(),
+        XCTAssertNil(PhotoIdentificationService.forApp(features: without, searchEngine: HybridDescriptionSearchEngine(),
                                                        recognizers: StubPhotoRecognizerProvider()))
-        XCTAssertFalse(release.photoIdentificationEnabled)
-        XCTAssertTrue(FeatureAvailability.forChannel(.internal).photoIdentificationEnabled)
-        XCTAssertTrue(debug.photoIdentificationEnabled)
+        XCTAssertTrue(FeatureAvailability.current.photoIdentificationEnabled, "every build has it, Release too (D-CC-86)")
     }
 
     @MainActor
-    func testReleaseRouterDropsAProgrammaticPhotoRoute() {
-        let router = AppRouter(features: release)
+    func testSwitchedOffTheRouterDropsAProgrammaticPhotoRoute() {
+        let router = AppRouter(features: without)
         router.navigate(to: .photoIdentification)
         XCTAssertTrue(router.path.isEmpty)
         router.path = [.savedIdentifications, .photoIdentification]
         XCTAssertEqual(router.path, [.savedIdentifications])
 
-        let development = AppRouter(features: debug)
+        let development = AppRouter(features: everything)
         development.navigate(to: .photoIdentification)
         XCTAssertEqual(development.path, [.photoIdentification])
     }
@@ -250,7 +248,7 @@ final class PhotoIdentificationTests: XCTestCase {
         let pack = try await caribbean()
         let descriptionOnly = try await LocalMarineLifeIdentificationService(catalogRepository: repository(), parser: LocalObservationParser(), ranker: LocalSpeciesRanker())
             .identify(request: .init(source: .description(description), context: .init(region: .caribbean)), processedPhoto: nil)
-        let outcome = try await identificationService(stub([candidate(pack.profiles[0].id, 0.1)]), features: debug)
+        let outcome = try await identificationService(stub([candidate(pack.profiles[0].id, 0.1)]), features: everything)
             .identifyOutcome(request: photoRequest(notes: description), processedPhoto: photo)
         XCTAssertEqual(outcome.photoSummary?.abstained, true)
         XCTAssertEqual(outcome.photoSummary?.usedDescription, true)
@@ -261,7 +259,7 @@ final class PhotoIdentificationTests: XCTestCase {
     func testRegionConflictInTheExtraTextIsReported() async throws {
         let pack = try await caribbean()
         do {
-            _ = try await identificationService(stub([candidate(pack.profiles[0].id, 0.9)]), features: debug)
+            _ = try await identificationService(stub([candidate(pack.profiles[0].id, 0.9)]), features: everything)
                 .identifyOutcome(request: photoRequest(notes: "Blue striped fish seen in Fiji."), processedPhoto: photo)
             XCTFail("expected a region mismatch")
         } catch {
@@ -276,7 +274,7 @@ final class PhotoIdentificationTests: XCTestCase {
                        "Photo matching covers 3 of 8 species. If you don't see it, try describing it.")
         let pack = try await caribbean()
         let ids = pack.profiles.map(\.id)
-        let outcome = try await identificationService(stub([candidate(ids[0], 0.9)], covering: [ids[0], ids[1], UUID()]), features: debug)
+        let outcome = try await identificationService(stub([candidate(ids[0], 0.9)], covering: [ids[0], ids[1], UUID()]), features: everything)
             .identifyOutcome(request: photoRequest(), processedPhoto: photo)
         XCTAssertEqual(outcome.photoSummary?.coveredSpeciesCount, 2, "species outside the pack don't count")
         XCTAssertTrue(outcome.matches.allSatisfy { $0.photoRecognizer == PhotoRecognizerInfo(recognizerID: "stub", recognizerVersion: "1", isPlaceholder: true) },
@@ -311,7 +309,7 @@ final class PhotoIdentificationTests: XCTestCase {
         let feedback = DiverFeedbackService(repository: repository, settings: InMemoryFeedbackSettings(), app: AppInfo(version: "0.5", build: "3", channel: "debug"))
         feedback.beginAttempt(sessionID: request.id, rawDescription: "  seen at night  ", pack: pack.metadata, previous: nil, source: .photo)
 
-        let model = IdentificationResultsViewModel(sessionID: request.id, service: identificationService(stub([candidate(pack.profiles[0].id, 0.9)]), features: debug),
+        let model = IdentificationResultsViewModel(sessionID: request.id, service: identificationService(stub([candidate(pack.profiles[0].id, 0.9)]), features: everything),
                                                    sessionStore: store, catalog: self.repository())
         await model.loadIfNeeded()
         guard case .loaded(let matches) = model.state else { return XCTFail("expected results, got \(model.state)") }

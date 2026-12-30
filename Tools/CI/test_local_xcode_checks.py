@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 import unittest
 
-from check_internal_instrumentation import DEBUG_MARKERS, LITERAL_MARKERS
+from check_internal_instrumentation import HEALTH_MARKERS, LITERAL_MARKERS
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 XCODEBUILD = r'''#!/bin/bash
@@ -51,8 +51,9 @@ class LocalXcodeChecksTests(unittest.TestCase):
             (fakes / name).write_text(text)
             (fakes / name).chmod(0o755)
         (self.directory / "devices.json").write_text(DEVICES)
+        report = b"\0".join(marker.encode() for marker in HEALTH_MARKERS)
         literals = b"\0".join(marker.encode() for marker in LITERAL_MARKERS)
-        for config, contents in (("Release", b""), ("Internal", literals), ("Debug", literals + b"\0" + b"\0".join(marker.encode() for marker in DEBUG_MARKERS))):
+        for config, contents in (("Release", report), ("Internal", literals + b"\0" + report), ("Debug", literals + b"\0" + report)):
             (self.directory / "apps" / config).write_bytes(b"\xcf\xfa\xed\xfe" + contents)
         self.fakes = fakes
 
@@ -103,11 +104,11 @@ class LocalXcodeChecksTests(unittest.TestCase):
         self.assertIn("Small iPhone: iPhone 16e, iOS 26.0", report, "iOS 17 can't run the app")
         self.assertIn("id=SMALL", calls)
 
-    def test_a_health_report_outside_debug_fails(self):
-        shutil.copy(self.directory / "apps/Debug", self.directory / "apps/Internal")
+    def test_the_actions_that_damage_the_index_fail_in_release(self):
+        shutil.copy(self.directory / "apps/Debug", self.directory / "apps/Release")
         done, report, _ = self.check()
         self.assertEqual(done.returncode, 1)
-        self.assertIn("RESULT: FAILED: instrumentation-internal", report)
+        self.assertIn("RESULT: FAILED: instrumentation-release", report)
 
     def test_an_old_or_missing_xcode_says_so(self):
         done, report, calls = self.check(FAKE_XCODE="16.4")

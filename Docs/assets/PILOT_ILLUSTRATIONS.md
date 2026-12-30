@@ -1,14 +1,14 @@
-# Unapproved illustrations in Debug builds
+# Unapproved illustrations in the app
 
-Written in CC-004 (2026-12-26), rewritten in CC-007G. **Debug builds only**, so the owner can judge the art
-in the real app. **None is approved.** Every scientific, technical and accessibility hold stands, and nothing here
-changes a review record.
+Written in CC-004 (2026-12-26), rewritten in CC-007G and CC-007K. Since the owner's decision of 2026-12-30
+([D-CC-86](../../coordination/DECISIONS.md)) they are in **every build, Release too**. Before that, Debug only. **None is approved.** Every
+scientific, technical and accessibility hold stands, the app says "not approved" on each species page, and nothing here changes a review record.
 
 | Set | Pictures | Allowed by | Folder in the build |
 |---|---|---|---|
-| Pilots, CX-005 and lionfish r3 | 20 | [D-CC-29, D-CX-03, D-CX-05](../../coordination/DECISIONS.md) | `PilotIllustrations/` |
-| CX-008 candidates, batches 001–082 | 531 | [D-CC-68, D-CC-69 and D-CC-79](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
-| **Species with a picture** | **551 of 4,963** | | |
+| Pilots, CX-005 and lionfish r3 | 20 | [D-CC-29, D-CX-03, D-CX-05, D-CC-86](../../coordination/DECISIONS.md) | `PilotIllustrations/` |
+| CX-008 candidates, batches 001–104 | 716 | [D-CC-68, 69, 79 and 86](../../coordination/DECISIONS.md) | `PilotIllustrations/Candidates/` |
+| **Species with a picture** | **736 of 4,798 in Release** (4,963 in Debug and Internal) | | |
 
 The whole path from Codex to the phone: [ILLUSTRATION_INTEGRATION.md](ILLUSTRATION_INTEGRATION.md).
 To review them: [PILOT_REVIEW.md](PILOT_REVIEW.md) and [phase O of the iPhone tests](../DEVICE_TESTING.md#phase-o-the-new-illustrations).
@@ -20,7 +20,7 @@ To review them: [PILOT_REVIEW.md](PILOT_REVIEW.md) and [phase O of the iPhone te
 | 1. What the owner allowed, by species ID, revision and checksum | `Tools/PilotIllustrations/selection.json` (pilots), `authorised.json` (CX-008) |
 | 2. The importer checks each against Codex's records and copies the files unchanged | `Tools/PilotIllustrations/import_pilot.py` |
 | 3. The prepared folder and an inventory of each set | `Data/SpeciesIllustrations/Integration/PilotIllustrations/`, `pilot-inventory.csv`, `candidate-inventory.csv` |
-| 4. Xcode copies the folder into Debug builds | `PilotIllustrations` in the project's resources |
+| 4. Xcode copies the folder into every build | `PilotIllustrations` in the project's resources |
 | 5. The ordinary loader reads the sets in order | `DiveIDApp.makeIllustrationStore()` |
 
 The prepared folder is committed, so a clean checkout builds with every picture and needs no preparation.
@@ -33,7 +33,7 @@ Git stores a file with the same bytes once, so the copies add nothing to the rep
 | (nothing) | Updates the folder and lists what Codex has made that isn't allowed yet. Twice changes nothing |
 | `--check` | Changes nothing. Fails if the folder isn't what the sources say. In GitHub CI |
 | `--check --decode` | Also decodes every picture (needs Pillow) |
-| `--authorise 074-080 --decision D-CC-70` | Allows the pictures now in those batches, then updates |
+| `--authorise 105-110 --decision D-CC-NN` | Allows the pictures now in those batches, then updates |
 | `--report FOLDER` | Writes the inventory, coverage and storage reports |
 
 One that fails a check is left out and listed as `BLOCKED` with its reason, and the command fails. The species then has the ordinary stand-in.
@@ -53,7 +53,7 @@ Contract 1.0's fields, with two differences that stop it passing for a productio
 
 ## Turning them on and off
 
-On by default in Debug. Home > Pilot Illustrations (Debug) > **Show unapproved illustrations in the app**, then
+On by default. Home > Illustration Review > **Show unapproved illustrations in the app**, then
 close and reopen the app. For one run from Xcode, add the launch argument `-pilotIllustrations NO`.
 
 ## Which picture is shown
@@ -62,23 +62,32 @@ close and reopen the app. For one run from Xcode, add the launch argument `-pilo
 2. An owner-chosen pilot of the same species and variant.
 3. A CX-008 candidate.
 4. Another size of the same picture ([rules](ILLUSTRATION_LOADER.md#which-picture)).
-5. The neutral stand-in, for the 4,286 species without one.
+5. The neutral stand-in, for the species without one.
 
 The sets are cached apart, so an approved picture never shows a candidate's pixels.
 
-## Why Release can't contain them
+## What still keeps them apart from approved art
 
 | Barrier | Checked by |
 |---|---|
-| Release and Internal exclude the folder (`EXCLUDED_SOURCE_FILE_NAMES`) | `Tools/CI/static_xcode_settings.py`, in GitHub CI |
-| The project refers to no other illustration folder, and has no build script that could copy one | The same |
-| Nothing from it is under `DiveID/`, which every build bundles | `Tools/PilotIllustrations` tests, in GitHub CI |
-| The sets, gallery and switch are compiled only with `DEBUG` | Release has no way to read a `pilot` manifest |
-| The production loader refuses a `pilot` manifest and any entry that isn't eligible | `PilotIllustrationTests` |
-| A built app is searched by file name, manifest and content | `check_build.py`, run by `Tools/CI/local_xcode_checks.sh` and `validate_device_release.py` |
+| Their manifest says `pilot`, and every entry says it isn't production eligible | The importer's tests, in GitHub CI |
+| The production loader refuses such a manifest, and any entry that isn't eligible | `PilotIllustrationTests` |
+| Nothing from the folder is under `DiveID/`, and the project refers to no other illustration folder | GitHub CI |
+| A built app has exactly the prepared files, byte for byte | `check_build.py`, run by `Tools/CI/local_xcode_checks.sh` and `validate_device_release.py` |
 
-**No agent has seen a real Xcode build**, so the first barrier is confirmed only by reading the project file.
-`local_xcode_checks.sh` on the Mac proves it.
+**No agent has seen a real Xcode build.** `local_xcode_checks.sh` on the Mac proves the last one.
+
+## Pictures that break a rule
+
+Four are shown although they break one rule of the contract that the app doesn't use. `authorised.json` names the rule under
+`accepts`, and any other fault still blocks them. Codex's files are unchanged.
+
+| Species | Batch | Rule |
+|---|---|---|
+| Scarlet frogfish `17532f45` | 075 | Shape of its group, square |
+| Fringelip mullet `4e11db09` | 091 | Shape of its group, elongated |
+| Dwarf lionfish `83d2f12a` | 096 | 301,624 bytes, and the limit is 300,000 |
+| Moon jelly `e9c31d37` | 104 | Shape of its group, upright |
 
 ## Extra diagnostics
 
@@ -86,7 +95,7 @@ Same log as [the loader](ILLUSTRATION_LOADER.md#diagnostics).
 
 | Code | Meaning |
 |---|---|
-| `pilotMissing` | A Debug build without the folder |
+| `pilotMissing` | A build without the folder |
 | `checksumMismatch` | A file isn't the one that was allowed. Unapproved sets only |
 | `revisionMismatch` | An entry names another revision's file |
 
@@ -94,4 +103,4 @@ Same log as [the loader](ILLUSTRATION_LOADER.md#diagnostics).
 
 - One adult picture per species; no juveniles or females.
 - Alternative text is generated from the species name and view. The contract wants reviewed text.
-- Size: 73 MB in Debug, nothing in Release. [Storage](../../Reports/Identification/CC-007G/IllustrationStorage.md).
+- Size: 98 MB in every build. [Earlier measurements](../../Reports/Identification/CC-007G/IllustrationStorage.md).

@@ -1,5 +1,6 @@
 import unittest
 import json
+import os
 import plistlib
 import shutil
 import tempfile
@@ -14,6 +15,8 @@ class DeviceReleaseSettingsTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             app = Path(directory)
             shutil.copytree(ROOT / 'DiveID/Resources/IdentificationPacks', app / 'IdentificationPacks')
+            # Links, because the folder is large. One is only ever taken away below.
+            shutil.copytree(ROOT / 'Data/SpeciesIllustrations/Integration/PilotIllustrations', app / 'PilotIllustrations', copy_function=os.symlink)
             info = dict(CFBundleSupportedPlatforms=['iPhoneOS'], CFBundleIdentifier='test.app',
                         CFBundleShortVersionString='0.5', CFBundleVersion='2')
             (app / 'Info.plist').write_bytes(plistlib.dumps(info))
@@ -35,8 +38,8 @@ class DeviceReleaseSettingsTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Retired pack files are in the app'):
                 validate_product(settings, app, generate())
             shutil.rmtree(app / 'IdentificationPacks/Caribbean')
-            shutil.copytree(ROOT / 'Data/SpeciesIllustrations/Integration/PilotIllustrations', app / 'PilotIllustrations')
-            with self.assertRaisesRegex(ValueError, 'Unapproved pilot illustrations are in the app'):
+            next((app / 'PilotIllustrations/Candidates/display').iterdir()).unlink()
+            with self.assertRaisesRegex(ValueError, 'The illustrations differ from the prepared folder: 1 of'):
                 validate_product(settings, app, generate())
 
     def settings(self, **changes):

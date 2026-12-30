@@ -1,9 +1,8 @@
-#if DEBUG
 import Foundation
 import Observation
 
 // The pilot gallery's presentation trials, review notes and export (Docs/assets/PILOT_REVIEW.md).
-// Debug builds only. Nothing here approves an illustration, and nothing leaves the phone
+// Nothing here approves an illustration, and nothing leaves the phone
 // unless the owner shares it.
 
 /// How the gallery is asked to draw the pilots. The default is the app's own presentation.
@@ -320,7 +319,7 @@ struct PilotReviewExport: Codable, Hashable, Sendable {
 
     var schemaVersion = 1
     var kind = "dive-id-pilot-review"
-    var meaning = "Observations from a development build. Not an approval of any illustration."
+    var meaning = "Observations from the app. Not an approval of any illustration."
     let exportedAt: Date
     let device: PilotDevice
     let app: App
@@ -597,4 +596,3 @@ final class PilotReviewModel {
         do { return try review.write(to: directory) } catch { problem = "The export could not be written. Check the storage left on this device."; return nil }
     }
 }
-#endif

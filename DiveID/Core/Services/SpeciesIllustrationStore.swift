@@ -16,7 +16,6 @@ struct IllustrationImage: @unchecked Sendable {  // a CGImage is immutable
 #endif
     var byteCount: Int { width * height * 4 }
 
-#if DEBUG
     /// How much of the picture is solid and how much is see-through, 0 to 1, from a small copy.
     /// Nil where the pixels can't be read.
     func look() -> (solid: Double, clear: Double)? {
@@ -32,7 +31,6 @@ struct IllustrationImage: @unchecked Sendable {  // a CGImage is immutable
         return nil
 #endif
     }
-#endif
 }
 
 protocol IllustrationDecoding: Sendable {
@@ -75,15 +73,13 @@ struct IllustrationPack: Sendable {
         return IllustrationPack(directory: global?.appendingPathComponent("Illustrations", isDirectory: true), cataloguePackVersion: version?.packVersion)
     }
 
-#if DEBUG
-    /// The unapproved pictures the owner allowed for review (Tools/PilotIllustrations): the
+    /// The unapproved pictures the owner allowed in the app (Tools/PilotIllustrations): the
     /// CX-005 pilots, then the later batches' candidates. In that order, so a revision the
-    /// owner chose by name is never displaced. Xcode copies the folder into Debug builds only.
+    /// owner chose by name is never displaced. Xcode copies the folder into every build.
     static func unapproved(in bundle: Bundle = .main) -> [IllustrationPack] {
         let folder = bundle.resourceURL?.appendingPathComponent("PilotIllustrations", isDirectory: true), version = bundled(in: bundle).cataloguePackVersion
         return [folder, folder?.appendingPathComponent("Candidates", isDirectory: true)].map { IllustrationPack(directory: $0, cataloguePackVersion: version, eligibility: .pilot) }
     }
-#endif
 }
 
 /// Finds, decodes and keeps species illustrations. The only place the app does so.

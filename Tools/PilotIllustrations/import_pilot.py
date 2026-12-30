@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare unapproved illustrations for the owner to review in Debug builds.
+"""Prepare unapproved illustrations for the app.
 
     python3 Tools/PilotIllustrations/import_pilot.py --sync     # after a Codex batch: update the folder, say what is new (the default)
     python3 Tools/PilotIllustrations/import_pilot.py --dry-run  # say what --sync would change, and change nothing
@@ -7,14 +7,14 @@
     python3 Tools/PilotIllustrations/import_pilot.py --authorise 074-080 --decision D-CC-99   # once the owner has said so
     python3 Tools/PilotIllustrations/import_pilot.py --report Reports/Identification/CC-007G  # full inventory of what Codex has made
 
-Two packs go into the one folder that only Debug builds package. The 20 CX-005 pilots are
+Two packs go into the one folder that every build packages. The 20 CX-005 pilots are
 named in selection.json; batches made since are found by candidates.py, and only those
 listed in authorised.json, revision by revision, are taken.
 
 For the pilots it reads the candidates named in selection.json from Codex's review packs, which it never
 changes. A revision newer than the collection's own needs its revision record and the
 owner's decision, both named in selection.json. Copies their display and thumbnail files, byte for byte, to
-Data/SpeciesIllustrations/Integration/PilotIllustrations, which only the Debug build
+Data/SpeciesIllustrations/Integration/PilotIllustrations, which every build
 packages. A candidate that fails any check is left out and reported, and the exit status is 1.
 
 Nothing here approves anything. The manifest says `pilot`, every entry says it is not
@@ -123,7 +123,7 @@ def build(selection, root=ROOT):
         except (Blocked, OSError, KeyError, ValueError) as error:
             problem = str(error) if isinstance(error, Blocked) else f"unreadable record: {error!r}"
             problems.append(f"{choice['id']}: {problem}")
-        inventory.append(line | {"integration": "BLOCKED" if problem else "DEBUG_ONLY", "problem": problem})
+        inventory.append(line | {"integration": "BLOCKED" if problem else "IN_APP", "problem": problem})
     style = entries[0]["styleVersion"] if entries else "none-1.0"
     files[MANIFEST] = (json.dumps(manifest(entries, style), indent=1, ensure_ascii=False) + "\n").encode()
     return files, table(inventory, COLUMNS), problems
@@ -150,7 +150,7 @@ def write(files, inventories, out=OUT, folder=INTEGRATION):
 
 
 def everything(root=ROOT):
-    """What the Debug folder and its inventories should hold: ({path: bytes}, {name: CSV}, [problem], how many of each)."""
+    """What the prepared folder and its inventories should hold: ({path: bytes}, {name: CSV}, [problem], how many of each)."""
     files, pilot_rows, problems = build(json.loads((HERE / "selection.json").read_text()), root)
     pilots = {asset["speciesID"] for asset in json.loads(files[MANIFEST])["assets"]}
     more, rows, blocked = candidates.build(candidates.authorised(), pilots, root)
@@ -161,7 +161,7 @@ def everything(root=ROOT):
 def main(arguments=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--sync", action="store_true", help="update the Debug folder and list what is new (the default)")
+    mode.add_argument("--sync", action="store_true", help="update the prepared folder and list what is new (the default)")
     mode.add_argument("--check", action="store_true", help="change nothing; fail if the folder is out of date")
     mode.add_argument("--dry-run", action="store_true", help="change nothing; list what --sync would change")
     mode.add_argument("--authorise", metavar="BATCHES", help="allow the candidates now in these batches, such as 074 or 074-080, then sync")

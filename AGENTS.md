@@ -135,16 +135,14 @@ known gaps in the data. [Its README](exports/species/README.md) explains the fil
 - No photo, attribution record or source record is destroyed to make room for an
   illustration. The owner had the species photos removed from the app on 2026-12-26
   (CC-002A); the files and their credits are in `archive/legacy-species-images/`.
-- Only an illustration with a recorded human approval may enter the app. Candidates stay
-  outside `DiveID/`, because Xcode bundles everything in that folder.
-- One exception, for the owner's own testing: candidates the owner has authorized may show in
-  **Debug** builds through [Tools/PilotIllustrations](Docs/assets/PILOT_ILLUSTRATIONS.md). They
-  stay unapproved. Release and Internal must never contain them.
-  - Authorized so far: the 20 pilots, and CX-008 batches 001 to 082 as merged
-    ([D-CC-68, D-CC-69 and D-CC-79](coordination/DECISIONS.md)). Nothing else: a new batch, or a new revision of an
-    authorized species, needs the owner's word first.
-  - An authorization is for looking at. It approves no science, no artwork, no technical
-    exception and no release, and it changes no review outcome.
+- Only an illustration with a recorded human approval, or one the owner has let in by name, may
+  enter the app. Candidates stay outside `DiveID/`.
+- Letting in, since [D-CC-86](coordination/DECISIONS.md) (2026-12-30): candidates the owner has authorized show in
+  **every build, Release too**, through [Tools/PilotIllustrations](Docs/assets/PILOT_ILLUSTRATIONS.md). They
+  stay unapproved, and the app says so.
+  - Authorized so far: the 20 pilots, and CX-008 batches 001 to 104 as merged. Nothing else: a new batch, or a new
+    revision of an authorized species, needs the owner's word first.
+  - An authorization is for looking at. It approves no science and no artwork, and it changes no review outcome.
   - Codex delivers in `Reports/IllustrationReview/CX-008/` and keeps every production record.
     Claude Code imports the exact bytes and never edits, recompresses or makes a file.
     [The whole path, step by step](Docs/assets/ILLUSTRATION_INTEGRATION.md).

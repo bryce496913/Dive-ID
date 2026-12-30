@@ -29,7 +29,7 @@ class ImportTests(unittest.TestCase):
 
     def test_the_committed_folder_is_current(self):
         files, inventories, problems, counts = P.everything()
-        self.assertEqual((problems, counts), ([], (20, 531)))
+        self.assertEqual((problems, counts), ([], (20, 716)))
         self.assertEqual(P.differences(files, inventories), [])
 
     def test_all_twenty_are_there_once_as_reviewed(self):
@@ -165,7 +165,7 @@ class ImportTests(unittest.TestCase):
 
 
 class BuildTests(unittest.TestCase):
-    def test_nothing_from_the_pilot_is_in_the_folder_every_build_bundles(self):
+    def test_nothing_from_the_pilot_is_in_the_source_folder(self):
         self.assertEqual([f for f in check_build.pilot_files_in(P.ROOT / "DiveID") if not f.endswith(".swift")], [])
 
     def test_a_built_app_is_checked_both_ways(self):
@@ -174,7 +174,7 @@ class BuildTests(unittest.TestCase):
             app.mkdir()
             self.assertIsNone(check_build.check(app, "absent"))
             count = len(P.everything()[0])
-            self.assertEqual(count, 2 * (20 + 531) + 2)
+            self.assertEqual(count, 2 * (20 + 716) + 2)
             self.assertIn(f"{count} of {count}", check_build.check(app, "present"))
             shutil.copytree(P.OUT, app / "PilotIllustrations")
             self.assertIsNone(check_build.check(app, "present"))

@@ -29,7 +29,7 @@ existing architecture. Explain important architectural tradeoffs.
 
 - Don't generate, edit or approve species illustrations. Consume approved ones through
   the [asset contract](Docs/assets/ASSET_CONTRACT.md).
-- For Debug builds, import candidates only with `Tools/PilotIllustrations/import_pilot.py`, and only
+- Import candidates only with `Tools/PilotIllustrations/import_pilot.py`, and only
   those the owner has authorized in [DECISIONS.md](coordination/DECISIONS.md). Never add one by hand,
   and never add an authorization on your own.
   [How a batch reaches the app](Docs/assets/ILLUSTRATION_INTEGRATION.md). Faults in a picture go to

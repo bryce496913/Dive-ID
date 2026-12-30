@@ -1,7 +1,6 @@
-#if DEBUG
 import SwiftUI
 
-/// Debug only: the health report to read, and to share as a file after a session on the phone.
+/// The health report to read, and to share as a file after a session on the phone.
 struct AppHealthView: View {
     let catalog: any MarineSpeciesCatalogRepository
     let saved: any SavedIdentificationRepository
@@ -79,8 +78,11 @@ struct AppHealthView: View {
 
     /// The same settings the app reads when it opens.
     private static var engine: DescriptionRetrievalEngine {
+#if DEBUG
         UserDefaults.standard.bool(forKey: "DiveIDExperimentalSemanticSearch") ? .experimentalCoreML
             : UserDefaults.standard.bool(forKey: "DiveIDPreviousSearch") ? .productionBM25 : .productionDefault
+#else
+        .productionDefault
+#endif
     }
 }
-#endif

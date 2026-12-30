@@ -21,7 +21,7 @@ struct PhotoIdentificationService: Sendable {
         self.searchEngine = searchEngine
     }
 
-    /// The service for this build, or nil when photo identification is off (Release).
+    /// The service for this build, or nil when photo identification is off.
     static func forApp(features: FeatureAvailability, searchEngine: any DescriptionSearching,
                        recognizers: any PhotoRecognizerProviding) -> PhotoIdentificationService? {
         features.photoIdentificationEnabled ? PhotoIdentificationService(recognizers: recognizers, searchEngine: searchEngine) : nil

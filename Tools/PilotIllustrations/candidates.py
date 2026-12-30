@@ -1,11 +1,11 @@
-"""Codex's catalogue batches: what has been made, what the owner has allowed, and what Debug builds get.
+"""Codex's catalogue batches: what has been made, what the owner has allowed, and what the app gets.
 
 Discovery and authorisation are separate. `discover` finds every candidate under
 Reports/IllustrationReview/CX-*/<batch>/ by itself. Only the revisions listed in
 authorised.json, each with the checksums of its two files, are taken. A new batch, or a new
 revision of a species already shown, waits there until the owner allows it.
 
-An authorisation lets a Debug build show a candidate. It is not an approval, and nothing
+An authorisation lets the app show a candidate, in every build (D-CC-86). It is not an approval, and nothing
 here writes to Codex's folders.
 """
 import collections
@@ -93,7 +93,7 @@ def register(root=ROOT):
     with path.open(newline="") as handle: return {row["speciesId"]: row for row in csv.DictReader(handle)}
 
 
-def check(candidate, records, root=ROOT):
+def check(candidate, records, root=ROOT, accepted=""):
     """(manifest entry, {relative path: bytes}), or `Blocked` with the first thing that is wrong."""
     about, data = candidate.about, candidate.data
     need(data["id"] == about["speciesId"] == candidate.species and data["batch"] == candidate.batch, "the record names another species or batch than its folder")
@@ -113,7 +113,7 @@ def check(candidate, records, root=ROOT):
         need(output["path"].endswith("/" + paths[kind]), f"the {kind} file isn't named for this species, variant, view and revision")
         images[kind], files[paths[kind]] = derivative(root / output["path"], kind, paths[kind], [output["sha256"]])
         need([images[kind]["width"], images[kind]["height"], images[kind]["bytes"]] == [*output["size"], output["bytes"]], f"the {kind} file's size isn't the one recorded")
-    entry = manifest_entry(species, about, candidate.revision, candidate.outputs["display"]["presentationGroup"], images)
+    entry = manifest_entry(species, about, candidate.revision, candidate.outputs["display"]["presentationGroup"], images, accepted)
     holds = [f"{kind} {issue}" for kind in ("display", "thumbnail") for issue in candidate.outputs[kind]["issues"]] + data["inspection"]["holds"]
     entry["pilot"] = {"number": candidate.number, "collection": candidate.collection, "batch": candidate.batch, "group": about["group"], "source": candidate.source,
                       "scientificQA": "PENDING", "technicalQA": "HELD" if holds else "PENDING", "visualQA": "AI_INSPECTED",
@@ -121,23 +121,31 @@ def check(candidate, records, root=ROOT):
     return entry, files
 
 
+def fault(candidate, records, root=ROOT):
+    """The first check it fails, or nothing."""
+    try: check(candidate, records, root)
+    except Blocked as error: return str(error)
+    return ""
+
+
 def build(pins, pilots, root=ROOT):
-    """({path in the Debug folder: bytes}, inventory CSV, [problem]) for the authorised candidates.
+    """({path in the prepared folder: bytes}, inventory CSV, [problem]) for the authorised candidates.
 
     A species that already has a pilot keeps it: the owner chose that revision by name."""
     found, records = discover(root)[0], species_records()
     entries, files, rows, problems = [], {}, [], []
     for key, (pin, decision) in sorted(pins.items(), key=lambda item: (item[1][0]["batch"], item[0])):
         species, revision = key
-        line, problem, held = {"batch": pin["batch"], "speciesID": species, "revision": revision, "decision": decision}, "", False
+        line, problem = {"batch": pin["batch"], "speciesID": species, "revision": revision, "decision": decision}, ""
         try:
             need(recorded(decision), f"{decision} isn't recorded in DECISIONS.md")
             candidate = found.get(key)
             need(candidate is not None, "the authorised revision isn't there any more")
             need([candidate.digest(kind) for kind in ("display", "thumbnail")] == [pin["display"], pin["thumbnail"]], "the files aren't the ones that were authorised")
-            entry, new = check(candidate, records, root)
+            accepted = pin.get("accepts", "")
+            entry, new = check(candidate, records, root, accepted)
+            if accepted: need(fault(candidate, records, root), "it passes every check now: take what it accepts out of authorised.json")
             need(species not in pilots, "the owner's pilot of this species stays")
-            need("hold" not in pin, "it passes every check now: take its hold out of authorised.json")
             entries.append(entry)
             files |= {f"{FOLDER}/{name}": data for name, data in new.items()}
             line |= {k: entry["pilot"][k] for k in ("number", "collection", "group", "source", "scientificQA", "technicalQA", "visualQA", "technicalIssues", "issue")}
@@ -146,11 +154,8 @@ def build(pins, pilots, root=ROOT):
                 line |= {f"{kind}{name}": entry[kind][name.lower() if name != "SHA256" else "sha256"] for name in ("Width", "Height", "Bytes", "SHA256")}
         except (Blocked, OSError, KeyError, ValueError) as error:
             problem = str(error) if isinstance(error, Blocked) else f"unreadable record: {error!r}"
-            # Allowed by the owner, but it fails exactly the check its hold names: known, and left out.
-            held = "hold" in pin and pin["hold"] in problem
-            if held: line |= {"commonName": found[key].about["commonName"], "scientificName": found[key].about["scientificName"], "source": found[key].source}
-            else: problems.append(f"{species} r{revision} (batch {pin['batch']}): {problem}")
-        rows.append(line | {"integration": "HELD" if held else "BLOCKED" if problem else "DEBUG_ONLY", "problem": problem})
+            problems.append(f"{species} r{revision} (batch {pin['batch']}): {problem}")
+        rows.append(line | {"integration": "BLOCKED" if problem else "IN_APP", "problem": problem or pin.get("accepts", "")})
     body = manifest(entries, entries[0]["styleVersion"] if entries else "none-1.0", pack="candidates")
     assets = ",\n".join(json.dumps(asset, ensure_ascii=False, separators=(",", ":")) for asset in body.pop("assets"))
     # One asset a line: small to read on the phone, and a change shows as one line.
@@ -170,13 +175,13 @@ def waiting(root=ROOT):
 
 
 def news(root=ROOT):
-    """Lines for the owner: what Codex has made that no build shows."""
+    """Lines for the owner: what Codex has made that the app doesn't show."""
     lines = list(discover(root)[1])
     groups = collections.Counter((candidate.collection, candidate.batch, why) for candidate, why in waiting(root))
     for (collection, batch, why), count in sorted(groups.items()): lines.append(f"waiting for the owner: {count} {why}{'' if count == 1 or why == 'new species' else 's'} in {collection} batch {batch}")
     for (species, revision), (pin, _) in sorted(authorised().items()):
-        if "hold" in pin: lines.append(f"held: {species} r{revision} in batch {pin['batch']}: {pin['hold']}")
-    if groups: lines.append("To show them in Debug builds, record the owner's decision, then run this with --authorise BATCHES --decision D-…")
+        if "accepts" in pin: lines.append(f"shown although {pin['accepts']}: {species} r{revision} in batch {pin['batch']}")
+    if groups: lines.append("To show them in the app, record the owner's decision, then run this with --authorise BATCHES --decision D-…")
     return lines
 
 
