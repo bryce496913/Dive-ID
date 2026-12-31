@@ -1,0 +1,83 @@
+{
+  "speciesId": "31578f67-5040-5e82-95de-cb8a3644d53c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:23653",
+    "inaturalist:photo:477165757"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCallogobius snelliusi (Dusky goby), 31578f67-5040-5e82-95de-cb8a3644d53c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Pacific Ocean. Reaches about 3.3 cm standard length. Recorded at depths of 3–15 m.\n\nG — Biology\nAdult. Tiny elongated crevice goby, broad low blunt head, eyes high, textured cheek ridges. Dark earthy brown base with irregular fine white speckles dense over face, fainter scattered over flank. Separate short triangular first dorsal and longer low second dorsal, brown with black and brown spots and subtle streaks. Brown rounded broad caudal with dark spots. Rounded brown pectorals dusted white. Brown anal and pelvic. elongated. rounded. Dorsal fin: 6–7 spines, 8–10 soft rays. Anal fin: 1 spines, 6–8 soft rays. Brown dorsal fin. Brown tail. Brown pelvic and anal fins. Brown pectoral fins\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "3ece817a97cd3b56601352e6175ba15d9235c16e67185074a8ce54777c19bfae",
+  "appearanceSHA256": "124c53721a150a513d5ecf973f00e319c97adfa1ff3318f81a8bc9ab64b5f158",
+  "identitySHA256": "1b672720572dfd8986d8398eb37d024b977ae774912c667a7c79cc57a26a9794",
+  "promptSHA256": "b49da1d284ecf152d90a131a55b4b83f5b27506ef0d719369bc9519b2a84972c",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "31578f67-5040-5e82-95de-cb8a3644d53c",
+    "scientificName": "Callogobius snelliusi",
+    "commonName": "Dusky goby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:23653",
+      "inaturalist:photo:477165757"
+    ],
+    "priorHold": "Rear fin edges lost in crevice. Need clear tail evidence. inaturalist:photo:477165757",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:23653",
+        "lineSHA256": "4f79e98082fc73348baf9d9b59fcb35895247e4ce420ad1932da4137add3d1e3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Callogobius snelliusi",
+        "lineSHA256": "da9d0dab0634ada5ba856807350ced7ecbcc3d957c544e583845f2821c3aacbd"
+      }
+    ],
+    "diagnostics": "Adult. Tiny elongated crevice goby, broad low blunt head, eyes high, textured cheek ridges. Dark earthy brown base with irregular fine white speckles dense over face, fainter scattered over flank. Separate short triangular first dorsal and longer low second dorsal, brown with black and brown spots and subtle streaks. Brown rounded broad caudal with dark spots. Rounded brown pectorals dusted white. Brown anal and pelvic. elongated. rounded. Dorsal fin: 6–7 spines, 8–10 soft rays. Anal fin: 1 spines, 6–8 soft rays. Brown dorsal fin. Brown tail. Brown pelvic and anal fins. Brown pectoral fins",
+    "reviewEvidence": "Photo 477165757 shows dark mottling, low head and dense light flecking. FishBase 23653 explicitly resolves rounded brown tail with dark spots, brown lower fins and white pectoral spots. Check caudal spot distribution where rock overlaps."
+  },
+  "photo": "archive/legacy-species-images/Images/31578f67-5040-5e82-95de-cb8a3644d53c-inat-477165757.jpg",
+  "photoSHA256": "1b69909c8dc217efa35ee972ebc7af5d36851db38b8580be87a7beb7d39dba34"
+}

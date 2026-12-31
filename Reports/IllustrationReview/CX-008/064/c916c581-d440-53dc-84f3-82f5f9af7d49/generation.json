@@ -1,0 +1,99 @@
+{
+  "speciesId": "c916c581-d440-53dc-84f3-82f5f9af7d49",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7196",
+    "inaturalist:photo:24791909"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmblyeleotris wheeleri (Gorgeous prawn-goby), c916c581-d440-53dc-84f3-82f5f9af7d49. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 10 cm standard length. Recorded at depths of 5–40 m.\n\nG — Biology\nAdult. Slender shrimp goby, high protruding eye, blunt head dotted with tiny red flecks. Creamy yellow white body with exactly seven broad reddish brown upright bands from behind eye to tail base. Two distinct dorsal fins, translucent pectoral fan, soft rounded caudal with fine brown spots. No dragonet patterns. elongated. round. rounded. Dorsal fin: 7 spines, 12 soft rays. Anal fin: 1 spines, 12 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "22524cfbd510acfa51df9de6d05df119651b48377c81a750916c5bf7a5fdc64a",
+  "appearanceSHA256": "4e19c9e2186ab9a45c7fc3223a3223716ea9b501717587c8e280f38343584811",
+  "identitySHA256": "7daf64b6b48f54db25dd6446d258010ad1941a0137d2e8efaeb7d164a77f46b1",
+  "promptSHA256": "b866ee52d3963a6cc3e33512b8bbee330f738f1039f8cc4160bed3bcfbcfbd69",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here."
+  ],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "c916c581-d440-53dc-84f3-82f5f9af7d49",
+    "scientificName": "Amblyeleotris wheeleri",
+    "commonName": "Gorgeous prawn-goby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:7196",
+      "inaturalist:photo:24791909"
+    ],
+    "priorHold": "Strong green cast and burrow hide diagnostic prawn-goby bars and tail. inaturalist:photo:24791909",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7196",
+        "lineSHA256": "9cb9c646522ec969088d490ad49f036bc2cf60a316521c9797826e94bb581930"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Gorgeous prawn goby",
+        "lineSHA256": "b256b3cd71dc3719e68613e4646ffe93bdce39742adc6304bcbe5b31188ead33"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:24791909",
+        "lineSHA256": "955efe092a566d7aafaaba596c8ccdeed6bb63b592efd106d1e72950136f40e2"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Wheelers Partnergrundel, es:Amblyeleotris wheeleri",
+        "lineSHA256": "aa5c00adcd5aa58fac6ad3791a50ae84c270ef67601cdf3bd802b4e19b2f4f04"
+      }
+    ],
+    "diagnostics": "Adult. Slender shrimp goby, high protruding eye, blunt head dotted with tiny red flecks. Creamy yellow white body with exactly seven broad reddish brown upright bands from behind eye to tail base. Two distinct dorsal fins, translucent pectoral fan, soft rounded caudal with fine brown spots. No dragonet patterns. elongated. round. rounded. Dorsal fin: 7 spines, 12 soft rays. Anal fin: 1 spines, 12 soft rays",
+    "reviewEvidence": "Archive 24791909 shows alternating pale and dark bars at burrow. FishBase 7196 resolves seven red brown bars on yellow white, red head spots and round tail. Translated descriptions support brown tail spotting. Check saturation against green cast."
+  },
+  "photo": "archive/legacy-species-images/Images/c916c581-d440-53dc-84f3-82f5f9af7d49-inat-24791909.jpg",
+  "photoSHA256": "e2597385a43f2f153f420f3489321894168118161b82f85d55a10e44b71b7e72",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/064/c916c581-d440-53dc-84f3-82f5f9af7d49/native.png",
+    "sha256": "0cf036c289b248e52c80800f4113760b4f5094edc0c9266fb4c1a4a90fad4a9b"
+  }
+}

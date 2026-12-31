@@ -243,3 +243,7 @@ M. oualanensis captured. Check pelvic visibility and pectoral marks. Sheets, 42 
 ## CX-008 · 063 follow-up
 
 A. steinitzi r3 now five bars. Check first bar position and dorsal clearance. Sheets, 42 tests and Debug passed. Next 064 A. wheeleri.
+
+## CX-008 · 064,065 follow-up
+
+Wheeler goby and C. snelliusi. Recheck dorsal counts and cheek ridges. Sheets, 42 tests and Debug passed. Next 066 C. aurocingulus.

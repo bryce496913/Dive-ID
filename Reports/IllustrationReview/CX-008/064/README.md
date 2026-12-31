@@ -6,7 +6,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Amblyeleotris wheeleri | — | — | Strong green cast and burrow hide diagnostic prawn-goby bars and tail. inaturalist:photo:24791909
+[Amblyeleotris wheeleri](c916c581-d440-53dc-84f3-82f5f9af7d49/) | 1 | [master](c916c581-d440-53dc-84f3-82f5f9af7d49/native.png) · [display](exports/contract/c916c581-d440-53dc-84f3-82f5f9af7d49/1d0f534d0aedd1a3/display/c916c581-d440-53dc-84f3-82f5f9af7d49-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/c916c581-d440-53dc-84f3-82f5f9af7d49/6e8419f2a509d584/thumbnails/c916c581-d440-53dc-84f3-82f5f9af7d49-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check first dorsal spine count and width of bars.
 Amblyeleotris yanoi | — | — | Oblique green photograph insufficient to place flagtail colour fields reliably. inaturalist:photo:332864216
 [Amblygobius buanensis](f6107014-2815-50ab-94e5-a90faf5a394e/) | 1 | [master](f6107014-2815-50ab-94e5-a90faf5a394e/native.png) · [display](exports/contract/f6107014-2815-50ab-94e5-a90faf5a394e/b2257a27ab1737b3/display/f6107014-2815-50ab-94e5-a90faf5a394e-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f6107014-2815-50ab-94e5-a90faf5a394e/6b7abe20b21b67ff/thumbnails/f6107014-2815-50ab-94e5-a90faf5a394e-illus-adult-lateral-r1-thumb.webp) | Pair passes · Eye stripe and bars visible. Check lower stripe extent and density of pale tail spots against adult series.
 Amblygobius bynoensis | — | — | Need clear spread fins and confirmation of adult transverse marks above stripes. inaturalist:photo:55302532
