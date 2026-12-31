@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 2,
+    "id": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "assetID": "illus:3b47f5bb-0165-5c72-87eb-c2ed3aa6d937:adult:lateral",
+    "scientificName": "Aluterus monoceros",
+    "commonName": "Unicorn leatherjacket filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/native.png",
+    "nativeSHA256": "c3f1fb6dcca0a7842615e29508c774d20ec09f59f716e2e3a59716f242364f0d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pectoral restored. Check spine base and spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+    "generationSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566",
+    "origin": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+    "originSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c7cfd4265ab0b351804664c037ffd9d3151822061efd085b1bb9acc78fe0cebd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1956,
+      793
+    ],
+    "pad": 97
+  },
+  "width": 256,
+  "height": 118,
+  "path": "thumbnails/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 8616,
+  "format": "webp",
+  "sha256": "ce348778feccafa102975a018d0dfda627d0fb45bea427ddd7c0a6885e691f8f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          16,
+          246,
+          99
+        ],
+        "margins": [
+          15,
+          16,
+          10,
+          19
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7033898305084746
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          17,
+          244,
+          97
+        ],
+        "margins": [
+          17,
+          17,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6779661016949152
+        ],
+        "centerOffset": [
+          2.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          20,
+          243,
+          96
+        ],
+        "margins": [
+          18,
+          20,
+          13,
+          22
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6440677966101694
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 23,
+    "enclosedTransparent": 421,
+    "faint": 612,
+    "possibleMatte": 153
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.14,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:58:24.885170+00:00"
+}

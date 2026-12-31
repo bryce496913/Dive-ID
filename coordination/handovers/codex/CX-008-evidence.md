@@ -295,3 +295,7 @@ Spotted burrfish and bluespotted cornetfish r2 with two lines and pale fins. Che
 ## CX-008 · 084 follow-up
 
 Myripristis violacea r2 with lighter scale margins. Sheets, 42 tests and Debug passed. Next 086 H. tubulosa.
+
+## CX-008 · 086,089 follow-up
+
+Holothuria tubulosa relaxed pose and Aluterus monoceros r2 restored pectoral. Check feet, spots and margins. Sheets, 42 tests and Debug passed. Next 090 Pervagor spilosoma.
