@@ -29,7 +29,7 @@ Gymnothorax berndti | — | — | Head details indistinct. Need Y pattern and ey
 Gymnothorax breedeni | — | — | Head visible but longitudinal extent of dark cheek patch unclear. inaturalist:photo:362690611
 Gymnothorax buroensis | — | — | Tail obscured in crevice. Need diagnostic lattice. inaturalist:photo:582569971
 Gymnothorax castlei | — | — | Head and short anterior section only. Need adult posterior pattern. inaturalist:photo:465024097
-Gymnothorax chilospilus | — | — | Rear body cut off. Verify lip markings and phase. inaturalist:photo:264517311
+[Gymnothorax chilospilus](f51b66c5-b70e-51f1-a1a8-57d46bcff65d/) | 1 | [master](f51b66c5-b70e-51f1-a1a8-57d46bcff65d/native.png) · [display](exports/contract/f51b66c5-b70e-51f1-a1a8-57d46bcff65d/16ff6e85b4786eb1/display/f51b66c5-b70e-51f1-a1a8-57d46bcff65d-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f51b66c5-b70e-51f1-a1a8-57d46bcff65d/223d559b029a5f46/thumbnails/f51b66c5-b70e-51f1-a1a8-57d46bcff65d-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check lip spot position, gill aperture and posterior pattern.
 [Gymnothorax chlamydatus](80d44e2a-9643-55a1-8980-2add36929b42/) | 1 | [master](80d44e2a-9643-55a1-8980-2add36929b42/native.png) · [display](exports/contract/80d44e2a-9643-55a1-8980-2add36929b42/8a9d0a1b4383907e/display/80d44e2a-9643-55a1-8980-2add36929b42-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/80d44e2a-9643-55a1-8980-2add36929b42/6713b0ccc63017aa/thumbnails/80d44e2a-9643-55a1-8980-2add36929b42-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Distinct from unspotted broadbanded draft. Check band count, jaw length and posterior spot distribution.
 
 [Margin and encoding flags](issues.jpg)

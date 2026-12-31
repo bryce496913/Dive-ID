@@ -155,3 +155,7 @@ Four Pycnochromis drafts. Review median fin spots in atripes, white tail edges a
 ## CX-008 · 021 follow-up
 
 Three Carcharhinus. Grey reef r2 and blacktip r3 show five gill openings. Check fin clearance and markings. 42 tests and Debug inventory passed. Continue at 022.
+
+## CX-008 · 022 and 025 follow-up
+
+Recovered the whitetip reef shark and generated the lipspot moray after the quota reset. Check nasal flaps and dorsal tips on the shark, lower lip spot and posterior pattern on the moray. Retain unresolved 023 and 024 holds. Next is 026 Gymnothorax enigmaticus, a44d4. See FishBase 6494 for 17–21 dark vertical bars and key 128 for the head. Prepared /tmp/a44d4.json if still available. No image attempted for that row.
