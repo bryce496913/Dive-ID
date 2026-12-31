@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd",
+    "assetID": "illus:ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd:adult:lateral",
+    "scientificName": "Dascyllus marginatus",
+    "commonName": "Marginate dascyllus",
+    "master": "Reports/IllustrationReview/CX-008/015/ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd/native.png",
+    "nativeSHA256": "e434b220f9892d50ed0fd500e50acad422dfb40495fa45185fc5a0852916460c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pelvic contrast and pale tail transparency."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd/generation.json",
+    "generationSHA256": "06f4ba063a191fcf38cfed7d22d1ffec43e7c90a124363b69032da843fdd53b5",
+    "origin": "Reports/IllustrationReview/CX-008/015/ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd/generation.json",
+    "originSHA256": "06f4ba063a191fcf38cfed7d22d1ffec43e7c90a124363b69032da843fdd53b5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "66ef627ae3cba1fac7fc60c9204727a1f2f1e076b26dbe5f14bdcc894f7c1383",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1528,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/ea9e8a83-f15f-5925-b7c9-dabe5b7fefbd-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13638,
+  "format": "webp",
+  "sha256": "d8342a2111e7ba07d6aa43d883f17ddb350343a93cdea035334013d896386b9c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          240,
+          166
+        ],
+        "margins": [
+          16,
+          11,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8659217877094972
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          21,
+          238,
+          158
+        ],
+        "margins": [
+          20,
+          21,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7653631284916201
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          22,
+          238,
+          158
+        ],
+        "margins": [
+          21,
+          22,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7597765363128491
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 199,
+    "enclosedTransparent": 498,
+    "faint": 972,
+    "possibleMatte": 567
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9054,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:43:37.184024+00:00"
+}

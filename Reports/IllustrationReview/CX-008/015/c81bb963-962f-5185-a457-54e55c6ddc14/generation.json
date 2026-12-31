@@ -1,0 +1,97 @@
+{
+  "speciesId": "c81bb963-962f-5185-a457-54e55c6ddc14",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5707",
+    "inaturalist:photo:246893069"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNeoglyphidodon melas (Bowtie damselfish), c81bb963-962f-5185-a457-54e55c6ddc14. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian and Pacific Oceans. Reaches about 18 cm total length. Recorded at depths of 1–12 m.\n\nG — Biology\nAdult. Adult black damselfish. Deep laterally compressed oval, steep forehead, blunt snout, small terminal mouth. Entire body and fins dark charcoal black, slight reflected cool light separating scale edges, eye and dark pectoral. Long dorsal with angled spines and rounded soft portion, pointed pelvic fins and shallow forked black caudal. No juvenile yellow or blue areas. compressed. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 12–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "2e236a2e05d86c903b9d37973167c6dc367430c130307d3274602a0c5e9354e5",
+  "appearanceSHA256": "8758370a82209b25cdef261a099099b6811b935c7883e145773ca1d29e22b282",
+  "identitySHA256": "773208180183114d7194c38b75ff2763ca661c688071af410f4dfcada631942c",
+  "promptSHA256": "0b769fe36a4569adef5e2e5b7f5cd12fdfe0d6e010bace7051d281b74880b8f9",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: blue and yellow."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "c81bb963-962f-5185-a457-54e55c6ddc14",
+    "scientificName": "Neoglyphidodon melas",
+    "commonName": "Bowtie damselfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5707",
+      "inaturalist:photo:246893069"
+    ],
+    "priorHold": "Frontal black silhouette. Cannot establish tail or fine markings. inaturalist:photo:246893069",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5707",
+        "lineSHA256": "1944c74d0f3cb4c55ae658a6bd69dcb9451677caf193c2063a946316e88a9f5e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Neoglyphidodon melas",
+        "lineSHA256": "418fb4951f9c8e5ea168c243d7d23b6e9bc4be7f041b26ac66b26808a2741247"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:246893069",
+        "lineSHA256": "1ea55d36cd472d579695aa5ce8114c4dd657a14c088c0aff804eb1368201b949"
+      }
+    ],
+    "diagnostics": "Adult. Adult black damselfish. Deep laterally compressed oval, steep forehead, blunt snout, small terminal mouth. Entire body and fins dark charcoal black, slight reflected cool light separating scale edges, eye and dark pectoral. Long dorsal with angled spines and rounded soft portion, pointed pelvic fins and shallow forked black caudal. No juvenile yellow or blue areas. compressed. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 12–15 soft rays",
+    "reviewEvidence": "Archived dark adult shows black body and all visible fins. Supplemental observations confirm black body and tail, export supports fork and fin counts. Exclude contrasting juvenile phase."
+  },
+  "photo": "archive/legacy-species-images/Images/c81bb963-962f-5185-a457-54e55c6ddc14-inat-246893069.jpg",
+  "photoSHA256": "4ffe7656ed8f7aeabfba3fad276d678ffdff9e628ec92dc13e3ba133716ffb72",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/015/c81bb963-962f-5185-a457-54e55c6ddc14/native.png",
+    "sha256": "3d3ae912094761c21ac46665b07073d803824bd655b6ef0a11839c18322fed2e"
+  }
+}

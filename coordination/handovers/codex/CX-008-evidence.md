@@ -135,3 +135,7 @@ Four Amphiprion drafts. Review adult dark field, central band widths, caudal sha
 ## CX-008 · 014 follow-up
 
 Added three Chrysiptera. Check dorsal stripe intensity, pale facial lines and yellow caudal boundary. All 42 tests and Debug inventory passed. Continue at 015.
+
+## CX-008 · 015 follow-up
+
+Four additions including revised Garibaldi with pelvic fin restored. Check dark contrast and caudal shapes. 42 tests and Debug inventory passed. 016 remains held for stage, anatomy and colour ambiguity. Continue at 017.
