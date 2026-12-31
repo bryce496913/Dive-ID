@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "571cf93b-0359-5486-82c7-27dcca499bad",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "571cf93b-0359-5486-82c7-27dcca499bad",
+    "assetID": "illus:571cf93b-0359-5486-82c7-27dcca499bad:adult:lateral",
+    "scientificName": "Pristiapogon kallopterus",
+    "commonName": "Iridescent cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/571cf93b-0359-5486-82c7-27dcca499bad/native.png",
+    "nativeSHA256": "05a8cb9e67ffc4ee9d0829714068e8ca6c3080c6b701255f40b738bb9804e52e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal margins, stripe intensity and fin counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/571cf93b-0359-5486-82c7-27dcca499bad/generation.json",
+    "generationSHA256": "f5267bef121a13faaa74df5ebffffcaf4c5bda8bf5c3155b0511d868fff1c3c4",
+    "origin": "Reports/IllustrationReview/CX-008/004/571cf93b-0359-5486-82c7-27dcca499bad/generation.json",
+    "originSHA256": "f5267bef121a13faaa74df5ebffffcaf4c5bda8bf5c3155b0511d868fff1c3c4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "35a9c87e601124cb3ecb0cd0b2b082b4be8460158835e0f869acb96b05fb0300",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/571cf93b-0359-5486-82c7-27dcca499bad-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12410,
+  "format": "webp",
+  "sha256": "9466df9a4ed2ee67d0976681bb5c99998a776e30c22c2e285695c671a1eb76f8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          242,
+          125
+        ],
+        "margins": [
+          15,
+          11,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          13,
+          240,
+          123
+        ],
+        "margins": [
+          17,
+          13,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          14,
+          239,
+          123
+        ],
+        "margins": [
+          18,
+          14,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 96,
+    "enclosedTransparent": 510,
+    "faint": 813,
+    "possibleMatte": 242
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0502,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:17:10.622945+00:00"
+}

@@ -311,3 +311,7 @@ Scorpaenodes guamensis and Sargocentron marisrubri r2. Check dorsal count and up
 ## CX-008 · 003 follow-up
 
 002 tail and identity conflicts remain. Added Ostorhinchus apogonoides using lower phenotype and FishBase 10294. Check maturity and blue facial marks. Sheets, 42 tests and Debug passed. Next 004 Pristiapogon kallopterus, compare 5758 and key 1311 for snout stripe and tail spot.
+
+## CX-008 · 004 follow-up
+
+Pristiapogon kallopterus added. Check stripe intensity and fin counts. Sheets, 42 tests and Debug passed. Next 006 greybar grunt.
