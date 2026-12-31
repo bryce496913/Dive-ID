@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+    "assetID": "illus:8ef8c40c-4b53-5a1a-8168-31ba296605a8:adult:lateral",
+    "scientificName": "Gymnothorax favagineus",
+    "commonName": "Laced moray",
+    "master": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/native.png",
+    "nativeSHA256": "af4c6d0904ae4ee30933eab4367a91f0b2a6614216e957d16b7305281b4b7628",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail taper and relative size of facial markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/generation.json",
+    "generationSHA256": "351407cf5eee775ce0771afb867994a43fac2765613916d167caf3064c0778d2",
+    "origin": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/generation.json",
+    "originSHA256": "351407cf5eee775ce0771afb867994a43fac2765613916d167caf3064c0778d2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8a522ac05a799717dd009617a1d174390e4609feedae49ffbabc82c3d52e842c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2146,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/8ef8c40c-4b53-5a1a-8168-31ba296605a8-illus-adult-lateral-r1.webp",
+  "bytes": 83300,
+  "format": "webp",
+  "sha256": "082ca1cf341590f92194c25a117141b27148360b7aa93d0334389b39c8aa6d2a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          46,
+          978,
+          349
+        ],
+        "margins": [
+          60,
+          46,
+          46,
+          54
+        ],
+        "occupancy": [
+          0.896484375,
+          0.7518610421836228
+        ],
+        "centerOffset": [
+          7.0,
+          -4.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          80,
+          976,
+          302
+        ],
+        "margins": [
+          63,
+          80,
+          48,
+          101
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.5508684863523573
+        ],
+        "centerOffset": [
+          7.5,
+          -10.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          81,
+          976,
+          301
+        ],
+        "margins": [
+          64,
+          81,
+          48,
+          102
+        ],
+        "occupancy": [
+          0.890625,
+          0.5459057071960298
+        ],
+        "centerOffset": [
+          8.0,
+          -10.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 283,
+    "enclosedTransparent": 1685,
+    "faint": 3270,
+    "possibleMatte": 1243
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2386,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:16:21.594447+00:00"
+}

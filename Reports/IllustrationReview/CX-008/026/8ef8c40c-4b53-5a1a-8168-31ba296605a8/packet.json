@@ -1,0 +1,100 @@
+{
+  "speciesId": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5391",
+    "inaturalist:photo:610683734"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nGymnothorax favagineus (Laced moray), 8ef8c40c-4b53-5a1a-8168-31ba296605a8. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated eel of the family Muraenidae (moray eels), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 300 cm total length. Recorded at depths of 1–50 m.\n\nG — Biology\nAdult. Heavy laced moray. Dense irregular near-black rounded polygonal blotches separated by fine ivory netting across entire animal including continuous low dorsal and anal fin around blunt tail. Finer spots on snout and lower jaw. Amber eye, single small lateral gill slit, no paired fins. compressed. serpentine. truncate. terminal mouth\nCompare against trace dorsal start and jaw. Prevent added paired fins and tight coils. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended shallow S. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "6420d8c2d4e92986b4b2f2d907c311b740e9477eb5df9a7441ab5906c25172d9",
+  "appearanceSHA256": "3336787d66ecf23cc283584f74b00f467a0d586d339efef3912acf708705bea9",
+  "identitySHA256": "cb9841c72a02aa4a99e2a42a96290eeeee074e03b924a36499f5a283c716a66e",
+  "promptSHA256": "72aaa5e54c221ff8c378c8d833db79a3dbfae40814c4772543336e93fc7f2dea",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here."
+  ],
+  "group": "moray",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "moray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "moray"
+    },
+    "speciesId": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+    "scientificName": "Gymnothorax favagineus",
+    "commonName": "Laced moray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5391",
+      "inaturalist:photo:610683734"
+    ],
+    "priorHold": "Strong facial lattice but no evidence of transition toward tail. Need full profile. inaturalist:photo:610683734",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:128",
+        "lineSHA256": "31d10bdc067e14082e5dba88713a2f79ea0d030f2a95c5ff3981f9e01c3b8dc9"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5391",
+        "lineSHA256": "0d2e08cf5690c7392ae65a7d89330b15786c2d03dc9fbc3711e8d86c1e35b0e6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Laced moray",
+        "lineSHA256": "cc7fe112ff9400b3c350036a2c09fe18bcfd1b42185a2b9954b94eb58d464f02"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:610683734",
+        "lineSHA256": "ab4582ab37dc2c60c02815a726bb7951955eca5687547d6479b94cd6e2e0b5c4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Netzmuräne, fr:Murène léopard, es:Gymnothorax favagineus, it:Gymnothorax favagineus",
+        "lineSHA256": "1f2b17c83bd50345363646ebae114e4d153b9bc50bcef2a1b13aa1595358393f"
+      }
+    ],
+    "diagnostics": "Adult. Heavy laced moray. Dense irregular near-black rounded polygonal blotches separated by fine ivory netting across entire animal including continuous low dorsal and anal fin around blunt tail. Finer spots on snout and lower jaw. Amber eye, single small lateral gill slit, no paired fins. compressed. serpentine. truncate. terminal mouth",
+    "reviewEvidence": "Photo resolves dark facial cells with pale seams. FishBase key 128 and translations establish net pattern, 5391 documents marks on dorsal, caudal and anal fins. Check posterior cell size."
+  },
+  "photo": "archive/legacy-species-images/Images/8ef8c40c-4b53-5a1a-8168-31ba296605a8-inat-610683734.jpg",
+  "photoSHA256": "50b7a812ef1705ff26736adbafa0f63745f0f59e5844e3e655b98a49b8a02150"
+}
