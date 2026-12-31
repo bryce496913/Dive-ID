@@ -24,7 +24,7 @@ Chromis notata | — | — | Murky water with distant silhouettes. Cannot resolv
 [Chromis opercularis](f1d3b637-36e5-5e26-973e-054b195deb97/) | 1 | [master](f1d3b637-36e5-5e26-973e-054b195deb97/native.png) · [display](exports/contract/f1d3b637-36e5-5e26-973e-054b195deb97/91298103e58fb1d8/display/f1d3b637-36e5-5e26-973e-054b195deb97-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f1d3b637-36e5-5e26-973e-054b195deb97/bff19cf790739163/thumbnails/f1d3b637-36e5-5e26-973e-054b195deb97-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check bars and faint rear shadows against independent reference. Tips hard to see on dark plate.
 Chromis pura | — | — | Verify unusual dorsal count and fin margins on unobstructed adult. inaturalist:photo:657276284
 Chromis scotochiloptera | — | — | Distant mixed group. Cannot establish dark stripe placement. inaturalist:photo:244024753
-Chromis scotti | — | — | Foreshortened subject, tail partially hidden. Check mature purple phase. inaturalist:photo:475856197
+[Chromis scotti](8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/) | 2 | [master](8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/r2/native.png) · [display](exports/contract/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/6bbd88d3d9b0daa5/display/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/aba64f62e0a918bf/thumbnails/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Pelvic restored. Check edges and sheen.
 Chromis ternatensis | — | — | Distant school on coral. Need separation from barred damselfish in frame. inaturalist:photo:222096530
 [Chromis trialpha](7869f171-b37a-561a-9adc-6dc8bbfa0d00/) | 1 | [master](7869f171-b37a-561a-9adc-6dc8bbfa0d00/native.png) · [display](exports/contract/7869f171-b37a-561a-9adc-6dc8bbfa0d00/3a17326da11dad93/display/7869f171-b37a-561a-9adc-6dc8bbfa0d00-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/7869f171-b37a-561a-9adc-6dc8bbfa0d00/e0e7dc12e3c58937/thumbnails/7869f171-b37a-561a-9adc-6dc8bbfa0d00-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Three spots distinct. Check placement near dorsal and anal edges and brightness.
 Chromis verater | — | — | Dark overlapping individuals. Need exact position of all three spots. inaturalist:photo:637453476
@@ -33,3 +33,5 @@ Chromis viridis | — | — | Small fish among coral tips. Need close pectoral a
 Chromis westaustralis | — | — | Distant brown subject. Cannot locate diagnostic black markings. inaturalist:photo:751754451
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

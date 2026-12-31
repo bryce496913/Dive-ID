@@ -1,0 +1,185 @@
+{
+  "id": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "5b9d219ce46bb87306d84c4f2ad0ff892524e676bfe389c7b21eb1fe5117b365",
+      "usage": "standard candidate",
+      "processingID": "ca32f468916c2b7006b856e7f99109cfaf942941eb23412562c50600c197e5fc",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/013/exports/contract/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/ca32f468916c2b70/display/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec-illus-adult-lateral-r1.webp",
+      "bytes": 128228,
+      "size": [
+        1024,
+        565
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "aefd0f99877e3ee9c6f250f332e60cf9b14e483d636ef01c7e42297608a4a6d0",
+      "usage": "standard candidate",
+      "processingID": "a8cb87ce5d075764d0c4695f6f55ff7b10e95dff6062c06e17f3ea9559d741e0",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/013/exports/contract/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/a8cb87ce5d075764/thumbnails/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11364,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+      "assetID": "illus:8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec:adult:lateral",
+      "scientificName": "Chromis scotti",
+      "commonName": "Purple reeffish",
+      "master": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/native.png",
+      "nativeSHA256": "1cc1814ae5674cd4f9f42d10fbcdf2d8ed7ee9fb8e6cefca151c356fee56c46c",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Missing pelvic."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/generation.json",
+      "generationSHA256": "562afcd41065be062f94b589e824390df45a04ae434613b42e25b3820a96ffd3",
+      "origin": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/generation.json",
+      "originSHA256": "562afcd41065be062f94b589e824390df45a04ae434613b42e25b3820a96ffd3"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2076914,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            3,
+            1741,
+            887
+          ],
+          "margins": [
+            0,
+            3,
+            33,
+            0
+          ],
+          "occupancy": [
+            0.9813979706877114,
+            0.9966178128523112
+          ],
+          "centerOffset": [
+            -16.5,
+            1.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            63,
+            30,
+            1737,
+            855
+          ],
+          "margins": [
+            63,
+            30,
+            37,
+            32
+          ],
+          "occupancy": [
+            0.943630214205186,
+            0.9301014656144306
+          ],
+          "centerOffset": [
+            13.0,
+            -1.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            64,
+            31,
+            1735,
+            854
+          ],
+          "margins": [
+            64,
+            31,
+            39,
+            33
+          ],
+          "occupancy": [
+            0.9419391206313416,
+            0.9278466741826381
+          ],
+          "centerOffset": [
+            12.5,
+            -1.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 47,
+      "opaqueEdge": 0,
+      "components": 900,
+      "outsideLargest": 3229,
+      "enclosedTransparent": 2715,
+      "faint": 25067,
+      "possibleMatte": 15844
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "013",
+  "processed": "2026-12-31",
+  "scientificReview": "Missing pelvic.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+    "revision": 1,
+    "text": "Brown and violet damselfish.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "1cc1814ae5674cd4f9f42d10fbcdf2d8ed7ee9fb8e6cefca151c356fee56c46c",
+    "hashes": [
+      "5b9d219ce46bb87306d84c4f2ad0ff892524e676bfe389c7b21eb1fe5117b365",
+      "aefd0f99877e3ee9c6f250f332e60cf9b14e483d636ef01c7e42297608a4a6d0"
+    ]
+  }
+}

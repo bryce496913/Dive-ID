@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec",
+    "assetID": "illus:8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec:adult:lateral",
+    "scientificName": "Chromis scotti",
+    "commonName": "Purple reeffish",
+    "master": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/native.png",
+    "nativeSHA256": "1cc1814ae5674cd4f9f42d10fbcdf2d8ed7ee9fb8e6cefca151c356fee56c46c",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing pelvic."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/generation.json",
+    "generationSHA256": "562afcd41065be062f94b589e824390df45a04ae434613b42e25b3820a96ffd3",
+    "origin": "Reports/IllustrationReview/CX-008/013/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec/generation.json",
+    "originSHA256": "562afcd41065be062f94b589e824390df45a04ae434613b42e25b3820a96ffd3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a8cb87ce5d075764d0c4695f6f55ff7b10e95dff6062c06e17f3ea9559d741e0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1741,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/8392e6e8-c2a8-58e0-8f6c-0b509ad1e2ec-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11364,
+  "format": "webp",
+  "sha256": "aefd0f99877e3ee9c6f250f332e60cf9b14e483d636ef01c7e42297608a4a6d0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          13,
+          246,
+          128
+        ],
+        "margins": [
+          17,
+          13,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          15,
+          244,
+          126
+        ],
+        "margins": [
+          20,
+          15,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          4.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          16,
+          243,
+          125
+        ],
+        "margins": [
+          20,
+          16,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7730496453900709
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 58,
+    "enclosedTransparent": 413,
+    "faint": 710,
+    "possibleMatte": 206
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2518,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:21:42.143442+00:00"
+}

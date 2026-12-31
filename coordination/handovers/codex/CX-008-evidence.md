@@ -331,3 +331,7 @@ Sheets, 42 tests and Debug passed. Recovered both Atlantic sergeant major origin
 ## CX-008 · 011,012 follow-up
 
 Sheets, 42 tests and Debug passed. Mauritian and Seychelles anemonefishes. Review white bars and tail patterns. Next 013 Chromis scotti.
+
+## CX-008 · 013 follow-up
+
+Sheets, 42 tests and Debug passed. Chromis scotti r2 restores pelvic. Next 014 Chromis xanthura.
