@@ -1,0 +1,185 @@
+{
+  "id": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "5f9f74e3935f2fe1860514d0ce422a717f3ffca0e29adeb7be10bde0b069d7d8",
+      "usage": "standard candidate",
+      "processingID": "611c7f4021cf7b4ba8687dc4dcefe51c96b26980fac18ee487b0a58adcd0736a",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/010/exports/contract/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/611c7f4021cf7b4b/display/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1-illus-adult-lateral-r1.webp",
+      "bytes": 161184,
+      "size": [
+        1024,
+        717
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "0037abbcea5e392c83394b08752892be871bfb16267183f3cd2d4876f81cee72",
+      "usage": "standard candidate",
+      "processingID": "bab238384171f97f686c6ec0155037525585f90c1ba5992d7c2d06e9fd563ea5",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/010/exports/contract/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/bab238384171f97f/thumbnails/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 14318,
+      "size": [
+        256,
+        179
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+      "assetID": "illus:93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1:adult:lateral",
+      "scientificName": "Abudefduf saxatilis",
+      "commonName": "Sergeant-major",
+      "master": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/native.png",
+      "nativeSHA256": "ee502fadb0cc83f6d22ecb7b0a66decf670508a438ace5758ef40206bdff7764",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check pectoral length and transparency."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/generation.json",
+      "generationSHA256": "b7118b3aa793d0d5ae0585fe70ffd3e0b40ba5a8f30ae8c9127e2df24b047de3",
+      "origin": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/generation.json",
+      "originSHA256": "b7118b3aa793d0d5ae0585fe70ffd3e0b40ba5a8f30ae8c9127e2df24b047de3"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2414045,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1526,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            10,
+            0
+          ],
+          "occupancy": [
+            0.9934895833333334,
+            1.0
+          ],
+          "centerOffset": [
+            -5.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            44,
+            74,
+            1499,
+            966
+          ],
+          "margins": [
+            44,
+            74,
+            37,
+            58
+          ],
+          "occupancy": [
+            0.947265625,
+            0.87109375
+          ],
+          "centerOffset": [
+            3.5,
+            8.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            45,
+            75,
+            1497,
+            964
+          ],
+          "margins": [
+            45,
+            75,
+            39,
+            60
+          ],
+          "occupancy": [
+            0.9453125,
+            0.8681640625
+          ],
+          "centerOffset": [
+            3.0,
+            7.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 174,
+      "opaqueEdge": 0,
+      "components": 2170,
+      "outsideLargest": 11257,
+      "enclosedTransparent": 2014,
+      "faint": 41133,
+      "possibleMatte": 1591
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "010",
+  "processed": "2026-12-31",
+  "scientificReview": "Check pectoral length and transparency.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "revision": 1,
+    "text": "Five-barred sergeant major with yellow back.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "ee502fadb0cc83f6d22ecb7b0a66decf670508a438ace5758ef40206bdff7764",
+    "hashes": [
+      "5f9f74e3935f2fe1860514d0ce422a717f3ffca0e29adeb7be10bde0b069d7d8",
+      "0037abbcea5e392c83394b08752892be871bfb16267183f3cd2d4876f81cee72"
+    ]
+  }
+}

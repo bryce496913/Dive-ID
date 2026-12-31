@@ -323,3 +323,7 @@ Greybar grunt and longbarbel goatfish r2 with corrected grey fins. Sheets, 42 te
 ## CX-008 · 009 follow-up
 
 Paradise whiptail. Check tail filaments. Sheets, 42 tests and Debug passed. Next 010 Atlantic sergeant major.
+
+## CX-008 · 010 follow-up
+
+Sheets, 42 tests and Debug passed. Recovered both Atlantic sergeant major originals. Check fifth bar. Next 011 Amphiprion chrysogaster.
