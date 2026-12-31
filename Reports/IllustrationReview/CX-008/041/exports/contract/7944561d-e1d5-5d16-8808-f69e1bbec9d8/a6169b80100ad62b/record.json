@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7944561d-e1d5-5d16-8808-f69e1bbec9d8",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7944561d-e1d5-5d16-8808-f69e1bbec9d8",
+    "assetID": "illus:7944561d-e1d5-5d16-8808-f69e1bbec9d8:adult:lateral",
+    "scientificName": "Labroides phthirophagus",
+    "commonName": "Hawaiian cleaner wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/native.png",
+    "nativeSHA256": "ffaa6731f80481853c70c4b6a043643b5752cdda7dbf1c7c7e047fcf36ceb794",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail stripe width and pelvic size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/generation.json",
+    "generationSHA256": "68903d4719614f1fb2e95c5f4aabf9b4df530c0da3fb160018f1e22a59a04fa7",
+    "origin": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/generation.json",
+    "originSHA256": "68903d4719614f1fb2e95c5f4aabf9b4df530c0da3fb160018f1e22a59a04fa7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a6169b80100ad62b5f21864c2843f42392f8124096ae37bdd0d0af13b8d7686e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2127,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/7944561d-e1d5-5d16-8808-f69e1bbec9d8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8900,
+  "format": "webp",
+  "sha256": "be4ccfe51e74347821f4f4e878d9e44ca881dc8ca825e36827508568c1e11c07",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          18,
+          247,
+          81
+        ],
+        "margins": [
+          13,
+          18,
+          9,
+          21
+        ],
+        "occupancy": [
+          0.9140625,
+          0.6176470588235294
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          20,
+          245,
+          79
+        ],
+        "margins": [
+          16,
+          20,
+          11,
+          23
+        ],
+        "occupancy": [
+          0.89453125,
+          0.5784313725490197
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          21,
+          244,
+          78
+        ],
+        "margins": [
+          16,
+          21,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.890625,
+          0.5588235294117647
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 1,
+    "enclosedTransparent": 413,
+    "faint": 543,
+    "possibleMatte": 50
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6772,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:42:52.717297+00:00"
+}

@@ -195,3 +195,7 @@ Added meredithi and two Bodianus. Check collar, spot sizes and diagonal band. 42
 ## CX-008 · 037,040 follow-up
 
 Added Spanish hogfish and H. melanochir. Check fin hue and flank transitions. 038–039 held for phase and anatomy. 42 tests and Debug inventory passed. Continue at 041.
+
+## CX-008 · 041,042,043 follow-up
+
+Recovered cleaner, hogfish and cheek-lined wrasse. Eight-lined wrasse r3 shows eight long stripes plus extra short belly mark. Recheck before approval. 42 tests and Debug inventory passed. 044 unresolved identity and phase. Continue at 045.

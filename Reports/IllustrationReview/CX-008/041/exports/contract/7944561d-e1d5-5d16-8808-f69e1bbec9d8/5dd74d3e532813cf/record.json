@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7944561d-e1d5-5d16-8808-f69e1bbec9d8",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7944561d-e1d5-5d16-8808-f69e1bbec9d8",
+    "assetID": "illus:7944561d-e1d5-5d16-8808-f69e1bbec9d8:adult:lateral",
+    "scientificName": "Labroides phthirophagus",
+    "commonName": "Hawaiian cleaner wrasse",
+    "master": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/native.png",
+    "nativeSHA256": "ffaa6731f80481853c70c4b6a043643b5752cdda7dbf1c7c7e047fcf36ceb794",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail stripe width and pelvic size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/generation.json",
+    "generationSHA256": "68903d4719614f1fb2e95c5f4aabf9b4df530c0da3fb160018f1e22a59a04fa7",
+    "origin": "Reports/IllustrationReview/CX-008/041/7944561d-e1d5-5d16-8808-f69e1bbec9d8/generation.json",
+    "originSHA256": "68903d4719614f1fb2e95c5f4aabf9b4df530c0da3fb160018f1e22a59a04fa7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5dd74d3e532813cfb03fd0e593ed9cc30b1739e2f4f12003bda6d64fa2589275",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2127,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 409,
+  "path": "display/7944561d-e1d5-5d16-8808-f69e1bbec9d8-illus-adult-lateral-r1.webp",
+  "bytes": 77984,
+  "format": "webp",
+  "sha256": "0267bfc34327cd95d8eb266496a750386aa23e77627efa316cf22d440ec5e5bd",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          46,
+          979,
+          356
+        ],
+        "margins": [
+          60,
+          46,
+          45,
+          53
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.7579462102689487
+        ],
+        "centerOffset": [
+          7.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          81,
+          977,
+          315
+        ],
+        "margins": [
+          64,
+          81,
+          47,
+          94
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.5721271393643031
+        ],
+        "centerOffset": [
+          8.5,
+          -6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          82,
+          976,
+          314
+        ],
+        "margins": [
+          64,
+          82,
+          48,
+          95
+        ],
+        "occupancy": [
+          0.890625,
+          0.5672371638141809
+        ],
+        "centerOffset": [
+          8.0,
+          -6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 75,
+    "enclosedTransparent": 1638,
+    "faint": 3006,
+    "possibleMatte": 383
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5023,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:42:52.668728+00:00"
+}
