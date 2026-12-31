@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a",
+    "assetID": "illus:08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a:adult:lateral",
+    "scientificName": "Amblyglyphidodon aureus",
+    "commonName": "Golden damselfish",
+    "master": "Reports/IllustrationReview/CX-008/011/08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a/native.png",
+    "nativeSHA256": "f87ec34e800f4d38f74dfe14502e4e349a663105312b76f8832cea770338f6d8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek speckle density, adult colour and pelvic tip clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a/generation.json",
+    "generationSHA256": "021a7bae324c06d1e7db78d8989b158612abb86b97758c14f498734622fb27a1",
+    "origin": "Reports/IllustrationReview/CX-008/011/08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a/generation.json",
+    "originSHA256": "021a7bae324c06d1e7db78d8989b158612abb86b97758c14f498734622fb27a1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1b8bdf54f7fbce15bc595c283b260b8390f286727f328df64a6f2ae9690d7c21",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/08e3b2ec-af7c-5c99-8d35-5aa3f614ed6a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14824,
+  "format": "webp",
+  "sha256": "a69a19d1d3ee27abe887ce777d5f9e15620f8d463db93919b2cf70bb47a3e860",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          244,
+          163
+        ],
+        "margins": [
+          12,
+          11,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.90625,
+          0.8539325842696629
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          25,
+          18,
+          235,
+          160
+        ],
+        "margins": [
+          25,
+          18,
+          21,
+          18
+        ],
+        "occupancy": [
+          0.8203125,
+          0.797752808988764
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          19,
+          233,
+          158
+        ],
+        "margins": [
+          26,
+          19,
+          23,
+          20
+        ],
+        "occupancy": [
+          0.80859375,
+          0.7808988764044944
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 120,
+    "outsideLargest": 588,
+    "enclosedTransparent": 590,
+    "faint": 1993,
+    "possibleMatte": 909
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7226,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:31:56.236816+00:00"
+}

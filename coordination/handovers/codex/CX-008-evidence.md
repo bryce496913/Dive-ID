@@ -123,3 +123,7 @@ Added P. setosus and S. bilineata. Check filament length and thumbnail visibilit
 ## CX-008 · 010 follow-up
 
 Added S. temporalis, A. notatus and A. troschelii. The second Pacific sergeant draft removes the extra tail bar. Check rear bar placement against A. vaigiensis, still held. All 42 tests and Debug inventory passed. Continue at 011.
+
+## CX-008 · 011 follow-up
+
+Golden damselfish and three anemonefishes added. Verify cheek flecks, white dorsal stripe origin and head bar widths. All 42 tests and Debug inventory passed. Continue at 012.
