@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+    "assetID": "illus:2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1:adult:lateral",
+    "scientificName": "Cephalopholis urodeta",
+    "commonName": "Darkfin hind",
+    "master": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/native.png",
+    "nativeSHA256": "3e5911ca05528df575b594eedf5fa3c0f9d4d9d3528242ad4db79fe7a9d20609",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check number of pale flank marks and pelvic margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/generation.json",
+    "generationSHA256": "72db70b3b08962ab2c72aebe1a74b2a09b7fc2aafc45392e1693e77b4a5d99b2",
+    "origin": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/generation.json",
+    "originSHA256": "72db70b3b08962ab2c72aebe1a74b2a09b7fc2aafc45392e1693e77b4a5d99b2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6ad1572ffbbb134df8934f663fa183d229a015ab13031223c9140a20a2f0e89c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1760,
+      873
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1-illus-adult-lateral-r1.webp",
+  "bytes": 130908,
+  "format": "webp",
+  "sha256": "399cf18ea00000c938b6005104284876aa65375d1612ff421fc9a39bc3be2902",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          506
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          67,
+          968,
+          502
+        ],
+        "margins": [
+          59,
+          67,
+          56,
+          50
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.7880434782608695
+        ],
+        "centerOffset": [
+          1.5,
+          8.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          60,
+          68,
+          967,
+          501
+        ],
+        "margins": [
+          60,
+          68,
+          57,
+          51
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.7844202898550725
+        ],
+        "centerOffset": [
+          1.5,
+          8.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 55,
+    "outsideLargest": 156,
+    "enclosedTransparent": 1773,
+    "faint": 4298,
+    "possibleMatte": 1759
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6421,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:30:21.260849+00:00"
+}

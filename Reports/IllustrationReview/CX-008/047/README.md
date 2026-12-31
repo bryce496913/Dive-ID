@@ -21,7 +21,7 @@ Zebrasoma scopas | — | — | Hidden among corals. No clear sail fins or tail. 
 Alphestes afer | — | — | Camouflaged against sand and rubble. Need clear eye stripe and operculum. inaturalist:photo:157740184
 Alphestes immaculatus | — | — | Oblique fish partly buried in sand. Need full flank and dorsal pattern. inaturalist:photo:757257316
 Anyperodon leucogrammicus | — | — | Only stripes in recess visible. Need jaw and full caudal contour. inaturalist:photo:433907430
-Cephalopholis argus | — | — | Distant green cast. Cannot map peacock spots relative to pale bars. inaturalist:photo:363298541
+[Cephalopholis argus](690b118a-38ec-53ff-9890-1e88a85c14cd/) | 1 | [master](690b118a-38ec-53ff-9890-1e88a85c14cd/native.png) · [display](exports/contract/690b118a-38ec-53ff-9890-1e88a85c14cd/f72887241c0513ba/display/690b118a-38ec-53ff-9890-1e88a85c14cd-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/690b118a-38ec-53ff-9890-1e88a85c14cd/96145de86266a45e/thumbnails/690b118a-38ec-53ff-9890-1e88a85c14cd-illus-adult-lateral-r1-thumb.webp) | Pair passes · Six bars within documented range. Check dot size and bar contrast.
 Cephalopholis aurantia | — | — | Snout against rock and blue edging unresolved. Check orange versus darker morph. inaturalist:photo:588664321
 Cephalopholis boenak | — | — | Out of water with depressed fins. Need live flank bars and spot behind eye. inaturalist:photo:735304470
 Cephalopholis colonus | — | — | Yellow small fish with few dark dots. Confirm adult phase and identification against other yellow groupers. inaturalist:photo:755587747

@@ -207,3 +207,7 @@ Sixbar wrasse and A. dussumieri captured. Review belly clearance and blue line c
 ## CX-008 · 046 follow-up
 
 Naso elegans r2 corrected stacked plates. Check spacing. Sheets, 42 tests and Debug passed. Next 047 C. argus.
+
+## CX-008 · 047,048 follow-up
+
+Peacock and darkfin hinds. Check bar density and tail geometry. Sheets, 42 tests and Debug passed. Next 049 E. fasciatomaculosus.
