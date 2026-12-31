@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4676447f-2fb2-5379-bcff-bc8237d7a200",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4676447f-2fb2-5379-bcff-bc8237d7a200",
+    "assetID": "illus:4676447f-2fb2-5379-bcff-bc8237d7a200:adult:lateral",
+    "scientificName": "Chaetodon plebeius",
+    "commonName": "Blueblotch butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/native.png",
+    "nativeSHA256": "b325c7221613019d899396a0c32404590cce25de9f161f61a161f4e443ab3610",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Patch may be too saturated and long. Review spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/generation.json",
+    "generationSHA256": "31c487a95cde6b039b2febebaa3463cf6f553525f3267b2df2c71f25449f3660",
+    "origin": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/generation.json",
+    "originSHA256": "31c487a95cde6b039b2febebaa3463cf6f553525f3267b2df2c71f25449f3660"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d842010fbc1a4ffc4bfdff5137213ac25a03e02f00b5f01fe092b262b23d0f62",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/4676447f-2fb2-5379-bcff-bc8237d7a200-illus-adult-lateral-r1.webp",
+  "bytes": 145414,
+  "format": "webp",
+  "sha256": "df0433d6412816f892282b3dfd62f55e75618cda2d54df83036225c21a2d5f23",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          88,
+          62,
+          940,
+          656
+        ],
+        "margins": [
+          88,
+          62,
+          84,
+          58
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8319327731092437
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          63,
+          940,
+          655
+        ],
+        "margins": [
+          88,
+          63,
+          84,
+          59
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8291316526610645
+        ],
+        "centerOffset": [
+          2.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 384,
+    "outsideLargest": 1555,
+    "enclosedTransparent": 2841,
+    "faint": 12117,
+    "possibleMatte": 1340
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.828,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:24:35.078510+00:00"
+}

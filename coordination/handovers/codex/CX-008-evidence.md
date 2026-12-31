@@ -171,3 +171,7 @@ Added C. austriacus and C. burgessi. Check native sizes and black markings. 42 t
 ## CX-008 · 030 follow-up
 
 Added falcula and flavocoronatus. Review dorsal wedge positions and yellow crown separation. 42 tests and Debug inventory passed. Continue at 031.
+
+## CX-008 · 031 follow-up
+
+Added mitratus and plebeius. Review saddle depth, dorsal count and blue patch size. 42 tests and Debug inventory passed. Continue at 032.

@@ -1,0 +1,87 @@
+{
+  "speciesId": "ba52603d-e870-5167-b9ac-8cc4d03b56e2",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:8927",
+    "inaturalist:photo:607776891"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChaetodon mitratus (Indian butterflyfish), ba52603d-e870-5167-b9ac-8cc4d03b56e2. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Chaetodontidae (butterflyfishes), recorded from the Indian Ocean. Reaches about 14 cm standard length. Recorded at depths of 22–80 m.\n\nG — Biology\nAdult. Small high triangular lemon yellow butterflyfish with short pointed snout. Narrow black bar slants across eye with orange front edge. Two broad oblique black saddles sweep from high back down and backwards toward tail, separated by bright yellow channel. Yellow tail, yellow anal and clearly visible pointed yellow pelvic. Short row of eight dorsal spines. compressed. truncate. Dorsal fin: 8 spines, 18–20 soft rays. Anal fin: 3 spines, 14–15 soft rays\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "76e5b06a0a80b1d1c5e869fc6a2e05b1f07ec7a93d1bb50f5618f71de25fe035",
+  "appearanceSHA256": "5ad7c006b58c5ebea9e1fdda829aa2f0d4d33c6621adde3ce70d6f5d34124141",
+  "identitySHA256": "67d8168264887cdfe78f633f7e997049ba16a442984c329f8d1b4047e9e85a1b",
+  "promptSHA256": "b8c684e754294dd0205c9f82e9d20855a21cb4b4a5258df3b75c89358b594007",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ornate",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    },
+    "speciesId": "ba52603d-e870-5167-b9ac-8cc4d03b56e2",
+    "scientificName": "Chaetodon mitratus",
+    "commonName": "Indian butterflyfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:8927",
+      "inaturalist:photo:607776891"
+    ],
+    "priorHold": "Oblique view. Verify saddle widths and dorsal count in spread adult. inaturalist:photo:607776891",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:8927",
+        "lineSHA256": "5a779fa30241a31a36c4e624b9c6f49a3499c4330cb9e631cc89714a45bdd219"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Indian butterflyfish",
+        "lineSHA256": "d6436b4352694a2e9550982a0815014bc89b61b81509e3d37219e839eae6fa49"
+      }
+    ],
+    "diagnostics": "Adult. Small high triangular lemon yellow butterflyfish with short pointed snout. Narrow black bar slants across eye with orange front edge. Two broad oblique black saddles sweep from high back down and backwards toward tail, separated by bright yellow channel. Yellow tail, yellow anal and clearly visible pointed yellow pelvic. Short row of eight dorsal spines. compressed. truncate. Dorsal fin: 8 spines, 18–20 soft rays. Anal fin: 3 spines, 14–15 soft rays",
+    "reviewEvidence": "Archive shows two broad tapering saddles and narrow eye band. Export specifies eight spines. Article supports diagonal black and yellow fins, FishBase 8927 records orange alongside black on eye band. Check spread dorsal."
+  },
+  "photo": "archive/legacy-species-images/Images/ba52603d-e870-5167-b9ac-8cc4d03b56e2-inat-607776891.jpg",
+  "photoSHA256": "c846135ce0bbe337d453571b6ef7016e44516f898e13a8bd646a5e0b9dfba4e7",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/031/ba52603d-e870-5167-b9ac-8cc4d03b56e2/native.png",
+    "sha256": "1bcb8d7e7022ccb9ff06b325cf31dac874328a88afe64a58198718f178baf435"
+  }
+}
