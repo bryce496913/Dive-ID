@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+    "assetID": "illus:a08de5bf-b125-57ed-b5c6-07f2cf88f7e0:adult:lateral",
+    "scientificName": "Halichoeres melanochir",
+    "commonName": "Orangefin wrasse",
+    "master": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/native.png",
+    "nativeSHA256": "f2068c08564b007be605ea7494a7a951222cacd1d7a1da6c07ad1296ece79b6e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review pelvic saturation against yellow translation and scale pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/generation.json",
+    "generationSHA256": "42c0ec0c79f3eb8dd936a784495981b3807b503f74f64f6b436ea83e9fa0ed7e",
+    "origin": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/generation.json",
+    "originSHA256": "42c0ec0c79f3eb8dd936a784495981b3807b503f74f64f6b436ea83e9fa0ed7e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "beee6064a6f3dcddff17214e1cb159c2d29c3b66816141b57c99f8255cf88b78",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      2048,
+      768
+    ],
+    "pad": 101
+  },
+  "width": 1024,
+  "height": 438,
+  "path": "display/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0-illus-adult-lateral-r1.webp",
+  "bytes": 91680,
+  "format": "webp",
+  "sha256": "ec28f70cb2c0124cd8c4af2bca538b91859600a3eb7f284a1863c5ab671a453d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          58,
+          55,
+          978,
+          392
+        ],
+        "margins": [
+          58,
+          55,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8984375,
+          0.769406392694064
+        ],
+        "centerOffset": [
+          6.0,
+          4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          59,
+          964,
+          376
+        ],
+        "margins": [
+          60,
+          59,
+          60,
+          62
+        ],
+        "occupancy": [
+          0.8828125,
+          0.723744292237443
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          61,
+          60,
+          963,
+          375
+        ],
+        "margins": [
+          61,
+          60,
+          61,
+          63
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7191780821917808
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 28,
+    "outsideLargest": 242,
+    "enclosedTransparent": 1668,
+    "faint": 3811,
+    "possibleMatte": 1401
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3467,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:40:51.964563+00:00"
+}

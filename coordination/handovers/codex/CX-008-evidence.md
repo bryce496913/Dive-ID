@@ -191,3 +191,7 @@ Added joculator and tibicen. Check blue crescent and white mark shape. 42 tests 
 ## CX-008 · 035,036 follow-up
 
 Added meredithi and two Bodianus. Check collar, spot sizes and diagonal band. 42 tests and Debug inventory passed. Continue at 037.
+
+## CX-008 · 037,040 follow-up
+
+Added Spanish hogfish and H. melanochir. Check fin hue and flank transitions. 038–039 held for phase and anatomy. 42 tests and Debug inventory passed. Continue at 041.

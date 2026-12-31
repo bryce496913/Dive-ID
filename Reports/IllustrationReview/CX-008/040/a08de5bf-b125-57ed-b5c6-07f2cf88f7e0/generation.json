@@ -1,0 +1,90 @@
+{
+  "speciesId": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6929",
+    "inaturalist:photo:397594538"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHalichoeres melanochir (Orangefin wrasse), a08de5bf-b125-57ed-b5c6-07f2cf88f7e0. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 18 cm total length. Recorded at depths of 5–25 m.\n\nG — Biology\nAdult. Slender oval wrasse with pointed pale grey snout and small terminal lips. Muted grey olive back with rows of fine dark scale marks fading to cream slightly pink underside. One clear oval black spot at base of translucent pectoral against pale golden wash. Short visible golden orange pelvic. Low continuous grey dorsal, pale anal, muted yellow fan tail with dusky root. torpedo. Orange pelvic fins\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a938bb3841266737589bcd479827d5d5d9a93e1e52efc459f3c65e95dbdb2e1b",
+  "appearanceSHA256": "0197552a2f926c47a2e044c6bb291a7cf392e1cb2b00614ef69d263e3f319d66",
+  "identitySHA256": "a0ea85f80cf212c841abfedfb15b070aa51f77936dab24b04bbd969570aec4d5",
+  "promptSHA256": "a171d3ef95533ea01926a8ff01a7cdc6cd0d1a97f8ac419e508c606476f01609",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "labroid",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    },
+    "speciesId": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+    "scientificName": "Halichoeres melanochir",
+    "commonName": "Orangefin wrasse",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6929",
+      "inaturalist:photo:397594538"
+    ],
+    "priorHold": "Black axil visible but pelvic fins concealed. Need evidence for orange pelvic trait. inaturalist:photo:397594538",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6929",
+        "lineSHA256": "9b3a3b9b22352263d1ed331dd2fbbfece16d95a18f58a84fe0b1b6aa2352127d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Halichoeres melanochir, es:Halichoeres melanochir, it:Halichoeres melanochir",
+        "lineSHA256": "b5249f040fb13c4c24178df2a5312e00251e314248a98b0b18b46b871b247962"
+      }
+    ],
+    "diagnostics": "Adult. Slender oval wrasse with pointed pale grey snout and small terminal lips. Muted grey olive back with rows of fine dark scale marks fading to cream slightly pink underside. One clear oval black spot at base of translucent pectoral against pale golden wash. Short visible golden orange pelvic. Low continuous grey dorsal, pale anal, muted yellow fan tail with dusky root. torpedo. Orange pelvic fins",
+    "reviewEvidence": "Foreground fish shows dark scale centres and single black axil. FishBase 6929 explicitly supports orange pelvic as exported. Translations suggest yellow so use warm golden orange and review hue."
+  },
+  "photo": "archive/legacy-species-images/Images/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0-inat-397594538.jpg",
+  "photoSHA256": "ece7f72c2a9010da4cc937082352c446c7c86c6127ec1f31ec4653192900012f",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/native.png",
+    "sha256": "f2068c08564b007be605ea7494a7a951222cacd1d7a1da6c07ad1296ece79b6e"
+  }
+}
