@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2e3b85f7-7393-50ee-aac3-fdfcaaaffd33",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2e3b85f7-7393-50ee-aac3-fdfcaaaffd33",
+    "assetID": "illus:2e3b85f7-7393-50ee-aac3-fdfcaaaffd33:adult:lateral",
+    "scientificName": "Ostorhinchus apogonoides",
+    "commonName": "Short-tooth cardinal",
+    "master": "Reports/IllustrationReview/CX-008/003/2e3b85f7-7393-50ee-aac3-fdfcaaaffd33/native.png",
+    "nativeSHA256": "ff4c48765be48ffd553a56fc1cabe9f7f23b9dce943fca2f2573685f4fa53ba7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check maturity, blue line extent and dorsal markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/2e3b85f7-7393-50ee-aac3-fdfcaaaffd33/generation.json",
+    "generationSHA256": "72e08400265b478a6a26d9c5a2eb484ef45ff0ed561b6b80e2461ca3ab5daf8b",
+    "origin": "Reports/IllustrationReview/CX-008/003/2e3b85f7-7393-50ee-aac3-fdfcaaaffd33/generation.json",
+    "originSHA256": "72e08400265b478a6a26d9c5a2eb484ef45ff0ed561b6b80e2461ca3ab5daf8b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3a77da69dddec19bb5c861c485ad7180e1b8e3732cc83f35129d88eac72ba5ae",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      5,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/2e3b85f7-7393-50ee-aac3-fdfcaaaffd33-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11788,
+  "format": "webp",
+  "sha256": "894819fbbc94ec34ced7c1731431288c45e9abb844eb405d41214c61deadba63",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          243,
+          127
+        ],
+        "margins": [
+          18,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          14,
+          241,
+          124
+        ],
+        "margins": [
+          20,
+          14,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          240,
+          123
+        ],
+        "margins": [
+          20,
+          15,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 183,
+    "enclosedTransparent": 451,
+    "faint": 921,
+    "possibleMatte": 295
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.0479,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:10:03.563372+00:00"
+}

@@ -307,3 +307,7 @@ Pervagor spilosoma and Pontinus furcirhinus r2. Check spine ordinal and catalog 
 ## CX-008 · 085,097 follow-up
 
 Scorpaenodes guamensis and Sargocentron marisrubri r2. Check dorsal count and upper cheek spur. Sheets, 42 tests and Debug passed. Rechecked through 104. Next 002 Apogonichthyoides taeniatus.
+
+## CX-008 · 003 follow-up
+
+002 tail and identity conflicts remain. Added Ostorhinchus apogonoides using lower phenotype and FishBase 10294. Check maturity and blue facial marks. Sheets, 42 tests and Debug passed. Next 004 Pristiapogon kallopterus, compare 5758 and key 1311 for snout stripe and tail spot.
