@@ -99,3 +99,7 @@ Added Saurida nebulosa and Synodus dermatogenys in 101 and Canthigaster rostrata
 ## Batches 002 and 003 · cardinalfishes
 
 Added C. macrodon and A. imberbis, then F. lateralis, O. aureus and O. fasciatus. Macrodon r2 reduces tooth exaggeration but only seven clear stripes are visible versus eight reported. Require further review. Verify imberbis tail flecks, lateralis dorsal pigment, aureus jaw shape and fasciatus pelvic rays. Batch 101 S. dermatogenys r2 restores the missing pelvic fin. Both first versions retained. Continue at 004.
+
+## CX-008 · 004 and 005 follow-up
+
+Added three cardinalfishes, Brachygenys chrysargyrea and Diagramma pictum. B. chrysargyrea r2 still has four clear lines versus five reported. Retain both versions for correction. Review head stripes, spot positions and adult sweetlips markings. Continue with 006. All 42 tests and Debug inventory passed.

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "20534d3f-c1b8-5654-8fb8-c233e035a783",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "20534d3f-c1b8-5654-8fb8-c233e035a783",
+    "assetID": "illus:20534d3f-c1b8-5654-8fb8-c233e035a783:adult:lateral",
+    "scientificName": "Diagramma pictum",
+    "commonName": "Painted sweetlips",
+    "master": "Reports/IllustrationReview/CX-008/005/20534d3f-c1b8-5654-8fb8-c233e035a783/native.png",
+    "nativeSHA256": "f6cd5b1fc78bc40e43f42825dfb167be51848c5c140814fba8c2d42ca4572535",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify lip thickness and orange intensity, spot regularity and head markings for adult phase."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/20534d3f-c1b8-5654-8fb8-c233e035a783/generation.json",
+    "generationSHA256": "fc2fa58ed0301c1ec2706a5ea06c2d75038ab1b0b1ae3cfb7f287b1fb38a2e53",
+    "origin": "Reports/IllustrationReview/CX-008/005/20534d3f-c1b8-5654-8fb8-c233e035a783/generation.json",
+    "originSHA256": "fc2fa58ed0301c1ec2706a5ea06c2d75038ab1b0b1ae3cfb7f287b1fb38a2e53"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "81ad27396240c0ff6d9340fe06651f6d1d6ae667bec64989eb6c8626b989abf9",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/20534d3f-c1b8-5654-8fb8-c233e035a783-illus-adult-lateral-r1.webp",
+  "bytes": 152418,
+  "format": "webp",
+  "sha256": "1fa3da58b54689d53667ae821e7615b296cd999af229c7cdfda2e8004c99f3e7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          509
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          46
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8342342342342343
+        ],
+        "centerOffset": [
+          -3.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          55,
+          969,
+          498
+        ],
+        "margins": [
+          70,
+          55,
+          55,
+          57
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.7981981981981981
+        ],
+        "centerOffset": [
+          7.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          71,
+          56,
+          969,
+          497
+        ],
+        "margins": [
+          71,
+          56,
+          55,
+          58
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7945945945945946
+        ],
+        "centerOffset": [
+          8.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 301,
+    "outsideLargest": 1139,
+    "enclosedTransparent": 2171,
+    "faint": 6987,
+    "possibleMatte": 3753
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8857,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:31:18.547581+00:00"
+}
