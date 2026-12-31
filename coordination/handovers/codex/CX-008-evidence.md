@@ -255,3 +255,7 @@ C. aurocingulus and F. aureus. Check spot regularity, dorsal spines and transluc
 ## CX-008 · 069,070 follow-up
 
 Ornate goby and P. hipoliti. Check snout and flank markings. Sheets, 42 tests and Debug passed. Next 071 Stonogobiops.
+
+## CX-008 · 071 follow-up
+
+Black-ray goby and Dracula goby r2 with separated red lines. Check filament and bar widths. Sheets, 42 tests and Debug passed. Next 072 V. puellaris.

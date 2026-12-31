@@ -1,0 +1,88 @@
+{
+  "speciesId": "22f85424-297a-5eaf-9ac5-e25cbdc86d14",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4308",
+    "inaturalist:photo:723065916"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nStonogobiops dracula (Dracula shrimp-goby), 22f85424-297a-5eaf-9ac5-e25cbdc86d14. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Indian Ocean. Reaches about 7 cm total length. Recorded at depths of 15–37 m.\n\nG — Biology\nAdult. Small white shrimp goby, high eye, small upturned mouth, light yellow snout and crown. Broad near-black oblique bands across pale body, including a sloping dark band behind eye, with much thinner orange-red lines between the black bands. Two separate whitish dorsal fins without long filament, white anal and pale nearly truncate caudal with soft corners. compressed. torpedo. truncate. superior mouth. Yellow head. Dorsal fin: 7 spines, 10 soft rays. Anal fin: 1 spines, 9 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "23cec1b104f11ae3a19e5c6282d59ec6dbe1a132b84b3c165be8fff132ae9af6",
+  "appearanceSHA256": "3e8f4a64bea730cf4f49dbe174943c76e6928abfd55548dfe87a2caef780dac6",
+  "identitySHA256": "9503802ed7101eca57cad8cadc29c8fcaf52c7d60d3e5c0474955fc82afc3838",
+  "promptSHA256": "2897bee7fdb714a6d6a928801aaa1fc16d634cf775b0888b7ec7a9b5f2cd92c8",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "22f85424-297a-5eaf-9ac5-e25cbdc86d14",
+    "scientificName": "Stonogobiops dracula",
+    "commonName": "Dracula shrimp-goby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4308",
+      "inaturalist:photo:723065916"
+    ],
+    "priorHold": "Blue cast masks red banding and sand hides tail. inaturalist:photo:723065916",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:439",
+        "lineSHA256": "54aeac6e334d83a59d490bcbe0138c492ee7202471e3af73ab3e2c0b968244fe"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4308",
+        "lineSHA256": "f62a53111fc70ae097a3dac4eb9353194ccb713d87f8aa3525109045e5381317"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Stonogobiops dracula",
+        "lineSHA256": "7d8c478697027e737fccf7688d4cc272c306e51c0070f7b58dbbfe39225c3bc9"
+      }
+    ],
+    "diagnostics": "Adult. Small white shrimp goby, high eye, small upturned mouth, light yellow snout and crown. Broad near-black oblique bands across pale body, including a sloping dark band behind eye, with much thinner orange-red lines between the black bands. Two separate whitish dorsal fins without long filament, white anal and pale nearly truncate caudal with soft corners. compressed. torpedo. truncate. superior mouth. Yellow head. Dorsal fin: 7 spines, 10 soft rays. Anal fin: 1 spines, 9 soft rays",
+    "reviewEvidence": "Photo 723065916 shows yellow snout, dark oblique bands and very pale ground. Key 439 and FishBase 4308 resolve fine red contrast bands hidden by blue cast and white median fins. Check stripe arrangement and tail shape."
+  },
+  "photo": "archive/legacy-species-images/Images/22f85424-297a-5eaf-9ac5-e25cbdc86d14-inat-723065916.jpg",
+  "photoSHA256": "4603af441a75cc3560e04c2fa3c4cea6713bf358c539788852f905d04b94e03e"
+}
