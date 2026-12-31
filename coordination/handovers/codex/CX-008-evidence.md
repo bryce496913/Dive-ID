@@ -299,3 +299,7 @@ Myripristis violacea r2 with lighter scale margins. Sheets, 42 tests and Debug p
 ## CX-008 · 086,089 follow-up
 
 Holothuria tubulosa relaxed pose and Aluterus monoceros r2 restored pectoral. Check feet, spots and margins. Sheets, 42 tests and Debug passed. Next 090 Pervagor spilosoma.
+
+## CX-008 · 090,096 follow-up
+
+Pervagor spilosoma and Pontinus furcirhinus r2. Check spine ordinal and catalog spelling. Sheets, 42 tests and Debug passed. Next 097 Scorpaenodes guamensis.

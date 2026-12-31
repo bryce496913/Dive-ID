@@ -1,0 +1,92 @@
+{
+  "speciesId": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4373",
+    "inaturalist:photo:249046108"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPervagor spilosoma (Fantail filefish), 5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Monacanthidae (filefishes), recorded from the Pacific Ocean. Reaches about 18 cm total length. Recorded at depths of 6–730 m.\n\nG — Biology\nAdult. Deep oval compressed filefish with pointed snout, white lips, grey face and belly, warm yellow-white middle, rusty forehead and high amber eye. Very dense tiny separate dark brown freckles over entire flank extending onto cheeks and peduncle. Red orange truncate tail fan with darker red radial lines and dusky border. Single swept back dorsal spine, low translucent grey finely lined posterior dorsal and anal. Small visible pectoral behind gill slit. compressed. truncate. terminal mouth. Dorsal fin: 1 spines, 36–39 soft rays. Anal fin: 32–36 soft rays. Red tail\nCompare against compare spine posture. Prevent upright trigger assumed and duplicate trigger. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "8fc4e74a93c0c350fc6b3aba88889522efc46c980984f6b064757abcb531d3ae",
+  "appearanceSHA256": "d469cb9b8a191645ee432efcd43a3a1286340074a22b3ab5b7eca804878ed003",
+  "identitySHA256": "e7287f3c53b7044cc871d99d878ed1be59f5cd05809c8c448ee2e5138d29b9f2",
+  "promptSHA256": "259283fc76daf93968bae017f30cc8fb14186b17899ae6c68492ff3a6889dcb0",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "trigger",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "trigger",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "trigger"
+    },
+    "speciesId": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+    "scientificName": "Pervagor spilosoma",
+    "commonName": "Fantail filefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4373",
+      "inaturalist:photo:249046108"
+    ],
+    "priorHold": "Confirm red fan phase against dark folded caudal in observation. inaturalist:photo:249046108",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:451",
+        "lineSHA256": "899bba15162ab03a286216ab848e809be1b49b0fa5d82e5ec05a8585e549f23c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4373",
+        "lineSHA256": "f6119f9ed9b1f98a1ac73749e13b361b2bb89fc6440327fa12ac6cb49bd9df13"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pervagor spilosoma",
+        "lineSHA256": "a391f626c83780575e7cbf9e78f9031fafea56af647599c0624f4dae9e1dacaf"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval compressed filefish with pointed snout, white lips, grey face and belly, warm yellow-white middle, rusty forehead and high amber eye. Very dense tiny separate dark brown freckles over entire flank extending onto cheeks and peduncle. Red orange truncate tail fan with darker red radial lines and dusky border. Single swept back dorsal spine, low translucent grey finely lined posterior dorsal and anal. Small visible pectoral behind gill slit. compressed. truncate. terminal mouth. Dorsal fin: 1 spines, 36–39 soft rays. Anal fin: 32–36 soft rays. Red tail",
+    "reviewEvidence": "Archived adult shows pale lips, graded dense spots and dark red rays in folded fan. FishBase 4373 explicitly records red orange tail, key 451 brown spots. Use open fan; check caudal margin and phase."
+  },
+  "photo": "archive/legacy-species-images/Images/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09-inat-249046108.jpg",
+  "photoSHA256": "c2b8efdfa47e0cd124ad51f8437a0cfb0120caa68b8682e584a61f87fce4ba48",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/native.png",
+    "sha256": "365d06ca30b06f923bcc0e634abd1737fd57e0d064fb327470ae6162c4846aac"
+  }
+}

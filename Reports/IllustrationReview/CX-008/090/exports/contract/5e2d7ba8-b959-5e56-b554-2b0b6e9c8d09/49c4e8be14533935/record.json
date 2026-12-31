@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+    "assetID": "illus:5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09:adult:lateral",
+    "scientificName": "Pervagor spilosoma",
+    "commonName": "Fantail filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/native.png",
+    "nativeSHA256": "365d06ca30b06f923bcc0e634abd1737fd57e0d064fb327470ae6162c4846aac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spot spacing, tail saturation and spine position."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/generation.json",
+    "generationSHA256": "00a94ba958442a17499766eb3e10d7cf31b468eb32cc78541c236d41db5fba03",
+    "origin": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/generation.json",
+    "originSHA256": "00a94ba958442a17499766eb3e10d7cf31b468eb32cc78541c236d41db5fba03"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "49c4e8be14533935ca050739f21d753cffc16d60c0d8476583d0b1314375890b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      23,
+      1736,
+      871
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13792,
+  "format": "webp",
+  "sha256": "79c1a9ad71c8a59d995aeadd4ea109782996fbc8851d6726ed3bce28a16be67b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          243,
+          125
+        ],
+        "margins": [
+          18,
+          12,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8248175182481752
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          14,
+          241,
+          123
+        ],
+        "margins": [
+          20,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7956204379562044
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          15,
+          240,
+          122
+        ],
+        "margins": [
+          21,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.85546875,
+          0.781021897810219
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 5,
+    "enclosedTransparent": 463,
+    "faint": 640,
+    "possibleMatte": 169
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3786,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:00:34.806548+00:00"
+}
