@@ -175,3 +175,7 @@ Added falcula and flavocoronatus. Review dorsal wedge positions and yellow crown
 ## CX-008 · 031 follow-up
 
 Added mitratus and plebeius. Review saddle depth, dorsal count and blue patch size. 42 tests and Debug inventory passed. Continue at 032.
+
+## CX-008 · 032 follow-up
+
+Added zanzibarensis and zoster. Review spot size and central band. 42 tests and Debug inventory passed. Continue at 033.

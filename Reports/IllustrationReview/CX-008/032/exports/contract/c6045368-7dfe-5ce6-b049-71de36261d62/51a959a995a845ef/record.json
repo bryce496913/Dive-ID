@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c6045368-7dfe-5ce6-b049-71de36261d62",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c6045368-7dfe-5ce6-b049-71de36261d62",
+    "assetID": "illus:c6045368-7dfe-5ce6-b049-71de36261d62:adult:lateral",
+    "scientificName": "Hemitaurichthys zoster",
+    "commonName": "Brown-and-white butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/c6045368-7dfe-5ce6-b049-71de36261d62/native.png",
+    "nativeSHA256": "dc612246bd9595564fec75d52f27a9d6655697202b3f0052c4f086c13724dd1e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check central band against dorsal and pelvic colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/c6045368-7dfe-5ce6-b049-71de36261d62/generation.json",
+    "generationSHA256": "2704a7066e0d06bc0fe16939d6a0f6752301e18e6246f5b1346f7eefef1332a5",
+    "origin": "Reports/IllustrationReview/CX-008/032/c6045368-7dfe-5ce6-b049-71de36261d62/generation.json",
+    "originSHA256": "2704a7066e0d06bc0fe16939d6a0f6752301e18e6246f5b1346f7eefef1332a5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "51a959a995a845ef3b4b96f80409031be02c8dbf9f4850df69ebd6046c0ec4a2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1500,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/c6045368-7dfe-5ce6-b049-71de36261d62-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13632,
+  "format": "webp",
+  "sha256": "53a2a64dbb5243115ee2b4584a767789ef8dd1dae182114a3d210b531a4f9fc5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          29,
+          12,
+          245,
+          165
+        ],
+        "margins": [
+          29,
+          12,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.84375,
+          0.8547486033519553
+        ],
+        "centerOffset": [
+          9.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          31,
+          14,
+          243,
+          163
+        ],
+        "margins": [
+          31,
+          14,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.828125,
+          0.8324022346368715
+        ],
+        "centerOffset": [
+          9.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          32,
+          15,
+          242,
+          162
+        ],
+        "margins": [
+          32,
+          15,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.8203125,
+          0.8212290502793296
+        ],
+        "centerOffset": [
+          9.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 9,
+    "enclosedTransparent": 489,
+    "faint": 783,
+    "possibleMatte": 290
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7324,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:27:26.709719+00:00"
+}
