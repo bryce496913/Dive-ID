@@ -239,3 +239,7 @@ Goldband fusilier and harlequin bass. Check fin profiles. Sheets, 42 tests and D
 ## CX-008 · 061 follow-up
 
 M. oualanensis captured. Check pelvic visibility and pectoral marks. Sheets, 42 tests and Debug passed. 062 lacks intact profiles. Next 063 A. steinitzi.
+
+## CX-008 · 063 follow-up
+
+A. steinitzi r3 now five bars. Check first bar position and dorsal clearance. Sheets, 42 tests and Debug passed. Next 064 A. wheeleri.
