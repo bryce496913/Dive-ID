@@ -1,0 +1,99 @@
+{
+  "speciesId": "3041edc4-3a72-5ade-8f8a-7bc58b966f68",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5835",
+    "inaturalist:photo:740889887"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParacirrhites arcatus (Arc-eye hawkfish), 3041edc4-3a72-5ade-8f8a-7bc58b966f68. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Cirrhitidae (hawkfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 20 cm total length. Recorded at depths of 0–91 m.\n\nG — Biology\nAdult. Stout rusty brown arc-eye hawkfish. Blunt face and large high eye. Distinct bright orange horseshoe arc sweeping behind eye with black and fine pale blue borders. Three short orange marks alternating with bluish grey at lower gill cover. One narrow cream white stripe restricted to rear half of flank extending to base of dusky square tail. Continuous dorsal with small cirri on spine tips. Sturdy pectoral with thick separate lower rays. compressed. torpedo. Dorsal fin: 10 spines, 11 soft rays. Anal fin: 3 spines, 6 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d20224bde5d197ba7774412ff9e64f217872c50b86e5c40cca2dcd61457c2c82",
+  "appearanceSHA256": "c3e466747c84ed674b12b878d0184e37282088cf033cc0adb67de787af0c5fc9",
+  "identitySHA256": "761cdfe1992608b2f8f91603a8bd1f483c30d5002b51e6a8b8544ef33a2f7e0a",
+  "promptSHA256": "230d68d70516561adc4b36afb22bc8903424417e1d3281246d4abd7f489898c6",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "3041edc4-3a72-5ade-8f8a-7bc58b966f68",
+    "scientificName": "Paracirrhites arcatus",
+    "commonName": "Arc-eye hawkfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5835",
+      "inaturalist:photo:740889887"
+    ],
+    "priorHold": "Coral hides tail and interrupts lateral stripe. inaturalist:photo:740889887",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:787",
+        "lineSHA256": "08572e1e789d1b35e1d136e22b5acb10cdf9b14dbdca8b18c0624c4d58d97e15"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5835",
+        "lineSHA256": "cde03ff103654c835bc660363013691b0bf007006036e210ad804a2a75ce91d8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Arc-eye hawkfish",
+        "lineSHA256": "e7bbbe374a56794aa6a0da6eddae980efb11660cf61e37ed1dd98bd6cacdc68e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Monokel-Korallenwächter",
+        "lineSHA256": "abe0300162a56859cd2168321d8a2fbdceaf670b43967c85b38d0cbaadd89af3"
+      }
+    ],
+    "diagnostics": "Adult. Stout rusty brown arc-eye hawkfish. Blunt face and large high eye. Distinct bright orange horseshoe arc sweeping behind eye with black and fine pale blue borders. Three short orange marks alternating with bluish grey at lower gill cover. One narrow cream white stripe restricted to rear half of flank extending to base of dusky square tail. Continuous dorsal with small cirri on spine tips. Sturdy pectoral with thick separate lower rays. compressed. torpedo. Dorsal fin: 10 spines, 11 soft rays. Anal fin: 3 spines, 6 soft rays",
+    "reviewEvidence": "Photo 740889887 resolves outlined arc, orange gill bars and white stripe visible on both sides of coral. Article supports square tail and one pale line. Key 787 supports three bars, FishBase 5835 brown phase. Check stripe endpoints."
+  },
+  "photo": "archive/legacy-species-images/Images/3041edc4-3a72-5ade-8f8a-7bc58b966f68-inat-740889887.jpg",
+  "photoSHA256": "8be88a084b8e0f55591498d2bcaf931375d73529c4a3540bce776e7e80db8833",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/081/3041edc4-3a72-5ade-8f8a-7bc58b966f68/native.png",
+    "sha256": "933049b635334b0bc1f2b500b6df5e61a7e8f13f8704f5ad7f72327bc2663865"
+  }
+}

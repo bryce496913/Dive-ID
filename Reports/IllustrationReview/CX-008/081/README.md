@@ -27,9 +27,11 @@ Cirrhitus rivulatus | — | — | Reconcile changed identity or appearance. Dist
 Cristacirrhitus punctatus | — | — | Mottling merges with substrate. Need full fin margins. inaturalist:photo:15713081
 Cyprinocirrhites polyactis | — | — | Head only emerging from coral. Verify lunate tail. inaturalist:photo:341078324
 Oxycirrhites typus | — | — | Excellent face but cropped posterior. Need full lattice and tail. inaturalist:photo:32674967
-Paracirrhites arcatus | — | — | Coral hides tail and interrupts lateral stripe. inaturalist:photo:740889887
+[Paracirrhites arcatus](3041edc4-3a72-5ade-8f8a-7bc58b966f68/) | 2 | [master](3041edc4-3a72-5ade-8f8a-7bc58b966f68/r2/native.png) · [display](exports/contract/3041edc4-3a72-5ade-8f8a-7bc58b966f68/9e3da52fdaf763f6/display/3041edc4-3a72-5ade-8f8a-7bc58b966f68-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/3041edc4-3a72-5ade-8f8a-7bc58b966f68/ca4d2a50e7ff08e6/thumbnails/3041edc4-3a72-5ade-8f8a-7bc58b966f68-illus-adult-lateral-r2-thumb.webp) | display strict margins, thumbnail strict margins · Recheck reduced arc edging, gill bar angles and dorsal count.
 [Paracirrhites forsteri](03c6c932-4ad2-5848-a410-0872b8c83d65/) | 1 | [master](03c6c932-4ad2-5848-a410-0872b8c83d65/native.png) · [display](exports/contract/03c6c932-4ad2-5848-a410-0872b8c83d65/115d0646ee1bb8ef/display/03c6c932-4ad2-5848-a410-0872b8c83d65-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/03c6c932-4ad2-5848-a410-0872b8c83d65/13fac1a41c14ec10/thumbnails/03c6c932-4ad2-5848-a410-0872b8c83d65-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Dorsal tufts unresolved. Verify spot regularity and extent of yellow underside.
 Paracirrhites hemistictus | — | — | Coral masks caudal fin and pectoral origin. Need intact stripe endpoint. inaturalist:photo:740890722
 Coryphaena hippurus | — | — | Small barred juvenile with large yellow pelvic fins. Verify adult forehead and dorsal. inaturalist:photo:351547082
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

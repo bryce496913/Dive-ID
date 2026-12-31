@@ -283,3 +283,7 @@ Black jack and bigeye trevally r2. Check brow, eye size and dorsal tips. Sheets,
 ## CX-008 · 080 follow-up
 
 T. ovatus r2 corrected dorsal and pelvic. Recheck spot spacing. Sheets, 42 tests and Debug passed. Next 081 P. arcatus.
+
+## CX-008 · 081 follow-up
+
+Arc-eye hawkfish r2. Recheck arc edging and gill bars. Sheets, 42 tests and Debug passed. Next 082 C. reticulatus.
