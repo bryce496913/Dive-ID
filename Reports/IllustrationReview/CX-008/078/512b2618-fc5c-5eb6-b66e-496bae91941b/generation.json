@@ -1,0 +1,101 @@
+{
+  "speciesId": "512b2618-fc5c-5eb6-b66e-496bae91941b",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1936",
+    "inaturalist:photo:343986484"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCaranx lugubris (Black jack), 512b2618-fc5c-5eb6-b66e-496bae91941b. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Carangidae (jacks and pompanos), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 100 cm total length. Recorded at depths of 12–354 m.\n\nG — Biology\nAdult. Powerful deep compressed black jack. Steep arched forehead with slight concavity near snout, projecting lower jaw, substantial dark eye. Smoky charcoal olive grey flank, lighter grey belly. Single black spot at upper gill edge. Long sickle pectoral, short low spiny dorsal then sweeping pointed taller second dorsal lobe tapering into low rays, matching anal. Blackish fins. Row of dark scutes on narrow peduncle leading to deeply forked dark tail. compressed. torpedo. Dorsal fin: 9 spines, 20–22 soft rays. Anal fin: 3 spines, 16–19 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "2228971c82f0cafa6620bab8de606a41e791753b932b718a6fdd4721e3399b90",
+  "appearanceSHA256": "cfe5bee46deacaa1d0c6364637a4ef1be367b91bb7e74ac4958740e398f01d8a",
+  "identitySHA256": "ba8044c5d4d4e0232173711bfb1efd39fbe9dfd698a39ffa98f047a73a89e70b",
+  "promptSHA256": "8a73363996aec709da9bfde0a7190d21ebaf8c30e86dd191d77089af24e03b04",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "512b2618-fc5c-5eb6-b66e-496bae91941b",
+    "scientificName": "Caranx lugubris",
+    "commonName": "Black jack",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1936",
+      "inaturalist:photo:343986484"
+    ],
+    "priorHold": "Blue water obscures true pigmentation and overlapping tail. inaturalist:photo:343986484",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:259,1027",
+        "lineSHA256": "50c1216a1a16e5a84188c6676d70a86598630e9380052510d672fd87f35a448d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1936",
+        "lineSHA256": "a490786a7823a69120c5c276307a57c0ae74d39f1a79e7d4fe80f98e3d8a36e0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Caranx lugubris",
+        "lineSHA256": "b84f63d786d5b3e75d116f6ee414bd5ee716efc9ca196ab36dbc5edb49ee9545"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Caranx lugubris, fr:Caranx lugubris, es:Caranx lugubris",
+        "lineSHA256": "10d0a853a994aa4ac6fc4bd0b38f87302a1421cfbbc55c949305153f4ad8b9c5"
+      }
+    ],
+    "diagnostics": "Adult. Powerful deep compressed black jack. Steep arched forehead with slight concavity near snout, projecting lower jaw, substantial dark eye. Smoky charcoal olive grey flank, lighter grey belly. Single black spot at upper gill edge. Long sickle pectoral, short low spiny dorsal then sweeping pointed taller second dorsal lobe tapering into low rays, matching anal. Blackish fins. Row of dark scutes on narrow peduncle leading to deeply forked dark tail. compressed. torpedo. Dorsal fin: 9 spines, 20–22 soft rays. Anal fin: 3 spines, 16–19 soft rays",
+    "reviewEvidence": "Archive 343986484 shows steep brow and long tapered lobes despite blue cast. FishBase 1936 and Keys 259 and 1027 resolve dark fins and grey belly, translated accounts corroborate fork and article gives gill spot. Check adult tone."
+  },
+  "photo": "archive/legacy-species-images/Images/512b2618-fc5c-5eb6-b66e-496bae91941b-inat-343986484.jpg",
+  "photoSHA256": "8b5d2ef3d6f40acc3bebab6199aaeb77351c90ecffc6fccc600641ab3ac0ef58",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/078/512b2618-fc5c-5eb6-b66e-496bae91941b/native.png",
+    "sha256": "b60784f2e4aab3da2e7b983555d89857e3aae364cf7c5cbd8ca317f2ed565ac2"
+  }
+}

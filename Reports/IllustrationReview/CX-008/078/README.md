@@ -29,7 +29,7 @@ Caranx heberi | — | — | Distant fish lack resolved black fin tips. Check Atl
 Caranx hippos | — | — | Hand conceals pectoral marking. Verify separation from longfin crevalle. inaturalist:photo:92378422
 [Caranx ignobilis](96b944d1-9f04-5d6f-ac63-44be3340f4a2/) | 1 | [master](96b944d1-9f04-5d6f-ac63-44be3340f4a2/native.png) · [display](exports/contract/96b944d1-9f04-5d6f-ac63-44be3340f4a2/0d83d6d859a22525/display/96b944d1-9f04-5d6f-ac63-44be3340f4a2-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/96b944d1-9f04-5d6f-ac63-44be3340f4a2/58d4369b9f896e0b/thumbnails/96b944d1-9f04-5d6f-ac63-44be3340f4a2-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check unresolved pelvic fins, prominent scutes and vertical sheen against adult photo.
 Caranx latus | — | — | Mixed catch hides fin margins and caudal tips. Verify eye size and tail. inaturalist:photo:711825277
-Caranx lugubris | — | — | Blue water obscures true pigmentation and overlapping tail. inaturalist:photo:343986484
+[Caranx lugubris](512b2618-fc5c-5eb6-b66e-496bae91941b/) | 1 | [master](512b2618-fc5c-5eb6-b66e-496bae91941b/native.png) · [display](exports/contract/512b2618-fc5c-5eb6-b66e-496bae91941b/2e829a65a88b7a3f/display/512b2618-fc5c-5eb6-b66e-496bae91941b-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/512b2618-fc5c-5eb6-b66e-496bae91941b/88e0cf44ab0f9358/thumbnails/512b2618-fc5c-5eb6-b66e-496bae91941b-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check brow shape, dorsal height and anal clearance.
 Caranx melampygus | — | — | Reconcile changed identity or appearance. Distant reef lacks clear subject. Truncate tail record needs review. inaturalist:photo:178876300
 
 [Margin and encoding flags](issues.jpg)

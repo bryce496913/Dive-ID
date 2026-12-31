@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "512b2618-fc5c-5eb6-b66e-496bae91941b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "512b2618-fc5c-5eb6-b66e-496bae91941b",
+    "assetID": "illus:512b2618-fc5c-5eb6-b66e-496bae91941b:adult:lateral",
+    "scientificName": "Caranx lugubris",
+    "commonName": "Black jack",
+    "master": "Reports/IllustrationReview/CX-008/078/512b2618-fc5c-5eb6-b66e-496bae91941b/native.png",
+    "nativeSHA256": "b60784f2e4aab3da2e7b983555d89857e3aae364cf7c5cbd8ca317f2ed565ac2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check brow shape, dorsal height and anal clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/078/512b2618-fc5c-5eb6-b66e-496bae91941b/generation.json",
+    "generationSHA256": "4e1b2c6e6cbc1dc73425eb3edad84edfb59ad651eacde265800ec791306c1485",
+    "origin": "Reports/IllustrationReview/CX-008/078/512b2618-fc5c-5eb6-b66e-496bae91941b/generation.json",
+    "originSHA256": "4e1b2c6e6cbc1dc73425eb3edad84edfb59ad651eacde265800ec791306c1485"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2e829a65a88b7a3fa8000aef25521993393643468820992ec34e4b30f3bfae43",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/512b2618-fc5c-5eb6-b66e-496bae91941b-illus-adult-lateral-r1.webp",
+  "bytes": 109936,
+  "format": "webp",
+  "sha256": "1ac59fcd007018a1aaba1729c83720ea9a9a349680d8760ef7da94ebc95689d6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          506
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351449275362319
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          47,
+          969,
+          498
+        ],
+        "margins": [
+          80,
+          47,
+          55,
+          54
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.8170289855072463
+        ],
+        "centerOffset": [
+          12.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          48,
+          968,
+          497
+        ],
+        "margins": [
+          80,
+          48,
+          56,
+          55
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8134057971014492
+        ],
+        "centerOffset": [
+          12.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 289,
+    "outsideLargest": 1631,
+    "enclosedTransparent": 2150,
+    "faint": 8916,
+    "possibleMatte": 6409
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.7318,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:42:42.575042+00:00"
+}

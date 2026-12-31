@@ -4,17 +4,17 @@
 
 [Coverage by batch, family, group and region](coverage.csv) · [Pilot acceptance](D-CX-05.json) · [Progress](../../../Data/SpeciesIllustrations/Progress/primary.csv)
 
-**848 of 4798 generated (17.67%). 3950 primary images remaining.**
+**850 of 4798 generated (17.72%). 3948 primary images remaining.**
 
 Separate from the illustration orders, 165 draft species await owner direction (CC-007I.1-R1). The full export contains 4963 species.
 
-20 accepted pilots in Debug. 828 new primary candidates, 828 Q90 pairs structurally validated. All 828 await human review. No production approvals or production integrations (0%).
+20 accepted pilots in Debug. 830 new primary candidates, 830 Q90 pairs structurally validated. All 830 await human review. No production approvals or production integrations (0%).
 
-848 have independent scientific and technical review holds. 3911 additional requests await description or photo evidence. Unassigned groups need anatomical classification. Approval counts refer to the current empty production inventory.
+850 have independent scientific and technical review holds. 3909 additional requests await description or photo evidence. Unassigned groups need anatomical classification. Approval counts refer to the current empty production inventory.
 
-Mean new attempts 1.13. New archived PNGs including revisions 1,841,371,830 bytes. Existing pilot masters 40,922,861 bytes. Selected new Q90 pairs 109,632,300 bytes, mean 132,406.
+Mean new attempts 1.13. New archived PNGs including revisions 1,847,038,492 bytes. Existing pilot masters 40,922,861 bytes. Selected new Q90 pairs 109,897,858 bytes, mean 132,407.
 
-Remaining estimate at this sample mix, excluding corrections and variants, 7.78 GB masters and 523.0 MB pairs.
+Remaining estimate at this sample mix, excluding corrections and variants, 7.77 GB masters and 522.7 MB pairs.
 
 Resolve outstanding holds.
 

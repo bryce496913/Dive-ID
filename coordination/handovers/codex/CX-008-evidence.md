@@ -275,3 +275,7 @@ N. bicolor and S. latus. Check colour and fin extensions. Sheets, 42 tests and D
 ## CX-008 · 077 follow-up
 
 B. undulatus r3 shows reduced spine size. Composite check confirms clear background. Verify stripe direction and scale. Sheets, 42 tests and Debug passed. Next 078 C. lugubris.
+
+## CX-008 · 078,079 follow-up
+
+Black jack and bigeye trevally r2. Check brow, eye size and dorsal tips. Sheets, 42 tests and Debug passed. Next 080 T. ovatus.
