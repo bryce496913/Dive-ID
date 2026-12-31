@@ -103,3 +103,7 @@ Added C. macrodon and A. imberbis, then F. lateralis, O. aureus and O. fasciatus
 ## CX-008 · 004 and 005 follow-up
 
 Added three cardinalfishes, Brachygenys chrysargyrea and Diagramma pictum. B. chrysargyrea r2 still has four clear lines versus five reported. Retain both versions for correction. Review head stripes, spot positions and adult sweetlips markings. Continue with 006. All 42 tests and Debug inventory passed.
+
+## CX-008 · 006 follow-up
+
+Five new candidates. Check cheek markings in both Haemulon, spot angles on O. chrysoptera, five flank stripes on P. chrysotaenia and pelvic clearance on P. gibbosus. All 42 tests and Debug inventory passed. Continue at 007.

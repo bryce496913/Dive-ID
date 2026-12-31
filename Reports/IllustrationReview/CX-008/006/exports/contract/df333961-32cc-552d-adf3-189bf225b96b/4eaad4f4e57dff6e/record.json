@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "df333961-32cc-552d-adf3-189bf225b96b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "df333961-32cc-552d-adf3-189bf225b96b",
+    "assetID": "illus:df333961-32cc-552d-adf3-189bf225b96b:adult:lateral",
+    "scientificName": "Haemulon steindachneri",
+    "commonName": "Chere-chere grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/native.png",
+    "nativeSHA256": "ee05228ada9813307f9bc3821dcdf379b16c05e16639b9e48c5f8d3eb3ed4814",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check placement of cheek spot, tail blotch size and dorsal ray count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/generation.json",
+    "generationSHA256": "f991b9b4e2a1b4583194c341311f902a799735fe4334c267d9ef95973030e7a5",
+    "origin": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/generation.json",
+    "originSHA256": "f991b9b4e2a1b4583194c341311f902a799735fe4334c267d9ef95973030e7a5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4eaad4f4e57dff6ef69cc06fc86c23623fb739146a04f5388e59ad179215f5ac",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      18,
+      1749,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/df333961-32cc-552d-adf3-189bf225b96b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12592,
+  "format": "webp",
+  "sha256": "b4574a5dfd36867388bad9b8e1cf937870104df781cb1c36c534872a2e4b8508",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          247,
+          127
+        ],
+        "margins": [
+          14,
+          10,
+          9,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.841726618705036
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          245,
+          125
+        ],
+        "margins": [
+          16,
+          12,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          244,
+          125
+        ],
+        "margins": [
+          17,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 20,
+    "enclosedTransparent": 469,
+    "faint": 730,
+    "possibleMatte": 171
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6085,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:14:52.827212+00:00"
+}

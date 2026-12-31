@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "df333961-32cc-552d-adf3-189bf225b96b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "df333961-32cc-552d-adf3-189bf225b96b",
+    "assetID": "illus:df333961-32cc-552d-adf3-189bf225b96b:adult:lateral",
+    "scientificName": "Haemulon steindachneri",
+    "commonName": "Chere-chere grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/native.png",
+    "nativeSHA256": "ee05228ada9813307f9bc3821dcdf379b16c05e16639b9e48c5f8d3eb3ed4814",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check placement of cheek spot, tail blotch size and dorsal ray count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/generation.json",
+    "generationSHA256": "f991b9b4e2a1b4583194c341311f902a799735fe4334c267d9ef95973030e7a5",
+    "origin": "Reports/IllustrationReview/CX-008/006/df333961-32cc-552d-adf3-189bf225b96b/generation.json",
+    "originSHA256": "f991b9b4e2a1b4583194c341311f902a799735fe4334c267d9ef95973030e7a5"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2f06d19615738961f9ac8b5e74ccc037f7fb4bc721b720a88520fe2a0fc95d7c",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      18,
+      1749,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/df333961-32cc-552d-adf3-189bf225b96b-illus-adult-lateral-r1.webp",
+  "bytes": 128102,
+  "format": "webp",
+  "sha256": "937158ebddd515161456f7c2504c0c3f457969d2270b6ef43bec93e7d5d1a9c7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          64,
+          46,
+          979,
+          502
+        ],
+        "margins": [
+          64,
+          46,
+          45,
+          53
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.8216216216216217
+        ],
+        "centerOffset": [
+          9.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          67,
+          47,
+          977,
+          499
+        ],
+        "margins": [
+          67,
+          47,
+          47,
+          56
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8144144144144144
+        ],
+        "centerOffset": [
+          10.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          49,
+          976,
+          498
+        ],
+        "margins": [
+          68,
+          49,
+          48,
+          57
+        ],
+        "occupancy": [
+          0.88671875,
+          0.809009009009009
+        ],
+        "centerOffset": [
+          10.0,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 54,
+    "outsideLargest": 158,
+    "enclosedTransparent": 1886,
+    "faint": 5843,
+    "possibleMatte": 1603
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.209,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:14:52.780437+00:00"
+}
