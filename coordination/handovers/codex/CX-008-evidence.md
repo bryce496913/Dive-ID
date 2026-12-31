@@ -107,3 +107,7 @@ Added three cardinalfishes, Brachygenys chrysargyrea and Diagramma pictum. B. ch
 ## CX-008 · 006 follow-up
 
 Five new candidates. Check cheek markings in both Haemulon, spot angles on O. chrysoptera, five flank stripes on P. chrysotaenia and pelvic clearance on P. gibbosus. All 42 tests and Debug inventory passed. Continue at 007.
+
+## CX-008 · 007 follow-up
+
+Four candidates added. Verify the possible extra ring at the tail base on P. polytaenia, lip proportions on P. sordidus, dorsal spots on P. argenteus and gill mark on P. stridens. All 42 tests and Debug inventory passed. Continue at 008.

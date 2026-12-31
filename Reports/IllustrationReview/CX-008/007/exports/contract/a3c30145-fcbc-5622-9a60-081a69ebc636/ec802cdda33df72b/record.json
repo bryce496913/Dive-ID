@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a3c30145-fcbc-5622-9a60-081a69ebc636",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a3c30145-fcbc-5622-9a60-081a69ebc636",
+    "assetID": "illus:a3c30145-fcbc-5622-9a60-081a69ebc636:adult:lateral",
+    "scientificName": "Pomadasys argenteus",
+    "commonName": "Silver grunt",
+    "master": "Reports/IllustrationReview/CX-008/007/a3c30145-fcbc-5622-9a60-081a69ebc636/native.png",
+    "nativeSHA256": "76d7b2786775c5c10192dc0c172d7aa74106d3a14514cc0e01c62d3d6363555d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify intact dorsal outline and spot count, purple gill margin and native clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/a3c30145-fcbc-5622-9a60-081a69ebc636/generation.json",
+    "generationSHA256": "3a8c007461e1bdb962e4550c1ac095af2b7a9d85fc1c1a55b08af5cf5b152974",
+    "origin": "Reports/IllustrationReview/CX-008/007/a3c30145-fcbc-5622-9a60-081a69ebc636/generation.json",
+    "originSHA256": "3a8c007461e1bdb962e4550c1ac095af2b7a9d85fc1c1a55b08af5cf5b152974"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ec802cdda33df72b25a1798e967556c162a94ab9abb88140a87d334bf75124b0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1744,
+      863
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 553,
+  "path": "display/a3c30145-fcbc-5622-9a60-081a69ebc636-illus-adult-lateral-r1.webp",
+  "bytes": 144292,
+  "format": "webp",
+  "sha256": "8bf3fe0d770cfa61a8b89ab64bd6efd8127338bb6ef39294faa6efd0ff2a7b02",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          65,
+          46,
+          974,
+          507
+        ],
+        "margins": [
+          65,
+          46,
+          50,
+          46
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.833634719710669
+        ],
+        "centerOffset": [
+          7.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          67,
+          51,
+          966,
+          504
+        ],
+        "margins": [
+          67,
+          51,
+          58,
+          49
+        ],
+        "occupancy": [
+          0.8779296875,
+          0.8191681735985533
+        ],
+        "centerOffset": [
+          4.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          52,
+          965,
+          504
+        ],
+        "margins": [
+          68,
+          52,
+          59,
+          49
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.8173598553345389
+        ],
+        "centerOffset": [
+          4.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 162,
+    "outsideLargest": 721,
+    "enclosedTransparent": 2114,
+    "faint": 5466,
+    "possibleMatte": 1672
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4914,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:20:29.608663+00:00"
+}

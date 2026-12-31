@@ -1,0 +1,94 @@
+{
+  "speciesId": "5bc5a90e-4b93-57a9-98ed-9d063544c46b",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7708",
+    "inaturalist:photo:385146886"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPomadasys stridens (Striped piggy), 5bc5a90e-4b93-57a9-98ed-9d063544c46b. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Haemulidae (grunts), recorded from the Indian Ocean and the Mediterranean and Black Sea. Reaches about 20 cm total length.\n\nG — Biology\nAdult. Silver grunt with four fine parallel yellow brown horizontal stripes from head along flanks, darkest above midline. One small dark patch at upper gill edge. Pale silver belly. Short tapered snout and small mouth. Greyish translucent fins, continuous spiny to soft dorsal, shallowly notched dusky tail. No isolated black midflank blotch. torpedo. Dorsal fin: 12 spines, 13–14 soft rays. Anal fin: 3 spines, 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "41a34dc2181b648d3a50a3fbe140185cc7c23dcd2aa0d36a980d8f621ee4669e",
+  "appearanceSHA256": "bc00c7e4196a5b4b2e46cc7a3a6b0292e56e6e831752b4296a78792bfe98b5ce",
+  "identitySHA256": "afc77b5a61e47bcf029cbe58a592203d741c8d3041391c5f2384bc3988b4142d",
+  "promptSHA256": "79c311d7edbb1b6fac7daa4759d8829a6f4a64955bc09f8f87b4cb88ced2af51",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "5bc5a90e-4b93-57a9-98ed-9d063544c46b",
+    "scientificName": "Pomadasys stridens",
+    "commonName": "Striped piggy",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:7708",
+      "inaturalist:photo:385146886"
+    ],
+    "priorHold": "Black flank mark could be abrasion, compare stripe ends on live specimen. inaturalist:photo:385146886",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7708",
+        "lineSHA256": "b70cc5f4a8f99869ed5524cdf4b003aa5d651a3735c871f36ea60a1f586921a5"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pomadasys stridens",
+        "lineSHA256": "f826d94cec2283402982111593a34c6adf87d09c7e069717e5ef587d19c16146"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Pomadasys stridens, it:Pomadasys stridens",
+        "lineSHA256": "13da1241977a16e4f91e124ab4fd06db1ccf641e121e9d1a1398c60569214d90"
+      }
+    ],
+    "diagnostics": "Adult. Silver grunt with four fine parallel yellow brown horizontal stripes from head along flanks, darkest above midline. One small dark patch at upper gill edge. Pale silver belly. Short tapered snout and small mouth. Greyish translucent fins, continuous spiny to soft dorsal, shallowly notched dusky tail. No isolated black midflank blotch. torpedo. Dorsal fin: 12 spines, 13–14 soft rays. Anal fin: 3 spines, 7 soft rays",
+    "reviewEvidence": "Photo shows narrow lines across silver body and dark gill mark. Supplemental sources support three to four horizontal stripes and one gill patch. Isolated dark mark on damaged flank excluded pending review."
+  },
+  "photo": "archive/legacy-species-images/Images/5bc5a90e-4b93-57a9-98ed-9d063544c46b-inat-385146886.jpg",
+  "photoSHA256": "8a7c1ddddc135a09866421b83bf64918b1fc50596e4c4c48676edd67757e2118",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/007/5bc5a90e-4b93-57a9-98ed-9d063544c46b/native.png",
+    "sha256": "b91e72a95e4856763146dc2ffa742fac62492b8706d79396dc2280804f8122c5"
+  }
+}
