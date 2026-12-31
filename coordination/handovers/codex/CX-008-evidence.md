@@ -219,3 +219,7 @@ E. fasciatomaculosus captured. Check spots and pelvic clearance. Sheets, 42 test
 ## CX-008 · 050 follow-up
 
 Nassau grouper r2 saddle corrected. Check shoulder bar and clearance. Sheets, 42 tests and Debug passed. Next 051 E. tukula.
+
+## CX-008 · 051,052 follow-up
+
+Potato grouper and yellow-edged lyretail. Verify blotch sizes and yellow margins. Sheets, 42 tests and Debug passed. Next 053 L. decussatus.
