@@ -30,6 +30,8 @@ Epinephelus sexfasciatus | — | — | Netting distorts fin edges and obscures b
 Epinephelus socialis | — | — | Distant subject against rubble. Need resolved saddles and face. inaturalist:photo:572930609
 Epinephelus spilotoceps | — | — | Only anterior visible. Need posterior saddle sequence. inaturalist:photo:506748414
 Epinephelus stoliczkae | — | — | Distant low contrast view. Verify shoulder detail and tail margin. inaturalist:photo:7854570
-Epinephelus striatus | — | — | Steep head-on angle and vegetation obscure saddle and adult band sequence. inaturalist:photo:72175743
+[Epinephelus striatus](7ca0d58e-ec72-5ab8-a261-9718e69f2d24/) | 2 | [master](7ca0d58e-ec72-5ab8-a261-9718e69f2d24/r2/native.png) · [display](exports/contract/7ca0d58e-ec72-5ab8-a261-9718e69f2d24/23d5e9ae9b2b838f/display/7ca0d58e-ec72-5ab8-a261-9718e69f2d24-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/7ca0d58e-ec72-5ab8-a261-9718e69f2d24/33aeb9c4ebb39a5f/thumbnails/7ca0d58e-ec72-5ab8-a261-9718e69f2d24-illus-adult-lateral-r2-thumb.webp) | Pair passes · Saddle corrected. Verify bar count at shoulder and tight margins.
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

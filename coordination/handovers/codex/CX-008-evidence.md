@@ -215,3 +215,7 @@ Peacock and darkfin hinds. Check bar density and tail geometry. Sheets, 42 tests
 ## CX-008 · 049 follow-up
 
 E. fasciatomaculosus captured. Check spots and pelvic clearance. Sheets, 42 tests and Debug passed. Next 050 E. striatus.
+
+## CX-008 · 050 follow-up
+
+Nassau grouper r2 saddle corrected. Check shoulder bar and clearance. Sheets, 42 tests and Debug passed. Next 051 E. tukula.
