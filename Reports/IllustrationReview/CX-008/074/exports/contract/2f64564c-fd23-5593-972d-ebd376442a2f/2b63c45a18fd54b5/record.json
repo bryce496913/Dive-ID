@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2f64564c-fd23-5593-972d-ebd376442a2f",
+    "variant": "adult",
+    "group": "pipe",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2f64564c-fd23-5593-972d-ebd376442a2f",
+    "assetID": "illus:2f64564c-fd23-5593-972d-ebd376442a2f:adult:lateral",
+    "scientificName": "Dunckerocampus pessuliferus",
+    "commonName": "Yellowbanded pipefish",
+    "master": "Reports/IllustrationReview/CX-008/074/2f64564c-fd23-5593-972d-ebd376442a2f/native.png",
+    "nativeSHA256": "40b12844604bc9c095237078a8f03809597e2b289e5de1bf6600a4c683c08d6b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review dorsal position, small anal fin visibility and spot placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/074/2f64564c-fd23-5593-972d-ebd376442a2f/generation.json",
+    "generationSHA256": "b9923c8cb1138f692e700cbe020ed662537bac508d5e05f3ca9bf6738378b7f7",
+    "origin": "Reports/IllustrationReview/CX-008/074/2f64564c-fd23-5593-972d-ebd376442a2f/generation.json",
+    "originSHA256": "b9923c8cb1138f692e700cbe020ed662537bac508d5e05f3ca9bf6738378b7f7"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2b63c45a18fd54b5841e0a2fa4e386f6235861da0e2fa91e3f61b2996a223df0",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      2171,
+      700
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 96,
+  "path": "thumbnails/2f64564c-fd23-5593-972d-ebd376442a2f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 4510,
+  "format": "webp",
+  "sha256": "a126607b56e61b215f61e44c2a316627e014dcd2d05dfbc21f09ec4368774dda",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          21,
+          243,
+          75
+        ],
+        "margins": [
+          13,
+          21,
+          13,
+          21
+        ],
+        "occupancy": [
+          0.8984375,
+          0.5625
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          40,
+          241,
+          53
+        ],
+        "margins": [
+          15,
+          40,
+          15,
+          43
+        ],
+        "occupancy": [
+          0.8828125,
+          0.13541666666666666
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          41,
+          241,
+          53
+        ],
+        "margins": [
+          16,
+          41,
+          15,
+          43
+        ],
+        "occupancy": [
+          0.87890625,
+          0.125
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 28,
+    "outsideLargest": 170,
+    "enclosedTransparent": 74,
+    "faint": 542,
+    "possibleMatte": 129
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6832,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:34:15.627788+00:00"
+}

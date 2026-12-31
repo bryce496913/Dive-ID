@@ -263,3 +263,7 @@ Black-ray goby and Dracula goby r2 with separated red lines. Check filament and 
 ## CX-008 · 072 follow-up
 
 V. puellaris. Check mouth and spot spacing. Sheets, 42 tests and Debug passed. 073 unresolved tail and spine evidence. Next 074 D. pessuliferus.
+
+## CX-008 · 074 follow-up
+
+Yellowband pipefish. Check fin positions, spot placement and thumbnail legibility. Sheets, 42 tests and Debug passed. 075 unresolved phase and outline. Next 076 N. bicolor.
