@@ -119,3 +119,7 @@ Three goatfish drafts. Check barbel length and posture on M. surmuletus, colour 
 ## CX-008 · 009 follow-up
 
 Added P. setosus and S. bilineata. Check filament length and thumbnail visibility, adult wedge and eye stripe angles. Keep other unresolved phases held. All 42 tests and Debug inventory passed. Continue at 010.
+
+## CX-008 · 010 follow-up
+
+Added S. temporalis, A. notatus and A. troschelii. The second Pacific sergeant draft removes the extra tail bar. Check rear bar placement against A. vaigiensis, still held. All 42 tests and Debug inventory passed. Continue at 011.

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7760d7df-879d-505a-9252-5c27173a1317",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7760d7df-879d-505a-9252-5c27173a1317",
+    "assetID": "illus:7760d7df-879d-505a-9252-5c27173a1317:adult:lateral",
+    "scientificName": "Abudefduf notatus",
+    "commonName": "Yellowtail sergeant",
+    "master": "Reports/IllustrationReview/CX-008/010/7760d7df-879d-505a-9252-5c27173a1317/native.png",
+    "nativeSHA256": "7b024f0bc0056238dd1861c1a967fc30a5f4747fb06252e927c066c8dea72cb2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar width, caudal yellow boundary and pelvic clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/7760d7df-879d-505a-9252-5c27173a1317/generation.json",
+    "generationSHA256": "fd90c45718e1d62c242648aaa6d367a62bbf3e2789aae878cfa1df3d0bc6a92a",
+    "origin": "Reports/IllustrationReview/CX-008/010/7760d7df-879d-505a-9252-5c27173a1317/generation.json",
+    "originSHA256": "fd90c45718e1d62c242648aaa6d367a62bbf3e2789aae878cfa1df3d0bc6a92a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c089663121b2a10b0997f824b2580865edfa623d284fc9745d915337d293da7a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/7760d7df-879d-505a-9252-5c27173a1317-illus-adult-lateral-r1.webp",
+  "bytes": 113736,
+  "format": "webp",
+  "sha256": "b17c99ddeb21c113702fd7d56b77357578cb1376cf07e09426dde6eaaa681494",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          57,
+          47,
+          976,
+          509
+        ],
+        "margins": [
+          57,
+          47,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.8974609375,
+          0.8324324324324325
+        ],
+        "centerOffset": [
+          4.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          102,
+          49,
+          943,
+          504
+        ],
+        "margins": [
+          102,
+          49,
+          81,
+          51
+        ],
+        "occupancy": [
+          0.8212890625,
+          0.8198198198198198
+        ],
+        "centerOffset": [
+          10.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          102,
+          50,
+          942,
+          504
+        ],
+        "margins": [
+          102,
+          50,
+          82,
+          51
+        ],
+        "occupancy": [
+          0.8203125,
+          0.818018018018018
+        ],
+        "centerOffset": [
+          10.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 227,
+    "outsideLargest": 1081,
+    "enclosedTransparent": 1950,
+    "faint": 6845,
+    "possibleMatte": 3567
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0885,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:28:16.611406+00:00"
+}
