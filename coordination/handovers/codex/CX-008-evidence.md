@@ -235,3 +235,7 @@ L. fulviflamma corrected flank spot in r2. Check tail notch. Sheets, 42 tests an
 ## CX-008 · 055,056 follow-up
 
 Goldband fusilier and harlequin bass. Check fin profiles. Sheets, 42 tests and Debug passed. 057–060 still lack intact caudal or phase evidence. Next 061 Meiacanthus lineatus.
+
+## CX-008 · 061 follow-up
+
+M. oualanensis captured. Check pelvic visibility and pectoral marks. Sheets, 42 tests and Debug passed. 062 lacks intact profiles. Next 063 A. steinitzi.
