@@ -327,3 +327,7 @@ Paradise whiptail. Check tail filaments. Sheets, 42 tests and Debug passed. Next
 ## CX-008 · 010 follow-up
 
 Sheets, 42 tests and Debug passed. Recovered both Atlantic sergeant major originals. Check fifth bar. Next 011 Amphiprion chrysogaster.
+
+## CX-008 · 011,012 follow-up
+
+Sheets, 42 tests and Debug passed. Mauritian and Seychelles anemonefishes. Review white bars and tail patterns. Next 013 Chromis scotti.
