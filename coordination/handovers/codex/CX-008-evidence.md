@@ -163,3 +163,7 @@ Recovered the whitetip reef shark and generated the lipspot moray after the quot
 ## CX-008 · 026 follow-up
 
 Added G. enigmaticus and G. favagineus. Check bands, tail markings and margins. 42 tests passed. 027 and 028 remain held for incomplete profiles and unresolved tail patterns. Continue at 029.
+
+## CX-008 · 029 follow-up
+
+Added C. austriacus and C. burgessi. Check native sizes and black markings. 42 tests and Debug inventory passed. Continue at 030.
