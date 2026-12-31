@@ -315,3 +315,7 @@ Scorpaenodes guamensis and Sargocentron marisrubri r2. Check dorsal count and up
 ## CX-008 · 004 follow-up
 
 Pristiapogon kallopterus added. Check stripe intensity and fin counts. Sheets, 42 tests and Debug passed. Next 006 greybar grunt.
+
+## CX-008 · 006,008 follow-up
+
+Greybar grunt and longbarbel goatfish r2 with corrected grey fins. Sheets, 42 tests and Debug passed. Next 009 Pentapodus paradiseus.

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f15bb820-753b-5c70-ab21-7a85ae9eef34",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f15bb820-753b-5c70-ab21-7a85ae9eef34",
+    "assetID": "illus:f15bb820-753b-5c70-ab21-7a85ae9eef34:adult:lateral",
+    "scientificName": "Parupeneus macronemus",
+    "commonName": "Long-barbel goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/f15bb820-753b-5c70-ab21-7a85ae9eef34/native.png",
+    "nativeSHA256": "90c093b830cd0fb1e74a3ef5f709e3cab410ea396ce6d7df3e3fae49dd69f4f2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Incorrect red fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/f15bb820-753b-5c70-ab21-7a85ae9eef34/generation.json",
+    "generationSHA256": "24b1c6a5c3ce22ee47bd777bf41b50e84984f153b8f5254958e8dd0a15fdc2ad",
+    "origin": "Reports/IllustrationReview/CX-008/008/f15bb820-753b-5c70-ab21-7a85ae9eef34/generation.json",
+    "originSHA256": "24b1c6a5c3ce22ee47bd777bf41b50e84984f153b8f5254958e8dd0a15fdc2ad"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cac90f5737fd77bc3d3ca3a6ecb79684d4bee0ee759eb702b38a3c37465c0ccd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/f15bb820-753b-5c70-ab21-7a85ae9eef34-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12086,
+  "format": "webp",
+  "sha256": "96c67fb0a065e1bbeae30ba007ae0d061a9d6a61a6f5d9059b5d28b304eb09c8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          13,
+          246,
+          122
+        ],
+        "margins": [
+          12,
+          13,
+          10,
+          17
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          15,
+          244,
+          120
+        ],
+        "margins": [
+          15,
+          15,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          17,
+          243,
+          118
+        ],
+        "margins": [
+          15,
+          17,
+          13,
+          21
+        ],
+        "occupancy": [
+          0.890625,
+          0.7266187050359713
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 20,
+    "enclosedTransparent": 563,
+    "faint": 867,
+    "possibleMatte": 229
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4955,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:20:14.993869+00:00"
+}
