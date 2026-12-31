@@ -251,3 +251,7 @@ Wheeler goby and C. snelliusi. Recheck dorsal counts and cheek ridges. Sheets, 4
 ## CX-008 · 066,067 follow-up
 
 C. aurocingulus and F. aureus. Check spot regularity, dorsal spines and translucent edges. Sheets, 42 tests and Debug passed. 068 still unresolved stripe and tail evidence. Next 069 I. ornatus.
+
+## CX-008 · 069,070 follow-up
+
+Ornate goby and P. hipoliti. Check snout and flank markings. Sheets, 42 tests and Debug passed. Next 071 Stonogobiops.
