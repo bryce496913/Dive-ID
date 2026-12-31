@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "204faa4f-48e4-554f-a24a-64711ec1042d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "204faa4f-48e4-554f-a24a-64711ec1042d",
+    "assetID": "illus:204faa4f-48e4-554f-a24a-64711ec1042d:adult:lateral",
+    "scientificName": "Amphiprion latezonatus",
+    "commonName": "Wide-band Anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/204faa4f-48e4-554f-a24a-64711ec1042d/native.png",
+    "nativeSHA256": "6dde6116b4a1909a7e0dd151cf2fcdabea075a0923a62ef15b9788691cf196a3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saddle width, blue facial line and extent of white on tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/204faa4f-48e4-554f-a24a-64711ec1042d/generation.json",
+    "generationSHA256": "ff0b2a8ee56ab806b42049b92a2ce3b7db2d51dce04cf332372085a8c30c212d",
+    "origin": "Reports/IllustrationReview/CX-008/012/204faa4f-48e4-554f-a24a-64711ec1042d/generation.json",
+    "originSHA256": "ff0b2a8ee56ab806b42049b92a2ce3b7db2d51dce04cf332372085a8c30c212d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6ed2895b6bffe0bc5ea01a4f6e1489e2d38f9e32e24177e596ea6ee00623c104",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      25,
+      1520,
+      1000
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 172,
+  "path": "thumbnails/204faa4f-48e4-554f-a24a-64711ec1042d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12248,
+  "format": "webp",
+  "sha256": "95f02e1c46c26cd3daf0d642b333f1c8593051e75fc57ac103d6c8149c0147b6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          16,
+          241,
+          156
+        ],
+        "margins": [
+          16,
+          16,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.87890625,
+          0.813953488372093
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          18,
+          239,
+          154
+        ],
+        "margins": [
+          18,
+          18,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7906976744186046
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          238,
+          154
+        ],
+        "margins": [
+          19,
+          19,
+          18,
+          18
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7848837209302325
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 27,
+    "enclosedTransparent": 423,
+    "faint": 693,
+    "possibleMatte": 268
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0578,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:36:12.801192+00:00"
+}

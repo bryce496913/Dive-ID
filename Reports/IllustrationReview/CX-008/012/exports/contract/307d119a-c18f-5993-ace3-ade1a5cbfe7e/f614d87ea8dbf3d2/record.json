@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "307d119a-c18f-5993-ace3-ade1a5cbfe7e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "307d119a-c18f-5993-ace3-ade1a5cbfe7e",
+    "assetID": "illus:307d119a-c18f-5993-ace3-ade1a5cbfe7e:adult:lateral",
+    "scientificName": "Amphiprion frenatus",
+    "commonName": "Tomato clownfish",
+    "master": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/native.png",
+    "nativeSHA256": "46e64f1406ab4c1f0ff2130a4290eef9e778d4598e6ed44f4fd648f650172d7d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dark patch extent and adult hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/generation.json",
+    "generationSHA256": "9713d3c14a0c42d2cee4ef4a23513e2331e51a41089b7368ebba78ce8d3510ac",
+    "origin": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/generation.json",
+    "originSHA256": "9713d3c14a0c42d2cee4ef4a23513e2331e51a41089b7368ebba78ce8d3510ac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f614d87ea8dbf3d28cfdf2e506146f1dbf8546f1fa783e6ebde15d35b9722c85",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1530,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 177,
+  "path": "thumbnails/307d119a-c18f-5993-ace3-ade1a5cbfe7e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12452,
+  "format": "webp",
+  "sha256": "4539da229745d0c031657a2fbdd5ec4aee142290cbbd0d5a1580bbd3c9cef2f2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          17,
+          241,
+          154
+        ],
+        "margins": [
+          14,
+          17,
+          15,
+          23
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7740112994350282
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          19,
+          239,
+          152
+        ],
+        "margins": [
+          16,
+          19,
+          17,
+          25
+        ],
+        "occupancy": [
+          0.87109375,
+          0.751412429378531
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          238,
+          151
+        ],
+        "margins": [
+          17,
+          20,
+          18,
+          26
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7401129943502824
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 14,
+    "enclosedTransparent": 505,
+    "faint": 687,
+    "possibleMatte": 71
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7035,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:36:11.007114+00:00"
+}

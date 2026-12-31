@@ -127,3 +127,7 @@ Added S. temporalis, A. notatus and A. troschelii. The second Pacific sergeant d
 ## CX-008 · 011 follow-up
 
 Golden damselfish and three anemonefishes added. Verify cheek flecks, white dorsal stripe origin and head bar widths. All 42 tests and Debug inventory passed. Continue at 012.
+
+## CX-008 · 012 follow-up
+
+Four Amphiprion drafts. Review adult dark field, central band widths, caudal shape and Sebae dorsal stripe extension. All 42 tests and Debug inventory passed. Batch 013 remains held after photo review. In particular the juvenile C. insolata colour split and the hidden C. viridis pectoral axil remain unresolved. Continue at 014.
