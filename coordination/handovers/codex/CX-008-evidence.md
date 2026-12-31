@@ -211,3 +211,7 @@ Naso elegans r2 corrected stacked plates. Check spacing. Sheets, 42 tests and De
 ## CX-008 · 047,048 follow-up
 
 Peacock and darkfin hinds. Check bar density and tail geometry. Sheets, 42 tests and Debug passed. Next 049 E. fasciatomaculosus.
+
+## CX-008 · 049 follow-up
+
+E. fasciatomaculosus captured. Check spots and pelvic clearance. Sheets, 42 tests and Debug passed. Next 050 E. striatus.

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d78e4a01-c979-57c1-9dea-89794c75b308",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d78e4a01-c979-57c1-9dea-89794c75b308",
+    "assetID": "illus:d78e4a01-c979-57c1-9dea-89794c75b308:adult:lateral",
+    "scientificName": "Epinephelus fasciatomaculosus",
+    "commonName": "Rock grouper",
+    "master": "Reports/IllustrationReview/CX-008/049/d78e4a01-c979-57c1-9dea-89794c75b308/native.png",
+    "nativeSHA256": "dfe1ffaaae2de5ea04bc7dfc5d4000432e8920a40d55bee4cc123bb9ae7fb059",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check regularity of spots, extra nape shading and pelvic clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/049/d78e4a01-c979-57c1-9dea-89794c75b308/generation.json",
+    "generationSHA256": "f484730a6c021e5113f74fcd3c3bd2d482af710128d71861a03c06bde5df7569",
+    "origin": "Reports/IllustrationReview/CX-008/049/d78e4a01-c979-57c1-9dea-89794c75b308/generation.json",
+    "originSHA256": "f484730a6c021e5113f74fcd3c3bd2d482af710128d71861a03c06bde5df7569"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3dc3d5ccd17b2f5db92d267bd9691959b5a61d3e53d55bfe1dd3520074cb661e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/d78e4a01-c979-57c1-9dea-89794c75b308-illus-adult-lateral-r1.webp",
+  "bytes": 146550,
+  "format": "webp",
+  "sha256": "50a524c3a6dde6ce2595f81ebf18c53b6d0848ea5758f557f0a8618138519573",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          978,
+          503
+        ],
+        "margins": [
+          46,
+          51,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8144144144144144
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          57,
+          962,
+          497
+        ],
+        "margins": [
+          64,
+          57,
+          62,
+          58
+        ],
+        "occupancy": [
+          0.876953125,
+          0.7927927927927928
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          65,
+          58,
+          961,
+          496
+        ],
+        "margins": [
+          65,
+          58,
+          63,
+          59
+        ],
+        "occupancy": [
+          0.875,
+          0.7891891891891892
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 242,
+    "outsideLargest": 1019,
+    "enclosedTransparent": 2100,
+    "faint": 5794,
+    "possibleMatte": 1556
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0764,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:32:17.458763+00:00"
+}
