@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4d92c173-b28f-5e26-8fb9-ef086ec00057",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4d92c173-b28f-5e26-8fb9-ef086ec00057",
+    "assetID": "illus:4d92c173-b28f-5e26-8fb9-ef086ec00057:adult:lateral",
+    "scientificName": "Carcharhinus cautus",
+    "commonName": "Nervous shark",
+    "master": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/native.png",
+    "nativeSHA256": "82e44e24c760bf02027781a231b0a781e8129e4e56b2fcdc44b99b711b136a72",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check short snout, stripe brightness and very tight clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/generation.json",
+    "generationSHA256": "71ec14e6b326cb35e1fdbeb792216b2a77ad97d66d892179c77c52adcd489bdf",
+    "origin": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/generation.json",
+    "originSHA256": "71ec14e6b326cb35e1fdbeb792216b2a77ad97d66d892179c77c52adcd489bdf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "18cea50fceb3c6436b48f3c91d60babbbacd70c0e54c6c72cdd817bb4505d339",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/4d92c173-b28f-5e26-8fb9-ef086ec00057-illus-adult-lateral-r1.webp",
+  "bytes": 48012,
+  "format": "webp",
+  "sha256": "78356b88f9fa571acf2a6b7215c877246a88f45a01ead2727e983360d967961e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          51,
+          46,
+          979,
+          356
+        ],
+        "margins": [
+          51,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.90625,
+          0.7711442786069652
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          53,
+          48,
+          977,
+          351
+        ],
+        "margins": [
+          53,
+          48,
+          47,
+          51
+        ],
+        "occupancy": [
+          0.90234375,
+          0.753731343283582
+        ],
+        "centerOffset": [
+          3.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          53,
+          49,
+          976,
+          350
+        ],
+        "margins": [
+          53,
+          49,
+          48,
+          52
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.7487562189054726
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 368,
+    "outsideLargest": 3126,
+    "enclosedTransparent": 1880,
+    "faint": 6589,
+    "possibleMatte": 4717
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2466,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:59:53.323113+00:00"
+}

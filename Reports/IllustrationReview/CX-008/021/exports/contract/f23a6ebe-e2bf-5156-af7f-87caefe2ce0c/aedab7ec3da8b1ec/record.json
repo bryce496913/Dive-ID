@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "assetID": "illus:f23a6ebe-e2bf-5156-af7f-87caefe2ce0c:adult:lateral",
+    "scientificName": "Carcharhinus amblyrhynchos",
+    "commonName": "Grey reef shark",
+    "master": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/native.png",
+    "nativeSHA256": "4aa1cb065ae44808037686ff87e028372b423272420d5f834f560411f986e259",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five slits now visible. Review regional dorsal markings and fin clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/generation.json",
+    "generationSHA256": "4311fc32b8b346e4e9d218e4a9662d571052381ca9b17f306bf6c37eba11d25a",
+    "origin": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/generation.json",
+    "originSHA256": "4311fc32b8b346e4e9d218e4a9662d571052381ca9b17f306bf6c37eba11d25a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "aedab7ec3da8b1ec44bcbc7a5907d10d9371399d5ad5f1bb721d6baad5be26af",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 5872,
+  "format": "webp",
+  "sha256": "ce1373cf99e94fc3e683359e242eefb49ff7845375951e9e768633dde0958aa0",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          10,
+          244,
+          89
+        ],
+        "margins": [
+          15,
+          10,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.89453125,
+          0.79
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          12,
+          241,
+          87
+        ],
+        "margins": [
+          17,
+          12,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.75
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          241,
+          86
+        ],
+        "margins": [
+          17,
+          13,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.73
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 27,
+    "enclosedTransparent": 317,
+    "faint": 599,
+    "possibleMatte": 212
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2189,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:59:21.413324+00:00"
+}

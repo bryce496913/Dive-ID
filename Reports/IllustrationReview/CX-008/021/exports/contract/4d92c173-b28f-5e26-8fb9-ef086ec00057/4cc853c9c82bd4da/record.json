@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4d92c173-b28f-5e26-8fb9-ef086ec00057",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4d92c173-b28f-5e26-8fb9-ef086ec00057",
+    "assetID": "illus:4d92c173-b28f-5e26-8fb9-ef086ec00057:adult:lateral",
+    "scientificName": "Carcharhinus cautus",
+    "commonName": "Nervous shark",
+    "master": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/native.png",
+    "nativeSHA256": "82e44e24c760bf02027781a231b0a781e8129e4e56b2fcdc44b99b711b136a72",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check short snout, stripe brightness and very tight clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/generation.json",
+    "generationSHA256": "71ec14e6b326cb35e1fdbeb792216b2a77ad97d66d892179c77c52adcd489bdf",
+    "origin": "Reports/IllustrationReview/CX-008/021/4d92c173-b28f-5e26-8fb9-ef086ec00057/generation.json",
+    "originSHA256": "71ec14e6b326cb35e1fdbeb792216b2a77ad97d66d892179c77c52adcd489bdf"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4cc853c9c82bd4daa4fdd62776a38ea2d2f9339d340f31a746a821f4b78eca26",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      2158,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/4d92c173-b28f-5e26-8fb9-ef086ec00057-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6406,
+  "format": "webp",
+  "sha256": "c5e2e38a7d7ceababdf9fe89fa660e36169256ae2a9f2fb6c48895c10fac2e1a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          10,
+          247,
+          90
+        ],
+        "margins": [
+          11,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.921875,
+          0.8
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          12,
+          245,
+          88
+        ],
+        "margins": [
+          13,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.76
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          13,
+          12,
+          244,
+          87
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.75
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 52,
+    "outsideLargest": 120,
+    "enclosedTransparent": 374,
+    "faint": 707,
+    "possibleMatte": 320
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3994,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:59:53.366037+00:00"
+}

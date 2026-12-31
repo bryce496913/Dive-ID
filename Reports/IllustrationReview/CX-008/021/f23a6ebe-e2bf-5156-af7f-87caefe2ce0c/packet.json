@@ -1,0 +1,101 @@
+{
+  "speciesId": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:861",
+    "inaturalist:photo:298951798"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCarcharhinus amblyrhynchos (Grey reef shark), f23a6ebe-e2bf-5156-af7f-87caefe2ce0c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated shark of the family Carcharhinidae (requiem sharks), recorded from the Indian and Pacific Oceans. Reaches about 255 cm total length. Recorded at depths of 0–1000 m.\n\nG — Biology\nAdult. Grey reef shark. Robust fusiform, broadly rounded blunt snout, large eye, warm grey above white below. Moderate grey triangular first dorsal above inner pectoral margins, grey without bold tip. Dark tips on long curved pectoral and smaller fins. Distinct broad black trailing edge along entire caudal including both lobes. Smooth skin, exactly five short visible gill slits before one visible pectoral, one small pelvic then one separate anal beneath tiny second dorsal, notched long upper caudal lobe and shorter lower lobe.  torpedo. heterocercal\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f5ae33c05ad8051ebcdbc540fe36b99cb613ef664ca47437e022970403463dff",
+  "appearanceSHA256": "eb50adac4d9fabdcc77b1da0826a05d95b77d689b3a91f5d49d170eb90c0dc3e",
+  "identitySHA256": "89d97eadb191037efa6a9248449e5830fb4595715e613f35841aa2a204027a38",
+  "promptSHA256": "bddd1f1501fe4e258e847d322bb25d2b7ac7fb86b60ee1b6f32cabc143e9a352",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here."
+  ],
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "shark",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    },
+    "speciesId": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "scientificName": "Carcharhinus amblyrhynchos",
+    "commonName": "Grey reef shark",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:861",
+      "inaturalist:photo:298951798"
+    ],
+    "priorHold": "Dorsal angle obscures dark trailing caudal margin and ventral contours. inaturalist:photo:298951798",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:278",
+        "lineSHA256": "4770605d4f906b52a2c0e3c116ffcacf098d461c18faa52b7bb6eaea55580ac8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:861",
+        "lineSHA256": "f4f258d3fae9115ba3a60a7d4db361de6c0b566bb2ca783445d5fe0448293e32"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Grey reef shark",
+        "lineSHA256": "3eccefbcf2b22687d8aba29ed17f0ee0d81546f3584b727f577c4c2a86307c82"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:298951798",
+        "lineSHA256": "9bade2529860d8206c4ca2b5d00936745793401716c782ad740171c4617421c3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Grauer Riffhai, fr:Requin gris de récif, es:Carcharhinus amblyrhynchos, it:Carcharhinus amblyrhynchos",
+        "lineSHA256": "c723385ebd508b0161fe464c1738b4710495da3d9c2fe393f927e9ca60cffa0e"
+      }
+    ],
+    "diagnostics": "Adult. Grey reef shark. Robust fusiform, broadly rounded blunt snout, large eye, warm grey above white below. Moderate grey triangular first dorsal above inner pectoral margins, grey without bold tip. Dark tips on long curved pectoral and smaller fins. Distinct broad black trailing edge along entire caudal including both lobes. Smooth skin, exactly five short visible gill slits before one visible pectoral, one small pelvic then one separate anal beneath tiny second dorsal, notched long upper caudal lobe and shorter lower lobe.  torpedo. heterocercal",
+    "reviewEvidence": "Archive shows stout grey reef sharks with dark fin ends. Article and translations support black caudal band. FishBase 861 resolves pale underside. Check regional dorsal variation."
+  },
+  "photo": "archive/legacy-species-images/Images/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c-inat-298951798.jpg",
+  "photoSHA256": "ae33791da57d688e6b539877532f7775d1161ae69862babe3c5425e0b2d956d5"
+}

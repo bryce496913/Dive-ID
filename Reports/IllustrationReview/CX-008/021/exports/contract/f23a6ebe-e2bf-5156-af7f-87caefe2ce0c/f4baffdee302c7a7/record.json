@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "assetID": "illus:f23a6ebe-e2bf-5156-af7f-87caefe2ce0c:adult:lateral",
+    "scientificName": "Carcharhinus amblyrhynchos",
+    "commonName": "Grey reef shark",
+    "master": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/native.png",
+    "nativeSHA256": "aaa5e1e6625801f0038eb951c39b0452f3900537b4e953772fa40abda9872795",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six apparent gill slits require revision."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/generation.json",
+    "generationSHA256": "20f73c5b80b9aa372929146181d2832af464545320899cfe8816ebc0ef35c7f2",
+    "origin": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/generation.json",
+    "originSHA256": "20f73c5b80b9aa372929146181d2832af464545320899cfe8816ebc0ef35c7f2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f4baffdee302c7a7006cd07413c734ecd7b395095a6b74ba636aa36c7a021e6f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      2150,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 99,
+  "path": "thumbnails/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6250,
+  "format": "webp",
+  "sha256": "a20ed86dbabeba9be9c1f1d4153e49e41918636a7022102929b93716ed67c201",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          9,
+          246,
+          89
+        ],
+        "margins": [
+          16,
+          9,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8080808080808081
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          11,
+          244,
+          86
+        ],
+        "margins": [
+          18,
+          11,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7575757575757576
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          12,
+          243,
+          86
+        ],
+        "margins": [
+          19,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.7474747474747475
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 54,
+    "enclosedTransparent": 376,
+    "faint": 629,
+    "possibleMatte": 217
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1509,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:58:46.743844+00:00"
+}

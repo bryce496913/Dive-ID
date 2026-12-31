@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7ea81c52-592f-5bb0-bcfc-725520a8d7ae",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 3,
+    "id": "7ea81c52-592f-5bb0-bcfc-725520a8d7ae",
+    "assetID": "illus:7ea81c52-592f-5bb0-bcfc-725520a8d7ae:adult:lateral",
+    "scientificName": "Carcharhinus limbatus",
+    "commonName": "Blacktip shark",
+    "master": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r3/native.png",
+    "nativeSHA256": "8e2f8341368b13fd9c46f271f19032dc4c05518400a69100a1b6e4493f2ac9bf",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five openings visible. Check dorsal cap and caudal notch."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r3/generation.json",
+    "generationSHA256": "8eff67c7d15947eca22c6d2c9b451bb31d205e0342ea59e105821d6b0d13f744",
+    "origin": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r3/generation.json",
+    "originSHA256": "8eff67c7d15947eca22c6d2c9b451bb31d205e0342ea59e105821d6b0d13f744"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "100431a9a166ac9176ceec4b9fbf434c17328fea101656bbaaa05d0b2753528f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      21,
+      2140,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 398,
+  "path": "display/7ea81c52-592f-5bb0-bcfc-725520a8d7ae-illus-adult-lateral-r3.webp",
+  "bytes": 42634,
+  "format": "webp",
+  "sha256": "d9619e24421a650f08f6ae2a4dac339dd237f7ef04997e42f7ef24430f3fb2da",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          66,
+          45,
+          977,
+          346
+        ],
+        "margins": [
+          66,
+          45,
+          47,
+          52
+        ],
+        "occupancy": [
+          0.8896484375,
+          0.7562814070351759
+        ],
+        "centerOffset": [
+          9.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          68,
+          47,
+          971,
+          344
+        ],
+        "margins": [
+          68,
+          47,
+          53,
+          54
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7462311557788944
+        ],
+        "centerOffset": [
+          7.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          48,
+          970,
+          343
+        ],
+        "margins": [
+          69,
+          48,
+          54,
+          55
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7412060301507538
+        ],
+        "centerOffset": [
+          7.5,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 92,
+    "outsideLargest": 393,
+    "enclosedTransparent": 1729,
+    "faint": 3996,
+    "possibleMatte": 2130
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1931,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T01:01:43.840732+00:00"
+}

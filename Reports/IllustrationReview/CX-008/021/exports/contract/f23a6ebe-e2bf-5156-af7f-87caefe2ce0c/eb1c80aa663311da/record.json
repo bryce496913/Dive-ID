@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f23a6ebe-e2bf-5156-af7f-87caefe2ce0c",
+    "assetID": "illus:f23a6ebe-e2bf-5156-af7f-87caefe2ce0c:adult:lateral",
+    "scientificName": "Carcharhinus amblyrhynchos",
+    "commonName": "Grey reef shark",
+    "master": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/native.png",
+    "nativeSHA256": "4aa1cb065ae44808037686ff87e028372b423272420d5f834f560411f986e259",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five slits now visible. Review regional dorsal markings and fin clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/generation.json",
+    "generationSHA256": "4311fc32b8b346e4e9d218e4a9662d571052381ca9b17f306bf6c37eba11d25a",
+    "origin": "Reports/IllustrationReview/CX-008/021/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c/r2/generation.json",
+    "originSHA256": "4311fc32b8b346e4e9d218e4a9662d571052381ca9b17f306bf6c37eba11d25a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "eb1c80aa663311da34cd58f9aa8c8e130c427c0c1d976a4888005a4c2410c77b",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/f23a6ebe-e2bf-5156-af7f-87caefe2ce0c-illus-adult-lateral-r2.webp",
+  "bytes": 39820,
+  "format": "webp",
+  "sha256": "1f9d6e0b9934088d19197e5d5ee4d8c50d0234787a2a19fbd7bc4dab9b5aebf5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          966,
+          356
+        ],
+        "margins": [
+          46,
+          46,
+          58,
+          46
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7711442786069652
+        ],
+        "centerOffset": [
+          -6.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          51,
+          964,
+          347
+        ],
+        "margins": [
+          69,
+          51,
+          60,
+          55
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.736318407960199
+        ],
+        "centerOffset": [
+          4.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          69,
+          52,
+          964,
+          347
+        ],
+        "margins": [
+          69,
+          52,
+          60,
+          55
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7338308457711443
+        ],
+        "centerOffset": [
+          4.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 132,
+    "outsideLargest": 712,
+    "enclosedTransparent": 1895,
+    "faint": 4228,
+    "possibleMatte": 2446
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1493,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:59:21.364979+00:00"
+}

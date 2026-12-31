@@ -151,3 +151,7 @@ Added P. coelestis and P. nigromanus. Review caudal colour and extent of black a
 ## CX-008 · 019 and 020 follow-up
 
 Four Pycnochromis drafts. Review median fin spots in atripes, white tail edges and nigrurus streamers. 42 tests and Debug inventory passed. Continue at 021.
+
+## CX-008 · 021 follow-up
+
+Three Carcharhinus. Grey reef r2 and blacktip r3 show five gill openings. Check fin clearance and markings. 42 tests and Debug inventory passed. Continue at 022.
