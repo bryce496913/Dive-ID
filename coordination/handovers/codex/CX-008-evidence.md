@@ -271,3 +271,7 @@ Yellowband pipefish. Check fin positions, spot placement and thumbnail legibilit
 ## CX-008 · 076 follow-up
 
 N. bicolor and S. latus. Check colour and fin extensions. Sheets, 42 tests and Debug passed. Next 077 B. undulatus.
+
+## CX-008 · 077 follow-up
+
+B. undulatus r3 shows reduced spine size. Composite check confirms clear background. Verify stripe direction and scale. Sheets, 42 tests and Debug passed. Next 078 C. lugubris.
