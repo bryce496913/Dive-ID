@@ -319,3 +319,7 @@ Pristiapogon kallopterus added. Check stripe intensity and fin counts. Sheets, 4
 ## CX-008 · 006,008 follow-up
 
 Greybar grunt and longbarbel goatfish r2 with corrected grey fins. Sheets, 42 tests and Debug passed. Next 009 Pentapodus paradiseus.
+
+## CX-008 · 009 follow-up
+
+Paradise whiptail. Check tail filaments. Sheets, 42 tests and Debug passed. Next 010 Atlantic sergeant major.

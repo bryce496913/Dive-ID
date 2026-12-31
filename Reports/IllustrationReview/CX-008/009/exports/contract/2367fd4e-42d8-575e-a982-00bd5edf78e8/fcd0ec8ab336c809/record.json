@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2367fd4e-42d8-575e-a982-00bd5edf78e8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2367fd4e-42d8-575e-a982-00bd5edf78e8",
+    "assetID": "illus:2367fd4e-42d8-575e-a982-00bd5edf78e8:adult:lateral",
+    "scientificName": "Pentapodus paradiseus",
+    "commonName": "Paradise whiptail",
+    "master": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/native.png",
+    "nativeSHA256": "71cd4ce837bb8757a60dd782e19e31abaa586fc1e576c95ad269b8025fd6a971",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dorsal mark, snout line count and thin filament margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/generation.json",
+    "generationSHA256": "e32dcb1dd913ef4f085e4bfb31f51b2d8c1fc00fab7ce0015a5f7fee416ee391",
+    "origin": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/generation.json",
+    "originSHA256": "e32dcb1dd913ef4f085e4bfb31f51b2d8c1fc00fab7ce0015a5f7fee416ee391"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fcd0ec8ab336c8090be30b66fed7c1357d3d9bd3063777c2a5be4af5ccdef70c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      23,
+      0,
+      2171,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/2367fd4e-42d8-575e-a982-00bd5edf78e8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8312,
+  "format": "webp",
+  "sha256": "7c28d4a4782a0dc5c0d3352866c222cb657f895aeb48361e7b99926e8be3f71c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          11,
+          243,
+          90
+        ],
+        "margins": [
+          9,
+          11,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7745098039215687
+        ],
+        "centerOffset": [
+          -2.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          18,
+          242,
+          88
+        ],
+        "margins": [
+          12,
+          18,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6862745098039216
+        ],
+        "centerOffset": [
+          -1.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          19,
+          228,
+          87
+        ],
+        "margins": [
+          12,
+          19,
+          28,
+          15
+        ],
+        "occupancy": [
+          0.84375,
+          0.6666666666666666
+        ],
+        "centerOffset": [
+          -8.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 21,
+    "outsideLargest": 94,
+    "enclosedTransparent": 391,
+    "faint": 690,
+    "possibleMatte": 210
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.1452,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:23:00.776350+00:00"
+}
