@@ -143,3 +143,7 @@ Four additions including revised Garibaldi with pelvic fin restored. Check dark 
 ## CX-008 · 017 follow-up
 
 Three new drafts including revised Allen’s damsel with pelvic visible. Check eye markings, dorsal edges and caudal stripe. 42 tests and Debug inventory passed. Continue at 018.
+
+## CX-008 · 018 follow-up
+
+Added P. coelestis and P. nigromanus. Review caudal colour and extent of black anal band. 42 tests and Debug inventory passed. Continue at 019.

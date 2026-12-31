@@ -1,0 +1,91 @@
+{
+  "speciesId": "f892a76b-0d04-5f39-be32-a76f2d125495",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5720",
+    "inaturalist:photo:255739715"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPomacentrus coelestis (Neon damselfish), f892a76b-0d04-5f39-be32-a76f2d125495. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian and Pacific Oceans. Reaches about 9 cm total length. Recorded at depths of 1–20 m.\n\nG — Biology\nAdult. Electric azure blue from face to peduncle, slight violet lower side, blue dorsal, translucent pectoral, pointed blue pelvic with yellow accent, orange yellow anal fin with thin blue edge. Pale translucent yellow orange shallow forked tail, strongest colour near lower root. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 14–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "dcaabb5a4356255361245f498b4eb6b3b2f3c05e4930e455c0842fcd4249df86",
+  "appearanceSHA256": "97cd232088c925a86101f091a4a46d71dd4aceb8a57c301fd5f399f43b8ce28d",
+  "identitySHA256": "ba0abac8d6ec58a5000a5b5d202ff11b14bfe99124dfcd1508c4869bd23c68ed",
+  "promptSHA256": "82735c7df572c3629fa6f6a945b3152ae600db375591b50e0699782b524f30a2",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "f892a76b-0d04-5f39-be32-a76f2d125495",
+    "scientificName": "Pomacentrus coelestis",
+    "commonName": "Neon damselfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5720",
+      "inaturalist:photo:255739715"
+    ],
+    "priorHold": "Resolve blue body against orange and yellow only export. Check regional tail colour. inaturalist:photo:255739715",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5720",
+        "lineSHA256": "abe992f124f91d3d43ca69172f4ad17b43ac7abb80120902eff57a48d7d43af0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pomacentrus coelestis",
+        "lineSHA256": "65f13b6d2556764d3e27c200d66d549a62b9c4c25cbe7006fdf3804f7713a504"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Neon-Demoiselle, es:Pomacentrus coelestis",
+        "lineSHA256": "7f57044b5a23b07d5412d202fcc36cf7814a48549594b4f47dad6409619181ce"
+      }
+    ],
+    "diagnostics": "Adult. Electric azure blue from face to peduncle, slight violet lower side, blue dorsal, translucent pectoral, pointed blue pelvic with yellow accent, orange yellow anal fin with thin blue edge. Pale translucent yellow orange shallow forked tail, strongest colour near lower root. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 14–15 soft rays",
+    "reviewEvidence": "Two blue subjects, upper side view has pale tail and orange yellow lower fins. Article and translated records confirm blue body. FishBase 5720 supports yellow orange tail. Review local variation."
+  },
+  "photo": "archive/legacy-species-images/Images/f892a76b-0d04-5f39-be32-a76f2d125495-inat-255739715.jpg",
+  "photoSHA256": "cda1f9490934b0db29cad43a689f93ab93f972f45300868009e8d3a97c43a8c7"
+}
