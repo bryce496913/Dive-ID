@@ -1,0 +1,88 @@
+{
+  "speciesId": "882202fc-11b9-54cb-a805-09c5551127aa",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:60074",
+    "inaturalist:photo:728995897"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNaso elegans (Elegant unicornfish), 882202fc-11b9-54cb-a805-09c5551127aa. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian Ocean. Reaches about 45 cm standard length. Recorded at depths of 5–30 m.\n\nG — Biology\nAdult. Adult male, long oval warm grey body, no horn. Black snout mask framed by yellow forehead and thin yellow line from eye to bright orange lips, yellow dorsal with black basal stripe and fine blue edge, brown anal with blue edge, brown pelvic. Two bright orange scalpel plates on near peduncle. Yellow lunate tail carrying bold curved black submarginal band and long thin trailing streamers from both tips. Include entire filaments with generous padding. compressed. Dorsal fin: 6 spines, 26–30 soft rays. Anal fin: 2 spines, 27–30 soft rays. Yellow dorsal fin. Blue margins on the dorsal and anal fins. Yellow tail\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "eb6218197ef156c65b6ae95d321f5136bcc1c8c8fb97cb8c771f664bf258806a",
+  "appearanceSHA256": "ed22b0d73fa922e1d95b563b4d9c1ec2b7120ce47ac3c2f2909eea2a9febccca",
+  "identitySHA256": "e1ae623a0a26ca90d73c16bbeac0d27d43588e71ecc8aa2ccef100768e258230",
+  "promptSHA256": "c2bc0626d1b31c425c61cb0d1d2d79a38896d27974a9d88748a24b40e0fd40e2",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "tang",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    },
+    "speciesId": "882202fc-11b9-54cb-a805-09c5551127aa",
+    "scientificName": "Naso elegans",
+    "commonName": "Elegant unicornfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:60074",
+      "inaturalist:photo:728995897"
+    ],
+    "priorHold": "Long tail filaments visible but dark transverse tail marking against yellow tail export needs phase and colour corroboration. inaturalist:photo:728995897",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:60074",
+        "lineSHA256": "835253e7469e368d52eb836bda19886192ba4a1520ad8d77baddd9200737023b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Naso elegans",
+        "lineSHA256": "5d068c13679207f6de5b4d16fe1a5d234f79ca845b3c5158494ad5112b1aba7b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Naso elegans, es:Naso elegans, it:Naso elegans",
+        "lineSHA256": "d039ed8492415ca70b516d6a36e3b217dd8468bf908c2d9c7be8a7ffc3d08485"
+      }
+    ],
+    "diagnostics": "Adult. Adult male, long oval warm grey body, no horn. Black snout mask framed by yellow forehead and thin yellow line from eye to bright orange lips, yellow dorsal with black basal stripe and fine blue edge, brown anal with blue edge, brown pelvic. Two bright orange scalpel plates on near peduncle. Yellow lunate tail carrying bold curved black submarginal band and long thin trailing streamers from both tips. Include entire filaments with generous padding. compressed. Dorsal fin: 6 spines, 26–30 soft rays. Anal fin: 2 spines, 27–30 soft rays. Yellow dorsal fin. Blue margins on the dorsal and anal fins. Yellow tail",
+    "reviewEvidence": "Archive long streamers support adult male. FishBase 60074 explicitly records both yellow tail and black stripe, translated accounts corroborate stripe, orange lips and peduncle spots. Check streamer lengths."
+  },
+  "photo": "archive/legacy-species-images/Images/882202fc-11b9-54cb-a805-09c5551127aa-inat-728995897.jpg",
+  "photoSHA256": "7c903d4cc3f622ef31390baf554fc2a39643bf9c9f01225fe03a8cfdbcf32aba"
+}

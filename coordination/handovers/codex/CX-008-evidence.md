@@ -203,3 +203,7 @@ Recovered cleaner, hogfish and cheek-lined wrasse. Eight-lined wrasse r3 shows e
 ## CX-008 · 045 follow-up
 
 Sixbar wrasse and A. dussumieri captured. Review belly clearance and blue line contrast. Sheets checked, 42 tests and Debug passed. Next 046 Naso elegans.
+
+## CX-008 · 046 follow-up
+
+Naso elegans r2 corrected stacked plates. Check spacing. Sheets, 42 tests and Debug passed. Next 047 C. argus.

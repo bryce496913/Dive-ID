@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "882202fc-11b9-54cb-a805-09c5551127aa",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 2,
+    "id": "882202fc-11b9-54cb-a805-09c5551127aa",
+    "assetID": "illus:882202fc-11b9-54cb-a805-09c5551127aa:adult:lateral",
+    "scientificName": "Naso elegans",
+    "commonName": "Elegant unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/r2/native.png",
+    "nativeSHA256": "cd53969c638fda757836c9256560f1e8b6eab1c239b35f2d00cc43e795f33dd8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Placement corrected. Check plate spacing and streamer clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/r2/generation.json",
+    "generationSHA256": "cc3027a46516f0771208d5ae63a7916b53888c4443f38cc861af68c5c3f6db12",
+    "origin": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/r2/generation.json",
+    "originSHA256": "cc3027a46516f0771208d5ae63a7916b53888c4443f38cc861af68c5c3f6db12"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6557d8d62f96c1eaf8ffab7b4bd9f594eaa154a076febd7ac31ed0c089b9a853",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10148,
+  "format": "webp",
+  "sha256": "942060636fb724b2feed374e9d1664572624e1eb5789eabd1a5a251e1ab2b0aa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          18,
+          12,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          26,
+          242,
+          119
+        ],
+        "margins": [
+          20,
+          26,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.8671875,
+          0.6642857142857143
+        ],
+        "centerOffset": [
+          3.0,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          26,
+          235,
+          118
+        ],
+        "margins": [
+          21,
+          26,
+          21,
+          22
+        ],
+        "occupancy": [
+          0.8359375,
+          0.6571428571428571
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 52,
+    "outsideLargest": 540,
+    "enclosedTransparent": 470,
+    "faint": 1233,
+    "possibleMatte": 597
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.2227,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:27:25.260135+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "882202fc-11b9-54cb-a805-09c5551127aa",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "882202fc-11b9-54cb-a805-09c5551127aa",
+    "assetID": "illus:882202fc-11b9-54cb-a805-09c5551127aa:adult:lateral",
+    "scientificName": "Naso elegans",
+    "commonName": "Elegant unicornfish",
+    "master": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/native.png",
+    "nativeSHA256": "2904ed640fe8149e1a16a1b0afdb260f9ed0ba520759bac19c01a52054ef0880",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Scalpel plates incorrectly stacked. Revise placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/generation.json",
+    "generationSHA256": "85f2d87a225b37b680aab78ca663bc9f78f347bc0d83a99c4a71da3dee0d26fa",
+    "origin": "Reports/IllustrationReview/CX-008/046/882202fc-11b9-54cb-a805-09c5551127aa/generation.json",
+    "originSHA256": "85f2d87a225b37b680aab78ca663bc9f78f347bc0d83a99c4a71da3dee0d26fa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0dbcadd171c37d0bb7a1fad3f599988dc8634eba02c702e95c774d3ecd18739f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r1.webp",
+  "bytes": 97566,
+  "format": "webp",
+  "sha256": "2ba13422e0961515f03f5296fabf00b84213b26ce0e710403d9eb39fa6f14417",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          81,
+          78,
+          970,
+          480
+        ],
+        "margins": [
+          81,
+          78,
+          54,
+          78
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.7204301075268817
+        ],
+        "centerOffset": [
+          13.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          82,
+          79,
+          969,
+          479
+        ],
+        "margins": [
+          82,
+          79,
+          55,
+          79
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7168458781362007
+        ],
+        "centerOffset": [
+          13.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 599,
+    "outsideLargest": 7752,
+    "enclosedTransparent": 2721,
+    "faint": 14679,
+    "possibleMatte": 9536
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4441,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:26:27.448227+00:00"
+}

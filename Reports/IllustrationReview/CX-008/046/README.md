@@ -27,9 +27,11 @@ Naso annulatus | — | — | Short round subject lacking mature horn. Need adult
 Naso brachycentron | — | — | Anterior horn shown but tail cropped. Need whole profile including peduncle plates. inaturalist:photo:293598276
 Naso caeruleacauda | — | — | Overlapping group. Cannot associate blue tail with complete adult head and fins. inaturalist:photo:461173769
 Naso caesius | — | — | Rock overhang obscures peduncle and fin colours. Need lateral adult. inaturalist:photo:114835439
-Naso elegans | — | — | Long tail filaments visible but dark transverse tail marking against yellow tail export needs phase and colour corroboration. inaturalist:photo:728995897
+[Naso elegans](882202fc-11b9-54cb-a805-09c5551127aa/) | 2 | [master](882202fc-11b9-54cb-a805-09c5551127aa/r2/native.png) · [display](exports/contract/882202fc-11b9-54cb-a805-09c5551127aa/5f114c5665367dc2/display/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/882202fc-11b9-54cb-a805-09c5551127aa/6557d8d62f96c1ea/thumbnails/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Placement corrected. Check plate spacing and streamer clearance.
 Naso fageni | — | — | Glare merges tail plates. Need head spot pattern and adult snout closeup. inaturalist:photo:156404261
 Naso hexacanthus | — | — | Grey appearance with unresolved yellow and blue fin margins. Need neutral lighting. inaturalist:photo:574549715
 Naso lopezi | — | — | Open water haze hides black spot distribution and peduncle anatomy. inaturalist:photo:326414274
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)
