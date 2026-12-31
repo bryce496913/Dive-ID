@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f9e59534-295b-5d1e-8b20-7cd006eb1b3a",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f9e59534-295b-5d1e-8b20-7cd006eb1b3a",
+    "assetID": "illus:f9e59534-295b-5d1e-8b20-7cd006eb1b3a:adult:lateral",
+    "scientificName": "Ctenogobiops aurocingulus",
+    "commonName": "Gold-streaked prawn-goby",
+    "master": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/native.png",
+    "nativeSHA256": "9245fb9d028820cdc1ca46275b50818963e91c521fac230615ad26437f4feba8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review first dorsal spine count and spot regularity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/generation.json",
+    "generationSHA256": "5ea65b7431a9268fe90db050ebf88ec18cf643ce7f03fcd393f446b5c3b4bee8",
+    "origin": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/generation.json",
+    "originSHA256": "5ea65b7431a9268fe90db050ebf88ec18cf643ce7f03fcd393f446b5c3b4bee8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4691605ab3d3272c9855081952650b6f8694751944e8f2ce5e0782470a5d49e5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      710
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/f9e59534-295b-5d1e-8b20-7cd006eb1b3a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10606,
+  "format": "webp",
+  "sha256": "d140ff611b3c1dd227c3e0bc65c2c4844ea1dc8e6c352399e448049b0e02b502",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          242,
+          90
+        ],
+        "margins": [
+          17,
+          12,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.87890625,
+          0.78
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          240,
+          88
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.86328125,
+          0.74
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          239,
+          87
+        ],
+        "margins": [
+          19,
+          15,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.859375,
+          0.72
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 2,
+    "enclosedTransparent": 395,
+    "faint": 621,
+    "possibleMatte": 194
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.3249,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:23:07.131813+00:00"
+}

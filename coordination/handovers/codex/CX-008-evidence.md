@@ -247,3 +247,7 @@ A. steinitzi r3 now five bars. Check first bar position and dorsal clearance. Sh
 ## CX-008 · 064,065 follow-up
 
 Wheeler goby and C. snelliusi. Recheck dorsal counts and cheek ridges. Sheets, 42 tests and Debug passed. Next 066 C. aurocingulus.
+
+## CX-008 · 066,067 follow-up
+
+C. aurocingulus and F. aureus. Check spot regularity, dorsal spines and translucent edges. Sheets, 42 tests and Debug passed. 068 still unresolved stripe and tail evidence. Next 069 I. ornatus.

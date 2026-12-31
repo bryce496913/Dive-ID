@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f9e59534-295b-5d1e-8b20-7cd006eb1b3a",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f9e59534-295b-5d1e-8b20-7cd006eb1b3a",
+    "assetID": "illus:f9e59534-295b-5d1e-8b20-7cd006eb1b3a:adult:lateral",
+    "scientificName": "Ctenogobiops aurocingulus",
+    "commonName": "Gold-streaked prawn-goby",
+    "master": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/native.png",
+    "nativeSHA256": "9245fb9d028820cdc1ca46275b50818963e91c521fac230615ad26437f4feba8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review first dorsal spine count and spot regularity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/generation.json",
+    "generationSHA256": "5ea65b7431a9268fe90db050ebf88ec18cf643ce7f03fcd393f446b5c3b4bee8",
+    "origin": "Reports/IllustrationReview/CX-008/066/f9e59534-295b-5d1e-8b20-7cd006eb1b3a/generation.json",
+    "originSHA256": "5ea65b7431a9268fe90db050ebf88ec18cf643ce7f03fcd393f446b5c3b4bee8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e3915b3823c16690ccd16a2b810c6940fee442f21c4342817f6bf616b3879c80",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      710
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 399,
+  "path": "display/f9e59534-295b-5d1e-8b20-7cd006eb1b3a-illus-adult-lateral-r1.webp",
+  "bytes": 96922,
+  "format": "webp",
+  "sha256": "26d7201c161fcd48bf54cb99312a79ded5c3796cf033a327e42dee68890a8f64",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          74,
+          52,
+          971,
+          352
+        ],
+        "margins": [
+          74,
+          52,
+          53,
+          47
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7518796992481203
+        ],
+        "centerOffset": [
+          10.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          76,
+          55,
+          957,
+          349
+        ],
+        "margins": [
+          76,
+          55,
+          67,
+          50
+        ],
+        "occupancy": [
+          0.8603515625,
+          0.7368421052631579
+        ],
+        "centerOffset": [
+          4.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          57,
+          956,
+          348
+        ],
+        "margins": [
+          77,
+          57,
+          68,
+          51
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7293233082706767
+        ],
+        "centerOffset": [
+          4.5,
+          3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 39,
+    "outsideLargest": 81,
+    "enclosedTransparent": 1979,
+    "faint": 4878,
+    "possibleMatte": 2716
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8734,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:23:07.077439+00:00"
+}
