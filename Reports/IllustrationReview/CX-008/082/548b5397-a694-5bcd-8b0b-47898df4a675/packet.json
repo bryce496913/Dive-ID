@@ -1,0 +1,95 @@
+{
+  "speciesId": "548b5397-a694-5bcd-8b0b-47898df4a675",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:10206",
+    "inaturalist:photo:18859166"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChilomycterus reticulatus (Spotfin burrfish), 548b5397-a694-5bcd-8b0b-47898df4a675. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Diodontidae (porcupinefishes (burrfishes)), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 69.7 cm. Recorded at depths of 20–100 m.\n\nG — Biology\nAdult. Uninflated burrfish. Broad blunt head and rotund tapering trunk with short stout fixed triangular spines. High large eye and small beak-like mouth. Pale warm grey brown skin covered with many irregular small solid dark brown to black rounded spots, fading toward pale underside. Spots also on translucent fins including tail. Fan pectoral, single short dorsal and matching anal far back, narrow tail wrist, rounded fan tail. No pelvic fins. compressed. Dorsal fin: 12–14 soft rays. Anal fin: 11–14 soft rays\nCompare against check spines and pelvic absence. Prevent ballooning and invented scales. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, uninflated. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d67ee5069ce782f434fbaefec22ae5cc8e0bcadcbbfaa5ec3a819df464ebf01c",
+  "appearanceSHA256": "afbe52c4ee1c4702f04928cb0a197c143cb2ccf6260627066d23c8c1cb7507e6",
+  "identitySHA256": "8253111e682c714a5e699e4bd759dd56af014bae2f2c1d2079fe92fd840d08bc",
+  "promptSHA256": "6c0f20eb7a3d71bba8eebfd1fa028cfda40754c148255fcf0d09f7d8b7767e88",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: blue; spots."
+  ],
+  "group": "puffer",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "puffer",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/845f1e00-595a-522d-a802-329d78aa438c-illus-adult-lateral-r2.webp",
+      "sha256": "54cd7edd15f9bb98ca5f0c298f39316966e827e2046cc6702791952b46baea88",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "puffer"
+    },
+    "speciesId": "548b5397-a694-5bcd-8b0b-47898df4a675",
+    "scientificName": "Chilomycterus reticulatus",
+    "commonName": "Spotfin burrfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:10206",
+      "inaturalist:photo:18859166"
+    ],
+    "priorHold": "Overhead surface view distorts outline and obscures fin spots. inaturalist:photo:18859166",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:415,1110",
+        "lineSHA256": "9b06fb0ec6efd675b088b1057565cae5e8225f877151d8052c70e737ac269037"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:10206",
+        "lineSHA256": "a83df5c6eefa3df3143d25707425fad3c01c7b9fb53a57380b6ae875d7d0c4c8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Chilomycterus reticulatus",
+        "lineSHA256": "43e98c52df8c7d2068cab1b07526202be6d3c6bf5fce56a30133da13f8483f96"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:18859166",
+        "lineSHA256": "2754355337fbb67fcbd850e0b0f5e6a59268a0087ac6946351dc810155f74273"
+      }
+    ],
+    "diagnostics": "Adult. Uninflated burrfish. Broad blunt head and rotund tapering trunk with short stout fixed triangular spines. High large eye and small beak-like mouth. Pale warm grey brown skin covered with many irregular small solid dark brown to black rounded spots, fading toward pale underside. Spots also on translucent fins including tail. Fan pectoral, single short dorsal and matching anal far back, narrow tail wrist, rounded fan tail. No pelvic fins. compressed. Dorsal fin: 12–14 soft rays. Anal fin: 11–14 soft rays",
+    "reviewEvidence": "Archive 18859166 resolves dark spots down narrowing grey flank and onto posterior fin. Keys 415 and 1110 explicitly support spotted fins. FishBase 10206 supports grey brown and black spotting. Check uninflated body depth and fixed spine size."
+  },
+  "photo": "archive/legacy-species-images/Images/548b5397-a694-5bcd-8b0b-47898df4a675-inat-18859166.jpg",
+  "photoSHA256": "dc0de85339a83bd9a0010b882b7acdb39fca042414fce8552c1591bda24b7643"
+}

@@ -10,7 +10,7 @@ Remora remora | — | — | Overhead attachment view. Verify disc length and lat
 Elops machnata | — | — | Stranded specimen partly decomposed. Need intact live fins. inaturalist:photo:15485626
 Chaetodipterus faber | — | — | Oblique suspended fish. Verify tail contour and mature vertical bars. inaturalist:photo:63886548
 Zabidius novemaculeatus | — | — | Distant school with haze. Need clear dorsal and flank spots. inaturalist:photo:389873601
-Fistularia commersonii | — | — | Camouflaged against substrate. Need full filament and blue spot evidence. inaturalist:photo:263400631
+[Fistularia commersonii](32b0d5bf-0d95-57ae-943e-0dbe3294675f/) | 2 | [master](32b0d5bf-0d95-57ae-943e-0dbe3294675f/r2/native.png) · [display](exports/contract/32b0d5bf-0d95-57ae-943e-0dbe3294675f/be1028b73817a86e/display/32b0d5bf-0d95-57ae-943e-0dbe3294675f-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/32b0d5bf-0d95-57ae-943e-0dbe3294675f/76c00a12ca5b5b53/thumbnails/32b0d5bf-0d95-57ae-943e-0dbe3294675f-illus-adult-lateral-r2-thumb.webp) | display strict margins, thumbnail strict margins · Check filament at thumbnail size and pelvic visibility.
 Fistularia petimba | — | — | Measurement photo lacks live colour and clear tail filament. inaturalist:photo:349846892
 Fistularia tabacaria | — | — | Snout only. Need full body and fin position. inaturalist:photo:426766320
 Cardisoma carnifex | — | — | Burrow obscures leg count and carapace shape. inaturalist:photo:454115722

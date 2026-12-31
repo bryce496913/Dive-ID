@@ -287,3 +287,7 @@ T. ovatus r2 corrected dorsal and pelvic. Recheck spot spacing. Sheets, 42 tests
 ## CX-008 · 081 follow-up
 
 Arc-eye hawkfish r2. Recheck arc edging and gill bars. Sheets, 42 tests and Debug passed. Next 082 C. reticulatus.
+
+## CX-008 · 082,083 follow-up
+
+Spotted burrfish and bluespotted cornetfish r2 with two lines and pale fins. Check spine size and filament visibility. Sheets, 42 tests and Debug passed. Next 084 M. violacea.
