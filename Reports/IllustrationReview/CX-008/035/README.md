@@ -6,7 +6,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Chaetodontoplus meredithi | — | — | Black flank lost against background. Need clear tail and white collar view versus personifer. inaturalist:photo:10070858
+[Chaetodontoplus meredithi](64d8739d-95a1-51fc-91fe-9339990d894c/) | 1 | [master](64d8739d-95a1-51fc-91fe-9339990d894c/native.png) · [display](exports/contract/64d8739d-95a1-51fc-91fe-9339990d894c/eacc6e9e6675dda1/display/64d8739d-95a1-51fc-91fe-9339990d894c-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/64d8739d-95a1-51fc-91fe-9339990d894c/f199ba73d31fb8a2/thumbnails/64d8739d-95a1-51fc-91fe-9339990d894c-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Review collar taper, cheek spine and fin edging.
 Chaetodontoplus mesoleucus | — | — | Handled specimen. Confirm mature reticulation and undisturbed fin outline. inaturalist:photo:613874745
 Chaetodontoplus niger | — | — | Shadow and blue cast conceal facial detail and dorsal edging. inaturalist:photo:388939006
 [Chaetodontoplus personifer](5eb2be4c-61f3-596c-b14a-2bcb20449c30/) | 1 | [master](5eb2be4c-61f3-596c-b14a-2bcb20449c30/native.png) · [display](exports/contract/5eb2be4c-61f3-596c-b14a-2bcb20449c30/4289effcefc0f0e0/display/5eb2be4c-61f3-596c-b14a-2bcb20449c30-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/5eb2be4c-61f3-596c-b14a-2bcb20449c30/5ed3a86b1509c0bb/thumbnails/5eb2be4c-61f3-596c-b14a-2bcb20449c30-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check band width against C. meredithi and extent of yellow breast.

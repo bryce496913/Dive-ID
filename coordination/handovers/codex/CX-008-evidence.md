@@ -187,3 +187,7 @@ Added Johnrandallia and two Centropyge. Review muzzle, violet field and anterior
 ## CX-008 · 034 follow-up
 
 Added joculator and tibicen. Check blue crescent and white mark shape. 42 tests and Debug inventory passed. Continue at 035.
+
+## CX-008 · 035,036 follow-up
+
+Added meredithi and two Bodianus. Check collar, spot sizes and diagonal band. 42 tests and Debug inventory passed. Continue at 037.

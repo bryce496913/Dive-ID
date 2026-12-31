@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "509997eb-eed8-5c79-b75f-a2769e003311",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "509997eb-eed8-5c79-b75f-a2769e003311",
+    "assetID": "illus:509997eb-eed8-5c79-b75f-a2769e003311:adult:lateral",
+    "scientificName": "Bodianus mesothorax",
+    "commonName": "Splitlevel hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/509997eb-eed8-5c79-b75f-a2769e003311/native.png",
+    "nativeSHA256": "7f8916e6f99f0249dd0448e1adfdc53b52b5c141b3f9f027b196b291c003249e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review band at dorsal origin, fin clearance and body depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/509997eb-eed8-5c79-b75f-a2769e003311/generation.json",
+    "generationSHA256": "cbeadaa2a452911a1848ce2411e00e811fded3e87de080f70e47b72029b390e4",
+    "origin": "Reports/IllustrationReview/CX-008/036/509997eb-eed8-5c79-b75f-a2769e003311/generation.json",
+    "originSHA256": "cbeadaa2a452911a1848ce2411e00e811fded3e87de080f70e47b72029b390e4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "77d2f3ef05fe5f932ceda16f22f553187c643e4209d7886a75b6928d4dcceb44",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1746,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 565,
+  "path": "display/509997eb-eed8-5c79-b75f-a2769e003311-illus-adult-lateral-r1.webp",
+  "bytes": 126300,
+  "format": "webp",
+  "sha256": "10dc275f95be7bf680e8f300aa322775c8668de068a000bdc448e974b56c6c65",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          66,
+          46,
+          976,
+          515
+        ],
+        "margins": [
+          66,
+          46,
+          48,
+          50
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8300884955752212
+        ],
+        "centerOffset": [
+          9.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          68,
+          65,
+          970,
+          493
+        ],
+        "margins": [
+          68,
+          65,
+          54,
+          72
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7575221238938054
+        ],
+        "centerOffset": [
+          7.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          66,
+          970,
+          492
+        ],
+        "margins": [
+          68,
+          66,
+          54,
+          73
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7539823008849558
+        ],
+        "centerOffset": [
+          7.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 305,
+    "outsideLargest": 2423,
+    "enclosedTransparent": 2241,
+    "faint": 8848,
+    "possibleMatte": 4071
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.648,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:37:12.398594+00:00"
+}
