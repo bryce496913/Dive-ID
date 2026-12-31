@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1695d4a3-6635-5dda-9299-0d140a54fccb",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1695d4a3-6635-5dda-9299-0d140a54fccb",
+    "assetID": "illus:1695d4a3-6635-5dda-9299-0d140a54fccb:adult:lateral",
+    "scientificName": "Lutjanus decussatus",
+    "commonName": "Checkered snapper",
+    "master": "Reports/IllustrationReview/CX-008/053/1695d4a3-6635-5dda-9299-0d140a54fccb/native.png",
+    "nativeSHA256": "318b6b0214121c9d7f9f3f71d7eadc2bd188c0b45f66229aee8fffd06d41e212",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal stripe position and upper checker spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/053/1695d4a3-6635-5dda-9299-0d140a54fccb/generation.json",
+    "generationSHA256": "5b637ac01542d5c3aa04e17991046ddd2c4ca727d1d006fe029772245ac3f826",
+    "origin": "Reports/IllustrationReview/CX-008/053/1695d4a3-6635-5dda-9299-0d140a54fccb/generation.json",
+    "originSHA256": "5b637ac01542d5c3aa04e17991046ddd2c4ca727d1d006fe029772245ac3f826"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1bc7643b9aef9c11495a430cf6aeeedb00b2f46f4447887790acee53183ae49b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      26,
+      8,
+      1773,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/1695d4a3-6635-5dda-9299-0d140a54fccb-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14064,
+  "format": "webp",
+  "sha256": "c87093f459390668d8d196499c4a318ce6b8dc376569cf1837df2f821a0b6d16",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          14,
+          244,
+          126
+        ],
+        "margins": [
+          9,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          16,
+          242,
+          124
+        ],
+        "margins": [
+          11,
+          16,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          17,
+          242,
+          123
+        ],
+        "margins": [
+          12,
+          17,
+          14,
+          17
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          -1.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 53,
+    "enclosedTransparent": 399,
+    "faint": 677,
+    "possibleMatte": 149
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.5119,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:39:58.587643+00:00"
+}

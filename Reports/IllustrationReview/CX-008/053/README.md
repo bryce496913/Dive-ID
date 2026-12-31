@@ -25,7 +25,7 @@ Lutjanus carponotatus | — | — | Frontal cluster obscures lateral stripe traj
 Lutjanus coeruleolineatus | — | — | Resolve truncate tail export versus apparent fork in photo. Confirm blue stripe count and mixed school identity. inaturalist:photo:61723990
 Lutjanus colorado | — | — | Tail cropped and murk suppresses red tone. Check full profile. inaturalist:photo:684294175
 Lutjanus cyanopterus | — | — | Surface reflections and steep angle obscure pelvic and anal colours. inaturalist:photo:617960369
-Lutjanus decussatus | — | — | Dorsal view only. Need lateral checker pattern and caudal detail. inaturalist:photo:727968859
+[Lutjanus decussatus](1695d4a3-6635-5dda-9299-0d140a54fccb/) | 1 | [master](1695d4a3-6635-5dda-9299-0d140a54fccb/native.png) · [display](exports/contract/1695d4a3-6635-5dda-9299-0d140a54fccb/aa0a6587955c5e61/display/1695d4a3-6635-5dda-9299-0d140a54fccb-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/1695d4a3-6635-5dda-9299-0d140a54fccb/1bc7643b9aef9c11/thumbnails/1695d4a3-6635-5dda-9299-0d140a54fccb-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check caudal stripe position and upper checker spacing.
 Lutjanus dentatus | — | — | Red landed specimen against grey catalogue cues. Verify live phase and identification. inaturalist:photo:228600645
 Lutjanus dodecacanthoides | — | — | Resolve truncate tail export versus apparent fork in photo. Check fine yellow lines and age. inaturalist:photo:320962963
 Lutjanus ehrenbergii | — | — | Resolve truncate tail export versus apparent fork in photo. Verify dark stripe placement. inaturalist:photo:19684791
