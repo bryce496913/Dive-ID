@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5e247efe-3b89-56a7-81be-13dd291ad573",
+    "variant": "adult",
+    "group": "tang",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e247efe-3b89-56a7-81be-13dd291ad573",
+    "assetID": "illus:5e247efe-3b89-56a7-81be-13dd291ad573:adult:lateral",
+    "scientificName": "Acanthurus dussumieri",
+    "commonName": "Eyestripe surgeonfish",
+    "master": "Reports/IllustrationReview/CX-008/045/5e247efe-3b89-56a7-81be-13dd291ad573/native.png",
+    "nativeSHA256": "7a8437a450c65467251e373624315bd70912b1f125340c0690f3ffa88e1e9f33",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check exaggerated line contrast and anal margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/5e247efe-3b89-56a7-81be-13dd291ad573/generation.json",
+    "generationSHA256": "5dcc4d9bb813c22f6aae486cbb2185dd823f2f9b3ff37234c60439436feb7e3d",
+    "origin": "Reports/IllustrationReview/CX-008/045/5e247efe-3b89-56a7-81be-13dd291ad573/generation.json",
+    "originSHA256": "5dcc4d9bb813c22f6aae486cbb2185dd823f2f9b3ff37234c60439436feb7e3d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2326692b8d423a922c04eec7360a604d45e4060aad1334991d670e8e8305ecff",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      39,
+      0,
+      1749,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 576,
+  "path": "display/5e247efe-3b89-56a7-81be-13dd291ad573-illus-adult-lateral-r1.webp",
+  "bytes": 151894,
+  "format": "webp",
+  "sha256": "90944a03f0ea7fd7e6e486642e5717ad349628112fa98753ecbdb9860f081e61",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          530
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8402777777777778
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          56,
+          977,
+          508
+        ],
+        "margins": [
+          48,
+          56,
+          47,
+          68
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7847222222222222
+        ],
+        "centerOffset": [
+          0.5,
+          -6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          56,
+          976,
+          507
+        ],
+        "margins": [
+          48,
+          56,
+          48,
+          69
+        ],
+        "occupancy": [
+          0.90625,
+          0.7829861111111112
+        ],
+        "centerOffset": [
+          0.0,
+          -6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 117,
+    "outsideLargest": 441,
+    "enclosedTransparent": 2033,
+    "faint": 5149,
+    "possibleMatte": 1219
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.5356,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:24:32.178044+00:00"
+}

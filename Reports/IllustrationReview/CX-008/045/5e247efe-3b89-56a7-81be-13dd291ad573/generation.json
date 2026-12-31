@@ -1,0 +1,99 @@
+{
+  "speciesId": "5e247efe-3b89-56a7-81be-13dd291ad573",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1256",
+    "inaturalist:photo:255491589"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAcanthurus dussumieri (Eyestripe surgeonfish), 5e247efe-3b89-56a7-81be-13dd291ad573. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Acanthuridae (surgeonfishes, tangs, unicornfishes), recorded from the Indian and Pacific Oceans. Reaches about 54 cm total length. Recorded at depths of 4–131 m.\n\nG — Biology\nAdult. Deep oval adult surgeonfish, brown grey flank covered with very fine wavy horizontal blue lines, blue grey reticulated face, orange yellow band through eye, blue chin, mustard dorsal and anal edged blue, white scalpel on black patch, blue crescent tail dotted darker blue. compressed. terminal mouth. Dorsal fin: 9 spines, 25–27 soft rays. Anal fin: 3 spines, 24–26 soft rays\nCompare against check spine position and colour phase. Prevent extra scalpel and decorative spines. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "1a2782de866ebd22e3a0f53b42548518fc2810526cf1c64936de4d46f4fe24b4",
+  "appearanceSHA256": "5dd86b14a0b121593997cefa5936a9d7e64776a577b4d7275c57938b519465c5",
+  "identitySHA256": "f7005774569b672e820ff08e403687f3aebcb7a6f4843a20869f1bb6a5197f07",
+  "promptSHA256": "595a76a8b54f3e799abcd632132b2b43c02e2f8ad8313b795ec2a6d40ef830d7",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here."
+  ],
+  "group": "tang",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "tang",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "tang"
+    },
+    "speciesId": "5e247efe-3b89-56a7-81be-13dd291ad573",
+    "scientificName": "Acanthurus dussumieri",
+    "commonName": "Eyestripe surgeonfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1256",
+      "inaturalist:photo:255491589"
+    ],
+    "priorHold": "Head in shadow. Need complete eye stripe and lateral linework. inaturalist:photo:255491589",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:368",
+        "lineSHA256": "63458eb50d3602980ec8bdf117183b119b3f27ec28653b67936d4b1fced1c084"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1256",
+        "lineSHA256": "5433689264923bc546a2f310107d3424a2d2c2754cce9c1c2cb5d569a1a0d7e1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Acanthurus dussumieri",
+        "lineSHA256": "f3767392f78cf13b80e9a08c6373b3dcf43c2177c904fc9c5d2e912503f8da2d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Augenstreifen-Doktorfisch, fr:Acanthurus dussumieri, es:Acanthurus dussumieri, it:Acanthurus dussumieri",
+        "lineSHA256": "0d23ec88736bb269d10d8a606a664dbd81fbebbf221e3f8c6da5cff898356a4d"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval adult surgeonfish, brown grey flank covered with very fine wavy horizontal blue lines, blue grey reticulated face, orange yellow band through eye, blue chin, mustard dorsal and anal edged blue, white scalpel on black patch, blue crescent tail dotted darker blue. compressed. terminal mouth. Dorsal fin: 9 spines, 25–27 soft rays. Anal fin: 3 spines, 24–26 soft rays",
+    "reviewEvidence": "Shadowed head in archive. Brown flank, dotted blue crescent tail and yellow fins visible. FishBase 1256 and Key 368 support eye band, lines and spine contrast. Review head pattern against adult records."
+  },
+  "photo": "archive/legacy-species-images/Images/5e247efe-3b89-56a7-81be-13dd291ad573-inat-255491589.jpg",
+  "photoSHA256": "231f97d5be546b1561f6e3fb8727e464486ec8bdc199166a8005d74db79c3d65",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/045/5e247efe-3b89-56a7-81be-13dd291ad573/native.png",
+    "sha256": "7a8437a450c65467251e373624315bd70912b1f125340c0690f3ffa88e1e9f33"
+  }
+}

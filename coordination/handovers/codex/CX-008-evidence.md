@@ -199,3 +199,7 @@ Added Spanish hogfish and H. melanochir. Check fin hue and flank transitions. 03
 ## CX-008 · 041,042,043 follow-up
 
 Recovered cleaner, hogfish and cheek-lined wrasse. Eight-lined wrasse r3 shows eight long stripes plus extra short belly mark. Recheck before approval. 42 tests and Debug inventory passed. 044 unresolved identity and phase. Continue at 045.
+
+## CX-008 · 045 follow-up
+
+Sixbar wrasse and A. dussumieri captured. Review belly clearance and blue line contrast. Sheets checked, 42 tests and Debug passed. Next 046 Naso elegans.
