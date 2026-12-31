@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8",
+    "assetID": "illus:b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8:adult:lateral",
+    "scientificName": "Pycnochromis atripes",
+    "commonName": "Dark-fin chromis",
+    "master": "Reports/IllustrationReview/CX-008/019/b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8/native.png",
+    "nativeSHA256": "17b28d4e4df12655f32b05534c8a853334cc373fb081edd43f00b533e513a680",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review repeated spots on median fins against dark tips in archive and check tail hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/019/b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8/generation.json",
+    "generationSHA256": "f1609f2ad49a14563cd7a1e4f395024b2aa3dd10d0f714c9f2a13e5ff30bc1c8",
+    "origin": "Reports/IllustrationReview/CX-008/019/b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8/generation.json",
+    "originSHA256": "f1609f2ad49a14563cd7a1e4f395024b2aa3dd10d0f714c9f2a13e5ff30bc1c8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0e2749bce98df20747e6818de46497840fa946f8d3a745365d1820024962040c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      43,
+      0,
+      1756,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 144,
+  "path": "thumbnails/b9caee3d-5e1e-5a81-8af2-ffbad5be5bf8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11430,
+  "format": "webp",
+  "sha256": "9ee68b91e0314643b3ef2a7fd72aad19bfd91023c01d3099704414d89b737eec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          245,
+          133
+        ],
+        "margins": [
+          14,
+          11,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8472222222222222
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          243,
+          131
+        ],
+        "margins": [
+          16,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8194444444444444
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          14,
+          241,
+          130
+        ],
+        "margins": [
+          16,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8055555555555556
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 33,
+    "enclosedTransparent": 441,
+    "faint": 761,
+    "possibleMatte": 259
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2985,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:54:38.030425+00:00"
+}

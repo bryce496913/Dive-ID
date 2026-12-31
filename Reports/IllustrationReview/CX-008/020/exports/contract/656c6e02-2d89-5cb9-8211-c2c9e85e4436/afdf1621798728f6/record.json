@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "656c6e02-2d89-5cb9-8211-c2c9e85e4436",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "656c6e02-2d89-5cb9-8211-c2c9e85e4436",
+    "assetID": "illus:656c6e02-2d89-5cb9-8211-c2c9e85e4436:adult:lateral",
+    "scientificName": "Pycnochromis leucurus",
+    "commonName": "Whitetail chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/656c6e02-2d89-5cb9-8211-c2c9e85e4436/native.png",
+    "nativeSHA256": "98148290be198a43680062acdb5c13204bb00dbbdc6ca7a6296102321d013137",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review tail tips and saturation of head."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/656c6e02-2d89-5cb9-8211-c2c9e85e4436/generation.json",
+    "generationSHA256": "b911a57239629a44511575da971c9f280bc9571a474d5ca6747c2e366da3942b",
+    "origin": "Reports/IllustrationReview/CX-008/020/656c6e02-2d89-5cb9-8211-c2c9e85e4436/generation.json",
+    "originSHA256": "b911a57239629a44511575da971c9f280bc9571a474d5ca6747c2e366da3942b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "afdf1621798728f62f2fc2c1f35e2c37f4a51973020c32d6b538232a461c5810",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/656c6e02-2d89-5cb9-8211-c2c9e85e4436-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10330,
+  "format": "webp",
+  "sha256": "46e1382598cf0b0ef67efbd9d0bb935f685e47b8749ed9cf280a78dfa0847ce4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          11,
+          242,
+          128
+        ],
+        "margins": [
+          12,
+          11,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          20,
+          14,
+          241,
+          126
+        ],
+        "margins": [
+          20,
+          14,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          16,
+          237,
+          124
+        ],
+        "margins": [
+          20,
+          16,
+          19,
+          16
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 51,
+    "outsideLargest": 302,
+    "enclosedTransparent": 463,
+    "faint": 1016,
+    "possibleMatte": 578
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2577,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:56:07.628675+00:00"
+}

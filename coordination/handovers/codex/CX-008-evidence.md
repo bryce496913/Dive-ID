@@ -147,3 +147,7 @@ Three new drafts including revised Allen’s damsel with pelvic visible. Check e
 ## CX-008 · 018 follow-up
 
 Added P. coelestis and P. nigromanus. Review caudal colour and extent of black anal band. 42 tests and Debug inventory passed. Continue at 019.
+
+## CX-008 · 019 and 020 follow-up
+
+Four Pycnochromis drafts. Review median fin spots in atripes, white tail edges and nigrurus streamers. 42 tests and Debug inventory passed. Continue at 021.

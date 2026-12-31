@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e",
+    "assetID": "illus:fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e:adult:lateral",
+    "scientificName": "Pycnochromis nigrurus",
+    "commonName": "Blacktail chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e/native.png",
+    "nativeSHA256": "1d4faadf325835f5686f69ba3d4dd3564cbb480b0e457e7a1c36a8039f881cdc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review filament length, pelvic hue and yellow stripe placement."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e/generation.json",
+    "generationSHA256": "76ed3571eec0cb99749ec9f9c96c5e7978c0c6acaefeb69c66c08a12dbaa74aa",
+    "origin": "Reports/IllustrationReview/CX-008/020/fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e/generation.json",
+    "originSHA256": "76ed3571eec0cb99749ec9f9c96c5e7978c0c6acaefeb69c66c08a12dbaa74aa"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c3f08a65cba0a4959d022130b241c8085752857f3221eff7cd485d2ea97bc5ab",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12370,
+  "format": "webp",
+  "sha256": "9fd79339afe3a164ca212ebec4383737faaaeb6a3877a78a6fcc06c105edb06f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          242,
+          127
+        ],
+        "margins": [
+          14,
+          11,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          20,
+          18,
+          241,
+          124
+        ],
+        "margins": [
+          20,
+          18,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          19,
+          232,
+          123
+        ],
+        "margins": [
+          21,
+          19,
+          24,
+          17
+        ],
+        "occupancy": [
+          0.82421875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          -1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 69,
+    "outsideLargest": 471,
+    "enclosedTransparent": 454,
+    "faint": 1337,
+    "possibleMatte": 741
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7598,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:56:44.032137+00:00"
+}
