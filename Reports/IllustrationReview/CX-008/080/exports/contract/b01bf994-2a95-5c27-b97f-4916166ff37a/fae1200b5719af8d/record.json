@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b01bf994-2a95-5c27-b97f-4916166ff37a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "b01bf994-2a95-5c27-b97f-4916166ff37a",
+    "assetID": "illus:b01bf994-2a95-5c27-b97f-4916166ff37a:adult:lateral",
+    "scientificName": "Trachinotus ovatus",
+    "commonName": "Pompano",
+    "master": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/r2/native.png",
+    "nativeSHA256": "2763452da7b7c90d33e03490b18f910237d725fcba287c59a52f0e3981ae7a26",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic and dorsal corrected. Check lobe lengths and spot spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/r2/generation.json",
+    "generationSHA256": "8b6e84876a828744e99b4239492203898d1e595b48e5df8e901ac142b656cb8b",
+    "origin": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/r2/generation.json",
+    "originSHA256": "8b6e84876a828744e99b4239492203898d1e595b48e5df8e901ac142b656cb8b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fae1200b5719af8d91c18c9181aee28a3762fdc763612ddc7af330c202d0f7d8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/b01bf994-2a95-5c27-b97f-4916166ff37a-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 9108,
+  "format": "webp",
+  "sha256": "790a73b2d2b873a92d01d39db83e206e6528f51a6d2abdd7b841548ea0c7cc82",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          23,
+          243,
+          125
+        ],
+        "margins": [
+          17,
+          23,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7338129496402878
+        ],
+        "centerOffset": [
+          2.0,
+          4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          27,
+          241,
+          113
+        ],
+        "margins": [
+          19,
+          27,
+          15,
+          26
+        ],
+        "occupancy": [
+          0.8671875,
+          0.6187050359712231
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          28,
+          240,
+          112
+        ],
+        "margins": [
+          20,
+          28,
+          16,
+          27
+        ],
+        "occupancy": [
+          0.859375,
+          0.60431654676259
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 22,
+    "enclosedTransparent": 474,
+    "faint": 714,
+    "possibleMatte": 280
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.5804,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:45:59.211394+00:00"
+}

@@ -279,3 +279,7 @@ B. undulatus r3 shows reduced spine size. Composite check confirms clear backgro
 ## CX-008 · 078,079 follow-up
 
 Black jack and bigeye trevally r2. Check brow, eye size and dorsal tips. Sheets, 42 tests and Debug passed. Next 080 T. ovatus.
+
+## CX-008 · 080 follow-up
+
+T. ovatus r2 corrected dorsal and pelvic. Recheck spot spacing. Sheets, 42 tests and Debug passed. Next 081 P. arcatus.

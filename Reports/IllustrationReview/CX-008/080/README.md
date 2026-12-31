@@ -27,9 +27,11 @@ Trachinotus botla | — | — | Hand and overlapping catch conceal large flank s
 Trachinotus falcatus | — | — | Tiny early stage. Need adult body and fin colour. inaturalist:photo:22801095
 Trachinotus goodei | — | — | Barely visible outline against sand. Need side view for long lobes and bars. inaturalist:photo:611329770
 Trachinotus goreensis | — | — | Substrate obscures caudal fork, spots and leading rays. inaturalist:photo:662690083
-Trachinotus ovatus | — | — | Green haze hides flank spots and mouth. Confirm range. inaturalist:photo:158972976
+[Trachinotus ovatus](b01bf994-2a95-5c27-b97f-4916166ff37a/) | 2 | [master](b01bf994-2a95-5c27-b97f-4916166ff37a/r2/native.png) · [display](exports/contract/b01bf994-2a95-5c27-b97f-4916166ff37a/5e909e9894c19a7d/display/b01bf994-2a95-5c27-b97f-4916166ff37a-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/b01bf994-2a95-5c27-b97f-4916166ff37a/fae1200b5719af8d/thumbnails/b01bf994-2a95-5c27-b97f-4916166ff37a-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Pelvic and dorsal corrected. Check lobe lengths and spot spacing.
 Trachinotus rhodopus | — | — | Distant silhouette cannot establish fin length or colour. inaturalist:photo:471489007
 Trachinotus teraia | — | — | Caudal tips cut off and lower fins damaged. Verify intact outline. inaturalist:photo:317640799
 Trachurus novaezelandiae | — | — | Distant school. Need scute arrangement and clear head profile. inaturalist:photo:14760631
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

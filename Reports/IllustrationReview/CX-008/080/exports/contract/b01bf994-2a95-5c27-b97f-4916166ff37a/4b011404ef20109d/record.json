@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b01bf994-2a95-5c27-b97f-4916166ff37a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b01bf994-2a95-5c27-b97f-4916166ff37a",
+    "assetID": "illus:b01bf994-2a95-5c27-b97f-4916166ff37a:adult:lateral",
+    "scientificName": "Trachinotus ovatus",
+    "commonName": "Pompano",
+    "master": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/native.png",
+    "nativeSHA256": "ce18f50e34f176f568335cc9fead0e7a6e77844fd52f50ff09edfea0264eb103",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Dorsal too spiny and pelvic hidden."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/generation.json",
+    "generationSHA256": "961ca8f0c0472c3fd367e0c4798a76e658a862450afe91465eca927d660d8fa9",
+    "origin": "Reports/IllustrationReview/CX-008/080/b01bf994-2a95-5c27-b97f-4916166ff37a/generation.json",
+    "originSHA256": "961ca8f0c0472c3fd367e0c4798a76e658a862450afe91465eca927d660d8fa9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4b011404ef20109d3f012532f7bfda99a47f633c1d77b78d1ece66fb842b1f26",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/b01bf994-2a95-5c27-b97f-4916166ff37a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10116,
+  "format": "webp",
+  "sha256": "f833db3d3159062c880f06d5460e3766a4b7d6bd5385ffb14712e1d39dad4016",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          245,
+          122
+        ],
+        "margins": [
+          15,
+          13,
+          11,
+          16
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          20,
+          243,
+          115
+        ],
+        "margins": [
+          17,
+          20,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6884057971014492
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          21,
+          242,
+          114
+        ],
+        "margins": [
+          18,
+          21,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.875,
+          0.6739130434782609
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 26,
+    "enclosedTransparent": 413,
+    "faint": 617,
+    "possibleMatte": 201
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8198,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:45:57.620823+00:00"
+}
