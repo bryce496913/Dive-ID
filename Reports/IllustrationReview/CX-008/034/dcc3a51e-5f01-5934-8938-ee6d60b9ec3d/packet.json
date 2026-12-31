@@ -1,0 +1,98 @@
+{
+  "speciesId": "dcc3a51e-5f01-5934-8938-ee6d60b9ec3d",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6548",
+    "inaturalist:photo:14445484"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCentropyge tibicen (Keyhole angelfish), dcc3a51e-5f01-5934-8938-ee6d60b9ec3d. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Indian and Pacific Oceans. Reaches about 19 cm total length. Recorded at depths of 4–55 m.\n\nG — Biology\nAdult. Deep oval black dwarf angelfish with one tall narrow tapering white keyhole slash just behind shoulder, reaching from upper flank nearly to belly. Black tail, dorsal and anal with fine blue marginal lines. Yellow pointed pelvic below pectoral and yellow at front of anal fin. Dusky translucent pectoral with yellow base, small preopercular spine. compressed. truncate. terminal mouth. Dorsal fin: 14 spines, 15–16 soft rays. Anal fin: 3 spines, 16–17 soft rays. Yellow anal fin\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "4ed421482aa034fc7b8ec206078983c845f6559b69b22a41d02f1e89781fcf76",
+  "appearanceSHA256": "ac9c5e634d2c19fd1e0f150c0c8130573787bf1a39aafe4a8b2f850d8409be46",
+  "identitySHA256": "3cb690645f3653d9e7f3eb6407399f15c6c22e7135515a72026418d541f8d81e",
+  "promptSHA256": "4cfb3f80a6b73875dd40012c8865a2ae1e01869e4e367474ca712f652e441bda",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ornate",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    },
+    "speciesId": "dcc3a51e-5f01-5934-8938-ee6d60b9ec3d",
+    "scientificName": "Centropyge tibicen",
+    "commonName": "Keyhole angelfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6548",
+      "inaturalist:photo:14445484"
+    ],
+    "priorHold": "White narrow slit on black but lower fin hidden. Verify maturity and extent of yellow anal region. inaturalist:photo:14445484",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:779",
+        "lineSHA256": "a7d63eaa3a7016cd3f82a71b4d487a74acde725df8bffc72bf0c35d156281f58"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6548",
+        "lineSHA256": "25bee5659bd1ea20db42d7ee6b4f5b97a6f18476b56164c62b5ff128bbebb506"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Centropyge tibicen",
+        "lineSHA256": "0a2febfa8ee8b45b410cebb00a727f886bba8fb82d314d8cb301d971c355888a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:14445484",
+        "lineSHA256": "22ab115d02f106609a8998b50d7b2199ff15c1180a889e2ea207ddf2fe4d0f0a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Centropyge tibicen, es:Centropyge tibicen",
+        "lineSHA256": "243bf7ce5f02aa2beae72855dc979fd1df15e6f979d66f288c2dd32db30396b6"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval black dwarf angelfish with one tall narrow tapering white keyhole slash just behind shoulder, reaching from upper flank nearly to belly. Black tail, dorsal and anal with fine blue marginal lines. Yellow pointed pelvic below pectoral and yellow at front of anal fin. Dusky translucent pectoral with yellow base, small preopercular spine. compressed. truncate. terminal mouth. Dorsal fin: 14 spines, 15–16 soft rays. Anal fin: 3 spines, 16–17 soft rays. Yellow anal fin",
+    "reviewEvidence": "Archive shows narrow white vertical mark on deep black and yellow below. Key 779 confirms yellow anal and 6548 blue margins. Translations confirm yellow pelvic. Check anal extent and mark proportions."
+  },
+  "photo": "archive/legacy-species-images/Images/dcc3a51e-5f01-5934-8938-ee6d60b9ec3d-inat-14445484.jpg",
+  "photoSHA256": "3c77caf201211f38e0661c5656d3b3bdfcbeda3945c49456f0eee2bcb6768b06"
+}

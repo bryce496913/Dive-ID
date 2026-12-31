@@ -183,3 +183,7 @@ Added zanzibarensis and zoster. Review spot size and central band. 42 tests and 
 ## CX-008 · 033 follow-up
 
 Added Johnrandallia and two Centropyge. Review muzzle, violet field and anterior dorsal. 42 tests and Debug inventory passed. Continue at 034.
+
+## CX-008 · 034 follow-up
+
+Added joculator and tibicen. Check blue crescent and white mark shape. 42 tests and Debug inventory passed. Continue at 035.
