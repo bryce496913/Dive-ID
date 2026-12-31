@@ -303,3 +303,7 @@ Holothuria tubulosa relaxed pose and Aluterus monoceros r2 restored pectoral. Ch
 ## CX-008 · 090,096 follow-up
 
 Pervagor spilosoma and Pontinus furcirhinus r2. Check spine ordinal and catalog spelling. Sheets, 42 tests and Debug passed. Next 097 Scorpaenodes guamensis.
+
+## CX-008 · 085,097 follow-up
+
+Scorpaenodes guamensis and Sargocentron marisrubri r2. Check dorsal count and upper cheek spur. Sheets, 42 tests and Debug passed. Rechecked through 104. Next 002 Apogonichthyoides taeniatus.

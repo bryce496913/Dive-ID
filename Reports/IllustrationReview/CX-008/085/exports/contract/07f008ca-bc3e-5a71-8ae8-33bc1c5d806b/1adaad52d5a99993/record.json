@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "07f008ca-bc3e-5a71-8ae8-33bc1c5d806b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "07f008ca-bc3e-5a71-8ae8-33bc1c5d806b",
+    "assetID": "illus:07f008ca-bc3e-5a71-8ae8-33bc1c5d806b:adult:lateral",
+    "scientificName": "Sargocentron marisrubri",
+    "commonName": "Sargocentron marisrubri",
+    "master": "Reports/IllustrationReview/CX-008/085/07f008ca-bc3e-5a71-8ae8-33bc1c5d806b/r2/native.png",
+    "nativeSHA256": "ecaf9ea9211dd18397f23a5c1fa5ce22bf554a7e49ed0f7a1918b06dcac9fff8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review possible extra upper cheek spur, dorsal mark and saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/085/07f008ca-bc3e-5a71-8ae8-33bc1c5d806b/r2/generation.json",
+    "generationSHA256": "809bd94544ba9bc931740c36176b91cc68bf8bbb6b47442b74f618182c4f3222",
+    "origin": "Reports/IllustrationReview/CX-008/085/07f008ca-bc3e-5a71-8ae8-33bc1c5d806b/r2/generation.json",
+    "originSHA256": "809bd94544ba9bc931740c36176b91cc68bf8bbb6b47442b74f618182c4f3222"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1adaad52d5a999933f1151260b9fe093b130e2cda446fe18e9c230d0e44fbc58",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/07f008ca-bc3e-5a71-8ae8-33bc1c5d806b-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 11758,
+  "format": "webp",
+  "sha256": "98b7f4cf09680e915c183cedd0fe678b026cf1a09ee1435db6cd12bfd38f6bbf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          13,
+          241,
+          123
+        ],
+        "margins": [
+          19,
+          13,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          16,
+          238,
+          121
+        ],
+        "margins": [
+          22,
+          16,
+          18,
+          18
+        ],
+        "occupancy": [
+          0.84375,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          17,
+          237,
+          120
+        ],
+        "margins": [
+          22,
+          17,
+          19,
+          19
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7410071942446043
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 15,
+    "enclosedTransparent": 561,
+    "faint": 759,
+    "possibleMatte": 147
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.9838,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:06:39.456066+00:00"
+}
