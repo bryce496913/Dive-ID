@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "89633970-40a5-52b3-9b0f-95c8d090c877",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "89633970-40a5-52b3-9b0f-95c8d090c877",
+    "assetID": "illus:89633970-40a5-52b3-9b0f-95c8d090c877:adult:lateral",
+    "scientificName": "Parupeneus indicus",
+    "commonName": "Indian goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/native.png",
+    "nativeSHA256": "6fd99e4548b034a4b744e28b8661c0d67330cad2d6e947e179f2300d4b4caa7a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Tail appears yellower than expected. Check patch length, barbel length and caudal hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/generation.json",
+    "generationSHA256": "d1b7a88924df9f1d4cf17e1f7365ddb295de1c37ae5f658def848379cd12e500",
+    "origin": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/generation.json",
+    "originSHA256": "d1b7a88924df9f1d4cf17e1f7365ddb295de1c37ae5f658def848379cd12e500"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c5cb80fcd1db015b1a85351cb21d1a371d3b33359c48ace0c19c82db5f3fad6d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      20,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/89633970-40a5-52b3-9b0f-95c8d090c877-illus-adult-lateral-r1.webp",
+  "bytes": 111016,
+  "format": "webp",
+  "sha256": "494cff61a50d6fc9c303ddb9c95164b63ca4ba937f1ada6ecb7814962f8662bf",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          500
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          51
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8239564428312159
+        ],
+        "centerOffset": [
+          0.0,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          75,
+          74,
+          966,
+          470
+        ],
+        "margins": [
+          75,
+          74,
+          58,
+          81
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7186932849364791
+        ],
+        "centerOffset": [
+          8.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          74,
+          964,
+          470
+        ],
+        "margins": [
+          76,
+          74,
+          60,
+          81
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7186932849364791
+        ],
+        "centerOffset": [
+          8.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 212,
+    "outsideLargest": 971,
+    "enclosedTransparent": 2292,
+    "faint": 7888,
+    "possibleMatte": 3588
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2206,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:23:59.375612+00:00"
+}

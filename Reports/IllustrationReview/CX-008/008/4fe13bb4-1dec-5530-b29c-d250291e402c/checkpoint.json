@@ -1,0 +1,185 @@
+{
+  "id": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "2b8dae8b4eff32dbb5d10cf93954e1ce088ecbc808a9e61892820ffe64a65e27",
+      "usage": "standard candidate",
+      "processingID": "143481438f1c403baae2341752f9ecca017d3b698374214abe8daa6b69c9955a",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/008/exports/contract/4fe13bb4-1dec-5530-b29c-d250291e402c/143481438f1c403b/display/4fe13bb4-1dec-5530-b29c-d250291e402c-illus-adult-lateral-r1.webp",
+      "bytes": 120590,
+      "size": [
+        1024,
+        561
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "3b468720fa6eb8696beb62e0dcbc9dd3079295e966fe9fdc7a2c8163d96f42c4",
+      "usage": "standard candidate",
+      "processingID": "afd310c7d4ec3add47e704e549035991c7057da996392fccf459bf4809baa6de",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/008/exports/contract/4fe13bb4-1dec-5530-b29c-d250291e402c/afd310c7d4ec3add/thumbnails/4fe13bb4-1dec-5530-b29c-d250291e402c-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11882,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+      "assetID": "illus:4fe13bb4-1dec-5530-b29c-d250291e402c:adult:lateral",
+      "scientificName": "Mullus surmuletus",
+      "commonName": "Surmullet",
+      "master": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/native.png",
+      "nativeSHA256": "2cc66b1858f733b4955f68624e541102fdd972a3c11d5dadfce3e701a3f03e29",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check barbel length, dorsal band and foraging colour."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/generation.json",
+      "generationSHA256": "3cbd7e886ae97c280b4f0e2d228ae9ee64a927e3f289b647fe2d7078f6e7b5ed",
+      "origin": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/generation.json",
+      "originSHA256": "3cbd7e886ae97c280b4f0e2d228ae9ee64a927e3f289b647fe2d7078f6e7b5ed"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1578636,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1762,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            12,
+            0
+          ],
+          "occupancy": [
+            0.9932356257046223,
+            1.0
+          ],
+          "centerOffset": [
+            -6.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            60,
+            43,
+            1747,
+            824
+          ],
+          "margins": [
+            60,
+            43,
+            27,
+            63
+          ],
+          "occupancy": [
+            0.9509582863585119,
+            0.8804960541149943
+          ],
+          "centerOffset": [
+            16.5,
+            -10.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            61,
+            44,
+            1746,
+            823
+          ],
+          "margins": [
+            61,
+            44,
+            28,
+            64
+          ],
+          "occupancy": [
+            0.9498308906426156,
+            0.8782412626832018
+          ],
+          "centerOffset": [
+            16.5,
+            -10.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 207,
+      "opaqueEdge": 0,
+      "components": 2840,
+      "outsideLargest": 13045,
+      "enclosedTransparent": 4302,
+      "faint": 42979,
+      "possibleMatte": 17589
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "008",
+  "processed": "2026-12-30",
+  "scientificReview": "Check barbel length, dorsal band and foraging colour.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+    "revision": 1,
+    "text": "Striped red mullet with mottled red flanks, two pale chin barbels and a yellow forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "2cc66b1858f733b4955f68624e541102fdd972a3c11d5dadfce3e701a3f03e29",
+    "hashes": [
+      "2b8dae8b4eff32dbb5d10cf93954e1ce088ecbc808a9e61892820ffe64a65e27",
+      "3b468720fa6eb8696beb62e0dcbc9dd3079295e966fe9fdc7a2c8163d96f42c4"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+    "assetID": "illus:4fe13bb4-1dec-5530-b29c-d250291e402c:adult:lateral",
+    "scientificName": "Mullus surmuletus",
+    "commonName": "Surmullet",
+    "master": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/native.png",
+    "nativeSHA256": "2cc66b1858f733b4955f68624e541102fdd972a3c11d5dadfce3e701a3f03e29",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check barbel length, dorsal band and foraging colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/generation.json",
+    "generationSHA256": "3cbd7e886ae97c280b4f0e2d228ae9ee64a927e3f289b647fe2d7078f6e7b5ed",
+    "origin": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/generation.json",
+    "originSHA256": "3cbd7e886ae97c280b4f0e2d228ae9ee64a927e3f289b647fe2d7078f6e7b5ed"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "afd310c7d4ec3add47e704e549035991c7057da996392fccf459bf4809baa6de",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/4fe13bb4-1dec-5530-b29c-d250291e402c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11882,
+  "format": "webp",
+  "sha256": "3b468720fa6eb8696beb62e0dcbc9dd3079295e966fe9fdc7a2c8163d96f42c4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          245,
+          123
+        ],
+        "margins": [
+          14,
+          11,
+          11,
+          17
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8
+        ],
+        "centerOffset": [
+          1.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          17,
+          243,
+          121
+        ],
+        "margins": [
+          19,
+          17,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          18,
+          242,
+          120
+        ],
+        "margins": [
+          20,
+          18,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7285714285714285
+        ],
+        "centerOffset": [
+          3.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 40,
+    "outsideLargest": 115,
+    "enclosedTransparent": 466,
+    "faint": 883,
+    "possibleMatte": 242
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.176,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:23:15.240439+00:00"
+}

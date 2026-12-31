@@ -1,0 +1,97 @@
+{
+  "speciesId": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1327",
+    "inaturalist:photo:326147277"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMullus surmuletus (Surmullet), 4fe13bb4-1dec-5530-b29c-d250291e402c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Mullidae (goatfishes), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 40 cm standard length. Recorded at depths of 5–409 m.\n\nG — Biology\nAdult. Striped red mullet in mottled foraging colour as observed. Long silver white body with broken brick red patches, red-brown horizontal stripe through eye along side, fine yellowish horizontal lines and pale underside. Small mouth with two fine white chin barbels trailing down and forward, both fully visible with generous clear margin. Two separate dorsal fins, triangular first with dark brown horizontal stripe and yellow accents. Forked yellow tail. torpedo. forked\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "4470982a8b114cc189b31632ec2683ada572b965d0c68a8a487085f1dae80aec",
+  "appearanceSHA256": "87df0dc7245e34cea9fa6234cdf5c2d8aed1fe4fa35f52b312ea90130262d872",
+  "identitySHA256": "ba822f0b7dcae443909b54957a5a5a828c4a16b3b4b150139c33bb2d3134a7ea",
+  "promptSHA256": "ec53d2638df72431d2e31517adf191a390b65b66b88e86c30db728d13db6b8f5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "4fe13bb4-1dec-5530-b29c-d250291e402c",
+    "scientificName": "Mullus surmuletus",
+    "commonName": "Surmullet",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1327",
+      "inaturalist:photo:326147277"
+    ],
+    "priorHold": "Strong mottling and possible feeding colour change. Check resting adult stripe and first dorsal pattern. inaturalist:photo:326147277",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1327",
+        "lineSHA256": "c919bc8f64b6d172b0697325d4f492f6359507d93334ce48abaf5bec27c7a49e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Striped red mullet",
+        "lineSHA256": "4d9037f17f8070075bc22d9d7c5d8f78f7bd5503d88eaf45e608b1ecf8f4fe72"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:326147277",
+        "lineSHA256": "48dc7028040884fa739b71404d67524da93f3be7c91204ab75fe7e7a1bf91d7b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Streifenbarbe, fr:Mullus surmuletus, es:Mullus surmuletus, it:Mullus surmuletus",
+        "lineSHA256": "751df20a834979e36df50e9bfb92a25d2f3bd3031d3f624a720a5a11376d8ccf"
+      }
+    ],
+    "diagnostics": "Adult. Striped red mullet in mottled foraging colour as observed. Long silver white body with broken brick red patches, red-brown horizontal stripe through eye along side, fine yellowish horizontal lines and pale underside. Small mouth with two fine white chin barbels trailing down and forward, both fully visible with generous clear margin. Two separate dorsal fins, triangular first with dark brown horizontal stripe and yellow accents. Forked yellow tail. torpedo. forked",
+    "reviewEvidence": "Archived animal shows red mottling and extended white barbels. Supplemental observations support white ground, red markings, dark first dorsal stripe and yellow tail. Retain photographed state without assuming resting pigment."
+  },
+  "photo": "archive/legacy-species-images/Images/4fe13bb4-1dec-5530-b29c-d250291e402c-inat-326147277.jpg",
+  "photoSHA256": "5838856f08df68f73d230391e4de08920ff5d57a3cfacd52afb56a9677e165bc",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/008/4fe13bb4-1dec-5530-b29c-d250291e402c/native.png",
+    "sha256": "2cc66b1858f733b4955f68624e541102fdd972a3c11d5dadfce3e701a3f03e29"
+  }
+}
