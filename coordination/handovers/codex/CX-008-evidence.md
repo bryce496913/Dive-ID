@@ -167,3 +167,7 @@ Added G. enigmaticus and G. favagineus. Check bands, tail markings and margins. 
 ## CX-008 · 029 follow-up
 
 Added C. austriacus and C. burgessi. Check native sizes and black markings. 42 tests and Debug inventory passed. Continue at 030.
+
+## CX-008 · 030 follow-up
+
+Added falcula and flavocoronatus. Review dorsal wedge positions and yellow crown separation. 42 tests and Debug inventory passed. Continue at 031.

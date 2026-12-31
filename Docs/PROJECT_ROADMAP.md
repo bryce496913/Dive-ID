@@ -99,7 +99,7 @@ art will enter through CC-008's tool.
 | CX-005B | Pilot presentation and technical review | Defaults accepted under D-CX-05 | Release holds remain |
 | CX-006 | Production processing pipeline | Offline candidate pipeline tested on 20 pilots | CC-002, device and owner decisions pending |
 | CX-007 | Asset validation tooling: picture checks (margin, halo, readability) | Not started | CC-002. Contract checks already exist in `Tools/AssetContract` |
-| CX-008 | Catalogue illustrations | Underway, 20 accepted pilots and 780 new candidates | Scientific and technical review, CX-007 |
+| CX-008 | Catalogue illustrations | Underway, 20 accepted pilots and 782 new candidates | Scientific and technical review, CX-007 |
 
 ## What can run at the same time
 
