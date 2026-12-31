@@ -6,7 +6,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Lutjanus fulviflamma | — | — | School too distant for individual flank patch placement. inaturalist:photo:365075668
+[Lutjanus fulviflamma](b6ddfe6c-c4aa-5817-936c-0c68396e4376/) | 2 | [master](b6ddfe6c-c4aa-5817-936c-0c68396e4376/r2/native.png) · [display](exports/contract/b6ddfe6c-c4aa-5817-936c-0c68396e4376/ffc4869ad16628da/display/b6ddfe6c-c4aa-5817-936c-0c68396e4376-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/b6ddfe6c-c4aa-5817-936c-0c68396e4376/0447b953291a1d62/thumbnails/b6ddfe6c-c4aa-5817-936c-0c68396e4376-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Spot corrected. Five lines in range. Review tail notch.
 [Lutjanus fulvus](68c43aa4-d30f-5e1f-a4be-82b5e2c4085b/) | 1 | [master](68c43aa4-d30f-5e1f-a4be-82b5e2c4085b/native.png) · [display](exports/contract/68c43aa4-d30f-5e1f-a4be-82b5e2c4085b/13ee336ed488b8ba/display/68c43aa4-d30f-5e1f-a4be-82b5e2c4085b-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/68c43aa4-d30f-5e1f-a4be-82b5e2c4085b/31e0af3ce675c9a2/thumbnails/68c43aa4-d30f-5e1f-a4be-82b5e2c4085b-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Tail and dorsal rims clear. Review saturation and relative width of pale margins against live adults.
 Lutjanus gibbus | — | — | Dark tail with contrasting tips and blue body suggests immature phase. Need red adult. inaturalist:photo:190562071
 Lutjanus goreensis | — | — | Backlit fish obscures facial stripe and tail. inaturalist:photo:184143592
@@ -33,3 +33,5 @@ Lutjanus russellii | — | — | Strong contrasting stripe and large black blotc
 Lutjanus sanguineus | — | — | Frontal view cuts off most of flank and tail. inaturalist:photo:276560317
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

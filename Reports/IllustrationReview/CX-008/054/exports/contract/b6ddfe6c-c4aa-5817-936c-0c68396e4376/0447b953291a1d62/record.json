@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+    "assetID": "illus:b6ddfe6c-c4aa-5817-936c-0c68396e4376:adult:lateral",
+    "scientificName": "Lutjanus fulviflamma",
+    "commonName": "Dory snapper",
+    "master": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/r2/native.png",
+    "nativeSHA256": "bb63ecd818acb17a877bde14ca9f9c3db4a3d82855cb20591dac4acf1e8fc3c5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot corrected. Five lines in range. Review tail notch."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/r2/generation.json",
+    "generationSHA256": "255e6fcba285ba7c09849b8980734d1b1ab42cb1dba2df1179684f6b33652de3",
+    "origin": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/r2/generation.json",
+    "originSHA256": "255e6fcba285ba7c09849b8980734d1b1ab42cb1dba2df1179684f6b33652de3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0447b953291a1d620784bf4828633d7133b0a8867dfc8c88609e7cb4cb440154",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/b6ddfe6c-c4aa-5817-936c-0c68396e4376-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12502,
+  "format": "webp",
+  "sha256": "14e5da09a395ef01fcf47eba68fb2c5d896a545b94288fc25ab5bae7c88828ea",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          16,
+          243,
+          126
+        ],
+        "margins": [
+          14,
+          16,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          18,
+          241,
+          124
+        ],
+        "margins": [
+          16,
+          18,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          19,
+          241,
+          123
+        ],
+        "margins": [
+          17,
+          19,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 66,
+    "enclosedTransparent": 417,
+    "faint": 720,
+    "possibleMatte": 119
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.8404,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:43:04.556421+00:00"
+}

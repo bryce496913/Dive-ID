@@ -227,3 +227,7 @@ Potato grouper and yellow-edged lyretail. Verify blotch sizes and yellow margins
 ## CX-008 · 053 follow-up
 
 Checkered snapper. Review caudal stripe. Sheets, 42 tests and Debug passed. Next 054 L. fulviflamma.
+
+## CX-008 · 054 follow-up
+
+L. fulviflamma corrected flank spot in r2. Check tail notch. Sheets, 42 tests and Debug passed. Next 055 P. chrysozona.

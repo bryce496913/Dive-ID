@@ -1,0 +1,102 @@
+{
+  "speciesId": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:261",
+    "inaturalist:photo:365075668"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nLutjanus fulviflamma (Dory snapper), b6ddfe6c-c4aa-5817-936c-0c68396e4376. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Lutjanidae (snappers), recorded from the Indian and Pacific Oceans. Reaches about 50 cm total length. Recorded at depths of 3–35 m.\n\nG — Biology\nAdult. Oval streamlined snapper, sloping silvery grey head with pointed snout and moderate mouth, grey brown back fading through silver to white belly. Six narrow yellow horizontal lines along side. ONE small soft edged black oval spot on upper flank below front of soft dorsal, well ahead of tail base. Yellow fins and bright yellow nearly square caudal with shallow notch. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 12–14 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "c9069cf2dda53a497249696b7126f6ebf7c07027cb1ac2ab83e21d8089303755",
+  "appearanceSHA256": "00c76fa52ec86527f8d26fb21d8ba001fcf4f68971301b16ac3f61883fc2f28a",
+  "identitySHA256": "2517cb5f26c4e579edab86dfd52223f3063026087e0d10da2fc217512b3653ad",
+  "promptSHA256": "cb57f7d105048048c7d08eda6333c7ecd3eff02f3ece9124f063bc6d2eb8405b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: found in mangroves; found in seagrass."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+    "scientificName": "Lutjanus fulviflamma",
+    "commonName": "Dory snapper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:261",
+      "inaturalist:photo:365075668"
+    ],
+    "priorHold": "School too distant for individual flank patch placement. inaturalist:photo:365075668",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:452,836",
+        "lineSHA256": "568d0e2a90666b8644be09bc855106085c12ddcc7278f3a3b6eb34f828c55f13"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:261",
+        "lineSHA256": "bf08120f77616351d0c843f77f9187cc47f78adc2397c57cdacb0668a7661e1b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Lutjanus fulviflamma",
+        "lineSHA256": "e70983726acfc1bf8dc711b833afa90d554a8bed874ca6059ce308944e5552b6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:365075668",
+        "lineSHA256": "c3aa92751a3decc836bddb715be8f785b6c68120951e261628838b4632706b79"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Lutjanus fulviflamma, it:Lutjanus fulviflamma",
+        "lineSHA256": "53fbb4663636f7927727f421df9fa24568581924d369454ecc988fd6a49dffcf"
+      }
+    ],
+    "diagnostics": "Adult. Oval streamlined snapper, sloping silvery grey head with pointed snout and moderate mouth, grey brown back fading through silver to white belly. Six narrow yellow horizontal lines along side. ONE small soft edged black oval spot on upper flank below front of soft dorsal, well ahead of tail base. Yellow fins and bright yellow nearly square caudal with shallow notch. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 12–14 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "Enlarged lower foreground swimmer in 365075668 shows small dark posterior flank mark above yellow lines. FishBase 261 and Key 836 support single black spot. Article gives five to seven lines. Check exact height and contrast on adult."
+  },
+  "photo": "archive/legacy-species-images/Images/b6ddfe6c-c4aa-5817-936c-0c68396e4376-inat-365075668.jpg",
+  "photoSHA256": "c6b777ea05c58bb5597aa73e7db4380d79e9bedee65e76d21482fe189e43f7d0"
+}
