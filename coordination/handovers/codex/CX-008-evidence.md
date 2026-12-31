@@ -115,3 +115,7 @@ Four candidates added. Verify the possible extra ring at the tail base on P. pol
 ## CX-008 · 008 follow-up
 
 Three goatfish drafts. Check barbel length and posture on M. surmuletus, colour boundary on P. barberinoides and unexpected yellow tail on P. indicus. All 42 tests and Debug inventory passed. Continue at 009.
+
+## CX-008 · 009 follow-up
+
+Added P. setosus and S. bilineata. Check filament length and thumbnail visibility, adult wedge and eye stripe angles. Keep other unresolved phases held. All 42 tests and Debug inventory passed. Continue at 010.

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "41b96685-36b9-553e-9ba6-8c49624f423c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "41b96685-36b9-553e-9ba6-8c49624f423c",
+    "assetID": "illus:41b96685-36b9-553e-9ba6-8c49624f423c:adult:lateral",
+    "scientificName": "Pentapodus setosus",
+    "commonName": "Butterfly whiptail",
+    "master": "Reports/IllustrationReview/CX-008/009/41b96685-36b9-553e-9ba6-8c49624f423c/native.png",
+    "nativeSHA256": "68abcc20a3db804a7ceaa5145d57677882e7cecf933ff3c2fb443b9e34cea34a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extension lengths, symmetry and thumbnail visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/41b96685-36b9-553e-9ba6-8c49624f423c/generation.json",
+    "generationSHA256": "4f5827af1a51dd52f40e593c519fd2a5283083d625a1988dc26e47a4b58b35fd",
+    "origin": "Reports/IllustrationReview/CX-008/009/41b96685-36b9-553e-9ba6-8c49624f423c/generation.json",
+    "originSHA256": "4f5827af1a51dd52f40e593c519fd2a5283083d625a1988dc26e47a4b58b35fd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5f74f383c7c324e64f2d8250df1c4438dc9fc08c973af9d74b6f9cdc1aaf1dfe",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      16,
+      1892,
+      822
+    ],
+    "pad": 94
+  },
+  "width": 256,
+  "height": 122,
+  "path": "thumbnails/41b96685-36b9-553e-9ba6-8c49624f423c-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8628,
+  "format": "webp",
+  "sha256": "d42d36a3f35589ba7b8c3b7f510ada1411d406588f8ee56f5b32d3cb4fd01a74",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          22,
+          242,
+          101
+        ],
+        "margins": [
+          15,
+          22,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6475409836065574
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          24,
+          241,
+          99
+        ],
+        "margins": [
+          17,
+          24,
+          15,
+          23
+        ],
+        "occupancy": [
+          0.875,
+          0.6147540983606558
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          26,
+          229,
+          98
+        ],
+        "margins": [
+          18,
+          26,
+          27,
+          24
+        ],
+        "occupancy": [
+          0.82421875,
+          0.5901639344262295
+        ],
+        "centerOffset": [
+          -4.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 32,
+    "enclosedTransparent": 414,
+    "faint": 650,
+    "possibleMatte": 179
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6501,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:25:55.935569+00:00"
+}
