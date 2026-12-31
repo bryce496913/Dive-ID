@@ -231,3 +231,7 @@ Checkered snapper. Review caudal stripe. Sheets, 42 tests and Debug passed. Next
 ## CX-008 · 054 follow-up
 
 L. fulviflamma corrected flank spot in r2. Check tail notch. Sheets, 42 tests and Debug passed. Next 055 P. chrysozona.
+
+## CX-008 · 055,056 follow-up
+
+Goldband fusilier and harlequin bass. Check fin profiles. Sheets, 42 tests and Debug passed. 057–060 still lack intact caudal or phase evidence. Next 061 Meiacanthus lineatus.

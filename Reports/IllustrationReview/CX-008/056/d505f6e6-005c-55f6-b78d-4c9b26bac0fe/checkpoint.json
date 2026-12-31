@@ -1,0 +1,185 @@
+{
+  "id": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "0cfd5ae42eee057289811b1e731b366daa8d85c3a2effa49d283b7f977e8f894",
+      "usage": "standard candidate",
+      "processingID": "a075bacb726eb174b4b5df61534923abbf5c8feb7959b33cd5da3ff775f9f86d",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/056/exports/contract/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/a075bacb726eb174/display/d505f6e6-005c-55f6-b78d-4c9b26bac0fe-illus-adult-lateral-r1.webp",
+      "bytes": 127080,
+      "size": [
+        1024,
+        567
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "40724da31f17f500a70c5653e68fbc991bf8547295ca16d9732fb67f94e31329",
+      "usage": "standard candidate",
+      "processingID": "73f3d21a6706e1f067253e2546a833b8871485cfd15efe8061d3435e7175802a",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/056/exports/contract/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/73f3d21a6706e1f0/thumbnails/d505f6e6-005c-55f6-b78d-4c9b26bac0fe-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13126,
+      "size": [
+        256,
+        142
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 1,
+      "id": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+      "assetID": "illus:d505f6e6-005c-55f6-b78d-4c9b26bac0fe:adult:lateral",
+      "scientificName": "Serranus tigrinus",
+      "commonName": "Harlequin bass",
+      "master": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/native.png",
+      "nativeSHA256": "9bb6e843ed1dba47c0925749056fb1fda87cc8d12e4138edd6816c4cabf050cd",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Verify caudal notch depth and eight bars including tail base."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/generation.json",
+      "generationSHA256": "e17c1ad8e9dc04630863842c43f396635ab6f94a8a225041ecc0742cc6967276",
+      "origin": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/generation.json",
+      "originSHA256": "e17c1ad8e9dc04630863842c43f396635ab6f94a8a225041ecc0742cc6967276"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1746225,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            47,
+            17,
+            1756,
+            887
+          ],
+          "margins": [
+            47,
+            17,
+            18,
+            0
+          ],
+          "occupancy": [
+            0.9633596392333709,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            14.5,
+            8.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            50,
+            88,
+            1722,
+            823
+          ],
+          "margins": [
+            50,
+            88,
+            52,
+            64
+          ],
+          "occupancy": [
+            0.9425028184892897,
+            0.8286358511837655
+          ],
+          "centerOffset": [
+            -1.0,
+            12.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            51,
+            89,
+            1720,
+            822
+          ],
+          "margins": [
+            51,
+            89,
+            54,
+            65
+          ],
+          "occupancy": [
+            0.9408117249154453,
+            0.826381059751973
+          ],
+          "centerOffset": [
+            -1.5,
+            12.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 31,
+      "opaqueEdge": 0,
+      "components": 397,
+      "outsideLargest": 1207,
+      "enclosedTransparent": 3325,
+      "faint": 23478,
+      "possibleMatte": 8293
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "056",
+  "processed": "2026-12-31",
+  "scientificReview": "Verify caudal notch depth and eight bars including tail base.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+    "revision": 1,
+    "text": "Long-snouted sea bass with intersecting black bars and spotted fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "9bb6e843ed1dba47c0925749056fb1fda87cc8d12e4138edd6816c4cabf050cd",
+    "hashes": [
+      "0cfd5ae42eee057289811b1e731b366daa8d85c3a2effa49d283b7f977e8f894",
+      "40724da31f17f500a70c5653e68fbc991bf8547295ca16d9732fb67f94e31329"
+    ]
+  }
+}

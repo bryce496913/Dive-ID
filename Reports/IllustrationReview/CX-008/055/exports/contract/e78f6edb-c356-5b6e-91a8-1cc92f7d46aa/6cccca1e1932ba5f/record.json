@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+    "assetID": "illus:e78f6edb-c356-5b6e-91a8-1cc92f7d46aa:adult:lateral",
+    "scientificName": "Pterocaesio chrysozona",
+    "commonName": "Goldband fusilier",
+    "master": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/native.png",
+    "nativeSHA256": "ccf4194081eb17bcbd91138ef8e2b214d9136988c6f109fb9734165f318a9547",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review dorsal height and tail hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/generation.json",
+    "generationSHA256": "870ed7e2be7c6185a8b46f54355042c1d7ed3a9ba547309a6fe20f395a7ff9cd",
+    "origin": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/generation.json",
+    "originSHA256": "870ed7e2be7c6185a8b46f54355042c1d7ed3a9ba547309a6fe20f395a7ff9cd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6cccca1e1932ba5f70725e96ded9ef82b58c3d1c419699fce9ab2ad1c7f3733b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11538,
+  "format": "webp",
+  "sha256": "269868f46a888708760dadb540f6fb7332bd035ceb7a65f3a507b4d35e4f7405",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          22,
+          245,
+          123
+        ],
+        "margins": [
+          14,
+          22,
+          11,
+          18
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7163120567375887
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          24,
+          243,
+          121
+        ],
+        "margins": [
+          16,
+          24,
+          13,
+          20
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6879432624113475
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          25,
+          242,
+          120
+        ],
+        "margins": [
+          17,
+          25,
+          14,
+          21
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6737588652482269
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 11,
+    "enclosedTransparent": 474,
+    "faint": 660,
+    "possibleMatte": 226
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4891,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:45:11.437858+00:00"
+}

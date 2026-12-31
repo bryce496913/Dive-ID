@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d505f6e6-005c-55f6-b78d-4c9b26bac0fe",
+    "assetID": "illus:d505f6e6-005c-55f6-b78d-4c9b26bac0fe:adult:lateral",
+    "scientificName": "Serranus tigrinus",
+    "commonName": "Harlequin bass",
+    "master": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/native.png",
+    "nativeSHA256": "9bb6e843ed1dba47c0925749056fb1fda87cc8d12e4138edd6816c4cabf050cd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify caudal notch depth and eight bars including tail base."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/generation.json",
+    "generationSHA256": "e17c1ad8e9dc04630863842c43f396635ab6f94a8a225041ecc0742cc6967276",
+    "origin": "Reports/IllustrationReview/CX-008/056/d505f6e6-005c-55f6-b78d-4c9b26bac0fe/generation.json",
+    "originSHA256": "e17c1ad8e9dc04630863842c43f396635ab6f94a8a225041ecc0742cc6967276"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "73f3d21a6706e1f067253e2546a833b8871485cfd15efe8061d3435e7175802a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      47,
+      17,
+      1756,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/d505f6e6-005c-55f6-b78d-4c9b26bac0fe-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13126,
+  "format": "webp",
+  "sha256": "40724da31f17f500a70c5653e68fbc991bf8547295ca16d9732fb67f94e31329",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          12,
+          242,
+          124
+        ],
+        "margins": [
+          10,
+          12,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.90625,
+          0.7887323943661971
+        ],
+        "centerOffset": [
+          -2.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          21,
+          240,
+          122
+        ],
+        "margins": [
+          12,
+          21,
+          16,
+          20
+        ],
+        "occupancy": [
+          0.890625,
+          0.7112676056338029
+        ],
+        "centerOffset": [
+          -2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          22,
+          239,
+          122
+        ],
+        "margins": [
+          12,
+          22,
+          17,
+          20
+        ],
+        "occupancy": [
+          0.88671875,
+          0.704225352112676
+        ],
+        "centerOffset": [
+          -2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 11,
+    "enclosedTransparent": 417,
+    "faint": 729,
+    "possibleMatte": 236
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5867,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:46:09.719440+00:00"
+}

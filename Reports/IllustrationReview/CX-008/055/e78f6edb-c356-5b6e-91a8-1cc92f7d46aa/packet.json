@@ -1,0 +1,95 @@
+{
+  "speciesId": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:932",
+    "inaturalist:photo:752233716"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPterocaesio chrysozona (Goldband fusilier), e78f6edb-c356-5b6e-91a8-1cc92f7d46aa. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Lutjanidae (snappers), recorded from the Indian and Pacific Oceans. Reaches about 21 cm total length. Recorded at depths of 2–25 m.\n\nG — Biology\nAdult. Slender fusiform goldband fusilier, small terminal mouth, large eye, narrow caudal wrist and deeply forked tail. Live colour slate blue with brownish back, silvery sides, pinkish white underside. One clear yellow gold horizontal stripe from behind eye toward peduncle above midline. Translucent fins, pinkish forked tail with conspicuous black tips on BOTH lobes. compressed. torpedo. forked. terminal mouth. Dorsal fin: 10–11 spines, 14–16 soft rays. Anal fin: 3 spines, 11–13 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "282a2ffda70a8dabbf889e9ed6340aaaeca7aa8a9118996929d57a17d6d4db8d",
+  "appearanceSHA256": "dfba7cad6dd1146c0612669e54c4ef9c529b41b740ccc441dd662b0a57a85c43",
+  "identitySHA256": "39c3d2b67cd473711186293609cada90dce0b203eb036d410c6df4193e59a9c2",
+  "promptSHA256": "f5cba4d0af688d171e4e86ba4851bf3e9718654b3c71c16dc4f69d712a37ac11",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+    "scientificName": "Pterocaesio chrysozona",
+    "commonName": "Goldband fusilier",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:932",
+      "inaturalist:photo:752233716"
+    ],
+    "priorHold": "Reddish underside of landed fish differs from expected live white and blue. Verify phase. inaturalist:photo:752233716",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:743,835,1318,1319",
+        "lineSHA256": "90f71dceb9ad58d48f37032edac6f9f6002d6fb0fdce530c394540381837c1b6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:932",
+        "lineSHA256": "fc2913cd102f4a922e5b19e2d2f1e456248b1caaf87466f8fc356418952f452e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Goldband fusilier",
+        "lineSHA256": "3afbf74f954f9c89c3d56561192885042516420e2dcd8c0080698dfa66cdfa0e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:752233716",
+        "lineSHA256": "f2229cb13e25c27013190b4ad3c8a9dbdd054faf0981299a80d5ab7677f0c89d"
+      }
+    ],
+    "diagnostics": "Adult. Slender fusiform goldband fusilier, small terminal mouth, large eye, narrow caudal wrist and deeply forked tail. Live colour slate blue with brownish back, silvery sides, pinkish white underside. One clear yellow gold horizontal stripe from behind eye toward peduncle above midline. Translucent fins, pinkish forked tail with conspicuous black tips on BOTH lobes. compressed. torpedo. forked. terminal mouth. Dorsal fin: 10–11 spines, 14–16 soft rays. Anal fin: 3 spines, 11–13 soft rays",
+    "reviewEvidence": "Landed 752233716 shows stripe path and paired black tips. Use FishBase 932 blue brown back and pink white belly for live portrait, supported by keys for stripe and tips. Review pink intensity."
+  },
+  "photo": "archive/legacy-species-images/Images/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa-inat-752233716.jpg",
+  "photoSHA256": "b6976cd222bd56c517c4bed46518cbd1b7a647d0b4b0c64a6d331eaa9d0f3da7"
+}
