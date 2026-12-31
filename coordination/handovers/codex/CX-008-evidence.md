@@ -179,3 +179,7 @@ Added mitratus and plebeius. Review saddle depth, dorsal count and blue patch si
 ## CX-008 · 032 follow-up
 
 Added zanzibarensis and zoster. Review spot size and central band. 42 tests and Debug inventory passed. Continue at 033.
+
+## CX-008 · 033 follow-up
+
+Added Johnrandallia and two Centropyge. Review muzzle, violet field and anterior dorsal. 42 tests and Debug inventory passed. Continue at 034.

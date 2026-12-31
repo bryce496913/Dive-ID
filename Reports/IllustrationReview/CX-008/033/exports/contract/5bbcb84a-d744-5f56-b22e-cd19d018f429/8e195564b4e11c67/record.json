@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5bbcb84a-d744-5f56-b22e-cd19d018f429",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5bbcb84a-d744-5f56-b22e-cd19d018f429",
+    "assetID": "illus:5bbcb84a-d744-5f56-b22e-cd19d018f429:adult:lateral",
+    "scientificName": "Centropyge eibli",
+    "commonName": "Blacktail angelfish",
+    "master": "Reports/IllustrationReview/CX-008/033/5bbcb84a-d744-5f56-b22e-cd19d018f429/native.png",
+    "nativeSHA256": "bf9852ef5325ac0a91e257c7433f5f0228e2edd45668dac265f708b2f7ff36e2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review overly dark anterior dorsal and orange bar density."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/5bbcb84a-d744-5f56-b22e-cd19d018f429/generation.json",
+    "generationSHA256": "cf4cb65dcf47e01e7549b3d6f5897e8bab036d6bfd0bedd83152590a84c31777",
+    "origin": "Reports/IllustrationReview/CX-008/033/5bbcb84a-d744-5f56-b22e-cd19d018f429/generation.json",
+    "originSHA256": "cf4cb65dcf47e01e7549b3d6f5897e8bab036d6bfd0bedd83152590a84c31777"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8e195564b4e11c670037c27e939f0395000556b5757663707f6913e44eef2123",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      51,
+      1490,
+      1024
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 175,
+  "path": "thumbnails/5bbcb84a-d744-5f56-b22e-cd19d018f429-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15532,
+  "format": "webp",
+  "sha256": "e93d7aa9626a399de6d460712180a769abe401bad25bbbc2309eaa172140fca6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          10,
+          246,
+          161
+        ],
+        "margins": [
+          18,
+          10,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.890625,
+          0.8628571428571429
+        ],
+        "centerOffset": [
+          4.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          12,
+          244,
+          156
+        ],
+        "margins": [
+          20,
+          12,
+          12,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.8228571428571428
+        ],
+        "centerOffset": [
+          4.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          13,
+          243,
+          155
+        ],
+        "margins": [
+          21,
+          13,
+          13,
+          20
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8114285714285714
+        ],
+        "centerOffset": [
+          4.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 24,
+    "enclosedTransparent": 529,
+    "faint": 741,
+    "possibleMatte": 178
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.3407,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:30:49.580594+00:00"
+}
