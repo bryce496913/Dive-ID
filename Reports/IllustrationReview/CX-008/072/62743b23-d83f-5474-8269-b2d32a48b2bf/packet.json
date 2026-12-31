@@ -1,0 +1,100 @@
+{
+  "speciesId": "62743b23-d83f-5474-8269-b2d32a48b2bf",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7246",
+    "inaturalist:photo:48437583"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nValenciennea puellaris (Maiden goby), 62743b23-d83f-5474-8269-b2d32a48b2bf. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 20 cm standard length. Recorded at depths of 2–84 m.\n\nG — Biology\nAdult. Long cylindrical diamond sleeper goby with broad head, elevated eyes, large sand sifting mouth. Light silver grey whitish ground, vivid orange oblong spots in broken longitudinal rows on flank and back, largest row along midside. Short orange lines and pearly blue white streaks on cheeks. Separate translucent dorsals, broad clear pectorals and a rounded translucent tail. torpedo. rounded. Dorsal fin: 7 spines, 11–12 soft rays. Anal fin: 1 spines, 11–12 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "de16010db2141eb47020b72c5a9ca9cb33771a01ff75263295f20523a86efa94",
+  "appearanceSHA256": "0965a46763636d88bb0b5d0e4e0b34e8cb67da4ae8a59056e900898348012a87",
+  "identitySHA256": "9a234d1f20ba4760ed883fbc68216b620e3aa17c6843f4e017350f7de298ff05",
+  "promptSHA256": "d9b3165faef853e401e75e5871656f62336c057f83392d0a7d75e76cb6368862",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here."
+  ],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "62743b23-d83f-5474-8269-b2d32a48b2bf",
+    "scientificName": "Valenciennea puellaris",
+    "commonName": "Maiden goby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:7246",
+      "inaturalist:photo:48437583"
+    ],
+    "priorHold": "Strong cyan cast prevents assessment of orange flank marks. inaturalist:photo:48437583",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:438",
+        "lineSHA256": "3cf80e012a93e69095f961eba7ec2a53af8404428519329416006d96ec668201"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7246",
+        "lineSHA256": "65f6970bb70feba575e29fea3f8fceee9d00919d0209ac34dcdd8ecd7b375fc0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Valenciennea puellaris",
+        "lineSHA256": "b397281e791d3d912959faf35e123e2154a11ecd9fd82c55c5309af784de7ad5"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:48437583",
+        "lineSHA256": "34df2e971b93698afda8d0255a83c08c64da4c02e905bf375f57d3ca5a7be01a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Maiden-Schläfergrundel, fr:Valenciennea puellaris, es:Valenciennea puellaris",
+        "lineSHA256": "63a5b3a7fcbfac1bf96b12ab3b1095b0275a47b2b57088616d0d18d6e0e207e5"
+      }
+    ],
+    "diagnostics": "Adult. Long cylindrical diamond sleeper goby with broad head, elevated eyes, large sand sifting mouth. Light silver grey whitish ground, vivid orange oblong spots in broken longitudinal rows on flank and back, largest row along midside. Short orange lines and pearly blue white streaks on cheeks. Separate translucent dorsals, broad clear pectorals and a rounded translucent tail. torpedo. rounded. Dorsal fin: 7 spines, 11–12 soft rays. Anal fin: 1 spines, 11–12 soft rays",
+    "reviewEvidence": "Photo 48437583 shows paired pale gobies with horizontal rows of oblong marks. FishBase 7246 resolves cyan cast with orange spots on side and back, blue white streaks, orange head lines and rounded tail. Review size and spacing."
+  },
+  "photo": "archive/legacy-species-images/Images/62743b23-d83f-5474-8269-b2d32a48b2bf-inat-48437583.jpg",
+  "photoSHA256": "38a512e15c53d525c4bb4c7d410ae651b4220d2f890483a19768d5fb4d34594f"
+}

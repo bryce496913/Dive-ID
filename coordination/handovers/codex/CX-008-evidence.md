@@ -259,3 +259,7 @@ Ornate goby and P. hipoliti. Check snout and flank markings. Sheets, 42 tests an
 ## CX-008 · 071 follow-up
 
 Black-ray goby and Dracula goby r2 with separated red lines. Check filament and bar widths. Sheets, 42 tests and Debug passed. Next 072 V. puellaris.
+
+## CX-008 · 072 follow-up
+
+V. puellaris. Check mouth and spot spacing. Sheets, 42 tests and Debug passed. 073 unresolved tail and spine evidence. Next 074 D. pessuliferus.
