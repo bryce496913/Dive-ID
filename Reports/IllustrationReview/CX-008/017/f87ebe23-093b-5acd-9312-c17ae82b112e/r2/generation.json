@@ -1,0 +1,90 @@
+{
+  "speciesId": "f87ebe23-093b-5acd-9312-c17ae82b112e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12479",
+    "inaturalist:photo:33358775"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPomacentrus alleni (Andaman damsel), f87ebe23-093b-5acd-9312-c17ae82b112e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian Ocean. Reaches about 6 cm total length. Recorded at depths of 3–15 m.\n\nG — Biology\nAdult. Slender radiant blue head and body shading to deep indigo along back and below, yellow anal with fine blue edge, blue dorsal, translucent shallow fork with a single dark stripe along lower caudal lobe, clear pectoral. compressed. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 13–14 soft rays. Anal fin: 2 spines, 13–14 soft rays. Yellow anal fin\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Include visible pointed blue pelvic fin extending below belly at pectoral base, well forward of yellow anal fin.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "3d627a4b1a03887a79646b830343e9d972e123824fff83187b2baa72467e4609",
+  "appearanceSHA256": "b16dfd844c9a82bb8e3e6da067df8e71a4964c0f67fb405c35fde801bbcb6de8",
+  "identitySHA256": "80b8e8655f897ccf62d53e3488714fadd5841b4c7779621c0fcab2f7dfb93c68",
+  "promptSHA256": "3b9b12bab6b55d43c6eb14d4bfbbb87912909f163b2c708f230f87e55b3a2935",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "f87ebe23-093b-5acd-9312-c17ae82b112e",
+    "scientificName": "Pomacentrus alleni",
+    "commonName": "Andaman damsel",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:12479",
+      "inaturalist:photo:33358775"
+    ],
+    "priorHold": "Distant fish over rubble. Need yellow anal and tail profile. inaturalist:photo:33358775",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:12479",
+        "lineSHA256": "f2c835336b1c3b1db42af14a62a91fb16339662a108641f6fd8982d51f53a0fa"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pomacentrus alleni",
+        "lineSHA256": "99e8bddbccbca6659411ae79bd6efed385367eab86fe54d4d7c7cda883da7f61"
+      }
+    ],
+    "diagnostics": "Adult. Slender radiant blue head and body shading to deep indigo along back and below, yellow anal with fine blue edge, blue dorsal, translucent shallow fork with a single dark stripe along lower caudal lobe, clear pectoral. compressed. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 13–14 soft rays. Anal fin: 2 spines, 13–14 soft rays. Yellow anal fin",
+    "reviewEvidence": "Three blue fish over rubble. Central side view shows yellow below and contrasting tail stripe. FishBase 12479 confirms yellow anal and tail striping. Check stripe extent.",
+    "correction": "Revision 2. Include visible pointed blue pelvic fin extending below belly at pectoral base, well forward of yellow anal fin."
+  },
+  "photo": "archive/legacy-species-images/Images/f87ebe23-093b-5acd-9312-c17ae82b112e-inat-33358775.jpg",
+  "photoSHA256": "174e7d84c7980671590b8348c0e25a7465c25a7ad745d2efe024f49b5d26fa1d",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/017/f87ebe23-093b-5acd-9312-c17ae82b112e/r2/native.png",
+    "sha256": "8c2edb41046e96417503240cf533fc308c3beee6d882552f942a6f4c489e9e5b"
+  }
+}

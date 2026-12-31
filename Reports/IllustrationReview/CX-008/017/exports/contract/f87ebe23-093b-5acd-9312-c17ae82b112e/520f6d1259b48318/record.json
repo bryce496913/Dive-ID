@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f87ebe23-093b-5acd-9312-c17ae82b112e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f87ebe23-093b-5acd-9312-c17ae82b112e",
+    "assetID": "illus:f87ebe23-093b-5acd-9312-c17ae82b112e:adult:lateral",
+    "scientificName": "Pomacentrus alleni",
+    "commonName": "Andaman damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/f87ebe23-093b-5acd-9312-c17ae82b112e/native.png",
+    "nativeSHA256": "153e265ad05f100b1caa1ac12830eaa735f514161b5f21bb21b1c51a0de7f77b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing visible pelvic. Correct."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/f87ebe23-093b-5acd-9312-c17ae82b112e/generation.json",
+    "generationSHA256": "9aca7f4808dea8db2493ab88347b3e2c4f49d350158b51b249eec28ad82e95b8",
+    "origin": "Reports/IllustrationReview/CX-008/017/f87ebe23-093b-5acd-9312-c17ae82b112e/generation.json",
+    "originSHA256": "9aca7f4808dea8db2493ab88347b3e2c4f49d350158b51b249eec28ad82e95b8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "520f6d1259b48318227519e8444c693fbfcb9bca5d45130d8f61efc9adf0e378",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      48,
+      9,
+      1751,
+      871
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/f87ebe23-093b-5acd-9312-c17ae82b112e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12388,
+  "format": "webp",
+  "sha256": "600e105544456359da42ee451adac674a6effdc127d35b08c1b2fbfeaf240866",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          15,
+          245,
+          120
+        ],
+        "margins": [
+          9,
+          15,
+          11,
+          21
+        ],
+        "occupancy": [
+          0.921875,
+          0.7446808510638298
+        ],
+        "centerOffset": [
+          -1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          17,
+          243,
+          118
+        ],
+        "margins": [
+          11,
+          17,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.90625,
+          0.7163120567375887
+        ],
+        "centerOffset": [
+          -1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          18,
+          242,
+          117
+        ],
+        "margins": [
+          12,
+          18,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7021276595744681
+        ],
+        "centerOffset": [
+          -1.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 34,
+    "enclosedTransparent": 416,
+    "faint": 685,
+    "possibleMatte": 145
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.7429,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:49:17.410355+00:00"
+}

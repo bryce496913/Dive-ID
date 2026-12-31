@@ -139,3 +139,7 @@ Added three Chrysiptera. Check dorsal stripe intensity, pale facial lines and ye
 ## CX-008 · 015 follow-up
 
 Four additions including revised Garibaldi with pelvic fin restored. Check dark contrast and caudal shapes. 42 tests and Debug inventory passed. 016 remains held for stage, anatomy and colour ambiguity. Continue at 017.
+
+## CX-008 · 017 follow-up
+
+Three new drafts including revised Allen’s damsel with pelvic visible. Check eye markings, dorsal edges and caudal stripe. 42 tests and Debug inventory passed. Continue at 018.

@@ -1,0 +1,101 @@
+{
+  "speciesId": "0f82238b-860a-5687-818b-04960e2a24d7",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4347",
+    "inaturalist:photo:391824771"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPlectroglyphidodon fasciolatus (Pacific gregory), 0f82238b-860a-5687-818b-04960e2a24d7. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian and Pacific Oceans. Reaches about 16.5 cm. Recorded at depths of 0–30 m.\n\nG — Biology\nAdult. Deep oval dusky brown with pale scale centres, dark reticulation lightening towards a whitish caudal base and smoky forked tail. Dark pectoral base spot. Yellow iris with blue line, greyish pale lips. Brown dorsal and anal with blue margins, restrained yellow along spinous dorsal, grey pelvic. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 15–17 soft rays. Anal fin: 2 spines, 12–14 soft rays. Gray pelvic fins\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "89cea3c26592fa84cf9b5d167db8b91a930af4607e620c4bec0005cbaf712228",
+  "appearanceSHA256": "88bd14782c9ea3a10f99444dd5d03ecaac18611823879750cded5b550b57dfdb",
+  "identitySHA256": "15a6da7ef64804ff126c1e9ce75e14a3fdd78c391534bd16a7be004c64d38b1a",
+  "promptSHA256": "80a7a90cd228a1e49936267fbeb5804dcd3f4795b479bda424a40fcae1b17021",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Stegastes fasciolatus.",
+    "recorded_variation: Recorded forms: Juvenile: blue."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "0f82238b-860a-5687-818b-04960e2a24d7",
+    "scientificName": "Plectroglyphidodon fasciolatus",
+    "commonName": "Pacific gregory",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4347",
+      "inaturalist:photo:391824771"
+    ],
+    "priorHold": "Sediment over gill hides facial colours. Verify pelvic tone. inaturalist:photo:391824771",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:453",
+        "lineSHA256": "615127e8ac3fe185f7e6e832895deb0b257ab0e1de51f52b7034fb2d3688df0a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4347",
+        "lineSHA256": "136a29c4f3393d9fa3ea626f3af202cd33139459d3343007ad51cdca236169f2"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Stegastes fasciolatus",
+        "lineSHA256": "7ed141c953ee9dab25f91438377ac6bd4ec9c32d28f0e2554020e051cef649c4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:391824771",
+        "lineSHA256": "691a3b7175894eea884fec76e397e42931d740ba4a57c206c901c1df56e9a251"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval dusky brown with pale scale centres, dark reticulation lightening towards a whitish caudal base and smoky forked tail. Dark pectoral base spot. Yellow iris with blue line, greyish pale lips. Brown dorsal and anal with blue margins, restrained yellow along spinous dorsal, grey pelvic. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 15–17 soft rays. Anal fin: 2 spines, 12–14 soft rays. Gray pelvic fins",
+    "reviewEvidence": "Photo shows reticulated sides and pale rear. FishBase 4347 resolves eye and mouth, export specifies grey pelvic. Review dorsal edge."
+  },
+  "photo": "archive/legacy-species-images/Images/0f82238b-860a-5687-818b-04960e2a24d7-inat-391824771.jpg",
+  "photoSHA256": "bdc009634b7e629fbe45404140e72ca3733497c63fef472f4a43e8eb6bcec742",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/native.png",
+    "sha256": "46be2308b96e911c8cca3422da779ddd4aa57a5faf8443eb43632d0e7ad85bcc"
+  }
+}
