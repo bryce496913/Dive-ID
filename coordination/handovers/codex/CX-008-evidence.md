@@ -267,3 +267,7 @@ V. puellaris. Check mouth and spot spacing. Sheets, 42 tests and Debug passed. 0
 ## CX-008 · 074 follow-up
 
 Yellowband pipefish. Check fin positions, spot placement and thumbnail legibility. Sheets, 42 tests and Debug passed. 075 unresolved phase and outline. Next 076 N. bicolor.
+
+## CX-008 · 076 follow-up
+
+N. bicolor and S. latus. Check colour and fin extensions. Sheets, 42 tests and Debug passed. Next 077 B. undulatus.
