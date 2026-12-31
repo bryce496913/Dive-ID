@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+    "assetID": "illus:f0aa2ccd-a198-53a8-b853-1999aedfb8dd:adult:lateral",
+    "scientificName": "Chrysiptera glauca",
+    "commonName": "Grey demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/native.png",
+    "nativeSHA256": "55588c22fc57e2d60a8715798a494c729b9843d2f3487d465d69b431d63312ee",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify face flecks, fork depth and contrast against white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/generation.json",
+    "generationSHA256": "0a01dfcd244286715ee09896fae1cbfe94edc6624348e26b8630a28be34bcb73",
+    "origin": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/generation.json",
+    "originSHA256": "0a01dfcd244286715ee09896fae1cbfe94edc6624348e26b8630a28be34bcb73"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "45c7ba50508aff90ffc3fd394e177ba1ae23571175b3578efe9036c8a8e47b58",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/f0aa2ccd-a198-53a8-b853-1999aedfb8dd-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11752,
+  "format": "webp",
+  "sha256": "27e5c58d714f458e0e2ce636ba4890959ab8c3894d4c51d590057a0aca98428a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          246,
+          131
+        ],
+        "margins": [
+          15,
+          11,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8450704225352113
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          244,
+          129
+        ],
+        "margins": [
+          17,
+          15,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8028169014084507
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          16,
+          243,
+          128
+        ],
+        "margins": [
+          18,
+          16,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7887323943661971
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 77,
+    "enclosedTransparent": 457,
+    "faint": 779,
+    "possibleMatte": 273
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4316,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:40:32.044430+00:00"
+}

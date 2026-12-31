@@ -131,3 +131,7 @@ Golden damselfish and three anemonefishes added. Verify cheek flecks, white dors
 ## CX-008 · 012 follow-up
 
 Four Amphiprion drafts. Review adult dark field, central band widths, caudal shape and Sebae dorsal stripe extension. All 42 tests and Debug inventory passed. Batch 013 remains held after photo review. In particular the juvenile C. insolata colour split and the hidden C. viridis pectoral axil remain unresolved. Continue at 014.
+
+## CX-008 · 014 follow-up
+
+Added three Chrysiptera. Check dorsal stripe intensity, pale facial lines and yellow caudal boundary. All 42 tests and Debug inventory passed. Continue at 015.

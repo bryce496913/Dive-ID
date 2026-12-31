@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2dc69b71-b8b9-56b2-9a2b-67d54c389b86",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2dc69b71-b8b9-56b2-9a2b-67d54c389b86",
+    "assetID": "illus:2dc69b71-b8b9-56b2-9a2b-67d54c389b86:adult:lateral",
+    "scientificName": "Chrysiptera parasema",
+    "commonName": "Goldtail demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/native.png",
+    "nativeSHA256": "1cde48f52bc3bfd56df0f57211750df9df5751d8150480e717ae69304ecb47ac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal pigment boundary, dorsal marks and intensity of blue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/generation.json",
+    "generationSHA256": "db4a19c13aeb662787224476d3ba9ab12319926ab9e42f3f14b72f6fb7234571",
+    "origin": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/generation.json",
+    "originSHA256": "db4a19c13aeb662787224476d3ba9ab12319926ab9e42f3f14b72f6fb7234571"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "648a175db81ada4f8b61373dcd2263b20f3a12ce7620ac66784a74c5fd45edcc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      0,
+      1770,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/2dc69b71-b8b9-56b2-9a2b-67d54c389b86-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12658,
+  "format": "webp",
+  "sha256": "3abce4a5ca50d0dbcb2ef69b17966436aa94d5d515f51cdd9e44fa7534596803",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          238,
+          129
+        ],
+        "margins": [
+          15,
+          11,
+          18,
+          12
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8368794326241135
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          15,
+          236,
+          127
+        ],
+        "margins": [
+          17,
+          15,
+          20,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7943262411347518
+        ],
+        "centerOffset": [
+          -1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          16,
+          235,
+          126
+        ],
+        "margins": [
+          17,
+          16,
+          21,
+          15
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          -2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 82,
+    "enclosedTransparent": 462,
+    "faint": 731,
+    "possibleMatte": 134
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6929,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:41:14.132504+00:00"
+}

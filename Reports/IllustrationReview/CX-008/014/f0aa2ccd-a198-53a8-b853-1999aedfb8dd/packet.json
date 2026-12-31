@@ -1,0 +1,87 @@
+{
+  "speciesId": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5696",
+    "inaturalist:photo:406875610"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChrysiptera glauca (Grey demoiselle), f0aa2ccd-a198-53a8-b853-1999aedfb8dd. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian and Pacific Oceans. Reaches about 11.5 cm total length. Recorded at depths of 0–3 m.\n\nG — Biology\nAdult. Blue-grey oval damselfish. Pale powder blue grey back grading to silvery white underside, faint narrow blue lines above eye and a few tiny blue flecks on head. Round dark eye. Translucent pale fins, continuous spiny dorsal with fine blue edge and shallow forked white tail. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 11–13 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a7355391ee02ce77af07493deeeef4810bbaca6f526a4871fae2e602be53dd59",
+  "appearanceSHA256": "70df38a56ebeeb15307591f4d19abd56095f8be05476f57f3ee3e7b8c81d5b67",
+  "identitySHA256": "a6bcf96d3c83f8deef1b1c268007ad35357016f4895222e4a1e7d4d72ea42044",
+  "promptSHA256": "4c3f1f5a19833d35e48930dedfa98e41138672aacde5c7c27bc192fa47390c45",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Shrysiptera glauca.",
+    "recorded_variation: Recorded forms: Juvenile: blue."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+    "scientificName": "Chrysiptera glauca",
+    "commonName": "Grey demoiselle",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5696",
+      "inaturalist:photo:406875610"
+    ],
+    "priorHold": "Body angled and tail obscured. Need adult facial lines. inaturalist:photo:406875610",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5696",
+        "lineSHA256": "577c85d4768c211d4c4ce7dfbddb45fae3d169a1a7df0964c1821ada59f234c6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:406875610",
+        "lineSHA256": "27c0b4ebcef147929d5db9e2bf9e23ad5ad56f03725d7f62ce7142f564714ecf"
+      }
+    ],
+    "diagnostics": "Adult. Blue-grey oval damselfish. Pale powder blue grey back grading to silvery white underside, faint narrow blue lines above eye and a few tiny blue flecks on head. Round dark eye. Translucent pale fins, continuous spiny dorsal with fine blue edge and shallow forked white tail. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 11–13 soft rays",
+    "reviewEvidence": "Archive shows pale body, subtle blue dorsal edge and dark eye. Supplemental records support gray blue body, white fins and head markings. Export indicates fork. Check facial intensity."
+  },
+  "photo": "archive/legacy-species-images/Images/f0aa2ccd-a198-53a8-b853-1999aedfb8dd-inat-406875610.jpg",
+  "photoSHA256": "150e8cf2207851f720d3b1750216a1eb96c184b1ae8a0e9306cdd0a317b63315"
+}
