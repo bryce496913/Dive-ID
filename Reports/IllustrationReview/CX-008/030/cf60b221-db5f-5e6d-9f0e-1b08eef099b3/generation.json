@@ -1,0 +1,94 @@
+{
+  "speciesId": "cf60b221-db5f-5e6d-9f0e-1b08eef099b3",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:8916",
+    "inaturalist:photo:349460578"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChaetodon dolosus (African butterflyfish), cf60b221-db5f-5e6d-9f0e-1b08eef099b3. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Chaetodontidae (butterflyfishes), recorded from the Indian Ocean. Reaches about 15 cm total length. Recorded at depths of 40–200 m.\n\nG — Biology\nAdult. Deep rounded rectangle butterflyfish. White silver body with many fine dark dots centred on scales in neat oblique rows. Short pointed pale muzzle. Narrow black eye band. Posterior quarter grades to black, including rear soft dorsal and anal fin with fine white outer edges. Bright yellow small truncate tail. Clear pectoral. No eyespot. compressed. Dorsal fin: 12–13 spines, 21–22 soft rays. Anal fin: 3 spines, 18–19 soft rays. Black dorsal and anal fins. Yellow tail\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "8b438ec02ee11a9f64e044032413bc12ab21fe16bb74a076788c9099e03cd020",
+  "appearanceSHA256": "7ccb93b53ab90c79ebcffc53d2197e94157a3e014fdb326dd807059478a416ea",
+  "identitySHA256": "af8d60633966ea7fc26f0c8da9317805d2f2cd583cbbc97d4cd428b0e0a9c724",
+  "promptSHA256": "ddce685c48a567fdd0cee77a933f65c23ee97fea05b56c439ee77bba6b162c96",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: brown, green and olive; spots."
+  ],
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ornate",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    },
+    "speciesId": "cf60b221-db5f-5e6d-9f0e-1b08eef099b3",
+    "scientificName": "Chaetodon dolosus",
+    "commonName": "African butterflyfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:8916",
+      "inaturalist:photo:349460578"
+    ],
+    "priorHold": "Distant school. Need close scale colour and yellow tail evidence. inaturalist:photo:349460578",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:8916",
+        "lineSHA256": "6bfb962d28a8d76593c1c75427d688946158fa459e2fd5fe2939bcf1b2fc8f8a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Chaetodon dolosus",
+        "lineSHA256": "34f22d5cd813aa420896322a9c36cc77036e33f02d34b8d6670ee0e064c5051d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Chaetodon dolosus, es:Chaetodon dolosus",
+        "lineSHA256": "fd73d96871ca126e98d1aae76ca3146f90ba4a0fa4e50d431e00a583694928f6"
+      }
+    ],
+    "diagnostics": "Adult. Deep rounded rectangle butterflyfish. White silver body with many fine dark dots centred on scales in neat oblique rows. Short pointed pale muzzle. Narrow black eye band. Posterior quarter grades to black, including rear soft dorsal and anal fin with fine white outer edges. Bright yellow small truncate tail. Clear pectoral. No eyespot. compressed. Dorsal fin: 12–13 spines, 21–22 soft rays. Anal fin: 3 spines, 18–19 soft rays. Black dorsal and anal fins. Yellow tail",
+    "reviewEvidence": "Zoomed right adult clearly shows dark dotted scale rows and white edged black rear adjoining bright yellow caudal. FishBase 8916 confirms adult black fins, white trim and yellow tail and distinguishes juvenile olive colour. Check eye band and posterior gradient."
+  },
+  "photo": "archive/legacy-species-images/Images/cf60b221-db5f-5e6d-9f0e-1b08eef099b3-inat-349460578.jpg",
+  "photoSHA256": "57081da35ed708c46d24ade3436feae3b2bedb0c304e78f7c13ce4be017b5fce",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/030/cf60b221-db5f-5e6d-9f0e-1b08eef099b3/native.png",
+    "sha256": "274bfee34fabbd70e5355433be4c9b7e06a8894e5122ec9d4147a6e4fa21d08c"
+  }
+}

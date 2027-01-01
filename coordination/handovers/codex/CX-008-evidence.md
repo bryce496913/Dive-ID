@@ -359,3 +359,7 @@ Sheets, 42 tests and Debug passed. Pelagic stingray r2 with longer tail. Check d
 ## CX-008 · 026 follow-up
 
 Sheets, 42 tests and Debug passed. Geometric moray r2 with smaller facial dots. Check girth. Next 029 Chaetodon blackburnii.
+
+## CX-008 · 029,030 follow-up
+
+Sheets, 42 tests and Debug passed. Chaetodon blackburnii and dolosus. Check fin limits and spot spacing. Next 031 Japanese butterflyfish.
