@@ -363,3 +363,7 @@ Sheets, 42 tests and Debug passed. Geometric moray r2 with smaller facial dots. 
 ## CX-008 · 029,030 follow-up
 
 Sheets, 42 tests and Debug passed. Chaetodon blackburnii and dolosus. Check fin limits and spot spacing. Next 031 Japanese butterflyfish.
+
+## CX-008 · 031,032 follow-up
+
+Sheets, 42 tests and Debug passed. Japanese butterflyfish and longnose butterflyfish. Check facial stripe, breast spots and beak length. Next 033 Roa modesta.

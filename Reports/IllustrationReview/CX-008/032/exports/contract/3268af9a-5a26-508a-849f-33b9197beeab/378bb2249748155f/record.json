@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3268af9a-5a26-508a-849f-33b9197beeab",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3268af9a-5a26-508a-849f-33b9197beeab",
+    "assetID": "illus:3268af9a-5a26-508a-849f-33b9197beeab:adult:lateral",
+    "scientificName": "Forcipiger longirostris",
+    "commonName": "Longnose butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/3268af9a-5a26-508a-849f-33b9197beeab/native.png",
+    "nativeSHA256": "96e5c836f29363a7f77fc798a853b667fb31aa156a72b0d268f074ead45bc6ca",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Compare snout length with flavissimus and verify spot location."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/3268af9a-5a26-508a-849f-33b9197beeab/generation.json",
+    "generationSHA256": "c021a9cf8c267897e1929caee1557ac4a8daff65c4a827bd88c78937304ecf8b",
+    "origin": "Reports/IllustrationReview/CX-008/032/3268af9a-5a26-508a-849f-33b9197beeab/generation.json",
+    "originSHA256": "c021a9cf8c267897e1929caee1557ac4a8daff65c4a827bd88c78937304ecf8b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "378bb2249748155fd9d38a4b8523cc5adea1c1c516d439ab02ec2bfd110d2b56",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      52,
+      15,
+      1748,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 1024,
+  "height": 571,
+  "path": "display/3268af9a-5a26-508a-849f-33b9197beeab-illus-adult-lateral-r1.webp",
+  "bytes": 94022,
+  "format": "webp",
+  "sha256": "16276033c1eb15514f653278ade51d0a9cb05c6b4203cb9c05a7dfec8d7070c9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          48,
+          978,
+          525
+        ],
+        "margins": [
+          46,
+          48,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8353765323992994
+        ],
+        "centerOffset": [
+          0.0,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          50,
+          958,
+          511
+        ],
+        "margins": [
+          48,
+          50,
+          66,
+          60
+        ],
+        "occupancy": [
+          0.888671875,
+          0.8073555166374781
+        ],
+        "centerOffset": [
+          -9.0,
+          -5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          51,
+          957,
+          510
+        ],
+        "margins": [
+          49,
+          51,
+          67,
+          61
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8038528896672504
+        ],
+        "centerOffset": [
+          -9.0,
+          -5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 43,
+    "outsideLargest": 151,
+    "enclosedTransparent": 2325,
+    "faint": 6588,
+    "possibleMatte": 1264
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3901,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:06:28.798309+00:00"
+}
