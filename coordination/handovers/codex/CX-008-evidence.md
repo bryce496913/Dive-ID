@@ -355,3 +355,7 @@ Sheets, 42 tests and Debug passed. Vanderbilt chromis. Check black fin limits. N
 ## CX-008 · 023 follow-up
 
 Sheets, 42 tests and Debug passed. Pelagic stingray r2 with longer tail. Check disc width and sting position. Next 026 geometric moray.
+
+## CX-008 · 026 follow-up
+
+Sheets, 42 tests and Debug passed. Geometric moray r2 with smaller facial dots. Check girth. Next 029 Chaetodon blackburnii.

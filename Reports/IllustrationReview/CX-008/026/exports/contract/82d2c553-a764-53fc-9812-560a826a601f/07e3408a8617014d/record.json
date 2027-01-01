@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "82d2c553-a764-53fc-9812-560a826a601f",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "82d2c553-a764-53fc-9812-560a826a601f",
+    "assetID": "illus:82d2c553-a764-53fc-9812-560a826a601f:adult:lateral",
+    "scientificName": "Gymnothorax griseus",
+    "commonName": "Geometric moray",
+    "master": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/native.png",
+    "nativeSHA256": "2ae39f726175085f521e00efa616283cc8d917a1ee7afa7b66f23f3dafdfd53a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extra nostril and excessive spotting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+    "generationSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f",
+    "origin": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+    "originSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "07e3408a8617014d7e22a4a74fd0be64334cc908d16654e082955669c1c87674",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2122,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 410,
+  "path": "display/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r1.webp",
+  "bytes": 59732,
+  "format": "webp",
+  "sha256": "ac2251eb7e7940ae384d6d77922d1c1ff778655d4c8dbf8b4b24a34834f4ac70",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          976,
+          353
+        ],
+        "margins": [
+          46,
+          47,
+          48,
+          57
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7463414634146341
+        ],
+        "centerOffset": [
+          -1.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          74,
+          97,
+          974,
+          284
+        ],
+        "margins": [
+          74,
+          97,
+          50,
+          126
+        ],
+        "occupancy": [
+          0.87890625,
+          0.4560975609756098
+        ],
+        "centerOffset": [
+          12.0,
+          -14.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          98,
+          974,
+          283
+        ],
+        "margins": [
+          74,
+          98,
+          50,
+          127
+        ],
+        "occupancy": [
+          0.87890625,
+          0.45121951219512196
+        ],
+        "centerOffset": [
+          12.0,
+          -14.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 291,
+    "enclosedTransparent": 1612,
+    "faint": 2905,
+    "possibleMatte": 1207
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6169,
+  "issues": [
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:59:00.436333+00:00"
+}

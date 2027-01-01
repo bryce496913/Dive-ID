@@ -13,7 +13,7 @@ Gymnothorax eurostus | — | — | Head in crevice. Need distribution of yellow 
 Gymnothorax fimbriatus | — | — | Frontal head only. Resolve dorsal height and dark spots along flank. inaturalist:photo:651739471
 Gymnothorax flavimarginatus | — | — | Shrimp obscures mouth. Need yellow margin along rear body. inaturalist:photo:154271424
 Gymnothorax funebris | — | — | Green cast and distance obscure head, fin and tail colour. inaturalist:photo:169862096
-Gymnothorax griseus | — | — | Posterior in crevice. Need continuity of fine flank stippling. inaturalist:photo:538364223
+[Gymnothorax griseus](82d2c553-a764-53fc-9812-560a826a601f/) | 2 | [master](82d2c553-a764-53fc-9812-560a826a601f/r2/native.png) · [display](exports/contract/82d2c553-a764-53fc-9812-560a826a601f/3996c48509869650/display/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/82d2c553-a764-53fc-9812-560a826a601f/b295a5aee6baa7e9/thumbnails/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Review facial pattern visibility, body depth and stipple.
 [Gymnothorax herrei](93a6862e-8326-5788-b0fe-de32eed21cad/) | 1 | [master](93a6862e-8326-5788-b0fe-de32eed21cad/native.png) · [display](exports/contract/93a6862e-8326-5788-b0fe-de32eed21cad/182b385d424ad55c/display/93a6862e-8326-5788-b0fe-de32eed21cad-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/93a6862e-8326-5788-b0fe-de32eed21cad/499333115070058b/thumbnails/93a6862e-8326-5788-b0fe-de32eed21cad-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Lighter throat distinct. Compare head slope and taper to Pinda moray.
 Gymnothorax isingteena | — | — | Verify spacing and separation of dark blotches on posterior flank against laced moray. inaturalist:photo:655053502
 Gymnothorax margaritophorus | — | — | Head emerging from cover. Need rear spot pattern. inaturalist:photo:5586796
@@ -33,3 +33,5 @@ Gymnothorax porphyreus | — | — | Anterior mottling visible. Need rear fin he
 Gymnothorax pseudoherrei | — | — | Only small orange head behind urchin. Need isolated adult colour and proportions. inaturalist:photo:608838049
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

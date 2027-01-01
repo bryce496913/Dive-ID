@@ -1,0 +1,178 @@
+{
+  "source": {
+    "speciesId": "82d2c553-a764-53fc-9812-560a826a601f",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "82d2c553-a764-53fc-9812-560a826a601f",
+    "assetID": "illus:82d2c553-a764-53fc-9812-560a826a601f:adult:lateral",
+    "scientificName": "Gymnothorax griseus",
+    "commonName": "Geometric moray",
+    "master": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/native.png",
+    "nativeSHA256": "2ae39f726175085f521e00efa616283cc8d917a1ee7afa7b66f23f3dafdfd53a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check extra nostril and excessive spotting."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+    "generationSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f",
+    "origin": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+    "originSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "462a891e827f90d6ace5120058316b2e12c51e73f69fb187d139031d2a0a4479",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2122,
+      724
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 103,
+  "path": "thumbnails/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7142,
+  "format": "webp",
+  "sha256": "80cedcda31cd7f982a3c095c47d48e1f04d4b83d048a80591d563085091bbd28",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          246,
+          74
+        ],
+        "margins": [
+          16,
+          12,
+          10,
+          29
+        ],
+        "occupancy": [
+          0.8984375,
+          0.6019417475728155
+        ],
+        "centerOffset": [
+          3.0,
+          -8.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          24,
+          244,
+          72
+        ],
+        "margins": [
+          18,
+          24,
+          12,
+          31
+        ],
+        "occupancy": [
+          0.8828125,
+          0.46601941747572817
+        ],
+        "centerOffset": [
+          3.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          25,
+          243,
+          71
+        ],
+        "margins": [
+          19,
+          25,
+          13,
+          32
+        ],
+        "occupancy": [
+          0.875,
+          0.44660194174757284
+        ],
+        "centerOffset": [
+          3.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 18,
+    "enclosedTransparent": 342,
+    "faint": 510,
+    "possibleMatte": 107
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.5623,
+  "issues": [
+    "strict margins",
+    "group aspect ratio"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:59:00.496650+00:00"
+}
