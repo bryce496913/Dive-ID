@@ -339,3 +339,7 @@ Sheets, 42 tests and Debug passed. Chromis scotti r2 restores pelvic. Next 014 C
 ## CX-008 · 014 and 015 follow-up
 
 Recovered Chromis xanthura and added Dascyllus trimaculatus. Review streamer length and adult spot persistence. Checked sheets, production report, 42 tests and Debug. Next check 016 Neoglyphidodon nigroris for adult evidence.
+
+## CX-008 · 017 follow-up
+
+016 remains held. Added Plectroglyphidodon phoenixensis using FishBase 5714. Check fork and caudal spot. Sheets, 42 tests and Debug passed. Next 018 Pomacentrus burroughi.
