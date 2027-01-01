@@ -1,0 +1,104 @@
+{
+  "speciesId": "23def579-626b-5d2e-b7c2-c5e847d19e15",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5646",
+    "inaturalist:photo:613164964"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nThalassoma lutescens (Sunset wrasse), 23def579-626b-5d2e-b7c2-c5e847d19e15. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 0–30 m.\n\nG — Biology\nAdult. Initial phase yellow green wrasse, streamlined. Pale silvery green flank with yellow wash, yellow face with winding orange red narrow cheek bands alternating with lime green sweeping back under eye. Yellow translucent pectoral. Low green dorsal with bright longitudinal orange-red band. Yellow tail with orange upper and lower edges, nearly straight distal edge. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 8 spines, 13–14 soft rays. Anal fin: 3 spines, 11 soft rays. Yellow pectoral fins\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d3529e9ea4672b5d18b1db9e20610cb5c40c92c5018d9a0605c0fe94acaff416",
+  "appearanceSHA256": "43027a4e4aa756bc81b4b9a3ff5c3a11a70c5ea347bbecb5c23b09a0cc7c9d70",
+  "identitySHA256": "2915235ca5fdd1b1e07c810cc11933e33ab34ce7044a6292cc914ef7e1ebd132",
+  "promptSHA256": "9fbcd69ec1ce60d3092f4a4a4b469e5abb0e2acc5361b45b2c8f4015bef075cc",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "labroid",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    },
+    "speciesId": "23def579-626b-5d2e-b7c2-c5e847d19e15",
+    "scientificName": "Thalassoma lutescens",
+    "commonName": "Sunset wrasse",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5646",
+      "inaturalist:photo:613164964"
+    ],
+    "priorHold": "Net and angled handled fish obscure yellow pectoral and cheek pattern. inaturalist:photo:613164964",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:311",
+        "lineSHA256": "be7099f79fdc60142526c0d2df8e499eac092ecfd537d2a7d42c81a4d58d996d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5646",
+        "lineSHA256": "8a1dfea00b139b5b0312b1023efb59487601c69566b3d32fce60f715ab683006"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Yellow-brown wrasse",
+        "lineSHA256": "e8ffbd93856b49194ca866a6174c269b8d01b35aa360ba5b406780ccc7ea539e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:613164964",
+        "lineSHA256": "7901d94c1770b992daaae56ce50d0359eafa3f7324a19fb6244724554012de76"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Thalassoma lutescens, es:Thalassoma lutescens, it:Thalassoma lutescens",
+        "lineSHA256": "520d574889cf9ba9259f47852c7335240d0e24ec9b39e82b426c037f2be1216d"
+      }
+    ],
+    "diagnostics": "Adult. Initial phase yellow green wrasse, streamlined. Pale silvery green flank with yellow wash, yellow face with winding orange red narrow cheek bands alternating with lime green sweeping back under eye. Yellow translucent pectoral. Low green dorsal with bright longitudinal orange-red band. Yellow tail with orange upper and lower edges, nearly straight distal edge. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 8 spines, 13–14 soft rays. Anal fin: 3 spines, 11 soft rays. Yellow pectoral fins",
+    "reviewEvidence": "Enlarged archive resolves orange and green cheek curves, yellow tail and orange dorsal stripe. Key 311 and FishBase 5646 confirm yellow pectoral and red stripes on yellow initial phase. Exclude terminal pink head."
+  },
+  "photo": "archive/legacy-species-images/Images/23def579-626b-5d2e-b7c2-c5e847d19e15-inat-613164964.jpg",
+  "photoSHA256": "28cdf6ed2f72a092be9773ee19325aaec8f5ddf120db5187563746ba032de118",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/045/23def579-626b-5d2e-b7c2-c5e847d19e15/native.png",
+    "sha256": "5591e63aa91b88d970b4b6942fec6dd862f6ff79fdcf4541f27528a4de378afa"
+  }
+}

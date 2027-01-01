@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "23def579-626b-5d2e-b7c2-c5e847d19e15",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "23def579-626b-5d2e-b7c2-c5e847d19e15",
+    "assetID": "illus:23def579-626b-5d2e-b7c2-c5e847d19e15:adult:lateral",
+    "scientificName": "Thalassoma lutescens",
+    "commonName": "Sunset wrasse",
+    "master": "Reports/IllustrationReview/CX-008/045/23def579-626b-5d2e-b7c2-c5e847d19e15/native.png",
+    "nativeSHA256": "5591e63aa91b88d970b4b6942fec6dd862f6ff79fdcf4541f27528a4de378afa",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek paths, phase and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/045/23def579-626b-5d2e-b7c2-c5e847d19e15/generation.json",
+    "generationSHA256": "296a430518f5a06d29c9866c78fea3b314afe84b020bc3c6534d9a4de494c4da",
+    "origin": "Reports/IllustrationReview/CX-008/045/23def579-626b-5d2e-b7c2-c5e847d19e15/generation.json",
+    "originSHA256": "296a430518f5a06d29c9866c78fea3b314afe84b020bc3c6534d9a4de494c4da"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b77a198cd5f3e4bdabe3186f64649e3a8913da316b17023ee85609c0e612f6d0",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 561,
+  "path": "display/23def579-626b-5d2e-b7c2-c5e847d19e15-illus-adult-lateral-r1.webp",
+  "bytes": 123428,
+  "format": "webp",
+  "sha256": "24757e782c301b3399cd396fe686d6d7297ab7586b2bfd5260f5bc2972c73d92",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          515
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8288770053475936
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          68,
+          105,
+          961,
+          458
+        ],
+        "margins": [
+          68,
+          105,
+          63,
+          103
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.6292335115864528
+        ],
+        "centerOffset": [
+          2.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          105,
+          960,
+          457
+        ],
+        "margins": [
+          68,
+          105,
+          64,
+          104
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6274509803921569
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 473,
+    "outsideLargest": 3958,
+    "enclosedTransparent": 2125,
+    "faint": 9389,
+    "possibleMatte": 5192
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7497,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:24:26.026620+00:00"
+}

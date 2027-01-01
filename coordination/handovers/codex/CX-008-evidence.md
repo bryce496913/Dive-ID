@@ -383,3 +383,7 @@ Sheets, 42 tests and Debug passed. Chlorurus bleekeri r2 corrected brow and Choe
 ## CX-008 · 040,043 follow-up
 
 Sheets, 42 tests and Debug passed. Verify basal spot and display filament. Held 041, 042 and 044 on phase or identity. Next 045 Thalassoma lutescens.
+
+## CX-008 · 045,046 follow-up
+
+Sheets, 42 tests and Debug passed. Check wrasse cheek lines and surgeonfish pelvic fin restored in r2. Next 047 Cephalopholis cruentata.
