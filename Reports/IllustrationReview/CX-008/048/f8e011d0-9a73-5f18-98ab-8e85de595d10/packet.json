@@ -1,0 +1,95 @@
+{
+  "speciesId": "f8e011d0-9a73-5f18-98ab-8e85de595d10",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6452",
+    "inaturalist:photo:13864351"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCephalopholis polleni (Harlequin hind), f8e011d0-9a73-5f18-98ab-8e85de595d10. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 43 cm total length. Recorded at depths of 10–120 m.\n\nG — Biology\nAdult. Adult moderately elongate grouper, broad oblique mouth, slightly longer lower jaw. Golden orange yellow ground with numerous slender wavy blue lavender longitudinal lines broken into short dashes on back and head, continuous along lower sides and across square yellow tail. Yellow snout and golden pectoral. Blue lines in golden dorsal and anal fins. oval. torpedo. truncate. superior mouth. Dorsal fin: 9 spines, 14–16 soft rays. Anal fin: 3 spines, 8–9 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a0b506ad01e84e2f2d3565a3d3bfcd50778bb9aa6434bfcbde5f8ec10d9b6871",
+  "appearanceSHA256": "6f66c54ce4feb8d1c927ed44f96326bc2f81d7c00881f1c388e157a1b812cb1f",
+  "identitySHA256": "914fb5d484892acc7e31057447c43eed7522d7672496bf80c3afb710a6b9167a",
+  "promptSHA256": "1e06569dd943833e198b92a50942f2d7de1b2837937238d1a655ddc70523a068",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "f8e011d0-9a73-5f18-98ab-8e85de595d10",
+    "scientificName": "Cephalopholis polleni",
+    "commonName": "Harlequin hind",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6452",
+      "inaturalist:photo:13864351"
+    ],
+    "priorHold": "Small narrow yellow and lavender striped individual. Verify mature pattern and jaw without foreground rubble. inaturalist:photo:13864351",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:217",
+        "lineSHA256": "02222628bb35b6aad509fba00b3d6b5ae6a83dbd5fdaec9bcbc38798cc345a6f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6452",
+        "lineSHA256": "6b4ed2d2704a22f667a9c5f8eb73b8369d4eea99958a69e5ac2cd02a3c9b4d6b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Cephalopholis polleni",
+        "lineSHA256": "4644e759c95098328ffc60b083c4dd6ab33af82d8aeb3f8bb5b5d1e57a366382"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:13864351",
+        "lineSHA256": "a21609958b801281c14765e68f9e4ea39de762449a07d98a734a8cb8a9e8b88c"
+      }
+    ],
+    "diagnostics": "Adult. Adult moderately elongate grouper, broad oblique mouth, slightly longer lower jaw. Golden orange yellow ground with numerous slender wavy blue lavender longitudinal lines broken into short dashes on back and head, continuous along lower sides and across square yellow tail. Yellow snout and golden pectoral. Blue lines in golden dorsal and anal fins. oval. torpedo. truncate. superior mouth. Dorsal fin: 9 spines, 14–16 soft rays. Anal fin: 3 spines, 8–9 soft rays",
+    "reviewEvidence": "Photo supports longitudinal wavy lines, striped tail and golden fins. Use main key 217 couplet 1b blue orange yellow banding and FishBase 6452 blue fin stripes. Omit explicitly juvenile black snout spots. Wikipedia confirms square caudal. Check jaw projection."
+  },
+  "photo": "archive/legacy-species-images/Images/f8e011d0-9a73-5f18-98ab-8e85de595d10-inat-13864351.jpg",
+  "photoSHA256": "ffe048c53c2a14a1b9cb7d89566bf7e89c38784b7e541221b7df1b2404e2956c"
+}

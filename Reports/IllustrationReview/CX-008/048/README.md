@@ -12,7 +12,7 @@ Cephalopholis nigri | — | — | Remote reef scene. Cannot separate target from
 Cephalopholis nigripinnis | — | — | Dark overhead view hides cheek and black fin boundaries. inaturalist:photo:480792287
 Cephalopholis oligosticta | — | — | Strong blue cast and receding fish. Verify vermilion versus coral hind spot distribution and tail outline. inaturalist:photo:245713437
 Cephalopholis panamensis | — | — | Top view over rocks. Need lateral stripe map and true dorsal profile. inaturalist:photo:221255576
-Cephalopholis polleni | — | — | Small narrow yellow and lavender striped individual. Verify mature pattern and jaw without foreground rubble. inaturalist:photo:13864351
+[Cephalopholis polleni](f8e011d0-9a73-5f18-98ab-8e85de595d10/) | 1 | [master](f8e011d0-9a73-5f18-98ab-8e85de595d10/native.png) · [display](exports/contract/f8e011d0-9a73-5f18-98ab-8e85de595d10/76a870663cec4099/display/f8e011d0-9a73-5f18-98ab-8e85de595d10-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f8e011d0-9a73-5f18-98ab-8e85de595d10/14b696635e0cc185/thumbnails/f8e011d0-9a73-5f18-98ab-8e85de595d10-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Review colour balance, jaw and stripe paths.
 Cephalopholis polyspila | — | — | Deep shade and mottled resting pattern. Need clear flank spots and tail. inaturalist:photo:252503709
 Cephalopholis sexmaculata | — | — | Soft coral occludes rear saddles. Need all six blotches and tail visible. inaturalist:photo:598689387
 Cephalopholis sonnerati | — | — | Cropped facial closeup only. Need tomato hind flank and complete fins. inaturalist:photo:591330520

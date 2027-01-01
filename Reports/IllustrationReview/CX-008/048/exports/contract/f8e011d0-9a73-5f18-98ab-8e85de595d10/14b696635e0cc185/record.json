@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f8e011d0-9a73-5f18-98ab-8e85de595d10",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f8e011d0-9a73-5f18-98ab-8e85de595d10",
+    "assetID": "illus:f8e011d0-9a73-5f18-98ab-8e85de595d10:adult:lateral",
+    "scientificName": "Cephalopholis polleni",
+    "commonName": "Harlequin hind",
+    "master": "Reports/IllustrationReview/CX-008/048/f8e011d0-9a73-5f18-98ab-8e85de595d10/native.png",
+    "nativeSHA256": "ec82044254505cf5c3b51bf39476e5fcc424f55f1d62959dca65409e18f57822",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review colour balance, jaw and stripe paths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/f8e011d0-9a73-5f18-98ab-8e85de595d10/generation.json",
+    "generationSHA256": "c1ca037037422d85053a80e28c1b7fca65eb9c5464a323676f3c5c217a5d2944",
+    "origin": "Reports/IllustrationReview/CX-008/048/f8e011d0-9a73-5f18-98ab-8e85de595d10/generation.json",
+    "originSHA256": "c1ca037037422d85053a80e28c1b7fca65eb9c5464a323676f3c5c217a5d2944"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "14b696635e0cc185c602ed5f5982142b8fd7275aa75fdd38798d5e7e3cec0aac",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/f8e011d0-9a73-5f18-98ab-8e85de595d10-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12970,
+  "format": "webp",
+  "sha256": "c27bbe3d4f0a37aaf4fb90326dabe52b3406073e5d8a7e294b7ccee1d43c6771",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          17,
+          243,
+          125
+        ],
+        "margins": [
+          15,
+          17,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          19,
+          241,
+          123
+        ],
+        "margins": [
+          17,
+          19,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.875,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          21,
+          240,
+          122
+        ],
+        "margins": [
+          18,
+          21,
+          16,
+          18
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 32,
+    "enclosedTransparent": 426,
+    "faint": 663,
+    "possibleMatte": 70
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 14.6119,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:29:03.277396+00:00"
+}

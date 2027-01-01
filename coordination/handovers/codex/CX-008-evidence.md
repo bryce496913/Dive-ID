@@ -387,3 +387,7 @@ Sheets, 42 tests and Debug passed. Verify basal spot and display filament. Held 
 ## CX-008 · 045,046 follow-up
 
 Sheets, 42 tests and Debug passed. Check wrasse cheek lines and surgeonfish pelvic fin restored in r2. Next 047 Cephalopholis cruentata.
+
+## CX-008 · 047,048 follow-up
+
+Sheets, 42 tests and Debug passed. Review graysby tail and harlequin hind banding. Next 049 Epinephelus flavocaeruleus.
