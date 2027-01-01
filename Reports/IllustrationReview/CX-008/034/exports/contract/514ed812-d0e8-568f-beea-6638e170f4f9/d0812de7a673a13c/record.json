@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "514ed812-d0e8-568f-beea-6638e170f4f9",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "514ed812-d0e8-568f-beea-6638e170f4f9",
+    "assetID": "illus:514ed812-d0e8-568f-beea-6638e170f4f9:adult:lateral",
+    "scientificName": "Chaetodontoplus caeruleopunctatus",
+    "commonName": "Bluespotted angelfish",
+    "master": "Reports/IllustrationReview/CX-008/034/514ed812-d0e8-568f-beea-6638e170f4f9/native.png",
+    "nativeSHA256": "1bd95cd8981bc06172cd2f8c207231b8c87bd63681c18b171bea98114d61ced7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify spot density, preopercular spine and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/034/514ed812-d0e8-568f-beea-6638e170f4f9/generation.json",
+    "generationSHA256": "d7b19c2a15f05be7dffdad65e228574c6faa2ba29cac38f90775692f9ea37258",
+    "origin": "Reports/IllustrationReview/CX-008/034/514ed812-d0e8-568f-beea-6638e170f4f9/generation.json",
+    "originSHA256": "d7b19c2a15f05be7dffdad65e228574c6faa2ba29cac38f90775692f9ea37258"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d0812de7a673a13cd3083186e92de9c7acd82bd43e0b865046cae5634f96d38b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/514ed812-d0e8-568f-beea-6638e170f4f9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13144,
+  "format": "webp",
+  "sha256": "28b01ee1accdf092ce066445b555eb6aea2d5c598e44744abadbcec425fc9e33",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          243,
+          167
+        ],
+        "margins": [
+          15,
+          11,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.890625,
+          0.8764044943820225
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          21,
+          18,
+          236,
+          162
+        ],
+        "margins": [
+          21,
+          18,
+          20,
+          16
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8089887640449438
+        ],
+        "centerOffset": [
+          0.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          20,
+          235,
+          161
+        ],
+        "margins": [
+          22,
+          20,
+          21,
+          17
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7921348314606742
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 77,
+    "outsideLargest": 550,
+    "enclosedTransparent": 438,
+    "faint": 1213,
+    "possibleMatte": 688
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4421,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:10:29.566735+00:00"
+}

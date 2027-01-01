@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a2f42d9d-0428-5661-ba8d-770795d5a35e",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a2f42d9d-0428-5661-ba8d-770795d5a35e",
+    "assetID": "illus:a2f42d9d-0428-5661-ba8d-770795d5a35e:adult:lateral",
+    "scientificName": "Roa modesta",
+    "commonName": "Brown-banded butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/033/a2f42d9d-0428-5661-ba8d-770795d5a35e/native.png",
+    "nativeSHA256": "63ed6065b04deb0e25ba8717da31d9d614e9caad2441a6abfd0c5bbc29cc72cb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review pelvic filament, snout length and bar width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/a2f42d9d-0428-5661-ba8d-770795d5a35e/generation.json",
+    "generationSHA256": "57ed120598a6361959789b2e727e9720f7028dcb4e7e232527a38f9657d2d398",
+    "origin": "Reports/IllustrationReview/CX-008/033/a2f42d9d-0428-5661-ba8d-770795d5a35e/generation.json",
+    "originSHA256": "57ed120598a6361959789b2e727e9720f7028dcb4e7e232527a38f9657d2d398"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c8881c1ba5415dfeb1c97c7f9402b7aabf25372c6f76a5f97dc05bfb6063cf1a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/a2f42d9d-0428-5661-ba8d-770795d5a35e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13596,
+  "format": "webp",
+  "sha256": "39703a975b866a3f31da1c97da9dd3a7d5364a78804f403908ca25049f759a3c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          26,
+          11,
+          234,
+          167
+        ],
+        "margins": [
+          26,
+          11,
+          22,
+          13
+        ],
+        "occupancy": [
+          0.8125,
+          0.8666666666666667
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          29,
+          15,
+          231,
+          165
+        ],
+        "margins": [
+          29,
+          15,
+          25,
+          15
+        ],
+        "occupancy": [
+          0.7890625,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          29,
+          16,
+          230,
+          164
+        ],
+        "margins": [
+          29,
+          16,
+          26,
+          16
+        ],
+        "occupancy": [
+          0.78515625,
+          0.8222222222222222
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 41,
+    "outsideLargest": 202,
+    "enclosedTransparent": 479,
+    "faint": 950,
+    "possibleMatte": 387
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0059,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:09:23.526155+00:00"
+}

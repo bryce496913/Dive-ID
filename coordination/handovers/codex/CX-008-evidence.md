@@ -367,3 +367,7 @@ Sheets, 42 tests and Debug passed. Chaetodon blackburnii and dolosus. Check fin 
 ## CX-008 · 031,032 follow-up
 
 Sheets, 42 tests and Debug passed. Japanese butterflyfish and longnose butterflyfish. Check facial stripe, breast spots and beak length. Next 033 Roa modesta.
+
+## CX-008 · 033,034 follow-up
+
+Sheets, 42 tests and Debug passed. Roa modesta and Chaetodontoplus caeruleopunctatus. Check pelvic extension and blue spotting. Next 035 Genicanthus melanospilos.
