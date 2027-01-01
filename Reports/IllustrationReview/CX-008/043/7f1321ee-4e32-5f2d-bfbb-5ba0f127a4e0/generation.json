@@ -1,0 +1,85 @@
+{
+  "speciesId": "7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:61860",
+    "inaturalist:photo:198379975"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParacheilinus rubricaudalis (Redtail flasherwrasse), 7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A near-bottom fish of the family Labridae (wrasses), recorded from the Pacific Ocean. Reaches about 5.6 cm standard length. Recorded at depths of 15–46 m.\n\nG — Biology\nAdult. Adult male displaying with straight body. Small slender golden orange flasher wrasse, three blue horizontal stripes along side, lowest broad and bright, blue cheek streaks. One tall pointed yellow dorsal filament swept back about halfway along fin, leading dorsal golden and soft dorsal crimson. Broad fanlike anal yellow at base to dark red distally. Rounded red caudal, narrow luminous pale blue fin rims. torpedo. rounded\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a55e4ae80ef301b2b52bacb6def9788ee15061d64655b3d1598150ef67e376ba",
+  "appearanceSHA256": "0f516593ae3dedc66b4ad752d0b3e8859c910f33ca5365ee9e5f84b89407293c",
+  "identitySHA256": "3aaea5c03a3284b746bbfd2d0b4f93d0867e56a054efbac8c230042704d47639",
+  "promptSHA256": "dc2e092e698688e663cf2ac98c68249e426a91c5d523d7b6d59560077bed7b80",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "labroid",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    },
+    "speciesId": "7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0",
+    "scientificName": "Paracheilinus rubricaudalis",
+    "commonName": "Redtail flasherwrasse",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:61860",
+      "inaturalist:photo:198379975"
+    ],
+    "priorHold": "Arched display foreshortens tail and overlaps dorsal. Need lateral profile. inaturalist:photo:198379975",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:61860",
+        "lineSHA256": "f7db13c1da020b5b1e444f9f7e9994c76eb283a159a2f7305693a9f642a23d13"
+      }
+    ],
+    "diagnostics": "Adult. Adult male displaying with straight body. Small slender golden orange flasher wrasse, three blue horizontal stripes along side, lowest broad and bright, blue cheek streaks. One tall pointed yellow dorsal filament swept back about halfway along fin, leading dorsal golden and soft dorsal crimson. Broad fanlike anal yellow at base to dark red distally. Rounded red caudal, narrow luminous pale blue fin rims. torpedo. rounded",
+    "reviewEvidence": "Archive display shows single yellow dorsal projection, red fan and blue rims. FishBase 61860 reference 52305 specifies male streamer, rounded tail and three side stripes, resolving overlap. Review fin lengths."
+  },
+  "photo": "archive/legacy-species-images/Images/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0-inat-198379975.jpg",
+  "photoSHA256": "5e625c48708ff8f61491679edb9e0e40a48f149e25ad6f2d39920c319bcb2a20",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/043/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0/native.png",
+    "sha256": "4e57083431f5f3f0a5bd1efc4dd7cd070c0628ec128396c4dceadcc6aba51d43"
+  }
+}

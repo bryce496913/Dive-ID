@@ -379,3 +379,7 @@ Sheets, 42 tests and Debug passed. Male spotbreast and spotted phase wrasse. Ver
 ## CX-008 · 037,038 follow-up
 
 Sheets, 42 tests and Debug passed. Chlorurus bleekeri r2 corrected brow and Choerodon vitta. Skipped unresolved 039. Next 040 Halichoeres socialis.
+
+## CX-008 · 040,043 follow-up
+
+Sheets, 42 tests and Debug passed. Verify basal spot and display filament. Held 041, 042 and 044 on phase or identity. Next 045 Thalassoma lutescens.
