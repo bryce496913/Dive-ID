@@ -343,3 +343,7 @@ Recovered Chromis xanthura and added Dascyllus trimaculatus. Review streamer len
 ## CX-008 · 017 follow-up
 
 016 remains held. Added Plectroglyphidodon phoenixensis using FishBase 5714. Check fork and caudal spot. Sheets, 42 tests and Debug passed. Next 018 Pomacentrus burroughi.
+
+## CX-008 · 019 follow-up
+
+Sheets, 42 tests and Debug passed. 018 holds retained. Pomacentrus sulfureus added. Review dorsal clearance. Next 020 Pycnochromis vanderbilti.

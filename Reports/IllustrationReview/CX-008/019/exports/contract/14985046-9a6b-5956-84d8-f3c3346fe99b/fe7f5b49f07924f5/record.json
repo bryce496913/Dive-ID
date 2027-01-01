@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "14985046-9a6b-5956-84d8-f3c3346fe99b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "14985046-9a6b-5956-84d8-f3c3346fe99b",
+    "assetID": "illus:14985046-9a6b-5956-84d8-f3c3346fe99b:adult:lateral",
+    "scientificName": "Pomacentrus sulfureus",
+    "commonName": "Sulphur damsel",
+    "master": "Reports/IllustrationReview/CX-008/019/14985046-9a6b-5956-84d8-f3c3346fe99b/native.png",
+    "nativeSHA256": "629226339d66bc5ab2e2ec3ccc1ef3bbd1b99b658db4e9493bb6c9e323a4b3c4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review tight dorsal clearance, spine count and tail depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/019/14985046-9a6b-5956-84d8-f3c3346fe99b/generation.json",
+    "generationSHA256": "0eb0fd74c593aa1e97b97d46cf8298d0909fee08ef045c7686e6d1f45c9f8714",
+    "origin": "Reports/IllustrationReview/CX-008/019/14985046-9a6b-5956-84d8-f3c3346fe99b/generation.json",
+    "originSHA256": "0eb0fd74c593aa1e97b97d46cf8298d0909fee08ef045c7686e6d1f45c9f8714"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fe7f5b49f07924f5c55da699fb1a96724ff2306e87cb18d1a5738ff366664eb6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/14985046-9a6b-5956-84d8-f3c3346fe99b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10530,
+  "format": "webp",
+  "sha256": "d037e6375e1f4ca991ad6b865d68634dce172da9c5beaee0a85198513f6688d4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          246,
+          130
+        ],
+        "margins": [
+          16,
+          11,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8439716312056738
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          244,
+          128
+        ],
+        "margins": [
+          18,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          243,
+          127
+        ],
+        "margins": [
+          19,
+          14,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8014184397163121
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 47,
+    "enclosedTransparent": 509,
+    "faint": 767,
+    "possibleMatte": 78
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.842,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:50:23.590071+00:00"
+}

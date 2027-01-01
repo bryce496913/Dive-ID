@@ -23,7 +23,7 @@ Debug and Internal. None has an approved image. Photo identification is off in R
 
 ## Codex: visual assets
 
-[CX-005B](handovers/codex/CX-005B.md) presentation closed by D-CX-05. [CX-008](handovers/codex/CX-008-evidence.md) underway, 853 new candidates through batch 104 including evidence follow-up through 104. Release holds remain.
+[CX-005B](handovers/codex/CX-005B.md) presentation closed by D-CX-05. [CX-008](handovers/codex/CX-008-evidence.md) underway, 854 new candidates through batch 104 including evidence follow-up through 104. Release holds remain.
 
 [CX-006](handovers/codex/CX-006.md) offline processing complete. All 20
 processed, 188 trial files verified, none approved. CC-004A device results,
