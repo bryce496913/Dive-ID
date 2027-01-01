@@ -1,0 +1,83 @@
+{
+  "speciesId": "a388889a-8816-5616-9b14-7b606e7a7137",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:13746",
+    "inaturalist:photo:29109328"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMeiacanthus lineatus (Lined fangblenny), a388889a-8816-5616-9b14-7b606e7a7137. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Blenniidae (combtooth blennies), recorded from the Pacific Ocean. Reaches about 9.5 cm total length.\n\nG — Biology\nAdult. Slender swimming fangblenny with small rounded blunt head, high eye, smooth scaleless skin. Three bold parallel black longitudinal stripes separated by narrow brilliant yellow stripes continuing across head, one black band through eye. Fine white line below lowest band and pale underside. Low long yellow dorsal with black stripe, clear pectorals and anal fin, small yellow caudal fin. elongated. Dorsal fin: 4 spines, 25–28 soft rays. Anal fin: 2 spines, 15–17 soft rays. Yellow dorsal fin. Yellow tail\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "676a98a97f21a0ecaa6c2767c04a326616ec2b2c8e72a1e04457d0ac541b8304",
+  "appearanceSHA256": "c89dbbc6128d549fd965e9c3a5fe15856322795036a4df37817e0e8f7ed99db1",
+  "identitySHA256": "e35cce3588db20fbaa9cefcc87532ff5de69ad13657e03be4f73f31f81474944",
+  "promptSHA256": "ea679a70397f3086b5755aa997e409dda2762b197e958caea47f5ce9db3e6585",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "a388889a-8816-5616-9b14-7b606e7a7137",
+    "scientificName": "Meiacanthus lineatus",
+    "commonName": "Lined fangblenny",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:13746",
+      "inaturalist:photo:29109328"
+    ],
+    "priorHold": "Curved overhead. Need profile to separate yellow stripe positions and caudal colour from background. inaturalist:photo:29109328",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:13746",
+        "lineSHA256": "65fda0eb65267f9811e428e5e419e64950d4f0d383bee6bf99c3dc829e703d44"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Meiacanthus lineatus",
+        "lineSHA256": "702d98c1f83e48102537425f8136e924efa73718be425d8d553dd89a9c3149af"
+      }
+    ],
+    "diagnostics": "Adult. Slender swimming fangblenny with small rounded blunt head, high eye, smooth scaleless skin. Three bold parallel black longitudinal stripes separated by narrow brilliant yellow stripes continuing across head, one black band through eye. Fine white line below lowest band and pale underside. Low long yellow dorsal with black stripe, clear pectorals and anal fin, small yellow caudal fin. elongated. Dorsal fin: 4 spines, 25–28 soft rays. Anal fin: 2 spines, 15–17 soft rays. Yellow dorsal fin. Yellow tail",
+    "reviewEvidence": "Archive shows alternating black and yellow longitudinal bands with white ventral line. FishBase 13746 specifies three black stripes, striped yellow dorsal and yellow caudal confirmed by catalogue. Check exact stripe heights and caudal outline."
+  },
+  "photo": "archive/legacy-species-images/Images/a388889a-8816-5616-9b14-7b606e7a7137-inat-29109328.jpg",
+  "photoSHA256": "e7a587c889e804d747056fe970aef712908d3eb331ad28f06fb70ebd1fc56806"
+}
