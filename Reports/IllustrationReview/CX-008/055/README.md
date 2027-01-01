@@ -7,7 +7,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 Species | Revision | Files | Review
 ---|---|---|---
 Lutjanus sebae | — | — | Bold red saddles and extreme fin points suggest juvenile. Need confirmed adult. inaturalist:photo:114714660
-Lutjanus semicinctus | — | — | Above view compresses bars and shadow masks caudal patch. Check maturity. inaturalist:photo:753707255
+[Lutjanus semicinctus](140d18f0-dcef-564f-ad8c-965b1fb41871/) | 3 | [master](140d18f0-dcef-564f-ad8c-965b1fb41871/r3/native.png) · [display](exports/contract/140d18f0-dcef-564f-ad8c-965b1fb41871/c0fd196bf096786d/display/140d18f0-dcef-564f-ad8c-965b1fb41871-illus-adult-lateral-r3.webp) · [thumbnail](exports/contract/140d18f0-dcef-564f-ad8c-965b1fb41871/2bc580cafede00ee/thumbnails/140d18f0-dcef-564f-ad8c-965b1fb41871-illus-adult-lateral-r3-thumb.webp) | Pair passes · Eight bars restored. Verify first bar placement and blotch size.
 [Lutjanus stellatus](f3fe49d8-e089-5882-ac1b-4737915a4b52/) | 2 | [master](f3fe49d8-e089-5882-ac1b-4737915a4b52/r2/native.png) · [display](exports/contract/f3fe49d8-e089-5882-ac1b-4737915a4b52/b3b4e1c7db680778/display/f3fe49d8-e089-5882-ac1b-4737915a4b52-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/f3fe49d8-e089-5882-ac1b-4737915a4b52/f4c08d1242d06523/thumbnails/f3fe49d8-e089-5882-ac1b-4737915a4b52-illus-adult-lateral-r2-thumb.webp) | Pair passes · White scale patch replaces symbol. Verify position and fin colour.
 Lutjanus synagris | — | — | Small catch with obscured tail and collapsed dorsal. Check spot and stripe proportions in adult. inaturalist:photo:464963915
 Lutjanus timoriensis | — | — | Distant strongly blue subject lacks readable pectoral base. inaturalist:photo:583861454

@@ -403,3 +403,7 @@ Sheets, 42 tests and Debug passed. Check misty grouper bar count and pale coral 
 ## CX-008 · 053,054 follow-up
 
 Sheets, 42 tests and Debug passed. Check shallow tail notch and five stripes restored in r2. Next 055 Lutjanus semicinctus.
+
+## CX-008 · 055,056 follow-up
+
+Sheets, 42 tests and Debug passed. Eight bars restored in r3 and dorsal streamer shortened in r2. Skipped 057–060 pending unobstructed profiles and tail evidence. Next 061 Meiacanthus lineatus.

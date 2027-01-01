@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "140d18f0-dcef-564f-ad8c-965b1fb41871",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "140d18f0-dcef-564f-ad8c-965b1fb41871",
+    "assetID": "illus:140d18f0-dcef-564f-ad8c-965b1fb41871:adult:lateral",
+    "scientificName": "Lutjanus semicinctus",
+    "commonName": "Black-banded snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/native.png",
+    "nativeSHA256": "8fa427d92b778122541fccd38f24d672720140bf567f41403a662a21649040af",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Excess bar. Retain first attempt only."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/generation.json",
+    "generationSHA256": "10bf38a9f2f5b66c2102c715f6d5c5d073938522d94936f8cd2d9d5d45b6dd7d",
+    "origin": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/generation.json",
+    "originSHA256": "10bf38a9f2f5b66c2102c715f6d5c5d073938522d94936f8cd2d9d5d45b6dd7d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b3074e017530b96ffb6f7149e9674a49781d8f48bdc6087037a4fae40816a85c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/140d18f0-dcef-564f-ad8c-965b1fb41871-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12556,
+  "format": "webp",
+  "sha256": "e1b4c716de211c52919dc3a44dca7830b5af925dd108c7364121d6f8a4bbb153",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          241,
+          127
+        ],
+        "margins": [
+          16,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          16,
+          239,
+          125
+        ],
+        "margins": [
+          18,
+          16,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7785714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          17,
+          238,
+          124
+        ],
+        "margins": [
+          19,
+          17,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 189,
+    "enclosedTransparent": 451,
+    "faint": 907,
+    "possibleMatte": 333
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6577,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:40:21.894057+00:00"
+}
