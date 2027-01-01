@@ -335,3 +335,7 @@ Sheets, 42 tests and Debug passed. Mauritian and Seychelles anemonefishes. Revie
 ## CX-008 · 013 follow-up
 
 Sheets, 42 tests and Debug passed. Chromis scotti r2 restores pelvic. Next 014 Chromis xanthura.
+
+## CX-008 · 014 and 015 follow-up
+
+Recovered Chromis xanthura and added Dascyllus trimaculatus. Review streamer length and adult spot persistence. Checked sheets, production report, 42 tests and Debug. Next check 016 Neoglyphidodon nigroris for adult evidence.
