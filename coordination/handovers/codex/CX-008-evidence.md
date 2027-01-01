@@ -399,3 +399,7 @@ Sheets, 42 tests and Debug passed. Review adult yellow fins and halfmoon pectora
 ## CX-008 · 051,052 follow-up
 
 Sheets, 42 tests and Debug passed. Check misty grouper bar count and pale coral grouper morph. Next 053 Lutjanus boutton.
+
+## CX-008 · 053,054 follow-up
+
+Sheets, 42 tests and Debug passed. Check shallow tail notch and five stripes restored in r2. Next 055 Lutjanus semicinctus.

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8efd4937-5f3b-515e-8ea1-947d1be5862c",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "8efd4937-5f3b-515e-8ea1-947d1be5862c",
+    "assetID": "illus:8efd4937-5f3b-515e-8ea1-947d1be5862c:adult:lateral",
+    "scientificName": "Lutjanus quinquelineatus",
+    "commonName": "Five-lined snapper",
+    "master": "Reports/IllustrationReview/CX-008/054/8efd4937-5f3b-515e-8ea1-947d1be5862c/r2/native.png",
+    "nativeSHA256": "3ff2730eee2cf66a995f8f21af7c336af638754435e6c2cae2a3f5ddf6f77691",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five lines restored in r2. Check stripe spacing and tail."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/054/8efd4937-5f3b-515e-8ea1-947d1be5862c/r2/generation.json",
+    "generationSHA256": "430263777d1ce12302edf199c63c3361aef17625e0cdfdeddc05b1fe5e2b6432",
+    "origin": "Reports/IllustrationReview/CX-008/054/8efd4937-5f3b-515e-8ea1-947d1be5862c/r2/generation.json",
+    "originSHA256": "430263777d1ce12302edf199c63c3361aef17625e0cdfdeddc05b1fe5e2b6432"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c809460fc1687ee3b117577d0b691d4c850c7c36eebe1407774ce89db9aa0306",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/8efd4937-5f3b-515e-8ea1-947d1be5862c-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12084,
+  "format": "webp",
+  "sha256": "1254554025be9c22665d69068e1e7548c786fe90352815dc95d11e03ad24adfc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          242,
+          126
+        ],
+        "margins": [
+          17,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8201438848920863
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          15,
+          239,
+          124
+        ],
+        "margins": [
+          19,
+          15,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7841726618705036
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          17,
+          239,
+          124
+        ],
+        "margins": [
+          19,
+          17,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 34,
+    "enclosedTransparent": 453,
+    "faint": 663,
+    "possibleMatte": 69
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.4488,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:37:40.642158+00:00"
+}
