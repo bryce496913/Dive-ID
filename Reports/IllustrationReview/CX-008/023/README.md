@@ -27,9 +27,11 @@ Hypanus americanus | — | — | Wing folded alongside rock hides full disc outl
 Hypanus say | — | — | Partly submerged animal. Need dorsal outline and spine detail. inaturalist:photo:2511186
 Pastinachus sephen | — | — | Haze obscures tail fold and disc pigmentation. inaturalist:photo:234897745
 Pateobatis fai | — | — | Water cast and small subject prevent resolving denticle band. inaturalist:photo:393837334
-Pteroplatytrygon violacea | — | — | Side profile lacks dorsal disc proportions. inaturalist:photo:304984432
+[Pteroplatytrygon violacea](919a3d36-6841-577a-acd3-179b2d8624da/) | 2 | [master](919a3d36-6841-577a-acd3-179b2d8624da/r2/native.png) · [display](exports/contract/919a3d36-6841-577a-acd3-179b2d8624da/116db54f56cfb688/display/919a3d36-6841-577a-acd3-179b2d8624da-illus-adult-dorsal-r2.webp) · [thumbnail](exports/contract/919a3d36-6841-577a-acd3-179b2d8624da/ebcab046b1ee9cca/thumbnails/919a3d36-6841-577a-acd3-179b2d8624da-illus-adult-dorsal-r2-thumb.webp) | thumbnail strict margins · Check disc width, sting position and tail visibility.
 Taeniurops meyeni | — | — | Sand dusting and turbid water obscure tail bands. inaturalist:photo:240454043
 Urogymnus granulatus | — | — | Low angle obscures dorsal spotting and tail. inaturalist:photo:753239003
 [Glaucostegus cemiculus](10c186b3-0d15-527d-a65b-e2c5d43ba438/) | 1 | [master](10c186b3-0d15-527d-a65b-e2c5d43ba438/native.png) · [display](exports/contract/10c186b3-0d15-527d-a65b-e2c5d43ba438/8f8cec4594b2658e/display/10c186b3-0d15-527d-a65b-e2c5d43ba438-illus-adult-dorsal-r1.webp) · [thumbnail](exports/contract/10c186b3-0d15-527d-a65b-e2c5d43ba438/87236b5ec008792d/thumbnails/10c186b3-0d15-527d-a65b-e2c5d43ba438-illus-adult-dorsal-r1-thumb.webp) | Pair passes · Two dorsals present. Check sideways projection in dorsal view and snout to disc ratio.
+
+[Margin and encoding flags](issues.jpg)
 
 [Revision comparisons](changes.jpg)

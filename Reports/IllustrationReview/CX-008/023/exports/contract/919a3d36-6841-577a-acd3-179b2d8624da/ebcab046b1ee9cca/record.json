@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "919a3d36-6841-577a-acd3-179b2d8624da",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 2,
+    "id": "919a3d36-6841-577a-acd3-179b2d8624da",
+    "assetID": "illus:919a3d36-6841-577a-acd3-179b2d8624da:adult:dorsal",
+    "scientificName": "Pteroplatytrygon violacea",
+    "commonName": "Pelagic stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/r2/native.png",
+    "nativeSHA256": "04aca679c82bd84518359f222e77613b4449693ae7e28c0dc4c8b83dbfd8e274",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check disc width, sting position and tail visibility."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/r2/generation.json",
+    "generationSHA256": "354bb2c641a88a8ac8fec24146ec9439ac1248a6b1358d57206c081e9ad0c969",
+    "origin": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/r2/generation.json",
+    "originSHA256": "354bb2c641a88a8ac8fec24146ec9439ac1248a6b1358d57206c081e9ad0c969"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ebcab046b1ee9cca6c4f02a4a58b297f7ed334145b29652e666dd447527f6e73",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      996,
+      1512
+    ],
+    "pad": 74
+  },
+  "width": 178,
+  "height": 256,
+  "path": "thumbnails/919a3d36-6841-577a-acd3-179b2d8624da-illus-adult-dorsal-r2-thumb.webp",
+  "bytes": 6860,
+  "format": "webp",
+  "sha256": "c75cd4f24f357f2172b6f0555ef82246419bd30f844682d9c6bdcafc94c929cb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          165,
+          246
+        ],
+        "margins": [
+          16,
+          14,
+          13,
+          10
+        ],
+        "occupancy": [
+          0.8370786516853933,
+          0.90625
+        ],
+        "centerOffset": [
+          1.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          16,
+          162,
+          244
+        ],
+        "margins": [
+          21,
+          16,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.7921348314606742,
+          0.890625
+        ],
+        "centerOffset": [
+          2.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          17,
+          161,
+          240
+        ],
+        "margins": [
+          21,
+          17,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.7865168539325843,
+          0.87109375
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 55,
+    "enclosedTransparent": 469,
+    "faint": 990,
+    "possibleMatte": 500
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 0.9504,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:56:09.909993+00:00"
+}

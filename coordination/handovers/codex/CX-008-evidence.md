@@ -351,3 +351,7 @@ Sheets, 42 tests and Debug passed. 018 holds retained. Pomacentrus sulfureus add
 ## CX-008 · 020 follow-up
 
 Sheets, 42 tests and Debug passed. Vanderbilt chromis. Check black fin limits. Next 023 pelagic stingray.
+
+## CX-008 · 023 follow-up
+
+Sheets, 42 tests and Debug passed. Pelagic stingray r2 with longer tail. Check disc width and sting position. Next 026 geometric moray.
