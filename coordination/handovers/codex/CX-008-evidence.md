@@ -347,3 +347,7 @@ Recovered Chromis xanthura and added Dascyllus trimaculatus. Review streamer len
 ## CX-008 · 019 follow-up
 
 Sheets, 42 tests and Debug passed. 018 holds retained. Pomacentrus sulfureus added. Review dorsal clearance. Next 020 Pycnochromis vanderbilti.
+
+## CX-008 · 020 follow-up
+
+Sheets, 42 tests and Debug passed. Vanderbilt chromis. Check black fin limits. Next 023 pelagic stingray.
