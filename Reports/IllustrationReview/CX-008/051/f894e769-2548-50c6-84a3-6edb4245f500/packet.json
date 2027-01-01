@@ -1,0 +1,90 @@
+{
+  "speciesId": "f894e769-2548-50c6-84a3-6edb4245f500",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1206",
+    "inaturalist:photo:685976529"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHyporthodus mystacinus (Misty grouper), f894e769-2548-50c6-84a3-6edb4245f500. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A deep bottom-living fish of the family Epinephelidae (groupers), recorded from the Atlantic and Pacific Oceans. Reaches about 160 cm total length. Recorded at depths of 30–400 m.\n\nG — Biology\nAdult. Deep heavy brown grouper with steep forehead, large eye and massive oblique mouth. Nine distinct narrow dark brown vertical bars across lighter brown trunk to caudal peduncle. Moderate contrast. Three subdued dark slanting streaks radiating back across cheek from eye. Dusky brown fins, darker pelvic, broad weakly convex caudal. No juvenile black saddle. compressed. torpedo. truncate. superior mouth. Dorsal fin: 11 spines, 14–15 soft rays. Anal fin: 3 spines, 8–9 soft rays. Brown pelvic fins\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "077162210c4174ef2bcc8aba68e0bd9c155e946e2dfebd98edded5ff1cc54c0c",
+  "appearanceSHA256": "dbadf445a4e4e149f77fff64894f66f5fcc14429dbb5ffdee9cf3ff379076c8f",
+  "identitySHA256": "fe2ac983d369d4402cc7281f951a9d8baa4a64fb8535e07b2107957b35f0d996",
+  "promptSHA256": "3b4d39298b716d93c73089abe5f8b8b3234cdefe2554fa2b4951b16c1bd9da28",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "f894e769-2548-50c6-84a3-6edb4245f500",
+    "scientificName": "Hyporthodus mystacinus",
+    "commonName": "Misty grouper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1206",
+      "inaturalist:photo:685976529"
+    ],
+    "priorHold": "Small held individual. Verify mature bar contrast and fin proportions. inaturalist:photo:685976529",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:1008,1146,1148",
+        "lineSHA256": "8dc867403dcfda59411ba9c3ceee77e9e7600183a9fce46ed808c57a2bf8c655"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1206",
+        "lineSHA256": "bdaf651c827e3432e8515a01745ef71f6308ff74adb7c9c2048174bd66f6180a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Hyporthodus mystacinus",
+        "lineSHA256": "900d250e80dfea76119ae6c58aaf1c9db50b4cfad8018b2d86b7c2b7ce9d5a60"
+      }
+    ],
+    "diagnostics": "Adult. Deep heavy brown grouper with steep forehead, large eye and massive oblique mouth. Nine distinct narrow dark brown vertical bars across lighter brown trunk to caudal peduncle. Moderate contrast. Three subdued dark slanting streaks radiating back across cheek from eye. Dusky brown fins, darker pelvic, broad weakly convex caudal. No juvenile black saddle. compressed. torpedo. truncate. superior mouth. Dorsal fin: 11 spines, 14–15 soft rays. Anal fin: 3 spines, 8–9 soft rays. Brown pelvic fins",
+    "reviewEvidence": "Archive supports barred flank and sloping forehead. Main FishBase 1206 and keys 1008 1146 1148 specify eight to nine bars and separate juvenile patch. Wikipedia overlaps at nine and supplies three head streaks. Check tail roundness against catalogue truncate."
+  },
+  "photo": "archive/legacy-species-images/Images/f894e769-2548-50c6-84a3-6edb4245f500-inat-685976529.jpg",
+  "photoSHA256": "db57bc9ce4d0992c7c9cb8dcd46f09648f2b3f6f8e364d83d7acb4c45ff4edf1"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f894e769-2548-50c6-84a3-6edb4245f500",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f894e769-2548-50c6-84a3-6edb4245f500",
+    "assetID": "illus:f894e769-2548-50c6-84a3-6edb4245f500:adult:lateral",
+    "scientificName": "Hyporthodus mystacinus",
+    "commonName": "Misty grouper",
+    "master": "Reports/IllustrationReview/CX-008/051/f894e769-2548-50c6-84a3-6edb4245f500/native.png",
+    "nativeSHA256": "f223789ecc537eaa8ea529c169a5c59ddef348aa72ede5061fd8131de227da0d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar count including nape, cheek lines and caudal shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/051/f894e769-2548-50c6-84a3-6edb4245f500/generation.json",
+    "generationSHA256": "19669a229d8b32b92390c6272b2d619cae0ac34d2369bd223973b6732ac07667",
+    "origin": "Reports/IllustrationReview/CX-008/051/f894e769-2548-50c6-84a3-6edb4245f500/generation.json",
+    "originSHA256": "19669a229d8b32b92390c6272b2d619cae0ac34d2369bd223973b6732ac07667"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bc7787d5c9d62e990892c9faeb3f51f5c96c45f2d34b9d6302a5976238da9046",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1766,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/f894e769-2548-50c6-84a3-6edb4245f500-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12084,
+  "format": "webp",
+  "sha256": "71400a874b2171f1121712c96a545f45721ffb8f28f54a819c3efe586e00d7fe",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          14,
+          242,
+          124
+        ],
+        "margins": [
+          15,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          16,
+          15,
+          241,
+          123
+        ],
+        "margins": [
+          16,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.87890625,
+          0.782608695652174
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 26,
+    "enclosedTransparent": 432,
+    "faint": 647,
+    "possibleMatte": 150
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2309,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:34:44.406949+00:00"
+}

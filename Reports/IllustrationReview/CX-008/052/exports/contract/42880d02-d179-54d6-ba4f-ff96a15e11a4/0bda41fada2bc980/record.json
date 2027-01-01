@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "42880d02-d179-54d6-ba4f-ff96a15e11a4",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "42880d02-d179-54d6-ba4f-ff96a15e11a4",
+    "assetID": "illus:42880d02-d179-54d6-ba4f-ff96a15e11a4:adult:lateral",
+    "scientificName": "Plectropomus laevis",
+    "commonName": "Blacksaddled coralgrouper",
+    "master": "Reports/IllustrationReview/CX-008/052/42880d02-d179-54d6-ba4f-ff96a15e11a4/native.png",
+    "nativeSHA256": "130b8abccf6b9704aa1b37d333fe485969acc2154fca5adb3ef5a872e8bc156d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify morph, five saddle marks, edge clearance and tail depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/42880d02-d179-54d6-ba4f-ff96a15e11a4/generation.json",
+    "generationSHA256": "cfd2da933f5a815f069d010502452a0c0100cdbf0cba4494852328a598c42f6c",
+    "origin": "Reports/IllustrationReview/CX-008/052/42880d02-d179-54d6-ba4f-ff96a15e11a4/generation.json",
+    "originSHA256": "cfd2da933f5a815f069d010502452a0c0100cdbf0cba4494852328a598c42f6c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0bda41fada2bc98081b76af9af8f0446f196d3e945f5f2e8b893971fcd4b2444",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/42880d02-d179-54d6-ba4f-ff96a15e11a4-illus-adult-lateral-r1.webp",
+  "bytes": 115872,
+  "format": "webp",
+  "sha256": "f443d7b1797ed430bad1121997ffdce7201b9e0769213c285d9129374d79836f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          974,
+          510
+        ],
+        "margins": [
+          46,
+          46,
+          50,
+          48
+        ],
+        "occupancy": [
+          0.90625,
+          0.8315412186379928
+        ],
+        "centerOffset": [
+          -2.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          78,
+          968,
+          484
+        ],
+        "margins": [
+          66,
+          78,
+          56,
+          74
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7275985663082437
+        ],
+        "centerOffset": [
+          5.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          66,
+          79,
+          967,
+          483
+        ],
+        "margins": [
+          66,
+          79,
+          57,
+          75
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7240143369175627
+        ],
+        "centerOffset": [
+          4.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 501,
+    "outsideLargest": 2861,
+    "enclosedTransparent": 2290,
+    "faint": 12575,
+    "possibleMatte": 1976
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6614,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:34:46.897051+00:00"
+}

@@ -17,7 +17,7 @@ Hyporthodus acanthistius | — | — | Hand-sized specimen with high fins. Confi
 Hyporthodus cifuentesi | — | — | Landed with expanded mouth and folded fins. Check live olive tone. inaturalist:photo:296745951
 Hyporthodus ergastularius | — | — | Distant barred form. Verify adult phase and number of pale bars. inaturalist:photo:101822315
 Hyporthodus flavolimbatus | — | — | Landed specimen with collapsed fins. Need live yellow edging. inaturalist:photo:94061295
-Hyporthodus mystacinus | — | — | Small held individual. Verify mature bar contrast and fin proportions. inaturalist:photo:685976529
+[Hyporthodus mystacinus](f894e769-2548-50c6-84a3-6edb4245f500/) | 1 | [master](f894e769-2548-50c6-84a3-6edb4245f500/native.png) · [display](exports/contract/f894e769-2548-50c6-84a3-6edb4245f500/e8fc7817b2e06496/display/f894e769-2548-50c6-84a3-6edb4245f500-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/f894e769-2548-50c6-84a3-6edb4245f500/bc7787d5c9d62e99/thumbnails/f894e769-2548-50c6-84a3-6edb4245f500-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check bar count including nape, cheek lines and caudal shape.
 Hyporthodus nigritus | — | — | Landed fish cropped at head. Verify elongated dorsal spine and adult colour. inaturalist:photo:729252936
 Hyporthodus niphobles | — | — | Tiny dark spotted subject against crevice. Check maturity and tail saddle. inaturalist:photo:755572552
 Hyporthodus niveatus | — | — | Spotted dark phase under ledge. Verify mature pattern and tail. inaturalist:photo:23365352
