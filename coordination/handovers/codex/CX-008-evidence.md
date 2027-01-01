@@ -371,3 +371,7 @@ Sheets, 42 tests and Debug passed. Japanese butterflyfish and longnose butterfly
 ## CX-008 · 033,034 follow-up
 
 Sheets, 42 tests and Debug passed. Roa modesta and Chaetodontoplus caeruleopunctatus. Check pelvic extension and blue spotting. Next 035 Genicanthus melanospilos.
+
+## CX-008 · 035,036 follow-up
+
+Sheets, 42 tests and Debug passed. Male spotbreast and spotted phase wrasse. Verify breast mark, tail and phase. Next 037 Chlorurus bleekeri.

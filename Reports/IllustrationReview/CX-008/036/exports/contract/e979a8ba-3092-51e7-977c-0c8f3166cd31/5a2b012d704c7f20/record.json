@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e979a8ba-3092-51e7-977c-0c8f3166cd31",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e979a8ba-3092-51e7-977c-0c8f3166cd31",
+    "assetID": "illus:e979a8ba-3092-51e7-977c-0c8f3166cd31:adult:lateral",
+    "scientificName": "Anampses caeruleopunctatus",
+    "commonName": "Bluespotted wrasse (Anampses caeruleopunctatus)",
+    "master": "Reports/IllustrationReview/CX-008/036/e979a8ba-3092-51e7-977c-0c8f3166cd31/native.png",
+    "nativeSHA256": "9e4728e314297df32b7afcf84d1ce978279c6aa3c6028a1e58ea1a7c69d31991",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check phase, head saturation and spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/e979a8ba-3092-51e7-977c-0c8f3166cd31/generation.json",
+    "generationSHA256": "74c4a1a22cc5d0ce8f3eaf738401acbec99d575d0b7606594d99f041f32933ca",
+    "origin": "Reports/IllustrationReview/CX-008/036/e979a8ba-3092-51e7-977c-0c8f3166cd31/generation.json",
+    "originSHA256": "74c4a1a22cc5d0ce8f3eaf738401acbec99d575d0b7606594d99f041f32933ca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5a2b012d704c7f20c8ff0dc36004a28c73f79b5878d5b7d27eb55f3384d65e04",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      40,
+      20,
+      1752,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/e979a8ba-3092-51e7-977c-0c8f3166cd31-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13444,
+  "format": "webp",
+  "sha256": "4e97cda48e85459337830a9bdd7c0ff60a05650579a841418e740c0060661816",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          15,
+          245,
+          125
+        ],
+        "margins": [
+          9,
+          15,
+          11,
+          16
+        ],
+        "occupancy": [
+          0.921875,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          18,
+          243,
+          122
+        ],
+        "margins": [
+          11,
+          18,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.90625,
+          0.7375886524822695
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          19,
+          242,
+          121
+        ],
+        "margins": [
+          12,
+          19,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.8984375,
+          0.723404255319149
+        ],
+        "centerOffset": [
+          -1.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 79,
+    "enclosedTransparent": 418,
+    "faint": 678,
+    "possibleMatte": 125
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 12.0491,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:13:21.560264+00:00"
+}

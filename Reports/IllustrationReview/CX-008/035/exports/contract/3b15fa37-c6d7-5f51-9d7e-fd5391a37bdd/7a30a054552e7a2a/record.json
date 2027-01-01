@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+    "assetID": "illus:3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd:adult:lateral",
+    "scientificName": "Genicanthus melanospilos",
+    "commonName": "Spotbreast angelfish",
+    "master": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/native.png",
+    "nativeSHA256": "417e09b0fff09303df94fac29aa96f968ddf31302f437f49f7897d0fb5e664b3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify ventral spot position, bars and tail extensions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/generation.json",
+    "generationSHA256": "10b4836cac9e006233adf10f397d8de1aa84a501776f788a269b58fa73378a97",
+    "origin": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/generation.json",
+    "originSHA256": "10b4836cac9e006233adf10f397d8de1aa84a501776f788a269b58fa73378a97"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7a30a054552e7a2abb162f3feac635522dca2c0c3a56dfe20cd8f23ee7951e4b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13106,
+  "format": "webp",
+  "sha256": "4c451fedbcb26ba9999d12864d3047f9c784955964653ec139e2780392e02484",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          23,
+          13,
+          242,
+          129
+        ],
+        "margins": [
+          23,
+          13,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          4.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          25,
+          14,
+          240,
+          127
+        ],
+        "margins": [
+          25,
+          14,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          4.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          25,
+          15,
+          237,
+          126
+        ],
+        "margins": [
+          25,
+          15,
+          19,
+          14
+        ],
+        "occupancy": [
+          0.828125,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 5,
+    "enclosedTransparent": 515,
+    "faint": 702,
+    "possibleMatte": 250
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9128,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:13:18.665085+00:00"
+}

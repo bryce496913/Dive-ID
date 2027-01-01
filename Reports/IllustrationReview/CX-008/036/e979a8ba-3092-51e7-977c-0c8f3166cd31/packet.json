@@ -1,0 +1,96 @@
+{
+  "speciesId": "e979a8ba-3092-51e7-977c-0c8f3166cd31",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4888",
+    "inaturalist:photo:478952248"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAnampses caeruleopunctatus (Bluespotted wrasse (Anampses caeruleopunctatus)), e979a8ba-3092-51e7-977c-0c8f3166cd31. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 42 cm total length. Recorded at depths of 3–30 m.\n\nG — Biology\nAdult. Spotted initial phase adult wrasse. Streamlined elongated oval, smooth convex brow without hump, tiny mouth. Dark reddish brown with precise rows of tiny bright sky blue dots one per scale from behind gill to dark brown square tail. Rust head with vivid thin wavy blue lines. Low red brown dorsal covered in blue dots. Scarlet anal and pelvic fins with blue spots and blue hems. Translucent pectoral. compressed. torpedo. truncate. terminal mouth. Red head. Dorsal fin: 9 spines, 11–13 soft rays. Anal fin: 3 spines, 11–13 soft rays. Brown dorsal fin. Blue margins on the dorsal fin. Brown anal fin. Blue margins on the anal fin. Brown tail. Blue margins on the tail. Red dorsal and anal fins. Red tail\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "55d60eedfab165c27e954f5ebd97d6743b60ab4203af82aba6bec7e8f49b74e8",
+  "appearanceSHA256": "cc6355a412dd6cd3c5c66560da1465637a0ba30bf8aa8f11cc8f5a5059afd589",
+  "identitySHA256": "133fb35ad13cdede00039e3ee74305ae0fb7261ea572b55a4a19bf251613335f",
+  "promptSHA256": "5378b19bf5d0ceae59874258939ab6b1850c8cdea6e40fb02c1f7f7cdcb7ac21",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Male: blue and green; stripes."
+  ],
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "labroid",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    },
+    "speciesId": "e979a8ba-3092-51e7-977c-0c8f3166cd31",
+    "scientificName": "Anampses caeruleopunctatus",
+    "commonName": "Bluespotted wrasse (Anampses caeruleopunctatus)",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4888",
+      "inaturalist:photo:478952248"
+    ],
+    "priorHold": "Resolve overlapping red and brown fin descriptions and sex of spotted individual. inaturalist:photo:478952248",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:301",
+        "lineSHA256": "356de3a5229fe4c4da09dc510d7f28d0a543316ba7bee0af84e5e6449892de2a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4888",
+        "lineSHA256": "9a37f94de4d35ab62b5355216ba1990eded4fd72cbc1d3cfa15571b70920cc94"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Blue-spotted wrasse",
+        "lineSHA256": "82ee65cccbe51f3c6b8360682e90c2f9ce8b15db996474d62b21dff68841b669"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Diamant-Perljunker, fr:Anampses caeruleopunctatus, es:Anampses caeruleopunctatus, it:Anampses caeruleopunctatus",
+        "lineSHA256": "042be3acbc68e9b84160a2f14706e237aa9134de80248fb50c469d13c0ff29de"
+      }
+    ],
+    "diagnostics": "Adult. Spotted initial phase adult wrasse. Streamlined elongated oval, smooth convex brow without hump, tiny mouth. Dark reddish brown with precise rows of tiny bright sky blue dots one per scale from behind gill to dark brown square tail. Rust head with vivid thin wavy blue lines. Low red brown dorsal covered in blue dots. Scarlet anal and pelvic fins with blue spots and blue hems. Translucent pectoral. compressed. torpedo. truncate. terminal mouth. Red head. Dorsal fin: 9 spines, 11–13 soft rays. Anal fin: 3 spines, 11–13 soft rays. Brown dorsal fin. Blue margins on the dorsal fin. Brown anal fin. Blue margins on the anal fin. Brown tail. Blue margins on the tail. Red dorsal and anal fins. Red tail",
+    "reviewEvidence": "Archive 478952248 resolves spotted initial phase by discrete body dots, lined cheek and red anal versus brown tail. FishBase 4888 supports this combination and key 301 facial lines. Exclude olive terminal phase, no sex assignment."
+  },
+  "photo": "archive/legacy-species-images/Images/e979a8ba-3092-51e7-977c-0c8f3166cd31-inat-478952248.jpg",
+  "photoSHA256": "1e8d28c56ce354fed43414a3419951fb30811a3f8b14ccc99c25071b929ee4c0"
+}

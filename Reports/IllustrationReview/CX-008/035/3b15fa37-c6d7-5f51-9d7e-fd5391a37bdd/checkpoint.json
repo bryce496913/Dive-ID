@@ -1,0 +1,185 @@
+{
+  "id": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "11a469fdc67e70d4b8843c67f2b0a32615306c330133071ba22aeaf4c3de95b2",
+      "usage": "standard candidate",
+      "processingID": "34af1a60f64851d9af1e8789a71dbc788a000b17f4f3b7f1e39275deeb825d84",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/035/exports/contract/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/34af1a60f64851d9/display/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd-illus-adult-lateral-r1.webp",
+      "bytes": 126836,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "4c451fedbcb26ba9999d12864d3047f9c784955964653ec139e2780392e02484",
+      "usage": "standard candidate",
+      "processingID": "7a30a054552e7a2abb162f3feac635522dca2c0c3a56dfe20cd8f23ee7951e4b",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/035/exports/contract/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/7a30a054552e7a2a/thumbnails/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13106,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+      "variant": "adult",
+      "group": "ornate",
+      "view": "lateral",
+      "revision": 1,
+      "id": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+      "assetID": "illus:3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd:adult:lateral",
+      "scientificName": "Genicanthus melanospilos",
+      "commonName": "Spotbreast angelfish",
+      "master": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/native.png",
+      "nativeSHA256": "417e09b0fff09303df94fac29aa96f968ddf31302f437f49f7897d0fb5e664b3",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Verify ventral spot position, bars and tail extensions."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/generation.json",
+      "generationSHA256": "10b4836cac9e006233adf10f397d8de1aa84a501776f788a269b58fa73378a97",
+      "origin": "Reports/IllustrationReview/CX-008/035/3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd/generation.json",
+      "originSHA256": "10b4836cac9e006233adf10f397d8de1aa84a501776f788a269b58fa73378a97"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1919577,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1773,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "occupancy": [
+            0.9994363021420518,
+            1.0
+          ],
+          "centerOffset": [
+            -0.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            103,
+            25,
+            1739,
+            873
+          ],
+          "margins": [
+            103,
+            25,
+            35,
+            14
+          ],
+          "occupancy": [
+            0.9222096956031567,
+            0.9560315670800451
+          ],
+          "centerOffset": [
+            34.0,
+            5.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            104,
+            26,
+            1737,
+            872
+          ],
+          "margins": [
+            104,
+            26,
+            37,
+            15
+          ],
+          "occupancy": [
+            0.9205186020293122,
+            0.9537767756482526
+          ],
+          "centerOffset": [
+            33.5,
+            5.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 62,
+      "opaqueEdge": 0,
+      "components": 845,
+      "outsideLargest": 2083,
+      "enclosedTransparent": 2817,
+      "faint": 44670,
+      "possibleMatte": 29244
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "035",
+  "processed": "2027-01-01",
+  "scientificReview": "Verify ventral spot position, bars and tail extensions.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3b15fa37-c6d7-5f51-9d7e-fd5391a37bdd",
+    "revision": 1,
+    "text": "Male spotbreast angelfish with fine vertical bars and a forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "417e09b0fff09303df94fac29aa96f968ddf31302f437f49f7897d0fb5e664b3",
+    "hashes": [
+      "11a469fdc67e70d4b8843c67f2b0a32615306c330133071ba22aeaf4c3de95b2",
+      "4c451fedbcb26ba9999d12864d3047f9c784955964653ec139e2780392e02484"
+    ]
+  }
+}
