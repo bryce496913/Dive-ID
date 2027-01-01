@@ -391,3 +391,7 @@ Sheets, 42 tests and Debug passed. Check wrasse cheek lines and surgeonfish pelv
 ## CX-008 · 047,048 follow-up
 
 Sheets, 42 tests and Debug passed. Review graysby tail and harlequin hind banding. Next 049 Epinephelus flavocaeruleus.
+
+## CX-008 · 049,050 follow-up
+
+Sheets, 42 tests and Debug passed. Review adult yellow fins and halfmoon pectoral patch. Next 051 Hyporthodus mystacinus.
