@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "715532de-3a30-55f6-a05a-a66516457b4a",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "715532de-3a30-55f6-a05a-a66516457b4a",
+    "assetID": "illus:715532de-3a30-55f6-a05a-a66516457b4a:adult:lateral",
+    "scientificName": "Choerodon vitta",
+    "commonName": "Redstripe tuskfish",
+    "master": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/native.png",
+    "nativeSHA256": "41c56b742f3f309c379e69766e3f8804e54cc7c05dbb58e34878dc05b4f01a6f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail fork depth, stripe hue and dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/generation.json",
+    "generationSHA256": "ae2472069ac01b598b00c2cc19df8fbb251ccafb97954e8b4c0cb044d05abe26",
+    "origin": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/generation.json",
+    "originSHA256": "ae2472069ac01b598b00c2cc19df8fbb251ccafb97954e8b4c0cb044d05abe26"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9614f41d79732b8e84b50e4e7f3267fa36a941891c5686088da8822f132a593",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      41,
+      7,
+      1770,
+      861
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/715532de-3a30-55f6-a05a-a66516457b4a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10304,
+  "format": "webp",
+  "sha256": "6c9c310ab8dfd936845cd86c09bb31db3461c5f7d443aa10960f9dd66712c736",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          22,
+          243,
+          119
+        ],
+        "margins": [
+          11,
+          22,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.90625,
+          0.7028985507246377
+        ],
+        "centerOffset": [
+          -1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          13,
+          24,
+          241,
+          117
+        ],
+        "margins": [
+          13,
+          24,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.890625,
+          0.6739130434782609
+        ],
+        "centerOffset": [
+          -1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          25,
+          241,
+          116
+        ],
+        "margins": [
+          14,
+          25,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.88671875,
+          0.6594202898550725
+        ],
+        "centerOffset": [
+          -0.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 5,
+    "enclosedTransparent": 457,
+    "faint": 643,
+    "possibleMatte": 240
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.283,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:17:15.685224+00:00"
+}

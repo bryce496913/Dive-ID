@@ -375,3 +375,7 @@ Sheets, 42 tests and Debug passed. Roa modesta and Chaetodontoplus caeruleopunct
 ## CX-008 · 035,036 follow-up
 
 Sheets, 42 tests and Debug passed. Male spotbreast and spotted phase wrasse. Verify breast mark, tail and phase. Next 037 Chlorurus bleekeri.
+
+## CX-008 · 037,038 follow-up
+
+Sheets, 42 tests and Debug passed. Chlorurus bleekeri r2 corrected brow and Choerodon vitta. Skipped unresolved 039. Next 040 Halichoeres socialis.
