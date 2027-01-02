@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d6236911-480c-5612-a473-a7872f19838c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d6236911-480c-5612-a473-a7872f19838c",
+    "assetID": "illus:d6236911-480c-5612-a473-a7872f19838c:adult:lateral",
+    "scientificName": "Amphiprion akindynos",
+    "commonName": "Barrier reef anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/d6236911-480c-5612-a473-a7872f19838c/native.png",
+    "nativeSHA256": "3bf7fd448241aa50d0dc794f0be1a6046b315a823d51c7fab2b8cb3d3c04e842",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify adult colour, bar widths, pelvic margin and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/d6236911-480c-5612-a473-a7872f19838c/generation.json",
+    "generationSHA256": "890bbf5ec3ae35fabe71b843cc860a1d0ad7e8266c7ceef8523184159aab9d52",
+    "origin": "Reports/IllustrationReview/CX-008/011/d6236911-480c-5612-a473-a7872f19838c/generation.json",
+    "originSHA256": "890bbf5ec3ae35fabe71b843cc860a1d0ad7e8266c7ceef8523184159aab9d52"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27f65e5a05793367ef22048ed7cbe12c2a6e7d3eae2977def82976040b12da07",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      10,
+      1738,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/d6236911-480c-5612-a473-a7872f19838c-illus-adult-lateral-r1.webp",
+  "bytes": 125128,
+  "format": "webp",
+  "sha256": "87c1ccd263dfcae0395e873a0e81806cc6c789699e681f39360242284e1e73f1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8380782918149466
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          47,
+          963,
+          510
+        ],
+        "margins": [
+          78,
+          47,
+          61,
+          52
+        ],
+        "occupancy": [
+          0.8642578125,
+          0.8238434163701067
+        ],
+        "centerOffset": [
+          8.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          48,
+          963,
+          510
+        ],
+        "margins": [
+          79,
+          48,
+          61,
+          52
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8220640569395018
+        ],
+        "centerOffset": [
+          9.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 117,
+    "outsideLargest": 535,
+    "enclosedTransparent": 1746,
+    "faint": 5689,
+    "possibleMatte": 1493
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3792,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:04:41.270109+00:00"
+}

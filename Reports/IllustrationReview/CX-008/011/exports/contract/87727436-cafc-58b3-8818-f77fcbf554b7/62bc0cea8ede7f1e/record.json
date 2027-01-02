@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "87727436-cafc-58b3-8818-f77fcbf554b7",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "87727436-cafc-58b3-8818-f77fcbf554b7",
+    "assetID": "illus:87727436-cafc-58b3-8818-f77fcbf554b7:adult:lateral",
+    "scientificName": "Amphiprion biaculeatus",
+    "commonName": "Spinecheek anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/native.png",
+    "nativeSHA256": "e1be236b448655f026da3fc60fcb33c9c7aae4479e2bcefc940af984831173a3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spine angle, fin counts, transparency and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/generation.json",
+    "generationSHA256": "0173c4f8443d4546cb658fd7090d507cd30ff5d9cb03ebdd0e3e915871f360e4",
+    "origin": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/generation.json",
+    "originSHA256": "0173c4f8443d4546cb658fd7090d507cd30ff5d9cb03ebdd0e3e915871f360e4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "62bc0cea8ede7f1e9a1c43fcba8c2a9701dbabeeb41b67b29ee477d1f2bcf799",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/87727436-cafc-58b3-8818-f77fcbf554b7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13924,
+  "format": "webp",
+  "sha256": "191887316825d13eba188ad7680a0fe404e0f021fd1c8a972ed27d0444d7ac44",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          19,
+          242,
+          166
+        ],
+        "margins": [
+          17,
+          19,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8166666666666667
+        ],
+        "centerOffset": [
+          1.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          21,
+          240,
+          161
+        ],
+        "margins": [
+          19,
+          21,
+          16,
+          19
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7777777777777778
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          22,
+          239,
+          160
+        ],
+        "margins": [
+          19,
+          22,
+          17,
+          20
+        ],
+        "occupancy": [
+          0.859375,
+          0.7666666666666667
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 121,
+    "enclosedTransparent": 437,
+    "faint": 847,
+    "possibleMatte": 239
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7368,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:05:23.065441+00:00"
+}

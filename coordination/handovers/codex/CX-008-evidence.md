@@ -471,3 +471,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 010 follow-up
 
 929/4798 generated. Sheets inspected, 42 tests and Debug passed. Check white tail base, red fins, r2 bar count and native resolutions. Next 011 Amblyglyphidodon leucogaster evidence check.
+
+## CX-008 · 011 follow-up
+
+932/4798 generated. Sheets inspected, 42 tests and Debug passed. Review tail edging, cheek spine and native resolution. Next 012 Amphiprion ephippium.

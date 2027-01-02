@@ -1,0 +1,185 @@
+{
+  "id": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "a65398b9115b478c74e315ed58cbfea7ea431b6d84cabec3e608630a3c1e93e4",
+      "usage": "standard candidate",
+      "processingID": "3b7b4b8af80d959249cca318f6bdf1e78f161a019ad75e6aa2ddbd3dadc48bd8",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/011/exports/contract/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/3b7b4b8af80d9592/display/4932a8c9-6671-585a-b0e9-5d5b6f21d28e-illus-adult-lateral-r1.webp",
+      "bytes": 146366,
+      "size": [
+        1024,
+        712
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "b2fc8cd4996c2774677c8df1d92006401d83598157b5a03e4c5b9bd9187fa0e3",
+      "usage": "standard candidate",
+      "processingID": "bb9c7a3367b4c8b33ed264f6d7921ea027acb5f5f2e9f256269db5cc02b160f9",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/011/exports/contract/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/bb9c7a3367b4c8b3/thumbnails/4932a8c9-6671-585a-b0e9-5d5b6f21d28e-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13956,
+      "size": [
+        256,
+        178
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+      "assetID": "illus:4932a8c9-6671-585a-b0e9-5d5b6f21d28e:adult:lateral",
+      "scientificName": "Amblyglyphidodon leucogaster",
+      "commonName": "Yellowbelly damselfish",
+      "master": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/native.png",
+      "nativeSHA256": "8cf8acf4a10f92954dc31585d3ffaa2c73b4004d294a2a7a9b393f6ebb3d5240",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Review black edging, alpha, spine count and native resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/generation.json",
+      "generationSHA256": "d163ffdc7c17d7ace4f4989d48679781fb662e8fa2c3c6b52923ce2ce99430fd",
+      "origin": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/generation.json",
+      "originSHA256": "d163ffdc7c17d7ace4f4989d48679781fb662e8fa2c3c6b52923ce2ce99430fd"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2394852,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1504,
+            1001
+          ],
+          "margins": [
+            0,
+            0,
+            32,
+            23
+          ],
+          "occupancy": [
+            0.9791666666666666,
+            0.9775390625
+          ],
+          "centerOffset": [
+            -16.0,
+            -11.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            35,
+            49,
+            1502,
+            942
+          ],
+          "margins": [
+            35,
+            49,
+            34,
+            82
+          ],
+          "occupancy": [
+            0.955078125,
+            0.8720703125
+          ],
+          "centerOffset": [
+            0.5,
+            -16.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            37,
+            50,
+            1501,
+            941
+          ],
+          "margins": [
+            37,
+            50,
+            35,
+            83
+          ],
+          "occupancy": [
+            0.953125,
+            0.8701171875
+          ],
+          "centerOffset": [
+            1.0,
+            -16.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 58,
+      "opaqueEdge": 0,
+      "components": 233,
+      "outsideLargest": 605,
+      "enclosedTransparent": 1121,
+      "faint": 21692,
+      "possibleMatte": 367
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "011",
+  "processed": "2027-01-02",
+  "scientificReview": "Review black edging, alpha, spine count and native resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+    "revision": 1,
+    "text": "Silver damselfish with yellow belly and black-edged forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "8cf8acf4a10f92954dc31585d3ffaa2c73b4004d294a2a7a9b393f6ebb3d5240",
+    "hashes": [
+      "a65398b9115b478c74e315ed58cbfea7ea431b6d84cabec3e608630a3c1e93e4",
+      "b2fc8cd4996c2774677c8df1d92006401d83598157b5a03e4c5b9bd9187fa0e3"
+    ]
+  }
+}
