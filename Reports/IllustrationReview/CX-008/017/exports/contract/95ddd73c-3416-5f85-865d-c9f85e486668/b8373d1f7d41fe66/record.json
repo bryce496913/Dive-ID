@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "assetID": "illus:95ddd73c-3416-5f85-865d-c9f85e486668:adult:lateral",
+    "scientificName": "Pomacentrus azuremaculatus",
+    "commonName": "Bluespotted damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/native.png",
+    "nativeSHA256": "ea79be712a37c1052ce69d237512d169404321be2933f5672f3d7209a4aeb67f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing visible pelvic fins. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/generation.json",
+    "generationSHA256": "8554aeeba0e96a978afdc4e319f32083b261270c509b8870f04e6c980d576a27",
+    "origin": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/generation.json",
+    "originSHA256": "8554aeeba0e96a978afdc4e319f32083b261270c509b8870f04e6c980d576a27"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b8373d1f7d41fe66cce1a9c47d1133faa6a084719c58fa0d37619f7fb8e912d1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      14,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/95ddd73c-3416-5f85-865d-c9f85e486668-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12172,
+  "format": "webp",
+  "sha256": "f9630ad4aa034a7c4e4365ede4c9df1b5551776886b56b9d2e29ff8852974637",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          9,
+          245,
+          122
+        ],
+        "margins": [
+          13,
+          9,
+          11,
+          17
+        ],
+        "occupancy": [
+          0.90625,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          1.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          243,
+          120
+        ],
+        "margins": [
+          15,
+          12,
+          13,
+          19
+        ],
+        "occupancy": [
+          0.890625,
+          0.7769784172661871
+        ],
+        "centerOffset": [
+          1.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          12,
+          243,
+          119
+        ],
+        "margins": [
+          16,
+          12,
+          13,
+          20
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          1.5,
+          -4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 7,
+    "enclosedTransparent": 434,
+    "faint": 671,
+    "possibleMatte": 187
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1892,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:11:53.904631+00:00"
+}

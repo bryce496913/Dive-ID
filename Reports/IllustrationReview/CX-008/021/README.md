@@ -6,7 +6,7 @@ Every revision awaits human review. Scientific notes are AI-assisted. The candid
 
 Species | Revision | Files | Review
 ---|---|---|---
-Stegastes planifrons | — | — | Spots not resolved against rubble. Need adult close view. inaturalist:photo:255355771
+[Stegastes planifrons](fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/) | 1 | [master](fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/native.png) · [display](exports/contract/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/33dbfc15fea84921/display/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/9b537759bb7b45dc/thumbnails/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check adult dorsal mark, stripe intensity and sub-2048 resolution.
 [Stegastes punctatus](568720e0-8936-5c79-b6b1-cffc0aa875c8/) | 1 | [master](568720e0-8936-5c79-b6b1-cffc0aa875c8/native.png) · [display](exports/contract/568720e0-8936-5c79-b6b1-cffc0aa875c8/1048508aa8e51dbf/display/568720e0-8936-5c79-b6b1-cffc0aa875c8-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/568720e0-8936-5c79-b6b1-cffc0aa875c8/6e1c1d5683570f2c/thumbnails/568720e0-8936-5c79-b6b1-cffc0aa875c8-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check spot density, amber saturation and blotch position against adult series.
 Stegastes rectifraenum | — | — | Blue spotted animal requires adult phase check. inaturalist:photo:10237549
 Stegastes rocasensis | — | — | Tiny vertical subject. Cannot distinguish mature stripe pattern. inaturalist:photo:319745256

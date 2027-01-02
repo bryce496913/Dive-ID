@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "74629cff-e750-5902-b9fa-d8747403ccb4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "74629cff-e750-5902-b9fa-d8747403ccb4",
+    "assetID": "illus:74629cff-e750-5902-b9fa-d8747403ccb4:adult:lateral",
+    "scientificName": "Pomacentrus brachialis",
+    "commonName": "Charcoal damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/native.png",
+    "nativeSHA256": "3ffa835580a6149b5fd533c60e67b71c081f85cd5b620519a95ba940634ca706",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow eye extent and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/generation.json",
+    "generationSHA256": "dc0f149598972ceaf861bcec85eefca2ff39932f33b85b197de5c51d61b8280a",
+    "origin": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/generation.json",
+    "originSHA256": "dc0f149598972ceaf861bcec85eefca2ff39932f33b85b197de5c51d61b8280a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0f5fe2a7b37d4e1edff2d0e001ec00513c5046d7da19565dee57c85017cf0ea7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1527,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 717,
+  "path": "display/74629cff-e750-5902-b9fa-d8747403ccb4-illus-adult-lateral-r1.webp",
+  "bytes": 133180,
+  "format": "webp",
+  "sha256": "2510d3935ce6edadc7d0f1ba23476f76cf43e5f4da5982adf4ca24fc62bf2370",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          978,
+          671
+        ],
+        "margins": [
+          46,
+          51,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8647140864714087
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          94,
+          964,
+          636
+        ],
+        "margins": [
+          67,
+          94,
+          60,
+          81
+        ],
+        "occupancy": [
+          0.8759765625,
+          0.7559274755927475
+        ],
+        "centerOffset": [
+          3.5,
+          6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          95,
+          963,
+          635
+        ],
+        "margins": [
+          68,
+          95,
+          61,
+          82
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7531380753138075
+        ],
+        "centerOffset": [
+          3.5,
+          6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 427,
+    "outsideLargest": 2699,
+    "enclosedTransparent": 2267,
+    "faint": 11284,
+    "possibleMatte": 8877
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6554,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:11:57.644276+00:00"
+}

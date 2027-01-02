@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b70ff3b7-978c-5a53-bf5c-d3149d341e2a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b70ff3b7-978c-5a53-bf5c-d3149d341e2a",
+    "assetID": "illus:b70ff3b7-978c-5a53-bf5c-d3149d341e2a:adult:lateral",
+    "scientificName": "Pycnochromis ovatiformis",
+    "commonName": "Ovate chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/native.png",
+    "nativeSHA256": "691c8ca9bfbd9d346fe2f248f6cde8b628fa5a5461ebf77263cfce8aa590489f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal boundary, body depth and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/generation.json",
+    "generationSHA256": "3aab5425d35797391e285c62067f09cf9b976357665f9396e064593f9b384eb6",
+    "origin": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/generation.json",
+    "originSHA256": "3aab5425d35797391e285c62067f09cf9b976357665f9396e064593f9b384eb6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5bf519a4792ad239ed77e4d9e1ae177ad64e090ed716effa4bb832638e48d344",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 719,
+  "path": "display/b70ff3b7-978c-5a53-bf5c-d3149d341e2a-illus-adult-lateral-r1.webp",
+  "bytes": 144362,
+  "format": "webp",
+  "sha256": "ac09f0579821decc9bae90d1ea7007971ea25ae6d730ceaf50e49b85366218d3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          673
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8720445062586927
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          91,
+          964,
+          605
+        ],
+        "margins": [
+          71,
+          91,
+          60,
+          114
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7148817802503477
+        ],
+        "centerOffset": [
+          5.5,
+          -11.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          92,
+          962,
+          604
+        ],
+        "margins": [
+          72,
+          92,
+          62,
+          115
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7121001390820584
+        ],
+        "centerOffset": [
+          5.0,
+          -11.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1047,
+    "outsideLargest": 13755,
+    "enclosedTransparent": 3252,
+    "faint": 24535,
+    "possibleMatte": 18713
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1153,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:16:25.632674+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "74629cff-e750-5902-b9fa-d8747403ccb4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "74629cff-e750-5902-b9fa-d8747403ccb4",
+    "assetID": "illus:74629cff-e750-5902-b9fa-d8747403ccb4:adult:lateral",
+    "scientificName": "Pomacentrus brachialis",
+    "commonName": "Charcoal damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/native.png",
+    "nativeSHA256": "3ffa835580a6149b5fd533c60e67b71c081f85cd5b620519a95ba940634ca706",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow eye extent and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/generation.json",
+    "generationSHA256": "dc0f149598972ceaf861bcec85eefca2ff39932f33b85b197de5c51d61b8280a",
+    "origin": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/generation.json",
+    "originSHA256": "dc0f149598972ceaf861bcec85eefca2ff39932f33b85b197de5c51d61b8280a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "00cb0bb2258be71b3fdc5c505122bb1fd3ca584ead03e42d7a6836937746501e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1527,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/74629cff-e750-5902-b9fa-d8747403ccb4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11476,
+  "format": "webp",
+  "sha256": "b2e9c10739abec4bd9f8e4d5a8bd0904b8f9d822deb85d3ff56f49ebb93112d4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          14,
+          243,
+          166
+        ],
+        "margins": [
+          13,
+          14,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8491620111731844
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          23,
+          241,
+          159
+        ],
+        "margins": [
+          16,
+          23,
+          15,
+          20
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7597765363128491
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          24,
+          241,
+          158
+        ],
+        "margins": [
+          17,
+          24,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.875,
+          0.7486033519553073
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 89,
+    "enclosedTransparent": 525,
+    "faint": 855,
+    "possibleMatte": 348
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.5465,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:11:57.716516+00:00"
+}

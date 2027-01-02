@@ -491,3 +491,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 016,017 follow-up
 
 945/4798 generated. Sheets inspected, 42 tests and Debug passed. Check fin colours, striping and native resolution. Next 017 Pomacentrus azuremaculatus revision 2 capture.
+
+## CX-008 · 017,018,019,020,021 follow-up
+
+951/4798 generated. Sheets inspected, 42 tests and Debug passed. Check fin marks, stripe placement and sub-2048 native resolution. Two r2 corrections retained with originals. Next 021 Carcharhinus brevipinna.

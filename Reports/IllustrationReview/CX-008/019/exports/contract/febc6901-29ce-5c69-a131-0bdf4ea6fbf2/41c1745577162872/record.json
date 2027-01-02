@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "febc6901-29ce-5c69-a131-0bdf4ea6fbf2",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "febc6901-29ce-5c69-a131-0bdf4ea6fbf2",
+    "assetID": "illus:febc6901-29ce-5c69-a131-0bdf4ea6fbf2:adult:lateral",
+    "scientificName": "Pycnochromis acares",
+    "commonName": "Midget chromis",
+    "master": "Reports/IllustrationReview/CX-008/019/febc6901-29ce-5c69-a131-0bdf4ea6fbf2/r2/native.png",
+    "nativeSHA256": "b56e95c36ee42ebfcf047e8591a790a1cf5f7368c4e5df770d158636f52d27f5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic colour corrected. Verify dorsal patch, streamers and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/019/febc6901-29ce-5c69-a131-0bdf4ea6fbf2/r2/generation.json",
+    "generationSHA256": "a27cfcd06b59f4490d52d24b9ba036bb036ed5a6acdb76741bce911766cfe4b2",
+    "origin": "Reports/IllustrationReview/CX-008/019/febc6901-29ce-5c69-a131-0bdf4ea6fbf2/r2/generation.json",
+    "originSHA256": "a27cfcd06b59f4490d52d24b9ba036bb036ed5a6acdb76741bce911766cfe4b2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "41c1745577162872f5c74a6997a929baca061fbfbd458aef32516dd2878f3396",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/febc6901-29ce-5c69-a131-0bdf4ea6fbf2-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12038,
+  "format": "webp",
+  "sha256": "f6543695dcc5604d4952ce462a30d7917f2261e0d7f005bfaa55750df83b2198",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          12,
+          243,
+          128
+        ],
+        "margins": [
+          12,
+          12,
+          13,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          19,
+          18,
+          239,
+          125
+        ],
+        "margins": [
+          19,
+          18,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.859375,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          234,
+          123
+        ],
+        "margins": [
+          19,
+          19,
+          22,
+          17
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          -1.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 131,
+    "outsideLargest": 892,
+    "enclosedTransparent": 545,
+    "faint": 2351,
+    "possibleMatte": 1470
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0924,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:14:21.199508+00:00"
+}

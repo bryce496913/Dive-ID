@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b70ff3b7-978c-5a53-bf5c-d3149d341e2a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b70ff3b7-978c-5a53-bf5c-d3149d341e2a",
+    "assetID": "illus:b70ff3b7-978c-5a53-bf5c-d3149d341e2a:adult:lateral",
+    "scientificName": "Pycnochromis ovatiformis",
+    "commonName": "Ovate chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/native.png",
+    "nativeSHA256": "691c8ca9bfbd9d346fe2f248f6cde8b628fa5a5461ebf77263cfce8aa590489f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal boundary, body depth and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/generation.json",
+    "generationSHA256": "3aab5425d35797391e285c62067f09cf9b976357665f9396e064593f9b384eb6",
+    "origin": "Reports/IllustrationReview/CX-008/020/b70ff3b7-978c-5a53-bf5c-d3149d341e2a/generation.json",
+    "originSHA256": "3aab5425d35797391e285c62067f09cf9b976357665f9396e064593f9b384eb6"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0484dc22bb205236f941806f95eec49842a63d44199bad4afe5b85898cf4568c",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/b70ff3b7-978c-5a53-bf5c-d3149d341e2a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12986,
+  "format": "webp",
+  "sha256": "ae75170e7db69821875a3742064cd89230a49a45efe871521af575791a3f5352",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          11,
+          243,
+          167
+        ],
+        "margins": [
+          15,
+          11,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.890625,
+          0.8666666666666667
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          22,
+          241,
+          152
+        ],
+        "margins": [
+          17,
+          22,
+          15,
+          28
+        ],
+        "occupancy": [
+          0.875,
+          0.7222222222222222
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          24,
+          240,
+          151
+        ],
+        "margins": [
+          18,
+          24,
+          16,
+          29
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7055555555555556
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 97,
+    "outsideLargest": 721,
+    "enclosedTransparent": 541,
+    "faint": 1423,
+    "possibleMatte": 903
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3684,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:16:25.691582+00:00"
+}
