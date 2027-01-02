@@ -431,3 +431,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 071,072 follow-up
 
 912/4798 generated. Sheets inspected, 42 tests and Debug passed. Review dorsal pennant and spot spacing. Next 073 Hippocampus jayakari evidence check.
+
+## CX-008 · 074 follow-up
+
+913/4798 generated. Sheets inspected, 42 tests and Debug passed. Review caudal spot and dorsal position. Next 077 Balistes vetula.
