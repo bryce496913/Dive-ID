@@ -463,3 +463,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 008 follow-up
 
 925/4798 generated. Sheets inspected, 42 tests and Debug passed. Review white saddle position, barbel tips and native resolutions. Next 009 Nemipterus peronii evidence check.
+
+## CX-008 · 009 follow-up
+
+927/4798 generated. Sheets inspected, 42 tests and Debug passed. Review filament tip and stripe phase. Next 010 Scolopsis vosmeri.
