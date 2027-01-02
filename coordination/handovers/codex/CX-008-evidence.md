@@ -447,3 +447,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 090 follow-up
 
 917/4798 generated. Sheets inspected, 42 tests and Debug passed. Verify black bar length and orange tail. Later unresolved rows retained through 104. Next 002 Apogon semiornatus evidence revisit.
+
+## CX-008 · 002 follow-up
+
+919/4798 generated. Sheets inspected, 42 tests and Debug passed. Check band endpoints and fifth stripe in r2. Next 003 Ostorhinchus endekataenia.

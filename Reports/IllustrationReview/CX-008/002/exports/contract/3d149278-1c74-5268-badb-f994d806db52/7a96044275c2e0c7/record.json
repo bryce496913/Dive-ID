@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3d149278-1c74-5268-badb-f994d806db52",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "3d149278-1c74-5268-badb-f994d806db52",
+    "assetID": "illus:3d149278-1c74-5268-badb-f994d806db52:adult:lateral",
+    "scientificName": "Cheilodipterus isostigma",
+    "commonName": "Dog-toothed cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/3d149278-1c74-5268-badb-f994d806db52/r2/native.png",
+    "nativeSHA256": "8833de32fc4386c0469a5de36fdf953b91a4051991d40272ca0ac83411764cc0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review low fifth stripe, tail spot size, native resolution and ray counts."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/3d149278-1c74-5268-badb-f994d806db52/r2/generation.json",
+    "generationSHA256": "91b152b2ccdbe76d324cf1f3bebc1440d9150fa84f18b8b31c4be878e7e2a3e4",
+    "origin": "Reports/IllustrationReview/CX-008/002/3d149278-1c74-5268-badb-f994d806db52/r2/generation.json",
+    "originSHA256": "91b152b2ccdbe76d324cf1f3bebc1440d9150fa84f18b8b31c4be878e7e2a3e4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7a96044275c2e0c7e4c0b6386fd558bcbc0742a77f0c12fbf8eb95852f12081e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/3d149278-1c74-5268-badb-f994d806db52-illus-adult-lateral-r2.webp",
+  "bytes": 131046,
+  "format": "webp",
+  "sha256": "32976040fff628a75cceff715f0d04ff1845d2493b351a82bef7969ed0d949ed",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          970,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          54,
+          46
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -4.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          61,
+          76,
+          957,
+          473
+        ],
+        "margins": [
+          61,
+          76,
+          67,
+          85
+        ],
+        "occupancy": [
+          0.875,
+          0.7114695340501792
+        ],
+        "centerOffset": [
+          -3.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          61,
+          78,
+          956,
+          473
+        ],
+        "margins": [
+          61,
+          78,
+          68,
+          85
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7078853046594982
+        ],
+        "centerOffset": [
+          -3.5,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 793,
+    "outsideLargest": 5363,
+    "enclosedTransparent": 2553,
+    "faint": 15760,
+    "possibleMatte": 10975
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2235,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T05:01:27.906103+00:00"
+}
