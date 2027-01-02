@@ -479,3 +479,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 012 follow-up
 
 935/4798 generated. Sheets inspected, 42 tests and Debug passed. Review saddle extent, ventral pigmentation and native resolutions. Next 013 Chromis flavaxilla evidence check.
+
+## CX-008 · 013,014 follow-up
+
+938/4798 generated. Sheets inspected, 42 tests and Debug passed. Review adult hues, r2 pelvic fin and native resolution. Next 015 Dascyllus aruanus.

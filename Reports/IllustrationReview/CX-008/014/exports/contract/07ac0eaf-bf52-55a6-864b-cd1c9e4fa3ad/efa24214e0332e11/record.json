@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+    "assetID": "illus:07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad:adult:lateral",
+    "scientificName": "Chrysiptera cymatilis",
+    "commonName": "Malenesian blue devil",
+    "master": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/native.png",
+    "nativeSHA256": "304e53b892fca6cb78730686a2b7acdd225175a1870467767f8b23c1bb9a56fc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check cheek lines, tail depth, comparison to cyanea and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/generation.json",
+    "generationSHA256": "7cd2d9bd7bd266fbf2899e96794fde17b53a2ea75ec2d39b4c497f470059c382",
+    "origin": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/generation.json",
+    "originSHA256": "7cd2d9bd7bd266fbf2899e96794fde17b53a2ea75ec2d39b4c497f470059c382"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "efa24214e0332e11c083bc511ee19c0fabdba8692d218170f1b988c13dd735e6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12142,
+  "format": "webp",
+  "sha256": "8f17373c4557c8a1dc5c7dccd6e085a84278644e6ab1ec24b2b16a6aec19d53e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          11,
+          241,
+          125
+        ],
+        "margins": [
+          17,
+          11,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.875,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          1.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          239,
+          123
+        ],
+        "margins": [
+          22,
+          13,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7971014492753623
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          14,
+          239,
+          122
+        ],
+        "margins": [
+          22,
+          14,
+          17,
+          16
+        ],
+        "occupancy": [
+          0.84765625,
+          0.782608695652174
+        ],
+        "centerOffset": [
+          2.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 57,
+    "outsideLargest": 299,
+    "enclosedTransparent": 434,
+    "faint": 989,
+    "possibleMatte": 368
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.9248,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:58:43.312628+00:00"
+}

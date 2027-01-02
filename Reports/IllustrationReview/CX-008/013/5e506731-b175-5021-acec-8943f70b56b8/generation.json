@@ -1,0 +1,90 @@
+{
+  "speciesId": "5e506731-b175-5021-acec-8943f70b56b8",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:3644",
+    "inaturalist:photo:454767704"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChromis insolata (Sunshinefish), 5e506731-b175-5021-acec-8943f70b56b8. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Atlantic Ocean. Reaches about 16 cm total length. Recorded at depths of 20–100 m.\n\nG — Biology\nAdult. Mature sunshinefish, streamlined oval damselfish with small terminal mouth and prominent dark eye. Subdued olive brown back shading to paler silvery lower flank. Yellow dorsal fin and yellow tinged deeply forked tail. One small distinct black spot at upper base of translucent pectoral fin. Avoid juvenile bright purple yellow split. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 11–12 soft rays. Anal fin: 2 spines, 11–12 soft rays. White pelvic fins. Yellow dorsal fin and tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "4e67640aef56644bd24fce08c6aad5098f6f98f481cd94cc4c48286f6dc8566b",
+  "appearanceSHA256": "bf9ee7e267645708627d0a85874fbf1d73821a987056d1f46419eb65a358dbd6",
+  "identitySHA256": "279ee2508e1d7c62a38bdf223ac5be7ac34233985ba5745349e5a1b149eaa9b0",
+  "promptSHA256": "2666f0782f500e6ee8a90abdefb69e3e41a1235a007baf1e8d679ca8108f8e98",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: green, white and yellow."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "5e506731-b175-5021-acec-8943f70b56b8",
+    "scientificName": "Chromis insolata",
+    "commonName": "Sunshinefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:3644",
+      "inaturalist:photo:454767704"
+    ],
+    "priorHold": "Strong purple and yellow split suggests juvenile. Need mature view. inaturalist:photo:454767704",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:3644",
+        "lineSHA256": "dd3ba1adde209926379aaa93fe6a92ae7351e65def49b54f365fd972e91cd3b0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Chromis insolata",
+        "lineSHA256": "25904e16c594aeb3456ebf4a8a6d6ec9be59630bc9182f43f0afc1dadd3e5f0f"
+      }
+    ],
+    "diagnostics": "Adult. Mature sunshinefish, streamlined oval damselfish with small terminal mouth and prominent dark eye. Subdued olive brown back shading to paler silvery lower flank. Yellow dorsal fin and yellow tinged deeply forked tail. One small distinct black spot at upper base of translucent pectoral fin. Avoid juvenile bright purple yellow split. oval. torpedo. forked. terminal mouth. Dorsal fin: 13 spines, 11–12 soft rays. Anal fin: 2 spines, 11–12 soft rays. White pelvic fins. Yellow dorsal fin and tail",
+    "reviewEvidence": "Photo shows juvenile colour split and forked caudal. Use FishBase 3644 main form reference 13442 for adult olive brown back, yellow fins and single black pectoral mark. Review lower flank hue and yellow extent."
+  },
+  "photo": "archive/legacy-species-images/Images/5e506731-b175-5021-acec-8943f70b56b8-inat-454767704.jpg",
+  "photoSHA256": "2134bd0aa858544f2026a4f53836f31e0c5d3d3c85d3d7147728b89a3cc5aee5",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/native.png",
+    "sha256": "18ce88c883d5186343b1f2e569088c401dda182998dfe1bc25e6a6dc65c9189e"
+  }
+}

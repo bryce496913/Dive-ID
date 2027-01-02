@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ae9113fa-304a-5485-aa27-c01e9f8e5ee3",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ae9113fa-304a-5485-aa27-c01e9f8e5ee3",
+    "assetID": "illus:ae9113fa-304a-5485-aa27-c01e9f8e5ee3:adult:lateral",
+    "scientificName": "Chrysiptera rollandi",
+    "commonName": "Rolland's demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/ae9113fa-304a-5485-aa27-c01e9f8e5ee3/native.png",
+    "nativeSHA256": "0224e08baf59e71b7d7b1e5f725a94092e01758718c7995fc6fb3ff455ed91bb",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Missing pelvic fin. Correct in revision."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/ae9113fa-304a-5485-aa27-c01e9f8e5ee3/generation.json",
+    "generationSHA256": "ff3f1bd3371d249b20e610cce02a59952f28609a620ede6e799fac7a2543b47c",
+    "origin": "Reports/IllustrationReview/CX-008/014/ae9113fa-304a-5485-aa27-c01e9f8e5ee3/generation.json",
+    "originSHA256": "ff3f1bd3371d249b20e610cce02a59952f28609a620ede6e799fac7a2543b47c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0508b648e13e8999605eb77b191408b1a4678604d425fd0eafbdc7c627bb6306",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/ae9113fa-304a-5485-aa27-c01e9f8e5ee3-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10552,
+  "format": "webp",
+  "sha256": "789d1e31f4c53ac445936e7f8e4c63621a6d54fc1ee7c50d5c12a0cc43c5b562",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          23,
+          16,
+          240,
+          127
+        ],
+        "margins": [
+          23,
+          16,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          3.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          25,
+          18,
+          238,
+          116
+        ],
+        "margins": [
+          25,
+          18,
+          18,
+          24
+        ],
+        "occupancy": [
+          0.83203125,
+          0.7
+        ],
+        "centerOffset": [
+          3.5,
+          -3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          25,
+          19,
+          237,
+          115
+        ],
+        "margins": [
+          25,
+          19,
+          19,
+          25
+        ],
+        "occupancy": [
+          0.828125,
+          0.6857142857142857
+        ],
+        "centerOffset": [
+          3.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 50,
+    "enclosedTransparent": 441,
+    "faint": 710,
+    "possibleMatte": 285
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0072,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:59:38.011972+00:00"
+}

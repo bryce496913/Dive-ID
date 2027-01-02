@@ -1,0 +1,185 @@
+{
+  "id": "5e506731-b175-5021-acec-8943f70b56b8",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "e2903b16108c05e36f2beff00a2ed2a546ac51f296a7884af1e42999ee07e537",
+      "usage": "standard candidate",
+      "processingID": "8db57ea03e01cb943f82474e9992aed12d983c7fd83e8252e1ce42d71718acc9",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/013/exports/contract/5e506731-b175-5021-acec-8943f70b56b8/8db57ea03e01cb94/display/5e506731-b175-5021-acec-8943f70b56b8-illus-adult-lateral-r1.webp",
+      "bytes": 130364,
+      "size": [
+        1024,
+        558
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "c2a27a3c53d524bcd28360dbc27cbee72b2a735a5c7a74fd2e76ddf86bf16633",
+      "usage": "standard candidate",
+      "processingID": "c61f82161da59cd18e9fabb7bf4768072a1a75fdbca5e68526662633dbbda405",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/013/exports/contract/5e506731-b175-5021-acec-8943f70b56b8/c61f82161da59cd1/thumbnails/5e506731-b175-5021-acec-8943f70b56b8-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11950,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "5e506731-b175-5021-acec-8943f70b56b8",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "5e506731-b175-5021-acec-8943f70b56b8",
+      "assetID": "illus:5e506731-b175-5021-acec-8943f70b56b8:adult:lateral",
+      "scientificName": "Chromis insolata",
+      "commonName": "Sunshinefish",
+      "master": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/native.png",
+      "nativeSHA256": "18ce88c883d5186343b1f2e569088c401dda182998dfe1bc25e6a6dc65c9189e",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check adult colour, fin edges, pectoral spot and native resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/generation.json",
+      "generationSHA256": "4ea2572d2061455d82e242825478649796fa259574f9c791fb80420082d1a013",
+      "origin": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/generation.json",
+      "originSHA256": "4ea2572d2061455d82e242825478649796fa259574f9c791fb80420082d1a013"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2003159,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1774,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "occupancy": [
+            1.0,
+            1.0
+          ],
+          "centerOffset": [
+            0.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            65,
+            22,
+            1747,
+            872
+          ],
+          "margins": [
+            65,
+            22,
+            27,
+            15
+          ],
+          "occupancy": [
+            0.9481397970687712,
+            0.9582863585118376
+          ],
+          "centerOffset": [
+            19.0,
+            3.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            66,
+            24,
+            1745,
+            871
+          ],
+          "margins": [
+            66,
+            24,
+            29,
+            16
+          ],
+          "occupancy": [
+            0.9464487034949267,
+            0.9549041713641488
+          ],
+          "centerOffset": [
+            18.5,
+            4.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 242,
+      "opaqueEdge": 0,
+      "components": 2240,
+      "outsideLargest": 10968,
+      "enclosedTransparent": 4179,
+      "faint": 59754,
+      "possibleMatte": 23517
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "013",
+  "processed": "2027-01-02",
+  "scientificReview": "Check adult colour, fin edges, pectoral spot and native resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "5e506731-b175-5021-acec-8943f70b56b8",
+    "revision": 1,
+    "text": "Olive and silver sunshinefish with yellow fins and a black pectoral spot.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "18ce88c883d5186343b1f2e569088c401dda182998dfe1bc25e6a6dc65c9189e",
+    "hashes": [
+      "e2903b16108c05e36f2beff00a2ed2a546ac51f296a7884af1e42999ee07e537",
+      "c2a27a3c53d524bcd28360dbc27cbee72b2a735a5c7a74fd2e76ddf86bf16633"
+    ]
+  }
+}

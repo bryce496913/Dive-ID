@@ -1,0 +1,185 @@
+{
+  "id": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "b3c17a30da942ebd86a6c063415897dcfb6f8fc79d88c27bf7866e754f73ba4b",
+      "usage": "standard candidate",
+      "processingID": "4ce651b1c32d2614e6d5e26441b3e3b703ceebe5c019fe3392aa7b8f954c8490",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/014/exports/contract/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/4ce651b1c32d2614/display/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad-illus-adult-lateral-r1.webp",
+      "bytes": 132774,
+      "size": [
+        1024,
+        553
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "8f17373c4557c8a1dc5c7dccd6e085a84278644e6ab1ec24b2b16a6aec19d53e",
+      "usage": "standard candidate",
+      "processingID": "efa24214e0332e11c083bc511ee19c0fabdba8692d218170f1b988c13dd735e6",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/014/exports/contract/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/efa24214e0332e11/thumbnails/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12142,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+      "assetID": "illus:07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad:adult:lateral",
+      "scientificName": "Chrysiptera cymatilis",
+      "commonName": "Malenesian blue devil",
+      "master": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/native.png",
+      "nativeSHA256": "304e53b892fca6cb78730686a2b7acdd225175a1870467767f8b23c1bb9a56fc",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check cheek lines, tail depth, comparison to cyanea and native resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/generation.json",
+      "generationSHA256": "7cd2d9bd7bd266fbf2899e96794fde17b53a2ea75ec2d39b4c497f470059c382",
+      "origin": "Reports/IllustrationReview/CX-008/014/07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad/generation.json",
+      "originSHA256": "7cd2d9bd7bd266fbf2899e96794fde17b53a2ea75ec2d39b4c497f470059c382"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1894442,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            17,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            17,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            0.9808342728297632
+          ],
+          "centerOffset": [
+            -7.0,
+            8.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            81,
+            34,
+            1718,
+            859
+          ],
+          "margins": [
+            81,
+            34,
+            56,
+            28
+          ],
+          "occupancy": [
+            0.9227733934611049,
+            0.9301014656144306
+          ],
+          "centerOffset": [
+            12.5,
+            3.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            82,
+            35,
+            1717,
+            858
+          ],
+          "margins": [
+            82,
+            35,
+            57,
+            29
+          ],
+          "occupancy": [
+            0.9216459977452086,
+            0.9278466741826381
+          ],
+          "centerOffset": [
+            12.5,
+            3.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 133,
+      "opaqueEdge": 0,
+      "components": 2354,
+      "outsideLargest": 21449,
+      "enclosedTransparent": 4484,
+      "faint": 46115,
+      "possibleMatte": 25153
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "014",
+  "processed": "2027-01-02",
+  "scientificReview": "Check cheek lines, tail depth, comparison to cyanea and native resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "07ac0eaf-bf52-55a6-864b-cd1c9e4fa3ad",
+    "revision": 1,
+    "text": "Blue damselfish with turquoise eye ring, fine cheek lines and black shoulder spot.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "304e53b892fca6cb78730686a2b7acdd225175a1870467767f8b23c1bb9a56fc",
+    "hashes": [
+      "b3c17a30da942ebd86a6c063415897dcfb6f8fc79d88c27bf7866e754f73ba4b",
+      "8f17373c4557c8a1dc5c7dccd6e085a84278644e6ab1ec24b2b16a6aec19d53e"
+    ]
+  }
+}

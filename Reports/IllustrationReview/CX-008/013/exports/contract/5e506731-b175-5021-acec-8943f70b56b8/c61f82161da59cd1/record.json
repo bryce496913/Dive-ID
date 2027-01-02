@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5e506731-b175-5021-acec-8943f70b56b8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5e506731-b175-5021-acec-8943f70b56b8",
+    "assetID": "illus:5e506731-b175-5021-acec-8943f70b56b8:adult:lateral",
+    "scientificName": "Chromis insolata",
+    "commonName": "Sunshinefish",
+    "master": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/native.png",
+    "nativeSHA256": "18ce88c883d5186343b1f2e569088c401dda182998dfe1bc25e6a6dc65c9189e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check adult colour, fin edges, pectoral spot and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/generation.json",
+    "generationSHA256": "4ea2572d2061455d82e242825478649796fa259574f9c791fb80420082d1a013",
+    "origin": "Reports/IllustrationReview/CX-008/013/5e506731-b175-5021-acec-8943f70b56b8/generation.json",
+    "originSHA256": "4ea2572d2061455d82e242825478649796fa259574f9c791fb80420082d1a013"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c61f82161da59cd18e9fabb7bf4768072a1a75fdbca5e68526662633dbbda405",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5e506731-b175-5021-acec-8943f70b56b8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11950,
+  "format": "webp",
+  "sha256": "c2a27a3c53d524bcd28360dbc27cbee72b2a735a5c7a74fd2e76ddf86bf16633",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          243,
+          129
+        ],
+        "margins": [
+          18,
+          12,
+          13,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          14,
+          241,
+          127
+        ],
+        "margins": [
+          20,
+          14,
+          15,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          20,
+          15,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 35,
+    "outsideLargest": 98,
+    "enclosedTransparent": 497,
+    "faint": 830,
+    "possibleMatte": 249
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8846,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:57:43.131754+00:00"
+}
