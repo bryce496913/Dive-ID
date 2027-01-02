@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f22e2a45-c459-527a-a617-9a84c90125e0",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f22e2a45-c459-527a-a617-9a84c90125e0",
+    "assetID": "illus:f22e2a45-c459-527a-a617-9a84c90125e0:adult:lateral",
+    "scientificName": "Pomadasys incisus",
+    "commonName": "Bastard grunt",
+    "master": "Reports/IllustrationReview/CX-008/007/f22e2a45-c459-527a-a617-9a84c90125e0/native.png",
+    "nativeSHA256": "53e14657779eea438cd00493e8995fda715d28bb4d3ee1cba81e990b75374b93",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check adult body depth, dorsal spine count and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/f22e2a45-c459-527a-a617-9a84c90125e0/generation.json",
+    "generationSHA256": "058670ba45116e59a27678e8f66d5d433d0f5aba8c39b75d8724d002a8a95a5b",
+    "origin": "Reports/IllustrationReview/CX-008/007/f22e2a45-c459-527a-a617-9a84c90125e0/generation.json",
+    "originSHA256": "058670ba45116e59a27678e8f66d5d433d0f5aba8c39b75d8724d002a8a95a5b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "00de46c71c1573c733871762b81415e8b32d7441b6ac56422706317b036cbb79",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/f22e2a45-c459-527a-a617-9a84c90125e0-illus-adult-lateral-r1.webp",
+  "bytes": 127024,
+  "format": "webp",
+  "sha256": "f48d9fed0384d6bb253d2eee94925c26b740173830d482f604e72f619fe3b3a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          51,
+          979,
+          511
+        ],
+        "margins": [
+          46,
+          51,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8258527827648114
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          64,
+          59,
+          977,
+          494
+        ],
+        "margins": [
+          64,
+          59,
+          47,
+          63
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.7809694793536804
+        ],
+        "centerOffset": [
+          8.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          60,
+          976,
+          494
+        ],
+        "margins": [
+          64,
+          60,
+          48,
+          63
+        ],
+        "occupancy": [
+          0.890625,
+          0.7791741472172352
+        ],
+        "centerOffset": [
+          8.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 247,
+    "outsideLargest": 1047,
+    "enclosedTransparent": 2108,
+    "faint": 7160,
+    "possibleMatte": 4051
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4356,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T06:00:12.837750+00:00"
+}

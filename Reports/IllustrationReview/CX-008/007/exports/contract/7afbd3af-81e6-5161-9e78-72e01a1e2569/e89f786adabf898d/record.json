@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7afbd3af-81e6-5161-9e78-72e01a1e2569",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7afbd3af-81e6-5161-9e78-72e01a1e2569",
+    "assetID": "illus:7afbd3af-81e6-5161-9e78-72e01a1e2569:adult:lateral",
+    "scientificName": "Pomadasys maculatus",
+    "commonName": "Saddle grunt",
+    "master": "Reports/IllustrationReview/CX-008/007/7afbd3af-81e6-5161-9e78-72e01a1e2569/native.png",
+    "nativeSHA256": "fb29b8036514f302234d2c524150eb62c7fb00c6d21ff75c92ba7c63182e48e5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check saddle count, dorsal spines, nape angle and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/7afbd3af-81e6-5161-9e78-72e01a1e2569/generation.json",
+    "generationSHA256": "1c30918094ccf6129a71afdc791de9b1fad7bb231594222e3fa9e58b2f779cec",
+    "origin": "Reports/IllustrationReview/CX-008/007/7afbd3af-81e6-5161-9e78-72e01a1e2569/generation.json",
+    "originSHA256": "1c30918094ccf6129a71afdc791de9b1fad7bb231594222e3fa9e58b2f779cec"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e89f786adabf898d8058fd19b6f7476f5463245e75e16db835e801654231db16",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/7afbd3af-81e6-5161-9e78-72e01a1e2569-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12674,
+  "format": "webp",
+  "sha256": "87bcb62a37bd39e997ba21c9fb188d6d7f8146ef68eb0a6594cad1e6a29a5641",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          12,
+          246,
+          130
+        ],
+        "margins": [
+          17,
+          12,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8309859154929577
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          14,
+          244,
+          128
+        ],
+        "margins": [
+          19,
+          14,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8028169014084507
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          15,
+          243,
+          127
+        ],
+        "margins": [
+          19,
+          15,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.7887323943661971
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 34,
+    "enclosedTransparent": 456,
+    "faint": 680,
+    "possibleMatte": 172
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6205,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T06:00:55.284526+00:00"
+}
