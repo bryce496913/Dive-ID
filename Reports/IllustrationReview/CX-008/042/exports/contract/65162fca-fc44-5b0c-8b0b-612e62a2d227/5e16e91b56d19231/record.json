@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "65162fca-fc44-5b0c-8b0b-612e62a2d227",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "65162fca-fc44-5b0c-8b0b-612e62a2d227",
+    "assetID": "illus:65162fca-fc44-5b0c-8b0b-612e62a2d227:adult:lateral",
+    "scientificName": "Lachnolaimus maximus",
+    "commonName": "Hogfish",
+    "master": "Reports/IllustrationReview/CX-008/042/65162fca-fc44-5b0c-8b0b-612e62a2d227/native.png",
+    "nativeSHA256": "9ee47aa89efaa6f23830c519ef911e45a20f7d3d94afe32f08067a166773c581",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review streamer clearance and flank patch position."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/65162fca-fc44-5b0c-8b0b-612e62a2d227/generation.json",
+    "generationSHA256": "3292d23c7de5e652820ef49bc33b1dd31a7357eb1b01e80472400e67e51c1d02",
+    "origin": "Reports/IllustrationReview/CX-008/042/65162fca-fc44-5b0c-8b0b-612e62a2d227/generation.json",
+    "originSHA256": "3292d23c7de5e652820ef49bc33b1dd31a7357eb1b01e80472400e67e51c1d02"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5e16e91b56d19231ab1786c02862565bffc9bf2244b8ac99a417dcb2af9a0a22",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/65162fca-fc44-5b0c-8b0b-612e62a2d227-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14322,
+  "format": "webp",
+  "sha256": "4068aaa6099b1e94d6e42166b908f521d1165eb6c10b6c760ca24096efe2d5a1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          9,
+          242,
+          127
+        ],
+        "margins": [
+          14,
+          9,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.890625,
+          0.855072463768116
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          11,
+          240,
+          125
+        ],
+        "margins": [
+          17,
+          11,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          12,
+          236,
+          124
+        ],
+        "margins": [
+          17,
+          12,
+          20,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8115942028985508
+        ],
+        "centerOffset": [
+          -1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 100,
+    "enclosedTransparent": 741,
+    "faint": 1100,
+    "possibleMatte": 256
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4728,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:43:57.170589+00:00"
+}

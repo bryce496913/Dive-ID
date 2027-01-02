@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e1b498e9-8539-5b26-85de-85e80c14dacc",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e1b498e9-8539-5b26-85de-85e80c14dacc",
+    "assetID": "illus:e1b498e9-8539-5b26-85de-85e80c14dacc:adult:lateral",
+    "scientificName": "Balistes vetula",
+    "commonName": "Queen triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/e1b498e9-8539-5b26-85de-85e80c14dacc/native.png",
+    "nativeSHA256": "875d785e0fa57f4a80b8a994840b87cb8685336acc647c673f59020c102bf77b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review cheek bands, fin margins, tail colour and resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/e1b498e9-8539-5b26-85de-85e80c14dacc/generation.json",
+    "generationSHA256": "832523246f1440e0eb7549b9465d64298af79d64979314e4896351b26c3d3389",
+    "origin": "Reports/IllustrationReview/CX-008/077/e1b498e9-8539-5b26-85de-85e80c14dacc/generation.json",
+    "originSHA256": "832523246f1440e0eb7549b9465d64298af79d64979314e4896351b26c3d3389"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6c0ed33523ff9336a5716a96e7b039f8b8843ecd0a4e37ec59efad314379a9e4",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 551,
+  "path": "display/e1b498e9-8539-5b26-85de-85e80c14dacc-illus-adult-lateral-r1.webp",
+  "bytes": 105932,
+  "format": "webp",
+  "sha256": "c40e6d0f5cc707e4b9291e6afdf60101d3e0fc6c5272c61afb9ecd4d0c659be7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          505
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8330308529945554
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          48,
+          966,
+          495
+        ],
+        "margins": [
+          59,
+          48,
+          58,
+          56
+        ],
+        "occupancy": [
+          0.8857421875,
+          0.8112522686025408
+        ],
+        "centerOffset": [
+          0.5,
+          -4.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          59,
+          49,
+          964,
+          495
+        ],
+        "margins": [
+          59,
+          49,
+          60,
+          56
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.809437386569873
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 424,
+    "outsideLargest": 2790,
+    "enclosedTransparent": 2301,
+    "faint": 9763,
+    "possibleMatte": 4086
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7422,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T03:17:44.651150+00:00"
+}

@@ -1,0 +1,92 @@
+{
+  "speciesId": "f9c45dab-6de4-559b-a491-d6344f587513",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5618",
+    "inaturalist:photo:617967202"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPseudocheilinus octotaenia (Eight-lined wrasse), f9c45dab-6de4-559b-a491-d6344f587513. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Labridae (wrasses), recorded from the Indian and Pacific Oceans. Reaches about 14 cm standard length. Recorded at depths of 0–50 m.\n\nG — Biology\nAdult. Small oval tapering wrasse with pointed reddish snout, orange spotted cheek and large red eye crossed by thin pale lines. Exactly eight distinct fine purple brown parallel longitudinal lines across warm orange and salmon flank, from gill cover to tail base, evenly separated. Low orange dorsal and anal with purple markings, visible small pale pelvic and translucent pectoral. Yellowish short fan tail with gently rounded corners and purple rays. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 9 spines, 11–12 soft rays. Anal fin: 3 spines, 9–10 soft rays\nCompare against match phase and dentition. Prevent mixed colour phases and universal beak. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, straight glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Eight continuous purple lines required on flank. Four above midline and four below it, all eight visible behind pectoral. Keep tail rays subtle. Leave extra space around fish.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f9805eb99db6807924dffd8c64d7342330ecbb3e247b98b87db863aa1cae67e4",
+  "appearanceSHA256": "926afafe3e2523ba9751fa85d181840dd6025a067a4dd00e567fe124388bfdd9",
+  "identitySHA256": "5e19fc9fb1fd2dd26b0452f9bbf8972c4d315fc4dca58f04de9a1749760d603e",
+  "promptSHA256": "7dc0809b13b837af5046ea8ca40cb1039e2fceb0ea90ec1d1bdcaa13d7697cb7",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "labroid",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "labroid",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "labroid"
+    },
+    "speciesId": "f9c45dab-6de4-559b-a491-d6344f587513",
+    "scientificName": "Pseudocheilinus octotaenia",
+    "commonName": "Eight-lined wrasse",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5618",
+      "inaturalist:photo:617967202"
+    ],
+    "priorHold": "Curled specimen folds dorsal and tail. Confirm full eight line pattern on straight adult. inaturalist:photo:617967202",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5618",
+        "lineSHA256": "c62fefe9b311fcd8ded557345ae13d67118a26df99a36cb224c4f2db268968de"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Eight-lined wrasse",
+        "lineSHA256": "6f75a69e2a5fb0b66e663082efd79edee5ceaf041a1a5760280ffcf7e53884fd"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Achtlinien-Zwerglippfisch, es:Pseudocheilinus octotaenia",
+        "lineSHA256": "8171af72bc9b9c71dd5422eb5889be4fe3569e0af2de5f63f61b7ef9aca9c9b8"
+      }
+    ],
+    "diagnostics": "Adult. Small oval tapering wrasse with pointed reddish snout, orange spotted cheek and large red eye crossed by thin pale lines. Exactly eight distinct fine purple brown parallel longitudinal lines across warm orange and salmon flank, from gill cover to tail base, evenly separated. Low orange dorsal and anal with purple markings, visible small pale pelvic and translucent pectoral. Yellowish short fan tail with gently rounded corners and purple rays. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 9 spines, 11–12 soft rays. Anal fin: 3 spines, 9–10 soft rays",
+    "reviewEvidence": "Curled archive shows dark narrow horizontal bands, spotted cheek and yellowish translucent tail. FishBase 5618 and translations support eight horizontal stripes. Check tail shape against truncate export and rounded corners.",
+    "correction": "Revision 2. Eight continuous purple lines required on flank. Four above midline and four below it, all eight visible behind pectoral. Keep tail rays subtle. Leave extra space around fish."
+  },
+  "photo": "archive/legacy-species-images/Images/f9c45dab-6de4-559b-a491-d6344f587513-inat-617967202.jpg",
+  "photoSHA256": "634ff1dcdc084f8cb37b7d6b18f225e7c3dc6c2e97130a5301c52ecf5f70211a"
+}

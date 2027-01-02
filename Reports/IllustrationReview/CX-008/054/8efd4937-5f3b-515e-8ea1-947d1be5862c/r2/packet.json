@@ -1,0 +1,98 @@
+{
+  "speciesId": "8efd4937-5f3b-515e-8ea1-947d1be5862c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:172",
+    "inaturalist:photo:439882834"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nLutjanus quinquelineatus (Five-lined snapper), 8efd4937-5f3b-515e-8ea1-947d1be5862c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Lutjanidae (snappers), recorded from the Indian and Pacific Oceans. Reaches about 38 cm total length. Recorded at depths of 2–40 m.\n\nG — Biology\nAdult. Moderately deep golden yellow adult snapper with pale belly, brownish forehead, large dark eye and exactly five narrow parallel sky blue horizontal stripes on flank following arc of back, lowest across lower flank. One oval black spot high on rear flank under soft dorsal between second and third blue stripes counting from top. Yellow fins and shallowly notched yellow tail with short lobes as photographed. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 13–15 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Previous attempt had only four blue lines. Must show FIVE. Add extra thin sky blue stripe close to dorsal base above all the others. Two thin stripes above black spot and three thin stripes below it. Five separate blue lines visible across midbody. Generous margins.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d33b255e68cbd56200464a3f984fdc801241fec06a88dafcb6314dc507c13a5c",
+  "appearanceSHA256": "04e7e3b3ee82a9f3159a1cb5566c333470d05cbb436e5aae65243c9b8b9a465c",
+  "identitySHA256": "90caa5bcc18a0b1cd1401f1033d92cd49a0dc449bf1ed53fd2aa7b2e6e75316f",
+  "promptSHA256": "94cd32d0e51ceb917c02459d625ddaab8e2b0939a5033dc27af26251e03f7087",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: solitary; found on rubble."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "8efd4937-5f3b-515e-8ea1-947d1be5862c",
+    "scientificName": "Lutjanus quinquelineatus",
+    "commonName": "Five-lined snapper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:172",
+      "inaturalist:photo:439882834"
+    ],
+    "priorHold": "Forked outline against truncate field, dark flank spot and small specimen require phase check. inaturalist:photo:439882834",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:452,836",
+        "lineSHA256": "22facd8911c607d8bf4b0f26d857914d4ad480c7c87a01107da66a8ab63e8991"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:172",
+        "lineSHA256": "17f52f0cd123afa336d94f7a2cb41c33102e4a2d1f19fd147b7c53391cc075f4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Lutjanus quinquelineatus",
+        "lineSHA256": "6857546c93611c607def57fa3b8d68cfc563d25a4f5e8aa8f72928242fe40ff8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:439882834",
+        "lineSHA256": "aff432aa3163b0f8301934ada9aa58702b8517e7d43ceeb593fc4d4800f06ff8"
+      }
+    ],
+    "diagnostics": "Adult. Moderately deep golden yellow adult snapper with pale belly, brownish forehead, large dark eye and exactly five narrow parallel sky blue horizontal stripes on flank following arc of back, lowest across lower flank. One oval black spot high on rear flank under soft dorsal between second and third blue stripes counting from top. Yellow fins and shallowly notched yellow tail with short lobes as photographed. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 13–15 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "Keys 452 and 836 main form and Wikipedia specify five blue lines. FishBase 172 confirms single black spot in main form. Archive shows distinct shallow notch preferred over generic truncate. Verify adult caudal outline.",
+    "correction": "Revision 2. Previous attempt had only four blue lines. Must show FIVE. Add extra thin sky blue stripe close to dorsal base above all the others. Two thin stripes above black spot and three thin stripes below it. Five separate blue lines visible across midbody. Generous margins."
+  },
+  "photo": "archive/legacy-species-images/Images/8efd4937-5f3b-515e-8ea1-947d1be5862c-inat-439882834.jpg",
+  "photoSHA256": "54c60f531dbd9638757d5ef47be68bc9b419ff5ec43c9b6e0e03cea47625ab4b"
+}

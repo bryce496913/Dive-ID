@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d",
+    "assetID": "illus:6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d:adult:lateral",
+    "scientificName": "Haemulon sexfasciatum",
+    "commonName": "Greybar grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d/native.png",
+    "nativeSHA256": "ef1ffc0434280a7b450adb60c7256d8dbb84dbc9b7683cb4ac855ff7ab892154",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dark dot placement near eye and posterior band."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d/generation.json",
+    "generationSHA256": "275d4a6b53e274783dc9453f07dff62a17fff75b92d6c15b7600ac7320393640",
+    "origin": "Reports/IllustrationReview/CX-008/006/6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d/generation.json",
+    "originSHA256": "275d4a6b53e274783dc9453f07dff62a17fff75b92d6c15b7600ac7320393640"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "11dafea8f29228777ce7f5b716c26cbbb711a584192641eac0b4176115629aac",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/6c7bf0ea-c480-58dd-bf4c-110dbdc7e65d-illus-adult-lateral-r1.webp",
+  "bytes": 115078,
+  "format": "webp",
+  "sha256": "488c4385d266269ec8054a1a72786283c734b38dd5ee8b3c7d58b15059d726e9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          507
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          52
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8246869409660107
+        ],
+        "centerOffset": [
+          0.0,
+          -3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          73,
+          96,
+          965,
+          471
+        ],
+        "margins": [
+          73,
+          96,
+          59,
+          88
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6708407871198568
+        ],
+        "centerOffset": [
+          7.0,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          97,
+          964,
+          471
+        ],
+        "margins": [
+          74,
+          97,
+          60,
+          88
+        ],
+        "occupancy": [
+          0.869140625,
+          0.669051878354204
+        ],
+        "centerOffset": [
+          7.0,
+          4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 878,
+    "outsideLargest": 7380,
+    "enclosedTransparent": 2428,
+    "faint": 18767,
+    "possibleMatte": 13794
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.097,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:19:18.528632+00:00"
+}

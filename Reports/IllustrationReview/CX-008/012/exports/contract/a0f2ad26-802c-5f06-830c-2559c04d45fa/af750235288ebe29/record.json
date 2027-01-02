@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a0f2ad26-802c-5f06-830c-2559c04d45fa",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a0f2ad26-802c-5f06-830c-2559c04d45fa",
+    "assetID": "illus:a0f2ad26-802c-5f06-830c-2559c04d45fa:adult:lateral",
+    "scientificName": "Amphiprion fuscocaudatus",
+    "commonName": "Seychelles anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/a0f2ad26-802c-5f06-830c-2559c04d45fa/native.png",
+    "nativeSHA256": "cb2df500d8ec94bee8cdd2699104909436c70d3d4256d8f4bb0132a9da00f048",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal streak width and dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/a0f2ad26-802c-5f06-830c-2559c04d45fa/generation.json",
+    "generationSHA256": "fa347cac28e9442406594c848811a52be48a227deb158fa307f13c895debc3e3",
+    "origin": "Reports/IllustrationReview/CX-008/012/a0f2ad26-802c-5f06-830c-2559c04d45fa/generation.json",
+    "originSHA256": "fa347cac28e9442406594c848811a52be48a227deb158fa307f13c895debc3e3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "af750235288ebe291e338f1e906fcba6c368c6d2a06c2f75d35fed02bf03e87a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1713,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 568,
+  "path": "display/a0f2ad26-802c-5f06-830c-2559c04d45fa-illus-adult-lateral-r1.webp",
+  "bytes": 120632,
+  "format": "webp",
+  "sha256": "239fbd03254929692cd146665474992136c1b25d5ebc5a336e038fd507cfa3c2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          978,
+          522
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8397887323943662
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          82,
+          47,
+          972,
+          512
+        ],
+        "margins": [
+          82,
+          47,
+          52,
+          56
+        ],
+        "occupancy": [
+          0.869140625,
+          0.8186619718309859
+        ],
+        "centerOffset": [
+          15.0,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          83,
+          48,
+          970,
+          511
+        ],
+        "margins": [
+          83,
+          48,
+          54,
+          57
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.8151408450704225
+        ],
+        "centerOffset": [
+          14.5,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 62,
+    "outsideLargest": 175,
+    "enclosedTransparent": 1686,
+    "faint": 5073,
+    "possibleMatte": 1707
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2599,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:19:21.410839+00:00"
+}

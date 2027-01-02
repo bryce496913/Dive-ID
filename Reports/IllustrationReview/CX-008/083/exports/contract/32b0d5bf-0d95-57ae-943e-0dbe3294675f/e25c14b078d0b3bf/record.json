@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "32b0d5bf-0d95-57ae-943e-0dbe3294675f",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "32b0d5bf-0d95-57ae-943e-0dbe3294675f",
+    "assetID": "illus:32b0d5bf-0d95-57ae-943e-0dbe3294675f:adult:lateral",
+    "scientificName": "Fistularia commersonii",
+    "commonName": "Bluespotted cornetfish",
+    "master": "Reports/IllustrationReview/CX-008/083/32b0d5bf-0d95-57ae-943e-0dbe3294675f/native.png",
+    "nativeSHA256": "6992bc16fbe661cff9be9c0d2cfca186c64fec27fe1ac586eea0eded8448fefc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Orange fin colour unsupported. Only one clear blue line."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/083/32b0d5bf-0d95-57ae-943e-0dbe3294675f/generation.json",
+    "generationSHA256": "f77f720075e0b3ec8f99b9372e4a801b86a732344163f0ab6f7e9fb4cf75ea72",
+    "origin": "Reports/IllustrationReview/CX-008/083/32b0d5bf-0d95-57ae-943e-0dbe3294675f/generation.json",
+    "originSHA256": "f77f720075e0b3ec8f99b9372e4a801b86a732344163f0ab6f7e9fb4cf75ea72"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e25c14b078d0b3bf6fda5e0aa4e1ea1100a7c579ea2304febb1e8c4a7f5a58ed",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      47,
+      2139,
+      688
+    ],
+    "pad": 104
+  },
+  "width": 256,
+  "height": 94,
+  "path": "thumbnails/32b0d5bf-0d95-57ae-943e-0dbe3294675f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 3652,
+  "format": "webp",
+  "sha256": "c9d596c4b76e95a054fa2d4683ccd0866dfe3ed816c050598dccf2df3bf59cf7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          29,
+          245,
+          72
+        ],
+        "margins": [
+          9,
+          29,
+          11,
+          22
+        ],
+        "occupancy": [
+          0.921875,
+          0.4574468085106383
+        ],
+        "centerOffset": [
+          -1.0,
+          3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          11,
+          37,
+          244,
+          55
+        ],
+        "margins": [
+          11,
+          37,
+          12,
+          39
+        ],
+        "occupancy": [
+          0.91015625,
+          0.19148936170212766
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          38,
+          201,
+          54
+        ],
+        "margins": [
+          12,
+          38,
+          55,
+          40
+        ],
+        "occupancy": [
+          0.73828125,
+          0.1702127659574468
+        ],
+        "centerOffset": [
+          -21.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 32,
+    "outsideLargest": 251,
+    "enclosedTransparent": 91,
+    "faint": 557,
+    "possibleMatte": 188
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8216,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:51:23.130923+00:00"
+}

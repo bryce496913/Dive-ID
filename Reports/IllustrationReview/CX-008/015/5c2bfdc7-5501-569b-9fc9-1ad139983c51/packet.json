@@ -1,0 +1,98 @@
+{
+  "speciesId": "5c2bfdc7-5501-569b-9fc9-1ad139983c51",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5112",
+    "inaturalist:photo:251982550"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nDascyllus trimaculatus (Threespot dascyllus), 5c2bfdc7-5501-569b-9fc9-1ad139983c51. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 0–55 m.\n\nG — Biology\nAdult. Deep round compressed charcoal black damselfish, dark fins, large dark eye, fine silver scale centres. Single small faded white spot on visible upper flank below spiny dorsal, no white forehead spot. Black truncate tail. Distinct black pelvic fin and anal fin. compressed. truncate. terminal mouth. Dorsal fin: 12 spines, 14–16 soft rays. Anal fin: 2 spines, 14–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "e33d37201f10c71ddb0fc0030e95e96ae3bc5699edc8c4011440528669731f07",
+  "appearanceSHA256": "b1be7ea33a63e75be0eefe7274d906dec4bfc73d04779c06a3c6360b748bbba3",
+  "identitySHA256": "d131fe2214191ea39ccf8a57f1ec9f35c31880a5b1ced7e017f11f5c8f383cd7",
+  "promptSHA256": "7d194a3b96a228db2141964811f1a36902cf0ef867a9a2fdb737c9730e6050a3",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Jascyllus trimaculatus.",
+    "recorded_variation: Recorded forms: Juvenile: black and blue; anemone association; found with anemones."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "5c2bfdc7-5501-569b-9fc9-1ad139983c51",
+    "scientificName": "Dascyllus trimaculatus",
+    "commonName": "Threespot dascyllus",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5112",
+      "inaturalist:photo:251982550"
+    ],
+    "priorHold": "Possible juvenile spot pattern. Confirm adult spot persistence. inaturalist:photo:251982550",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5112",
+        "lineSHA256": "05f01e32ad6bc495524a2bd7a99938a709077d4f2c071e608ab4adacda7c488b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Threespot dascyllus",
+        "lineSHA256": "100040a6a2e3a38454c6b80de6fbe320e266f1cdad9e6bde9ac5d6c978fac402"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:251982550",
+        "lineSHA256": "e4ca94ae1a3cfc7dcfa2282b2b6b2efac81f74ba27771423207aeb73cbeb0c1c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Dreifleck-Preußenfisch, fr:Dascyllus trimaculatus",
+        "lineSHA256": "7541eab2df358330f7a22d7897bdbbb59f364ed51091c90a92712a8cd2627dd4"
+      }
+    ],
+    "diagnostics": "Adult. Deep round compressed charcoal black damselfish, dark fins, large dark eye, fine silver scale centres. Single small faded white spot on visible upper flank below spiny dorsal, no white forehead spot. Black truncate tail. Distinct black pelvic fin and anal fin. compressed. truncate. terminal mouth. Dorsal fin: 12 spines, 14–16 soft rays. Anal fin: 2 spines, 14–15 soft rays",
+    "reviewEvidence": "Photo shows single upper flank spot without forehead mark. FishBase 5112 distinguishes juvenile forehead patch and main back spotting. Wikipedia supports paired body spots, one on visible side. Review spot persistence and contrast."
+  },
+  "photo": "archive/legacy-species-images/Images/5c2bfdc7-5501-569b-9fc9-1ad139983c51-inat-251982550.jpg",
+  "photoSHA256": "7c1be3b976381aec7446d6c846fd4adef3a996a788b6ef9c0b4eaae016633515"
+}

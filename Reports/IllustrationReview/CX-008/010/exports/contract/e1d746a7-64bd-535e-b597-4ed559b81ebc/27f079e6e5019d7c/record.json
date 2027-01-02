@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e1d746a7-64bd-535e-b597-4ed559b81ebc",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e1d746a7-64bd-535e-b597-4ed559b81ebc",
+    "assetID": "illus:e1d746a7-64bd-535e-b597-4ed559b81ebc:adult:lateral",
+    "scientificName": "Abudefduf troschelii",
+    "commonName": "Panamic sergeant major",
+    "master": "Reports/IllustrationReview/CX-008/010/e1d746a7-64bd-535e-b597-4ed559b81ebc/native.png",
+    "nativeSHA256": "3a427b284f8ff41ae1f2ebc669ec4053463663cbd23661b7e109e7c9e1872571",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six visible bars including spurious narrow caudal bar. Correct to five."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/e1d746a7-64bd-535e-b597-4ed559b81ebc/generation.json",
+    "generationSHA256": "45948b0ad2ee6748800d49f1a900ed15dcc1eb08c8eee0087b285790858300b0",
+    "origin": "Reports/IllustrationReview/CX-008/010/e1d746a7-64bd-535e-b597-4ed559b81ebc/generation.json",
+    "originSHA256": "45948b0ad2ee6748800d49f1a900ed15dcc1eb08c8eee0087b285790858300b0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27f079e6e5019d7cbb0d7f3025a11795f322a3fe0c95326a1c68519b4f8711ee",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1752,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/e1d746a7-64bd-535e-b597-4ed559b81ebc-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13032,
+  "format": "webp",
+  "sha256": "d16a03f6ae9b14d3fbde077e8615e717d3124f2d45dcf76383afc1bce5232162",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          239,
+          129
+        ],
+        "margins": [
+          20,
+          11,
+          17,
+          11
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8428571428571429
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          237,
+          127
+        ],
+        "margins": [
+          22,
+          13,
+          19,
+          13
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          14,
+          236,
+          126
+        ],
+        "margins": [
+          23,
+          14,
+          20,
+          14
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 14,
+    "enclosedTransparent": 500,
+    "faint": 714,
+    "possibleMatte": 173
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7154,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:29:02.498955+00:00"
+}

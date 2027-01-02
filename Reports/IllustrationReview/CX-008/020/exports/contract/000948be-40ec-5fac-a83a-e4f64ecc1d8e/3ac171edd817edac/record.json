@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "000948be-40ec-5fac-a83a-e4f64ecc1d8e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "000948be-40ec-5fac-a83a-e4f64ecc1d8e",
+    "assetID": "illus:000948be-40ec-5fac-a83a-e4f64ecc1d8e:adult:lateral",
+    "scientificName": "Pycnochromis vanderbilti",
+    "commonName": "Vanderbilt's chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/000948be-40ec-5fac-a83a-e4f64ecc1d8e/native.png",
+    "nativeSHA256": "c016276637c47243ef043f1454fae530322a68441fd7771622db826036aa7928",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review caudal and anal black extent and stripe spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/000948be-40ec-5fac-a83a-e4f64ecc1d8e/generation.json",
+    "generationSHA256": "7922bc0d767ebf878f26c3ff3834ec40a30ff842c63d5ec383bc328f4d44ae49",
+    "origin": "Reports/IllustrationReview/CX-008/020/000948be-40ec-5fac-a83a-e4f64ecc1d8e/generation.json",
+    "originSHA256": "7922bc0d767ebf878f26c3ff3834ec40a30ff842c63d5ec383bc328f4d44ae49"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3ac171edd817edacd67d0cee48c3acf259cb05457adb079f697964007a75c616",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/000948be-40ec-5fac-a83a-e4f64ecc1d8e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11890,
+  "format": "webp",
+  "sha256": "346a8c683306a3a527e55fa281ee80ee2e9ae79a760bc411d25e8befe32268b8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          244,
+          126
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.890625,
+          0.8085106382978723
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          18,
+          241,
+          119
+        ],
+        "margins": [
+          18,
+          18,
+          15,
+          22
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7163120567375887
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          240,
+          118
+        ],
+        "margins": [
+          19,
+          19,
+          16,
+          23
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7021276595744681
+        ],
+        "centerOffset": [
+          1.5,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 182,
+    "enclosedTransparent": 409,
+    "faint": 856,
+    "possibleMatte": 366
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.8513,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:53:20.931328+00:00"
+}

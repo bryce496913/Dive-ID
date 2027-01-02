@@ -1,0 +1,102 @@
+{
+  "speciesId": "690b118a-38ec-53ff-9890-1e88a85c14cd",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6396",
+    "inaturalist:photo:363298541"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCephalopholis argus (Peacock hind), 690b118a-38ec-53ff-9890-1e88a85c14cd. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 60 cm total length. Recorded at depths of 0–40 m.\n\nG — Biology\nAdult. Robust streamlined brown hind with large oblique mouth and projecting jaw. Five muted pale vertical bars on posterior half behind pectoral, diminishing on lower side. Dense small bright blue round dots individually ringed dark across head, body including over bars, and fins. Dusky rounded pectoral and broad round caudal. Low continuous spiny then soft dorsal. oval. torpedo. superior mouth. Dorsal fin: 9 spines, 15–17 soft rays. Anal fin: 3 spines, 9 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "860f59f9be800dd5c4012cb53d363afa05e4ffeb0775b09bb3c141d81d2eea4d",
+  "appearanceSHA256": "e4c79ad62240575d127efad732aff0f50044d1c88d1c3363de47f7e8936059dc",
+  "identitySHA256": "492bae9e4dcae1f909004ca8d9fd9d54aa895219e8a0b3918eb7698df17419c1",
+  "promptSHA256": "37a589e5f496dfc8c4288b21f47966dcf6a32bac7c1791f50a8d9f6541cae01e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "690b118a-38ec-53ff-9890-1e88a85c14cd",
+    "scientificName": "Cephalopholis argus",
+    "commonName": "Peacock hind",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6396",
+      "inaturalist:photo:363298541"
+    ],
+    "priorHold": "Distant green cast. Cannot map peacock spots relative to pale bars. inaturalist:photo:363298541",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:217",
+        "lineSHA256": "5bb8cec5639c74f856799ec929014084afd4d9ca3419db2e159b61bfe2696005"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6396",
+        "lineSHA256": "4ba03373d6304c9d2897f502a2d7c2bb41bd7aa7682558dada3a8ac43e740ada"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Cephalopholis argus",
+        "lineSHA256": "26c53f35dff28da38f0460c7830f5b4bc3c7be6297a275114a4cdc1e5b286ff0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:363298541",
+        "lineSHA256": "38ebad4887a565c9390c0999dbfe0c7c3a5f797c7a1bebd49ef0f0c768e3865b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Pfauen-Zackenbarsch, fr:Mérou céleste, es:Cephalopholis argus, it:Cephalopholis argus",
+        "lineSHA256": "b719aade272d02cba434e87c189eb36d7fa9653c30cd62dcd0773e4f160810de"
+      }
+    ],
+    "diagnostics": "Adult. Robust streamlined brown hind with large oblique mouth and projecting jaw. Five muted pale vertical bars on posterior half behind pectoral, diminishing on lower side. Dense small bright blue round dots individually ringed dark across head, body including over bars, and fins. Dusky rounded pectoral and broad round caudal. Low continuous spiny then soft dorsal. oval. torpedo. superior mouth. Dorsal fin: 9 spines, 15–17 soft rays. Anal fin: 3 spines, 9 soft rays",
+    "reviewEvidence": "Photo 363298541 shows posterior bars and dark fins despite green cast. Key 217 resolves five to six rear bars and rounded tail. FishBase 6396 and article confirm blue spots on brown. Review spot density across bars."
+  },
+  "photo": "archive/legacy-species-images/Images/690b118a-38ec-53ff-9890-1e88a85c14cd-inat-363298541.jpg",
+  "photoSHA256": "0eb7ed9e79825c8acebd497737e3b76d02cfeed981604244e2a61225818012f1"
+}

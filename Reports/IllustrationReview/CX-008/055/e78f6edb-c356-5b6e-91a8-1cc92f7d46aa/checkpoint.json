@@ -1,0 +1,185 @@
+{
+  "id": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "3aa9bb7f177583392905d56219723ef7bc752f4a065826641933cc5aeb311e04",
+      "usage": "standard candidate",
+      "processingID": "a30a95ac8aa15a0185ffee60c5d1a51d50cfdd1e1ce33604c0827b1d17704ec1",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/055/exports/contract/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/a30a95ac8aa15a01/display/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa-illus-adult-lateral-r1.webp",
+      "bytes": 112506,
+      "size": [
+        1024,
+        564
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "269868f46a888708760dadb540f6fb7332bd035ceb7a65f3a507b4d35e4f7405",
+      "usage": "standard candidate",
+      "processingID": "6cccca1e1932ba5f70725e96ded9ef82b58c3d1c419699fce9ab2ad1c7f3733b",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/055/exports/contract/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/6cccca1e1932ba5f/thumbnails/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11538,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+      "variant": "adult",
+      "group": "predator",
+      "view": "lateral",
+      "revision": 1,
+      "id": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+      "assetID": "illus:e78f6edb-c356-5b6e-91a8-1cc92f7d46aa:adult:lateral",
+      "scientificName": "Pterocaesio chrysozona",
+      "commonName": "Goldband fusilier",
+      "master": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/native.png",
+      "nativeSHA256": "ccf4194081eb17bcbd91138ef8e2b214d9136988c6f109fb9734165f318a9547",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Review dorsal height and tail hue."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/generation.json",
+      "generationSHA256": "870ed7e2be7c6185a8b46f54355042c1d7ed3a9ba547309a6fe20f395a7ff9cd",
+      "origin": "Reports/IllustrationReview/CX-008/055/e78f6edb-c356-5b6e-91a8-1cc92f7d46aa/generation.json",
+      "originSHA256": "870ed7e2be7c6185a8b46f54355042c1d7ed3a9ba547309a6fe20f395a7ff9cd"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1609440,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1754,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            20,
+            0
+          ],
+          "occupancy": [
+            0.9887260428410372,
+            1.0
+          ],
+          "centerOffset": [
+            -10.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            38,
+            93,
+            1742,
+            817
+          ],
+          "margins": [
+            38,
+            93,
+            32,
+            70
+          ],
+          "occupancy": [
+            0.9605411499436303,
+            0.8162344983089064
+          ],
+          "centerOffset": [
+            3.0,
+            11.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            38,
+            95,
+            1740,
+            816
+          ],
+          "margins": [
+            38,
+            95,
+            34,
+            71
+          ],
+          "occupancy": [
+            0.9594137542277339,
+            0.8128523111612176
+          ],
+          "centerOffset": [
+            2.0,
+            12.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 35,
+      "opaqueEdge": 0,
+      "components": 988,
+      "outsideLargest": 2530,
+      "enclosedTransparent": 2860,
+      "faint": 27883,
+      "possibleMatte": 17310
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "055",
+  "processed": "2026-12-31",
+  "scientificReview": "Review dorsal height and tail hue.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "e78f6edb-c356-5b6e-91a8-1cc92f7d46aa",
+    "revision": 1,
+    "text": "Silvery fusilier with one golden stripe and black-tipped pink forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "ccf4194081eb17bcbd91138ef8e2b214d9136988c6f109fb9734165f318a9547",
+    "hashes": [
+      "3aa9bb7f177583392905d56219723ef7bc752f4a065826641933cc5aeb311e04",
+      "269868f46a888708760dadb540f6fb7332bd035ceb7a65f3a507b4d35e4f7405"
+    ]
+  }
+}

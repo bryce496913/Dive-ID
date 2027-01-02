@@ -1,0 +1,93 @@
+{
+  "speciesId": "20534d3f-c1b8-5654-8fb8-c233e035a783",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4465",
+    "inaturalist:photo:342944144"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nDiagramma pictum (Painted sweetlips), 20534d3f-c1b8-5654-8fb8-c233e035a783. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Haemulidae (grunts), recorded from the Indian and Pacific Oceans. Reaches about 100 cm fork length. Recorded at depths of 1–170 m.\n\nG — Biology\nAdult. Adult painted sweetlips, moderately deep compressed oval body with arched forehead and prominent fleshy orange-red lips. Blue-grey silver body with many small discrete golden orange spots across back and flanks and short orange lines on head. Single continuous dorsal with short spiny front and long soft rear section. Dusky margins on dorsal, anal and pelvic fins. Broad truncate tail and soft dorsal with yellow-orange spotting. No juvenile longitudinal bands. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 9–10 spines, 21–25 soft rays. Anal fin: 3 spines, 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "839555cd0007055f8a1359fb7306c83000f227cddbfe85b7c3c96c6744924e1f",
+  "appearanceSHA256": "c0e1a07286df97511240d3ce4547c8ab67471ce6c09edab7a42f2c5554563b5c",
+  "identitySHA256": "4d43604d62fa6c8bc5574b3e5a273a4c7490651d04317477ab80348ba029ac11",
+  "promptSHA256": "1c933c101c9fb0d12320d480eaffa2cbc19d52a4920f331fb474987ab84b88e4",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "updated_scientific_name: First listed as Jiagramma pictum.",
+    "recorded_variation: Recorded forms: Juvenile: black, brown, gray, orange, silver, white and yellow; spots and stripes."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "20534d3f-c1b8-5654-8fb8-c233e035a783",
+    "scientificName": "Diagramma pictum",
+    "commonName": "Painted sweetlips",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4465",
+      "inaturalist:photo:342944144"
+    ],
+    "priorHold": "Blue cast and distance conceal head and flank spotting. Confirm adult phase. inaturalist:photo:342944144",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:746,839",
+        "lineSHA256": "96f2668e89c523ca5906e4ced509d9905ab7c071847c185713a5fa8ca7652b71"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4465",
+        "lineSHA256": "f85b30923f9ddfe7d614655ad8fd7231a0080f5b7be495dc68bb213546fe2855"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Painted sweetlips",
+        "lineSHA256": "7d0be179d9a44644dc2af94d954d25db55b9f09a60d4dd11d61d3e25b1f2d461"
+      }
+    ],
+    "diagnostics": "Adult. Adult painted sweetlips, moderately deep compressed oval body with arched forehead and prominent fleshy orange-red lips. Blue-grey silver body with many small discrete golden orange spots across back and flanks and short orange lines on head. Single continuous dorsal with short spiny front and long soft rear section. Dusky margins on dorsal, anal and pelvic fins. Broad truncate tail and soft dorsal with yellow-orange spotting. No juvenile longitudinal bands. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 9–10 spines, 21–25 soft rays. Anal fin: 3 spines, 7 soft rays",
+    "reviewEvidence": "Archived profile shows spotted adult flank, broad spotted tail and long dorsal. Main form observations support thick orange lips, blue grey body, head stripes, orange spots and dark fin pigment. Exclude juvenile records. Verify local adult colour phase."
+  },
+  "photo": "archive/legacy-species-images/Images/20534d3f-c1b8-5654-8fb8-c233e035a783-inat-342944144.jpg",
+  "photoSHA256": "a40760615be6cdc06f2fce632f6a6f04bb803734d1d49da738cd281d3cc8d3b0"
+}

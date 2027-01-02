@@ -1,0 +1,95 @@
+{
+  "speciesId": "1695d4a3-6635-5dda-9299-0d140a54fccb",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1428",
+    "inaturalist:photo:727968859"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nLutjanus decussatus (Checkered snapper), 1695d4a3-6635-5dda-9299-0d140a54fccb. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Lutjanidae (snappers), recorded from the Indian and Pacific Oceans. Reaches about 35 cm total length. Recorded at depths of 0–50 m.\n\nG — Biology\nAdult. Elongate oval snapper, gently sloped forehead and pointed snout, moderate terminal mouth. Silvery white with longitudinal reddish brown stripes, dark brown vertical crossbars confined to upper half forming conspicuous checkerboard with pale rectangular gaps on back. Lower side has narrower unbroken reddish lines. One prominent round black spot at caudal base. Broad nearly truncate tail with fine red stripe. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 13–14 soft rays. Anal fin: 3 spines, 8–9 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "896b609458a338e98b0b972e794d5e055611b0ffafeafcd47efce71453effaca",
+  "appearanceSHA256": "b76bc15e76ea949d485076c69d640d1376eef5e2e729382ed849495910bbc324",
+  "identitySHA256": "484c83ed22c9198edebdd47f4896be915b2b00a81e9af02f834d06ce5cc8706e",
+  "promptSHA256": "541b84136494b57cad00c44e92cc6f727ce7700387f4eebea9d1eeca1b82cd8b",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "1695d4a3-6635-5dda-9299-0d140a54fccb",
+    "scientificName": "Lutjanus decussatus",
+    "commonName": "Checkered snapper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1428",
+      "inaturalist:photo:727968859"
+    ],
+    "priorHold": "Dorsal view only. Need lateral checker pattern and caudal detail. inaturalist:photo:727968859",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:452,836",
+        "lineSHA256": "c2398f74a4ce15b33e528cc6c8d979561f3ce545dbd6e4689b0bf4b126a187dc"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1428",
+        "lineSHA256": "f46f63d6262fac6bfcd9570aee0b0135b1086b41d61328023b9f0cec01999da8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Lutjanus decussatus",
+        "lineSHA256": "9b1abc2ae742c4500b87f5dc14aa6e1087abfc471bfc1e248b7c87bb6fb20441"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:727968859",
+        "lineSHA256": "58736381755b09fa261b1e7a96a8838fc1e1ae637a9fcf2993d4a9392de43fca"
+      }
+    ],
+    "diagnostics": "Adult. Elongate oval snapper, gently sloped forehead and pointed snout, moderate terminal mouth. Silvery white with longitudinal reddish brown stripes, dark brown vertical crossbars confined to upper half forming conspicuous checkerboard with pale rectangular gaps on back. Lower side has narrower unbroken reddish lines. One prominent round black spot at caudal base. Broad nearly truncate tail with fine red stripe. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10 spines, 13–14 soft rays. Anal fin: 3 spines, 8–9 soft rays",
+    "reviewEvidence": "Dorsal photo 727968859 shows pale checks and dark caudal spot. Keys 452 and 836 give vertical and horizontal components. FishBase 1428 corroborates white ground, brown markings and black peduncle spot. Check red caudal stripe placement from article."
+  },
+  "photo": "archive/legacy-species-images/Images/1695d4a3-6635-5dda-9299-0d140a54fccb-inat-727968859.jpg",
+  "photoSHA256": "f4f89208b4bcf96c277a3a262171575655b7724c7f15a630b9b5895a38af936f"
+}

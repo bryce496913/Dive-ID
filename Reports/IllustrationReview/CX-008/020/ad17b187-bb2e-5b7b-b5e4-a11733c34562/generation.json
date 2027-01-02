@@ -1,0 +1,90 @@
+{
+  "speciesId": "ad17b187-bb2e-5b7b-b5e4-a11733c34562",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:11863",
+    "inaturalist:photo:660966472"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPycnochromis flavipectoralis (Malayan chromis), ad17b187-bb2e-5b7b-b5e4-a11733c34562. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian Ocean. Reaches about 8 cm total length. Recorded at depths of 2–15 m.\n\nG — Biology\nAdult. Deep oval smoky grey brown sides with darker brown head and pale underside. Distinct small yellow spot at base of clear pectoral fin. Dusky dorsal and anal ending abruptly against pale peduncle. White translucent forked tail and visible white pelvic fin beneath pectoral. compressed. forked. terminal mouth. Dorsal fin: 12 spines, 11–12 soft rays. Anal fin: 2 spines, 11–12 soft rays. White pelvic fins and tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "039014d7f6f040527daa6f6984a350efcdbb4741f10f3b9e1f543c680c48c9e9",
+  "appearanceSHA256": "42a8bdf3c0ffcfab077d827a1692666f2071fe475e105b29a604dc39fe5cf7b8",
+  "identitySHA256": "761f1a82c1307ad7f6eb0c9dbbb359079047f8dcd134891975328ac1de2e0159",
+  "promptSHA256": "d559789490e6805781f05e4ec7981b529b8fa487b11d9ab7332977e15b8f1b82",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Chromis flavipectoralis."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "ad17b187-bb2e-5b7b-b5e4-a11733c34562",
+    "scientificName": "Pycnochromis flavipectoralis",
+    "commonName": "Malayan chromis",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:11863",
+      "inaturalist:photo:660966472"
+    ],
+    "priorHold": "Head in shadow against rock. Need clear axillary and caudal details. inaturalist:photo:660966472",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:11863",
+        "lineSHA256": "dfedced7db76b2bc05ea8b7d6722d7bdeecb22a4a3258d0df299e8e677677afa"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Chromis flavipectoralis, it:Chromis flavipectoralis",
+        "lineSHA256": "a88921bb8ca34271a3a8c378736c8764a7b08846df926687ec6939dc3311c983"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval smoky grey brown sides with darker brown head and pale underside. Distinct small yellow spot at base of clear pectoral fin. Dusky dorsal and anal ending abruptly against pale peduncle. White translucent forked tail and visible white pelvic fin beneath pectoral. compressed. forked. terminal mouth. Dorsal fin: 12 spines, 11–12 soft rays. Anal fin: 2 spines, 11–12 soft rays. White pelvic fins and tail",
+    "reviewEvidence": "Shadowed archive shows yellow at axil and pale rear. FishBase 11863 resolves brown head and white tail with white pelvic, translated sources confirm spot. Check peduncle transition."
+  },
+  "photo": "archive/legacy-species-images/Images/ad17b187-bb2e-5b7b-b5e4-a11733c34562-inat-660966472.jpg",
+  "photoSHA256": "014d4c8cdee5bd3c93f3972456e9ce7948e167db316d69dd5f4c2371b2574ca9",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/020/ad17b187-bb2e-5b7b-b5e4-a11733c34562/native.png",
+    "sha256": "737ff06004c173be218ceca2256cc0ad39077d789507cd3ecf6c3a7b85327a2a"
+  }
+}

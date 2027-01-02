@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 2,
+    "id": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "assetID": "illus:3b47f5bb-0165-5c72-87eb-c2ed3aa6d937:adult:lateral",
+    "scientificName": "Aluterus monoceros",
+    "commonName": "Unicorn leatherjacket filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/native.png",
+    "nativeSHA256": "c3f1fb6dcca0a7842615e29508c774d20ec09f59f716e2e3a59716f242364f0d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pectoral restored. Check spine base and spots."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+    "generationSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566",
+    "origin": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+    "originSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dc4e4f71914976bd12b77dca4798e1e86dc8df0d3edd1b54b3c15e28d1731f93",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1956,
+      793
+    ],
+    "pad": 97
+  },
+  "width": 1024,
+  "height": 470,
+  "path": "display/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-illus-adult-lateral-r2.webp",
+  "bytes": 84846,
+  "format": "webp",
+  "sha256": "29dcda3e17bad2f85f2b59d36b6786387577744f6d5a47dba3ed39852433c081",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          58,
+          976,
+          417
+        ],
+        "margins": [
+          46,
+          58,
+          48,
+          53
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7638297872340426
+        ],
+        "centerOffset": [
+          -1.0,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          70,
+          71,
+          973,
+          383
+        ],
+        "margins": [
+          70,
+          71,
+          51,
+          87
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.6638297872340425
+        ],
+        "centerOffset": [
+          9.5,
+          -8.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          72,
+          972,
+          382
+        ],
+        "margins": [
+          70,
+          72,
+          52,
+          88
+        ],
+        "occupancy": [
+          0.880859375,
+          0.6595744680851063
+        ],
+        "centerOffset": [
+          9.0,
+          -8.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 253,
+    "enclosedTransparent": 1996,
+    "faint": 5123,
+    "possibleMatte": 2247
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8586,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:58:24.842866+00:00"
+}

@@ -1,0 +1,92 @@
+{
+  "speciesId": "9f04b29b-25ca-520a-8323-41ec52133214",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5885",
+    "inaturalist:photo:519195457"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nScolopsis bilineata (Two-lined monocle bream), 9f04b29b-25ca-520a-8323-41ec52133214. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Nemipteridae (threadfin breams, whiptail breams), recorded from the Indian and Pacific Oceans. Reaches about 25 cm total length. Recorded at depths of 1–25 m.\n\nG — Biology\nAdult. Adult two-lined monocle bream with silvery white belly, slate grey upper body forming a diagonal wedge. Two narrow white streaks on the darker upper side, one sweeping diagonally back from eye to dorsal base and one from behind eye down toward rear flank. Thin yellow streaks on head, large dark eye. Continuous low dorsal, pale forked tail and white translucent lower fins. No juvenile black and yellow body bands. oval. torpedo. forked. terminal mouth. Dorsal fin: 10 spines, 9 soft rays. Anal fin: 3 spines, 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d3165d03fd39417761a7e093b5fabad227ea9457777255d1a2d637d7bb9afe2c",
+  "appearanceSHA256": "b59e607e14fd3a9bdf6a84459141e82e4af59ed08f906c301babf4418850f568",
+  "identitySHA256": "008a87e105b4759c215942004f62f4744bc959f9bd44d4006afab02b947c663a",
+  "promptSHA256": "e188d039f463498cd6a78608ac287b90653651d355a40b8d480f477725178d00",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: features, habitats. Some may be missing here.",
+    "placeholder_order: The order is recorded as Eupercaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: black, white and yellow; stripes; black and yellow stripes; mimics poison."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "9f04b29b-25ca-520a-8323-41ec52133214",
+    "scientificName": "Scolopsis bilineata",
+    "commonName": "Two-lined monocle bream",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5885",
+      "inaturalist:photo:519195457"
+    ],
+    "priorHold": "Confirm age of sharply striped individual and colour transition. inaturalist:photo:519195457",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:738,843",
+        "lineSHA256": "641ace02f26c4bce20129c8e3c0738dfc67f3f6559cd9c9d8e398ea7a1d33f86"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5885",
+        "lineSHA256": "1032d89722ccf0caa499f3f1c035aab5206d331285c3d226e253ab6ae5bfb7fe"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Two-lined monocle bream",
+        "lineSHA256": "5230156bb5a298bfa0d9433171f672ae4294b5f19a240df427e0b88a4d7e0886"
+      }
+    ],
+    "diagnostics": "Adult. Adult two-lined monocle bream with silvery white belly, slate grey upper body forming a diagonal wedge. Two narrow white streaks on the darker upper side, one sweeping diagonally back from eye to dorsal base and one from behind eye down toward rear flank. Thin yellow streaks on head, large dark eye. Continuous low dorsal, pale forked tail and white translucent lower fins. No juvenile black and yellow body bands. oval. torpedo. forked. terminal mouth. Dorsal fin: 10 spines, 9 soft rays. Anal fin: 3 spines, 7 soft rays",
+    "reviewEvidence": "Lateral archive shows dark wedge crossed by two fine pale oblique lines, white lower side and forked tail. Main observations support grey and white adult pattern and yellow head lines. Check transition and stripe angle."
+  },
+  "photo": "archive/legacy-species-images/Images/9f04b29b-25ca-520a-8323-41ec52133214-inat-519195457.jpg",
+  "photoSHA256": "23c7ce556371d21b724b8feaf823277f10370a16decab6c0407e4ff090403f2e"
+}

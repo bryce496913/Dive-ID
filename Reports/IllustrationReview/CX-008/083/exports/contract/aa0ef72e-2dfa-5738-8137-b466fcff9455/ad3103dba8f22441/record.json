@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "aa0ef72e-2dfa-5738-8137-b466fcff9455",
+    "variant": "adult",
+    "group": "long",
+    "view": "lateral",
+    "revision": 1,
+    "id": "aa0ef72e-2dfa-5738-8137-b466fcff9455",
+    "assetID": "illus:aa0ef72e-2dfa-5738-8137-b466fcff9455:adult:lateral",
+    "scientificName": "Fistularia petimba",
+    "commonName": "Red cornetfish",
+    "master": "Reports/IllustrationReview/CX-008/083/aa0ef72e-2dfa-5738-8137-b466fcff9455/native.png",
+    "nativeSHA256": "6af77d63704ccdaac7075672b5db282812154a848def62b6fd22b38cadaa0a94",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal size, filament margin, scale texture and live colour."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/083/aa0ef72e-2dfa-5738-8137-b466fcff9455/generation.json",
+    "generationSHA256": "8e350375acf355bbdd24e993b4a7b8c9a0ab21fdd5e921e91992464979c198dc",
+    "origin": "Reports/IllustrationReview/CX-008/083/aa0ef72e-2dfa-5738-8137-b466fcff9455/generation.json",
+    "originSHA256": "8e350375acf355bbdd24e993b4a7b8c9a0ab21fdd5e921e91992464979c198dc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ad3103dba8f22441afd3dd27fc287f2dc514e4117c775f818149327cfc324d60",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      25,
+      21,
+      2158,
+      684
+    ],
+    "pad": 105
+  },
+  "width": 1024,
+  "height": 382,
+  "path": "display/aa0ef72e-2dfa-5738-8137-b466fcff9455-illus-adult-lateral-r1.webp",
+  "bytes": 29152,
+  "format": "webp",
+  "sha256": "eb297fbd3ed024c208eb54f466ddf5d0f22112ee8ce339aedf8346667eeea495",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          64,
+          978,
+          322
+        ],
+        "margins": [
+          47,
+          64,
+          46,
+          60
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.675392670157068
+        ],
+        "centerOffset": [
+          0.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          49,
+          136,
+          977,
+          256
+        ],
+        "margins": [
+          49,
+          136,
+          47,
+          126
+        ],
+        "occupancy": [
+          0.90625,
+          0.31413612565445026
+        ],
+        "centerOffset": [
+          1.0,
+          5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          50,
+          138,
+          959,
+          254
+        ],
+        "margins": [
+          50,
+          138,
+          65,
+          128
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.3036649214659686
+        ],
+        "centerOffset": [
+          -7.5,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 305,
+    "outsideLargest": 2043,
+    "enclosedTransparent": 1401,
+    "faint": 5405,
+    "possibleMatte": 2645
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1685,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T04:03:28.654638+00:00"
+}

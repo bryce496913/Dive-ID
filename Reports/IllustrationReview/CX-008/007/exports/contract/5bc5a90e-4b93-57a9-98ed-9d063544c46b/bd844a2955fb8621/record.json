@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5bc5a90e-4b93-57a9-98ed-9d063544c46b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5bc5a90e-4b93-57a9-98ed-9d063544c46b",
+    "assetID": "illus:5bc5a90e-4b93-57a9-98ed-9d063544c46b:adult:lateral",
+    "scientificName": "Pomadasys stridens",
+    "commonName": "Striped piggy",
+    "master": "Reports/IllustrationReview/CX-008/007/5bc5a90e-4b93-57a9-98ed-9d063544c46b/native.png",
+    "nativeSHA256": "b91e72a95e4856763146dc2ffa742fac62492b8706d79396dc2280804f8122c5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check gill mark and excluded dark flank mark, stripe hue and tail depth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/5bc5a90e-4b93-57a9-98ed-9d063544c46b/generation.json",
+    "generationSHA256": "9cc63c86060d28ff44c67c6f0d0a19e890d3538c87051e52aee2be80517e807f",
+    "origin": "Reports/IllustrationReview/CX-008/007/5bc5a90e-4b93-57a9-98ed-9d063544c46b/generation.json",
+    "originSHA256": "9cc63c86060d28ff44c67c6f0d0a19e890d3538c87051e52aee2be80517e807f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bd844a2955fb8621beff294cbcda2e065ff64bc542c58de7d08ecbac65d64b63",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      33,
+      0,
+      1742,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 576,
+  "path": "display/5bc5a90e-4b93-57a9-98ed-9d063544c46b-illus-adult-lateral-r1.webp",
+  "bytes": 143338,
+  "format": "webp",
+  "sha256": "283cf10bed254e9f99c718d16891529cf86377005af2e70f7dab7272481c5fe4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          46,
+          977,
+          530
+        ],
+        "margins": [
+          47,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.908203125,
+          0.8402777777777778
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          50,
+          74,
+          974,
+          510
+        ],
+        "margins": [
+          50,
+          74,
+          50,
+          66
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7569444444444444
+        ],
+        "centerOffset": [
+          0.0,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          51,
+          75,
+          974,
+          509
+        ],
+        "margins": [
+          51,
+          75,
+          50,
+          67
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.7534722222222222
+        ],
+        "centerOffset": [
+          0.5,
+          4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 142,
+    "outsideLargest": 556,
+    "enclosedTransparent": 2185,
+    "faint": 6650,
+    "possibleMatte": 3224
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3147,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:21:10.139413+00:00"
+}

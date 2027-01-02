@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c0154476-6ced-501b-a26d-bd0a8be313a9",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c0154476-6ced-501b-a26d-bd0a8be313a9",
+    "assetID": "illus:c0154476-6ced-501b-a26d-bd0a8be313a9:adult:lateral",
+    "scientificName": "Ostorhinchus parvulus",
+    "commonName": "Red-spot cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/004/c0154476-6ced-501b-a26d-bd0a8be313a9/native.png",
+    "nativeSHA256": "655a3faf8e3cc1947db6b3591df3a86bd88d337389ed327ce96110126254e650",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail spot size, translucency and upturned mouth."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/004/c0154476-6ced-501b-a26d-bd0a8be313a9/generation.json",
+    "generationSHA256": "f54ab0764d3098206cc7d13799d9bc91c6915a6f28f8ef057886073a4dca66d0",
+    "origin": "Reports/IllustrationReview/CX-008/004/c0154476-6ced-501b-a26d-bd0a8be313a9/generation.json",
+    "originSHA256": "f54ab0764d3098206cc7d13799d9bc91c6915a6f28f8ef057886073a4dca66d0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ccf13690c13219e9a0bef22a9dde4cd27b66f85ce3b1c9c0ff70bad813b58698",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/c0154476-6ced-501b-a26d-bd0a8be313a9-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9190,
+  "format": "webp",
+  "sha256": "e570d00378c6f8c616cf1824f7f87cd3b3752b15c4b78012060f8a1c3dbcb942",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          244,
+          90
+        ],
+        "margins": [
+          16,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.890625,
+          0.7821782178217822
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          30,
+          13,
+          232,
+          88
+        ],
+        "margins": [
+          30,
+          13,
+          24,
+          13
+        ],
+        "occupancy": [
+          0.7890625,
+          0.7425742574257426
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          31,
+          16,
+          231,
+          87
+        ],
+        "margins": [
+          31,
+          16,
+          25,
+          14
+        ],
+        "occupancy": [
+          0.78125,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 84,
+    "enclosedTransparent": 440,
+    "faint": 750,
+    "possibleMatte": 338
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6561,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:28:42.570174+00:00"
+}

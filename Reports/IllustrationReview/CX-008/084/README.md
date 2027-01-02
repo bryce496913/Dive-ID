@@ -28,8 +28,10 @@ Myripristis hexagona | — | — | Oblique view conceals teeth and dorsal divisi
 Myripristis murdjan | — | — | Distant cave fish. Need exposed scale pattern and pelvic fins. inaturalist:photo:708761898
 Myripristis pralinia | — | — | Oblique downward angle. Verify fin margins and spots against side view. inaturalist:photo:711912049
 Myripristis robusta | — | — | Caudal tips clipped. Verify tail against similar shoulder-barred species. inaturalist:photo:19554129
-Myripristis violacea | — | — | Overlap masks anal spines. Need isolated lateral and scale lattice. inaturalist:photo:662513953
+[Myripristis violacea](f2de27a1-f22d-5bb1-bc26-c8f56213bd92/) | 2 | [master](f2de27a1-f22d-5bb1-bc26-c8f56213bd92/r2/native.png) · [display](exports/contract/f2de27a1-f22d-5bb1-bc26-c8f56213bd92/aaa66a214be8386f/display/f2de27a1-f22d-5bb1-bc26-c8f56213bd92-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/f2de27a1-f22d-5bb1-bc26-c8f56213bd92/27eaba52e1acaf35/thumbnails/f2de27a1-f22d-5bb1-bc26-c8f56213bd92-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Review fin counts and scale contrast.
 [Myripristis vittata](99ab3350-998f-532d-9b14-a7d3f53e942f/) | 1 | [master](99ab3350-998f-532d-9b14-a7d3f53e942f/native.png) · [display](exports/contract/99ab3350-998f-532d-9b14-a7d3f53e942f/aecb36584ce47b9a/display/99ab3350-998f-532d-9b14-a7d3f53e942f-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/99ab3350-998f-532d-9b14-a7d3f53e942f/f94c1bf2eda4a826/thumbnails/99ab3350-998f-532d-9b14-a7d3f53e942f-illus-adult-lateral-r1-thumb.webp) | thumbnail strict margins · Check white border width and body saturation.
 Neoniphon argenteus | — | — | Cropped caudal region. Verify clear fin edges and striping. inaturalist:photo:231844103
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

@@ -9,7 +9,7 @@ Species | Revision | Files | Review
 Caranx papuensis | — | — | Reconcile changed identity or appearance. Murky profile masks cheek and brass spotting. Confirm Atlantic range. inaturalist:photo:334208109
 Caranx rhonchus | — | — | Substrate hides lateral marks and tail base. Need unobstructed scad. inaturalist:photo:222825891
 Caranx senegallus | — | — | Glare on held specimen obscures opercular spot and lateral line. inaturalist:photo:350302246
-Caranx sexfasciatus | — | — | Overlapping school. Need clear eye, fin edge and tail colour. inaturalist:photo:10940024
+[Caranx sexfasciatus](f81ad581-62df-5c60-9e08-2782f19b7dfc/) | 2 | [master](f81ad581-62df-5c60-9e08-2782f19b7dfc/r2/native.png) · [display](exports/contract/f81ad581-62df-5c60-9e08-2782f19b7dfc/f63072eab3e51a98/display/f81ad581-62df-5c60-9e08-2782f19b7dfc-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/f81ad581-62df-5c60-9e08-2782f19b7dfc/defca2fb58787c71/thumbnails/f81ad581-62df-5c60-9e08-2782f19b7dfc-illus-adult-lateral-r2-thumb.webp) | Pair passes · Pelvic restored. Check fin margins and eye size.
 Caranx tille | — | — | Catch obscures leading dorsal and forehead. Verify between similar jacks. inaturalist:photo:240696371
 Chloroscombrus chrysurus | — | — | Tail cropped and folded fin rays. Verify shoulder patch. inaturalist:photo:246572362
 Craterognathus plagiotaenia | — | — | Iridescence masks diagnostic cheek bars. Need lateral head detail. inaturalist:photo:669405900
@@ -33,3 +33,5 @@ Platycaranx malabaricus | — | — | Pile of small specimens. Need confirmed ad
 Pseudocaranx dentex | — | — | School with strong yellow stripes. Verify identity and phase against adult white trevally. inaturalist:photo:474593720
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

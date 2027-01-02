@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2dc69b71-b8b9-56b2-9a2b-67d54c389b86",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2dc69b71-b8b9-56b2-9a2b-67d54c389b86",
+    "assetID": "illus:2dc69b71-b8b9-56b2-9a2b-67d54c389b86:adult:lateral",
+    "scientificName": "Chrysiptera parasema",
+    "commonName": "Goldtail demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/native.png",
+    "nativeSHA256": "1cde48f52bc3bfd56df0f57211750df9df5751d8150480e717ae69304ecb47ac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check caudal pigment boundary, dorsal marks and intensity of blue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/generation.json",
+    "generationSHA256": "db4a19c13aeb662787224476d3ba9ab12319926ab9e42f3f14b72f6fb7234571",
+    "origin": "Reports/IllustrationReview/CX-008/014/2dc69b71-b8b9-56b2-9a2b-67d54c389b86/generation.json",
+    "originSHA256": "db4a19c13aeb662787224476d3ba9ab12319926ab9e42f3f14b72f6fb7234571"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "775b8814659b7fb12319f1353a2bf65340cbaee80029bef6796942f718700890",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      25,
+      0,
+      1770,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 566,
+  "path": "display/2dc69b71-b8b9-56b2-9a2b-67d54c389b86-illus-adult-lateral-r1.webp",
+  "bytes": 137668,
+  "format": "webp",
+  "sha256": "46e137a46b88d578b90c8a33849940139451dedf139b59d0717d6c7dbe3a44a3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          59,
+          46,
+          974,
+          511
+        ],
+        "margins": [
+          59,
+          46,
+          50,
+          55
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.8215547703180212
+        ],
+        "centerOffset": [
+          4.5,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          62,
+          941,
+          507
+        ],
+        "margins": [
+          69,
+          62,
+          83,
+          59
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7862190812720848
+        ],
+        "centerOffset": [
+          -7.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          63,
+          940,
+          507
+        ],
+        "margins": [
+          70,
+          63,
+          84,
+          59
+        ],
+        "occupancy": [
+          0.849609375,
+          0.784452296819788
+        ],
+        "centerOffset": [
+          -7.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 331,
+    "outsideLargest": 2198,
+    "enclosedTransparent": 2054,
+    "faint": 7740,
+    "possibleMatte": 2497
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1035,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:41:14.086737+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "5a8e74f1-ddc8-5e17-9946-277adf8960fa",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5a8e74f1-ddc8-5e17-9946-277adf8960fa",
+    "assetID": "illus:5a8e74f1-ddc8-5e17-9946-277adf8960fa:adult:lateral",
+    "scientificName": "Apogon imberbis",
+    "commonName": "Cardinal fish",
+    "master": "Reports/IllustrationReview/CX-008/002/5a8e74f1-ddc8-5e17-9946-277adf8960fa/native.png",
+    "nativeSHA256": "85c36e98ad6fad6d7d176b985da33df143632883e49f236db830978b7e31c9d5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check excess tail flecks, saturation, eye stripe placement and dorsal rays."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/5a8e74f1-ddc8-5e17-9946-277adf8960fa/generation.json",
+    "generationSHA256": "82d39e3a14d9768fce59223a3bcd43b7854e777d1127947085364e3a912827ea",
+    "origin": "Reports/IllustrationReview/CX-008/002/5a8e74f1-ddc8-5e17-9946-277adf8960fa/generation.json",
+    "originSHA256": "82d39e3a14d9768fce59223a3bcd43b7854e777d1127947085364e3a912827ea"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3a4dfbda2da0e5c794e6d32d06a1b99ca3fb34a0700cf09566ea13f89f29158f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/5a8e74f1-ddc8-5e17-9946-277adf8960fa-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12450,
+  "format": "webp",
+  "sha256": "9527c22405fdd5c804050bc9352a5369ecf089426c861b54cddf28ea120da244",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          16,
+          15,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          238,
+          124
+        ],
+        "margins": [
+          18,
+          17,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.859375,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          18,
+          238,
+          123
+        ],
+        "margins": [
+          18,
+          18,
+          18,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.75
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 16,
+    "enclosedTransparent": 476,
+    "faint": 732,
+    "possibleMatte": 111
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2338,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:22:12.165820+00:00"
+}

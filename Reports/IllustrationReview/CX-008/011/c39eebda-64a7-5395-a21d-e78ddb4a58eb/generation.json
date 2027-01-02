@@ -1,0 +1,95 @@
+{
+  "speciesId": "c39eebda-64a7-5395-a21d-e78ddb4a58eb",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:64181",
+    "inaturalist:photo:158292709"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmphiprion barberi (Amphiprion barberi), c39eebda-64a7-5395-a21d-e78ddb4a58eb. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 8.58 cm standard length. Recorded at depths of 2–10 m.\n\nG — Biology\nAdult. Barber anemonefish with vivid red orange flanks, darker vermilion upper back, orange snout and belly. Exactly ONE narrow white vertical bar immediately behind eye, from crown over gill cover to throat. Remaining trunk and tail base completely solid red orange. Orange fins and orange tail. No midbody or tail bars, no broad black edging. compressed. Dorsal fin: 10 spines, 16–18 soft rays. Anal fin: 2 spines, 14 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "47d6d50bd4d16ca7a05788636e58f72404e5d64ad56b6a4acecab11167b63fa8",
+  "appearanceSHA256": "fdb02d40b4b637e58aa86f18b9dbe4e65321e82a682506a4bf75f20bcf8e90e8",
+  "identitySHA256": "29e3dabf71407d1449f766de4f1722228a177072e59b0a824fcf967d49d7a2ec",
+  "promptSHA256": "2a3f9a1d9ff27f069568e04d71bf9ac67e7d2524dc9442e19356097dada527a2",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_common_name: No English common name is recorded; the scientific name stands in for it.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "c39eebda-64a7-5395-a21d-e78ddb4a58eb",
+    "scientificName": "Amphiprion barberi",
+    "commonName": "Amphiprion barberi",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:64181",
+      "inaturalist:photo:158292709"
+    ],
+    "priorHold": "Distant orange fish obscured by coral. Verify single bar and mature red shade. inaturalist:photo:158292709",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:64181",
+        "lineSHA256": "6b1af1cd5c85cdc515f5d21c3689464881b7c5939d1eed392edf3eb5634631dc"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Amphiprion barberi",
+        "lineSHA256": "3f44794b50075584bf138fe7db33a4164788fd96d4e73fa65dc81a5193e63238"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Barbers Anemonenfisch, fr:Amphiprion barberi, es:Amphiprion barberi",
+        "lineSHA256": "ca4d0c2656f02742248cd6ce883bfe52b7543ac796d66041198ff16e658c18b4"
+      }
+    ],
+    "diagnostics": "Adult. Barber anemonefish with vivid red orange flanks, darker vermilion upper back, orange snout and belly. Exactly ONE narrow white vertical bar immediately behind eye, from crown over gill cover to throat. Remaining trunk and tail base completely solid red orange. Orange fins and orange tail. No midbody or tail bars, no broad black edging. compressed. Dorsal fin: 10 spines, 16–18 soft rays. Anal fin: 2 spines, 14 soft rays",
+    "reviewEvidence": "Archive shows warm red body and one pale mark near head. Supplemental observations confirm one vertical white head bar, orange snout, underside and fins. Verify maturity and intensity of vermilion."
+  },
+  "photo": "archive/legacy-species-images/Images/c39eebda-64a7-5395-a21d-e78ddb4a58eb-inat-158292709.jpg",
+  "photoSHA256": "cd3523b95de14914cb8ecf5ded7ae60633428190470991fb5858a3a335c80d4f",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/011/c39eebda-64a7-5395-a21d-e78ddb4a58eb/native.png",
+    "sha256": "1434cddd061333925523dea68bb4b0a01f02185e445ee15935b7e65d4ce5f829"
+  }
+}

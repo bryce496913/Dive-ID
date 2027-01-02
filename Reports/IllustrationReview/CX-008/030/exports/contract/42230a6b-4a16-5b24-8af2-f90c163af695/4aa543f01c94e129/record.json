@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "42230a6b-4a16-5b24-8af2-f90c163af695",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "42230a6b-4a16-5b24-8af2-f90c163af695",
+    "assetID": "illus:42230a6b-4a16-5b24-8af2-f90c163af695:adult:lateral",
+    "scientificName": "Chaetodon flavocoronatus",
+    "commonName": "Yellow-crowned butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/030/42230a6b-4a16-5b24-8af2-f90c163af695/native.png",
+    "nativeSHA256": "fed8d498eba25ecd787bd606e14cbed425b963f614352ee04a0c0ceecc6b9278",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Crown joins eye band. Verify separation and saddle extent."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/030/42230a6b-4a16-5b24-8af2-f90c163af695/generation.json",
+    "generationSHA256": "b42c700b8aa9df6cb97a8b1bc33954a8db013a21134cef7444332e0401de3ff0",
+    "origin": "Reports/IllustrationReview/CX-008/030/42230a6b-4a16-5b24-8af2-f90c163af695/generation.json",
+    "originSHA256": "b42c700b8aa9df6cb97a8b1bc33954a8db013a21134cef7444332e0401de3ff0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4aa543f01c94e1294c1c6d82b1d98aa7bb56684d06f678ccba9cbbf736a82372",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1514,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 181,
+  "path": "thumbnails/42230a6b-4a16-5b24-8af2-f90c163af695-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15154,
+  "format": "webp",
+  "sha256": "24013feb783ca5cc65075f7a7b33ac333a507be83ca4b6af1374494b4c6a0325",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          11,
+          242,
+          166
+        ],
+        "margins": [
+          18,
+          11,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.856353591160221
+        ],
+        "centerOffset": [
+          2.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          16,
+          240,
+          164
+        ],
+        "margins": [
+          20,
+          16,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.859375,
+          0.8176795580110497
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          17,
+          239,
+          163
+        ],
+        "margins": [
+          20,
+          17,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8066298342541437
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 18,
+    "outsideLargest": 61,
+    "enclosedTransparent": 541,
+    "faint": 855,
+    "possibleMatte": 253
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2154,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:21:41.041385+00:00"
+}

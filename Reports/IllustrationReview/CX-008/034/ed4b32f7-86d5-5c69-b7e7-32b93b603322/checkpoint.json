@@ -1,0 +1,185 @@
+{
+  "id": "ed4b32f7-86d5-5c69-b7e7-32b93b603322",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "3237b37034c8996de9ed0adb32db4fad356f8e884d585543c6ff8108cebff606",
+      "usage": "standard candidate",
+      "processingID": "8d0e0fabbe597e02418e0a790f10f84e2408ef92c2145456b04fac70daa3380d",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/034/exports/contract/ed4b32f7-86d5-5c69-b7e7-32b93b603322/8d0e0fabbe597e02/display/ed4b32f7-86d5-5c69-b7e7-32b93b603322-illus-adult-lateral-r1.webp",
+      "bytes": 139050,
+      "size": [
+        1024,
+        714
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "59e0b2d5d0a15b8d15d6904b627b7cf1de2319431bb2e1258886e2d410b309e7",
+      "usage": "standard candidate",
+      "processingID": "c1ebfcfcc7e54b8926948d2be1421cc87759306fa019b04575d7e90132f8a910",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/034/exports/contract/ed4b32f7-86d5-5c69-b7e7-32b93b603322/c1ebfcfcc7e54b89/thumbnails/ed4b32f7-86d5-5c69-b7e7-32b93b603322-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12858,
+      "size": [
+        256,
+        178
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "ed4b32f7-86d5-5c69-b7e7-32b93b603322",
+      "variant": "adult",
+      "group": "ornate",
+      "view": "lateral",
+      "revision": 1,
+      "id": "ed4b32f7-86d5-5c69-b7e7-32b93b603322",
+      "assetID": "illus:ed4b32f7-86d5-5c69-b7e7-32b93b603322:adult:lateral",
+      "scientificName": "Centropyge joculator",
+      "commonName": "Yellowhead angelfish",
+      "master": "Reports/IllustrationReview/CX-008/034/ed4b32f7-86d5-5c69-b7e7-32b93b603322/native.png",
+      "nativeSHA256": "603dfe768b103c5ae6336c15d17f800016215ef88f9b09b0cdd85888ffab12a3",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check eye crescent size and shoulder boundary."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/034/ed4b32f7-86d5-5c69-b7e7-32b93b603322/generation.json",
+      "generationSHA256": "20e727e77232b349e7e0650f89a7c6c44d4d3fcefb3b6b79730a29f6f36f8644",
+      "origin": "Reports/IllustrationReview/CX-008/034/ed4b32f7-86d5-5c69-b7e7-32b93b603322/generation.json",
+      "originSHA256": "20e727e77232b349e7e0650f89a7c6c44d4d3fcefb3b6b79730a29f6f36f8644"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2349234,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1535,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "occupancy": [
+            0.9993489583333334,
+            1.0
+          ],
+          "centerOffset": [
+            -0.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            63,
+            52,
+            1500,
+            958
+          ],
+          "margins": [
+            63,
+            52,
+            36,
+            66
+          ],
+          "occupancy": [
+            0.935546875,
+            0.884765625
+          ],
+          "centerOffset": [
+            13.5,
+            -7.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            64,
+            53,
+            1499,
+            957
+          ],
+          "margins": [
+            64,
+            53,
+            37,
+            67
+          ],
+          "occupancy": [
+            0.9342447916666666,
+            0.8828125
+          ],
+          "centerOffset": [
+            13.5,
+            -7.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 133,
+      "opaqueEdge": 0,
+      "components": 2092,
+      "outsideLargest": 11626,
+      "enclosedTransparent": 2399,
+      "faint": 38676,
+      "possibleMatte": 1012
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "034",
+  "processed": "2026-12-31",
+  "scientificReview": "Check eye crescent size and shoulder boundary.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "ed4b32f7-86d5-5c69-b7e7-32b93b603322",
+    "revision": 1,
+    "text": "Yellow headed angelfish with blue crescent, dark body and yellow tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "603dfe768b103c5ae6336c15d17f800016215ef88f9b09b0cdd85888ffab12a3",
+    "hashes": [
+      "3237b37034c8996de9ed0adb32db4fad356f8e884d585543c6ff8108cebff606",
+      "59e0b2d5d0a15b8d15d6904b627b7cf1de2319431bb2e1258886e2d410b309e7"
+    ]
+  }
+}

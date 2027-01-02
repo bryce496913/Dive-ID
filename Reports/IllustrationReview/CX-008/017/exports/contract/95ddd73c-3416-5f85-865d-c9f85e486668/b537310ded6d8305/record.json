@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "assetID": "illus:95ddd73c-3416-5f85-865d-c9f85e486668:adult:lateral",
+    "scientificName": "Pomacentrus azuremaculatus",
+    "commonName": "Bluespotted damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/native.png",
+    "nativeSHA256": "c029bdf0630a5f57453ced9bd2c80e6fa64781f950702c16701cd4603d8d20f2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fins restored. Check stripe distribution and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+    "generationSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c",
+    "origin": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+    "originSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b537310ded6d8305a7394f7716e96cb52d1a95d21c3e59e67812bf871e3fe182",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/95ddd73c-3416-5f85-865d-c9f85e486668-illus-adult-lateral-r2.webp",
+  "bytes": 141628,
+  "format": "webp",
+  "sha256": "be2c6ba829943621c2fb6e4e2ca172bcbd87cd6b3bac65e6177df42a0c7cfbcc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          978,
+          513
+        ],
+        "margins": [
+          46,
+          50,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8282647584973166
+        ],
+        "centerOffset": [
+          0.0,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          56,
+          966,
+          504
+        ],
+        "margins": [
+          80,
+          56,
+          58,
+          55
+        ],
+        "occupancy": [
+          0.865234375,
+          0.8014311270125224
+        ],
+        "centerOffset": [
+          11.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          81,
+          57,
+          965,
+          503
+        ],
+        "margins": [
+          81,
+          57,
+          59,
+          56
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7978533094812165
+        ],
+        "centerOffset": [
+          11.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 495,
+    "outsideLargest": 2418,
+    "enclosedTransparent": 2660,
+    "faint": 16104,
+    "possibleMatte": 10929
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3615,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:11:55.917440+00:00"
+}

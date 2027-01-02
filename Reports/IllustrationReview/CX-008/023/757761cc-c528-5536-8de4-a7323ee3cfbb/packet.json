@@ -1,0 +1,91 @@
+{
+  "speciesId": "757761cc-c528-5536-8de4-a7323ee3cfbb",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:8968",
+    "inaturalist:photo:688732576"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nFontitrygon ukpam (Thorny freshwater stingray), 757761cc-c528-5536-8de4-a7323ee3cfbb. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living ray of the family Dasyatidae (stingrays). Reaches about 120 cm disc width.\n\nG — Biology\nAdult. Pincushion ray, rounded broad disc with small pointed snout, plain grey brown dorsum, subtle thorny texture down central back and tail base, rounded pelvic fins, small paired eyes and spiracles, black slender whip tail with low fold. Entire tail visible. No blue spots. flat. inferior mouth\nCompare against trace disc edge and spot map. Prevent short tail and added stings. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ndorsal, dorsal, head up, disc relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d8c9acecf73de3c28c56a289075b6cdc39334dfa687c1c569c4a8f68f997eecb",
+  "appearanceSHA256": "6af5651b519d39d336027a48b5d9ab6fcfc29d8b57d6332a9fe3ce546b27d114",
+  "identitySHA256": "e9f0df130c7934fea0d1478bc39973783459d00cece5af103af06a84e9dfe2ca",
+  "promptSHA256": "dbae10caf449efea0ea6fb5eeef03df6ca8a56ad86c5ff92563f4c4ce47564cb",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "missing_distribution: No ocean or FAO area is recorded."
+  ],
+  "group": "ray",
+  "variant": "adult",
+  "view": "dorsal",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ray"
+    },
+    "speciesId": "757761cc-c528-5536-8de4-a7323ee3cfbb",
+    "scientificName": "Fontitrygon ukpam",
+    "commonName": "Thorny freshwater stingray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:8968",
+      "inaturalist:photo:688732576"
+    ],
+    "priorHold": "Glare obscures thorns and tail end clipped. inaturalist:photo:688732576",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:153,1581",
+        "lineSHA256": "4f850194aa72f7ef1356c6e7e57fe9d93cabd96249894af326a0814eef183139"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:8968",
+        "lineSHA256": "d74c9996993eda096dcd3e3de5349eaf44d0468076e564a9f67d84f81188d84e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pincushion ray",
+        "lineSHA256": "1ad27557508e09f51bc76689716209c2794833728e1bf9af3de1daf802a8d7d3"
+      }
+    ],
+    "diagnostics": "Adult. Pincushion ray, rounded broad disc with small pointed snout, plain grey brown dorsum, subtle thorny texture down central back and tail base, rounded pelvic fins, small paired eyes and spiracles, black slender whip tail with low fold. Entire tail visible. No blue spots. flat. inferior mouth",
+    "reviewEvidence": "Archive supports rounded brown disc and rough tail base. Key 153 and article confirm thorny surface and round disc. FishBase 8968 and article resolve black tail and fold."
+  },
+  "photo": "archive/legacy-species-images/Images/757761cc-c528-5536-8de4-a7323ee3cfbb-inat-688732576.jpg",
+  "photoSHA256": "5c747c0f723de21cef340f4cbf50dac383a39e03032e1aba87f4bb7c1bb0a284"
+}

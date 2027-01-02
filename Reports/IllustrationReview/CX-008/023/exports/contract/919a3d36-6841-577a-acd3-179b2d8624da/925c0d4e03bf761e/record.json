@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "919a3d36-6841-577a-acd3-179b2d8624da",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "919a3d36-6841-577a-acd3-179b2d8624da",
+    "assetID": "illus:919a3d36-6841-577a-acd3-179b2d8624da:adult:dorsal",
+    "scientificName": "Pteroplatytrygon violacea",
+    "commonName": "Pelagic stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/native.png",
+    "nativeSHA256": "90db472f84f3e7eb57ea20a8829ee3d08155549cfd1206a15ab0d216edfca1d8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Short tail. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/generation.json",
+    "generationSHA256": "6e93aa27212955e72c6b0df060ffb8478c276119e89f434f0f4a277c7a54edca",
+    "origin": "Reports/IllustrationReview/CX-008/023/919a3d36-6841-577a-acd3-179b2d8624da/generation.json",
+    "originSHA256": "6e93aa27212955e72c6b0df060ffb8478c276119e89f434f0f4a277c7a54edca"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "925c0d4e03bf761e8bc3c7603d434e97714854531355454225e4e306c6f8d02f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      29,
+      1140,
+      1352
+    ],
+    "pad": 65
+  },
+  "width": 224,
+  "height": 256,
+  "path": "thumbnails/919a3d36-6841-577a-acd3-179b2d8624da-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 7796,
+  "format": "webp",
+  "sha256": "562f27557ec1fcd174a6b930e45a8ea8c75a3bcc87065f9817962eebd5724fcb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          10,
+          214,
+          242
+        ],
+        "margins": [
+          14,
+          10,
+          10,
+          14
+        ],
+        "occupancy": [
+          0.8928571428571429,
+          0.90625
+        ],
+        "centerOffset": [
+          2.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          12,
+          212,
+          241
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.875,
+          0.89453125
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          12,
+          212,
+          233
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          23
+        ],
+        "occupancy": [
+          0.875,
+          0.86328125
+        ],
+        "centerOffset": [
+          2.0,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 48,
+    "enclosedTransparent": 464,
+    "faint": 723,
+    "possibleMatte": 186
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.0933,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:56:07.543192+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0f82238b-860a-5687-818b-04960e2a24d7",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0f82238b-860a-5687-818b-04960e2a24d7",
+    "assetID": "illus:0f82238b-860a-5687-818b-04960e2a24d7:adult:lateral",
+    "scientificName": "Plectroglyphidodon fasciolatus",
+    "commonName": "Pacific gregory",
+    "master": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/native.png",
+    "nativeSHA256": "46be2308b96e911c8cca3422da779ddd4aa57a5faf8443eb43632d0e7ad85bcc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow dorsal extent, eye line and tight margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/generation.json",
+    "generationSHA256": "a6ed6063014cc04c5b711f342136172c1f51a742b74123a298caf6dc1150d141",
+    "origin": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/generation.json",
+    "originSHA256": "a6ed6063014cc04c5b711f342136172c1f51a742b74123a298caf6dc1150d141"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "edd5fff6432cb856a1ffc44c23d0e33349652cad6a19fab8e3f699dcccc789ba",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/0f82238b-860a-5687-818b-04960e2a24d7-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13392,
+  "format": "webp",
+  "sha256": "750dcc9779c3a597cdb9a996d6f00d07542731828d71551208ee0c5dceb66572",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          12,
+          242,
+          129
+        ],
+        "margins": [
+          15,
+          12,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          21,
+          14,
+          240,
+          126
+        ],
+        "margins": [
+          21,
+          14,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.85546875,
+          0.8
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          14,
+          239,
+          126
+        ],
+        "margins": [
+          21,
+          14,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 67,
+    "outsideLargest": 468,
+    "enclosedTransparent": 455,
+    "faint": 1136,
+    "possibleMatte": 597
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7225,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:48:39.232576+00:00"
+}

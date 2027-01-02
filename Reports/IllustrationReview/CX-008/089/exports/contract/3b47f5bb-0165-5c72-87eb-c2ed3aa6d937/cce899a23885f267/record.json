@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "assetID": "illus:3b47f5bb-0165-5c72-87eb-c2ed3aa6d937:adult:lateral",
+    "scientificName": "Aluterus monoceros",
+    "commonName": "Unicorn leatherjacket filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/native.png",
+    "nativeSHA256": "cbc51b728d254d54df7c2b87b07221cd7f0734638ba6ae576fc140e2c77b3a24",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Near pectoral missing. Revise."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/generation.json",
+    "generationSHA256": "9276fc8169b24a0eaedb26ed85cf3699d35461f2032d44f88e0b5e523b95ebb9",
+    "origin": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/generation.json",
+    "originSHA256": "9276fc8169b24a0eaedb26ed85cf3699d35461f2032d44f88e0b5e523b95ebb9"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cce899a23885f267e4acfcee041302abb0401ff82b6450544b3ac12437f967b2",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10564,
+  "format": "webp",
+  "sha256": "04db925fbff63229a4b5e8ab5f6127ac207a9d6fd778fd3b27c98abbf66dbce8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          15,
+          241,
+          125
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          17,
+          239,
+          123
+        ],
+        "margins": [
+          17,
+          17,
+          17,
+          17
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7571428571428571
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          18,
+          239,
+          122
+        ],
+        "margins": [
+          18,
+          18,
+          17,
+          18
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7428571428571429
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 27,
+    "enclosedTransparent": 504,
+    "faint": 661,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2003,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:57:48.407949+00:00"
+}

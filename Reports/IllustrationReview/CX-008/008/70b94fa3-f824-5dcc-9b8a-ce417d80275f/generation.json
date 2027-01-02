@@ -1,0 +1,104 @@
+{
+  "speciesId": "70b94fa3-f824-5dcc-9b8a-ce417d80275f",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5986",
+    "inaturalist:photo:329425200"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParupeneus barberinoides (Bicolor goatfish), 70b94fa3-f824-5dcc-9b8a-ce417d80275f. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Mullidae (goatfishes), recorded from the Indian and Pacific Oceans. Reaches about 30 cm total length. Recorded at depths of 1–100 m.\n\nG — Biology\nAdult. Bicolour goatfish with gently arched body and two distinct fine chin barbels, large dark eye. Front half dark chocolate to black, two thin oblique white stripes across upper head and anterior body. Abrupt transition to golden yellow rear half and forked yellow tail with a single small black spot high on side near boundary. Two separated dorsal fins, forward spiny then soft rear. Leave ample space around both barbels. oval. torpedo. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "76b0d751c3b8760f96993b117bb444d93323571f951ea54624f127acb85701ac",
+  "appearanceSHA256": "35fe3e55ff42540525e06c741561bf90ab7e30313d8788a84800934563816448",
+  "identitySHA256": "871ef1d559ffaa4eb0ed6d8a3c106327981ecb57462426de4fbb941196d9051e",
+  "promptSHA256": "83db225d4d597e5748f7f474147a8b720ccb39abe66c695e1dd2776d35a6eca9",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Juvenile: schooling."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "70b94fa3-f824-5dcc-9b8a-ce417d80275f",
+    "scientificName": "Parupeneus barberinoides",
+    "commonName": "Bicolor goatfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5986",
+      "inaturalist:photo:329425200"
+    ],
+    "priorHold": "Distant foreshortened fish. Confirm boundary between colour fields. inaturalist:photo:329425200",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:761",
+        "lineSHA256": "8abc0c1ad5cd9e33288f0550fcfe349936d54308a6f1c1024fc89bfc17205b4a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5986",
+        "lineSHA256": "8365e7dd1f8490fa5a92a59629b1fa7192524756f6931e3c59524ee5d3ea8152"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Parupeneus barberinoides",
+        "lineSHA256": "da3eaf7bb81da93b6987cad2fb41df153e32910ac362cf1f5ad19eac6ebb9215"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:329425200",
+        "lineSHA256": "f79e770e8ee6a7b01a4836a5ebb8a0171f10b213fe299cb719165d58e248f343"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Parupeneus barberinoides, it:Parupeneus barberinoides",
+        "lineSHA256": "af185376fa6ff173b717f5767d2f6107e813cb2c2b01ec94f17deb368027d822"
+      }
+    ],
+    "diagnostics": "Adult. Bicolour goatfish with gently arched body and two distinct fine chin barbels, large dark eye. Front half dark chocolate to black, two thin oblique white stripes across upper head and anterior body. Abrupt transition to golden yellow rear half and forked yellow tail with a single small black spot high on side near boundary. Two separated dorsal fins, forward spiny then soft rear. Leave ample space around both barbels. oval. torpedo. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays",
+    "reviewEvidence": "Photo shows dark forebody, pale streaks and yellow rear. Supplemental observations support two white lines, dark head and single high flank spot. Confirm location of colour boundary and spot."
+  },
+  "photo": "archive/legacy-species-images/Images/70b94fa3-f824-5dcc-9b8a-ce417d80275f-inat-329425200.jpg",
+  "photoSHA256": "3b921749725d7817b7d72a3762f025e578983a48dc8e6fe0c118bf5b8632b2d0",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/008/70b94fa3-f824-5dcc-9b8a-ce417d80275f/native.png",
+    "sha256": "6dcd4bc576911e682bd4aa24df4c6a04483f11528f2ad49530997ab69f2de329"
+  }
+}

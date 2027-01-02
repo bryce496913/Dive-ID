@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "30310b45-853e-58d8-b2bc-a122cfa1ca6b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "30310b45-853e-58d8-b2bc-a122cfa1ca6b",
+    "assetID": "illus:30310b45-853e-58d8-b2bc-a122cfa1ca6b:adult:lateral",
+    "scientificName": "Scolopsis temporalis",
+    "commonName": "Bald-spot monocle bream",
+    "master": "Reports/IllustrationReview/CX-008/010/30310b45-853e-58d8-b2bc-a122cfa1ca6b/native.png",
+    "nativeSHA256": "ed8788b843fed68c36eef8534f0ed7ba38f2da79f64731b173481958f6a86fdc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check head lines, tail pigment and dorsal markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/30310b45-853e-58d8-b2bc-a122cfa1ca6b/generation.json",
+    "generationSHA256": "0a8c1a43f392efbbc87af5585f1114e8192660a34979e729f295c61745f75cf3",
+    "origin": "Reports/IllustrationReview/CX-008/010/30310b45-853e-58d8-b2bc-a122cfa1ca6b/generation.json",
+    "originSHA256": "0a8c1a43f392efbbc87af5585f1114e8192660a34979e729f295c61745f75cf3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "20a14b4cd9392285538986e43c150b31d1122a667da36a23c3d17dc1cce3ae64",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/30310b45-853e-58d8-b2bc-a122cfa1ca6b-illus-adult-lateral-r1.webp",
+  "bytes": 125176,
+  "format": "webp",
+  "sha256": "840b23a021d6516c04ce1a72aa48c462229d19affcc9f920a7f4beec61d40e1a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          979,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          61,
+          977,
+          508
+        ],
+        "margins": [
+          71,
+          61,
+          47,
+          54
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7953736654804271
+        ],
+        "centerOffset": [
+          12.0,
+          3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          62,
+          975,
+          507
+        ],
+        "margins": [
+          72,
+          62,
+          49,
+          55
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.791814946619217
+        ],
+        "centerOffset": [
+          11.5,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 140,
+    "outsideLargest": 600,
+    "enclosedTransparent": 2116,
+    "faint": 6929,
+    "possibleMatte": 3691
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4167,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:28:14.655858+00:00"
+}

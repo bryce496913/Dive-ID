@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ee1e1a26-f633-5278-8c41-68473dcaa011",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ee1e1a26-f633-5278-8c41-68473dcaa011",
+    "assetID": "illus:ee1e1a26-f633-5278-8c41-68473dcaa011:adult:lateral",
+    "scientificName": "Fibramia lateralis",
+    "commonName": "Humpback cardinal",
+    "master": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/native.png",
+    "nativeSHA256": "c111ca2a5b632b1bd5c84fea7ed235031d5405f3d6b7c2fbdddb24768169dcde",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dorsal pigment coverage, number of spines and tail spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/generation.json",
+    "generationSHA256": "8d054b457c845e627ef359ac3159cde8187a47b244fdd3f69aff642c372edc06",
+    "origin": "Reports/IllustrationReview/CX-008/003/ee1e1a26-f633-5278-8c41-68473dcaa011/generation.json",
+    "originSHA256": "8d054b457c845e627ef359ac3159cde8187a47b244fdd3f69aff642c372edc06"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b1416f3d9c2f06d0a1b583cea52b0b68ebb713483893b8d2548cd4c291674cc7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1774,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/ee1e1a26-f633-5278-8c41-68473dcaa011-illus-adult-lateral-r1.webp",
+  "bytes": 129612,
+  "format": "webp",
+  "sha256": "2dc37fcc6790274c287b390848678cd3f2831598711e4dd3691d2824447abd3b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          86,
+          54,
+          956,
+          502
+        ],
+        "margins": [
+          86,
+          54,
+          68,
+          56
+        ],
+        "occupancy": [
+          0.849609375,
+          0.8028673835125448
+        ],
+        "centerOffset": [
+          9.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          86,
+          55,
+          955,
+          502
+        ],
+        "margins": [
+          86,
+          55,
+          69,
+          56
+        ],
+        "occupancy": [
+          0.8486328125,
+          0.8010752688172043
+        ],
+        "centerOffset": [
+          8.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 549,
+    "outsideLargest": 2383,
+    "enclosedTransparent": 2258,
+    "faint": 11524,
+    "possibleMatte": 8071
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0317,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:25:02.170583+00:00"
+}

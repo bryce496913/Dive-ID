@@ -1,0 +1,85 @@
+{
+  "speciesId": "96013223-6792-5aa5-9067-af1ca7bea345",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6524",
+    "inaturalist:photo:266725881"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nOstorhinchus endekataenia (Candystripe cardinalfish), 96013223-6792-5aa5-9067-af1ca7bea345. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Apogonidae (cardinalfishes), recorded from the Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 25–30 m.\n\nG — Biology\nAdult. Elongate compressed white cardinalfish. Exactly six narrow straight reddish brown longitudinal stripes along visible side with white interspaces. Large dark eye, terminal mouth, one discrete black spot at caudal base. Two distinct triangular dorsal fins, small clear pectoral and translucent forked tail. compressed. elongated. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Five lines is incorrect. Space six distinct thin rust brown stripes closely: three ABOVE the eye level stripe along the upper flank, one from eye to black spot, then two below along lower flank. Six brown lines separated by five white gaps.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "496aa5463f4e44704798f17417edce71eb7334b53a0e3cc35d631bf562e71b5d",
+  "appearanceSHA256": "165b54274062d1d7e5eba755e1adc8ac6cf7ed8599bde46fba4a6ef72841d3f7",
+  "identitySHA256": "927077cd502e30883fd9ef38611816c5f2dd5c07e002e013f6d3fb0d9a4aacd5",
+  "promptSHA256": "9df5ecfbe29cb2aa92cc6a6befde33b488784243c1b4713262b5c6ba8d1749dc",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "updated_scientific_name: First listed as Apogon endekataenia."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "96013223-6792-5aa5-9067-af1ca7bea345",
+    "scientificName": "Ostorhinchus endekataenia",
+    "commonName": "Candystripe cardinalfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6524",
+      "inaturalist:photo:266725881"
+    ],
+    "priorHold": "Urchin spines hide body and stripes. inaturalist:photo:266725881",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6524",
+        "lineSHA256": "7711b55ad013a9d0316b459c8ead6adabbe5a96c9cf7c94d54692ee3ebe790a4"
+      }
+    ],
+    "diagnostics": "Adult. Elongate compressed white cardinalfish. Exactly six narrow straight reddish brown longitudinal stripes along visible side with white interspaces. Large dark eye, terminal mouth, one discrete black spot at caudal base. Two distinct triangular dorsal fins, small clear pectoral and translucent forked tail. compressed. elongated. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 2 spines, 8 soft rays",
+    "reviewEvidence": "Archive fish over urchin shows narrow reddish lines on pale elongated body. FishBase 6524 resolves six red brown stripes and single black tail base spot. Check stripe alignment and spot scale.",
+    "correction": "Revision 2. Five lines is incorrect. Space six distinct thin rust brown stripes closely: three ABOVE the eye level stripe along the upper flank, one from eye to black spot, then two below along lower flank. Six brown lines separated by five white gaps."
+  },
+  "photo": "archive/legacy-species-images/Images/96013223-6792-5aa5-9067-af1ca7bea345-inat-266725881.jpg",
+  "photoSHA256": "f2a98d19ec23117fa879f9d9fcf301ddcc70891d10cf400bc700bae7042812a8",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/r2/native.png",
+    "sha256": "8298a4b85779119424251ea7de18e82537c046dbe515fcb2c8b185c182e8f041"
+  }
+}

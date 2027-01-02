@@ -1,0 +1,185 @@
+{
+  "id": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "29dcda3e17bad2f85f2b59d36b6786387577744f6d5a47dba3ed39852433c081",
+      "usage": "standard candidate",
+      "processingID": "dc4e4f71914976bd12b77dca4798e1e86dc8df0d3edd1b54b3c15e28d1731f93",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/089/exports/contract/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/dc4e4f71914976bd/display/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-illus-adult-lateral-r2.webp",
+      "bytes": 84846,
+      "size": [
+        1024,
+        470
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "ce348778feccafa102975a018d0dfda627d0fb45bea427ddd7c0a6885e691f8f",
+      "usage": "standard candidate",
+      "processingID": "c7cfd4265ab0b351804664c037ffd9d3151822061efd085b1bb9acc78fe0cebd",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/089/exports/contract/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/c7cfd4265ab0b351/thumbnails/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-illus-adult-lateral-r2-thumb.webp",
+      "bytes": 8616,
+      "size": [
+        256,
+        118
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+      "variant": "adult",
+      "group": "trigger",
+      "view": "lateral",
+      "revision": 2,
+      "id": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+      "assetID": "illus:3b47f5bb-0165-5c72-87eb-c2ed3aa6d937:adult:lateral",
+      "scientificName": "Aluterus monoceros",
+      "commonName": "Unicorn leatherjacket filefish",
+      "master": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/native.png",
+      "nativeSHA256": "c3f1fb6dcca0a7842615e29508c774d20ec09f59f716e2e3a59716f242364f0d",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Pectoral restored. Check spine base and spots."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+      "generationSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566",
+      "origin": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/generation.json",
+      "originSHA256": "c7c70c7adac50bf04143d05916a85d2634fa1cfe872b259b4f5a556cfb51a566"
+    },
+    "size": [
+      1983,
+      793
+    ],
+    "bytes": 1955576,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1956,
+            793
+          ],
+          "margins": [
+            0,
+            0,
+            27,
+            0
+          ],
+          "occupancy": [
+            0.9863842662632375,
+            1.0
+          ],
+          "centerOffset": [
+            -13.5,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            50,
+            52,
+            1947,
+            708
+          ],
+          "margins": [
+            50,
+            52,
+            36,
+            85
+          ],
+          "occupancy": [
+            0.956631366616238,
+            0.8272383354350568
+          ],
+          "centerOffset": [
+            7.0,
+            -16.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            51,
+            55,
+            1945,
+            706
+          ],
+          "margins": [
+            51,
+            55,
+            38,
+            87
+          ],
+          "occupancy": [
+            0.9551185073121533,
+            0.8209331651954602
+          ],
+          "centerOffset": [
+            6.5,
+            -16.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 94,
+      "opaqueEdge": 0,
+      "components": 544,
+      "outsideLargest": 1728,
+      "enclosedTransparent": 2812,
+      "faint": 26569,
+      "possibleMatte": 13116
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "089",
+  "processed": "2026-12-31",
+  "scientificReview": "Pectoral restored. Check spine base and spots.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "revision": 2,
+    "text": "Grey spotted filefish with a slender spine and squared brown tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "c3f1fb6dcca0a7842615e29508c774d20ec09f59f716e2e3a59716f242364f0d",
+    "hashes": [
+      "29dcda3e17bad2f85f2b59d36b6786387577744f6d5a47dba3ed39852433c081",
+      "ce348778feccafa102975a018d0dfda627d0fb45bea427ddd7c0a6885e691f8f"
+    ]
+  }
+}

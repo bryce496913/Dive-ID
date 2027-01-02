@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f9c45dab-6de4-559b-a491-d6344f587513",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f9c45dab-6de4-559b-a491-d6344f587513",
+    "assetID": "illus:f9c45dab-6de4-559b-a491-d6344f587513:adult:lateral",
+    "scientificName": "Pseudocheilinus octotaenia",
+    "commonName": "Eight-lined wrasse",
+    "master": "Reports/IllustrationReview/CX-008/043/f9c45dab-6de4-559b-a491-d6344f587513/r2/native.png",
+    "nativeSHA256": "88ac24e3a45854148435f325c7921c8c31cbca4fe1a9aaa83f645eccd8749ad4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Seven stripes persist. Correct flank count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/f9c45dab-6de4-559b-a491-d6344f587513/r2/generation.json",
+    "generationSHA256": "49cc51e4433af216b0b8653c0bece75dbb4a3ea25eecdcc414cd3ef09c1bfce3",
+    "origin": "Reports/IllustrationReview/CX-008/043/f9c45dab-6de4-559b-a491-d6344f587513/r2/generation.json",
+    "originSHA256": "49cc51e4433af216b0b8653c0bece75dbb4a3ea25eecdcc414cd3ef09c1bfce3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d02858046ba6de7356f5c406d273c068732b310fb0b302144ce86e7fce354ec1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      22,
+      1742,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/f9c45dab-6de4-559b-a491-d6344f587513-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12808,
+  "format": "webp",
+  "sha256": "795e4f0277f5fd6441f7c60e97b47611ff340138df456e5fcf873f8c5b33130e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          21,
+          243,
+          124
+        ],
+        "margins": [
+          14,
+          21,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7357142857142858
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          23,
+          241,
+          113
+        ],
+        "margins": [
+          16,
+          23,
+          15,
+          27
+        ],
+        "occupancy": [
+          0.87890625,
+          0.6428571428571429
+        ],
+        "centerOffset": [
+          0.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          24,
+          241,
+          113
+        ],
+        "margins": [
+          17,
+          24,
+          15,
+          27
+        ],
+        "occupancy": [
+          0.875,
+          0.6357142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 10,
+    "enclosedTransparent": 451,
+    "faint": 595,
+    "possibleMatte": 86
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.5063,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:19:42.813755+00:00"
+}

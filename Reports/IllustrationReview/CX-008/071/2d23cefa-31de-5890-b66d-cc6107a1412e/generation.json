@@ -1,0 +1,90 @@
+{
+  "speciesId": "2d23cefa-31de-5890-b66d-cc6107a1412e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:58585",
+    "inaturalist:photo:217076"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nStonogobiops yasha (Orange-striped shrimpgoby), 2d23cefa-31de-5890-b66d-cc6107a1412e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living fish of the family Gobiidae (gobies), recorded from the Pacific Ocean. Recorded at depths of 15–40 m.\n\nG — Biology\nAdult. Delicate very slender shrimp goby. White body with three broad orange-red longitudinal stripes tapering toward caudal peduncle, broken orange streaks on white cheeks. High red-orange iris. Slightly upturned mouth. Exceptionally long thin white pennant extending back from first dorsal with small black dorsal mark. Separate translucent second dorsal. Pale yellow translucent pectoral and pelvic fins. Rounded translucent caudal. Leave generous border around entire pennant. elongated. flat. superior mouth. Dorsal fin: 7 spines, 10–12 soft rays. Anal fin: 1 spines, 10–11 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "c046642285b28b01b84c5f7e1ff66980aa1159fbc592384bb2d7b0248c587ed5",
+  "appearanceSHA256": "1cc4cd6f63c977de83d7d2509914c5e5f47f66b1f65322251c6013dc813cb98a",
+  "identitySHA256": "bdac59150ee93c6040315e7398b140cc9b0a0d96b811f797f45e7a20ce738ba5",
+  "promptSHA256": "3242b0dbd594dc0e751f4d15ddde72ef48efb91a61876d67fb799c335ae9bd52",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "missing_size: No maximum size is recorded."
+  ],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "2d23cefa-31de-5890-b66d-cc6107a1412e",
+    "scientificName": "Stonogobiops yasha",
+    "commonName": "Orange-striped shrimpgoby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:58585",
+      "inaturalist:photo:217076"
+    ],
+    "priorHold": "Burrow hides posterior stripe endpoints and caudal. inaturalist:photo:217076",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:58585",
+        "lineSHA256": "03dcfaa0efa2955a20c379bd4ab292d3d9704bdd9d7a4ade524e5d772f276863"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Stonogobiops yasha",
+        "lineSHA256": "4a3566082e787e6de84e071f4f13bd4e8b2f082c025cd784353f5af851986eb0"
+      }
+    ],
+    "diagnostics": "Adult. Delicate very slender shrimp goby. White body with three broad orange-red longitudinal stripes tapering toward caudal peduncle, broken orange streaks on white cheeks. High red-orange iris. Slightly upturned mouth. Exceptionally long thin white pennant extending back from first dorsal with small black dorsal mark. Separate translucent second dorsal. Pale yellow translucent pectoral and pelvic fins. Rounded translucent caudal. Leave generous border around entire pennant. elongated. flat. superior mouth. Dorsal fin: 7 spines, 10–12 soft rays. Anal fin: 1 spines, 10–11 soft rays",
+    "reviewEvidence": "Archive 217076 confirms extended white ray and yellowish fins. FishBase 58585 supplies three orange stripes, dorsal black mark and rounded tail hidden in burrow. Check rear stripe termination and mark position."
+  },
+  "photo": "archive/legacy-species-images/Images/2d23cefa-31de-5890-b66d-cc6107a1412e-inat-217076.jpg",
+  "photoSHA256": "01012a499cb57b41d0d9ab2924c6aab62ef2dcbc428a590b18f3a7f11af414f3",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/071/2d23cefa-31de-5890-b66d-cc6107a1412e/native.png",
+    "sha256": "24bf2a38631b4e9cdb69ef1b9a1bef1e6fda0981fc83a2d849cec59fdef718cb"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2e1414f4-8212-5769-a0d3-ceb248426682",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2e1414f4-8212-5769-a0d3-ceb248426682",
+    "assetID": "illus:2e1414f4-8212-5769-a0d3-ceb248426682:adult:lateral",
+    "scientificName": "Plectroglyphidodon phoenixensis",
+    "commonName": "Phoenix devil",
+    "master": "Reports/IllustrationReview/CX-008/017/2e1414f4-8212-5769-a0d3-ceb248426682/native.png",
+    "nativeSHA256": "4b47a05522794a29a9a7f7f20eee72d05b27cd5cc89a7daaad7efcc07533a10b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review spot location, fork depth and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/2e1414f4-8212-5769-a0d3-ceb248426682/generation.json",
+    "generationSHA256": "e1f5f061ead63b1bdaaa0f6de79f2a01ccd2e607a2f0d82f6fe86609b2b2050d",
+    "origin": "Reports/IllustrationReview/CX-008/017/2e1414f4-8212-5769-a0d3-ceb248426682/generation.json",
+    "originSHA256": "e1f5f061ead63b1bdaaa0f6de79f2a01ccd2e607a2f0d82f6fe86609b2b2050d"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "540d7c73386c383205f537e3dffce882482297f4648933745de3f8e7dcbd3f1f",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 714,
+  "path": "display/2e1414f4-8212-5769-a0d3-ceb248426682-illus-adult-lateral-r1.webp",
+  "bytes": 139658,
+  "format": "webp",
+  "sha256": "66a4623a93f075ad00ab7e26c2446b9dc682b2690ab4362bc4f037605628f5f8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          668
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8711484593837535
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          108,
+          99,
+          930,
+          627
+        ],
+        "margins": [
+          108,
+          99,
+          94,
+          87
+        ],
+        "occupancy": [
+          0.802734375,
+          0.7394957983193278
+        ],
+        "centerOffset": [
+          7.0,
+          6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          108,
+          100,
+          928,
+          626
+        ],
+        "margins": [
+          108,
+          100,
+          96,
+          88
+        ],
+        "occupancy": [
+          0.80078125,
+          0.7366946778711485
+        ],
+        "centerOffset": [
+          6.0,
+          6.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1421,
+    "outsideLargest": 20670,
+    "enclosedTransparent": 5173,
+    "faint": 35578,
+    "possibleMatte": 31276
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9051,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T19:42:12.434480+00:00"
+}

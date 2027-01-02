@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "d811ccfb-6320-57b3-bea1-b39289758668",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "d811ccfb-6320-57b3-bea1-b39289758668",
+    "assetID": "illus:d811ccfb-6320-57b3-bea1-b39289758668:adult:lateral",
+    "scientificName": "Balistapus undulatus",
+    "commonName": "Orange-lined triggerfish",
+    "master": "Reports/IllustrationReview/CX-008/077/d811ccfb-6320-57b3-bea1-b39289758668/native.png",
+    "nativeSHA256": "85b1aefe24cafae35f725237881155c6816aa8390173262b6f12432151f932f6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "White area at tail and indistinct spines need revision."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/077/d811ccfb-6320-57b3-bea1-b39289758668/generation.json",
+    "generationSHA256": "e0c69b62dedec29209bd21ca14e944ec923c38e476d2aaf0cb80bbd5b3a927ba",
+    "origin": "Reports/IllustrationReview/CX-008/077/d811ccfb-6320-57b3-bea1-b39289758668/generation.json",
+    "originSHA256": "e0c69b62dedec29209bd21ca14e944ec923c38e476d2aaf0cb80bbd5b3a927ba"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "518ccc2f134e105b718dda75a75468c5db6837bb80ad0b201943c8583cf8d510",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      25,
+      8,
+      1750,
+      875
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/d811ccfb-6320-57b3-bea1-b39289758668-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14596,
+  "format": "webp",
+  "sha256": "83b9daf64f1d2083962d2be8fef7f1bd2e3bb191d6f9ae79ac1d0d5499575586",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          10,
+          246,
+          130
+        ],
+        "margins": [
+          11,
+          10,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          13,
+          12,
+          244,
+          128
+        ],
+        "margins": [
+          13,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          14,
+          12,
+          243,
+          127
+        ],
+        "margins": [
+          14,
+          12,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 10,
+    "outsideLargest": 44,
+    "enclosedTransparent": 444,
+    "faint": 686,
+    "possibleMatte": 120
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 8.3224,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:39:15.336391+00:00"
+}

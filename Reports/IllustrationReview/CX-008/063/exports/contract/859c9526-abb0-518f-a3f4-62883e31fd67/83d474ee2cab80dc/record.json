@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "859c9526-abb0-518f-a3f4-62883e31fd67",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "859c9526-abb0-518f-a3f4-62883e31fd67",
+    "assetID": "illus:859c9526-abb0-518f-a3f4-62883e31fd67:adult:lateral",
+    "scientificName": "Amblyeleotris gymnocephala",
+    "commonName": "Masked shrimpgoby",
+    "master": "Reports/IllustrationReview/CX-008/063/859c9526-abb0-518f-a3f4-62883e31fd67/native.png",
+    "nativeSHA256": "f33a889a2a57e304a1b87f162582e4e6027036d9cc65b60f03c4326bf5aed094",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review first dorsal count, tail margin and bar spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/063/859c9526-abb0-518f-a3f4-62883e31fd67/generation.json",
+    "generationSHA256": "bed1bfc5fe3546a8ce00863209a848f778f773b9ca9cc4a79732830de3e814ad",
+    "origin": "Reports/IllustrationReview/CX-008/063/859c9526-abb0-518f-a3f4-62883e31fd67/generation.json",
+    "originSHA256": "bed1bfc5fe3546a8ce00863209a848f778f773b9ca9cc4a79732830de3e814ad"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "83d474ee2cab80dc6e2a5d9400735bbbcdd913cf3704eab4ed25c5637dd734b6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      31,
+      0,
+      2146,
+      710
+    ],
+    "pad": 105
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/859c9526-abb0-518f-a3f4-62883e31fd67-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9734,
+  "format": "webp",
+  "sha256": "673d6a92a3e0f5223f50d6747ed56737f251b9da6f9c97bd006180581196621a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          12,
+          246,
+          90
+        ],
+        "margins": [
+          10,
+          12,
+          10,
+          11
+        ],
+        "occupancy": [
+          0.921875,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          14,
+          244,
+          88
+        ],
+        "margins": [
+          12,
+          14,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.90625,
+          0.7326732673267327
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          17,
+          243,
+          88
+        ],
+        "margins": [
+          12,
+          17,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7029702970297029
+        ],
+        "centerOffset": [
+          -0.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 12,
+    "enclosedTransparent": 413,
+    "faint": 614,
+    "possibleMatte": 194
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3469,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T03:00:40.365622+00:00"
+}

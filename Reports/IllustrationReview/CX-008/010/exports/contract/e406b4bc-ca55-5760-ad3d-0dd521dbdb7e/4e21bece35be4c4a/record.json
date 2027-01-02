@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "e406b4bc-ca55-5760-ad3d-0dd521dbdb7e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "e406b4bc-ca55-5760-ad3d-0dd521dbdb7e",
+    "assetID": "illus:e406b4bc-ca55-5760-ad3d-0dd521dbdb7e:adult:lateral",
+    "scientificName": "Scolopsis vosmeri",
+    "commonName": "Vosmaer's monocle bream",
+    "master": "Reports/IllustrationReview/CX-008/010/e406b4bc-ca55-5760-ad3d-0dd521dbdb7e/native.png",
+    "nativeSHA256": "8386daa2fb1ca0eae04990d59831addd16f21f2e06cec535ecb564ad35a1cd7f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check black spot visibility, tail base, dorsal margin and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/e406b4bc-ca55-5760-ad3d-0dd521dbdb7e/generation.json",
+    "generationSHA256": "bb79c7b7d689234f73810bae93719f01f2cb86f881ac4dc282a46a688a39f05f",
+    "origin": "Reports/IllustrationReview/CX-008/010/e406b4bc-ca55-5760-ad3d-0dd521dbdb7e/generation.json",
+    "originSHA256": "bb79c7b7d689234f73810bae93719f01f2cb86f881ac4dc282a46a688a39f05f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4e21bece35be4c4ad56fa4aec79a319f3f0a617eb743d7f3d74578d524747a5e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 563,
+  "path": "display/e406b4bc-ca55-5760-ad3d-0dd521dbdb7e-illus-adult-lateral-r1.webp",
+  "bytes": 134624,
+  "format": "webp",
+  "sha256": "7a318d17f27d2d11298e19bc3efc4e01694c96f06debce1e0672a0bca55bb3e5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          975,
+          517
+        ],
+        "margins": [
+          46,
+          46,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8365896980461812
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          69,
+          54,
+          973,
+          508
+        ],
+        "margins": [
+          69,
+          54,
+          51,
+          55
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8063943161634103
+        ],
+        "centerOffset": [
+          9.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          70,
+          55,
+          972,
+          507
+        ],
+        "margins": [
+          70,
+          55,
+          52,
+          56
+        ],
+        "occupancy": [
+          0.880859375,
+          0.8028419182948491
+        ],
+        "centerOffset": [
+          9.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 548,
+    "outsideLargest": 3163,
+    "enclosedTransparent": 2073,
+    "faint": 9987,
+    "possibleMatte": 5036
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3905,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:06:55.050804+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0",
+    "assetID": "illus:7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0:adult:lateral",
+    "scientificName": "Paracheilinus rubricaudalis",
+    "commonName": "Redtail flasherwrasse",
+    "master": "Reports/IllustrationReview/CX-008/043/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0/native.png",
+    "nativeSHA256": "4e57083431f5f3f0a5bd1efc4dd7cd070c0628ec128396c4dceadcc6aba51d43",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check position of filament, fin dimensions and stripe widths."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/043/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0/generation.json",
+    "generationSHA256": "6b371ed071dcf9b271bb300f7f7bd94b5acd288032551c3019858cf242b43a22",
+    "origin": "Reports/IllustrationReview/CX-008/043/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0/generation.json",
+    "originSHA256": "6b371ed071dcf9b271bb300f7f7bd94b5acd288032551c3019858cf242b43a22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8557c4abb737f8041ac4c9673bfabeac01cbb99126d2d5a94069dad646e0fbdc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/7f1321ee-4e32-5f2d-bfbb-5ba0f127a4e0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12232,
+  "format": "webp",
+  "sha256": "62cb0f88b7b808c5ecac6133a6694dc49ee29a808e11069c8e4caba0c2902ddb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          14,
+          245,
+          118
+        ],
+        "margins": [
+          15,
+          14,
+          11,
+          21
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7482014388489209
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          16,
+          243,
+          116
+        ],
+        "margins": [
+          17,
+          16,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7194244604316546
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          17,
+          242,
+          115
+        ],
+        "margins": [
+          18,
+          17,
+          14,
+          24
+        ],
+        "occupancy": [
+          0.875,
+          0.7050359712230215
+        ],
+        "centerOffset": [
+          2.0,
+          -3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 30,
+    "enclosedTransparent": 494,
+    "faint": 695,
+    "possibleMatte": 101
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 9.5787,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:21:38.346642+00:00"
+}

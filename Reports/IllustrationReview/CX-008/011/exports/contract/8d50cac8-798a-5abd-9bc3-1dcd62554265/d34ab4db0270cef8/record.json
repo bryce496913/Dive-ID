@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8d50cac8-798a-5abd-9bc3-1dcd62554265",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8d50cac8-798a-5abd-9bc3-1dcd62554265",
+    "assetID": "illus:8d50cac8-798a-5abd-9bc3-1dcd62554265:adult:lateral",
+    "scientificName": "Amphiprion akallopisos",
+    "commonName": "Skunk clownfish",
+    "master": "Reports/IllustrationReview/CX-008/011/8d50cac8-798a-5abd-9bc3-1dcd62554265/native.png",
+    "nativeSHA256": "5ccd513696a0f95e96a96d42f251ec41c61e3cc26a8a2ee770f6a04a4ce191e7",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check snout stripe origin, orange saturation and pale fin contrast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/8d50cac8-798a-5abd-9bc3-1dcd62554265/generation.json",
+    "generationSHA256": "c7e5203377991a16fd547745e3202bba3fb064e90ecb75d8f03fc43a031bc2df",
+    "origin": "Reports/IllustrationReview/CX-008/011/8d50cac8-798a-5abd-9bc3-1dcd62554265/generation.json",
+    "originSHA256": "c7e5203377991a16fd547745e3202bba3fb064e90ecb75d8f03fc43a031bc2df"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d34ab4db0270cef8b9898bf522c8be317bc438a12f7ff3ea5a60e635fbceb513",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/8d50cac8-798a-5abd-9bc3-1dcd62554265-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9654,
+  "format": "webp",
+  "sha256": "8194c6ac082a2980bd10989f617a0509acd1e781e3e5159788919858f0e2c79e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          17,
+          242,
+          124
+        ],
+        "margins": [
+          16,
+          17,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7753623188405797
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          19,
+          240,
+          121
+        ],
+        "margins": [
+          18,
+          19,
+          16,
+          17
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7391304347826086
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          20,
+          239,
+          121
+        ],
+        "margins": [
+          18,
+          20,
+          17,
+          17
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7318840579710145
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 8,
+    "enclosedTransparent": 448,
+    "faint": 581,
+    "possibleMatte": 182
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8129,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:32:36.806808+00:00"
+}

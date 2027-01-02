@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8a54b591-da84-5c46-b970-28fe3caf4962",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8a54b591-da84-5c46-b970-28fe3caf4962",
+    "assetID": "illus:8a54b591-da84-5c46-b970-28fe3caf4962:adult:lateral",
+    "scientificName": "Oxycheilinus digramma",
+    "commonName": "Cheeklined wrasse",
+    "master": "Reports/IllustrationReview/CX-008/042/8a54b591-da84-5c46-b970-28fe3caf4962/native.png",
+    "nativeSHA256": "7c615c9ec196d7a927af65f8550bd6fa776103ce88b8f7dde03a376985741ba0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review saturation, cheek line count and snout length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/042/8a54b591-da84-5c46-b970-28fe3caf4962/generation.json",
+    "generationSHA256": "18cbba8d3deca25a1b4ef1058a2ced32eff7c4d2e7700c76dceb921863cdb8a0",
+    "origin": "Reports/IllustrationReview/CX-008/042/8a54b591-da84-5c46-b970-28fe3caf4962/generation.json",
+    "originSHA256": "18cbba8d3deca25a1b4ef1058a2ced32eff7c4d2e7700c76dceb921863cdb8a0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d129074cb54403177bacc6f600fd5711dc130d997726f425b9745a45a365d112",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1771,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 559,
+  "path": "display/8a54b591-da84-5c46-b970-28fe3caf4962-illus-adult-lateral-r1.webp",
+  "bytes": 129724,
+  "format": "webp",
+  "sha256": "9e6c2140c658328fa026aaa65a688bb74264207a5b8f9256531ef81db434992c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          513
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8354203935599285
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          62,
+          84,
+          962,
+          476
+        ],
+        "margins": [
+          62,
+          84,
+          62,
+          83
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7012522361359571
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          85,
+          961,
+          475
+        ],
+        "margins": [
+          63,
+          85,
+          63,
+          84
+        ],
+        "occupancy": [
+          0.876953125,
+          0.6976744186046512
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 177,
+    "outsideLargest": 1252,
+    "enclosedTransparent": 1907,
+    "faint": 6145,
+    "possibleMatte": 1866
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1834,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:44:42.848860+00:00"
+}

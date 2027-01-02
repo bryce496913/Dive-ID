@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "86eee499-ef64-5b30-b15a-41f4b80eb4f5",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "86eee499-ef64-5b30-b15a-41f4b80eb4f5",
+    "assetID": "illus:86eee499-ef64-5b30-b15a-41f4b80eb4f5:adult:lateral",
+    "scientificName": "Bodianus rufus",
+    "commonName": "Spanish hogfish",
+    "master": "Reports/IllustrationReview/CX-008/037/86eee499-ef64-5b30-b15a-41f4b80eb4f5/native.png",
+    "nativeSHA256": "448772c8774c70f92e5e10e495d6f1d7129d3fa4b492713edbb4583942ad7149",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review diagonal transition and lower fin tone."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/037/86eee499-ef64-5b30-b15a-41f4b80eb4f5/generation.json",
+    "generationSHA256": "5c86ab4b41c372f1933142863edd845263b743080a111ed91dded2e8145237eb",
+    "origin": "Reports/IllustrationReview/CX-008/037/86eee499-ef64-5b30-b15a-41f4b80eb4f5/generation.json",
+    "originSHA256": "5c86ab4b41c372f1933142863edd845263b743080a111ed91dded2e8145237eb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3f6134909511d2f930c0280299ffbcb8a2dc6b3e95fea300afbe3f2917646622",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/86eee499-ef64-5b30-b15a-41f4b80eb4f5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11912,
+  "format": "webp",
+  "sha256": "120337c37a5f20cba5ebe837132e1514a34cce9cca21fb358301786373e71f06",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          12,
+          239,
+          126
+        ],
+        "margins": [
+          14,
+          12,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          -1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          17,
+          237,
+          122
+        ],
+        "margins": [
+          19,
+          17,
+          19,
+          16
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7608695652173914
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          18,
+          236,
+          120
+        ],
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ],
+        "occupancy": [
+          0.84375,
+          0.7391304347826086
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 360,
+    "enclosedTransparent": 445,
+    "faint": 1001,
+    "possibleMatte": 418
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7119,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:39:12.399310+00:00"
+}

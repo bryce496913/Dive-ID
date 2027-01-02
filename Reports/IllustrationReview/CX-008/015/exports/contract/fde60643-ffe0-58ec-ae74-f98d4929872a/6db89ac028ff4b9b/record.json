@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fde60643-ffe0-58ec-ae74-f98d4929872a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fde60643-ffe0-58ec-ae74-f98d4929872a",
+    "assetID": "illus:fde60643-ffe0-58ec-ae74-f98d4929872a:adult:lateral",
+    "scientificName": "Dascyllus reticulatus",
+    "commonName": "Reticulate dascyllus",
+    "master": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/native.png",
+    "nativeSHA256": "0036162c1048cbd3991299e3f995677bfa2728c96085968909af298e5442ae07",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail fork depth and rear bar intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/generation.json",
+    "generationSHA256": "8f7ac7724e4252d5fb1cbfe585e0e4a607f35ff19f6cab0dabb4470b1af61524",
+    "origin": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/generation.json",
+    "originSHA256": "8f7ac7724e4252d5fb1cbfe585e0e4a607f35ff19f6cab0dabb4470b1af61524"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6db89ac028ff4b9b9a89da469f93620a3e4cae9234ee7d70f04b6b2e86533e9f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1515,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 181,
+  "path": "thumbnails/fde60643-ffe0-58ec-ae74-f98d4929872a-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15502,
+  "format": "webp",
+  "sha256": "86837afbf80af735fe4b7a174b7887531fdfa92873c149c9480d331b2fc27f6a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          16,
+          246,
+          168
+        ],
+        "margins": [
+          12,
+          16,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8397790055248618
+        ],
+        "centerOffset": [
+          1.0,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          19,
+          244,
+          163
+        ],
+        "margins": [
+          19,
+          19,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7955801104972375
+        ],
+        "centerOffset": [
+          3.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          20,
+          243,
+          163
+        ],
+        "margins": [
+          20,
+          20,
+          13,
+          18
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7900552486187845
+        ],
+        "centerOffset": [
+          3.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 48,
+    "outsideLargest": 202,
+    "enclosedTransparent": 539,
+    "faint": 1005,
+    "possibleMatte": 456
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3781,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:44:26.531060+00:00"
+}

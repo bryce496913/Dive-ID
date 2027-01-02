@@ -25,11 +25,13 @@ Epinephelus posteli | — | — | Head close-up excludes striped fins and tail. 
 Epinephelus quoyanus | — | — | Turning posture conceals fin lengths and posterior outline. Need lateral view. inaturalist:photo:296315003
 Epinephelus radiatus | — | — | Held catch with distorted open jaw. Verify live oblique bars and fin spread. inaturalist:photo:282685136
 Epinephelus retouti | — | — | Strong pale bars and dark red body. Verify phase and dorsal tips in lateral view. inaturalist:photo:570122694
-Epinephelus rivulatus | — | — | Sand conceals lower tail and pelvic region. Verify crescent markings in unobstructed view. inaturalist:photo:174377760
+[Epinephelus rivulatus](4d1f6149-7cd9-5636-a9b1-32e404dbad0b/) | 1 | [master](4d1f6149-7cd9-5636-a9b1-32e404dbad0b/native.png) · [display](exports/contract/4d1f6149-7cd9-5636-a9b1-32e404dbad0b/57574f18127e691e/display/4d1f6149-7cd9-5636-a9b1-32e404dbad0b-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/4d1f6149-7cd9-5636-a9b1-32e404dbad0b/0c0df910f6431cf7/thumbnails/4d1f6149-7cd9-5636-a9b1-32e404dbad0b-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check crescent shape, bar contrast and ventral fins.
 Epinephelus sexfasciatus | — | — | Netting distorts fin edges and obscures bars. Check grey pectorals in water. inaturalist:photo:224200297
 Epinephelus socialis | — | — | Distant subject against rubble. Need resolved saddles and face. inaturalist:photo:572930609
 Epinephelus spilotoceps | — | — | Only anterior visible. Need posterior saddle sequence. inaturalist:photo:506748414
 Epinephelus stoliczkae | — | — | Distant low contrast view. Verify shoulder detail and tail margin. inaturalist:photo:7854570
-Epinephelus striatus | — | — | Steep head-on angle and vegetation obscure saddle and adult band sequence. inaturalist:photo:72175743
+[Epinephelus striatus](7ca0d58e-ec72-5ab8-a261-9718e69f2d24/) | 2 | [master](7ca0d58e-ec72-5ab8-a261-9718e69f2d24/r2/native.png) · [display](exports/contract/7ca0d58e-ec72-5ab8-a261-9718e69f2d24/23d5e9ae9b2b838f/display/7ca0d58e-ec72-5ab8-a261-9718e69f2d24-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/7ca0d58e-ec72-5ab8-a261-9718e69f2d24/33aeb9c4ebb39a5f/thumbnails/7ca0d58e-ec72-5ab8-a261-9718e69f2d24-illus-adult-lateral-r2-thumb.webp) | Pair passes · Saddle corrected. Verify bar count at shoulder and tight margins.
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "140d18f0-dcef-564f-ad8c-965b1fb41871",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 2,
+    "id": "140d18f0-dcef-564f-ad8c-965b1fb41871",
+    "assetID": "illus:140d18f0-dcef-564f-ad8c-965b1fb41871:adult:lateral",
+    "scientificName": "Lutjanus semicinctus",
+    "commonName": "Black-banded snapper",
+    "master": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/r2/native.png",
+    "nativeSHA256": "53a85ffe5f58f3184c3bba3ceea6e5d2aa5914c2b8958167012e207bccee94dc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Nine including small posterior bar. Needs eight."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/r2/generation.json",
+    "generationSHA256": "5064f3373bd49b93f1d06d08c5a18bf778114f86dbc9223b0252709b4131d371",
+    "origin": "Reports/IllustrationReview/CX-008/055/140d18f0-dcef-564f-ad8c-965b1fb41871/r2/generation.json",
+    "originSHA256": "5064f3373bd49b93f1d06d08c5a18bf778114f86dbc9223b0252709b4131d371"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ab699e6067ccd155696711adc93eced223502e71567b525e824fdb30a491c7bf",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/140d18f0-dcef-564f-ad8c-965b1fb41871-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 13676,
+  "format": "webp",
+  "sha256": "2da878b05169721af3e3b4a30192ad16784b2b0743202a305feaf55c9c9fd9ae",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          12,
+          243,
+          126
+        ],
+        "margins": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90625,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          -1.0,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          237,
+          124
+        ],
+        "margins": [
+          18,
+          17,
+          19,
+          16
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          18,
+          236,
+          123
+        ],
+        "margins": [
+          19,
+          18,
+          20,
+          17
+        ],
+        "occupancy": [
+          0.84765625,
+          0.75
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 63,
+    "outsideLargest": 750,
+    "enclosedTransparent": 470,
+    "faint": 1457,
+    "possibleMatte": 854
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5315,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:40:24.210233+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "24882309-158b-5d73-8759-9013448c19e1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "24882309-158b-5d73-8759-9013448c19e1",
+    "assetID": "illus:24882309-158b-5d73-8759-9013448c19e1:adult:lateral",
+    "scientificName": "Ostorhinchus fasciatus",
+    "commonName": "Broadbanded cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/24882309-158b-5d73-8759-9013448c19e1/native.png",
+    "nativeSHA256": "3f34de9db08406a05586f38852453b73ddc57b77b429718e0cf4ae554c3b045a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail stripe termination, fin spots and long split pelvic rays."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/24882309-158b-5d73-8759-9013448c19e1/generation.json",
+    "generationSHA256": "43b01d96382926b8e8b3b9ad8378f53bfd50ac9307af9d0b054d9429de4a8e89",
+    "origin": "Reports/IllustrationReview/CX-008/003/24882309-158b-5d73-8759-9013448c19e1/generation.json",
+    "originSHA256": "43b01d96382926b8e8b3b9ad8378f53bfd50ac9307af9d0b054d9429de4a8e89"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4f3ea3d0295e4dc42b45777e06911b0486092bbe0e3c873b3d045dbbe0ec310e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1734,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/24882309-158b-5d73-8759-9013448c19e1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12030,
+  "format": "webp",
+  "sha256": "1ba5660f94685a7e4a985ea9733f06ba9693df03135f3f588459345a24322d2c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          22,
+          11,
+          244,
+          126
+        ],
+        "margins": [
+          22,
+          11,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          5.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          24,
+          13,
+          242,
+          125
+        ],
+        "margins": [
+          24,
+          13,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8
+        ],
+        "centerOffset": [
+          5.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          25,
+          15,
+          241,
+          123
+        ],
+        "margins": [
+          25,
+          15,
+          15,
+          17
+        ],
+        "occupancy": [
+          0.84375,
+          0.7714285714285715
+        ],
+        "centerOffset": [
+          5.0,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 18,
+    "enclosedTransparent": 486,
+    "faint": 814,
+    "possibleMatte": 310
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9505,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:26:20.137492+00:00"
+}

@@ -1,0 +1,190 @@
+{
+  "id": "82d2c553-a764-53fc-9812-560a826a601f",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "ac2251eb7e7940ae384d6d77922d1c1ff778655d4c8dbf8b4b24a34834f4ac70",
+      "usage": "standard candidate",
+      "processingID": "07e3408a8617014d7e22a4a74fd0be64334cc908d16654e082955669c1c87674",
+      "historicalIssues": [
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/026/exports/contract/82d2c553-a764-53fc-9812-560a826a601f/07e3408a8617014d/display/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r1.webp",
+      "bytes": 59732,
+      "size": [
+        1024,
+        410
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "80cedcda31cd7f982a3c095c47d48e1f04d4b83d048a80591d563085091bbd28",
+      "usage": "standard candidate",
+      "processingID": "462a891e827f90d6ace5120058316b2e12c51e73f69fb187d139031d2a0a4479",
+      "historicalIssues": [
+        "strict margins",
+        "group aspect ratio"
+      ],
+      "presentationGroup": "elongated",
+      "issues": [
+        "strict margins",
+        "group aspect ratio"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/026/exports/contract/82d2c553-a764-53fc-9812-560a826a601f/462a891e827f90d6/thumbnails/82d2c553-a764-53fc-9812-560a826a601f-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 7142,
+      "size": [
+        256,
+        103
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "82d2c553-a764-53fc-9812-560a826a601f",
+      "variant": "adult",
+      "group": "moray",
+      "view": "lateral",
+      "revision": 1,
+      "id": "82d2c553-a764-53fc-9812-560a826a601f",
+      "assetID": "illus:82d2c553-a764-53fc-9812-560a826a601f:adult:lateral",
+      "scientificName": "Gymnothorax griseus",
+      "commonName": "Geometric moray",
+      "master": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/native.png",
+      "nativeSHA256": "2ae39f726175085f521e00efa616283cc8d917a1ee7afa7b66f23f3dafdfd53a",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check extra nostril and excessive spotting."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+      "generationSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f",
+      "origin": "Reports/IllustrationReview/CX-008/026/82d2c553-a764-53fc-9812-560a826a601f/generation.json",
+      "originSHA256": "21af20356f363bd763d66d3db6ffc39878aa68ef2eff6818f99c7de78cfa557f"
+    },
+    "size": [
+      2172,
+      724
+    ],
+    "bytes": 1277618,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            2122,
+            724
+          ],
+          "margins": [
+            0,
+            0,
+            50,
+            0
+          ],
+          "occupancy": [
+            0.9769797421731123,
+            1.0
+          ],
+          "centerOffset": [
+            -25.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            63,
+            117,
+            2113,
+            542
+          ],
+          "margins": [
+            63,
+            117,
+            59,
+            182
+          ],
+          "occupancy": [
+            0.9438305709023941,
+            0.5870165745856354
+          ],
+          "centerOffset": [
+            2.0,
+            -32.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            64,
+            118,
+            2113,
+            541
+          ],
+          "margins": [
+            64,
+            118,
+            59,
+            183
+          ],
+          "occupancy": [
+            0.9433701657458563,
+            0.5842541436464088
+          ],
+          "centerOffset": [
+            2.5,
+            -32.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 84,
+      "opaqueEdge": 0,
+      "components": 785,
+      "outsideLargest": 2379,
+      "enclosedTransparent": 3001,
+      "faint": 16051,
+      "possibleMatte": 8454
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "meets preference",
+  "batch": "026",
+  "processed": "2027-01-01",
+  "scientificReview": "Check extra nostril and excessive spotting.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "82d2c553-a764-53fc-9812-560a826a601f",
+    "revision": 1,
+    "text": "Lavender moray with spotted face.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "2ae39f726175085f521e00efa616283cc8d917a1ee7afa7b66f23f3dafdfd53a",
+    "hashes": [
+      "ac2251eb7e7940ae384d6d77922d1c1ff778655d4c8dbf8b4b24a34834f4ac70",
+      "80cedcda31cd7f982a3c095c47d48e1f04d4b83d048a80591d563085091bbd28"
+    ]
+  }
+}

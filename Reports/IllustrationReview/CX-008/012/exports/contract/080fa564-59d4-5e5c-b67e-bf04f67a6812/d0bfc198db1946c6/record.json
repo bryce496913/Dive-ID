@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "080fa564-59d4-5e5c-b67e-bf04f67a6812",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "080fa564-59d4-5e5c-b67e-bf04f67a6812",
+    "assetID": "illus:080fa564-59d4-5e5c-b67e-bf04f67a6812:adult:lateral",
+    "scientificName": "Amphiprion latifasciatus",
+    "commonName": "Madagascar anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/080fa564-59d4-5e5c-b67e-bf04f67a6812/native.png",
+    "nativeSHA256": "dce4fa7e1dba749a0fc377247076b2251477f4bf4e0c68625b201857347f07e4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check width of midbody band, tail fork depth and pelvic clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/080fa564-59d4-5e5c-b67e-bf04f67a6812/generation.json",
+    "generationSHA256": "f0b7bdf85ffad65e1b58c4955b2b0f29f816401ba54da21cbaf9a81adb1d18e0",
+    "origin": "Reports/IllustrationReview/CX-008/012/080fa564-59d4-5e5c-b67e-bf04f67a6812/generation.json",
+    "originSHA256": "f0b7bdf85ffad65e1b58c4955b2b0f29f816401ba54da21cbaf9a81adb1d18e0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d0bfc198db1946c60cd2b9c5be73f53632abd6e0d278a5016ccd3cff6205face",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/080fa564-59d4-5e5c-b67e-bf04f67a6812-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11838,
+  "format": "webp",
+  "sha256": "9110a9065679d3037ade766a8c228315f5aed36e6c30752cf39e9fec764c539e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          10,
+          246,
+          130
+        ],
+        "margins": [
+          19,
+          10,
+          10,
+          10
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8571428571428571
+        ],
+        "centerOffset": [
+          4.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          12,
+          244,
+          127
+        ],
+        "margins": [
+          21,
+          12,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.87109375,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          4.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          13,
+          243,
+          127
+        ],
+        "margins": [
+          22,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8142857142857143
+        ],
+        "centerOffset": [
+          4.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 3,
+    "enclosedTransparent": 446,
+    "faint": 684,
+    "possibleMatte": 65
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6687,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:37:01.501180+00:00"
+}

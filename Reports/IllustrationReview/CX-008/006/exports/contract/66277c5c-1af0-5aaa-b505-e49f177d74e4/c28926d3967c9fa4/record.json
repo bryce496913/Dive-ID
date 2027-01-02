@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "66277c5c-1af0-5aaa-b505-e49f177d74e4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "66277c5c-1af0-5aaa-b505-e49f177d74e4",
+    "assetID": "illus:66277c5c-1af0-5aaa-b505-e49f177d74e4:adult:lateral",
+    "scientificName": "Haemulon plumierii",
+    "commonName": "White grunt",
+    "master": "Reports/IllustrationReview/CX-008/006/66277c5c-1af0-5aaa-b505-e49f177d74e4/native.png",
+    "nativeSHA256": "a3256a46a27eaccf05563fa1511b48d62b1e267bf15b21f7f0aac7d94e9d8ae2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check blue line thickness, flank yellow and fin margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/66277c5c-1af0-5aaa-b505-e49f177d74e4/generation.json",
+    "generationSHA256": "ce6f748900e7aea914d08d9cde6a3967a7d309d7209eb880415b08dd5ea0054e",
+    "origin": "Reports/IllustrationReview/CX-008/006/66277c5c-1af0-5aaa-b505-e49f177d74e4/generation.json",
+    "originSHA256": "ce6f748900e7aea914d08d9cde6a3967a7d309d7209eb880415b08dd5ea0054e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c28926d3967c9fa44fe06dc7bda623f81bb1cd031f8f18785d7360285d9d8056",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1759,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 554,
+  "path": "display/66277c5c-1af0-5aaa-b505-e49f177d74e4-illus-adult-lateral-r1.webp",
+  "bytes": 133462,
+  "format": "webp",
+  "sha256": "257dc3398eca5b2f281028316f6aeca1d1be9992e7439025def724bb77854553",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          979,
+          508
+        ],
+        "margins": [
+          46,
+          47,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8321299638989169
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          59,
+          50,
+          977,
+          497
+        ],
+        "margins": [
+          59,
+          50,
+          47,
+          57
+        ],
+        "occupancy": [
+          0.896484375,
+          0.8068592057761733
+        ],
+        "centerOffset": [
+          6.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          59,
+          50,
+          976,
+          496
+        ],
+        "margins": [
+          59,
+          50,
+          48,
+          58
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.8050541516245487
+        ],
+        "centerOffset": [
+          5.5,
+          -4.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 46,
+    "outsideLargest": 163,
+    "enclosedTransparent": 2123,
+    "faint": 5567,
+    "possibleMatte": 2413
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9164,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:14:51.253134+00:00"
+}

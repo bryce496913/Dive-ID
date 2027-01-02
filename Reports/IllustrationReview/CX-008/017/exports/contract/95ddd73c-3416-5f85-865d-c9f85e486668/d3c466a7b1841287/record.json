@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "assetID": "illus:95ddd73c-3416-5f85-865d-c9f85e486668:adult:lateral",
+    "scientificName": "Pomacentrus azuremaculatus",
+    "commonName": "Bluespotted damsel",
+    "master": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/native.png",
+    "nativeSHA256": "c029bdf0630a5f57453ced9bd2c80e6fa64781f950702c16701cd4603d8d20f2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fins restored. Check stripe distribution and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+    "generationSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c",
+    "origin": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+    "originSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d3c466a7b18412877b65ac61d8d669a77cf446c66c748e43e89e5b1c9aeb6d47",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1754,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/95ddd73c-3416-5f85-865d-c9f85e486668-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12344,
+  "format": "webp",
+  "sha256": "3235e468255abd425cb2ec22924714c3f6dcd22e5551d623e789ab0ac86b4daa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          12,
+          244,
+          128
+        ],
+        "margins": [
+          18,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8285714285714286
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          14,
+          242,
+          126
+        ],
+        "margins": [
+          20,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          15,
+          241,
+          126
+        ],
+        "margins": [
+          20,
+          15,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7928571428571428
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 68,
+    "enclosedTransparent": 507,
+    "faint": 908,
+    "possibleMatte": 388
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.683,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:11:55.963641+00:00"
+}

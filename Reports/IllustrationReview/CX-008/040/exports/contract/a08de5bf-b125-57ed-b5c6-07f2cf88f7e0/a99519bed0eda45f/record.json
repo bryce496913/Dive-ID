@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a08de5bf-b125-57ed-b5c6-07f2cf88f7e0",
+    "assetID": "illus:a08de5bf-b125-57ed-b5c6-07f2cf88f7e0:adult:lateral",
+    "scientificName": "Halichoeres melanochir",
+    "commonName": "Orangefin wrasse",
+    "master": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/native.png",
+    "nativeSHA256": "f2068c08564b007be605ea7494a7a951222cacd1d7a1da6c07ad1296ece79b6e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review pelvic saturation against yellow translation and scale pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/generation.json",
+    "generationSHA256": "42c0ec0c79f3eb8dd936a784495981b3807b503f74f64f6b436ea83e9fa0ed7e",
+    "origin": "Reports/IllustrationReview/CX-008/040/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0/generation.json",
+    "originSHA256": "42c0ec0c79f3eb8dd936a784495981b3807b503f74f64f6b436ea83e9fa0ed7e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a99519bed0eda45f31653d99525b9cbeb8498ba57765e1ca8fa291bdd7f499c9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      2048,
+      768
+    ],
+    "pad": 101
+  },
+  "width": 256,
+  "height": 110,
+  "path": "thumbnails/a08de5bf-b125-57ed-b5c6-07f2cf88f7e0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9596,
+  "format": "webp",
+  "sha256": "36801b406dc2b6194f4189999c22266d01560fd9ca8903be423726bf30a25410",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          13,
+          243,
+          97
+        ],
+        "margins": [
+          13,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7636363636363637
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          15,
+          241,
+          95
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7272727272727273
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          15,
+          241,
+          94
+        ],
+        "margins": [
+          15,
+          15,
+          15,
+          16
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7181818181818181
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 7,
+    "enclosedTransparent": 455,
+    "faint": 569,
+    "possibleMatte": 123
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.5081,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:40:52.011503+00:00"
+}

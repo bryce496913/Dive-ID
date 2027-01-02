@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b6ddfe6c-c4aa-5817-936c-0c68396e4376",
+    "assetID": "illus:b6ddfe6c-c4aa-5817-936c-0c68396e4376:adult:lateral",
+    "scientificName": "Lutjanus fulviflamma",
+    "commonName": "Dory snapper",
+    "master": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/native.png",
+    "nativeSHA256": "578fb6b2bf6a717304d6d574fbc2e13ac947aa72316c412ebe928d64077cd6e1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot too far forward under spiny dorsal."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/generation.json",
+    "generationSHA256": "dc8b077898831ad31b0b74ff32c1b6e201111928ffe967ac7f717dce99e64fc4",
+    "origin": "Reports/IllustrationReview/CX-008/054/b6ddfe6c-c4aa-5817-936c-0c68396e4376/generation.json",
+    "originSHA256": "dc8b077898831ad31b0b74ff32c1b6e201111928ffe967ac7f717dce99e64fc4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8b8db3ef9c30ed28db3e95cfe29951150f7b8ebf2c24649469e39983b14223be",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/b6ddfe6c-c4aa-5817-936c-0c68396e4376-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12476,
+  "format": "webp",
+  "sha256": "07db6bbaa88e4644b5f01e74be1b4e04f3dc2061508d01a30806a8c541ca9315",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          240,
+          125
+        ],
+        "margins": [
+          16,
+          12,
+          16,
+          14
+        ],
+        "occupancy": [
+          0.875,
+          0.8129496402877698
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          16,
+          238,
+          123
+        ],
+        "margins": [
+          18,
+          16,
+          18,
+          16
+        ],
+        "occupancy": [
+          0.859375,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          17,
+          237,
+          122
+        ],
+        "margins": [
+          18,
+          17,
+          19,
+          17
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 16,
+    "enclosedTransparent": 471,
+    "faint": 696,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.9508,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:42:00.073765+00:00"
+}

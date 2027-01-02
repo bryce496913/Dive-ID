@@ -1,0 +1,83 @@
+{
+  "speciesId": "0bcba079-2e28-5b38-bc7f-aab8b80ea9c5",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:46684",
+    "inaturalist:photo:536643242"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nMeiacanthus oualanensis (Canary fangblenny), 0bcba079-2e28-5b38-bc7f-aab8b80ea9c5. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Blenniidae (combtooth blennies), recorded from the Pacific Ocean. Reaches about 10 cm standard length.\n\nG — Biology\nAdult. Very slim elongated free swimming canary fangblenny, smooth scaleless, tiny blunt rounded head, high dark eye, short mouth. Bright yellow unpatterned body with subtle green wash over crown, fine pale green streak along long low yellow dorsal. Small subtle dark markings at translucent pectoral base. Long low anal. Thin yellow tail wrist and crescent tail with two exceptionally long slender tapering yellow lobes, full tips visible. No horns, no dragonet patterns. elongated. lunate. Dorsal fin: 4–5 spines, 25–28 soft rays. Anal fin: 2 spines, 16–18 soft rays. Long tail lobes\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "45dd4f1d1e2f5c53b026a98fb1bf7040643f9daef291e46f3917bdb938244bfa",
+  "appearanceSHA256": "56852d9423a8dc3f0c2f0fb36bee89927e6d0c28842e5dff007edc653ca3fd25",
+  "identitySHA256": "83f2c9e75a85c1c4e3e47d3577e5a9d95e850f9e6b35bfd648d64e981d574a31",
+  "promptSHA256": "558ed2e22a5c65a4a87342f44346c06c91873805b3f9272073118875ebfd4703",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "0bcba079-2e28-5b38-bc7f-aab8b80ea9c5",
+    "scientificName": "Meiacanthus oualanensis",
+    "commonName": "Canary fangblenny",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:46684",
+      "inaturalist:photo:536643242"
+    ],
+    "priorHold": "Strong yellow cast and blur obscure possible spotting or lines. Confirm adult colour phase. inaturalist:photo:536643242",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:46684",
+        "lineSHA256": "e9657e86704392d44f6db22634c212821cfaba0a675a3952c0844848107a54c0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Meiacanthus oualanensis",
+        "lineSHA256": "d9f05510e560747ead288ae73a54cad65c02f92a9ffa3848bc011d195d02dadf"
+      }
+    ],
+    "diagnostics": "Adult. Very slim elongated free swimming canary fangblenny, smooth scaleless, tiny blunt rounded head, high dark eye, short mouth. Bright yellow unpatterned body with subtle green wash over crown, fine pale green streak along long low yellow dorsal. Small subtle dark markings at translucent pectoral base. Long low anal. Thin yellow tail wrist and crescent tail with two exceptionally long slender tapering yellow lobes, full tips visible. No horns, no dragonet patterns. elongated. lunate. Dorsal fin: 4–5 spines, 25–28 soft rays. Anal fin: 2 spines, 16–18 soft rays. Long tail lobes",
+    "reviewEvidence": "Archive 536643242 resolves yellow form with drawn out caudal lobes. FishBase 46684 main description explicitly confirms yellow body and lunate tail with green on head and dorsal and pectoral spotting. Check strength of subtle markings."
+  },
+  "photo": "archive/legacy-species-images/Images/0bcba079-2e28-5b38-bc7f-aab8b80ea9c5-inat-536643242.jpg",
+  "photoSHA256": "64518970afef112cf72c2aee435ee8d699375660d0e58d1db57c2ad8d8b87123"
+}

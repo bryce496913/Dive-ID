@@ -1,0 +1,86 @@
+{
+  "speciesId": "fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12424",
+    "inaturalist:photo:660969326"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPycnochromis nigrurus (Blacktail chromis), fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Atlantic and Indian Oceans. Reaches about 6 cm total length. Recorded at depths of 1–30 m.\n\nG — Biology\nAdult. Brown olive back, grey sides with subtle blue flecks, fine yellow horizontal stripe through lower flank, pale belly. Dark dorsal with pale edge, blue anal and visible blue pelvic fins. Deeply forked muted yellow translucent tail with long narrow black streaks on outer lobes continuing as short filaments. compressed. torpedo. forked. terminal mouth. Dorsal fin: 12 spines, 10–11 soft rays. Anal fin: 2 spines, 11 soft rays. Yellow tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f447097c40eb83ac7ce7521dfa53e4a532504535dde4ef1fd22c163e868ff9e8",
+  "appearanceSHA256": "bec8db1dce0016c0d1b8314ef2c39ba3810431ddbc2b2d389a7f0f17d1bad051",
+  "identitySHA256": "8e21bc8cc08cbb00789ed476059e6f1620043481e3de5312a8301593afe89dc2",
+  "promptSHA256": "8be0eeb00b10c505e101314108187397b32e0cf4fea7e695be8dadf08930f493",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Chromis nigrura."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e",
+    "scientificName": "Pycnochromis nigrurus",
+    "commonName": "Blacktail chromis",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:12424",
+      "inaturalist:photo:660969326"
+    ],
+    "priorHold": "Check yellow tail field against dark marginal streaks and regional adult examples. inaturalist:photo:660969326",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:12424",
+        "lineSHA256": "d85d8be8025c9a12b86e8bc7320602511744b2a3c639fb810391fd9353494fe9"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Chromis nigrura, es:Chromis nigrura, it:Chromis nigrura",
+        "lineSHA256": "bb2c444ab2e7052fb0f4435d9e1cb357e55762f7bc108171f8ed42df8e991191"
+      }
+    ],
+    "diagnostics": "Adult. Brown olive back, grey sides with subtle blue flecks, fine yellow horizontal stripe through lower flank, pale belly. Dark dorsal with pale edge, blue anal and visible blue pelvic fins. Deeply forked muted yellow translucent tail with long narrow black streaks on outer lobes continuing as short filaments. compressed. torpedo. forked. terminal mouth. Dorsal fin: 12 spines, 10–11 soft rays. Anal fin: 2 spines, 11 soft rays. Yellow tail",
+    "reviewEvidence": "Archive shows dark margins around translucent fork and blue lower fins. FishBase 12424 supports yellow and streamer, translations explicitly pair black with yellow on tail. Check extent of pale field."
+  },
+  "photo": "archive/legacy-species-images/Images/fbd76c6f-41d1-548d-ad70-95a6bbfbfc0e-inat-660969326.jpg",
+  "photoSHA256": "0f7ad8e4c8011f4364459ea396a7b0a2c827a3147d7c3c43800116e908b6bb98"
+}

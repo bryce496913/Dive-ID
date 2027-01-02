@@ -1,0 +1,92 @@
+{
+  "speciesId": "390b2633-71c3-549f-896f-31fa462102d4",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+      "sha256": "b7778310e5bc30df3d1bc8413800c911cc4b914948fc4cf6fb6a4918117fd6ac"
+    }
+  ],
+  "evidence": [
+    "SeaLifeBase:SpecCode:50235",
+    "inaturalist:photo:320482029"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nModel soft tissue by local thickness. Preserve soft tentacle tips, cerata and documented pigment cells. No scales or hard gloss.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHolothuria tubulosa (Tubular sea cucumber), 390b2633-71c3-549f-896f-31fa462102d4. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A bottom-living sea cucumber of the family Holothuriidae (sea cucumbers), recorded from the Mediterranean and Black Sea. Reaches about 30 cm total length. Recorded at depths of 0–123 m.\n\nG — Biology\nAdult. Elongate thick leathery cylindrical sea cucumber about five times as long as broad, horizontal with shallow natural bend and blunt slightly tapered ends. Deep chestnut brown with purplish undertones and darker back, dense scattered blunt conical dark papillae of varied size. Small tube feet underneath. No exposed crown, no face, no fish features. \nCompare against compare rows. Prevent invented symmetry and added tentacles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, oblique, oral end left, relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "08c143417e478d2ac9051b896251096c740e0d4b2f9710b8a31b6d706f0944cb",
+  "appearanceSHA256": "9b3bcba85fe059ddaafabff05899bfe539efe66c2f415034b3ca14ba2e9c15f5",
+  "identitySHA256": "c57951b2abab418abc857f233b553fd328505eb5a3bff160dd68868c06c6f81d",
+  "promptSHA256": "3e86a9b27ac42f230824cf5e8cee55a7ad0a49b1739d9e99811d30edeba9145f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "holothurian",
+  "variant": "adult",
+  "view": "oblique",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "holothurian",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/3b47e173-bb90-5dcc-8e7b-0c58f004c23e-illus-adult-oblique-r1.webp",
+      "sha256": "b7778310e5bc30df3d1bc8413800c911cc4b914948fc4cf6fb6a4918117fd6ac",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "holothurian"
+    },
+    "speciesId": "390b2633-71c3-549f-896f-31fa462102d4",
+    "scientificName": "Holothuria tubulosa",
+    "commonName": "Tubular sea cucumber",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "SeaLifeBase:SpecCode:50235",
+      "inaturalist:photo:320482029"
+    ],
+    "priorHold": "Upright spawning pose. Need relaxed horizontal adult. inaturalist:photo:320482029",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "SeaLifeBase:SpecCode:50235",
+        "lineSHA256": "9f01b69009fa764ee2a9cbfd561042ecac5b5a3f8055186aa6fb06dbbf1b0d94"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Holothuria tubulosa",
+        "lineSHA256": "103079df687a635ea8c28e9ddeec6e0a5aa1eb99c2f9c3621c0acbff15354722"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Röhrenseegurke, fr:Holothuria tubulosa, es:Holothuria tubulosa, it:Holothuria tubulosa",
+        "lineSHA256": "a33eb284383a164e8018517009be8814612aefb527c23fca68ea87b6ad7cb372"
+      }
+    ],
+    "diagnostics": "Adult. Elongate thick leathery cylindrical sea cucumber about five times as long as broad, horizontal with shallow natural bend and blunt slightly tapered ends. Deep chestnut brown with purplish undertones and darker back, dense scattered blunt conical dark papillae of varied size. Small tube feet underneath. No exposed crown, no face, no fish features. ",
+    "reviewEvidence": "Spawning photo establishes cylindrical proportions and rough dark papillae. SeaLifeBase 50235 and translated accounts support brown purple bumpy integument. Relaxed pose reconstructed from same cylindrical axis. Verify ventral rows, avoid interpreting face field as head markings."
+  },
+  "photo": "archive/legacy-species-images/Images/390b2633-71c3-549f-896f-31fa462102d4-inat-320482029.jpg",
+  "photoSHA256": "b2d3b60d4821caca152649b26aac90e67db00825715af97048291d73128bd8f8",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/086/390b2633-71c3-549f-896f-31fa462102d4/native.png",
+    "sha256": "ae76d086d4411bb4a1a93b249c24364b2fb90a688beeffb54b874a388de34ae0"
+  }
+}

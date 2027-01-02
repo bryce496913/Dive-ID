@@ -1,0 +1,97 @@
+{
+  "speciesId": "dbb2f628-45f6-50fc-a80b-eda363065102",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6493",
+    "inaturalist:photo:582569971"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nGymnothorax buroensis (Latticetail moray), dbb2f628-45f6-50fc-a80b-eda363065102. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated eel of the family Muraenidae (moray eels), recorded from the Indian and Pacific Oceans. Reaches about 38.7 cm total length. Recorded at depths of 0–25 m.\n\nG — Biology\nAdult. Latticetail moray, deep purplish brown serpentine body with tiny light and dark speckles, dark eye stripe, subtle intersecting stripes and spots on tail forming a fine lattice, narrow yellow fin edge. Small tubular nostril, gill slit and no paired fins. serpentine\nCompare against trace dorsal start and jaw. Prevent added paired fins and tight coils. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended shallow S. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "c1ac306b7425f3eb13398f6e68a9d1d34c9b5265ad41e13caaa0515f614fa057",
+  "appearanceSHA256": "530cef86552975193f1f414d2b8618db32b3405899fa3ab7f3247d7661361f46",
+  "identitySHA256": "33ffd42da06a7436d32b219d5e0f9a40bdcdeb211493a851acaf222444218c94",
+  "promptSHA256": "36e2e98cee365fe3ef0fd43158f38d35e1dc76ea31f5599f0bed51fa763322b5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "moray",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "moray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "moray"
+    },
+    "speciesId": "dbb2f628-45f6-50fc-a80b-eda363065102",
+    "scientificName": "Gymnothorax buroensis",
+    "commonName": "Latticetail moray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6493",
+      "inaturalist:photo:582569971"
+    ],
+    "priorHold": "Tail obscured in crevice. Need diagnostic lattice. inaturalist:photo:582569971",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:128",
+        "lineSHA256": "99e90431b33d9b4a87a98edf6918fd31350f5c659aebb0da76dd63d1c77e9ceb"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6493",
+        "lineSHA256": "9ff030b6283c97f17bfc50c11684df077e4d2df5a7a1df5587e62c6041b6aaa8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Latticetail moray",
+        "lineSHA256": "ba6a98ebe284919615fa564838d4838ef124af32d34ca680ffdf503820beadd4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:582569971",
+        "lineSHA256": "51f435bef3e201abb7048d3d97852cfd162bc33663975cff369c1421574e3c7b"
+      }
+    ],
+    "diagnostics": "Adult. Latticetail moray, deep purplish brown serpentine body with tiny light and dark speckles, dark eye stripe, subtle intersecting stripes and spots on tail forming a fine lattice, narrow yellow fin edge. Small tubular nostril, gill slit and no paired fins. serpentine",
+    "reviewEvidence": "Archive purple brown with pale flecks and narrow yellow edging. Key 128 specifies tail spots and stripes. FishBase 6493 confirms tail striping, yellow fin colour, dark and white spots. Verify lattice density."
+  },
+  "photo": "archive/legacy-species-images/Images/dbb2f628-45f6-50fc-a80b-eda363065102-inat-582569971.jpg",
+  "photoSHA256": "3d4515096520702112c71fe21b4716948a23278826d8dada482edb1dd0a44f6b",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/025/dbb2f628-45f6-50fc-a80b-eda363065102/native.png",
+    "sha256": "06c30bbb2eb84efc0e26d126577a75b79b60cadc803bd2c75c056d8988febeb4"
+  }
+}

@@ -8,7 +8,7 @@ Species | Revision | Files | Review
 ---|---|---|---
 [Acanthurus leucopareius](1400f0a0-0341-5ae0-9fde-8ec7c11e3e41/) | 1 | [master](1400f0a0-0341-5ae0-9fde-8ec7c11e3e41/native.png) · [display](exports/contract/1400f0a0-0341-5ae0-9fde-8ec7c11e3e41/6dbc0fdfd29daf7f/display/1400f0a0-0341-5ae0-9fde-8ec7c11e3e41-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/1400f0a0-0341-5ae0-9fde-8ec7c11e3e41/73b370a9c353e725/thumbnails/1400f0a0-0341-5ae0-9fde-8ec7c11e3e41-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check width of cheek bar and prominence of exposed scalpel against closer lateral evidence.
 [Acanthurus maculiceps](2cb9a370-a27f-5b22-96da-d71b41956004/) | 1 | [master](2cb9a370-a27f-5b22-96da-d71b41956004/native.png) · [display](exports/contract/2cb9a370-a27f-5b22-96da-d71b41956004/2c12e102a23531c7/display/2cb9a370-a27f-5b22-96da-d71b41956004-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/2cb9a370-a27f-5b22-96da-d71b41956004/18e364281e6b8217/thumbnails/2cb9a370-a27f-5b22-96da-d71b41956004-illus-adult-lateral-r1-thumb.webp) | Pair passes · Freckles and eye streak visible. Check dot regularity, body depth and pale tail ring.
-Acanthurus mata | — | — | Rounded individual lacks clear adult tail extensions. Verify maturity and stripe through eye. inaturalist:photo:199619115
+[Acanthurus mata](4a5581a0-3608-5afc-ad59-6a3f43be3605/) | 2 | [master](4a5581a0-3608-5afc-ad59-6a3f43be3605/r2/native.png) · [display](exports/contract/4a5581a0-3608-5afc-ad59-6a3f43be3605/e35bb4eb19ac9a66/display/4a5581a0-3608-5afc-ad59-6a3f43be3605-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/4a5581a0-3608-5afc-ad59-6a3f43be3605/9de07857ed1d37e8/thumbnails/4a5581a0-3608-5afc-ad59-6a3f43be3605-illus-adult-lateral-r2-thumb.webp) | Pair passes · Pelvic restored. Check tail tips, spine orientation and orbital lines.
 Acanthurus monroviae | — | — | Reconcile changed identity or appearance. Check six anal spines before prompt assembly. Coral obscures part of dorsal margin. inaturalist:photo:244205726
 Acanthurus nigrofuscus | — | — | Reconcile changed identity or appearance. Orange subject with solitary dark posterior spot does not clearly match brown surgeonfish. Verify taxon and phase. inaturalist:photo:610168924
 Acanthurus olivaceus | — | — | Yellow juvenile appearance. Need adult orange shoulder patch. inaturalist:photo:377563962
@@ -27,9 +27,11 @@ Naso annulatus | — | — | Short round subject lacking mature horn. Need adult
 Naso brachycentron | — | — | Anterior horn shown but tail cropped. Need whole profile including peduncle plates. inaturalist:photo:293598276
 Naso caeruleacauda | — | — | Overlapping group. Cannot associate blue tail with complete adult head and fins. inaturalist:photo:461173769
 Naso caesius | — | — | Rock overhang obscures peduncle and fin colours. Need lateral adult. inaturalist:photo:114835439
-Naso elegans | — | — | Long tail filaments visible but dark transverse tail marking against yellow tail export needs phase and colour corroboration. inaturalist:photo:728995897
+[Naso elegans](882202fc-11b9-54cb-a805-09c5551127aa/) | 2 | [master](882202fc-11b9-54cb-a805-09c5551127aa/r2/native.png) · [display](exports/contract/882202fc-11b9-54cb-a805-09c5551127aa/5f114c5665367dc2/display/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/882202fc-11b9-54cb-a805-09c5551127aa/6557d8d62f96c1ea/thumbnails/882202fc-11b9-54cb-a805-09c5551127aa-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Placement corrected. Check plate spacing and streamer clearance.
 Naso fageni | — | — | Glare merges tail plates. Need head spot pattern and adult snout closeup. inaturalist:photo:156404261
 Naso hexacanthus | — | — | Grey appearance with unresolved yellow and blue fin margins. Need neutral lighting. inaturalist:photo:574549715
 Naso lopezi | — | — | Open water haze hides black spot distribution and peduncle anatomy. inaturalist:photo:326414274
 
 [Margin and encoding flags](issues.jpg)
+
+[Revision comparisons](changes.jpg)

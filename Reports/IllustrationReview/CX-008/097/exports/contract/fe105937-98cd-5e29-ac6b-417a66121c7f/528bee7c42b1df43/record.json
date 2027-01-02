@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fe105937-98cd-5e29-ac6b-417a66121c7f",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fe105937-98cd-5e29-ac6b-417a66121c7f",
+    "assetID": "illus:fe105937-98cd-5e29-ac6b-417a66121c7f:adult:lateral",
+    "scientificName": "Scorpaenodes guamensis",
+    "commonName": "Guam scorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/097/fe105937-98cd-5e29-ac6b-417a66121c7f/native.png",
+    "nativeSHA256": "c46bedd26e4fdc9b665123aec31a7bcf23bcd18f9712a44cabf87427097f089e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review dorsal spine count which appears low, margins and posterior blotches."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/097/fe105937-98cd-5e29-ac6b-417a66121c7f/generation.json",
+    "generationSHA256": "5a427785034e4366ecd45ae3e3c9d39caae299fcabe85c14a9661eb865c27c38",
+    "origin": "Reports/IllustrationReview/CX-008/097/fe105937-98cd-5e29-ac6b-417a66121c7f/generation.json",
+    "originSHA256": "5a427785034e4366ecd45ae3e3c9d39caae299fcabe85c14a9661eb865c27c38"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "528bee7c42b1df431bcf956b00422f5f75b0d0cab2b16c4360617b15f7bae2d8",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      15,
+      9,
+      1762,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/fe105937-98cd-5e29-ac6b-417a66121c7f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15878,
+  "format": "webp",
+  "sha256": "9642dcc9b461de438e29d4cf3cdcc6be61df961280badb462a40dfcc100b69c5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          11,
+          246,
+          128
+        ],
+        "margins": [
+          10,
+          11,
+          10,
+          12
+        ],
+        "occupancy": [
+          0.921875,
+          0.8357142857142857
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          13,
+          244,
+          126
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          14
+        ],
+        "occupancy": [
+          0.90625,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          14,
+          243,
+          126
+        ],
+        "margins": [
+          12,
+          14,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 19,
+    "enclosedTransparent": 508,
+    "faint": 816,
+    "possibleMatte": 172
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4199,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:04:55.364990+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1834dba4-28ef-5c32-b518-03be82b96819",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1834dba4-28ef-5c32-b518-03be82b96819",
+    "assetID": "illus:1834dba4-28ef-5c32-b518-03be82b96819:adult:lateral",
+    "scientificName": "Scolopsis lineata",
+    "commonName": "Striped monocle bream",
+    "master": "Reports/IllustrationReview/CX-008/009/1834dba4-28ef-5c32-b518-03be82b96819/native.png",
+    "nativeSHA256": "0934d02408132932f879db7bf4f81dfe4ccf2eee250796ca3efa37f4899ddd97",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review adult stripe continuity, pelvic margin and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/1834dba4-28ef-5c32-b518-03be82b96819/generation.json",
+    "generationSHA256": "d7112d081647f1da1d5a57314655fd3b6610f4d66761a7b5227936bbe3118645",
+    "origin": "Reports/IllustrationReview/CX-008/009/1834dba4-28ef-5c32-b518-03be82b96819/generation.json",
+    "originSHA256": "d7112d081647f1da1d5a57314655fd3b6610f4d66761a7b5227936bbe3118645"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "19b53424237e6516b7ddc2705e3a814c0f21ca5b6b59b2c7f4d772066f0078e7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/1834dba4-28ef-5c32-b518-03be82b96819-illus-adult-lateral-r1.webp",
+  "bytes": 133258,
+  "format": "webp",
+  "sha256": "499f88b58f3aee1e0e921617c43147f51a5f5f83fee01f84c96de5d5f9d11cb5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          59,
+          968,
+          503
+        ],
+        "margins": [
+          63,
+          59,
+          56,
+          55
+        ],
+        "occupancy": [
+          0.8837890625,
+          0.7956989247311828
+        ],
+        "centerOffset": [
+          3.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          64,
+          60,
+          967,
+          502
+        ],
+        "margins": [
+          64,
+          60,
+          57,
+          56
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7921146953405018
+        ],
+        "centerOffset": [
+          3.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 326,
+    "outsideLargest": 959,
+    "enclosedTransparent": 2183,
+    "faint": 10673,
+    "possibleMatte": 5026
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6259,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:04:27.588366+00:00"
+}

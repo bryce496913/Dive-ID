@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+    "assetID": "illus:4ed5bf71-3c34-5e89-8be5-09bfbb08fc01:adult:lateral",
+    "scientificName": "Neopomacentrus azysron",
+    "commonName": "Yellowtail demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/native.png",
+    "nativeSHA256": "502721fd9dae44dc330fa5eebdfd8f87e8e0bf369b0dfd324e35cca8a57ebb71",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dark spot distribution, dorsal spines and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+    "generationSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0",
+    "origin": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+    "originSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "98a920a9f0d42141d101ab9d65097573f5f048b36eedc369c27986eab1892840",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 141,
+  "path": "thumbnails/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11342,
+  "format": "webp",
+  "sha256": "8dfdd34e8eb81a0f10dbd7c248c236507d871439a77ef9c567fc5844defa0119",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          13,
+          242,
+          128
+        ],
+        "margins": [
+          20,
+          13,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8156028368794326
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          15,
+          240,
+          126
+        ],
+        "margins": [
+          22,
+          15,
+          16,
+          15
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7872340425531915
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          16,
+          239,
+          126
+        ],
+        "margins": [
+          23,
+          16,
+          17,
+          15
+        ],
+        "occupancy": [
+          0.84375,
+          0.7801418439716312
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 29,
+    "outsideLargest": 128,
+    "enclosedTransparent": 472,
+    "faint": 829,
+    "possibleMatte": 249
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2137,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:06:00.222072+00:00"
+}

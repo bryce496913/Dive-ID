@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "3b7db9dd-f5a3-5956-b63c-709053146e39",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3b7db9dd-f5a3-5956-b63c-709053146e39",
+    "assetID": "illus:3b7db9dd-f5a3-5956-b63c-709053146e39:adult:lateral",
+    "scientificName": "Nemipterus zysron",
+    "commonName": "Slender threadfin bream",
+    "master": "Reports/IllustrationReview/CX-008/009/3b7db9dd-f5a3-5956-b63c-709053146e39/native.png",
+    "nativeSHA256": "8c9526360c9363de3f34073e721b239f56158b6cc617b6c5ba5f34fb4c458562",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check filament margin, stripe position and dorsal rays."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/3b7db9dd-f5a3-5956-b63c-709053146e39/generation.json",
+    "generationSHA256": "123dc133faf1f05d43a4105915fcb0c74c84acec1e3d9c569e99d81b6f08779c",
+    "origin": "Reports/IllustrationReview/CX-008/009/3b7db9dd-f5a3-5956-b63c-709053146e39/generation.json",
+    "originSHA256": "123dc133faf1f05d43a4105915fcb0c74c84acec1e3d9c569e99d81b6f08779c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "dcd2f77adf163bb51a6dd3530c595a0932cc47696e93ff0bb502c7db7ab2ae82",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/3b7db9dd-f5a3-5956-b63c-709053146e39-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8810,
+  "format": "webp",
+  "sha256": "8e58dc94b33e11623580205524dd8dd0375e3b190ee6d397f0d293a0d332a2ca",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          10,
+          245,
+          91
+        ],
+        "margins": [
+          13,
+          10,
+          11,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.801980198019802
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          15,
+          12,
+          244,
+          89
+        ],
+        "margins": [
+          15,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7623762376237624
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          14,
+          230,
+          88
+        ],
+        "margins": [
+          15,
+          14,
+          26,
+          13
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7326732673267327
+        ],
+        "centerOffset": [
+          -5.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 43,
+    "enclosedTransparent": 378,
+    "faint": 642,
+    "possibleMatte": 162
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6842,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:03:25.659413+00:00"
+}

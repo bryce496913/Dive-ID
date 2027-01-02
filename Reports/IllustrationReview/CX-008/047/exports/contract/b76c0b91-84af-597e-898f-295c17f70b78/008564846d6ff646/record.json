@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "b76c0b91-84af-597e-898f-295c17f70b78",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "b76c0b91-84af-597e-898f-295c17f70b78",
+    "assetID": "illus:b76c0b91-84af-597e-898f-295c17f70b78:adult:lateral",
+    "scientificName": "Cephalopholis cruentata",
+    "commonName": "Graysby",
+    "master": "Reports/IllustrationReview/CX-008/047/b76c0b91-84af-597e-898f-295c17f70b78/native.png",
+    "nativeSHA256": "e8986f0fd80361405a566da43a8be5e75292ec5c27bdbaa20ddb0b4c4a41ae23",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review dorsal marks, tail and native margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/047/b76c0b91-84af-597e-898f-295c17f70b78/generation.json",
+    "generationSHA256": "107cb8bf7aa57583e3ecdf6caffddc3d9d5002bf0e354d0f60e6609d4c87cb0c",
+    "origin": "Reports/IllustrationReview/CX-008/047/b76c0b91-84af-597e-898f-295c17f70b78/generation.json",
+    "originSHA256": "107cb8bf7aa57583e3ecdf6caffddc3d9d5002bf0e354d0f60e6609d4c87cb0c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "008564846d6ff64603a14782866b7b09d6d5bcfc10173866415ee9ec9877a4db",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/b76c0b91-84af-597e-898f-295c17f70b78-illus-adult-lateral-r1.webp",
+  "bytes": 147446,
+  "format": "webp",
+  "sha256": "a04093c43d5c2c48d206761cb353874304580cb2a407136fe4c582ce5bc81e96",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          50,
+          979,
+          506
+        ],
+        "margins": [
+          46,
+          50,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          0.5,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          60,
+          58,
+          977,
+          491
+        ],
+        "margins": [
+          60,
+          58,
+          47,
+          61
+        ],
+        "occupancy": [
+          0.8955078125,
+          0.7844202898550725
+        ],
+        "centerOffset": [
+          6.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          60,
+          59,
+          976,
+          490
+        ],
+        "margins": [
+          60,
+          59,
+          48,
+          62
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7807971014492754
+        ],
+        "centerOffset": [
+          6.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 49,
+    "outsideLargest": 123,
+    "enclosedTransparent": 2053,
+    "faint": 4208,
+    "possibleMatte": 1401
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9091,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:29:00.863229+00:00"
+}

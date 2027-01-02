@@ -1,0 +1,99 @@
+{
+  "speciesId": "89633970-40a5-52b3-9b0f-95c8d090c877",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5992",
+    "inaturalist:photo:131260694"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParupeneus indicus (Indian goatfish), 89633970-40a5-52b3-9b0f-95c8d090c877. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Mullidae (goatfishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 45 cm total length. Recorded at depths of 10–30 m.\n\nG — Biology\nAdult. Indian goatfish with moderately deep oval grey brown body and pale pinkish white belly. One conspicuous elongated golden yellow oval patch high on the middle flank under the gap between dorsal fins. Single round black mark on side of caudal peduncle. Two long fine chin barbels lying back under lower jaw. Two distinct dorsal fins, first spiny, second soft. Pale grey forked tail and translucent paired fins. oval. torpedo. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays. Yellow tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "eb1009e4def871a6e2598b0027a2c499828dada52dc0f9f09aef508010a7d68a",
+  "appearanceSHA256": "ada4580a3797e02002322f1d1698f42aac9549355d36e0fda9e76d4ba2a56474",
+  "identitySHA256": "a1cec7b327fbea79f22894e67111eb7b732c28a0e897bfdf8a3ce1fe4a3f5d23",
+  "promptSHA256": "b7102b89de8b5a5131a3b170ecb82714581d011fc58beee6a97354162c906dd1",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "89633970-40a5-52b3-9b0f-95c8d090c877",
+    "scientificName": "Parupeneus indicus",
+    "commonName": "Indian goatfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5992",
+      "inaturalist:photo:131260694"
+    ],
+    "priorHold": "Dim oblique subject. Need better view of yellow patch shape and tail. inaturalist:photo:131260694",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:761,850",
+        "lineSHA256": "ca3d7a51ee7e5be5458cf09f6cf5a82309ebde365a3da25eb078fb232cd9f8a4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5992",
+        "lineSHA256": "355e298da31bbdeb1fe963bc97c386bfcb1c00a004bad0662429012a010d0ae3"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:131260694",
+        "lineSHA256": "9b4708891b11f28b934b7a4152fd9c418731e75f7937e17d26ca6293063c5aa4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Parupeneus indicus, it:Parupeneus indicus",
+        "lineSHA256": "ec37f1b51e56eba287537dd9330f71d8241dcd2b84393c87791671daab91d5af"
+      }
+    ],
+    "diagnostics": "Adult. Indian goatfish with moderately deep oval grey brown body and pale pinkish white belly. One conspicuous elongated golden yellow oval patch high on the middle flank under the gap between dorsal fins. Single round black mark on side of caudal peduncle. Two long fine chin barbels lying back under lower jaw. Two distinct dorsal fins, first spiny, second soft. Pale grey forked tail and translucent paired fins. oval. torpedo. forked. terminal mouth. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays. Yellow tail",
+    "reviewEvidence": "Archive shows golden flank mark and dark caudal spot on grey fish. Supplemental records support grey brown ground, pale belly and one black tail base spot. Check gold patch length and placement independently."
+  },
+  "photo": "archive/legacy-species-images/Images/89633970-40a5-52b3-9b0f-95c8d090c877-inat-131260694.jpg",
+  "photoSHA256": "8f0251daaa9f748971b7962979d375be281a7e723344fdbd2ead634e913fa3bd",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/native.png",
+    "sha256": "6fd99e4548b034a4b744e28b8661c0d67330cad2d6e947e179f2300d4b4caa7a"
+  }
+}

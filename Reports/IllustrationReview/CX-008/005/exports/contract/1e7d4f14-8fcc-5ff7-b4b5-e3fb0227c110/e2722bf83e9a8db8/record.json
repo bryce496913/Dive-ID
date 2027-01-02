@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110",
+    "assetID": "illus:1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110:adult:lateral",
+    "scientificName": "Brachygenys chrysargyrea",
+    "commonName": "Smallmouth grunt",
+    "master": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/native.png",
+    "nativeSHA256": "7f9929dc860d1435e00da67e6048821677ca1d886d752c1c88b4d0c0b90b33e5",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Only four clear flank lines. Correct to five and check spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/generation.json",
+    "generationSHA256": "bf9a27f3d734a0668161d010a2a78bb367cf76afc5d34b4e295f20d5859134bc",
+    "origin": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/generation.json",
+    "originSHA256": "bf9a27f3d734a0668161d010a2a78bb367cf76afc5d34b4e295f20d5859134bc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e2722bf83e9a8db879da47e00a27d4caaa6dbb1ec6e96c494d50f323e7547927",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110-illus-adult-lateral-r1.webp",
+  "bytes": 111460,
+  "format": "webp",
+  "sha256": "cf46c3be39276476ccdaf0becc3c683b8621fd3304b0b54ed0d2418d22d80f23",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          63,
+          47,
+          976,
+          497
+        ],
+        "margins": [
+          63,
+          47,
+          48,
+          55
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.8152173913043478
+        ],
+        "centerOffset": [
+          7.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          66,
+          65,
+          970,
+          485
+        ],
+        "margins": [
+          66,
+          65,
+          54,
+          67
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7608695652173914
+        ],
+        "centerOffset": [
+          6.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          67,
+          969,
+          484
+        ],
+        "margins": [
+          67,
+          67,
+          55,
+          68
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7554347826086957
+        ],
+        "centerOffset": [
+          6.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 191,
+    "outsideLargest": 1317,
+    "enclosedTransparent": 2148,
+    "faint": 7094,
+    "possibleMatte": 1910
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1504,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:30:34.287160+00:00"
+}

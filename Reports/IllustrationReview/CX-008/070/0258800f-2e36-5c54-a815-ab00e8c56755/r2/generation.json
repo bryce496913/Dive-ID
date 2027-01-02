@@ -1,0 +1,88 @@
+{
+  "speciesId": "0258800f-2e36-5c54-a815-ab00e8c56755",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:25525",
+    "inaturalist:photo:317552652"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPriolepis nocturna (Blackbarred reefgoby), 0258800f-2e36-5c54-a815-ab00e8c56755. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Indian and Pacific Oceans. Reaches about 3.9 cm standard length. Recorded at depths of 8–30 m.\n\nG — Biology\nAdult. Compact white reef goby with high eye and blunt white face. Dark diagonal stripe across eye on visible cheek. Four separated bold near-black brown vertical bars on white trunk from behind head to tail base. Large circular nearly white translucent pectoral. Two separate dorsal fins marked with black spots. Pale caudal with dark spotting. Leave ample clear space. compressed. torpedo. Dorsal fin: 7 spines, 10 soft rays. Anal fin: 1 spines, 8 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Reduce fish size to 70 percent frame width. Wide transparent margins above dorsal and below pelvic. No additional narrow band at base of tail. Only four broad body bars. Fewer smaller spots on fins.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "75053b040a1d3ec892a1dd9f559ee200bcbe561560b4532476dc66921c98c4ff",
+  "appearanceSHA256": "72be87db2a3d40ae4de45b28890198318b2cc916389ead7e34f6e44675c77b82",
+  "identitySHA256": "c799ce89eddb0f3e770c177823d526d90fa189eccab72e9f8874a0adba83d841",
+  "promptSHA256": "c1a2d507a9ddf8f4f3f95def9a44504d961137f52dbdeb0027354b7ee59ea996",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "0258800f-2e36-5c54-a815-ab00e8c56755",
+    "scientificName": "Priolepis nocturna",
+    "commonName": "Blackbarred reefgoby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:25525",
+      "inaturalist:photo:317552652"
+    ],
+    "priorHold": "Overhead view foreshortens black bars, caudal concealed in rock. inaturalist:photo:317552652",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:25525",
+        "lineSHA256": "5e51688707b3c784103dfaa8baf5d51d26197c635696a9f58d24bb6f6572c28b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Priolepis nocturna",
+        "lineSHA256": "3f8b98347cb04091418dcf37a95397f469be47c29eb5c610f23c19b0cf0ead10"
+      }
+    ],
+    "diagnostics": "Adult. Compact white reef goby with high eye and blunt white face. Dark diagonal stripe across eye on visible cheek. Four separated bold near-black brown vertical bars on white trunk from behind head to tail base. Large circular nearly white translucent pectoral. Two separate dorsal fins marked with black spots. Pale caudal with dark spotting. Leave ample clear space. compressed. torpedo. Dorsal fin: 7 spines, 10 soft rays. Anal fin: 1 spines, 8 soft rays",
+    "reviewEvidence": "Photo 317552652 shows white fan pectorals, eye band and broad black bands. FishBase 25525 specifies four dark stripes plus eye markings, dorsal and caudal spots. Verify lateral spacing and tail spot distribution.",
+    "correction": "Revision 2. Reduce fish size to 70 percent frame width. Wide transparent margins above dorsal and below pelvic. No additional narrow band at base of tail. Only four broad body bars. Fewer smaller spots on fins."
+  },
+  "photo": "archive/legacy-species-images/Images/0258800f-2e36-5c54-a815-ab00e8c56755-inat-317552652.jpg",
+  "photoSHA256": "81a1423f723aa4a698a7c1fe0a3b19116139a15590a44c848064ccd51da9fb91",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/070/0258800f-2e36-5c54-a815-ab00e8c56755/r2/native.png",
+    "sha256": "06048974a4e5a868cec986c7bd37e9b3f5e3cac2cad33755149625428d7cb28a"
+  }
+}

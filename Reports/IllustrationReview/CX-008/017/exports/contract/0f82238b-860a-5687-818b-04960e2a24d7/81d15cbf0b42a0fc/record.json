@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0f82238b-860a-5687-818b-04960e2a24d7",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0f82238b-860a-5687-818b-04960e2a24d7",
+    "assetID": "illus:0f82238b-860a-5687-818b-04960e2a24d7:adult:lateral",
+    "scientificName": "Plectroglyphidodon fasciolatus",
+    "commonName": "Pacific gregory",
+    "master": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/native.png",
+    "nativeSHA256": "46be2308b96e911c8cca3422da779ddd4aa57a5faf8443eb43632d0e7ad85bcc",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check yellow dorsal extent, eye line and tight margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/generation.json",
+    "generationSHA256": "a6ed6063014cc04c5b711f342136172c1f51a742b74123a298caf6dc1150d141",
+    "origin": "Reports/IllustrationReview/CX-008/017/0f82238b-860a-5687-818b-04960e2a24d7/generation.json",
+    "originSHA256": "a6ed6063014cc04c5b711f342136172c1f51a742b74123a298caf6dc1150d141"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "81d15cbf0b42a0fc0373fbbfd9e6ce00cb815e3dabb10bf8891f34220f83e80d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/0f82238b-860a-5687-818b-04960e2a24d7-illus-adult-lateral-r1.webp",
+  "bytes": 132786,
+  "format": "webp",
+  "sha256": "e69ece447feb5653a896768d07e82676ef32125c76859845e57036767fc23aab",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          512
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8351254480286738
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          84,
+          55,
+          959,
+          503
+        ],
+        "margins": [
+          84,
+          55,
+          65,
+          55
+        ],
+        "occupancy": [
+          0.8544921875,
+          0.8028673835125448
+        ],
+        "centerOffset": [
+          9.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          84,
+          56,
+          958,
+          502
+        ],
+        "margins": [
+          84,
+          56,
+          66,
+          56
+        ],
+        "occupancy": [
+          0.853515625,
+          0.7992831541218638
+        ],
+        "centerOffset": [
+          9.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 507,
+    "outsideLargest": 8521,
+    "enclosedTransparent": 2412,
+    "faint": 15197,
+    "possibleMatte": 11537
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6282,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:48:39.185473+00:00"
+}

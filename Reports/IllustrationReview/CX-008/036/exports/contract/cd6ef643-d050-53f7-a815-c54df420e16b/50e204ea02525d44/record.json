@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "cd6ef643-d050-53f7-a815-c54df420e16b",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cd6ef643-d050-53f7-a815-c54df420e16b",
+    "assetID": "illus:cd6ef643-d050-53f7-a815-c54df420e16b:adult:lateral",
+    "scientificName": "Bodianus bimaculatus",
+    "commonName": "Twospot hogfish",
+    "master": "Reports/IllustrationReview/CX-008/036/cd6ef643-d050-53f7-a815-c54df420e16b/native.png",
+    "nativeSHA256": "5a3e1363959b5596a71b27975af5ed151b8d416b7a584fdf4f21a4f125a8c3f2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review rear spot size, depth and pink intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/036/cd6ef643-d050-53f7-a815-c54df420e16b/generation.json",
+    "generationSHA256": "b65e34e90283f5c1c05abe64e1d64f431be3dd8aabcb6f5c5d941b8f962638e0",
+    "origin": "Reports/IllustrationReview/CX-008/036/cd6ef643-d050-53f7-a815-c54df420e16b/generation.json",
+    "originSHA256": "b65e34e90283f5c1c05abe64e1d64f431be3dd8aabcb6f5c5d941b8f962638e0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "50e204ea02525d44f68fb6df4ff23237e02456161762d257d1f7db1ae78fb271",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      871
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/cd6ef643-d050-53f7-a815-c54df420e16b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10906,
+  "format": "webp",
+  "sha256": "28589ba5fccd8fa9fe01809396a16623359171ff2e894a6f2c9e2400c69bff24",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          19,
+          241,
+          125
+        ],
+        "margins": [
+          17,
+          19,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.875,
+          0.7737226277372263
+        ],
+        "centerOffset": [
+          1.0,
+          3.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          24,
+          239,
+          115
+        ],
+        "margins": [
+          19,
+          24,
+          17,
+          22
+        ],
+        "occupancy": [
+          0.859375,
+          0.6642335766423357
+        ],
+        "centerOffset": [
+          1.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          26,
+          238,
+          115
+        ],
+        "margins": [
+          19,
+          26,
+          18,
+          22
+        ],
+        "occupancy": [
+          0.85546875,
+          0.6496350364963503
+        ],
+        "centerOffset": [
+          0.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 24,
+    "enclosedTransparent": 429,
+    "faint": 604,
+    "possibleMatte": 120
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.8237,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:36:31.806366+00:00"
+}

@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8ef8c40c-4b53-5a1a-8168-31ba296605a8",
+    "assetID": "illus:8ef8c40c-4b53-5a1a-8168-31ba296605a8:adult:lateral",
+    "scientificName": "Gymnothorax favagineus",
+    "commonName": "Laced moray",
+    "master": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/native.png",
+    "nativeSHA256": "af4c6d0904ae4ee30933eab4367a91f0b2a6614216e957d16b7305281b4b7628",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail taper and relative size of facial markings."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/generation.json",
+    "generationSHA256": "351407cf5eee775ce0771afb867994a43fac2765613916d167caf3064c0778d2",
+    "origin": "Reports/IllustrationReview/CX-008/026/8ef8c40c-4b53-5a1a-8168-31ba296605a8/generation.json",
+    "originSHA256": "351407cf5eee775ce0771afb867994a43fac2765613916d167caf3064c0778d2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "339f738ad2549d2439bc4cb67f0a006d4628baef2020d7fd3a4cb17cea0a4f16",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2146,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/8ef8c40c-4b53-5a1a-8168-31ba296605a8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10370,
+  "format": "webp",
+  "sha256": "9cdb4d0806c85e9e9eafb3b2024df8655d123a8bcc5db508534e454dc734dfaa",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          18,
+          247,
+          78
+        ],
+        "margins": [
+          13,
+          18,
+          9,
+          23
+        ],
+        "occupancy": [
+          0.9140625,
+          0.594059405940594
+        ],
+        "centerOffset": [
+          2.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          20,
+          244,
+          76
+        ],
+        "margins": [
+          15,
+          20,
+          12,
+          25
+        ],
+        "occupancy": [
+          0.89453125,
+          0.5544554455445545
+        ],
+        "centerOffset": [
+          1.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          20,
+          244,
+          75
+        ],
+        "margins": [
+          16,
+          20,
+          12,
+          26
+        ],
+        "occupancy": [
+          0.890625,
+          0.5445544554455446
+        ],
+        "centerOffset": [
+          2.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 13,
+    "enclosedTransparent": 349,
+    "faint": 496,
+    "possibleMatte": 89
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2044,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:16:21.640597+00:00"
+}

@@ -30,7 +30,7 @@ Caracanthus madagascariensis | — | — | Coral hides most of body including fi
 [Parascorpaena mcadamsi](d6316399-569e-5143-b352-99b2e3bc9e38/) | 1 | [master](d6316399-569e-5143-b352-99b2e3bc9e38/native.png) · [display](exports/contract/d6316399-569e-5143-b352-99b2e3bc9e38/1d6ee1a8ab504334/display/d6316399-569e-5143-b352-99b2e3bc9e38-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/d6316399-569e-5143-b352-99b2e3bc9e38/0ac16bba29484aed/thumbnails/d6316399-569e-5143-b352-99b2e3bc9e38-illus-adult-lateral-r1-thumb.webp) | Pair passes · Check spine count, pattern density and tail bars.
 Parascorpaena mossambica | — | — | Merged with rubble. Need patch and fin boundaries. inaturalist:photo:244709247
 Parascorpaena picta | — | — | Frontal foreshortening and grass obscure outline. inaturalist:photo:706053699
-Pontinus furcirhinus | — | — | Confirm common name spelling and long separated anterior spine arrangement against independent source. inaturalist:photo:100590847
+[Pontinus furcirhinus](61e83a31-307a-5e2c-abc4-2669c9b951a5/) | 2 | [master](61e83a31-307a-5e2c-abc4-2669c9b951a5/r2/native.png) · [display](exports/contract/61e83a31-307a-5e2c-abc4-2669c9b951a5/a4fbfe2c36d3bded/display/61e83a31-307a-5e2c-abc4-2669c9b951a5-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/61e83a31-307a-5e2c-abc4-2669c9b951a5/87df7b20757f2a24/thumbnails/61e83a31-307a-5e2c-abc4-2669c9b951a5-illus-adult-lateral-r2-thumb.webp) | Pair passes · Check third spine placement, only one short spine clearly visible before it. Catalog spelling requires review.
 
 [Margin and encoding flags](issues.jpg)
 

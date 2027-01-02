@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f0aa2ccd-a198-53a8-b853-1999aedfb8dd",
+    "assetID": "illus:f0aa2ccd-a198-53a8-b853-1999aedfb8dd:adult:lateral",
+    "scientificName": "Chrysiptera glauca",
+    "commonName": "Grey demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/native.png",
+    "nativeSHA256": "55588c22fc57e2d60a8715798a494c729b9843d2f3487d465d69b431d63312ee",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify face flecks, fork depth and contrast against white."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/generation.json",
+    "generationSHA256": "0a01dfcd244286715ee09896fae1cbfe94edc6624348e26b8630a28be34bcb73",
+    "origin": "Reports/IllustrationReview/CX-008/014/f0aa2ccd-a198-53a8-b853-1999aedfb8dd/generation.json",
+    "originSHA256": "0a01dfcd244286715ee09896fae1cbfe94edc6624348e26b8630a28be34bcb73"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "35f2984972ea3621c2794b8b4fec12ebe22417ae707e73a852ce682ef632ceef",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 567,
+  "path": "display/f0aa2ccd-a198-53a8-b853-1999aedfb8dd-illus-adult-lateral-r1.webp",
+  "bytes": 124074,
+  "format": "webp",
+  "sha256": "9dbe36f9c5248860e6dc67d6b01aa2ea61b09c62d21940ba285a0107bc2c1c27",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          55,
+          46,
+          978,
+          521
+        ],
+        "margins": [
+          55,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.8377425044091711
+        ],
+        "centerOffset": [
+          4.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          62,
+          974,
+          513
+        ],
+        "margins": [
+          71,
+          62,
+          50,
+          54
+        ],
+        "occupancy": [
+          0.8818359375,
+          0.7954144620811288
+        ],
+        "centerOffset": [
+          10.5,
+          4.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          63,
+          973,
+          512
+        ],
+        "margins": [
+          72,
+          63,
+          51,
+          55
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.7918871252204586
+        ],
+        "centerOffset": [
+          10.5,
+          4.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 167,
+    "outsideLargest": 1471,
+    "enclosedTransparent": 2152,
+    "faint": 9364,
+    "possibleMatte": 5180
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0864,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:40:31.987382+00:00"
+}

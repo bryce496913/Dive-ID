@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 2,
+    "id": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "assetID": "illus:334e1410-c5d3-5009-8e5d-6185920ba48b:adult:dorsal",
+    "scientificName": "Pastinachus sephen",
+    "commonName": "Cowtail stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/native.png",
+    "nativeSHA256": "4a313c1145ee3d51b1f699b336267a2a700634d32ade8052a8c20975e60cab30",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Length improved. Check ribbon depth, corners and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/generation.json",
+    "generationSHA256": "1ad8f4e6a62290832f076a14475d12bc732bfbc19a3e01e184c26aab6ba8dd90",
+    "origin": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/generation.json",
+    "originSHA256": "1ad8f4e6a62290832f076a14475d12bc732bfbc19a3e01e184c26aab6ba8dd90"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bed5ad0708c84bf5b9f293d7940945ab8ce4ab351c067a6b909e4e17c00c3273",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1010,
+      1524
+    ],
+    "pad": 74
+  },
+  "width": 179,
+  "height": 256,
+  "path": "thumbnails/334e1410-c5d3-5009-8e5d-6185920ba48b-illus-adult-dorsal-r2-thumb.webp",
+  "bytes": 7212,
+  "format": "webp",
+  "sha256": "d000df88478f43d068f2d2ee27da1a592b7a70dd2e1bc55db8aa272324677e9e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          26,
+          11,
+          166,
+          246
+        ],
+        "margins": [
+          26,
+          11,
+          13,
+          10
+        ],
+        "occupancy": [
+          0.7821229050279329,
+          0.91796875
+        ],
+        "centerOffset": [
+          6.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          29,
+          13,
+          152,
+          244
+        ],
+        "margins": [
+          29,
+          13,
+          27,
+          12
+        ],
+        "occupancy": [
+          0.6871508379888268,
+          0.90234375
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          29,
+          13,
+          151,
+          240
+        ],
+        "margins": [
+          29,
+          13,
+          28,
+          16
+        ],
+        "occupancy": [
+          0.6815642458100558,
+          0.88671875
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 15,
+    "enclosedTransparent": 422,
+    "faint": 647,
+    "possibleMatte": 189
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1444,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:30:23.090822+00:00"
+}

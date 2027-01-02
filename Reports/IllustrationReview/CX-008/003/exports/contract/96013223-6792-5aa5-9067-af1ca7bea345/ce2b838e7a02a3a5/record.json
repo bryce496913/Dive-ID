@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "96013223-6792-5aa5-9067-af1ca7bea345",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "96013223-6792-5aa5-9067-af1ca7bea345",
+    "assetID": "illus:96013223-6792-5aa5-9067-af1ca7bea345:adult:lateral",
+    "scientificName": "Ostorhinchus endekataenia",
+    "commonName": "Candystripe cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/native.png",
+    "nativeSHA256": "77d2394b19711999d2789a8ace05b274cea3247d3658ab4a625fa5648faa2f9d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Five visible lines, correct to six."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/generation.json",
+    "generationSHA256": "e4d060fe2e4e727ab2a68316a15e0fa154e7c8372584bb29e541b97f46c299dc",
+    "origin": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/generation.json",
+    "originSHA256": "e4d060fe2e4e727ab2a68316a15e0fa154e7c8372584bb29e541b97f46c299dc"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ce2b838e7a02a3a5189631ba6e49c4ddebd3dcaf7846a7fe84c4eeff08b2f090",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1756,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/96013223-6792-5aa5-9067-af1ca7bea345-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12712,
+  "format": "webp",
+  "sha256": "4c1390b5562625e0aa2623abc8da047602b60e383a0493b82d7a4f3427eebff1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          15,
+          244,
+          122
+        ],
+        "margins": [
+          16,
+          15,
+          12,
+          18
+        ],
+        "occupancy": [
+          0.890625,
+          0.7642857142857142
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          242,
+          120
+        ],
+        "margins": [
+          18,
+          17,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.875,
+          0.7357142857142858
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          19,
+          241,
+          119
+        ],
+        "margins": [
+          18,
+          19,
+          15,
+          21
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          1.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 7,
+    "enclosedTransparent": 475,
+    "faint": 792,
+    "possibleMatte": 204
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.8528,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T05:03:41.997337+00:00"
+}

@@ -1,0 +1,95 @@
+{
+  "speciesId": "66277c5c-1af0-5aaa-b505-e49f177d74e4",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1140",
+    "inaturalist:photo:352029958"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHaemulon plumierii (White grunt), 66277c5c-1af0-5aaa-b505-e49f177d74e4. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Haemulidae (grunts), recorded from the Atlantic Ocean. Reaches about 53 cm total length. Recorded at depths of 3–40 m.\n\nG — Biology\nAdult. White grunt, moderately deep silvery white body with arched back, faint yellowish longitudinal lines along scale rows. Several prominent wavy blue stripes across cheek and snout with narrow golden intervals. Dark round eye, fleshy light lips with mouth closed. Continuous spiny dorsal with lower soft rear, dusky grey-yellow dorsal and forked tail, pale yellowish paired fins. Natural resting state. torpedo. forked. Dorsal fin: 12 spines, 17 soft rays. Anal fin: 3 spines, 9 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "fc8b26445ffd1216a3cfd1b54a6895f75f4f2fff0f3f761e03454fa28dd3c641",
+  "appearanceSHA256": "5c0f4172b87bd5450a53f23a9e487cb6d5bab9b53fb1d486eb7dd98b3aa3bd1a",
+  "identitySHA256": "00e4bebc121dff18d49067de184a92c20a23de11d3f6e46bc96f691b7738b8cd",
+  "promptSHA256": "730829ca7d41a8e91c3e2b739214fd22feb6d62906f5c40717c15a6b3c9410be",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "66277c5c-1af0-5aaa-b505-e49f177d74e4",
+    "scientificName": "Haemulon plumierii",
+    "commonName": "White grunt",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1140",
+      "inaturalist:photo:352029958"
+    ],
+    "priorHold": "Two interacting fish with different colours. Confirm identity and phase of each. inaturalist:photo:352029958",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:1034",
+        "lineSHA256": "bc0229e17f288cb2aee99fb06f93fede36de7b45e724867580e9bf6df0d2fea5"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1140",
+        "lineSHA256": "8c46a3f26bbe20ec5339625c9fcaf563832cfa46275ff7b1a54dab6bc1bad1ef"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Haemulon plumierii",
+        "lineSHA256": "b83de92db1ccdca58abaacaaef1341d1081a5cecbbda41270fb3e5c0cf815d52"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Gorette blanche, es:Haemulon plumierii, it:Haemulon plumierii",
+        "lineSHA256": "7315d666af7b2f43292d5f7b33582ce7481eef2872e725c9985eb50ece784c4e"
+      }
+    ],
+    "diagnostics": "Adult. White grunt, moderately deep silvery white body with arched back, faint yellowish longitudinal lines along scale rows. Several prominent wavy blue stripes across cheek and snout with narrow golden intervals. Dark round eye, fleshy light lips with mouth closed. Continuous spiny dorsal with lower soft rear, dusky grey-yellow dorsal and forked tail, pale yellowish paired fins. Natural resting state. torpedo. forked. Dorsal fin: 12 spines, 17 soft rays. Anal fin: 3 spines, 9 soft rays",
+    "reviewEvidence": "Two archive individuals differ in contrast during display. Use pale silver resting ground with head stripes supported by FishBase and supplemental records. Check degree of yellow on flank and fins in neutral light."
+  },
+  "photo": "archive/legacy-species-images/Images/66277c5c-1af0-5aaa-b505-e49f177d74e4-inat-352029958.jpg",
+  "photoSHA256": "f935f1fed51a4a7f1e0753cd3168a2eee1497daad4b290d9b51ff213f08222e5"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "1d37bd79-d8d8-520f-8cbd-2774c2754f4c",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1d37bd79-d8d8-520f-8cbd-2774c2754f4c",
+    "assetID": "illus:1d37bd79-d8d8-520f-8cbd-2774c2754f4c:adult:lateral",
+    "scientificName": "Plectorhinchus albovittatus",
+    "commonName": "Two-striped sweetlips",
+    "master": "Reports/IllustrationReview/CX-008/006/1d37bd79-d8d8-520f-8cbd-2774c2754f4c/native.png",
+    "nativeSHA256": "df59df798f560b14807899ec4be6bc2f258c2b5e3c1aafac0a8c1da35866227f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check lip thickness, caudal tips, fin counts and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/006/1d37bd79-d8d8-520f-8cbd-2774c2754f4c/generation.json",
+    "generationSHA256": "fb5c8bb03f2b7cc980c4ca35b3565ee397e8b85da1b75ef03ebc64b62e8ea41c",
+    "origin": "Reports/IllustrationReview/CX-008/006/1d37bd79-d8d8-520f-8cbd-2774c2754f4c/generation.json",
+    "originSHA256": "fb5c8bb03f2b7cc980c4ca35b3565ee397e8b85da1b75ef03ebc64b62e8ea41c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "861d71d91531af4f31fb275d26a78f19f41044087476a7608041d46c4cd24478",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      26,
+      15,
+      1773,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 557,
+  "path": "display/1d37bd79-d8d8-520f-8cbd-2774c2754f4c-illus-adult-lateral-r1.webp",
+  "bytes": 125026,
+  "format": "webp",
+  "sha256": "7f54dc905bf7896e37ce5aa698b580f63c121ce17a7f2ffd3f9dcbe1455114d3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          977,
+          505
+        ],
+        "margins": [
+          46,
+          45,
+          47,
+          52
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8258527827648114
+        ],
+        "centerOffset": [
+          -0.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          47,
+          964,
+          503
+        ],
+        "margins": [
+          48,
+          47,
+          60,
+          54
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8186714542190305
+        ],
+        "centerOffset": [
+          -6.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          48,
+          963,
+          502
+        ],
+        "margins": [
+          48,
+          48,
+          61,
+          55
+        ],
+        "occupancy": [
+          0.8935546875,
+          0.8150807899461401
+        ],
+        "centerOffset": [
+          -6.5,
+          -3.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 56,
+    "outsideLargest": 187,
+    "enclosedTransparent": 2153,
+    "faint": 4761,
+    "possibleMatte": 2099
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1085,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T05:59:21.839776+00:00"
+}

@@ -1,0 +1,103 @@
+{
+  "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4274",
+    "inaturalist:photo:197990458"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAluterus monoceros (Unicorn leatherjacket filefish), 3b47f5bb-0165-5c72-87eb-c2ed3aa6d937. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Monacanthidae (filefishes), recorded from the Atlantic, Indian and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 76.2 cm total length. Recorded at depths of 1–80 m.\n\nG — Biology\nAdult. Large compressed filefish with long convex face, tiny terminal mouth, high eye and slender long first dorsal spine above eye leaning back. Charcoal grey brown dorsally shading to pale silver belly, irregular faint grey patches, sparse brown flecks above and scattered small cream spots on sides. Low long translucent yellow brown soft dorsal and anal mirrored posteriorly. Narrow peduncle leads to brown fan with straight squared trailing edge. No pelvic fins. compressed. truncate. Rounded snout profile. Dorsal fin: 2 spines, 45–52 soft rays. Anal fin: 47–53 soft rays\nCompare against compare spine posture. Prevent upright trigger assumed and duplicate trigger. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Show a clearly visible small translucent rayed pectoral fin behind and below eye just behind short oblique gill slit. More elongate slimmer filefish. Very thin slender flexible dorsal spine. Allow 5 percent clear margins.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "d2bdb7c5a08c0fa9adae221fc7376519abd601f29db1189f21b64330b769659e",
+  "appearanceSHA256": "1056d789a535c80267c0260fc3db32791ee700ada22f171b1b9f3df93737876e",
+  "identitySHA256": "4e1b7b6bbf44cb982e4aee019b68075200e8d294793208a3887f6be328aa4e97",
+  "promptSHA256": "b1812e94fbf6af835eedd128d68663584c58800c67b6823341fd9149eff16317",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: behaviors, features. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: habitats. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: gray; patches and stripes."
+  ],
+  "group": "trigger",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "trigger",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "trigger"
+    },
+    "speciesId": "3b47f5bb-0165-5c72-87eb-c2ed3aa6d937",
+    "scientificName": "Aluterus monoceros",
+    "commonName": "Unicorn leatherjacket filefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4274",
+      "inaturalist:photo:197990458"
+    ],
+    "priorHold": "Tail clipped and beached. Verify adult caudal outline. inaturalist:photo:197990458",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:867,1107",
+        "lineSHA256": "87dfb9890b431c4d84eb9286cf9a35d271116422980ea88df2be05e4d86ce7e8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4274",
+        "lineSHA256": "61e598e6580c966f39c1b31d534dc6d9c7c01a834f3f9d7e0a7a80caa1aeda3b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Unicorn leatherjacket",
+        "lineSHA256": "9960ab9201a7947e078632469c2af4d35f39f4eb95536abed7922ee4e173c651"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:197990458",
+        "lineSHA256": "524ee94e3df14ac85f1a8c4abc291bcae3676fa56d127e32d481ef9112129b33"
+      }
+    ],
+    "diagnostics": "Adult. Large compressed filefish with long convex face, tiny terminal mouth, high eye and slender long first dorsal spine above eye leaning back. Charcoal grey brown dorsally shading to pale silver belly, irregular faint grey patches, sparse brown flecks above and scattered small cream spots on sides. Low long translucent yellow brown soft dorsal and anal mirrored posteriorly. Narrow peduncle leads to brown fan with straight squared trailing edge. No pelvic fins. compressed. truncate. Rounded snout profile. Dorsal fin: 2 spines, 45–52 soft rays. Anal fin: 47–53 soft rays",
+    "reviewEvidence": "Photo shows profile, spine, pale flecks and brown tail base. FishBase keys 867 and 1107 confirm square tail despite crop. SpecCode 4274 supports grey patches and ochre fins. Check phase and spotting density.",
+    "correction": "Revision 2. Show a clearly visible small translucent rayed pectoral fin behind and below eye just behind short oblique gill slit. More elongate slimmer filefish. Very thin slender flexible dorsal spine. Allow 5 percent clear margins."
+  },
+  "photo": "archive/legacy-species-images/Images/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937-inat-197990458.jpg",
+  "photoSHA256": "555f4fc95d9d4f30ec710b0dca45bafbd3b033fa9fcf0afd4a5a8219f4e88055",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/089/3b47f5bb-0165-5c72-87eb-c2ed3aa6d937/r2/native.png",
+    "sha256": "c3f1fb6dcca0a7842615e29508c774d20ec09f59f716e2e3a59716f242364f0d"
+  }
+}

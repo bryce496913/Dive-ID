@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "0f0de6d3-1ba1-53bd-a777-88ed8cb42b94",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0f0de6d3-1ba1-53bd-a777-88ed8cb42b94",
+    "assetID": "illus:0f0de6d3-1ba1-53bd-a777-88ed8cb42b94:adult:lateral",
+    "scientificName": "Priolepis hipoliti",
+    "commonName": "Rusty goby",
+    "master": "Reports/IllustrationReview/CX-008/070/0f0de6d3-1ba1-53bd-a777-88ed8cb42b94/native.png",
+    "nativeSHA256": "de55d7eba5e11e59e37f16f7005be12bf0d11ee9c0bb72665f9ba73495f52ae8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review bar count and fin spot density."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/070/0f0de6d3-1ba1-53bd-a777-88ed8cb42b94/generation.json",
+    "generationSHA256": "4e5f9e994692b02607fdc668327f5e46f8e5cabe29f31203c6fc7b72c1272923",
+    "origin": "Reports/IllustrationReview/CX-008/070/0f0de6d3-1ba1-53bd-a777-88ed8cb42b94/generation.json",
+    "originSHA256": "4e5f9e994692b02607fdc668327f5e46f8e5cabe29f31203c6fc7b72c1272923"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "07fe7870e72fb7d7512c214d10218080bb461e989d3ae4bf2b8e46bf02845080",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2154,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 406,
+  "path": "display/0f0de6d3-1ba1-53bd-a777-88ed8cb42b94-illus-adult-lateral-r1.webp",
+  "bytes": 93656,
+  "format": "webp",
+  "sha256": "ae5d4e345c9ccb7592595e4dbb1501143ea518b0d60b376d68f8417f77de0bcb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          64,
+          50,
+          954,
+          355
+        ],
+        "margins": [
+          64,
+          50,
+          70,
+          51
+        ],
+        "occupancy": [
+          0.869140625,
+          0.7512315270935961
+        ],
+        "centerOffset": [
+          -3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          101,
+          59,
+          952,
+          343
+        ],
+        "margins": [
+          101,
+          59,
+          72,
+          63
+        ],
+        "occupancy": [
+          0.8310546875,
+          0.6995073891625616
+        ],
+        "centerOffset": [
+          14.5,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          101,
+          60,
+          951,
+          343
+        ],
+        "margins": [
+          101,
+          60,
+          73,
+          63
+        ],
+        "occupancy": [
+          0.830078125,
+          0.6970443349753694
+        ],
+        "centerOffset": [
+          14.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 144,
+    "outsideLargest": 1037,
+    "enclosedTransparent": 1679,
+    "faint": 4970,
+    "possibleMatte": 1154
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4965,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:26:56.889930+00:00"
+}

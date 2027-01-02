@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "cd423477-2b9b-554e-9818-664eb46dd4dd",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "cd423477-2b9b-554e-9818-664eb46dd4dd",
+    "assetID": "illus:cd423477-2b9b-554e-9818-664eb46dd4dd:adult:lateral",
+    "scientificName": "Gymnothorax breedeni",
+    "commonName": "Blackcheek moray",
+    "master": "Reports/IllustrationReview/CX-008/025/cd423477-2b9b-554e-9818-664eb46dd4dd/native.png",
+    "nativeSHA256": "0a5c8e64eaed439f15f3290210bff8dd43621d87e0f86fbcb43d3c75f1af7606",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review cheek extent, teeth and body length."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/cd423477-2b9b-554e-9818-664eb46dd4dd/generation.json",
+    "generationSHA256": "367eb7c8b6288681008ff7e6018fd43f5620c895029b5852fcacc3b03d1315ce",
+    "origin": "Reports/IllustrationReview/CX-008/025/cd423477-2b9b-554e-9818-664eb46dd4dd/generation.json",
+    "originSHA256": "367eb7c8b6288681008ff7e6018fd43f5620c895029b5852fcacc3b03d1315ce"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "da644681fa636bfa7e6e636163c2083034605d9ef099b5a5ed69cfae16c59be1",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      2150,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 402,
+  "path": "display/cd423477-2b9b-554e-9818-664eb46dd4dd-illus-adult-lateral-r1.webp",
+  "bytes": 60240,
+  "format": "webp",
+  "sha256": "adcb412a3de5a6e5f72c3e6e3e993e227478b544cff219081d2f06545747358f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          71,
+          46,
+          958,
+          348
+        ],
+        "margins": [
+          71,
+          46,
+          66,
+          54
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7512437810945274
+        ],
+        "centerOffset": [
+          2.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          91,
+          102,
+          954,
+          280
+        ],
+        "margins": [
+          91,
+          102,
+          70,
+          122
+        ],
+        "occupancy": [
+          0.8427734375,
+          0.4427860696517413
+        ],
+        "centerOffset": [
+          10.5,
+          -10.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          92,
+          102,
+          953,
+          279
+        ],
+        "margins": [
+          92,
+          102,
+          71,
+          123
+        ],
+        "occupancy": [
+          0.8408203125,
+          0.44029850746268656
+        ],
+        "centerOffset": [
+          10.5,
+          -10.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 71,
+    "outsideLargest": 376,
+    "enclosedTransparent": 1524,
+    "faint": 2696,
+    "possibleMatte": 1075
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1821,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:34:43.965488+00:00"
+}

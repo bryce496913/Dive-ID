@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "assetID": "illus:a4f91fc5-e9d8-55fc-8564-1a282752f2d4:adult:lateral",
+    "scientificName": "Abudefduf concolor",
+    "commonName": "Dusky seargent",
+    "master": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/native.png",
+    "nativeSHA256": "5b66a0f52ad0670c6d8825f631c6df32a66388904c37c37ebfc920ac8bef8e54",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check faint tail root shading, bar count, transparency and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+    "generationSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22",
+    "origin": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+    "originSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2ef5d121c6e59e01215d18d7bda8d863210632ced2f4dc3cb1427e2e751dbcae",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/a4f91fc5-e9d8-55fc-8564-1a282752f2d4-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12536,
+  "format": "webp",
+  "sha256": "b63a9622f5bcd27c6c2780434c10ad82114367a610289bca86df824b0482c37e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          21,
+          11,
+          242,
+          161
+        ],
+        "margins": [
+          21,
+          11,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          3.5,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          26,
+          240,
+          154
+        ],
+        "margins": [
+          23,
+          26,
+          16,
+          26
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7111111111111111
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          27,
+          239,
+          153
+        ],
+        "margins": [
+          24,
+          27,
+          17,
+          27
+        ],
+        "occupancy": [
+          0.83984375,
+          0.7
+        ],
+        "centerOffset": [
+          3.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 89,
+    "outsideLargest": 575,
+    "enclosedTransparent": 475,
+    "faint": 1375,
+    "possibleMatte": 852
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8263,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:07:55.227288+00:00"
+}

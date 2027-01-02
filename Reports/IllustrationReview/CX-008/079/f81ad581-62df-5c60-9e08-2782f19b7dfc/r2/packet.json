@@ -1,0 +1,96 @@
+{
+  "speciesId": "f81ad581-62df-5c60-9e08-2782f19b7dfc",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1917",
+    "inaturalist:photo:10940024"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCaranx sexfasciatus (Bigeye trevally), f81ad581-62df-5c60-9e08-2782f19b7dfc. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Carangidae (jacks and pompanos), recorded from the Indian and Pacific Oceans. Reaches about 120 cm total length. Recorded at depths of 0–146 m.\n\nG — Biology\nAdult. Adult bigeye trevally. Compressed deep streamlined jack with conspicuously large silver rimmed black eye, terminal mouth, single small black mark high on gill cover. Metallic blue olive back fading through clean silver flank to white belly without juvenile bars. Slim sickle pectoral, low spiny first dorsal and raised dark second dorsal lobe tipped white. Narrow scuted peduncle. Deep forked dusky yellow tail with black edges, yellowish dark edged anal. compressed. torpedo. forked. terminal mouth. Dorsal fin: 9 spines, 19–22 soft rays. Anal fin: 3 spines, 14–17 soft rays. Olive dorsal fin. Yellow anal fin and tail\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Include distinct projecting near-side small pale grey pelvic fin under pectoral base, well before anal fin. Eye prominent but realistic, about one quarter head length. Keep tail entirely inside frame.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "0655c01fa61f8dc114401a85bf735c3de29fddb76a28fb884dee2a63f255caed",
+  "appearanceSHA256": "525a73f880d8bfa1c2583b7bd7abd2cd27a0088c3a9ba3e6fc193f7a811b0b29",
+  "identitySHA256": "2f0988539a31b87706330eca26e407670897f883e84eb8fc7a2a3ca661291328",
+  "promptSHA256": "b03098238a8ca4c3f8ae3e2e05cca2ae3240c720c4822c2bb4fa1f1e1a7e560f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "f81ad581-62df-5c60-9e08-2782f19b7dfc",
+    "scientificName": "Caranx sexfasciatus",
+    "commonName": "Bigeye trevally",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1917",
+      "inaturalist:photo:10940024"
+    ],
+    "priorHold": "Overlapping school. Need clear eye, fin edge and tail colour. inaturalist:photo:10940024",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:259,831",
+        "lineSHA256": "4296187fda987a0504bc4f0b30e45f062622ab624170c234b7d3c83ff8026298"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1917",
+        "lineSHA256": "52e27b931b441aba8629dce9387f0a15d78bc77da334f379ee2016749666a5e8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Bigeye trevally",
+        "lineSHA256": "e6b0bbe14a5df539e00f6adbdf3def02a7fc5b01c31dc961714ae950545c2d66"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Caranx sexfasciatus, es:Caranx sexfasciatus",
+        "lineSHA256": "e0c75504413c3caf35dc13d30716b14356694968638c13c364177b156103466e"
+      }
+    ],
+    "diagnostics": "Adult. Adult bigeye trevally. Compressed deep streamlined jack with conspicuously large silver rimmed black eye, terminal mouth, single small black mark high on gill cover. Metallic blue olive back fading through clean silver flank to white belly without juvenile bars. Slim sickle pectoral, low spiny first dorsal and raised dark second dorsal lobe tipped white. Narrow scuted peduncle. Deep forked dusky yellow tail with black edges, yellowish dark edged anal. compressed. torpedo. forked. terminal mouth. Dorsal fin: 9 spines, 19–22 soft rays. Anal fin: 3 spines, 14–17 soft rays. Olive dorsal fin. Yellow anal fin and tail",
+    "reviewEvidence": "School 10940024 shows silver bodies, large eyes and forked tails. Keys 259 and 831 corroborate black gill mark. FishBase 1917 gives yellow and black tail, article supports white dorsal tip. Check contrast of edges.",
+    "correction": "Revision 2. Include distinct projecting near-side small pale grey pelvic fin under pectoral base, well before anal fin. Eye prominent but realistic, about one quarter head length. Keep tail entirely inside frame."
+  },
+  "photo": "archive/legacy-species-images/Images/f81ad581-62df-5c60-9e08-2782f19b7dfc-inat-10940024.jpg",
+  "photoSHA256": "d16ebf8fe721c623986ddb4eee644b20777c45386b02e82a620ec09212c24577"
+}

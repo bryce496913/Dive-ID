@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110",
+    "assetID": "illus:1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110:adult:lateral",
+    "scientificName": "Brachygenys chrysargyrea",
+    "commonName": "Smallmouth grunt",
+    "master": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/r2/native.png",
+    "nativeSHA256": "05b1c7e66e2bb6d344136cdae176f1b66efae65e9c4fa16ff11c81708c1dc873",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Four lines remain visible despite request for five. Keep held pending correction and review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/r2/generation.json",
+    "generationSHA256": "0d2222386e8509cc97e58766038eb745887a7e005a37da07050b1229295bc200",
+    "origin": "Reports/IllustrationReview/CX-008/005/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110/r2/generation.json",
+    "originSHA256": "0d2222386e8509cc97e58766038eb745887a7e005a37da07050b1229295bc200"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7fdf8df5936aae5ec4642ebdb4a2010a850a1c95079a2eb4bdaec6aad66373e5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/1e7d4f14-8fcc-5ff7-b4b5-e3fb0227c110-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 10876,
+  "format": "webp",
+  "sha256": "4cc6f3f87fb96bfef1692b61a1f189f27b77b63ac125f6bc27f37342571e4b8e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          13,
+          242,
+          120
+        ],
+        "margins": [
+          16,
+          13,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7697841726618705
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          21,
+          240,
+          118
+        ],
+        "margins": [
+          19,
+          21,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.86328125,
+          0.697841726618705
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          23,
+          239,
+          117
+        ],
+        "margins": [
+          19,
+          23,
+          17,
+          22
+        ],
+        "occupancy": [
+          0.859375,
+          0.6762589928057554
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 60,
+    "enclosedTransparent": 478,
+    "faint": 731,
+    "possibleMatte": 157
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.524,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:31:56.775715+00:00"
+}

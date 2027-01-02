@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+    "assetID": "illus:627b5173-dd35-5ff8-95a7-fe3f802ca914:adult:lateral",
+    "scientificName": "Carcharhinus perezii",
+    "commonName": "Caribbean reef shark",
+    "master": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/native.png",
+    "nativeSHA256": "eaa49fd4433c7027dd080039debd33bc54cf4234a31ea93e96dca614a091f726",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six gills in error. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/generation.json",
+    "generationSHA256": "887a2d367f56e460607a4ce8cf8090c15c0c70cfd9422e8375a5fe019152ca0f",
+    "origin": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/generation.json",
+    "originSHA256": "887a2d367f56e460607a4ce8cf8090c15c0c70cfd9422e8375a5fe019152ca0f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "0fa3dd9f6a1fadb31fe1a42c3ca4645328f191aaa593af684f65dfbf0ffaed4d",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2166,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 404,
+  "path": "display/627b5173-dd35-5ff8-95a7-fe3f802ca914-illus-adult-lateral-r1.webp",
+  "bytes": 46396,
+  "format": "webp",
+  "sha256": "d2fb8656f3d706c2f1105db5136400d1be46855dbddb2a2188793154193d1b56",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          358
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          52,
+          50,
+          975,
+          354
+        ],
+        "margins": [
+          52,
+          50,
+          49,
+          50
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          53,
+          50,
+          975,
+          353
+        ],
+        "margins": [
+          53,
+          50,
+          49,
+          51
+        ],
+        "occupancy": [
+          0.900390625,
+          0.75
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 53,
+    "outsideLargest": 183,
+    "enclosedTransparent": 1814,
+    "faint": 3116,
+    "possibleMatte": 1217
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3109,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:22:10.898499+00:00"
+}

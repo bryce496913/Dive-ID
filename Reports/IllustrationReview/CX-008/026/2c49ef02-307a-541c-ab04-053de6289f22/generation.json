@@ -1,0 +1,102 @@
+{
+  "speciesId": "2c49ef02-307a-541c-ab04-053de6289f22",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1103",
+    "inaturalist:photo:30500033"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nGymnothorax miliaris (Goldentail moray), 2c49ef02-307a-541c-ab04-053de6289f22. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated eel of the family Muraenidae (moray eels), recorded from the Atlantic Ocean. Reaches about 70 cm total length. Recorded at depths of 0–60 m.\n\nG — Biology\nAdult. Goldentail moray. Slender dark chocolate brown elongated body densely flecked with tiny pale yellow dots creating narrow dark netting, blunt yellowish snout and yellow lips, golden yellow tail tip. Low continuous fin. No paired fins. serpentine\nCompare against trace dorsal start and jaw. Prevent added paired fins and tight coils. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended shallow S. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "78377debed811a8d28f5f86e9a37701f9b7099b43c462ef28616a9dbed90887f",
+  "appearanceSHA256": "590c1c8374f95d55d33dfe8c511fa359948ba950ef07914598b6bb93f8bd77fd",
+  "identitySHA256": "c3656d878ffadedb0b124c468bafe414c0c84f40157b166aca0f55849d025364",
+  "promptSHA256": "fbc3c527dbe04acc1349f4b5d2c8f270b3bd98be4e087f47292cb75a6c65e6a9",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "moray",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "moray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "moray"
+    },
+    "speciesId": "2c49ef02-307a-541c-ab04-053de6289f22",
+    "scientificName": "Gymnothorax miliaris",
+    "commonName": "Goldentail moray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1103",
+      "inaturalist:photo:30500033"
+    ],
+    "priorHold": "Tail hidden. Cannot confirm diagnostic yellow region. inaturalist:photo:30500033",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:905",
+        "lineSHA256": "2ce90d79c8d87c4f7df9f8482a51422d142fd853929580635a252acc5069e2e6"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1103",
+        "lineSHA256": "3e44b3949e36b81e1dde1c2f48200b8664891415025c39dbc64ef33e86ea6338"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Gymnothorax miliaris",
+        "lineSHA256": "ce28e36823b3b4137ed911ee84dd449dbdec8052ceeaf56536efd93eb198715e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:30500033",
+        "lineSHA256": "3e1422896e0546ad84f7f24f573e537e1c0c7f1ce3ac822d0bf4de0c8fa208f8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Gymnothorax miliaris, es:Gymnothorax miliaris",
+        "lineSHA256": "4da0fae421ea1187d3afc60bd200856f0be96ea43459f1eb75e70fcaf0eb0cdd"
+      }
+    ],
+    "diagnostics": "Adult. Goldentail moray. Slender dark chocolate brown elongated body densely flecked with tiny pale yellow dots creating narrow dark netting, blunt yellowish snout and yellow lips, golden yellow tail tip. Low continuous fin. No paired fins. serpentine",
+    "reviewEvidence": "Archive shows fine gold stippling over dark ground and yellow muzzle. FishBase 1103 supports blunt profile and yellow spotting. Article and translations independently record yellow tail."
+  },
+  "photo": "archive/legacy-species-images/Images/2c49ef02-307a-541c-ab04-053de6289f22-inat-30500033.jpg",
+  "photoSHA256": "f3f96e2b84d99000969f6986161129a754639dd6f81d46be09d37d8443af260e",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/native.png",
+    "sha256": "b11ea14ed96a62b9315de48aec2072399dd21e39744da4d6f8159d8279e103ed"
+  }
+}

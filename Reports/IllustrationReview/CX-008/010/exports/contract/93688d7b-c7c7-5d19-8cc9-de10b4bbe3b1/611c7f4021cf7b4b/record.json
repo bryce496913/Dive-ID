@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "assetID": "illus:93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1:adult:lateral",
+    "scientificName": "Abudefduf saxatilis",
+    "commonName": "Sergeant-major",
+    "master": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/native.png",
+    "nativeSHA256": "ee502fadb0cc83f6d22ecb7b0a66decf670508a438ace5758ef40206bdff7764",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral length and transparency."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/generation.json",
+    "generationSHA256": "b7118b3aa793d0d5ae0585fe70ffd3e0b40ba5a8f30ae8c9127e2df24b047de3",
+    "origin": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/generation.json",
+    "originSHA256": "b7118b3aa793d0d5ae0585fe70ffd3e0b40ba5a8f30ae8c9127e2df24b047de3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "611c7f4021cf7b4ba8687dc4dcefe51c96b26980fac18ee487b0a58adcd0736a",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1526,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 717,
+  "path": "display/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1-illus-adult-lateral-r1.webp",
+  "bytes": 161184,
+  "format": "webp",
+  "sha256": "5f9f74e3935f2fe1860514d0ce422a717f3ffca0e29adeb7be10bde0b069d7d8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          667
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          50
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8661087866108786
+        ],
+        "centerOffset": [
+          -0.5,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          73,
+          91,
+          961,
+          636
+        ],
+        "margins": [
+          73,
+          91,
+          63,
+          81
+        ],
+        "occupancy": [
+          0.8671875,
+          0.7601115760111576
+        ],
+        "centerOffset": [
+          5.0,
+          5.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          92,
+          960,
+          635
+        ],
+        "margins": [
+          74,
+          92,
+          64,
+          82
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7573221757322176
+        ],
+        "centerOffset": [
+          5.0,
+          5.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 565,
+    "outsideLargest": 4300,
+    "enclosedTransparent": 2315,
+    "faint": 14131,
+    "possibleMatte": 9011
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4246,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:15:45.983750+00:00"
+}

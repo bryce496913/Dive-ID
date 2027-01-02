@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "75140dc3-3ebb-52dc-b042-e52e35113a57",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "75140dc3-3ebb-52dc-b042-e52e35113a57",
+    "assetID": "illus:75140dc3-3ebb-52dc-b042-e52e35113a57:adult:lateral",
+    "scientificName": "Plectorhinchus sordidus",
+    "commonName": "Sordid rubberlip",
+    "master": "Reports/IllustrationReview/CX-008/007/75140dc3-3ebb-52dc-b042-e52e35113a57/native.png",
+    "nativeSHA256": "6ed75227641b83a95bf47ec2b3d646b5cf2cc6ed8c8542facff171447818099e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify lip thickness, tail shape and native clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/75140dc3-3ebb-52dc-b042-e52e35113a57/generation.json",
+    "generationSHA256": "8a037dd8998ae6d5409d941da6b359b160be094e5f780a15bfe4335608da2b98",
+    "origin": "Reports/IllustrationReview/CX-008/007/75140dc3-3ebb-52dc-b042-e52e35113a57/generation.json",
+    "originSHA256": "8a037dd8998ae6d5409d941da6b359b160be094e5f780a15bfe4335608da2b98"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "386742ba8d71f2d2f85abb1f7130dfb27d11a897a01e8104ea30b6930917d631",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1760,
+      877
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/75140dc3-3ebb-52dc-b042-e52e35113a57-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11800,
+  "format": "webp",
+  "sha256": "79d05b5de7bcb2871194b8614b522af732e33fae01d22b01f3d2401d6c1f7d70",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          9,
+          247,
+          127
+        ],
+        "margins": [
+          12,
+          9,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8613138686131386
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          11,
+          245,
+          125
+        ],
+        "margins": [
+          14,
+          11,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8321167883211679
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          244,
+          124
+        ],
+        "margins": [
+          15,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8102189781021898
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 12,
+    "enclosedTransparent": 444,
+    "faint": 697,
+    "possibleMatte": 157
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8979,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:19:49.090463+00:00"
+}

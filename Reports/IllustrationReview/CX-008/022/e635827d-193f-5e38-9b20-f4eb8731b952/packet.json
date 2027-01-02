@@ -1,0 +1,101 @@
+{
+  "speciesId": "e635827d-193f-5e38-9b20-f4eb8731b952",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:896",
+    "inaturalist:photo:426225270"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNegaprion acutidens (Sicklefin lemon shark), e635827d-193f-5e38-9b20-f4eb8731b952. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated shark of the family Carcharhinidae (requiem sharks), recorded from the Indian and Pacific Oceans. Reaches about 380 cm total length. Recorded at depths of 0–92 m.\n\nG — Biology\nAdult. Sicklefin lemon shark with TWO nearly EQUAL height prominent dorsal fins. Second dorsal directly above anal nearly as tall as first. Both noticeably falcate with curved concave trailing edges. Robust yellow-brown grey above pale below, blunt short snout, exactly five visible gill slits, long sickle pectoral, pelvic then anal, heterocercal tail. No black fin tips. torpedo. heterocercal\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "99258ef092890a2773363b582d610ae2eb68e3709e310cea57c783c8579581c6",
+  "appearanceSHA256": "86755bf65559e62a38e9ed1f7e3a11df2908cc5dafd4cf0231db4cb173c0e886",
+  "identitySHA256": "36cf8427334e8d64bb85aa407487d6d05491d67dab133c992e429787e299eba4",
+  "promptSHA256": "3ef79d3123e7dfb0755111b73e62815c7a455dc18d1dc998742150f4920b753c",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "recorded_variation: Recorded forms: Juvenile: found in lagoons; found in mangroves; found on sand."
+  ],
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "shark",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    },
+    "speciesId": "e635827d-193f-5e38-9b20-f4eb8731b952",
+    "scientificName": "Negaprion acutidens",
+    "commonName": "Sicklefin lemon shark",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:896",
+      "inaturalist:photo:426225270"
+    ],
+    "priorHold": "Only projecting fins visible. Need profile with both dorsals and sickle-shaped edges. inaturalist:photo:426225270",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:278",
+        "lineSHA256": "25ecdb2156a74112784ce2e5fe4cf36ce8de0aeeab1b66e8cbf3befdfb122106"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:896",
+        "lineSHA256": "d2d343e4c8c3444c150b9178941983725568cf9f17c1491c6b5f14c74dea8177"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Sicklefin lemon shark",
+        "lineSHA256": "e8386d53112d8da37f1244590c0fc59919fcfed10d29c427a259c3e53723dc71"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:426225270",
+        "lineSHA256": "29aaed53fd46a73089e0fef0767640f9f8331988a737105b5c874527b8c99e01"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Sichelflossen-Zitronenhai, es:Negaprion acutidens, it:Negaprion acutidens",
+        "lineSHA256": "18b657cd9bc13fcb185357b28d465a6f4ad78e7ee369cc11cd6c13a60350747e"
+      }
+    ],
+    "diagnostics": "Adult. Sicklefin lemon shark with TWO nearly EQUAL height prominent dorsal fins. Second dorsal directly above anal nearly as tall as first. Both noticeably falcate with curved concave trailing edges. Robust yellow-brown grey above pale below, blunt short snout, exactly five visible gill slits, long sickle pectoral, pelvic then anal, heterocercal tail. No black fin tips. torpedo. heterocercal",
+    "reviewEvidence": "Archive limited to exposed fins. Key 278, article and FishBase 896 agree on equal dorsals. FishBase confirms blunt head and brown back and translations support yellow brown. Check curvature."
+  },
+  "photo": "archive/legacy-species-images/Images/e635827d-193f-5e38-9b20-f4eb8731b952-inat-426225270.jpg",
+  "photoSHA256": "decd6766482b93c8ae04216a46b2e6f46bf3496c0c6c38127a1d954b6e78790b"
+}

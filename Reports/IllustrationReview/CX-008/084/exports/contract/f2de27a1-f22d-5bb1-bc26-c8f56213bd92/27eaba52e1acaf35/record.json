@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "f2de27a1-f22d-5bb1-bc26-c8f56213bd92",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "f2de27a1-f22d-5bb1-bc26-c8f56213bd92",
+    "assetID": "illus:f2de27a1-f22d-5bb1-bc26-c8f56213bd92:adult:lateral",
+    "scientificName": "Myripristis violacea",
+    "commonName": "Lattice soldierfish",
+    "master": "Reports/IllustrationReview/CX-008/084/f2de27a1-f22d-5bb1-bc26-c8f56213bd92/r2/native.png",
+    "nativeSHA256": "acecfb8ec817f354bfe6302cbcc8cd096c120d89b29808a133d5b67c8f80e06b",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review fin counts and scale contrast."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/084/f2de27a1-f22d-5bb1-bc26-c8f56213bd92/r2/generation.json",
+    "generationSHA256": "ebee81b9bbcf75cb86923971d128d70c3eba9eff1a2db159a5a15209970f4d64",
+    "origin": "Reports/IllustrationReview/CX-008/084/f2de27a1-f22d-5bb1-bc26-c8f56213bd92/r2/generation.json",
+    "originSHA256": "ebee81b9bbcf75cb86923971d128d70c3eba9eff1a2db159a5a15209970f4d64"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "27eaba52e1acaf356022ed2eedbf149a2cd21ee15bb4fda88e2222200a2b6ab3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/f2de27a1-f22d-5bb1-bc26-c8f56213bd92-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 13264,
+  "format": "webp",
+  "sha256": "202c1723cffbe686b7848223984e64af842718f569b8d05d12fcafda88367470",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          242,
+          126
+        ],
+        "margins": [
+          16,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8
+        ],
+        "centerOffset": [
+          1.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          23,
+          25,
+          234,
+          115
+        ],
+        "margins": [
+          23,
+          25,
+          22,
+          25
+        ],
+        "occupancy": [
+          0.82421875,
+          0.6428571428571429
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          24,
+          26,
+          234,
+          115
+        ],
+        "margins": [
+          24,
+          26,
+          22,
+          25
+        ],
+        "occupancy": [
+          0.8203125,
+          0.6357142857142857
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 108,
+    "outsideLargest": 782,
+    "enclosedTransparent": 504,
+    "faint": 2327,
+    "possibleMatte": 1638
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6804,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T10:54:32.937774+00:00"
+}

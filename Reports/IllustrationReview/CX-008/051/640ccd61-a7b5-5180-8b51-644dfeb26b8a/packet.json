@@ -1,0 +1,96 @@
+{
+  "speciesId": "640ccd61-a7b5-5180-8b51-644dfeb26b8a",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5525",
+    "inaturalist:photo:132257398"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nEpinephelus tukula (Potato grouper), 640ccd61-a7b5-5180-8b51-644dfeb26b8a. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 200 cm total length. Recorded at depths of 10–400 m.\n\nG — Biology\nAdult. Very massive thick-bodied potato grouper. Large head, long powerful lower jaw slightly protruding, pale grey mottled cheeks with several irregular dark streaks radiating behind eye. Pale grey flank with scattered very large irregular dark brown potato-shaped blotches of different sizes separated by broad grey gaps. Smaller brown spots on fins. Wide rounded pectoral and rounded caudal, low continuous dorsal. compressed. torpedo. truncate. superior mouth. Dorsal fin: 11 spines, 14–15 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a9846e4ae13b3562e26a1cb09874efade5d0ab642d3901ab48267c51f06ec420",
+  "appearanceSHA256": "80103732f4602d2c6157091f59b24d70539a67bb7cc3d0a2f7fdfbed32b472ae",
+  "identitySHA256": "1f9f53b494cca7ca33d35f3cb9cf28dfa136499a8cff59dee33775dd348e8bac",
+  "promptSHA256": "12ffd42e939039525fcde03210b7d887f4c75fc3991960b4945b0fce6ba77655",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "640ccd61-a7b5-5180-8b51-644dfeb26b8a",
+    "scientificName": "Epinephelus tukula",
+    "commonName": "Potato grouper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5525",
+      "inaturalist:photo:132257398"
+    ],
+    "priorHold": "Frontal close-up shows cheek streaks but obscures potato-shaped flank patches. inaturalist:photo:132257398",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:219,1149",
+        "lineSHA256": "9dbb8fe7c0f66cf7a0ffdcc9bffca97376e2bb41080ce6479f2ea3d562d3d4b4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5525",
+        "lineSHA256": "f3e88aa93f62bf7b3e2d50eb773836e14784f20490b4d44690e4d202c0d218ae"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Potato grouper",
+        "lineSHA256": "5adaafb6ed18184b98903c5940e8dc94b283da49b8c8b2925acf0d99a5b19c6d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:132257398",
+        "lineSHA256": "eb1c80318da28d0a57183ce6d92e56679ddea9ddffa13abc954f6979b3523c55"
+      }
+    ],
+    "diagnostics": "Adult. Very massive thick-bodied potato grouper. Large head, long powerful lower jaw slightly protruding, pale grey mottled cheeks with several irregular dark streaks radiating behind eye. Pale grey flank with scattered very large irregular dark brown potato-shaped blotches of different sizes separated by broad grey gaps. Smaller brown spots on fins. Wide rounded pectoral and rounded caudal, low continuous dorsal. compressed. torpedo. truncate. superior mouth. Dorsal fin: 11 spines, 14–15 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "Photo 132257398 confirms adult heavy jaw, cheek streaks and pale stippled pectoral. Keys 219 and 1149 plus Potato grouper article resolve brown patches, fin spots and rounded tail. Check blotch scale on unseen posterior flank."
+  },
+  "photo": "archive/legacy-species-images/Images/640ccd61-a7b5-5180-8b51-644dfeb26b8a-inat-132257398.jpg",
+  "photoSHA256": "24d434996e35e4f6bc95fda59fc2e52f5d485018b94aa755391f735057daab8e"
+}

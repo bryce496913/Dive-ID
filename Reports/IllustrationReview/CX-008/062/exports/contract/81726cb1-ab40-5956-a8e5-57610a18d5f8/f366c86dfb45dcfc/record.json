@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "81726cb1-ab40-5956-a8e5-57610a18d5f8",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "81726cb1-ab40-5956-a8e5-57610a18d5f8",
+    "assetID": "illus:81726cb1-ab40-5956-a8e5-57610a18d5f8:adult:lateral",
+    "scientificName": "Praealticus margaritatus",
+    "commonName": "Pearly rockskipper",
+    "master": "Reports/IllustrationReview/CX-008/062/81726cb1-ab40-5956-a8e5-57610a18d5f8/native.png",
+    "nativeSHA256": "7a5fb8670aba50b3246abda7910a332f17fffeb38edf7a5a5f747eb53ddb73b2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review snout slope, skin texture, pelvic position and dorsal count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/062/81726cb1-ab40-5956-a8e5-57610a18d5f8/generation.json",
+    "generationSHA256": "4c7227498aa056d803857b0ff72a06828970facd3479d41065af9bc5214e7d20",
+    "origin": "Reports/IllustrationReview/CX-008/062/81726cb1-ab40-5956-a8e5-57610a18d5f8/generation.json",
+    "originSHA256": "4c7227498aa056d803857b0ff72a06828970facd3479d41065af9bc5214e7d20"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f366c86dfb45dcfc5a45198ba70b5fc420bcae7fb9809ea24839325d978ee244",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2152,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/81726cb1-ab40-5956-a8e5-57610a18d5f8-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10310,
+  "format": "webp",
+  "sha256": "03a70e7372001cc31c27d69df5f268c6c6959baf9776f4513b8cc37587f78351",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          14,
+          242,
+          87
+        ],
+        "margins": [
+          17,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7227722772277227
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          16,
+          240,
+          85
+        ],
+        "margins": [
+          19,
+          16,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.86328125,
+          0.6831683168316832
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          17,
+          240,
+          85
+        ],
+        "margins": [
+          20,
+          17,
+          16,
+          16
+        ],
+        "occupancy": [
+          0.859375,
+          0.6732673267326733
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 13,
+    "outsideLargest": 34,
+    "enclosedTransparent": 347,
+    "faint": 554,
+    "possibleMatte": 107
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1632,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T02:59:23.341570+00:00"
+}

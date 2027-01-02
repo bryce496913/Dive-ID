@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7ea81c52-592f-5bb0-bcfc-725520a8d7ae",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "7ea81c52-592f-5bb0-bcfc-725520a8d7ae",
+    "assetID": "illus:7ea81c52-592f-5bb0-bcfc-725520a8d7ae:adult:lateral",
+    "scientificName": "Carcharhinus limbatus",
+    "commonName": "Blacktip shark",
+    "master": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r2/native.png",
+    "nativeSHA256": "5d8c4cc902597f24b7628667897d91e8f989b41a3627ccae74b5579e7558e8f3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six apparent gill slits persist. Requires correction."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r2/generation.json",
+    "generationSHA256": "640f2acfa9ad52c814f6ed66400c436172cff29f1ec4ae7bdbf38b55302f2dc4",
+    "origin": "Reports/IllustrationReview/CX-008/021/7ea81c52-592f-5bb0-bcfc-725520a8d7ae/r2/generation.json",
+    "originSHA256": "640f2acfa9ad52c814f6ed66400c436172cff29f1ec4ae7bdbf38b55302f2dc4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fa44087322179463b37331ead4716964197eb5b2f43843e1486f5b1f447fc3fb",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      57,
+      13,
+      2102,
+      724
+    ],
+    "pad": 101
+  },
+  "width": 1024,
+  "height": 416,
+  "path": "display/7ea81c52-592f-5bb0-bcfc-725520a8d7ae-illus-adult-lateral-r2.webp",
+  "bytes": 40362,
+  "format": "webp",
+  "sha256": "4a1150fb4bc0e8ed72204dab49b2cced09cd8282ce9272997a0bb1f992ab300c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          61,
+          65,
+          967,
+          360
+        ],
+        "margins": [
+          61,
+          65,
+          57,
+          56
+        ],
+        "occupancy": [
+          0.884765625,
+          0.7091346153846154
+        ],
+        "centerOffset": [
+          2.0,
+          4.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          73,
+          67,
+          965,
+          355
+        ],
+        "margins": [
+          73,
+          67,
+          59,
+          61
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6923076923076923
+        ],
+        "centerOffset": [
+          7.0,
+          3.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          74,
+          68,
+          964,
+          355
+        ],
+        "margins": [
+          74,
+          68,
+          60,
+          61
+        ],
+        "occupancy": [
+          0.869140625,
+          0.6899038461538461
+        ],
+        "centerOffset": [
+          7.0,
+          3.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 26,
+    "outsideLargest": 113,
+    "enclosedTransparent": 1695,
+    "faint": 2975,
+    "possibleMatte": 1310
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1707,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T01:01:08.130015+00:00"
+}

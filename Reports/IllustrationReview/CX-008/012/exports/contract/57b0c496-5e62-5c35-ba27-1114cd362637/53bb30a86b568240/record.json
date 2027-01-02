@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "57b0c496-5e62-5c35-ba27-1114cd362637",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "57b0c496-5e62-5c35-ba27-1114cd362637",
+    "assetID": "illus:57b0c496-5e62-5c35-ba27-1114cd362637:adult:lateral",
+    "scientificName": "Amphiprion sebae",
+    "commonName": "Sebae anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/57b0c496-5e62-5c35-ba27-1114cd362637/native.png",
+    "nativeSHA256": "0f1ff2818bf9644b54b64076c94efded0b2131131330d1bffb3419b4a2721ba2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify extension of angled bar onto soft dorsal, lower fin colour and bottom margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/57b0c496-5e62-5c35-ba27-1114cd362637/generation.json",
+    "generationSHA256": "a85a15d65f8ea7ea0c8de66421c406cec0e2e98ed6777686d1d6f0e331bb5306",
+    "origin": "Reports/IllustrationReview/CX-008/012/57b0c496-5e62-5c35-ba27-1114cd362637/generation.json",
+    "originSHA256": "a85a15d65f8ea7ea0c8de66421c406cec0e2e98ed6777686d1d6f0e331bb5306"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "53bb30a86b568240175d45ccd2261496b659d70eae2a9cdb3b9260653dd21ea3",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1760,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/57b0c496-5e62-5c35-ba27-1114cd362637-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11476,
+  "format": "webp",
+  "sha256": "4db786cf8cc65a73adb6d29beeae7b3e3d3ce74edbe9311f7481b04245df952c",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          242,
+          130
+        ],
+        "margins": [
+          16,
+          11,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.8828125,
+          0.85
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          240,
+          128
+        ],
+        "margins": [
+          18,
+          13,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          240,
+          127
+        ],
+        "margins": [
+          19,
+          14,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 54,
+    "enclosedTransparent": 455,
+    "faint": 696,
+    "possibleMatte": 203
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.9373,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:37:36.513405+00:00"
+}

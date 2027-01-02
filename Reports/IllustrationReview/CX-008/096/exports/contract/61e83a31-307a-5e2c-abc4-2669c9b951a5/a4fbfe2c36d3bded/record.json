@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "61e83a31-307a-5e2c-abc4-2669c9b951a5",
+    "variant": "adult",
+    "group": "spiny",
+    "view": "lateral",
+    "revision": 2,
+    "id": "61e83a31-307a-5e2c-abc4-2669c9b951a5",
+    "assetID": "illus:61e83a31-307a-5e2c-abc4-2669c9b951a5:adult:lateral",
+    "scientificName": "Pontinus furcirhinus",
+    "commonName": "Red sciorpionfish",
+    "master": "Reports/IllustrationReview/CX-008/096/61e83a31-307a-5e2c-abc4-2669c9b951a5/r2/native.png",
+    "nativeSHA256": "f0af23a3378a3c86ac16fadeda6a54fa04c06f36cfbb5719c43b5f50ebefaa36",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check third spine placement, only one short spine clearly visible before it. Catalog spelling requires review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/096/61e83a31-307a-5e2c-abc4-2669c9b951a5/r2/generation.json",
+    "generationSHA256": "b451348c660ace29a41176fb99749c3700fb07b23f78e4a541fa677f2f6df44c",
+    "origin": "Reports/IllustrationReview/CX-008/096/61e83a31-307a-5e2c-abc4-2669c9b951a5/r2/generation.json",
+    "originSHA256": "b451348c660ace29a41176fb99749c3700fb07b23f78e4a541fa677f2f6df44c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a4fbfe2c36d3bded9546f7ce93ee7d7c4002f1f32971f8eac5396f50120ac189",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      21,
+      19,
+      1756,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/61e83a31-307a-5e2c-abc4-2669c9b951a5-illus-adult-lateral-r2.webp",
+  "bytes": 137244,
+  "format": "webp",
+  "sha256": "5afec162f835bafbed9f5c9487a2d294f2a7f143d690d7b33a181ec5bed0ad2b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          48,
+          45,
+          975,
+          512
+        ],
+        "margins": [
+          48,
+          45,
+          49,
+          46
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.8369175627240143
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          47,
+          956,
+          496
+        ],
+        "margins": [
+          67,
+          47,
+          68,
+          62
+        ],
+        "occupancy": [
+          0.8681640625,
+          0.8046594982078853
+        ],
+        "centerOffset": [
+          -0.5,
+          -7.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          49,
+          955,
+          495
+        ],
+        "margins": [
+          68,
+          49,
+          69,
+          63
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7992831541218638
+        ],
+        "centerOffset": [
+          -0.5,
+          -7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 184,
+    "outsideLargest": 535,
+    "enclosedTransparent": 2320,
+    "faint": 6192,
+    "possibleMatte": 1339
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.3267,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:02:32.859297+00:00"
+}

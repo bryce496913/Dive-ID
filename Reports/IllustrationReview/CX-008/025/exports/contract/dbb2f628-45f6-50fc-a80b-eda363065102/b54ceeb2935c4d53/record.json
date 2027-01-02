@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "dbb2f628-45f6-50fc-a80b-eda363065102",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "dbb2f628-45f6-50fc-a80b-eda363065102",
+    "assetID": "illus:dbb2f628-45f6-50fc-a80b-eda363065102:adult:lateral",
+    "scientificName": "Gymnothorax buroensis",
+    "commonName": "Latticetail moray",
+    "master": "Reports/IllustrationReview/CX-008/025/dbb2f628-45f6-50fc-a80b-eda363065102/native.png",
+    "nativeSHA256": "06c30bbb2eb84efc0e26d126577a75b79b60cadc803bd2c75c056d8988febeb4",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check lattice density, eye stripe and body proportions."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/dbb2f628-45f6-50fc-a80b-eda363065102/generation.json",
+    "generationSHA256": "ed86d925f52bdf8bd6b8d21277fb2be284fd014eeb6b3d204d46060157b5a934",
+    "origin": "Reports/IllustrationReview/CX-008/025/dbb2f628-45f6-50fc-a80b-eda363065102/generation.json",
+    "originSHA256": "ed86d925f52bdf8bd6b8d21277fb2be284fd014eeb6b3d204d46060157b5a934"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b54ceeb2935c4d532195c66877f53930619e4012d6e14765386dac79e250b735",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      21,
+      0,
+      2158,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/dbb2f628-45f6-50fc-a80b-eda363065102-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7644,
+  "format": "webp",
+  "sha256": "d5833ceec97c695d34765c970313b708aca79a67e58a48d0c98a7ca89cce5e1a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          19,
+          242,
+          82
+        ],
+        "margins": [
+          14,
+          19,
+          14,
+          20
+        ],
+        "occupancy": [
+          0.890625,
+          0.6176470588235294
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          16,
+          26,
+          240,
+          74
+        ],
+        "margins": [
+          16,
+          26,
+          16,
+          28
+        ],
+        "occupancy": [
+          0.875,
+          0.47058823529411764
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          26,
+          239,
+          73
+        ],
+        "margins": [
+          17,
+          26,
+          17,
+          29
+        ],
+        "occupancy": [
+          0.8671875,
+          0.46078431372549017
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 24,
+    "enclosedTransparent": 340,
+    "faint": 497,
+    "possibleMatte": 101
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3418,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:34:45.622964+00:00"
+}

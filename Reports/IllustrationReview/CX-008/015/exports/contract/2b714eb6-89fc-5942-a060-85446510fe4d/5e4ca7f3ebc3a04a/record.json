@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2b714eb6-89fc-5942-a060-85446510fe4d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2b714eb6-89fc-5942-a060-85446510fe4d",
+    "assetID": "illus:2b714eb6-89fc-5942-a060-85446510fe4d:adult:lateral",
+    "scientificName": "Dascyllus auripinnis",
+    "commonName": "Dascyllus auripinnis",
+    "master": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/native.png",
+    "nativeSHA256": "aa3ade47b67405ccfe2a6fa73f58de84e6704e1d9aefd4818a9ca3fd8d4c883e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review spot size, yellow fin extent and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/generation.json",
+    "generationSHA256": "2292562c7eb60decb3d64083fc94cc5ba176cb7c4e06de236adcf3c275d27194",
+    "origin": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/generation.json",
+    "originSHA256": "2292562c7eb60decb3d64083fc94cc5ba176cb7c4e06de236adcf3c275d27194"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "5e4ca7f3ebc3a04a1b60db5f404ac09d3badd0e1f53ce053fc34acde5d7e22dd",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/2b714eb6-89fc-5942-a060-85446510fe4d-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14910,
+  "format": "webp",
+  "sha256": "673e3fe6d0530c4dc25877460605e5b25ae5e3328820a8a18b36dc7c9ee8860b",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          12,
+          242,
+          167
+        ],
+        "margins": [
+          11,
+          12,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8611111111111112
+        ],
+        "centerOffset": [
+          -1.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          20,
+          21,
+          240,
+          159
+        ],
+        "margins": [
+          20,
+          21,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.859375,
+          0.7666666666666667
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          22,
+          240,
+          158
+        ],
+        "margins": [
+          21,
+          22,
+          16,
+          22
+        ],
+        "occupancy": [
+          0.85546875,
+          0.7555555555555555
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 86,
+    "outsideLargest": 637,
+    "enclosedTransparent": 563,
+    "faint": 2361,
+    "possibleMatte": 1604
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.403,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T09:02:50.765044+00:00"
+}

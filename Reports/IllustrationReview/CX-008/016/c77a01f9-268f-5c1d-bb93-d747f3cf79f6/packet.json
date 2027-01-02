@@ -1,0 +1,91 @@
+{
+  "speciesId": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4344",
+    "inaturalist:photo:683338361"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPlectroglyphidodon apicalis (Australian gregory), c77a01f9-268f-5c1d-bb93-d747f3cf79f6. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 15 cm total length. Recorded at depths of 1–5 m.\n\nG — Biology\nAdult. Deep oval compressed grey-brown damselfish, fine faint striping and small blue head spots. Brown dorsal with subtle dark mark, muted orange forked tail, dusky blue pelvic and anal fins. compressed. oval. forked. terminal mouth. Dorsal fin: 13 spines, 15–16 soft rays. Anal fin: 2 spines, 13 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "13aa10c0785b9c628989dbad89680c855e5f840356fe1a5df79d840d7d23e0a6",
+  "appearanceSHA256": "1d0d77a50e2625c4296128f98e368a53dcc994369c01a1268d5bb363812992d7",
+  "identitySHA256": "da5d90e6ce12d19f820f6e75274a62048bfe264ceb9ec320b3ed64e42bbec2d5",
+  "promptSHA256": "feedee35cc8c89e2b04f494d357a9cb5000b3e6a0c1db7ac96c89777b5bde0e5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "updated_scientific_name: First listed as Stegastes apicalis."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+    "scientificName": "Plectroglyphidodon apicalis",
+    "commonName": "Australian gregory",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4344",
+      "inaturalist:photo:683338361"
+    ],
+    "priorHold": "Distant dark silhouette in reef shadow. inaturalist:photo:683338361",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:453",
+        "lineSHA256": "09a4a379df9a642d0a221420bfc7743c2a1ff4550fd8698fd737d61313e85eee"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4344",
+        "lineSHA256": "def25f80ddd06b588ddec78b1b629ada51bd4a0a53d4b5760b1b51be29e30978"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Stegastes apicalis",
+        "lineSHA256": "b585b3d75fc5a14982d6253e7e3c7b74fc778ac44d4a8d86a40cbae578db1e7d"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval compressed grey-brown damselfish, fine faint striping and small blue head spots. Brown dorsal with subtle dark mark, muted orange forked tail, dusky blue pelvic and anal fins. compressed. oval. forked. terminal mouth. Dorsal fin: 13 spines, 15–16 soft rays. Anal fin: 2 spines, 13 soft rays",
+    "reviewEvidence": "Archive dark reef silhouette. Key 453 and FishBase 4344 support brown ground. Main form fin colours and head spotting from 4344 resolve shadow. Verify colour extent."
+  },
+  "photo": "archive/legacy-species-images/Images/c77a01f9-268f-5c1d-bb93-d747f3cf79f6-inat-683338361.jpg",
+  "photoSHA256": "c0848f4ebe2b369cd899c46296204ff9840417d9ea84b18d9a9c0be21f4e4af8"
+}

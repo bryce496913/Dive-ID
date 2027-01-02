@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "22a1fb9d-bec4-5aff-9027-4398ff276a65",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "22a1fb9d-bec4-5aff-9027-4398ff276a65",
+    "assetID": "illus:22a1fb9d-bec4-5aff-9027-4398ff276a65:adult:lateral",
+    "scientificName": "Parupeneus cyclostomus",
+    "commonName": "Gold-saddle goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/22a1fb9d-bec4-5aff-9027-4398ff276a65/native.png",
+    "nativeSHA256": "78bd66a052c2ced4b05f937da162297f0e1a0d98e829bba58e012ef23eac0fac",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review barbel length, saddle boundary, tail margin and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/22a1fb9d-bec4-5aff-9027-4398ff276a65/generation.json",
+    "generationSHA256": "f329cad53dce650e353844960128f7b28a40f83f841edf015432e5cc9fbfb16a",
+    "origin": "Reports/IllustrationReview/CX-008/008/22a1fb9d-bec4-5aff-9027-4398ff276a65/generation.json",
+    "originSHA256": "f329cad53dce650e353844960128f7b28a40f83f841edf015432e5cc9fbfb16a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "29f678ad4a8e4f12006821138a410cbf30198d566e241308046ce4cc169c35ec",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      15,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/22a1fb9d-bec4-5aff-9027-4398ff276a65-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10148,
+  "format": "webp",
+  "sha256": "f3c6c999c08b906f9380ece4c1a129db8aeec90de3c5221c730cb43bfa535144",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          15,
+          245,
+          118
+        ],
+        "margins": [
+          13,
+          15,
+          11,
+          20
+        ],
+        "occupancy": [
+          0.90625,
+          0.7463768115942029
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          17,
+          243,
+          116
+        ],
+        "margins": [
+          18,
+          17,
+          13,
+          22
+        ],
+        "occupancy": [
+          0.87890625,
+          0.717391304347826
+        ],
+        "centerOffset": [
+          2.5,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          19,
+          243,
+          115
+        ],
+        "margins": [
+          19,
+          19,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.875,
+          0.6956521739130435
+        ],
+        "centerOffset": [
+          3.0,
+          -2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 30,
+    "outsideLargest": 190,
+    "enclosedTransparent": 442,
+    "faint": 925,
+    "possibleMatte": 398
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6299,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T06:03:08.040183+00:00"
+}

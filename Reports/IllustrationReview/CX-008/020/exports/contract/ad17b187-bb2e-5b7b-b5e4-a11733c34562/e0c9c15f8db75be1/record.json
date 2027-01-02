@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ad17b187-bb2e-5b7b-b5e4-a11733c34562",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ad17b187-bb2e-5b7b-b5e4-a11733c34562",
+    "assetID": "illus:ad17b187-bb2e-5b7b-b5e4-a11733c34562:adult:lateral",
+    "scientificName": "Pycnochromis flavipectoralis",
+    "commonName": "Malayan chromis",
+    "master": "Reports/IllustrationReview/CX-008/020/ad17b187-bb2e-5b7b-b5e4-a11733c34562/native.png",
+    "nativeSHA256": "737ff06004c173be218ceca2256cc0ad39077d789507cd3ecf6c3a7b85327a2a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pale margins and extent of yellow spot."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/020/ad17b187-bb2e-5b7b-b5e4-a11733c34562/generation.json",
+    "generationSHA256": "2fe6ded2794bca5127a4e55d3f3d95d39f65fa9c5f73dcf61f6f999e71d7d36c",
+    "origin": "Reports/IllustrationReview/CX-008/020/ad17b187-bb2e-5b7b-b5e4-a11733c34562/generation.json",
+    "originSHA256": "2fe6ded2794bca5127a4e55d3f3d95d39f65fa9c5f73dcf61f6f999e71d7d36c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e0c9c15f8db75be16b15740ed569b3a09867062ad37bcbd8b40f811efc947b40",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 1024,
+  "height": 555,
+  "path": "display/ad17b187-bb2e-5b7b-b5e4-a11733c34562-illus-adult-lateral-r1.webp",
+  "bytes": 115596,
+  "format": "webp",
+  "sha256": "3b685649c13671f1509c1e107578703fb5fd11b0752bee9facb70027853094b4",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          509
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8342342342342343
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          56,
+          963,
+          494
+        ],
+        "margins": [
+          77,
+          56,
+          61,
+          61
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7891891891891892
+        ],
+        "centerOffset": [
+          8.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          57,
+          962,
+          493
+        ],
+        "margins": [
+          78,
+          57,
+          62,
+          62
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7855855855855856
+        ],
+        "centerOffset": [
+          8.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 738,
+    "outsideLargest": 7883,
+    "enclosedTransparent": 2368,
+    "faint": 19499,
+    "possibleMatte": 15993
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.817,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:55:25.587985+00:00"
+}

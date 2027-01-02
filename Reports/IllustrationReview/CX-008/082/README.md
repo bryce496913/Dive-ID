@@ -9,7 +9,7 @@ Species | Revision | Files | Review
 Dactyloptena orientalis | — | — | Oblique folded pectorals hide wing pattern and tail margin. Verify range. inaturalist:photo:65058034
 Chilomycterus antennatus | — | — | Pale ring pattern on tiny fish. Confirm adult appearance and spine arrangement. inaturalist:photo:287635952
 Chilomycterus antillarum | — | — | Front view resolves web pattern but no tail or lateral contour. inaturalist:photo:565858096
-Chilomycterus reticulatus | — | — | Overhead surface view distorts outline and obscures fin spots. inaturalist:photo:18859166
+[Chilomycterus reticulatus](548b5397-a694-5bcd-8b0b-47898df4a675/) | 1 | [master](548b5397-a694-5bcd-8b0b-47898df4a675/native.png) · [display](exports/contract/548b5397-a694-5bcd-8b0b-47898df4a675/e2cf3300c132b1ef/display/548b5397-a694-5bcd-8b0b-47898df4a675-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/548b5397-a694-5bcd-8b0b-47898df4a675/57d6d1ef4222c1e2/thumbnails/548b5397-a694-5bcd-8b0b-47898df4a675-illus-adult-lateral-r1-thumb.webp) | Pair passes · Review spine size and body depth.
 Chilomycterus schoepfii | — | — | Tiny inflated juvenile. Need resting adult stripes. inaturalist:photo:19440958
 Cyclichthys orbicularis | — | — | Dry skeleton lacks live colour and fin membranes. inaturalist:photo:178887076
 Cyclichthys spilostylus | — | — | Reef hides posterior body and diagnostic fin bases. inaturalist:photo:582441044

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ecb846a1-e417-5e72-b367-5dfb064cb4c2",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ecb846a1-e417-5e72-b367-5dfb064cb4c2",
+    "assetID": "illus:ecb846a1-e417-5e72-b367-5dfb064cb4c2:adult:lateral",
+    "scientificName": "Pervagor janthinosoma",
+    "commonName": "Blackbar filefish",
+    "master": "Reports/IllustrationReview/CX-008/090/ecb846a1-e417-5e72-b367-5dfb064cb4c2/native.png",
+    "nativeSHA256": "4ba84b99441f664024358e2600eb5e0faccf803fdee884a4cce8f9adb00c1859",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check bar length, dorsal origin, tail saturation and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/090/ecb846a1-e417-5e72-b367-5dfb064cb4c2/generation.json",
+    "generationSHA256": "219d69284c38653bb4b68a967ff7b0ce8ee6aad92867e994ed055a4ca3ef15af",
+    "origin": "Reports/IllustrationReview/CX-008/090/ecb846a1-e417-5e72-b367-5dfb064cb4c2/generation.json",
+    "originSHA256": "219d69284c38653bb4b68a967ff7b0ce8ee6aad92867e994ed055a4ca3ef15af"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "d9f70afbb55cf10dd6b94d5fc66b3477de49068983b9a199449598e6dcfca0da",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1745,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 566,
+  "path": "display/ecb846a1-e417-5e72-b367-5dfb064cb4c2-illus-adult-lateral-r1.webp",
+  "bytes": 148322,
+  "format": "webp",
+  "sha256": "3c152ca98cb5f580cc668ca8a8c40de8f3d7264672e4a44bc9319fca3bdcc818",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          50
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8303886925795053
+        ],
+        "centerOffset": [
+          0.0,
+          -2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          78,
+          71,
+          971,
+          495
+        ],
+        "margins": [
+          78,
+          71,
+          53,
+          71
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.7491166077738516
+        ],
+        "centerOffset": [
+          12.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          71,
+          970,
+          494
+        ],
+        "margins": [
+          79,
+          71,
+          54,
+          72
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.7473498233215548
+        ],
+        "centerOffset": [
+          12.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 193,
+    "outsideLargest": 1163,
+    "enclosedTransparent": 2266,
+    "faint": 20000,
+    "possibleMatte": 12924
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.9965,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T04:07:31.534457+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+    "assetID": "illus:5f857d09-d3db-5be0-adfc-918eb8c1baec:adult:lateral",
+    "scientificName": "Hypsypops rubicundus",
+    "commonName": "Garibaldi damselfish",
+    "master": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/native.png",
+    "nativeSHA256": "b68b859b85d6ef621aaebca01cd5c7529294c0e389daffb2197009fce7e6e68a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pelvic fin missing or concealed. Correct before approval."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/generation.json",
+    "generationSHA256": "2a5a085e3f1ddec506ef7b52cf77a4b900853c56e3a217129825e6ab924546e0",
+    "origin": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/generation.json",
+    "originSHA256": "2a5a085e3f1ddec506ef7b52cf77a4b900853c56e3a217129825e6ab924546e0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1c86d2b29afea3e4d856d96f2d1bb4b51d9bb6bdb3c8582cef8135fb1c2c55d3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/5f857d09-d3db-5be0-adfc-918eb8c1baec-illus-adult-lateral-r1.webp",
+  "bytes": 105348,
+  "format": "webp",
+  "sha256": "456fa9d03c3ad084ba030583f3cae4774bc7579b485724cd8d2e87bf3fa5fc20",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          105,
+          54,
+          939,
+          484
+        ],
+        "margins": [
+          105,
+          54,
+          85,
+          78
+        ],
+        "occupancy": [
+          0.814453125,
+          0.7651245551601423
+        ],
+        "centerOffset": [
+          10.0,
+          -12.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          106,
+          55,
+          938,
+          483
+        ],
+        "margins": [
+          106,
+          55,
+          86,
+          79
+        ],
+        "occupancy": [
+          0.8125,
+          0.7615658362989324
+        ],
+        "centerOffset": [
+          10.0,
+          -12.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 202,
+    "outsideLargest": 935,
+    "enclosedTransparent": 1919,
+    "faint": 6291,
+    "possibleMatte": 975
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2066,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:45:12.076598+00:00"
+}

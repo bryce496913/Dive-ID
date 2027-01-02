@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5",
+    "assetID": "illus:fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5:adult:lateral",
+    "scientificName": "Stegastes planifrons",
+    "commonName": "Threespot damselfish",
+    "master": "Reports/IllustrationReview/CX-008/021/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/native.png",
+    "nativeSHA256": "ccd673fd1a16143f51227c8890ab5fe90a6cb82d9f063d88db1bb2946ba89dba",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check adult dorsal mark, stripe intensity and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/generation.json",
+    "generationSHA256": "77e2dc23b456f2045197cdbfc5e5efd566483280d18c7d19a8721f3297bea717",
+    "origin": "Reports/IllustrationReview/CX-008/021/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5/generation.json",
+    "originSHA256": "77e2dc23b456f2045197cdbfc5e5efd566483280d18c7d19a8721f3297bea717"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "9b537759bb7b45dc6424a9a0a05c687782bb61561c83d46061d42bb217f5bde6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      43,
+      1516,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 174,
+  "path": "thumbnails/fecc27c5-f9a9-5a1a-a323-bd2a8c33c2d5-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12510,
+  "format": "webp",
+  "sha256": "63759c3f7f641644a68390c91c3fb7276341b8d12edf9fce5334cfda0814d0db",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          15,
+          242,
+          156
+        ],
+        "margins": [
+          18,
+          15,
+          14,
+          18
+        ],
+        "occupancy": [
+          0.875,
+          0.8103448275862069
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          17,
+          240,
+          154
+        ],
+        "margins": [
+          20,
+          17,
+          16,
+          20
+        ],
+        "occupancy": [
+          0.859375,
+          0.7873563218390804
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          18,
+          239,
+          153
+        ],
+        "margins": [
+          21,
+          18,
+          17,
+          21
+        ],
+        "occupancy": [
+          0.8515625,
+          0.7758620689655172
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 3,
+    "enclosedTransparent": 518,
+    "faint": 760,
+    "possibleMatte": 221
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3086,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:16:27.351339+00:00"
+}

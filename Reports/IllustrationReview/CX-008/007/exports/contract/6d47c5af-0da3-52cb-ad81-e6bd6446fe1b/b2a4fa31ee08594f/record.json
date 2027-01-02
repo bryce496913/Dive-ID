@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "6d47c5af-0da3-52cb-ad81-e6bd6446fe1b",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6d47c5af-0da3-52cb-ad81-e6bd6446fe1b",
+    "assetID": "illus:6d47c5af-0da3-52cb-ad81-e6bd6446fe1b:adult:lateral",
+    "scientificName": "Plectorhinchus polytaenia",
+    "commonName": "Ribboned sweetlips",
+    "master": "Reports/IllustrationReview/CX-008/007/6d47c5af-0da3-52cb-ad81-e6bd6446fe1b/native.png",
+    "nativeSHA256": "616cb6b3650042aa2442141a8d7a0c573124ac0156495d4f5deb97e8e7f61051",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review possible spurious tail ring and broad stripes against finer archived pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/007/6d47c5af-0da3-52cb-ad81-e6bd6446fe1b/generation.json",
+    "generationSHA256": "42ae9c7e6c03402892ef6604056280706807b5183f2005286ca73c1a56ec21e3",
+    "origin": "Reports/IllustrationReview/CX-008/007/6d47c5af-0da3-52cb-ad81-e6bd6446fe1b/generation.json",
+    "originSHA256": "42ae9c7e6c03402892ef6604056280706807b5183f2005286ca73c1a56ec21e3"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b2a4fa31ee08594f58ff34b87409bbb2ffe1e116128e711339d7c22ff2a9c217",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1764,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/6d47c5af-0da3-52cb-ad81-e6bd6446fe1b-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14536,
+  "format": "webp",
+  "sha256": "d0974be94412ac5809e351f5e13df4b8dfbf24ca720678e35c42d0e287d7dbad",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          12,
+          242,
+          128
+        ],
+        "margins": [
+          16,
+          12,
+          14,
+          11
+        ],
+        "occupancy": [
+          0.8828125,
+          0.8345323741007195
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          14,
+          240,
+          126
+        ],
+        "margins": [
+          18,
+          14,
+          16,
+          13
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8057553956834532
+        ],
+        "centerOffset": [
+          1.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          15,
+          239,
+          125
+        ],
+        "margins": [
+          18,
+          15,
+          17,
+          14
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7913669064748201
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 6,
+    "enclosedTransparent": 457,
+    "faint": 706,
+    "possibleMatte": 66
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.9493,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:19:47.124403+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "assetID": "illus:a4f91fc5-e9d8-55fc-8564-1a282752f2d4:adult:lateral",
+    "scientificName": "Abudefduf concolor",
+    "commonName": "Dusky seargent",
+    "master": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/native.png",
+    "nativeSHA256": "5b66a0f52ad0670c6d8825f631c6df32a66388904c37c37ebfc920ac8bef8e54",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check faint tail root shading, bar count, transparency and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+    "generationSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22",
+    "origin": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+    "originSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c5c274673d160545c3060c7fddd4f1f060f674effa02a65570cbf0832f54e800",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1522,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 719,
+  "path": "display/a4f91fc5-e9d8-55fc-8564-1a282752f2d4-illus-adult-lateral-r2.webp",
+  "bytes": 134372,
+  "format": "webp",
+  "sha256": "16198207705d78ca07af138259d4d363fe446868616da521694148b8f7fe6bef",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          673
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8720445062586927
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          95,
+          106,
+          957,
+          613
+        ],
+        "margins": [
+          95,
+          106,
+          67,
+          106
+        ],
+        "occupancy": [
+          0.841796875,
+          0.7051460361613352
+        ],
+        "centerOffset": [
+          14.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          107,
+          956,
+          612
+        ],
+        "margins": [
+          95,
+          107,
+          68,
+          107
+        ],
+        "occupancy": [
+          0.8408203125,
+          0.7023643949930459
+        ],
+        "centerOffset": [
+          13.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1250,
+    "outsideLargest": 14223,
+    "enclosedTransparent": 3531,
+    "faint": 22279,
+    "possibleMatte": 18586
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8279,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:07:55.164697+00:00"
+}

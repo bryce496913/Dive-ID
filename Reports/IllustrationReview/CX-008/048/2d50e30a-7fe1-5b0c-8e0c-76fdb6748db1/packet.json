@@ -1,0 +1,96 @@
+{
+  "speciesId": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:6456",
+    "inaturalist:photo:86924537"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCephalopholis urodeta (Darkfin hind), 2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 28 cm total length. Recorded at depths of 0–60 m.\n\nG — Biology\nAdult. Robust reddish brown hind, pale brick red head covered in small orange red dots, large oblique mouth and projecting lower jaw. Mottled pale vertical bars over flank darkening strongly towards rear. Orange red pectoral. Spread dark maroon rounded caudal with exactly TWO narrow clean white diagonal stripes diverging from base toward upper and lower tips like a sideways V opening towards trailing edge. compressed. torpedo. superior mouth. Dorsal fin: 9 spines, 14–16 soft rays. Anal fin: 3 spines, 8–9 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "34582a5ad91bca8b00f79dc96cb8d9bd997e2b147fcdccd7a9f2ca8b0433aa35",
+  "appearanceSHA256": "3c490e353e062e2b51a50734b8d083cb97bf7a428957a15e41eeba70f345b3dd",
+  "identitySHA256": "1a80ce18a4d1ac0f978f8b36895fddf82c20cf40cb853bc81fd26d4be1ba1dd5",
+  "promptSHA256": "19556a60151fdeb42fba43585c7fcc2ee25d66608eb243ac8b8ab2c91e4d272a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+    "scientificName": "Cephalopholis urodeta",
+    "commonName": "Darkfin hind",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:6456",
+      "inaturalist:photo:86924537"
+    ],
+    "priorHold": "Rear fins folded against reef. Confirm dark caudal area and white markings in open water. inaturalist:photo:86924537",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:217,824",
+        "lineSHA256": "874034d855900128c1c0ec0e2a0faf5f600ddfa2737832d5814a05d2df981bae"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:6456",
+        "lineSHA256": "eded9ba61e4d49b2141d993a9e69b158affe4fc5f745c300bfe9310572382cec"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Cephalopholis urodeta",
+        "lineSHA256": "c80ced46535c0f21beadcaf9d7f159b7b9404fa7c8b0b91e7437c3c7396b6536"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:86924537",
+        "lineSHA256": "e0a67e2a0a07359be7b33889217bd0bebebd32be58886b9b195c3873d8d21c7f"
+      }
+    ],
+    "diagnostics": "Adult. Robust reddish brown hind, pale brick red head covered in small orange red dots, large oblique mouth and projecting lower jaw. Mottled pale vertical bars over flank darkening strongly towards rear. Orange red pectoral. Spread dark maroon rounded caudal with exactly TWO narrow clean white diagonal stripes diverging from base toward upper and lower tips like a sideways V opening towards trailing edge. compressed. torpedo. superior mouth. Dorsal fin: 9 spines, 14–16 soft rays. Anal fin: 3 spines, 8–9 soft rays",
+    "reviewEvidence": "Archive 86924537 resolves red mottled head, flank bars and posterior darkening. Keys 217 and 824 plus FishBase 6456 corroborate rounded tail and white stripes, article resolves diagonal orientation. Check tail angles against folded specimen."
+  },
+  "photo": "archive/legacy-species-images/Images/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1-inat-86924537.jpg",
+  "photoSHA256": "1ef81a97929498a1f5285edacb338da32990f4a315b600ee334eb9e863f10b64"
+}

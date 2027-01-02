@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+    "assetID": "illus:4ed5bf71-3c34-5e89-8be5-09bfbb08fc01:adult:lateral",
+    "scientificName": "Neopomacentrus azysron",
+    "commonName": "Yellowtail demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/native.png",
+    "nativeSHA256": "502721fd9dae44dc330fa5eebdfd8f87e8e0bf369b0dfd324e35cca8a57ebb71",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dark spot distribution, dorsal spines and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+    "generationSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0",
+    "origin": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+    "originSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e12169536e31c2afb0bafd733bf76633e8c38aaf9faf492bd01e1319b5c05106",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1758,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01-illus-adult-lateral-r1.webp",
+  "bytes": 121468,
+  "format": "webp",
+  "sha256": "c95dabdf21593d472cfd49ea0a5b61103adc40f909dd1532eb0c98b549e05761",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          516
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          46
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8362989323843416
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          90,
+          62,
+          958,
+          502
+        ],
+        "margins": [
+          90,
+          62,
+          66,
+          60
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7829181494661922
+        ],
+        "centerOffset": [
+          12.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          90,
+          63,
+          957,
+          501
+        ],
+        "margins": [
+          90,
+          63,
+          67,
+          61
+        ],
+        "occupancy": [
+          0.8466796875,
+          0.7793594306049823
+        ],
+        "centerOffset": [
+          11.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 548,
+    "outsideLargest": 3293,
+    "enclosedTransparent": 2375,
+    "faint": 11712,
+    "possibleMatte": 5239
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1666,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:06:00.179173+00:00"
+}

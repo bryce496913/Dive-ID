@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ee784f87-adfb-539e-99a3-cedb0bab9dd1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ee784f87-adfb-539e-99a3-cedb0bab9dd1",
+    "assetID": "illus:ee784f87-adfb-539e-99a3-cedb0bab9dd1:adult:lateral",
+    "scientificName": "Amphiprion chrysogaster",
+    "commonName": "Mauritian anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/ee784f87-adfb-539e-99a3-cedb0bab9dd1/native.png",
+    "nativeSHA256": "8493441b68b81a1f1bc62704ffc90987532102a7f8b3c1d5eeaddb624779f849",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify midbody bar angle, pelvic colour and dorsal clearance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/ee784f87-adfb-539e-99a3-cedb0bab9dd1/generation.json",
+    "generationSHA256": "c89568510c0c592f804ed73da1ec6f3765dfc04f4fb47a3417c71bb793a415b2",
+    "origin": "Reports/IllustrationReview/CX-008/011/ee784f87-adfb-539e-99a3-cedb0bab9dd1/generation.json",
+    "originSHA256": "c89568510c0c592f804ed73da1ec6f3765dfc04f4fb47a3417c71bb793a415b2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "409f4225db89e6c1c4f8c43d555cfb518b291879c96681984c6209a62aa271ad",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      63,
+      14,
+      1768,
+      887
+    ],
+    "pad": 84
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/ee784f87-adfb-539e-99a3-cedb0bab9dd1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11718,
+  "format": "webp",
+  "sha256": "97e31c938e988895a5e988bdca6b96ff2c77d7f581a2d3e94f27dce0bb67f842",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          9,
+          237,
+          131
+        ],
+        "margins": [
+          12,
+          9,
+          19,
+          11
+        ],
+        "occupancy": [
+          0.87890625,
+          0.8591549295774648
+        ],
+        "centerOffset": [
+          -3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          14,
+          11,
+          235,
+          129
+        ],
+        "margins": [
+          14,
+          11,
+          21,
+          13
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8309859154929577
+        ],
+        "centerOffset": [
+          -3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          14,
+          13,
+          234,
+          128
+        ],
+        "margins": [
+          14,
+          13,
+          22,
+          14
+        ],
+        "occupancy": [
+          0.859375,
+          0.8098591549295775
+        ],
+        "centerOffset": [
+          -4.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 31,
+    "enclosedTransparent": 411,
+    "faint": 659,
+    "possibleMatte": 230
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.422,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:18:18.508600+00:00"
+}

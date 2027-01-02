@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "87727436-cafc-58b3-8818-f77fcbf554b7",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "87727436-cafc-58b3-8818-f77fcbf554b7",
+    "assetID": "illus:87727436-cafc-58b3-8818-f77fcbf554b7:adult:lateral",
+    "scientificName": "Amphiprion biaculeatus",
+    "commonName": "Spinecheek anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/native.png",
+    "nativeSHA256": "e1be236b448655f026da3fc60fcb33c9c7aae4479e2bcefc940af984831173a3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check spine angle, fin counts, transparency and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/generation.json",
+    "generationSHA256": "0173c4f8443d4546cb658fd7090d507cd30ff5d9cb03ebdd0e3e915871f360e4",
+    "origin": "Reports/IllustrationReview/CX-008/011/87727436-cafc-58b3-8818-f77fcbf554b7/generation.json",
+    "originSHA256": "0173c4f8443d4546cb658fd7090d507cd30ff5d9cb03ebdd0e3e915871f360e4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "925f7dc52eca0e192f77a0e1fa5f510b67e41de98acb64753186c16a8627ea2e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1520,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/87727436-cafc-58b3-8818-f77fcbf554b7-illus-adult-lateral-r1.webp",
+  "bytes": 147906,
+  "format": "webp",
+  "sha256": "5c3977cf5ae723ad5f11f8d75bcbfb6ccc0aac71b9ac924b206045a8a8e9fd3d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          672
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          83,
+          959,
+          639
+        ],
+        "margins": [
+          77,
+          83,
+          65,
+          79
+        ],
+        "occupancy": [
+          0.861328125,
+          0.7743732590529248
+        ],
+        "centerOffset": [
+          6.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          78,
+          84,
+          958,
+          638
+        ],
+        "margins": [
+          78,
+          84,
+          66,
+          80
+        ],
+        "occupancy": [
+          0.859375,
+          0.7715877437325905
+        ],
+        "centerOffset": [
+          6.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 532,
+    "outsideLargest": 3397,
+    "enclosedTransparent": 2379,
+    "faint": 9506,
+    "possibleMatte": 5955
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1936,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:05:23.010150+00:00"
+}

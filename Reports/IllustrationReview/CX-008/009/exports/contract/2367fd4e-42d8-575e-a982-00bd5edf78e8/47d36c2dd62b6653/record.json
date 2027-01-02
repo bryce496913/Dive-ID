@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2367fd4e-42d8-575e-a982-00bd5edf78e8",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2367fd4e-42d8-575e-a982-00bd5edf78e8",
+    "assetID": "illus:2367fd4e-42d8-575e-a982-00bd5edf78e8:adult:lateral",
+    "scientificName": "Pentapodus paradiseus",
+    "commonName": "Paradise whiptail",
+    "master": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/native.png",
+    "nativeSHA256": "71cd4ce837bb8757a60dd782e19e31abaa586fc1e576c95ad269b8025fd6a971",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dorsal mark, snout line count and thin filament margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/generation.json",
+    "generationSHA256": "e32dcb1dd913ef4f085e4bfb31f51b2d8c1fc00fab7ce0015a5f7fee416ee391",
+    "origin": "Reports/IllustrationReview/CX-008/009/2367fd4e-42d8-575e-a982-00bd5edf78e8/generation.json",
+    "originSHA256": "e32dcb1dd913ef4f085e4bfb31f51b2d8c1fc00fab7ce0015a5f7fee416ee391"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "47d36c2dd62b6653e13b2bc51e4212d30fb6bea5b7c7ee0d3ef7450dad8b82b7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      23,
+      0,
+      2171,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 406,
+  "path": "display/2367fd4e-42d8-575e-a982-00bd5edf78e8-illus-adult-lateral-r1.webp",
+  "bytes": 72796,
+  "format": "webp",
+  "sha256": "bcc3e02e6808bf42002dafcf162b9bcb5c4cdcc19df3ee2d8cf10b8f9f656fac",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          971,
+          353
+        ],
+        "margins": [
+          46,
+          46,
+          53,
+          53
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.7561576354679803
+        ],
+        "centerOffset": [
+          -3.5,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          72,
+          969,
+          348
+        ],
+        "margins": [
+          48,
+          72,
+          55,
+          58
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.6798029556650246
+        ],
+        "centerOffset": [
+          -3.5,
+          7.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          73,
+          961,
+          347
+        ],
+        "margins": [
+          48,
+          73,
+          63,
+          59
+        ],
+        "occupancy": [
+          0.8916015625,
+          0.6748768472906403
+        ],
+        "centerOffset": [
+          -7.5,
+          7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 89,
+    "outsideLargest": 649,
+    "enclosedTransparent": 2029,
+    "faint": 5366,
+    "possibleMatte": 2278
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.8691,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T11:23:00.723727+00:00"
+}

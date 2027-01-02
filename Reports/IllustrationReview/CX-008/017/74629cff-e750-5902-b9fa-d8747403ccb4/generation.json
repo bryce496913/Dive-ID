@@ -1,0 +1,84 @@
+{
+  "speciesId": "74629cff-e750-5902-b9fa-d8747403ccb4",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5718",
+    "inaturalist:photo:15190481"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPomacentrus brachialis (Charcoal damsel), 74629cff-e750-5902-b9fa-d8747403ccb4. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 10.33 cm standard length. Recorded at depths of 6–40 m.\n\nG — Biology\nAdult. Deep oval charcoal damselfish, uniformly very dark including its slightly forked tail and rounded soft dorsal and anal, black spot at pectoral base, subtle yellow iris around black pupil. No yellow flank marks. compressed. oval. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 14–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a117da88538f6ccaf8979152cea6f2e41a33ef744673643d60476a0d4c7f28e8",
+  "appearanceSHA256": "1ad8ebdbc2ab6468d8ddcdbaf32196426cfd512cf35577fb596c4b0cf0464dfd",
+  "identitySHA256": "80de55f489aa60ec6c2ef54dafd199f57b3d826a944781c1894a74a96aa0f061",
+  "promptSHA256": "8dc2d28ef1a53142b4aff7c97eb34e59a1ac09607271337ed46b5c38d9036abf",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "74629cff-e750-5902-b9fa-d8747403ccb4",
+    "scientificName": "Pomacentrus brachialis",
+    "commonName": "Charcoal damsel",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5718",
+      "inaturalist:photo:15190481"
+    ],
+    "priorHold": "Dark oblique silhouette. Need yellow spot location. inaturalist:photo:15190481",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5718",
+        "lineSHA256": "d95446a3b289c7eb912d78044db110f809c62c4246d2533cbf8ef95db5af7f84"
+      }
+    ],
+    "diagnostics": "Adult. Deep oval charcoal damselfish, uniformly very dark including its slightly forked tail and rounded soft dorsal and anal, black spot at pectoral base, subtle yellow iris around black pupil. No yellow flank marks. compressed. oval. forked. terminal mouth. Dorsal fin: 13 spines, 13–15 soft rays. Anal fin: 2 spines, 14–15 soft rays",
+    "reviewEvidence": "Archive dark body and distinct black pectoral base. FishBase 5718 identifies eye as yellow region and pectoral spot as black, consistent with dark profile."
+  },
+  "photo": "archive/legacy-species-images/Images/74629cff-e750-5902-b9fa-d8747403ccb4-inat-15190481.jpg",
+  "photoSHA256": "0ab3afca5cd0c4fa0d670bbe513b02a5caffbe447c4826085a91d25d38e21bca",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/017/74629cff-e750-5902-b9fa-d8747403ccb4/native.png",
+    "sha256": "3ffa835580a6149b5fd533c60e67b71c081f85cd5b620519a95ba940634ca706"
+  }
+}

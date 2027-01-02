@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "0263aaf2-e384-503d-95a7-7208bc70f578",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "0263aaf2-e384-503d-95a7-7208bc70f578",
+    "assetID": "illus:0263aaf2-e384-503d-95a7-7208bc70f578:adult:lateral",
+    "scientificName": "Chrysiptera caeruleolineata",
+    "commonName": "Blueline demoiselle",
+    "master": "Reports/IllustrationReview/CX-008/014/0263aaf2-e384-503d-95a7-7208bc70f578/native.png",
+    "nativeSHA256": "46a00f24c34e49c798058ce249d4f9ca2d39e366da25fe1faf17eb293e553e77",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify adult hue and stripe width, fork depth and dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/0263aaf2-e384-503d-95a7-7208bc70f578/generation.json",
+    "generationSHA256": "a7a7abb2e49f04e8c7e21d3159c4df748485417dbddbc78bd22785897718510a",
+    "origin": "Reports/IllustrationReview/CX-008/014/0263aaf2-e384-503d-95a7-7208bc70f578/generation.json",
+    "originSHA256": "a7a7abb2e49f04e8c7e21d3159c4df748485417dbddbc78bd22785897718510a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "531555477deba05040203bfab5dcf8f1f6000631cfd6a4fb497041bbf196721d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      17,
+      0,
+      1742,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 143,
+  "path": "thumbnails/0263aaf2-e384-503d-95a7-7208bc70f578-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12794,
+  "format": "webp",
+  "sha256": "24c7d49981f6e485a9d0c18d2d87873694a86040ab6725512a969471b5f5018f",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          246,
+          130
+        ],
+        "margins": [
+          15,
+          13,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8181818181818182
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          18,
+          16,
+          244,
+          128
+        ],
+        "margins": [
+          18,
+          16,
+          12,
+          15
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7832167832167832
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          17,
+          243,
+          127
+        ],
+        "margins": [
+          18,
+          17,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7692307692307693
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 22,
+    "outsideLargest": 65,
+    "enclosedTransparent": 487,
+    "faint": 760,
+    "possibleMatte": 152
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 5.2243,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:39:44.696564+00:00"
+}

@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "931c4cf3-78fd-5699-9127-c683934f30d0",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 2,
+    "id": "931c4cf3-78fd-5699-9127-c683934f30d0",
+    "assetID": "illus:931c4cf3-78fd-5699-9127-c683934f30d0:adult:lateral",
+    "scientificName": "Aluterus scriptus",
+    "commonName": "Scrawled Filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/r2/native.png",
+    "nativeSHA256": "d3331e0107f12f0c51ff10ce9bdb81e958e6cb0f2424754ac2e1f7ead2e740c3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal and anal rays, edge haze and scrawl spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/r2/generation.json",
+    "generationSHA256": "3119b643145cdb52c3511dd91e63a8160e44e4881da01ed63e68383797c1513c",
+    "origin": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/r2/generation.json",
+    "originSHA256": "3119b643145cdb52c3511dd91e63a8160e44e4881da01ed63e68383797c1513c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a4a161e2a206cbee070b77cb62c63a0f7bf3023f353a7244864230a806479ca3",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/931c4cf3-78fd-5699-9127-c683934f30d0-illus-adult-lateral-r2.webp",
+  "bytes": 104450,
+  "format": "webp",
+  "sha256": "fcd0145d820214e404c6a1d2447880655a41e2fdd547e3a2a4797a0286d4e8ee",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          357
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.771712158808933
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          63,
+          60,
+          965,
+          344
+        ],
+        "margins": [
+          63,
+          60,
+          59,
+          59
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7047146401985112
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          63,
+          61,
+          965,
+          343
+        ],
+        "margins": [
+          63,
+          61,
+          59,
+          60
+        ],
+        "occupancy": [
+          0.880859375,
+          0.6997518610421837
+        ],
+        "centerOffset": [
+          2.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 261,
+    "outsideLargest": 1749,
+    "enclosedTransparent": 1585,
+    "faint": 11987,
+    "possibleMatte": 6908
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.6347,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T04:05:10.519990+00:00"
+}

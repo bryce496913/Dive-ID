@@ -1,0 +1,95 @@
+{
+  "speciesId": "fa543287-dce6-5618-b388-490e1d1ddeed",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1418",
+    "inaturalist:photo:13037352"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nLutjanus boutton (Moluccan snapper), fa543287-dce6-5618-b388-490e1d1ddeed. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Lutjanidae (snappers), recorded from the Pacific Ocean. Reaches about 35 cm total length. Recorded at depths of 3–50 m.\n\nG — Biology\nAdult. Moderately deep streamlined snapper, large eye, pointed rusty brown head with terminal slightly oblique mouth. Smoky grey bronze upper body with subtle horizontal scale rows grading through copper orange sides to pale yellowish white belly. Long slim yellowish pectoral. Dusky dorsal yellow toward rear. Yellow pelvics and anal. Yellow broad nearly truncate tail with only shallow concavity and pointed corners. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10–11 spines, 13–14 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "1abe34410265a75a0866fa29f2fd401d4e49c976ab47b43464b86a1dc55bcbfe",
+  "appearanceSHA256": "72c2a7429c49cbda5d70f27cfd36dbb27591fe7313f76d18754613a31675e893",
+  "identitySHA256": "599a8db8b6ff1f3c44d8cfc18770522f47c4d3563fb634330eee9b9919c67621",
+  "promptSHA256": "4e4506d779cb65aafd7f36d71347927edb88f7155a6404e12f0e00afcb1aae7a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Eupercaria/misc."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "fa543287-dce6-5618-b388-490e1d1ddeed",
+    "scientificName": "Lutjanus boutton",
+    "commonName": "Moluccan snapper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1418",
+      "inaturalist:photo:13037352"
+    ],
+    "priorHold": "Resolve truncate tail export versus apparent fork in photo. Check yellow lobes. inaturalist:photo:13037352",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:452",
+        "lineSHA256": "e3760d2f143b67231d89ab41dd1c87a9bf31f6ebbfbbb57289a4e76470b13486"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1418",
+        "lineSHA256": "02bbb636b062967e8f83b200b0402429f28e520ecc79250fc7e34d6fb052f8b1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:13037352",
+        "lineSHA256": "b15040b22e0236f8bc9d4e1b01bd96380bde5c9c47d506ee05330c86f9ad185e"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Lutjanus boutton, es:Lutjanus boutton",
+        "lineSHA256": "7f0ccbf67db04e9527a4e93999c74294e940a0bce02ab274129d23693cde1f93"
+      }
+    ],
+    "diagnostics": "Adult. Moderately deep streamlined snapper, large eye, pointed rusty brown head with terminal slightly oblique mouth. Smoky grey bronze upper body with subtle horizontal scale rows grading through copper orange sides to pale yellowish white belly. Long slim yellowish pectoral. Dusky dorsal yellow toward rear. Yellow pelvics and anal. Yellow broad nearly truncate tail with only shallow concavity and pointed corners. oval. torpedo. truncate. terminal mouth. Dorsal fin: 10–11 spines, 13–14 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "Enlargement shows continuous yellow membrane with shallow concavity between pointed lobes, compatible with coarse truncate label. Photo record 13037352 and FishBase 1418 agree on yellow fins. Use observed copper tones, verify weak flank markings."
+  },
+  "photo": "archive/legacy-species-images/Images/fa543287-dce6-5618-b388-490e1d1ddeed-inat-13037352.jpg",
+  "photoSHA256": "b64915b6439e9942860d746b5125adeb96751f8fb9a832bd1c1415e704c79b05"
+}

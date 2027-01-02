@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "ba4d6c14-920f-5b5e-9c03-cd0de25aea36",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ba4d6c14-920f-5b5e-9c03-cd0de25aea36",
+    "assetID": "illus:ba4d6c14-920f-5b5e-9c03-cd0de25aea36:adult:lateral",
+    "scientificName": "Variola louti",
+    "commonName": "Yellow-edged lyretail",
+    "master": "Reports/IllustrationReview/CX-008/052/ba4d6c14-920f-5b5e-9c03-cd0de25aea36/native.png",
+    "nativeSHA256": "45daf6afb29f5af7d354e218c48a6edf4ea67fd1be857c2f671151534d85578a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review yellow edge width and saturation."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/052/ba4d6c14-920f-5b5e-9c03-cd0de25aea36/generation.json",
+    "generationSHA256": "522e76d88dfbe52decb92f472ce35d74ed0b5efbd575b8dcea0345c85d721ab1",
+    "origin": "Reports/IllustrationReview/CX-008/052/ba4d6c14-920f-5b5e-9c03-cd0de25aea36/generation.json",
+    "originSHA256": "522e76d88dfbe52decb92f472ce35d74ed0b5efbd575b8dcea0345c85d721ab1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b068695bd187fe2ec5b7c9bee9a1d2cdadf201aef5e1936db82a130b36edaa3f",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1762,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 139,
+  "path": "thumbnails/ba4d6c14-920f-5b5e-9c03-cd0de25aea36-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 12234,
+  "format": "webp",
+  "sha256": "4603817563164406126866cfbd5007b9845fa4c30e5965d1be880bffe355b331",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          15,
+          13,
+          245,
+          118
+        ],
+        "margins": [
+          15,
+          13,
+          11,
+          21
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7553956834532374
+        ],
+        "centerOffset": [
+          2.0,
+          -4.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          21,
+          243,
+          116
+        ],
+        "margins": [
+          17,
+          21,
+          13,
+          23
+        ],
+        "occupancy": [
+          0.8828125,
+          0.6834532374100719
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          22,
+          241,
+          116
+        ],
+        "margins": [
+          18,
+          22,
+          15,
+          23
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6762589928057554
+        ],
+        "centerOffset": [
+          1.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 119,
+    "enclosedTransparent": 486,
+    "faint": 809,
+    "possibleMatte": 154
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 7.7669,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:37:59.093360+00:00"
+}

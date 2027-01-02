@@ -1,0 +1,88 @@
+{
+  "speciesId": "64d8739d-95a1-51fc-91fe-9339990d894c",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:10851",
+    "inaturalist:photo:10070858"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nChaetodontoplus meredithi (Queensland yellowtail angelfish), 64d8739d-95a1-51fc-91fe-9339990d894c. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Pacific Ocean. Reaches about 25 cm total length. Recorded at depths of 10–50 m.\n\nG — Biology\nAdult. High oval marine angelfish with deep black flank. Muted blue face with small yellow flecks, yellow forehead accent. Bright white broad collar descending from nape behind eye and tapering toward pectoral. Small cheek spine, dark pectoral, visible pointed pelvic. Black rounded dorsal and anal finely edged white. Solid bright yellow truncate tail without black crossband. compressed. truncate. terminal mouth. Blue head. Dorsal fin: 13 spines, 17–19 soft rays. Anal fin: 3 spines, 17–19 soft rays. Yellow tail. White margins on the dorsal and anal fins\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f62581a8606e0d293da741ac92a3b741a4bda3990a1db482911bf7a10dcdcffa",
+  "appearanceSHA256": "bec798a9f2cbb49623dbd569927b31ae8adef1d97dd0c7e9f561f55717edecd1",
+  "identitySHA256": "0474884229394ec6feb00481d150d855c5a1a6c080eba212dffb0251c630bc3e",
+  "promptSHA256": "6490de5196751734c01d770441da9f7cc30bd56ce6b4799f780f4dd361e28939",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ornate",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    },
+    "speciesId": "64d8739d-95a1-51fc-91fe-9339990d894c",
+    "scientificName": "Chaetodontoplus meredithi",
+    "commonName": "Queensland yellowtail angelfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:10851",
+      "inaturalist:photo:10070858"
+    ],
+    "priorHold": "Black flank lost against background. Need clear tail and white collar view versus personifer. inaturalist:photo:10070858",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:780",
+        "lineSHA256": "21588b8c52cf2c443fa0647a4b7c66e1e2024719e0075202ed3a5c72ee13743b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:10851",
+        "lineSHA256": "b491b9d16eebb41ab25c6edd75072020aecb9b0b6709ce9cd56f0dfaee9d9601"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Chaetodontoplus meredithi",
+        "lineSHA256": "03875e0c71ae95772086b5fcf4b04823c5e5ab3adec04bc658f9fb04995e4e4b"
+      }
+    ],
+    "diagnostics": "Adult. High oval marine angelfish with deep black flank. Muted blue face with small yellow flecks, yellow forehead accent. Bright white broad collar descending from nape behind eye and tapering toward pectoral. Small cheek spine, dark pectoral, visible pointed pelvic. Black rounded dorsal and anal finely edged white. Solid bright yellow truncate tail without black crossband. compressed. truncate. terminal mouth. Blue head. Dorsal fin: 13 spines, 17–19 soft rays. Anal fin: 3 spines, 17–19 soft rays. Yellow tail. White margins on the dorsal and anal fins",
+    "reviewEvidence": "Archive shows continuous yellow tail and tapering white nape collar against black trunk. FishBase 10851 and export support blue face, yellow flecks and pale fin edges. Solid tail distinguishes personifer pattern. Review collar length."
+  },
+  "photo": "archive/legacy-species-images/Images/64d8739d-95a1-51fc-91fe-9339990d894c-inat-10070858.jpg",
+  "photoSHA256": "b9a232c7235422679443056f4ba92f37504b98f9d629559750fc72ca070ef581"
+}

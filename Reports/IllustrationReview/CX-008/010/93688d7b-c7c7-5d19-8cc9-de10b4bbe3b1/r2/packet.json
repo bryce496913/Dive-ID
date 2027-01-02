@@ -1,0 +1,100 @@
+{
+  "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1119",
+    "inaturalist:photo:617072001"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAbudefduf saxatilis (Sergeant-major), 93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Atlantic Ocean and the Mediterranean and Black Sea. Reaches about 22.9 cm total length. Recorded at depths of 0–20 m.\n\nG — Biology\nAdult. Atlantic sergeant major ordinary nonbreeding adult, deep oval body, short mouth and forked translucent grey tail. Silver white with yellow upper back. Precisely FIVE black vertical bars, first behind head and last at caudal peduncle, no other bars. Small black spot at upper pectoral base. Spiny continuous dorsal. No blue breeding phase. compressed. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 10–12 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Absolutely no glow, halo, haze, silhouette shadow or background of any kind. All pixels outside animal fully alpha zero. Clean crisp edges, five bands, short rounded translucent pectoral.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f57b90efc30b93f63653a9e9f9ee60b73bb29371ca2c235713f0876a1e8373e1",
+  "appearanceSHA256": "ad67c6aed26b5b1af3a968851236e52ec473335d42cc032d8fe745db51ec3f98",
+  "identitySHA256": "98508d676917aa2b06609e1d57b17aff81cc4be2e9559be58db8bbad4a30a527",
+  "promptSHA256": "0c3ea6a7ce16c0969d9e6a42370081e36f62e5098081bee2e1cbce384816b680",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: markings. Some may be missing here.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: cleaning; found in mangroves. Male: black and blue; stripes; black bars."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "scientificName": "Abudefduf saxatilis",
+    "commonName": "Sergeant-major",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1119",
+      "inaturalist:photo:617072001"
+    ],
+    "priorHold": "Dark blue phase on hand, confirm breeding phase before using for generic adult. inaturalist:photo:617072001",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1119",
+        "lineSHA256": "1a4f9aff12bace76b23ac66e34a30d21a6134a4c7eea17f39c95ac45be78f867"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Sergeant major (fish)",
+        "lineSHA256": "2aa21957b97273c2c827f9029b1b87eba9a80d67b3e065fe69e838ce2d9fbd06"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:617072001",
+        "lineSHA256": "74af0cc7cff599a2f298b11b80658feb5d543f4bff9ed6c14f96cab817ae7dd9"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Abudefduf saxatilis, fr:Abudefduf saxatilis, es:Abudefduf saxatilis, it:Abudefduf saxatilis",
+        "lineSHA256": "0cfc8281243edf65d7c37fbb1b2e78afd6036c82bc3ce745980441f369fd2980"
+      }
+    ],
+    "diagnostics": "Adult. Atlantic sergeant major ordinary nonbreeding adult, deep oval body, short mouth and forked translucent grey tail. Silver white with yellow upper back. Precisely FIVE black vertical bars, first behind head and last at caudal peduncle, no other bars. Small black spot at upper pectoral base. Spiny continuous dorsal. No blue breeding phase. compressed. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 10–12 soft rays",
+    "reviewEvidence": "Archive dark blue individual provides outline only. FishBase 1119 main form and Wikipedia support five bars, yellow back, white belly and pectoral spot. Translated accounts confirm fork. Check fifth bar position compared to vaigiensis.",
+    "correction": "Revision 2. Absolutely no glow, halo, haze, silhouette shadow or background of any kind. All pixels outside animal fully alpha zero. Clean crisp edges, five bands, short rounded translucent pectoral."
+  },
+  "photo": "archive/legacy-species-images/Images/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1-inat-617072001.jpg",
+  "photoSHA256": "7cade614d6f4347eb3ce94457e4cf6d765a1c9bbe72ebb9a6b4e31ec1288dc49"
+}

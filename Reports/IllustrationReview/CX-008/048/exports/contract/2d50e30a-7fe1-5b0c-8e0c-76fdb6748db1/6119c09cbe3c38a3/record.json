@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1",
+    "assetID": "illus:2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1:adult:lateral",
+    "scientificName": "Cephalopholis urodeta",
+    "commonName": "Darkfin hind",
+    "master": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/native.png",
+    "nativeSHA256": "3e5911ca05528df575b594eedf5fa3c0f9d4d9d3528242ad4db79fe7a9d20609",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check number of pale flank marks and pelvic margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/generation.json",
+    "generationSHA256": "72db70b3b08962ab2c72aebe1a74b2a09b7fc2aafc45392e1693e77b4a5d99b2",
+    "origin": "Reports/IllustrationReview/CX-008/048/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1/generation.json",
+    "originSHA256": "72db70b3b08962ab2c72aebe1a74b2a09b7fc2aafc45392e1693e77b4a5d99b2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "6119c09cbe3c38a31d59c75aca4457bfb214eb2a421980a75f1aae8c1b68eff6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      4,
+      1760,
+      873
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/2d50e30a-7fe1-5b0c-8e0c-76fdb6748db1-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13008,
+  "format": "webp",
+  "sha256": "626d760169b32e64e740ed95de5d96ecf8860c92f2120489b8ce79c0f61bf10d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          15,
+          244,
+          128
+        ],
+        "margins": [
+          12,
+          15,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.90625,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          17,
+          242,
+          126
+        ],
+        "margins": [
+          14,
+          17,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.7898550724637681
+        ],
+        "centerOffset": [
+          0.0,
+          2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          18,
+          242,
+          125
+        ],
+        "margins": [
+          15,
+          18,
+          14,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7753623188405797
+        ],
+        "centerOffset": [
+          0.5,
+          2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 32,
+    "enclosedTransparent": 403,
+    "faint": 646,
+    "possibleMatte": 130
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.494,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T07:30:21.303826+00:00"
+}

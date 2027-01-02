@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4932a8c9-6671-585a-b0e9-5d5b6f21d28e",
+    "assetID": "illus:4932a8c9-6671-585a-b0e9-5d5b6f21d28e:adult:lateral",
+    "scientificName": "Amblyglyphidodon leucogaster",
+    "commonName": "Yellowbelly damselfish",
+    "master": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/native.png",
+    "nativeSHA256": "8cf8acf4a10f92954dc31585d3ffaa2c73b4004d294a2a7a9b393f6ebb3d5240",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review black edging, alpha, spine count and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/generation.json",
+    "generationSHA256": "d163ffdc7c17d7ace4f4989d48679781fb662e8fa2c3c6b52923ce2ce99430fd",
+    "origin": "Reports/IllustrationReview/CX-008/011/4932a8c9-6671-585a-b0e9-5d5b6f21d28e/generation.json",
+    "originSHA256": "d163ffdc7c17d7ace4f4989d48679781fb662e8fa2c3c6b52923ce2ce99430fd"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "bb9c7a3367b4c8b33ed264f6d7921ea027acb5f5f2e9f256269db5cc02b160f9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1504,
+      1001
+    ],
+    "pad": 74
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/4932a8c9-6671-585a-b0e9-5d5b6f21d28e-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13956,
+  "format": "webp",
+  "sha256": "b2fc8cd4996c2774677c8df1d92006401d83598157b5a03e4c5b9bd9187fa0e3",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          16,
+          246,
+          160
+        ],
+        "margins": [
+          14,
+          16,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.90625,
+          0.8089887640449438
+        ],
+        "centerOffset": [
+          2.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          17,
+          19,
+          244,
+          158
+        ],
+        "margins": [
+          17,
+          19,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7808988764044944
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          20,
+          244,
+          157
+        ],
+        "margins": [
+          17,
+          20,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7696629213483146
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 3,
+    "outsideLargest": 6,
+    "enclosedTransparent": 537,
+    "faint": 790,
+    "possibleMatte": 268
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0332,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:04:01.648562+00:00"
+}

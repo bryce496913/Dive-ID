@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+    "assetID": "illus:4e3e4d22-5282-586d-8ce4-e557be428f62:adult:lateral",
+    "scientificName": "Carcharhinus brevipinna",
+    "commonName": "Spinner shark",
+    "master": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/r2/native.png",
+    "nativeSHA256": "fbc2ab881dd86ed439b33be9452b9c146991aad23e655a8c1c6bf911447c328d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Corrected gill count. Verify dorsal origin, anal tip and margins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/r2/generation.json",
+    "generationSHA256": "2802df89c77daa612b45af72dc50554fc2165ea885f3587f992ba0d2d984531b",
+    "origin": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/r2/generation.json",
+    "originSHA256": "2802df89c77daa612b45af72dc50554fc2165ea885f3587f992ba0d2d984531b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "28012ded03df7a49a646de222aa3b6cf5a17346bc17efe5cfed907c392bd62cf",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      14,
+      2152,
+      708
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 98,
+  "path": "thumbnails/4e3e4d22-5282-586d-8ce4-e557be428f62-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 5924,
+  "format": "webp",
+  "sha256": "8ef945f4478cbec74874eddce5a6b3a7eb4dc7587ccbe0b7f2e0f7e1cd7466ec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          9,
+          247,
+          89
+        ],
+        "margins": [
+          14,
+          9,
+          9,
+          9
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8163265306122449
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          11,
+          244,
+          87
+        ],
+        "margins": [
+          16,
+          11,
+          12,
+          11
+        ],
+        "occupancy": [
+          0.890625,
+          0.7755102040816326
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          16,
+          12,
+          244,
+          86
+        ],
+        "margins": [
+          16,
+          12,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.890625,
+          0.7551020408163265
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 15,
+    "enclosedTransparent": 391,
+    "faint": 632,
+    "possibleMatte": 273
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2766,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:19:59.621011+00:00"
+}

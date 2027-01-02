@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "c81bb963-962f-5185-a457-54e55c6ddc14",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c81bb963-962f-5185-a457-54e55c6ddc14",
+    "assetID": "illus:c81bb963-962f-5185-a457-54e55c6ddc14:adult:lateral",
+    "scientificName": "Neoglyphidodon melas",
+    "commonName": "Bowtie damselfish",
+    "master": "Reports/IllustrationReview/CX-008/015/c81bb963-962f-5185-a457-54e55c6ddc14/native.png",
+    "nativeSHA256": "3d3ae912094761c21ac46665b07073d803824bd655b6ef0a11839c18322fed2e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check fin contrast in dark mode."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/c81bb963-962f-5185-a457-54e55c6ddc14/generation.json",
+    "generationSHA256": "c77201dcc80aaab8f61400838fe53b32d1f2dfd4184ce7c82c0b789ef74b3da8",
+    "origin": "Reports/IllustrationReview/CX-008/015/c81bb963-962f-5185-a457-54e55c6ddc14/generation.json",
+    "originSHA256": "c77201dcc80aaab8f61400838fe53b32d1f2dfd4184ce7c82c0b789ef74b3da8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2c14c4e9ef226aa72ea78bf8afd7eff91870f71deccc4c20ab1fbcd70ab3963d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      29,
+      9,
+      1512,
+      1024
+    ],
+    "pad": 73
+  },
+  "width": 256,
+  "height": 182,
+  "path": "thumbnails/c81bb963-962f-5185-a457-54e55c6ddc14-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 10874,
+  "format": "webp",
+  "sha256": "c69affb5b76d70fba01341422761ec426730b96297dfaef05ecfd41043fd3c27",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          13,
+          240,
+          171
+        ],
+        "margins": [
+          19,
+          13,
+          16,
+          11
+        ],
+        "occupancy": [
+          0.86328125,
+          0.8681318681318682
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          22,
+          238,
+          161
+        ],
+        "margins": [
+          21,
+          22,
+          18,
+          21
+        ],
+        "occupancy": [
+          0.84765625,
+          0.7637362637362637
+        ],
+        "centerOffset": [
+          1.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          23,
+          238,
+          159
+        ],
+        "margins": [
+          22,
+          23,
+          18,
+          23
+        ],
+        "occupancy": [
+          0.84375,
+          0.7472527472527473
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 12,
+    "outsideLargest": 96,
+    "enclosedTransparent": 519,
+    "faint": 875,
+    "possibleMatte": 423
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4814,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:46:42.333438+00:00"
+}

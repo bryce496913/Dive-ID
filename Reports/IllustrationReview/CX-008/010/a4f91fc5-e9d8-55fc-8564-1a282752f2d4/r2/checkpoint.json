@@ -1,0 +1,185 @@
+{
+  "id": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "16198207705d78ca07af138259d4d363fe446868616da521694148b8f7fe6bef",
+      "usage": "standard candidate",
+      "processingID": "c5c274673d160545c3060c7fddd4f1f060f674effa02a65570cbf0832f54e800",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/010/exports/contract/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/c5c274673d160545/display/a4f91fc5-e9d8-55fc-8564-1a282752f2d4-illus-adult-lateral-r2.webp",
+      "bytes": 134372,
+      "size": [
+        1024,
+        719
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "b63a9622f5bcd27c6c2780434c10ad82114367a610289bca86df824b0482c37e",
+      "usage": "standard candidate",
+      "processingID": "2ef5d121c6e59e01215d18d7bda8d863210632ced2f4dc3cb1427e2e751dbcae",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/010/exports/contract/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/2ef5d121c6e59e01/thumbnails/a4f91fc5-e9d8-55fc-8564-1a282752f2d4-illus-adult-lateral-r2-thumb.webp",
+      "bytes": 12536,
+      "size": [
+        256,
+        180
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 2,
+      "id": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+      "assetID": "illus:a4f91fc5-e9d8-55fc-8564-1a282752f2d4:adult:lateral",
+      "scientificName": "Abudefduf concolor",
+      "commonName": "Dusky seargent",
+      "master": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/native.png",
+      "nativeSHA256": "5b66a0f52ad0670c6d8825f631c6df32a66388904c37c37ebfc920ac8bef8e54",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check faint tail root shading, bar count, transparency and native resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+      "generationSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22",
+      "origin": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/r2/generation.json",
+      "originSHA256": "e167c0632af66937ec63b5f1dedc8bf23e85befb94353812aa91b73824a72f22"
+    },
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 2280543,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1522,
+            1024
+          ],
+          "margins": [
+            0,
+            0,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.9908854166666666,
+            1.0
+          ],
+          "centerOffset": [
+            -7.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            80,
+            99,
+            1487,
+            926
+          ],
+          "margins": [
+            80,
+            99,
+            49,
+            98
+          ],
+          "occupancy": [
+            0.916015625,
+            0.8076171875
+          ],
+          "centerOffset": [
+            15.5,
+            0.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            80,
+            100,
+            1486,
+            925
+          ],
+          "margins": [
+            80,
+            100,
+            50,
+            99
+          ],
+          "occupancy": [
+            0.9153645833333334,
+            0.8056640625
+          ],
+          "centerOffset": [
+            15.0,
+            0.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 251,
+      "opaqueEdge": 0,
+      "components": 4593,
+      "outsideLargest": 37028,
+      "enclosedTransparent": 5438,
+      "faint": 61640,
+      "possibleMatte": 3094
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "010",
+  "processed": "2027-01-02",
+  "scientificReview": "Check faint tail root shading, bar count, transparency and native resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "revision": 2,
+    "text": "Dusky brown damselfish with six vertical bars and forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "5b66a0f52ad0670c6d8825f631c6df32a66388904c37c37ebfc920ac8bef8e54",
+    "hashes": [
+      "16198207705d78ca07af138259d4d363fe446868616da521694148b8f7fe6bef",
+      "b63a9622f5bcd27c6c2780434c10ad82114367a610289bca86df824b0482c37e"
+    ]
+  }
+}

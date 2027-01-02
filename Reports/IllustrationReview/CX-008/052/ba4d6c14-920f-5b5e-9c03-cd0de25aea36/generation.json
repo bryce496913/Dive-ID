@@ -1,0 +1,107 @@
+{
+  "speciesId": "ba4d6c14-920f-5b5e-9c03-cd0de25aea36",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5354",
+    "inaturalist:photo:2413159"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nVariola louti (Yellow-edged lyretail), ba4d6c14-920f-5b5e-9c03-cd0de25aea36. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Epinephelidae (groupers), recorded from the Indian and Pacific Oceans. Reaches about 83 cm total length. Recorded at depths of 3–300 m.\n\nG — Biology\nAdult. Streamlined powerful lyretail grouper. Red orange grading to pink underside, many small lavender blue spots across face, body and reddish median fins. Large upturned mouth, projecting lower jaw. Deeply crescent shaped tail with long pointed curved lobes. Distinct yellow trailing margins on caudal, soft dorsal and anal. Keep entire lyre tips within generous clear margins. oval. torpedo. superior mouth. Dorsal fin: 9 spines, 13–14 soft rays. Anal fin: 3 spines, 8 soft rays\nCompare against check jaw endpoint. Prevent gaping mouth and made-up teeth. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a942c0613cd9d56b6e80399b98d6c80e5fdcb5e7f368a504fbe5f38f847de392",
+  "appearanceSHA256": "709ad2caec81376378ecdb72b09089ed1e688dfcc32ad161015ee4990e47f410",
+  "identitySHA256": "6476ab5a1a2bafb18739a1db60e755350a4a2dca6548df23bebac083d0a069ee",
+  "promptSHA256": "5dee54c209280c421ac6ae6d63d85495b8624deddc8d37b2bd19a535ecbd2db5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: negation_scope. Some may be missing here.",
+    "low_confidence_transcription: The import could not read every source statement about: tailShape. Some may be missing here.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei.",
+    "recorded_variation: Recorded forms: Juvenile: black, brown, red and yellow; spots and stripes."
+  ],
+  "group": "predator",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "predator",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/df57dff8-1619-540c-b7d6-3121654cca34-illus-adult_male-lateral-r1.webp",
+      "sha256": "389a1946798d8c5d6ded22ae4e7a123c44de80d001b2d79a37c6aff3b62f6bd3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "predator"
+    },
+    "speciesId": "ba4d6c14-920f-5b5e-9c03-cd0de25aea36",
+    "scientificName": "Variola louti",
+    "commonName": "Yellow-edged lyretail",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5354",
+      "inaturalist:photo:2413159"
+    ],
+    "priorHold": "Moray masks cheek and entire tail absent. Need yellow lyre margin. inaturalist:photo:2413159",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:230",
+        "lineSHA256": "c3f07a9de762d9d5d86d17394aa7ec16cdd4dcd0f4d280b181eab6417bc3dc48"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5354",
+        "lineSHA256": "8931c2dd29c6c1c99ee7c2a961006a102c5c4afc1a2fd98a79506280426a14a9"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Yellow-edged lyretail",
+        "lineSHA256": "b2c8416f5c8722e938500d4fe9f08d4671c2132dd3d1957fb01d9194ebbdca44"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:2413159",
+        "lineSHA256": "2a2838ecfc910a47522181719dc5f84b39bb6fae146d8a161f0465d3caf23547"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Variola louti, it:Variola louti",
+        "lineSHA256": "9400c3f05a3607b48dab1b1fc169a5ed25a90fee61d40e5fe32d7c44ce42a6b9"
+      }
+    ],
+    "diagnostics": "Adult. Streamlined powerful lyretail grouper. Red orange grading to pink underside, many small lavender blue spots across face, body and reddish median fins. Large upturned mouth, projecting lower jaw. Deeply crescent shaped tail with long pointed curved lobes. Distinct yellow trailing margins on caudal, soft dorsal and anal. Keep entire lyre tips within generous clear margins. oval. torpedo. superior mouth. Dorsal fin: 9 spines, 13–14 soft rays. Anal fin: 3 spines, 8 soft rays",
+    "reviewEvidence": "Photo 2413159 resolves red head, blue pink spots and dorsal. FishBase 5354 confirms extended crescent lobes and fin spotting. Yellow-edged lyretail article supports yellow edges. Verify margin width and cheek occluded by eel."
+  },
+  "photo": "archive/legacy-species-images/Images/ba4d6c14-920f-5b5e-9c03-cd0de25aea36-inat-2413159.jpg",
+  "photoSHA256": "dbd347bb0f83733ebed9f355d778a01c7a18e06c135a43e60f375dca86aa3727",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/052/ba4d6c14-920f-5b5e-9c03-cd0de25aea36/native.png",
+    "sha256": "45daf6afb29f5af7d354e218c48a6edf4ea67fd1be857c2f671151534d85578a"
+  }
+}

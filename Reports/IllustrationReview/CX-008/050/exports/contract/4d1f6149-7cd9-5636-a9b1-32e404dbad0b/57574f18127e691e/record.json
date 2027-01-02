@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4d1f6149-7cd9-5636-a9b1-32e404dbad0b",
+    "variant": "adult",
+    "group": "predator",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4d1f6149-7cd9-5636-a9b1-32e404dbad0b",
+    "assetID": "illus:4d1f6149-7cd9-5636-a9b1-32e404dbad0b:adult:lateral",
+    "scientificName": "Epinephelus rivulatus",
+    "commonName": "Halfmoon grouper",
+    "master": "Reports/IllustrationReview/CX-008/050/4d1f6149-7cd9-5636-a9b1-32e404dbad0b/native.png",
+    "nativeSHA256": "cf522351d43987c0bfb34583b7bec5f865da9876e262e7f830ac51ced6fb61e8",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check crescent shape, bar contrast and ventral fins."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/050/4d1f6149-7cd9-5636-a9b1-32e404dbad0b/generation.json",
+    "generationSHA256": "99e8aba28ce74ce5f9dc686372e4ff3917bfb2f642067fb91c38bf25150de499",
+    "origin": "Reports/IllustrationReview/CX-008/050/4d1f6149-7cd9-5636-a9b1-32e404dbad0b/generation.json",
+    "originSHA256": "99e8aba28ce74ce5f9dc686372e4ff3917bfb2f642067fb91c38bf25150de499"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "57574f18127e691e956f9bb1ffa71cc1b3544ba0739aced4c85922dacd472c1e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      19,
+      17,
+      1764,
+      873
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 549,
+  "path": "display/4d1f6149-7cd9-5636-a9b1-32e404dbad0b-illus-adult-lateral-r1.webp",
+  "bytes": 151916,
+  "format": "webp",
+  "sha256": "5a3c4e4415a68bc36c6dc115e3ce6fb8e94148e50c56ccfbecd37aae1610c5c8",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          47,
+          978,
+          503
+        ],
+        "margins": [
+          45,
+          47,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.8306010928961749
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          47,
+          49,
+          976,
+          500
+        ],
+        "margins": [
+          47,
+          49,
+          48,
+          49
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.8214936247723132
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          50,
+          975,
+          499
+        ],
+        "margins": [
+          48,
+          50,
+          49,
+          50
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.8178506375227687
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 84,
+    "outsideLargest": 249,
+    "enclosedTransparent": 2096,
+    "faint": 4780,
+    "possibleMatte": 2122
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.872,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:31:54.029508+00:00"
+}

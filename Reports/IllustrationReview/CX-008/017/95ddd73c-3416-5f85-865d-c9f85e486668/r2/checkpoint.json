@@ -1,0 +1,185 @@
+{
+  "id": "95ddd73c-3416-5f85-865d-c9f85e486668",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "be2c6ba829943621c2fb6e4e2ca172bcbd87cd6b3bac65e6177df42a0c7cfbcc",
+      "usage": "standard candidate",
+      "processingID": "b537310ded6d8305a7394f7716e96cb52d1a95d21c3e59e67812bf871e3fe182",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/95ddd73c-3416-5f85-865d-c9f85e486668/b537310ded6d8305/display/95ddd73c-3416-5f85-865d-c9f85e486668-illus-adult-lateral-r2.webp",
+      "bytes": 141628,
+      "size": [
+        1024,
+        559
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "3235e468255abd425cb2ec22924714c3f6dcd22e5551d623e789ab0ac86b4daa",
+      "usage": "standard candidate",
+      "processingID": "d3c466a7b18412877b65ac61d8d669a77cf446c66c748e43e89e5b1c9aeb6d47",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/95ddd73c-3416-5f85-865d-c9f85e486668/d3c466a7b1841287/thumbnails/95ddd73c-3416-5f85-865d-c9f85e486668-illus-adult-lateral-r2-thumb.webp",
+      "bytes": 12344,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "95ddd73c-3416-5f85-865d-c9f85e486668",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 2,
+      "id": "95ddd73c-3416-5f85-865d-c9f85e486668",
+      "assetID": "illus:95ddd73c-3416-5f85-865d-c9f85e486668:adult:lateral",
+      "scientificName": "Pomacentrus azuremaculatus",
+      "commonName": "Bluespotted damsel",
+      "master": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/native.png",
+      "nativeSHA256": "c029bdf0630a5f57453ced9bd2c80e6fa64781f950702c16701cd4603d8d20f2",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Pelvic fins restored. Check stripe distribution and sub-2048 resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+      "generationSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c",
+      "origin": "Reports/IllustrationReview/CX-008/017/95ddd73c-3416-5f85-865d-c9f85e486668/r2/generation.json",
+      "originSHA256": "b3e72145273a34485c4fb4fd878f805ae25a4e1f72ffa2610d7f31824e0e610c"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2148432,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            8,
+            1754,
+            887
+          ],
+          "margins": [
+            0,
+            8,
+            20,
+            0
+          ],
+          "occupancy": [
+            0.9887260428410372,
+            0.9909808342728298
+          ],
+          "centerOffset": [
+            -10.0,
+            4.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            65,
+            26,
+            1731,
+            870
+          ],
+          "margins": [
+            65,
+            26,
+            43,
+            17
+          ],
+          "occupancy": [
+            0.939120631341601,
+            0.95152198421646
+          ],
+          "centerOffset": [
+            11.0,
+            4.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            66,
+            27,
+            1730,
+            869
+          ],
+          "margins": [
+            66,
+            27,
+            44,
+            18
+          ],
+          "occupancy": [
+            0.9379932356257046,
+            0.9492671927846674
+          ],
+          "centerOffset": [
+            11.0,
+            4.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 94,
+      "opaqueEdge": 0,
+      "components": 2630,
+      "outsideLargest": 10006,
+      "enclosedTransparent": 6538,
+      "faint": 62924,
+      "possibleMatte": 42730
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "017",
+  "processed": "2027-01-02",
+  "scientificReview": "Pelvic fins restored. Check stripe distribution and sub-2048 resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "95ddd73c-3416-5f85-865d-c9f85e486668",
+    "revision": 2,
+    "text": "Grey damselfish with broken blue stripes and pale forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "c029bdf0630a5f57453ced9bd2c80e6fa64781f950702c16701cd4603d8d20f2",
+    "hashes": [
+      "be2c6ba829943621c2fb6e4e2ca172bcbd87cd6b3bac65e6177df42a0c7cfbcc",
+      "3235e468255abd425cb2ec22924714c3f6dcd22e5551d623e789ab0ac86b4daa"
+    ]
+  }
+}

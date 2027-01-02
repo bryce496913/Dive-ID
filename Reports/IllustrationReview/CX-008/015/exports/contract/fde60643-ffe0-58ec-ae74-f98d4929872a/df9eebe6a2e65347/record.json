@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "fde60643-ffe0-58ec-ae74-f98d4929872a",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "fde60643-ffe0-58ec-ae74-f98d4929872a",
+    "assetID": "illus:fde60643-ffe0-58ec-ae74-f98d4929872a:adult:lateral",
+    "scientificName": "Dascyllus reticulatus",
+    "commonName": "Reticulate dascyllus",
+    "master": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/native.png",
+    "nativeSHA256": "0036162c1048cbd3991299e3f995677bfa2728c96085968909af298e5442ae07",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail fork depth and rear bar intensity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/generation.json",
+    "generationSHA256": "8f7ac7724e4252d5fb1cbfe585e0e4a607f35ff19f6cab0dabb4470b1af61524",
+    "origin": "Reports/IllustrationReview/CX-008/015/fde60643-ffe0-58ec-ae74-f98d4929872a/generation.json",
+    "originSHA256": "8f7ac7724e4252d5fb1cbfe585e0e4a607f35ff19f6cab0dabb4470b1af61524"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "df9eebe6a2e65347f35fcd497e2e766cf7e435004c58c5fd6e581336929f0c53",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1515,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 722,
+  "path": "display/fde60643-ffe0-58ec-ae74-f98d4929872a-illus-adult-lateral-r1.webp",
+  "bytes": 167540,
+  "format": "webp",
+  "sha256": "6105ed6f8a56e2ca36629ba1dfb2a758c157125722f181ed6e292d28483e61eb",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          676
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8725761772853186
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          80,
+          76,
+          976,
+          650
+        ],
+        "margins": [
+          80,
+          76,
+          48,
+          72
+        ],
+        "occupancy": [
+          0.875,
+          0.7950138504155124
+        ],
+        "centerOffset": [
+          16.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          80,
+          76,
+          975,
+          649
+        ],
+        "margins": [
+          80,
+          76,
+          49,
+          73
+        ],
+        "occupancy": [
+          0.8740234375,
+          0.7936288088642659
+        ],
+        "centerOffset": [
+          15.5,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 848,
+    "outsideLargest": 5521,
+    "enclosedTransparent": 2760,
+    "faint": 14115,
+    "possibleMatte": 10132
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1554,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:44:26.465270+00:00"
+}

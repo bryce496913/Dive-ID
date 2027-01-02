@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2c49ef02-307a-541c-ab04-053de6289f22",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2c49ef02-307a-541c-ab04-053de6289f22",
+    "assetID": "illus:2c49ef02-307a-541c-ab04-053de6289f22:adult:lateral",
+    "scientificName": "Gymnothorax miliaris",
+    "commonName": "Goldentail moray",
+    "master": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/native.png",
+    "nativeSHA256": "b11ea14ed96a62b9315de48aec2072399dd21e39744da4d6f8159d8279e103ed",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify density and yellow boundary."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/generation.json",
+    "generationSHA256": "aa680ab759c2ae5d772c59f5a8e16531be9fa6aa0f844c08d8487519a0b19d4a",
+    "origin": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/generation.json",
+    "originSHA256": "aa680ab759c2ae5d772c59f5a8e16531be9fa6aa0f844c08d8487519a0b19d4a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "faedcb41bbbbe7e545f7f1dd79c73d9412126beee14ffa3abd62c761fe8af36b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/2c49ef02-307a-541c-ab04-053de6289f22-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 7796,
+  "format": "webp",
+  "sha256": "15d46a83fc668241b21ec1dc429cb002f142e3ef5f8afc34d9f8083ea0377359",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          11,
+          244,
+          89
+        ],
+        "margins": [
+          11,
+          11,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7722772277227723
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          19,
+          26,
+          237,
+          73
+        ],
+        "margins": [
+          19,
+          26,
+          19,
+          28
+        ],
+        "occupancy": [
+          0.8515625,
+          0.46534653465346537
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          27,
+          237,
+          72
+        ],
+        "margins": [
+          20,
+          27,
+          19,
+          29
+        ],
+        "occupancy": [
+          0.84765625,
+          0.44554455445544555
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 80,
+    "outsideLargest": 238,
+    "enclosedTransparent": 372,
+    "faint": 796,
+    "possibleMatte": 405
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3506,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:37:01.108923+00:00"
+}

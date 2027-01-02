@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a2f2e309-6534-50d6-be77-f9659ecc5b85",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a2f2e309-6534-50d6-be77-f9659ecc5b85",
+    "assetID": "illus:a2f2e309-6534-50d6-be77-f9659ecc5b85:adult:lateral",
+    "scientificName": "Johnrandallia nigrirostris",
+    "commonName": "Blacknosed butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/033/a2f2e309-6534-50d6-be77-f9659ecc5b85/native.png",
+    "nativeSHA256": "1b171b8c46458e9a8e6f7ae9a011c2592da471ba9b97f9f859b7651fca81c7fd",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check snout length and mask continuity."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/033/a2f2e309-6534-50d6-be77-f9659ecc5b85/generation.json",
+    "generationSHA256": "937063b28655f618d4833c9f4058ea7f66971c15bfa739fbb3f52769f1c3ec2f",
+    "origin": "Reports/IllustrationReview/CX-008/033/a2f2e309-6534-50d6-be77-f9659ecc5b85/generation.json",
+    "originSHA256": "937063b28655f618d4833c9f4058ea7f66971c15bfa739fbb3f52769f1c3ec2f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "57531b9d3b8e8cf5c7dae18c944ac5ded1d426314b6b96d52cb997b5e9459c67",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1520,
+      1002
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 176,
+  "path": "thumbnails/a2f2e309-6534-50d6-be77-f9659ecc5b85-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13824,
+  "format": "webp",
+  "sha256": "d663617165d6baac8c21605b3c01a38b27ee3fb000cec349dca797476fa7def5",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          18,
+          18,
+          242,
+          157
+        ],
+        "margins": [
+          18,
+          18,
+          14,
+          19
+        ],
+        "occupancy": [
+          0.875,
+          0.7897727272727273
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          20,
+          240,
+          155
+        ],
+        "margins": [
+          20,
+          20,
+          16,
+          21
+        ],
+        "occupancy": [
+          0.859375,
+          0.7670454545454546
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          21,
+          240,
+          154
+        ],
+        "margins": [
+          20,
+          21,
+          16,
+          22
+        ],
+        "occupancy": [
+          0.859375,
+          0.7556818181818182
+        ],
+        "centerOffset": [
+          2.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 15,
+    "enclosedTransparent": 540,
+    "faint": 833,
+    "possibleMatte": 121
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2975,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:29:48.425433+00:00"
+}

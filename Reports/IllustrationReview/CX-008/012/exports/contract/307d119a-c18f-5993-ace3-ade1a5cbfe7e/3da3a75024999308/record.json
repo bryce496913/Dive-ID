@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "307d119a-c18f-5993-ace3-ade1a5cbfe7e",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "307d119a-c18f-5993-ace3-ade1a5cbfe7e",
+    "assetID": "illus:307d119a-c18f-5993-ace3-ade1a5cbfe7e:adult:lateral",
+    "scientificName": "Amphiprion frenatus",
+    "commonName": "Tomato clownfish",
+    "master": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/native.png",
+    "nativeSHA256": "46e64f1406ab4c1f0ff2130a4290eef9e778d4598e6ed44f4fd648f650172d7d",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dark patch extent and adult hue."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/generation.json",
+    "generationSHA256": "9713d3c14a0c42d2cee4ef4a23513e2331e51a41089b7368ebba78ce8d3510ac",
+    "origin": "Reports/IllustrationReview/CX-008/012/307d119a-c18f-5993-ace3-ade1a5cbfe7e/generation.json",
+    "originSHA256": "9713d3c14a0c42d2cee4ef4a23513e2331e51a41089b7368ebba78ce8d3510ac"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "3da3a750249993086f3a24a04994201078bb4ba4ec5dcee9cc07dd6033e2048e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      13,
+      1530,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 1024,
+  "height": 708,
+  "path": "display/307d119a-c18f-5993-ace3-ade1a5cbfe7e-illus-adult-lateral-r1.webp",
+  "bytes": 133444,
+  "format": "webp",
+  "sha256": "49bb7c4cd04c53d2ee90df000a0499476faf5ec1dee4577b8c58d7b8c793e8f7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          662
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8700564971751412
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          67,
+          77,
+          954,
+          605
+        ],
+        "margins": [
+          67,
+          77,
+          70,
+          103
+        ],
+        "occupancy": [
+          0.8662109375,
+          0.7457627118644068
+        ],
+        "centerOffset": [
+          -1.5,
+          -13.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          68,
+          78,
+          954,
+          605
+        ],
+        "margins": [
+          68,
+          78,
+          70,
+          103
+        ],
+        "occupancy": [
+          0.865234375,
+          0.7443502824858758
+        ],
+        "centerOffset": [
+          -1.0,
+          -12.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 219,
+    "outsideLargest": 721,
+    "enclosedTransparent": 2040,
+    "faint": 5860,
+    "possibleMatte": 1030
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2336,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:36:10.952231+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "c95dabdf21593d472cfd49ea0a5b61103adc40f909dd1532eb0c98b549e05761",
+      "usage": "standard candidate",
+      "processingID": "e12169536e31c2afb0bafd733bf76633e8c38aaf9faf492bd01e1319b5c05106",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/016/exports/contract/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/e12169536e31c2af/display/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01-illus-adult-lateral-r1.webp",
+      "bytes": 121468,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "8dfdd34e8eb81a0f10dbd7c248c236507d871439a77ef9c567fc5844defa0119",
+      "usage": "standard candidate",
+      "processingID": "98a920a9f0d42141d101ab9d65097573f5f048b36eedc369c27986eab1892840",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/016/exports/contract/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/98a920a9f0d42141/thumbnails/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11342,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+      "assetID": "illus:4ed5bf71-3c34-5e89-8be5-09bfbb08fc01:adult:lateral",
+      "scientificName": "Neopomacentrus azysron",
+      "commonName": "Yellowtail demoiselle",
+      "master": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/native.png",
+      "nativeSHA256": "502721fd9dae44dc330fa5eebdfd8f87e8e0bf369b0dfd324e35cca8a57ebb71",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check dark spot distribution, dorsal spines and sub-2048 resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+      "generationSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0",
+      "origin": "Reports/IllustrationReview/CX-008/016/4ed5bf71-3c34-5e89-8be5-09bfbb08fc01/generation.json",
+      "originSHA256": "fd9c2fed5ca6a44d4c35fd010483bc87126978380f04f34d455b0ff2fd4c46c0"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2033221,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1758,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9909808342728298,
+            1.0
+          ],
+          "centerOffset": [
+            -8.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            82,
+            30,
+            1721,
+            861
+          ],
+          "margins": [
+            82,
+            30,
+            53,
+            26
+          ],
+          "occupancy": [
+            0.9239007891770011,
+            0.9368658399098083
+          ],
+          "centerOffset": [
+            14.5,
+            2.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            83,
+            31,
+            1719,
+            860
+          ],
+          "margins": [
+            83,
+            31,
+            55,
+            27
+          ],
+          "occupancy": [
+            0.9222096956031567,
+            0.9346110484780158
+          ],
+          "centerOffset": [
+            14.0,
+            2.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 163,
+      "opaqueEdge": 0,
+      "components": 2750,
+      "outsideLargest": 12893,
+      "enclosedTransparent": 4228,
+      "faint": 46018,
+      "possibleMatte": 20530
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "016",
+  "processed": "2027-01-02",
+  "scientificReview": "Check dark spot distribution, dorsal spines and sub-2048 resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "4ed5bf71-3c34-5e89-8be5-09bfbb08fc01",
+    "revision": 1,
+    "text": "Grey damselfish with yellow anal fin and yellow forked tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "502721fd9dae44dc330fa5eebdfd8f87e8e0bf369b0dfd324e35cca8a57ebb71",
+    "hashes": [
+      "c95dabdf21593d472cfd49ea0a5b61103adc40f909dd1532eb0c98b549e05761",
+      "8dfdd34e8eb81a0f10dbd7c248c236507d871439a77ef9c567fc5844defa0119"
+    ]
+  }
+}

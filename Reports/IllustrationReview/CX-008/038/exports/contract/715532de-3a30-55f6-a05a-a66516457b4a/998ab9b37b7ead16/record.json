@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "715532de-3a30-55f6-a05a-a66516457b4a",
+    "variant": "adult",
+    "group": "labroid",
+    "view": "lateral",
+    "revision": 1,
+    "id": "715532de-3a30-55f6-a05a-a66516457b4a",
+    "assetID": "illus:715532de-3a30-55f6-a05a-a66516457b4a:adult:lateral",
+    "scientificName": "Choerodon vitta",
+    "commonName": "Redstripe tuskfish",
+    "master": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/native.png",
+    "nativeSHA256": "41c56b742f3f309c379e69766e3f8804e54cc7c05dbb58e34878dc05b4f01a6f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check tail fork depth, stripe hue and dorsal spine count."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/generation.json",
+    "generationSHA256": "ae2472069ac01b598b00c2cc19df8fbb251ccafb97954e8b4c0cb044d05abe26",
+    "origin": "Reports/IllustrationReview/CX-008/038/715532de-3a30-55f6-a05a-a66516457b4a/generation.json",
+    "originSHA256": "ae2472069ac01b598b00c2cc19df8fbb251ccafb97954e8b4c0cb044d05abe26"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "998ab9b37b7ead169978ffd3090db497bf34c4b822c43e73b0b77e920ed44bad",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      41,
+      7,
+      1770,
+      861
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 552,
+  "path": "display/715532de-3a30-55f6-a05a-a66516457b4a-illus-adult-lateral-r1.webp",
+  "bytes": 105538,
+  "format": "webp",
+  "sha256": "9eb00090af6d0bba4cf54427892c92a00065217356b0d0dff3a8dfadfec5911d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          51,
+          51,
+          976,
+          503
+        ],
+        "margins": [
+          51,
+          51,
+          48,
+          49
+        ],
+        "occupancy": [
+          0.9033203125,
+          0.8188405797101449
+        ],
+        "centerOffset": [
+          1.5,
+          1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          54,
+          98,
+          964,
+          467
+        ],
+        "margins": [
+          54,
+          98,
+          60,
+          85
+        ],
+        "occupancy": [
+          0.888671875,
+          0.6684782608695652
+        ],
+        "centerOffset": [
+          -3.0,
+          6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          54,
+          99,
+          963,
+          466
+        ],
+        "margins": [
+          54,
+          99,
+          61,
+          86
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.6648550724637681
+        ],
+        "centerOffset": [
+          -3.5,
+          6.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 58,
+    "outsideLargest": 130,
+    "enclosedTransparent": 2049,
+    "faint": 5663,
+    "possibleMatte": 3251
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.01,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:17:15.621949+00:00"
+}

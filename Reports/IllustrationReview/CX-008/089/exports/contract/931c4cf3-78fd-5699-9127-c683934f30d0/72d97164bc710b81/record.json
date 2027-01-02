@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "931c4cf3-78fd-5699-9127-c683934f30d0",
+    "variant": "adult",
+    "group": "trigger",
+    "view": "lateral",
+    "revision": 1,
+    "id": "931c4cf3-78fd-5699-9127-c683934f30d0",
+    "assetID": "illus:931c4cf3-78fd-5699-9127-c683934f30d0:adult:lateral",
+    "scientificName": "Aluterus scriptus",
+    "commonName": "Scrawled Filefish",
+    "master": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/native.png",
+    "nativeSHA256": "9a8c56342556e8add722b125e8fbde30c4d9cdea6b97cf6ee5d5c62349f1eed2",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Pectoral indistinct or absent. Check rays, tail margin and resolution before acceptance."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/generation.json",
+    "generationSHA256": "868a343ea846c2eb863160e3be869f3cf272bbf2011a55deb64ae510f5d7127a",
+    "origin": "Reports/IllustrationReview/CX-008/089/931c4cf3-78fd-5699-9127-c683934f30d0/generation.json",
+    "originSHA256": "868a343ea846c2eb863160e3be869f3cf272bbf2011a55deb64ae510f5d7127a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "72d97164bc710b814a818295ad880aa618b3fb6d4bec6de3ec32b140f361ad5e",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1773,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 137,
+  "path": "thumbnails/931c4cf3-78fd-5699-9127-c683934f30d0-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11042,
+  "format": "webp",
+  "sha256": "f278690e32a9ea4114f698a9e379b913a48e2599415e04ac747966138f6243c7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          13,
+          12,
+          245,
+          114
+        ],
+        "margins": [
+          13,
+          12,
+          11,
+          23
+        ],
+        "occupancy": [
+          0.90625,
+          0.7445255474452555
+        ],
+        "centerOffset": [
+          1.0,
+          -5.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          15,
+          25,
+          243,
+          108
+        ],
+        "margins": [
+          15,
+          25,
+          13,
+          29
+        ],
+        "occupancy": [
+          0.890625,
+          0.6058394160583942
+        ],
+        "centerOffset": [
+          1.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          15,
+          25,
+          243,
+          107
+        ],
+        "margins": [
+          15,
+          25,
+          13,
+          30
+        ],
+        "occupancy": [
+          0.890625,
+          0.5985401459854015
+        ],
+        "centerOffset": [
+          1.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 5,
+    "outsideLargest": 7,
+    "enclosedTransparent": 400,
+    "faint": 567,
+    "possibleMatte": 120
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 6.1223,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T04:04:25.456387+00:00"
+}

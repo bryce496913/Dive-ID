@@ -1,0 +1,185 @@
+{
+  "id": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "45d8ae5403aa403ad319a79b722508a2eba791589ecc35bdf33f5eb7fda777ef",
+      "usage": "standard candidate",
+      "processingID": "6837978876cc08ad4f64c6655d18d992267baf13ed88a5c05fc79a8250070fec",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/090/exports/contract/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/6837978876cc08ad/display/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09-illus-adult-lateral-r1.webp",
+      "bytes": 157382,
+      "size": [
+        1024,
+        547
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "79c1a9ad71c8a59d995aeadd4ea109782996fbc8851d6726ed3bce28a16be67b",
+      "usage": "standard candidate",
+      "processingID": "49c4e8be14533935ca050739f21d753cffc16d60c0d8476583d0b1314375890b",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/090/exports/contract/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/49c4e8be14533935/thumbnails/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 13792,
+      "size": [
+        256,
+        137
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+      "variant": "adult",
+      "group": "trigger",
+      "view": "lateral",
+      "revision": 1,
+      "id": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+      "assetID": "illus:5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09:adult:lateral",
+      "scientificName": "Pervagor spilosoma",
+      "commonName": "Fantail filefish",
+      "master": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/native.png",
+      "nativeSHA256": "365d06ca30b06f923bcc0e634abd1737fd57e0d064fb327470ae6162c4846aac",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check spot spacing, tail saturation and spine position."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/generation.json",
+      "generationSHA256": "00a94ba958442a17499766eb3e10d7cf31b468eb32cc78541c236d41db5fba03",
+      "origin": "Reports/IllustrationReview/CX-008/090/5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09/generation.json",
+      "originSHA256": "00a94ba958442a17499766eb3e10d7cf31b468eb32cc78541c236d41db5fba03"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2239141,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            23,
+            1736,
+            871
+          ],
+          "margins": [
+            0,
+            23,
+            38,
+            16
+          ],
+          "occupancy": [
+            0.9785794813979707,
+            0.9560315670800451
+          ],
+          "centerOffset": [
+            -19.0,
+            3.5
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            67,
+            45,
+            1708,
+            848
+          ],
+          "margins": [
+            67,
+            45,
+            66,
+            39
+          ],
+          "occupancy": [
+            0.9250281848928974,
+            0.9052987598647125
+          ],
+          "centerOffset": [
+            0.5,
+            3.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            68,
+            46,
+            1706,
+            847
+          ],
+          "margins": [
+            68,
+            46,
+            68,
+            40
+          ],
+          "occupancy": [
+            0.923337091319053,
+            0.90304396843292
+          ],
+          "centerOffset": [
+            0.0,
+            3.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 5,
+      "opaqueEdge": 0,
+      "components": 311,
+      "outsideLargest": 928,
+      "enclosedTransparent": 2479,
+      "faint": 17632,
+      "possibleMatte": 9420
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "090",
+  "processed": "2026-12-31",
+  "scientificReview": "Check spot spacing, tail saturation and spine position.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "5e2d7ba8-b959-5e56-b554-2b0b6e9c8d09",
+    "revision": 1,
+    "text": "Freckled filefish with white lips and red orange tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "365d06ca30b06f923bcc0e634abd1737fd57e0d064fb327470ae6162c4846aac",
+    "hashes": [
+      "45d8ae5403aa403ad319a79b722508a2eba791589ecc35bdf33f5eb7fda777ef",
+      "79c1a9ad71c8a59d995aeadd4ea109782996fbc8851d6726ed3bce28a16be67b"
+    ]
+  }
+}

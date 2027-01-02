@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "f51b66c5-b70e-51f1-a1a8-57d46bcff65d",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "f51b66c5-b70e-51f1-a1a8-57d46bcff65d",
+    "assetID": "illus:f51b66c5-b70e-51f1-a1a8-57d46bcff65d:adult:lateral",
+    "scientificName": "Gymnothorax chilospilus",
+    "commonName": "Lipspot moray",
+    "master": "Reports/IllustrationReview/CX-008/025/f51b66c5-b70e-51f1-a1a8-57d46bcff65d/native.png",
+    "nativeSHA256": "ab7d07d4453aef7444960d539aee6587e143d9781c49989a3c2a38b3e4cb5452",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check lip spot position, gill aperture and posterior pattern."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/f51b66c5-b70e-51f1-a1a8-57d46bcff65d/generation.json",
+    "generationSHA256": "c47aad164ffa27c3149ff159290081dd1e98144296442b48c6fedf17e819fe0e",
+    "origin": "Reports/IllustrationReview/CX-008/025/f51b66c5-b70e-51f1-a1a8-57d46bcff65d/generation.json",
+    "originSHA256": "c47aad164ffa27c3149ff159290081dd1e98144296442b48c6fedf17e819fe0e"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "16ff6e85b4786eb127dc4c35d2e10ff3c464e16efce01712b85b351a91b2c47e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      2171,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 395,
+  "path": "display/f51b66c5-b70e-51f1-a1a8-57d46bcff65d-illus-adult-lateral-r1.webp",
+  "bytes": 66396,
+  "format": "webp",
+  "sha256": "0fe906ac6103f92e27f8276101b8384f73301555a69ce98d7f43a1d677013b98",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          47,
+          970,
+          341
+        ],
+        "margins": [
+          46,
+          47,
+          54,
+          54
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7443037974683544
+        ],
+        "centerOffset": [
+          -4.0,
+          -3.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          77,
+          102,
+          950,
+          278
+        ],
+        "margins": [
+          77,
+          102,
+          74,
+          117
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.44556962025316454
+        ],
+        "centerOffset": [
+          1.5,
+          -7.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          77,
+          102,
+          950,
+          278
+        ],
+        "margins": [
+          77,
+          102,
+          74,
+          117
+        ],
+        "occupancy": [
+          0.8525390625,
+          0.44556962025316454
+        ],
+        "centerOffset": [
+          1.5,
+          -7.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 165,
+    "outsideLargest": 728,
+    "enclosedTransparent": 1626,
+    "faint": 3600,
+    "possibleMatte": 1991
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.8965,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T05:13:03.302299+00:00"
+}

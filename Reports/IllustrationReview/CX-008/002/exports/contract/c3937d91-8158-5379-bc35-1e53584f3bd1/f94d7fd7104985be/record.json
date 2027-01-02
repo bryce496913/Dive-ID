@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c3937d91-8158-5379-bc35-1e53584f3bd1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "c3937d91-8158-5379-bc35-1e53584f3bd1",
+    "assetID": "illus:c3937d91-8158-5379-bc35-1e53584f3bd1:adult:lateral",
+    "scientificName": "Cheilodipterus macrodon",
+    "commonName": "Large toothed cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/002/c3937d91-8158-5379-bc35-1e53584f3bd1/r2/native.png",
+    "nativeSHA256": "e88ef409bd06ed0d4a7349c050ac7cccc57031c4ddf3278ef4df8855a31222b3",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Improved teeth and stripe width. Only seven clear lines versus eight in source. Hold for stripe and tooth review."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/002/c3937d91-8158-5379-bc35-1e53584f3bd1/r2/generation.json",
+    "generationSHA256": "8b2d8b9eff81957cddeadc29f83cb2abb2effb2a31342b81dafc2ff6b6f84341",
+    "origin": "Reports/IllustrationReview/CX-008/002/c3937d91-8158-5379-bc35-1e53584f3bd1/r2/generation.json",
+    "originSHA256": "8b2d8b9eff81957cddeadc29f83cb2abb2effb2a31342b81dafc2ff6b6f84341"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f94d7fd7104985bee03e8a155dbb8066023e2887d5f4ccb8a1a5893a2d844419",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      12,
+      1744,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 560,
+  "path": "display/c3937d91-8158-5379-bc35-1e53584f3bd1-illus-adult-lateral-r2.webp",
+  "bytes": 114590,
+  "format": "webp",
+  "sha256": "518c88fa4b23d06c30dc1a251fe9b5609ef4e12296e7cbf9d73436dcb9f8f62e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          60,
+          46,
+          978,
+          505
+        ],
+        "margins": [
+          60,
+          46,
+          46,
+          55
+        ],
+        "occupancy": [
+          0.896484375,
+          0.8196428571428571
+        ],
+        "centerOffset": [
+          7.0,
+          -4.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          71,
+          79,
+          973,
+          476
+        ],
+        "margins": [
+          71,
+          79,
+          51,
+          84
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7089285714285715
+        ],
+        "centerOffset": [
+          10.0,
+          -2.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          72,
+          80,
+          972,
+          475
+        ],
+        "margins": [
+          72,
+          80,
+          52,
+          85
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7053571428571429
+        ],
+        "centerOffset": [
+          10.0,
+          -2.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 431,
+    "outsideLargest": 1948,
+    "enclosedTransparent": 2167,
+    "faint": 7661,
+    "possibleMatte": 4034
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.2485,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-30T20:23:11.263251+00:00"
+}

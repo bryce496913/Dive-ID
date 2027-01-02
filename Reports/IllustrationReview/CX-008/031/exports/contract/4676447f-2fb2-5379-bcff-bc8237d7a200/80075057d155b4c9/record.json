@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "4676447f-2fb2-5379-bcff-bc8237d7a200",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4676447f-2fb2-5379-bcff-bc8237d7a200",
+    "assetID": "illus:4676447f-2fb2-5379-bcff-bc8237d7a200:adult:lateral",
+    "scientificName": "Chaetodon plebeius",
+    "commonName": "Blueblotch butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/native.png",
+    "nativeSHA256": "b325c7221613019d899396a0c32404590cce25de9f161f61a161f4e443ab3610",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Patch may be too saturated and long. Review spot size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/generation.json",
+    "generationSHA256": "31c487a95cde6b039b2febebaa3463cf6f553525f3267b2df2c71f25449f3660",
+    "origin": "Reports/IllustrationReview/CX-008/031/4676447f-2fb2-5379-bcff-bc8237d7a200/generation.json",
+    "originSHA256": "31c487a95cde6b039b2febebaa3463cf6f553525f3267b2df2c71f25449f3660"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "80075057d155b4c99f28cdacd85a48e9a866e21091adbeff339909b80b374785",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1535,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/4676447f-2fb2-5379-bcff-bc8237d7a200-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14442,
+  "format": "webp",
+  "sha256": "91e2f917e105fc42c43268aa2ce38a9c2d82eef3f563455fb82a743847d73211",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          238,
+          166
+        ],
+        "margins": [
+          20,
+          11,
+          18,
+          12
+        ],
+        "occupancy": [
+          0.8515625,
+          0.8707865168539326
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          15,
+          235,
+          164
+        ],
+        "margins": [
+          22,
+          15,
+          21,
+          14
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8370786516853933
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          16,
+          235,
+          163
+        ],
+        "margins": [
+          22,
+          16,
+          21,
+          15
+        ],
+        "occupancy": [
+          0.83203125,
+          0.8258426966292135
+        ],
+        "centerOffset": [
+          0.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 19,
+    "outsideLargest": 47,
+    "enclosedTransparent": 539,
+    "faint": 898,
+    "possibleMatte": 79
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7247,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:24:35.129706+00:00"
+}

@@ -1,0 +1,104 @@
+{
+  "speciesId": "29dae23e-479e-54b6-90d8-3fee3c59f28b",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:8773",
+    "inaturalist:photo:79601112"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCentropyge colini (Cocos-Keeling angelfish), 29dae23e-479e-54b6-90d8-3fee3c59f28b. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacanthidae (angelfishes), recorded from the Indian and Pacific Oceans. Reaches about 9 cm total length. Recorded at depths of 20–110 m.\n\nG — Biology\nAdult. Small oval yellow pygmy angelfish. Rich violet purple continuous dorsal and broad purple upper back from forehead to rear soft dorsal, tapering before yellow tail base. Narrow violet streak through eye. Entire lower two thirds and posterior flank bright lemon yellow. Yellow truncate tail, yellow anal and visible slim yellow pelvic. Small preopercular spine. compressed. truncate. terminal mouth. Dorsal fin: 14 spines, 16–17 soft rays. Anal fin: 3 spines, 17 soft rays\nCompare against map facial marks and ocelli. Prevent false eyespot and adult marks on juveniles. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "befcb700a5d52d0eac1756bf09d798850bc1d413aabdb4dd5c6873388c2e427e",
+  "appearanceSHA256": "5cc7ac58c57a500eee9d6e9fcaefa73723446022d72876916689772de710b93e",
+  "identitySHA256": "e5d33bb3731db5a8a450df47e375578e5f8d4707b5af755c5f21e9018664c8ab",
+  "promptSHA256": "52b1bdcb66fc4d096a23f2d66f95d09eae544569047ca3e8ba61e45f30e9377e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded."
+  ],
+  "group": "ornate",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "ornate",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7158cb74-4a84-551b-a3a5-a8cfef6f0ff3-illus-adult-lateral-r1.webp",
+      "sha256": "1b2e675c0ef6f5b8c6fa126a4e94f6082437318249eb359e4179cde0f328786d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ornate"
+    },
+    "speciesId": "29dae23e-479e-54b6-90d8-3fee3c59f28b",
+    "scientificName": "Centropyge colini",
+    "commonName": "Cocos-Keeling angelfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:8773",
+      "inaturalist:photo:79601112"
+    ],
+    "priorHold": "Purple dorsal field on yellow. Check identification against C. bicolor and correct variant colour coverage. inaturalist:photo:79601112",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:779",
+        "lineSHA256": "22648d5c9e2a18332321cb7ee6a16dd6c2f3d79d1138fd1e202cfe2c2c1536bd"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:8773",
+        "lineSHA256": "7e761138f5717122b4382abfbf7c1b731f1639bcd7e95227ebac713bdd75c3d1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Cocos-Keeling angelfish",
+        "lineSHA256": "8316a6d7a794b994a1e3854b3ae4dd11a14c10ef05149f804c905fcebd67762b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:79601112",
+        "lineSHA256": "91beb4bcea0f18708694b16aac1e2ea246dbc9a8ad7b430981e31b0d6d504282"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Centropyge colini, es:Centropyge colini",
+        "lineSHA256": "6484ad24e131cee08d94fc1d0840a92fa107c06fd182b0c18175320e00aeb4e3"
+      }
+    ],
+    "diagnostics": "Adult. Small oval yellow pygmy angelfish. Rich violet purple continuous dorsal and broad purple upper back from forehead to rear soft dorsal, tapering before yellow tail base. Narrow violet streak through eye. Entire lower two thirds and posterior flank bright lemon yellow. Yellow truncate tail, yellow anal and visible slim yellow pelvic. Small preopercular spine. compressed. truncate. terminal mouth. Dorsal fin: 14 spines, 16–17 soft rays. Anal fin: 3 spines, 17 soft rays",
+    "reviewEvidence": "Archive shows purple limited to dorsal field and eye, yellow rear flank unlike bicolor. FishBase 8773 corroborates dorsal and eye pigment. Check width of dorsal field."
+  },
+  "photo": "archive/legacy-species-images/Images/29dae23e-479e-54b6-90d8-3fee3c59f28b-inat-79601112.jpg",
+  "photoSHA256": "6ae64c17a409a76449ac305cc05fbcd2dccfdf12110626b456b33a1aaefe8d91",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/033/29dae23e-479e-54b6-90d8-3fee3c59f28b/native.png",
+    "sha256": "d495c487bb567dbe3569c7092f8d858d5b2704fb50b5fbc8ecc16e689b639d14"
+  }
+}

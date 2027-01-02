@@ -1,0 +1,185 @@
+{
+  "id": "89633970-40a5-52b3-9b0f-95c8d090c877",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "494cff61a50d6fc9c303ddb9c95164b63ca4ba937f1ada6ecb7814962f8662bf",
+      "usage": "standard candidate",
+      "processingID": "c5cb80fcd1db015b1a85351cb21d1a371d3b33359c48ace0c19c82db5f3fad6d",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/008/exports/contract/89633970-40a5-52b3-9b0f-95c8d090c877/c5cb80fcd1db015b/display/89633970-40a5-52b3-9b0f-95c8d090c877-illus-adult-lateral-r1.webp",
+      "bytes": 111016,
+      "size": [
+        1024,
+        551
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "10b7512fc5abd5ba272744cb57ac5d5e8c028ab7aa70a07908926d606f0b5530",
+      "usage": "standard candidate",
+      "processingID": "6d5df9310f18d1a7b93ee1f2c44f25a739dddf820bd4ec4622b79c0d226883fc",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/008/exports/contract/89633970-40a5-52b3-9b0f-95c8d090c877/6d5df9310f18d1a7/thumbnails/89633970-40a5-52b3-9b0f-95c8d090c877-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 11160,
+      "size": [
+        256,
+        138
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "89633970-40a5-52b3-9b0f-95c8d090c877",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "89633970-40a5-52b3-9b0f-95c8d090c877",
+      "assetID": "illus:89633970-40a5-52b3-9b0f-95c8d090c877:adult:lateral",
+      "scientificName": "Parupeneus indicus",
+      "commonName": "Indian goatfish",
+      "master": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/native.png",
+      "nativeSHA256": "6fd99e4548b034a4b744e28b8661c0d67330cad2d6e947e179f2300d4b4caa7a",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Tail appears yellower than expected. Check patch length, barbel length and caudal hue."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/generation.json",
+      "generationSHA256": "d1b7a88924df9f1d4cf17e1f7365ddb295de1c37ae5f658def848379cd12e500",
+      "origin": "Reports/IllustrationReview/CX-008/008/89633970-40a5-52b3-9b0f-95c8d090c877/generation.json",
+      "originSHA256": "d1b7a88924df9f1d4cf17e1f7365ddb295de1c37ae5f658def848379cd12e500"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1679965,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            20,
+            1760,
+            887
+          ],
+          "margins": [
+            0,
+            20,
+            14,
+            0
+          ],
+          "occupancy": [
+            0.992108229988726,
+            0.9774520856820744
+          ],
+          "centerOffset": [
+            -7.0,
+            10.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            55,
+            72,
+            1736,
+            821
+          ],
+          "margins": [
+            55,
+            72,
+            38,
+            66
+          ],
+          "occupancy": [
+            0.947576099210823,
+            0.8444193912063134
+          ],
+          "centerOffset": [
+            8.5,
+            3.0
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            56,
+            73,
+            1735,
+            820
+          ],
+          "margins": [
+            56,
+            73,
+            39,
+            67
+          ],
+          "occupancy": [
+            0.9464487034949267,
+            0.8421645997745209
+          ],
+          "centerOffset": [
+            8.5,
+            3.0
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 93,
+      "opaqueEdge": 0,
+      "components": 1089,
+      "outsideLargest": 3985,
+      "enclosedTransparent": 3693,
+      "faint": 31400,
+      "possibleMatte": 14793
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "008",
+  "processed": "2026-12-30",
+  "scientificReview": "Tail appears yellower than expected. Check patch length, barbel length and caudal hue.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "89633970-40a5-52b3-9b0f-95c8d090c877",
+    "revision": 1,
+    "text": "Indian goatfish with close-set chin barbels, a golden patch on its back and a round black spot near the tail.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "6fd99e4548b034a4b744e28b8661c0d67330cad2d6e947e179f2300d4b4caa7a",
+    "hashes": [
+      "494cff61a50d6fc9c303ddb9c95164b63ca4ba937f1ada6ecb7814962f8662bf",
+      "10b7512fc5abd5ba272744cb57ac5d5e8c028ab7aa70a07908926d606f0b5530"
+    ]
+  }
+}

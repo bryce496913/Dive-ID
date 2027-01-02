@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2b714eb6-89fc-5942-a060-85446510fe4d",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2b714eb6-89fc-5942-a060-85446510fe4d",
+    "assetID": "illus:2b714eb6-89fc-5942-a060-85446510fe4d:adult:lateral",
+    "scientificName": "Dascyllus auripinnis",
+    "commonName": "Dascyllus auripinnis",
+    "master": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/native.png",
+    "nativeSHA256": "aa3ade47b67405ccfe2a6fa73f58de84e6704e1d9aefd4818a9ca3fd8d4c883e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review spot size, yellow fin extent and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/generation.json",
+    "generationSHA256": "2292562c7eb60decb3d64083fc94cc5ba176cb7c4e06de236adcf3c275d27194",
+    "origin": "Reports/IllustrationReview/CX-008/015/2b714eb6-89fc-5942-a060-85446510fe4d/generation.json",
+    "originSHA256": "2292562c7eb60decb3d64083fc94cc5ba176cb7c4e06de236adcf3c275d27194"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "2b5daccf045e8634ad39e6d237d3303f5892f34d477f41a513c553f0eb01be29",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1524,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 1024,
+  "height": 718,
+  "path": "display/2b714eb6-89fc-5942-a060-85446510fe4d-illus-adult-lateral-r1.webp",
+  "bytes": 164842,
+  "format": "webp",
+  "sha256": "1189ba6b25caef321f435e914f9558ae7dbdb30806ee7312594d2eb4749f90a1",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          672
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.871866295264624
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          81,
+          87,
+          960,
+          632
+        ],
+        "margins": [
+          81,
+          87,
+          64,
+          86
+        ],
+        "occupancy": [
+          0.8583984375,
+          0.7590529247910863
+        ],
+        "centerOffset": [
+          8.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          82,
+          88,
+          959,
+          631
+        ],
+        "margins": [
+          82,
+          88,
+          65,
+          87
+        ],
+        "occupancy": [
+          0.8564453125,
+          0.7562674094707521
+        ],
+        "centerOffset": [
+          8.5,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 1282,
+    "outsideLargest": 9305,
+    "enclosedTransparent": 5494,
+    "faint": 41955,
+    "possibleMatte": 30742
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.1873,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T09:02:50.709046+00:00"
+}

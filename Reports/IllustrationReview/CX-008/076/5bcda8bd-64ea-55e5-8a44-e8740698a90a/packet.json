@@ -1,0 +1,98 @@
+{
+  "speciesId": "5bcda8bd-64ea-55e5-8a44-e8740698a90a",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7874",
+    "inaturalist:photo:172754500"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nNemanthias bicolor (Bicolor anthias), 5bcda8bd-64ea-55e5-8a44-e8740698a90a. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Anthiadidae (fairy basslets or streamer basses), recorded from the Indian and Pacific Oceans. Reaches about 13 cm total length. Recorded at depths of 5–68 m.\n\nG — Biology\nAdult. Compressed graceful oval anthias, large eye and small upturned mouth. Clear two-tone split lengthwise from snout to tail: yellow orange upper half and pink lavender lower half. Soft violet continuous dorsal with short spines anteriorly, translucent pink paired fins. Deeply lunate violet tail with tapering slender tips and modest extensions. compressed. torpedo. lunate. Dorsal fin: 10 spines, 16–18 soft rays. Anal fin: 3 spines, 7–8 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "13b3ca2a6de326514b9e25fe3fa049c26a57d49b1985ac026bea128c66ca69a5",
+  "appearanceSHA256": "d1d61364df1be9f4316ea801a05c41fa350e85410ef5315026706fdb49242e2d",
+  "identitySHA256": "ef0e1fdeb77358477d75b36eeb1aa887f81ea215d77fc24d3f8ba49335dc7a39",
+  "promptSHA256": "a6788cebd41247f2978eea11279f66c062612eb6b2b8fd28b8e543ef7b94d0e5",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "placeholder_order: The order is recorded as Perciformes/Serranoidei.",
+    "updated_scientific_name: First listed as Pseudanthias bicolor.",
+    "recorded_variation: Recorded forms: Male: yellow."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "5bcda8bd-64ea-55e5-8a44-e8740698a90a",
+    "scientificName": "Nemanthias bicolor",
+    "commonName": "Bicolor anthias",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:7874",
+      "inaturalist:photo:172754500"
+    ],
+    "priorHold": "Head-on pose masks lunate tail shape and flank colour division. inaturalist:photo:172754500",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:226",
+        "lineSHA256": "78aea02cd4fc745e90a3e486c282ae28602b92fa3a35bf056da31e12155900e0"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7874",
+        "lineSHA256": "1de00e31a84f1aa59a64fd3651ee3865ee5d5002315c604048c3bd82ab6c0bab"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Pseudanthias bicolor",
+        "lineSHA256": "3df6784c97afca9682cc519d7932e0d08c5510b52de49d3f3f3537e5a4cababf"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Zweifarben-Fahnenbarsch, es:Pseudanthias bicolor, it:Pseudanthias bicolor",
+        "lineSHA256": "1d78a442ec10303ffcd9280bcef99e59426688acb70f075c25e9742766841708"
+      }
+    ],
+    "diagnostics": "Adult. Compressed graceful oval anthias, large eye and small upturned mouth. Clear two-tone split lengthwise from snout to tail: yellow orange upper half and pink lavender lower half. Soft violet continuous dorsal with short spines anteriorly, translucent pink paired fins. Deeply lunate violet tail with tapering slender tips and modest extensions. compressed. torpedo. lunate. Dorsal fin: 10 spines, 16–18 soft rays. Anal fin: 3 spines, 7–8 soft rays",
+    "reviewEvidence": "Archive 172754500 shows orange upper side and violet lower despite steep angle. FishBase 7874 confirms yellow orange back and purple pink belly with crescent and streamer. Key 226 fork and article purple tail corroborate. Check boundary position and fin extensions."
+  },
+  "photo": "archive/legacy-species-images/Images/5bcda8bd-64ea-55e5-8a44-e8740698a90a-inat-172754500.jpg",
+  "photoSHA256": "0dfd944a313cb5664a4ea34e6912381fc3a9413285b003b6797b5c79c4223eee"
+}

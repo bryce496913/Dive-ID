@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+    "assetID": "illus:59011aa3-4966-5e60-a621-2e2b9d02aae4:adult:lateral",
+    "scientificName": "Echidna nebulosa",
+    "commonName": "Starry moray",
+    "master": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/native.png",
+    "nativeSHA256": "b3824fb23549f3d6498b8edcf625aa0c929e6be17854ca7d03f34c24d877573e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Sharp teeth inappropriate. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/generation.json",
+    "generationSHA256": "e619fb6cc77bd4d016cd301d3dae322d43c2cb71fe813605752106f6577986c2",
+    "origin": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/generation.json",
+    "originSHA256": "e619fb6cc77bd4d016cd301d3dae322d43c2cb71fe813605752106f6577986c2"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "38dfada4a3222057588a814762d8d877ca0df215a1252ccfb1d9a51ae89466df",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      2169,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/59011aa3-4966-5e60-a621-2e2b9d02aae4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8708,
+  "format": "webp",
+  "sha256": "d5a5e250837ad7e3acc04c212f7a8140e0a840655ecf51631275c0d5f3496f68",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          14,
+          240,
+          74
+        ],
+        "margins": [
+          17,
+          14,
+          16,
+          26
+        ],
+        "occupancy": [
+          0.87109375,
+          0.6
+        ],
+        "centerOffset": [
+          0.5,
+          -6.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          25,
+          238,
+          72
+        ],
+        "margins": [
+          19,
+          25,
+          18,
+          28
+        ],
+        "occupancy": [
+          0.85546875,
+          0.47
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          25,
+          238,
+          72
+        ],
+        "margins": [
+          20,
+          25,
+          18,
+          28
+        ],
+        "occupancy": [
+          0.8515625,
+          0.47
+        ],
+        "centerOffset": [
+          1.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 11,
+    "outsideLargest": 30,
+    "enclosedTransparent": 305,
+    "faint": 490,
+    "possibleMatte": 108
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6806,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:32:36.012382+00:00"
+}

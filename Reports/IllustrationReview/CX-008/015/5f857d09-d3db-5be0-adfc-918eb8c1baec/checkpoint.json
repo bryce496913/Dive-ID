@@ -1,0 +1,185 @@
+{
+  "id": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "456fa9d03c3ad084ba030583f3cae4774bc7579b485724cd8d2e87bf3fa5fc20",
+      "usage": "standard candidate",
+      "processingID": "1c86d2b29afea3e4d856d96f2d1bb4b51d9bb6bdb3c8582cef8135fb1c2c55d3",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/015/exports/contract/5f857d09-d3db-5be0-adfc-918eb8c1baec/1c86d2b29afea3e4/display/5f857d09-d3db-5be0-adfc-918eb8c1baec-illus-adult-lateral-r1.webp",
+      "bytes": 105348,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "d091adfb41f89b0c440a36cdc8390981120b082ebf3454445d3e9fe2efa4b99a",
+      "usage": "standard candidate",
+      "processingID": "3b189bdeab1b273df37e0d3fc2e48babad2b6139ff15b9fd97d93acd4ba13c8f",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/015/exports/contract/5f857d09-d3db-5be0-adfc-918eb8c1baec/3b189bdeab1b273d/thumbnails/5f857d09-d3db-5be0-adfc-918eb8c1baec-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 10422,
+      "size": [
+        256,
+        141
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+      "assetID": "illus:5f857d09-d3db-5be0-adfc-918eb8c1baec:adult:lateral",
+      "scientificName": "Hypsypops rubicundus",
+      "commonName": "Garibaldi damselfish",
+      "master": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/native.png",
+      "nativeSHA256": "b68b859b85d6ef621aaebca01cd5c7529294c0e389daffb2197009fce7e6e68a",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Pelvic fin missing or concealed. Correct before approval."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/generation.json",
+      "generationSHA256": "2a5a085e3f1ddec506ef7b52cf77a4b900853c56e3a217129825e6ab924546e0",
+      "origin": "Reports/IllustrationReview/CX-008/015/5f857d09-d3db-5be0-adfc-918eb8c1baec/generation.json",
+      "originSHA256": "2a5a085e3f1ddec506ef7b52cf77a4b900853c56e3a217129825e6ab924546e0"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 1711861,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            0,
+            1758,
+            887
+          ],
+          "margins": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "occupancy": [
+            0.9909808342728298,
+            1.0
+          ],
+          "centerOffset": [
+            -8.0,
+            0.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            112,
+            16,
+            1684,
+            826
+          ],
+          "margins": [
+            112,
+            16,
+            90,
+            61
+          ],
+          "occupancy": [
+            0.8861330326944757,
+            0.9131905298759865
+          ],
+          "centerOffset": [
+            11.0,
+            -22.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            113,
+            17,
+            1682,
+            825
+          ],
+          "margins": [
+            113,
+            17,
+            92,
+            62
+          ],
+          "occupancy": [
+            0.8844419391206313,
+            0.910935738444194
+          ],
+          "centerOffset": [
+            10.5,
+            -22.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 110,
+      "opaqueEdge": 0,
+      "components": 979,
+      "outsideLargest": 3843,
+      "enclosedTransparent": 3051,
+      "faint": 24736,
+      "possibleMatte": 3486
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "015",
+  "processed": "2026-12-30",
+  "scientificReview": "Pelvic fin missing or concealed. Correct before approval.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "5f857d09-d3db-5be0-adfc-918eb8c1baec",
+    "revision": 1,
+    "text": "Bright orange Garibaldi with blunt head and broad orange fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "b68b859b85d6ef621aaebca01cd5c7529294c0e389daffb2197009fce7e6e68a",
+    "hashes": [
+      "456fa9d03c3ad084ba030583f3cae4774bc7579b485724cd8d2e87bf3fa5fc20",
+      "d091adfb41f89b0c440a36cdc8390981120b082ebf3454445d3e9fe2efa4b99a"
+    ]
+  }
+}

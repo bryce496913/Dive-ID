@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "81089996-4ddd-5af4-b9fb-f3f244e2c004",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "81089996-4ddd-5af4-b9fb-f3f244e2c004",
+    "assetID": "illus:81089996-4ddd-5af4-b9fb-f3f244e2c004:adult:lateral",
+    "scientificName": "Chaetodon zanzibarensis",
+    "commonName": "Zanzibar butterflyfish",
+    "master": "Reports/IllustrationReview/CX-008/032/81089996-4ddd-5af4-b9fb-f3f244e2c004/native.png",
+    "nativeSHA256": "def75cd89eeecb0b7007d567629bc168cada72a4321b24e1e564f02f56e9175e",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Spot appears small and high. Check dorsal count and line density."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/032/81089996-4ddd-5af4-b9fb-f3f244e2c004/generation.json",
+    "generationSHA256": "50618e1b3f2c7646921a254f15f8389ebbdcc83b38a51aeff59c04d658d60026",
+    "origin": "Reports/IllustrationReview/CX-008/032/81089996-4ddd-5af4-b9fb-f3f244e2c004/generation.json",
+    "originSHA256": "50618e1b3f2c7646921a254f15f8389ebbdcc83b38a51aeff59c04d658d60026"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "48b644a7f65c1a4eefe2e44f39659af6e4cf7dfd4b39d7656841304adf4b66e5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1508,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 181,
+  "path": "thumbnails/81089996-4ddd-5af4-b9fb-f3f244e2c004-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13646,
+  "format": "webp",
+  "sha256": "a6da421e5ffe1737bc56b90ea60c2d5ff46d9175f53fcc22a1c463ef7f1ee702",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          27,
+          12,
+          235,
+          168
+        ],
+        "margins": [
+          27,
+          12,
+          21,
+          13
+        ],
+        "occupancy": [
+          0.8125,
+          0.861878453038674
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          29,
+          14,
+          232,
+          164
+        ],
+        "margins": [
+          29,
+          14,
+          24,
+          17
+        ],
+        "occupancy": [
+          0.79296875,
+          0.8287292817679558
+        ],
+        "centerOffset": [
+          2.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          29,
+          15,
+          231,
+          163
+        ],
+        "margins": [
+          29,
+          15,
+          25,
+          18
+        ],
+        "occupancy": [
+          0.7890625,
+          0.8176795580110497
+        ],
+        "centerOffset": [
+          2.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 33,
+    "outsideLargest": 118,
+    "enclosedTransparent": 461,
+    "faint": 810,
+    "possibleMatte": 95
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.2204,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T06:26:33.665610+00:00"
+}

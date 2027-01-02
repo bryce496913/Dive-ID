@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8dd99f35-3ac0-5113-a708-346441d3b922",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8dd99f35-3ac0-5113-a708-346441d3b922",
+    "assetID": "illus:8dd99f35-3ac0-5113-a708-346441d3b922:adult:lateral",
+    "scientificName": "Pomacentrus nagasakiensis",
+    "commonName": "Nagasaki damsel",
+    "master": "Reports/IllustrationReview/CX-008/018/8dd99f35-3ac0-5113-a708-346441d3b922/native.png",
+    "nativeSHA256": "9b930f10854dfa7a4faff136466b49e34ecc7cb96cdf3b0e98ab765f04b533c0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify head stripes, tail boundary and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/018/8dd99f35-3ac0-5113-a708-346441d3b922/generation.json",
+    "generationSHA256": "79df48aa52c7932d7ca185ad87b20fe6dc8bdd3aeecaafcdd6f1233ac1355181",
+    "origin": "Reports/IllustrationReview/CX-008/018/8dd99f35-3ac0-5113-a708-346441d3b922/generation.json",
+    "originSHA256": "79df48aa52c7932d7ca185ad87b20fe6dc8bdd3aeecaafcdd6f1233ac1355181"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1aaebb9c2ad4fffa5e33dfed2caca05322ea955dee3d3d8cf59185e933679b76",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      3,
+      1768,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 1024,
+  "height": 558,
+  "path": "display/8dd99f35-3ac0-5113-a708-346441d3b922-illus-adult-lateral-r1.webp",
+  "bytes": 130218,
+  "format": "webp",
+  "sha256": "0187d7937217658698e2fff9031390373505e08d0c35dca5aeb549bea2768e31",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          977,
+          507
+        ],
+        "margins": [
+          46,
+          46,
+          47,
+          51
+        ],
+        "occupancy": [
+          0.9091796875,
+          0.8261648745519713
+        ],
+        "centerOffset": [
+          -0.5,
+          -2.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          58,
+          970,
+          504
+        ],
+        "margins": [
+          66,
+          58,
+          54,
+          54
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7992831541218638
+        ],
+        "centerOffset": [
+          6.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          59,
+          969,
+          503
+        ],
+        "margins": [
+          67,
+          59,
+          55,
+          55
+        ],
+        "occupancy": [
+          0.880859375,
+          0.7956989247311828
+        ],
+        "centerOffset": [
+          6.0,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 489,
+    "outsideLargest": 5957,
+    "enclosedTransparent": 2586,
+    "faint": 14730,
+    "possibleMatte": 10517
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3408,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:14:18.137804+00:00"
+}

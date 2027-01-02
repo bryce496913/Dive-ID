@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1",
+    "assetID": "illus:93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1:adult:lateral",
+    "scientificName": "Abudefduf saxatilis",
+    "commonName": "Sergeant-major",
+    "master": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/r2/native.png",
+    "nativeSHA256": "94bfe3473107b84bbc105266d8f0b0bcceba616824ac6ed251fc149df0614a7f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check posterior bar and pectoral. White composite looks clean."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/r2/generation.json",
+    "generationSHA256": "03a84843fa278171f7887f2718682b5c51b39e0bfcca9f695f4268e9d320bca4",
+    "origin": "Reports/IllustrationReview/CX-008/010/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1/r2/generation.json",
+    "originSHA256": "03a84843fa278171f7887f2718682b5c51b39e0bfcca9f695f4268e9d320bca4"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "327f010abe93c87680a78c0f4ce99339e5adab3f928e20d211d93622da2963e5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      8,
+      1512,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/93688d7b-c7c7-5d19-8cc9-de10b4bbe3b1-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 14668,
+  "format": "webp",
+  "sha256": "e3c434b78c7f57c1cafb4a856f59e76ba19f23c3810b64e266061929fe5c802e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          14,
+          246,
+          162
+        ],
+        "margins": [
+          16,
+          14,
+          10,
+          18
+        ],
+        "occupancy": [
+          0.8984375,
+          0.8222222222222222
+        ],
+        "centerOffset": [
+          3.0,
+          -2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          22,
+          244,
+          160
+        ],
+        "margins": [
+          18,
+          22,
+          12,
+          20
+        ],
+        "occupancy": [
+          0.8828125,
+          0.7666666666666667
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          24,
+          244,
+          159
+        ],
+        "margins": [
+          18,
+          24,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.8828125,
+          0.75
+        ],
+        "centerOffset": [
+          3.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 4,
+    "enclosedTransparent": 512,
+    "faint": 798,
+    "possibleMatte": 249
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.4641,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:15:47.902544+00:00"
+}

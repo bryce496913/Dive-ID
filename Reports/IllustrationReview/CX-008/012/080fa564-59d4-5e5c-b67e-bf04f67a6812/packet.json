@@ -1,0 +1,91 @@
+{
+  "speciesId": "080fa564-59d4-5e5c-b67e-bf04f67a6812",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:11844",
+    "inaturalist:photo:79683350"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmphiprion latifasciatus (Madagascar anemonefish), 080fa564-59d4-5e5c-b67e-bf04f67a6812. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian Ocean. Reaches about 13 cm total length. Recorded at depths of 1–12 m.\n\nG — Biology\nAdult. Madagascar anemonefish with broad dark brown flanks, yellow face and snout. Exactly two white bands, one just behind eye, the other distinctly broad crossing middle of body. Yellow paired fins and anal fin. Clear pronounced fork in bright yellow caudal fin. No white tail collar. compressed. forked. terminal mouth. Dorsal fin: 10–11 spines, 15–16 soft rays. Anal fin: 2 spines, 12–14 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "46366612d4369b70773199e96ad1b264182e622ccf530807fc8be1bd90c1cb2f",
+  "appearanceSHA256": "b0b30929313d291c274af37a4cc9cf8e2476b3ffddcea5db3357ec4a20a17939",
+  "identitySHA256": "a3962e54d24ffb9b808a9b34572563d7b8ca16a84e9c44e48fdf96988552ad00",
+  "promptSHA256": "f6983e4275a2f2b13a188c8569133927da9ccd7feb633ad97fbdc7d84239439e",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "080fa564-59d4-5e5c-b67e-bf04f67a6812",
+    "scientificName": "Amphiprion latifasciatus",
+    "commonName": "Madagascar anemonefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:11844",
+      "inaturalist:photo:79683350"
+    ],
+    "priorHold": "Head-on view does not show middle bar width or tail notch. inaturalist:photo:79683350",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:11844",
+        "lineSHA256": "ca911889aee947519d7cbd1e675875d49017220c78c284b518a511b6f326285f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Amphiprion latifasciatus",
+        "lineSHA256": "a8a37683b81169d8da925de6e7a3ac66487f0d0c282237b4429092ba28a01c39"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Madagaskar-Anemonenfisch, fr:Amphiprion latifasciatus, es:Amphiprion latifasciatus",
+        "lineSHA256": "b54cb1c0869d21d07928b1e4d673b3633c78d48a1a3157c68a6b8875161f4eb7"
+      }
+    ],
+    "diagnostics": "Adult. Madagascar anemonefish with broad dark brown flanks, yellow face and snout. Exactly two white bands, one just behind eye, the other distinctly broad crossing middle of body. Yellow paired fins and anal fin. Clear pronounced fork in bright yellow caudal fin. No white tail collar. compressed. forked. terminal mouth. Dorsal fin: 10–11 spines, 15–16 soft rays. Anal fin: 2 spines, 12–14 soft rays",
+    "reviewEvidence": "Archive clearly shows yellow face, pale head band and yellow forked tail. Supplemental descriptions confirm brown sides, two bands and yellow fins. Export corroborates fork. Verify width of second band."
+  },
+  "photo": "archive/legacy-species-images/Images/080fa564-59d4-5e5c-b67e-bf04f67a6812-inat-79683350.jpg",
+  "photoSHA256": "0a22617df0bfe4ebff32baba9e92b6e8fe82b671fe8db655b386b5cda512af56"
+}

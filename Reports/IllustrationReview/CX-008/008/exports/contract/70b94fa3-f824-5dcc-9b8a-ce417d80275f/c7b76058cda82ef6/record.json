@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "70b94fa3-f824-5dcc-9b8a-ce417d80275f",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "70b94fa3-f824-5dcc-9b8a-ce417d80275f",
+    "assetID": "illus:70b94fa3-f824-5dcc-9b8a-ce417d80275f:adult:lateral",
+    "scientificName": "Parupeneus barberinoides",
+    "commonName": "Bicolor goatfish",
+    "master": "Reports/IllustrationReview/CX-008/008/70b94fa3-f824-5dcc-9b8a-ce417d80275f/native.png",
+    "nativeSHA256": "6dcd4bc576911e682bd4aa24df4c6a04483f11528f2ad49530997ab69f2de329",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe angles, black spot location and transition to yellow."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/008/70b94fa3-f824-5dcc-9b8a-ce417d80275f/generation.json",
+    "generationSHA256": "64136c4418624efe6b010a4272e21b751e6190e1e1a4bc842ca63931a63a9b93",
+    "origin": "Reports/IllustrationReview/CX-008/008/70b94fa3-f824-5dcc-9b8a-ce417d80275f/generation.json",
+    "originSHA256": "64136c4418624efe6b010a4272e21b751e6190e1e1a4bc842ca63931a63a9b93"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "c7b76058cda82ef64e98fa74fa740857d9d7656f4320792085662f9a130b4611",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      9,
+      1752,
+      887
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/70b94fa3-f824-5dcc-9b8a-ce417d80275f-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11674,
+  "format": "webp",
+  "sha256": "156567a7f29abe8dc88b4bc7bed824901a0b671d4d316d02ec457d7bc3a52950",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          17,
+          246,
+          127
+        ],
+        "margins": [
+          17,
+          17,
+          10,
+          13
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7857142857142857
+        ],
+        "centerOffset": [
+          3.5,
+          2.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          19,
+          19,
+          244,
+          119
+        ],
+        "margins": [
+          19,
+          19,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7142857142857143
+        ],
+        "centerOffset": [
+          3.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          20,
+          21,
+          244,
+          116
+        ],
+        "margins": [
+          20,
+          21,
+          12,
+          24
+        ],
+        "occupancy": [
+          0.875,
+          0.6785714285714286
+        ],
+        "centerOffset": [
+          4.0,
+          -1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 16,
+    "outsideLargest": 25,
+    "enclosedTransparent": 524,
+    "faint": 839,
+    "possibleMatte": 178
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.6096,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T00:23:16.911722+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "speciesId": "e1d746a7-64bd-535e-b597-4ed559b81ebc",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:8245",
+    "inaturalist:photo:85574144"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAbudefduf troschelii (Panamic sergeant major), e1d746a7-64bd-535e-b597-4ed559b81ebc. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Pacific Ocean. Reaches about 20 cm total length. Recorded at depths of 1–12 m.\n\nG — Biology\nAdult. Deep compressed oval Pacific sergeant fish with blue silver flanks, yellow back and five narrow bold dark bars descending slightly obliquely toward belly. First behind head, three across trunk, fifth at rear just before tail stock. Small black mark by pectoral base, large dark eye, small mouth. Clear bluish forked tail, continuous spiny and soft dorsal. compressed. forked. terminal mouth. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 10–13 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "45ace2e48452e61b14bee252837b13e443a5f0a3d2d1eb967898fa7f586cb71d",
+  "appearanceSHA256": "c720702b96f17f14947e67cba7214d5f9b1b47c92f52caeece15bb35fee36a40",
+  "identitySHA256": "efb8d957ab1faf07dd2a2da96c76fa2b2e0bb18395c4e01d91918c2c53f3128b",
+  "promptSHA256": "e78e5c0c005711c769b3767e5a072544054959886c32559efa9c3f9ae1c874f3",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation and FishBase-derived export. Age, sex, colour variation and exact fin counts require confirmation.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "e1d746a7-64bd-535e-b597-4ed559b81ebc",
+    "scientificName": "Abudefduf troschelii",
+    "commonName": "Panamic sergeant major",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:8245",
+      "inaturalist:photo:85574144"
+    ],
+    "priorHold": "Check precise rear bar positions and range to distinguish from vaigiensis. inaturalist:photo:85574144",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:8245",
+        "lineSHA256": "b7ad935292b3a611eaba77819237116da0e6b3739416067da292a615dfdb37f2"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Abudefduf troschelii",
+        "lineSHA256": "1b9114e509ea4facafe6a419eeeb21bcb2ffcc848f4fd533d07ffc10151b82cf"
+      }
+    ],
+    "diagnostics": "Adult. Deep compressed oval Pacific sergeant fish with blue silver flanks, yellow back and five narrow bold dark bars descending slightly obliquely toward belly. First behind head, three across trunk, fifth at rear just before tail stock. Small black mark by pectoral base, large dark eye, small mouth. Clear bluish forked tail, continuous spiny and soft dorsal. compressed. forked. terminal mouth. Dorsal fin: 13 spines, 12–13 soft rays. Anal fin: 2 spines, 10–13 soft rays",
+    "reviewEvidence": "Pacific export and photo support five dark bars against yellow upper flank. Supplemental evidence confirms five bars and pectoral mark. Verify posterior positions against A. vaigiensis before any use."
+  },
+  "photo": "archive/legacy-species-images/Images/e1d746a7-64bd-535e-b597-4ed559b81ebc-inat-85574144.jpg",
+  "photoSHA256": "015dfff740115f25728ec92baa7a92c4fe752e845450059e1aecec44bdde6309"
+}

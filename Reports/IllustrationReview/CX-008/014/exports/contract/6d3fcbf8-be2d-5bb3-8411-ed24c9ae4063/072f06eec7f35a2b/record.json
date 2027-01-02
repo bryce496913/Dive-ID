@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063",
+    "assetID": "illus:6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063:adult:lateral",
+    "scientificName": "Chromis xanthura",
+    "commonName": "Paletail chromis",
+    "master": "Reports/IllustrationReview/CX-008/014/6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063/native.png",
+    "nativeSHA256": "72a2970e09d53cfed921eb2a2a5d81a09fd3aba27b83a3266fcc34780a193b37",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check streamer and facial lines."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/014/6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063/generation.json",
+    "generationSHA256": "cb93f3086049b9686d0324866d6551e65ea2cbefc2a1fbaea81bb4e9d0f1bccb",
+    "origin": "Reports/IllustrationReview/CX-008/014/6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063/generation.json",
+    "originSHA256": "cb93f3086049b9686d0324866d6551e65ea2cbefc2a1fbaea81bb4e9d0f1bccb"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "072f06eec7f35a2b6b790eb01492475970d0dedc8de78c6d0d505e211a6f1c46",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      41,
+      3,
+      1768,
+      878
+    ],
+    "pad": 85
+  },
+  "width": 1024,
+  "height": 564,
+  "path": "display/6d3fcbf8-be2d-5bb3-8411-ed24c9ae4063-illus-adult-lateral-r1.webp",
+  "bytes": 99086,
+  "format": "webp",
+  "sha256": "9e7c82804797a3fb39da6c7e541b0bcd6091a9ef64d151b63f7a92e56dc81419",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          54,
+          53,
+          970,
+          517
+        ],
+        "margins": [
+          54,
+          53,
+          54,
+          47
+        ],
+        "occupancy": [
+          0.89453125,
+          0.8226950354609929
+        ],
+        "centerOffset": [
+          0.0,
+          3.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          66,
+          57,
+          967,
+          510
+        ],
+        "margins": [
+          66,
+          57,
+          57,
+          54
+        ],
+        "occupancy": [
+          0.8798828125,
+          0.8031914893617021
+        ],
+        "centerOffset": [
+          4.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          67,
+          58,
+          961,
+          509
+        ],
+        "margins": [
+          67,
+          58,
+          63,
+          55
+        ],
+        "occupancy": [
+          0.873046875,
+          0.799645390070922
+        ],
+        "centerOffset": [
+          2.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 38,
+    "outsideLargest": 142,
+    "enclosedTransparent": 2090,
+    "faint": 5840,
+    "possibleMatte": 4226
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.6515,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2026-12-31T16:24:07.003373+00:00"
+}

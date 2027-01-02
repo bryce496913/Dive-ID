@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "7118e6e6-5beb-528f-9c49-bb40dadccd02",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7118e6e6-5beb-528f-9c49-bb40dadccd02",
+    "assetID": "illus:7118e6e6-5beb-528f-9c49-bb40dadccd02:adult:lateral",
+    "scientificName": "Plectroglyphidodon obreptus",
+    "commonName": "Western gregory",
+    "master": "Reports/IllustrationReview/CX-008/017/7118e6e6-5beb-528f-9c49-bb40dadccd02/native.png",
+    "nativeSHA256": "7803d2d72d5513af1dd36fc1d63ebfca550745a167fe204cab2ff67816fdd317",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check flank stripe direction, anal tint and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/7118e6e6-5beb-528f-9c49-bb40dadccd02/generation.json",
+    "generationSHA256": "38a910aa4dac6270780be614ceaf6d02ef6c9bb89d3a252a409f78989863e416",
+    "origin": "Reports/IllustrationReview/CX-008/017/7118e6e6-5beb-528f-9c49-bb40dadccd02/generation.json",
+    "originSHA256": "38a910aa4dac6270780be614ceaf6d02ef6c9bb89d3a252a409f78989863e416"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "a0e44295d15cece3df637e6bf782d22f42a68a3a434d750d4505425c26d8a573",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      10,
+      1754,
+      879
+    ],
+    "pad": 87
+  },
+  "width": 256,
+  "height": 138,
+  "path": "thumbnails/7118e6e6-5beb-528f-9c49-bb40dadccd02-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11384,
+  "format": "webp",
+  "sha256": "1bd706e88501710d9cf327ec748dfed6a181162792fbbc0fe47073b3e18883bc",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          17,
+          9,
+          244,
+          128
+        ],
+        "margins": [
+          17,
+          9,
+          12,
+          10
+        ],
+        "occupancy": [
+          0.88671875,
+          0.8623188405797102
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          20,
+          11,
+          242,
+          126
+        ],
+        "margins": [
+          20,
+          11,
+          14,
+          12
+        ],
+        "occupancy": [
+          0.8671875,
+          0.8333333333333334
+        ],
+        "centerOffset": [
+          3.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          12,
+          241,
+          126
+        ],
+        "margins": [
+          21,
+          12,
+          15,
+          12
+        ],
+        "occupancy": [
+          0.859375,
+          0.8260869565217391
+        ],
+        "centerOffset": [
+          3.0,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 37,
+    "outsideLargest": 120,
+    "enclosedTransparent": 471,
+    "faint": 812,
+    "possibleMatte": 317
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.1307,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:09:45.163837+00:00"
+}

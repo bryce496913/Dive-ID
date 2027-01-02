@@ -1,0 +1,87 @@
+{
+  "speciesId": "3825230c-cde9-51c2-9748-f9a513d8abca",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:64950",
+    "inaturalist:photo:117463359"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nElacatinus colini (Belize sponge goby), 3825230c-cde9-51c2-9748-f9a513d8abca. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Gobiidae (gobies), recorded from the Atlantic Ocean. Reaches about 3.2 cm standard length.\n\nG — Biology\nAdult. Tiny slender Atlantic sponge goby with blunt yellow snout, yellow lips, large high dark eye. Smoky grey back with fine creamy white longitudinal line on crown, bold black stripe through eye continuing straight along side to tail base, white lower body. Translucent pale grey fins, separate short first and longer second dorsal and delicate clear grey caudal. Keep wide clear margins. torpedo. Dorsal fin: 8 spines, 10–12 soft rays. Anal fin: 1 spines, 10–11 soft rays\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "59833c1cf14b1137a55dddc690c9d3bbf10fb5cbac867f4732836604c7447359",
+  "appearanceSHA256": "7eee22c878cc81ec20f7406c49b52cfebc18cccecb8ccadf1a0d97c93d1e726a",
+  "identitySHA256": "a005810a4f2b1802d12a1f27388cd754ce226ba13ef82dc138b3c577280df411",
+  "promptSHA256": "9a4677e19bbf8971ed46192d485ff023b0030e97c2e22cbab5a3f9f91b13f2a4",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "3825230c-cde9-51c2-9748-f9a513d8abca",
+    "scientificName": "Elacatinus colini",
+    "commonName": "Belize sponge goby",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:64950",
+      "inaturalist:photo:117463359"
+    ],
+    "priorHold": "Dorsal aspect and bent body hide lateral stripe width and tail. inaturalist:photo:117463359",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:64950",
+        "lineSHA256": "a60157d1c784532727994d86681ab7b4d41b5ed59c4d666066a55d13abc18d58"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Elacatinus colini",
+        "lineSHA256": "0a5bae550695e9d0efb8cd4982973520fc483abb3c4f917fa2d01691d9cf5033"
+      }
+    ],
+    "diagnostics": "Adult. Tiny slender Atlantic sponge goby with blunt yellow snout, yellow lips, large high dark eye. Smoky grey back with fine creamy white longitudinal line on crown, bold black stripe through eye continuing straight along side to tail base, white lower body. Translucent pale grey fins, separate short first and longer second dorsal and delicate clear grey caudal. Keep wide clear margins. torpedo. Dorsal fin: 8 spines, 10–12 soft rays. Anal fin: 1 spines, 10–11 soft rays",
+    "reviewEvidence": "Photo 117463359 shows narrow pale dorsal line and wider black lateral band with yellow snout. FishBase 64950 confirms black and white stripes, yellow mouth and white belly. Wikipedia confirms grey fins and eye stripe. Check band width and tail transparency."
+  },
+  "photo": "archive/legacy-species-images/Images/3825230c-cde9-51c2-9748-f9a513d8abca-inat-117463359.jpg",
+  "photoSHA256": "096263f226ecda29754b173014afedee548edd35003b585ca81f1d57f6a494a5",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/066/3825230c-cde9-51c2-9748-f9a513d8abca/native.png",
+    "sha256": "62504e5ce7a032692657b07a684ce4a582c7c0036441cac860328f6e660df73f"
+  }
+}

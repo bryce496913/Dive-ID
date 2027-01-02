@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2e973fd6-472e-5633-934a-0e5c06681898",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2e973fd6-472e-5633-934a-0e5c06681898",
+    "assetID": "illus:2e973fd6-472e-5633-934a-0e5c06681898:adult:lateral",
+    "scientificName": "Gymnothorax fimbriatus",
+    "commonName": "Fimbriate moray",
+    "master": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/native.png",
+    "nativeSHA256": "5bd0f9d8547715e017ef0d376c30e4f8d0593c26a8a9429d45be2f8ab2723136",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal height, spot scale and muzzle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/generation.json",
+    "generationSHA256": "60d46abc7508cce88f87cc2b8458f65ac8cba51961e1b0d2bd0c02711515d6c1",
+    "origin": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/generation.json",
+    "originSHA256": "60d46abc7508cce88f87cc2b8458f65ac8cba51961e1b0d2bd0c02711515d6c1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "89a37ac58dcef6d5e28982d7373852c75dac43b92b1c95dc258c35cb661d6989",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      55,
+      9,
+      2114,
+      650
+    ],
+    "pad": 102
+  },
+  "width": 1024,
+  "height": 382,
+  "path": "display/2e973fd6-472e-5633-934a-0e5c06681898-illus-adult-lateral-r1.webp",
+  "bytes": 64564,
+  "format": "webp",
+  "sha256": "18901f6dea173a547f65764265baf02e5e82d5a10251d2a1955422b34c88850e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          50,
+          979,
+          309
+        ],
+        "margins": [
+          47,
+          50,
+          45,
+          73
+        ],
+        "occupancy": [
+          0.91015625,
+          0.6780104712041884
+        ],
+        "centerOffset": [
+          1.0,
+          -11.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          49,
+          95,
+          977,
+          300
+        ],
+        "margins": [
+          49,
+          95,
+          47,
+          82
+        ],
+        "occupancy": [
+          0.90625,
+          0.5366492146596858
+        ],
+        "centerOffset": [
+          1.0,
+          6.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          49,
+          96,
+          976,
+          300
+        ],
+        "margins": [
+          49,
+          96,
+          48,
+          82
+        ],
+        "occupancy": [
+          0.9052734375,
+          0.5340314136125655
+        ],
+        "centerOffset": [
+          0.5,
+          7.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 15,
+    "outsideLargest": 89,
+    "enclosedTransparent": 1652,
+    "faint": 3089,
+    "possibleMatte": 935
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3105,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:36:59.395842+00:00"
+}

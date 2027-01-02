@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "8dc38486-c1e3-5bbf-999f-85a005cb80ed",
+    "variant": "adult",
+    "group": "ornate",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8dc38486-c1e3-5bbf-999f-85a005cb80ed",
+    "assetID": "illus:8dc38486-c1e3-5bbf-999f-85a005cb80ed:adult:lateral",
+    "scientificName": "Chaetodon blackburnii",
+    "commonName": "Brownburnie",
+    "master": "Reports/IllustrationReview/CX-008/029/8dc38486-c1e3-5bbf-999f-85a005cb80ed/native.png",
+    "nativeSHA256": "c5291daca5b11ffb62a2a9012c1053a205fdc76c260d20af8c40fa84eed96215",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify wedge width and fin trim."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/029/8dc38486-c1e3-5bbf-999f-85a005cb80ed/generation.json",
+    "generationSHA256": "8d87f0f14b380ab8ba22789ad2f90f342d651d103752aefa41c2a4ee4c55729a",
+    "origin": "Reports/IllustrationReview/CX-008/029/8dc38486-c1e3-5bbf-999f-85a005cb80ed/generation.json",
+    "originSHA256": "8d87f0f14b380ab8ba22789ad2f90f342d651d103752aefa41c2a4ee4c55729a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "024a32a117d99137e589d11466278d573b15f7018925600d6073be7932a61e50",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      7,
+      1508,
+      1024
+    ],
+    "pad": 75
+  },
+  "width": 256,
+  "height": 180,
+  "path": "thumbnails/8dc38486-c1e3-5bbf-999f-85a005cb80ed-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 14084,
+  "format": "webp",
+  "sha256": "4e2256974f235f6355c460e7a3a490485bdce0c75a446f68ecc400a94be2e077",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          24,
+          11,
+          239,
+          168
+        ],
+        "margins": [
+          24,
+          11,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.83984375,
+          0.8722222222222222
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          26,
+          13,
+          237,
+          166
+        ],
+        "margins": [
+          26,
+          13,
+          19,
+          14
+        ],
+        "occupancy": [
+          0.82421875,
+          0.85
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          14,
+          237,
+          165
+        ],
+        "margins": [
+          26,
+          14,
+          19,
+          15
+        ],
+        "occupancy": [
+          0.82421875,
+          0.8388888888888889
+        ],
+        "centerOffset": [
+          3.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 6,
+    "enclosedTransparent": 502,
+    "faint": 753,
+    "possibleMatte": 242
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.7227,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-01T20:01:43.684850+00:00"
+}
