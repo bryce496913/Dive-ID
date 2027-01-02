@@ -1,0 +1,105 @@
+{
+  "speciesId": "22a1fb9d-bec4-5aff-9027-4398ff276a65",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5990",
+    "inaturalist:photo:178987352"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParupeneus cyclostomus (Gold-saddle goatfish), 22a1fb9d-bec4-5aff-9027-4398ff276a65. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Mullidae (goatfishes), recorded from the Indian and Pacific Oceans. Reaches about 50 cm total length. Recorded at depths of 0–125 m.\n\nG — Biology\nAdult. Dark phase gold saddle goatfish. Long gently sloping snout, small terminal mouth with two distinct slender chin barbels trailing back beneath lower jaw. Elongate dark slate grey body with a prominent yellow saddle on TOP of caudal peduncle just behind second dorsal. Golden iris with delicate blue lines around eye. Two distinctly separate dorsal fins, triangular spiny first and low soft second. Fine subdued blue lines on soft dorsal, anal and forked caudal fins. oval. torpedo. forked. terminal mouth. Long snout. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "14324a97c4997eed0541aff48a868c0f00f34d19426ce0bba99d1d0ee4cf5b46",
+  "appearanceSHA256": "03d975d5426c838492a9dee63a2092e353b559bb9d9c5cb6a6e5c5ffb7888091",
+  "identitySHA256": "e2991770b9fb578e715850e7de99aba16c6c42c3d0acafca93f0b8fd6bb02163",
+  "promptSHA256": "8565cb7ce97e1be851deb1b070384cb7341d0807579fe60159245cadf51f42de",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: schooling; solitary."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "22a1fb9d-bec4-5aff-9027-4398ff276a65",
+    "scientificName": "Parupeneus cyclostomus",
+    "commonName": "Gold-saddle goatfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5990",
+      "inaturalist:photo:178987352"
+    ],
+    "priorHold": "Distant dark phase, cannot establish saddle or yellow variant. inaturalist:photo:178987352",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:761,850",
+        "lineSHA256": "8f81df6c0edccfe4a4fbb78bb8c5d5433e362df505148a7ef05a3528725703a1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5990",
+        "lineSHA256": "e439764b6f29df007ff3a5ea66bf561e00dcb97a6b71ee5e1c1fbc1a7d6ccf88"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Parupeneus cyclostomus",
+        "lineSHA256": "30914d37021010b31e9a7bf5b19bde34545c274d9851acbfe6e52008bc2680a4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:178987352",
+        "lineSHA256": "dd1f5a1bfbad1f277aceac5e0d4cf33e187e4364a3cf476343bc690da0a285d4"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:es:Parupeneus cyclostomus, it:Parupeneus cyclostomus",
+        "lineSHA256": "6d2ed678f2b42f5dde6ad8966ff04078e3040294721687609da87434e8ce6de0"
+      }
+    ],
+    "diagnostics": "Adult. Dark phase gold saddle goatfish. Long gently sloping snout, small terminal mouth with two distinct slender chin barbels trailing back beneath lower jaw. Elongate dark slate grey body with a prominent yellow saddle on TOP of caudal peduncle just behind second dorsal. Golden iris with delicate blue lines around eye. Two distinctly separate dorsal fins, triangular spiny first and low soft second. Fine subdued blue lines on soft dorsal, anal and forked caudal fins. oval. torpedo. forked. terminal mouth. Long snout. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 1 spines, 7 soft rays",
+    "reviewEvidence": "Left fish shows long snout, paired barbels, dark phase and pale saddle. Keys 761 and 850 locate yellow mark on tail base. FishBase 5990 supports grey morph, gold eye and blue lines. Verify saddle boundary and barbel length."
+  },
+  "photo": "archive/legacy-species-images/Images/22a1fb9d-bec4-5aff-9027-4398ff276a65-inat-178987352.jpg",
+  "photoSHA256": "dfdbfa7ca359fc384a67fe43e61f35e6b860ad9710a827fa6676dfbaa9969c26",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/008/22a1fb9d-bec4-5aff-9027-4398ff276a65/native.png",
+    "sha256": "78bd66a052c2ced4b05f937da162297f0e1a0d98e829bba58e012ef23eac0fac"
+  }
+}

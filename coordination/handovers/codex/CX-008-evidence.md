@@ -459,3 +459,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 006,007 follow-up
 
 923/4798 generated. Sheets inspected, 42 tests and Debug passed. Check adult caudal markings and dorsal counts. Next 008 Parupeneus cyclostomus.
+
+## CX-008 · 008 follow-up
+
+925/4798 generated. Sheets inspected, 42 tests and Debug passed. Review white saddle position, barbel tips and native resolutions. Next 009 Nemipterus peronii evidence check.

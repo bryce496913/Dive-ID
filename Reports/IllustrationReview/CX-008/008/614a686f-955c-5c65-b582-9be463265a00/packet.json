@@ -1,0 +1,88 @@
+{
+  "speciesId": "614a686f-955c-5c65-b582-9be463265a00",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:12604",
+    "inaturalist:photo:412879345"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nParupeneus porphyreus (Whitesaddle goatfish), 614a686f-955c-5c65-b582-9be463265a00. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Mullidae (goatfishes), recorded from the Pacific Ocean. Reaches about 51 cm total length. Recorded at depths of 1–140 m.\n\nG — Biology\nAdult. Whitesaddle goatfish in red phase. Robust spindle body with deep reddish brown upper flank, red underside and red fins. Broad dark brown band behind eye along upper flank. Clear white saddle on back just behind second dorsal, dark blotch on caudal peduncle behind saddle. Long sloping head, two slender barbels beneath chin trailing back. Two separate triangular dorsal fins, red forked tail. torpedo. Brown band behind the eye. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 7 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "07af502b65362d40e49fb2a9ff4fc6fb51e77b0b89850a07402a726e55a1e719",
+  "appearanceSHA256": "5ffccf1f6d8285900b162dc63c25efe65cc945a4e6ce1978ed47083148870671",
+  "identitySHA256": "25a59bf0430630acb4250685bf7c22670700dbc4b6cc11246c28da3f0a746388",
+  "promptSHA256": "2a433c454afb24e0714fbaf6b597331c2ac2a61739ff5c98353e15a329bb499d",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "614a686f-955c-5c65-b582-9be463265a00",
+    "scientificName": "Parupeneus porphyreus",
+    "commonName": "Whitesaddle goatfish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:12604",
+      "inaturalist:photo:412879345"
+    ],
+    "priorHold": "Foreshortened in school with sediment, cannot see white saddle. inaturalist:photo:412879345",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:12604",
+        "lineSHA256": "0eb0b68592e6e4ea95f641d9aa24b1591b4ea115752f0cfdad75e98d504d0d30"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Parupeneus porphyreus",
+        "lineSHA256": "e88a3d33c65196d494ff7fe09b4afb67f60c73bbe292009df7d52a8fdcb53086"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:fr:Parupeneus porphyreus, es:Parupeneus porphyreus, it:Parupeneus porphyreus",
+        "lineSHA256": "21f035b47cf55331ba94d0a947fceee4fba1dea6ca6fd5a0635c875b750508ff"
+      }
+    ],
+    "diagnostics": "Adult. Whitesaddle goatfish in red phase. Robust spindle body with deep reddish brown upper flank, red underside and red fins. Broad dark brown band behind eye along upper flank. Clear white saddle on back just behind second dorsal, dark blotch on caudal peduncle behind saddle. Long sloping head, two slender barbels beneath chin trailing back. Two separate triangular dorsal fins, red forked tail. torpedo. Brown band behind the eye. Dorsal fin: 8 spines, 9 soft rays. Anal fin: 7 soft rays",
+    "reviewEvidence": "Archive fish shows red fins, brown dorsum, two separate dorsals and pale patch behind second dorsal. FishBase 12604 confirms white saddle and red phase. Translated records support barbels and brown eye band. Check posterior spot extent."
+  },
+  "photo": "archive/legacy-species-images/Images/614a686f-955c-5c65-b582-9be463265a00-inat-412879345.jpg",
+  "photoSHA256": "692bc1d81f36111511259dd0d309c90122900f56afec40771a710b79ef0c48e9"
+}
