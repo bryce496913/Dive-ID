@@ -483,3 +483,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 013,014 follow-up
 
 938/4798 generated. Sheets inspected, 42 tests and Debug passed. Review adult hues, r2 pelvic fin and native resolution. Next 015 Dascyllus aruanus.
+
+## CX-008 · 015 follow-up
+
+940/4798 generated. Sheets inspected, 42 tests and Debug passed. Review rear bar, white flank spot and native resolution. Next 016 Neopomacentrus azysron evidence check.
