@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+    "assetID": "illus:c77a01f9-268f-5c1d-bb93-d747f3cf79f6:adult:lateral",
+    "scientificName": "Plectroglyphidodon apicalis",
+    "commonName": "Australian gregory",
+    "master": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/native.png",
+    "nativeSHA256": "1e0bdc2a07cb0b4f37d03be5c3a55358c375bbfbec0bdc1cfc0eecb903073f61",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe orientation, tail saturation and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/generation.json",
+    "generationSHA256": "036c627d89c9061a2c3bb1c1f10dd6cd1c7a83f2d8e48e57ada5939e5af59a86",
+    "origin": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/generation.json",
+    "originSHA256": "036c627d89c9061a2c3bb1c1f10dd6cd1c7a83f2d8e48e57ada5939e5af59a86"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4d88a6a649c96840e6c0d5047e0f5e58a2db48e642771f621c79de61bc95619b",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      38,
+      20,
+      1506,
+      1004
+    ],
+    "pad": 73
+  },
+  "width": 256,
+  "height": 179,
+  "path": "thumbnails/c77a01f9-268f-5c1d-bb93-d747f3cf79f6-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 15306,
+  "format": "webp",
+  "sha256": "471424387a95308eb378e40f1d792c18a2d1f9d1b64b866a79165081ccb2ed07",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          13,
+          245,
+          165
+        ],
+        "margins": [
+          10,
+          13,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8491620111731844
+        ],
+        "centerOffset": [
+          -0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          17,
+          243,
+          163
+        ],
+        "margins": [
+          12,
+          17,
+          13,
+          16
+        ],
+        "occupancy": [
+          0.90234375,
+          0.8156424581005587
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          19,
+          243,
+          162
+        ],
+        "margins": [
+          12,
+          19,
+          13,
+          17
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7988826815642458
+        ],
+        "centerOffset": [
+          -0.5,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 9,
+    "outsideLargest": 19,
+    "enclosedTransparent": 550,
+    "faint": 800,
+    "possibleMatte": 163
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6253,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:09:03.776127+00:00"
+}

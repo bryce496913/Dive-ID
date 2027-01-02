@@ -1,0 +1,185 @@
+{
+  "id": "268b30e3-6b21-5a2d-810d-16f2755727df",
+  "outputs": [
+    {
+      "profile": "contract",
+      "key": "display",
+      "sha256": "bb6f10eee89ef97e9953af54a32eebb685432b3b74ba06e89ceb227043c74a46",
+      "usage": "standard candidate",
+      "processingID": "8529aaa4e9fde80eab6be911b95342df52bcabbd3397bcb37cd4415a668eaf28",
+      "historicalIssues": [],
+      "presentationGroup": "landscape",
+      "issues": [],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/268b30e3-6b21-5a2d-810d-16f2755727df/8529aaa4e9fde80e/display/268b30e3-6b21-5a2d-810d-16f2755727df-illus-adult-lateral-r1.webp",
+      "bytes": 136796,
+      "size": [
+        1024,
+        562
+      ]
+    },
+    {
+      "profile": "contract",
+      "key": "thumbnail",
+      "sha256": "605baf7b5e0167f6a3a302a837759b6a07b27aa3791ae904494df50a44344d3a",
+      "usage": "standard candidate",
+      "processingID": "39452c3d11c485fbf023541fdb8a3a0135c31291b134cf6126cc3658f219e0f7",
+      "historicalIssues": [
+        "strict margins"
+      ],
+      "presentationGroup": "landscape",
+      "issues": [
+        "strict margins"
+      ],
+      "path": "Reports/IllustrationReview/CX-008/017/exports/contract/268b30e3-6b21-5a2d-810d-16f2755727df/39452c3d11c485fb/thumbnails/268b30e3-6b21-5a2d-810d-16f2755727df-illus-adult-lateral-r1-thumb.webp",
+      "bytes": 12850,
+      "size": [
+        256,
+        140
+      ]
+    }
+  ],
+  "errors": [],
+  "productionEligible": false,
+  "inspection": {
+    "source": {
+      "speciesId": "268b30e3-6b21-5a2d-810d-16f2755727df",
+      "variant": "adult",
+      "group": "reef",
+      "view": "lateral",
+      "revision": 1,
+      "id": "268b30e3-6b21-5a2d-810d-16f2755727df",
+      "assetID": "illus:268b30e3-6b21-5a2d-810d-16f2755727df:adult:lateral",
+      "scientificName": "Plectroglyphidodon gascoynei",
+      "commonName": "Coral sea gregory",
+      "master": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/native.png",
+      "nativeSHA256": "f7bef4794e61f09384ba2f2deb4a0a232954ca592870fef00efa0353affa3321",
+      "style": "marine-naturalist-1.0",
+      "review": [
+        "Check fin colour extent, pectoral spot and sub-2048 resolution."
+      ],
+      "generation": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/generation.json",
+      "generationSHA256": "b324e68f4c82119cdc5d78b516afa691ea3fcf95263ef5f1aa708c746ba7c6e8",
+      "origin": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/generation.json",
+      "originSHA256": "b324e68f4c82119cdc5d78b516afa691ea3fcf95263ef5f1aa708c746ba7c6e8"
+    },
+    "size": [
+      1774,
+      887
+    ],
+    "bytes": 2026946,
+    "colour": {
+      "status": "unknown_untagged",
+      "metadata": {},
+      "action": "unchanged RGB values"
+    },
+    "alpha": {
+      "bounds": {
+        "1": {
+          "bounds": [
+            0,
+            6,
+            1747,
+            887
+          ],
+          "margins": [
+            0,
+            6,
+            27,
+            0
+          ],
+          "occupancy": [
+            0.9847801578354002,
+            0.9932356257046223
+          ],
+          "centerOffset": [
+            -13.5,
+            3.0
+          ],
+          "safe": false
+        },
+        "8": {
+          "bounds": [
+            91,
+            11,
+            1744,
+            865
+          ],
+          "margins": [
+            91,
+            11,
+            30,
+            22
+          ],
+          "occupancy": [
+            0.9317925591882751,
+            0.9627959413754228
+          ],
+          "centerOffset": [
+            30.5,
+            -5.5
+          ],
+          "safe": false
+        },
+        "128": {
+          "bounds": [
+            92,
+            12,
+            1742,
+            864
+          ],
+          "margins": [
+            92,
+            12,
+            32,
+            23
+          ],
+          "occupancy": [
+            0.9301014656144306,
+            0.9605411499436303
+          ],
+          "centerOffset": [
+            30.0,
+            -5.5
+          ],
+          "safe": false
+        }
+      },
+      "edgePixels": 43,
+      "opaqueEdge": 0,
+      "components": 337,
+      "outsideLargest": 961,
+      "enclosedTransparent": 3167,
+      "faint": 23613,
+      "possibleMatte": 6161
+    },
+    "holds": [
+      "fresh human review",
+      "scientific review",
+      "device review",
+      "native below 2048",
+      "source colour review",
+      "native margin",
+      "inspect edges, components and holes"
+    ],
+    "approval": null,
+    "productionEligible": false
+  },
+  "decision": "D-CX-04",
+  "nativeReview": "individual exception review",
+  "batch": "017",
+  "processed": "2027-01-02",
+  "scientificReview": "Check fin colour extent, pectoral spot and sub-2048 resolution.",
+  "humanReview": "pending",
+  "visualReview": "AI inspected, pending human comparison",
+  "accessibility": {
+    "speciesId": "268b30e3-6b21-5a2d-810d-16f2755727df",
+    "revision": 1,
+    "text": "Brown damselfish with blue snout stripes and yellow lower fins.",
+    "status": "DRAFT_PENDING_HUMAN_REVIEW",
+    "nativeSHA256": "f7bef4794e61f09384ba2f2deb4a0a232954ca592870fef00efa0353affa3321",
+    "hashes": [
+      "bb6f10eee89ef97e9953af54a32eebb685432b3b74ba06e89ceb227043c74a46",
+      "605baf7b5e0167f6a3a302a837759b6a07b27aa3791ae904494df50a44344d3a"
+    ]
+  }
+}

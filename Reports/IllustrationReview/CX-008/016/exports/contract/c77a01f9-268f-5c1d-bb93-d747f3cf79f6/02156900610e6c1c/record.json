@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "c77a01f9-268f-5c1d-bb93-d747f3cf79f6",
+    "assetID": "illus:c77a01f9-268f-5c1d-bb93-d747f3cf79f6:adult:lateral",
+    "scientificName": "Plectroglyphidodon apicalis",
+    "commonName": "Australian gregory",
+    "master": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/native.png",
+    "nativeSHA256": "1e0bdc2a07cb0b4f37d03be5c3a55358c375bbfbec0bdc1cfc0eecb903073f61",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check stripe orientation, tail saturation and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/generation.json",
+    "generationSHA256": "036c627d89c9061a2c3bb1c1f10dd6cd1c7a83f2d8e48e57ada5939e5af59a86",
+    "origin": "Reports/IllustrationReview/CX-008/016/c77a01f9-268f-5c1d-bb93-d747f3cf79f6/generation.json",
+    "originSHA256": "036c627d89c9061a2c3bb1c1f10dd6cd1c7a83f2d8e48e57ada5939e5af59a86"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "02156900610e6c1cdf6a5dc6b38f47bafee55b40ed34478510845378ab96f6d2",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      38,
+      20,
+      1506,
+      1004
+    ],
+    "pad": 73
+  },
+  "width": 1024,
+  "height": 717,
+  "path": "display/c77a01f9-268f-5c1d-bb93-d747f3cf79f6-illus-adult-lateral-r1.webp",
+  "bytes": 168926,
+  "format": "webp",
+  "sha256": "c1941979c2912858e55ae98d98f739511bf1affae481f029e3c9599181e6cf15",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          671
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.8716875871687587
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          49,
+          71,
+          972,
+          649
+        ],
+        "margins": [
+          49,
+          71,
+          52,
+          68
+        ],
+        "occupancy": [
+          0.9013671875,
+          0.806136680613668
+        ],
+        "centerOffset": [
+          -1.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          50,
+          72,
+          971,
+          649
+        ],
+        "margins": [
+          50,
+          72,
+          53,
+          68
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.8047419804741981
+        ],
+        "centerOffset": [
+          -1.5,
+          2.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 181,
+    "outsideLargest": 701,
+    "enclosedTransparent": 2152,
+    "faint": 8158,
+    "possibleMatte": 3445
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.4983,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:09:03.727799+00:00"
+}

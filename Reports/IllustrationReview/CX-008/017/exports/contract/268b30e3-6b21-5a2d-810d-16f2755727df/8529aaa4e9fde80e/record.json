@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "268b30e3-6b21-5a2d-810d-16f2755727df",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "268b30e3-6b21-5a2d-810d-16f2755727df",
+    "assetID": "illus:268b30e3-6b21-5a2d-810d-16f2755727df:adult:lateral",
+    "scientificName": "Plectroglyphidodon gascoynei",
+    "commonName": "Coral sea gregory",
+    "master": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/native.png",
+    "nativeSHA256": "f7bef4794e61f09384ba2f2deb4a0a232954ca592870fef00efa0353affa3321",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check fin colour extent, pectoral spot and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/generation.json",
+    "generationSHA256": "b324e68f4c82119cdc5d78b516afa691ea3fcf95263ef5f1aa708c746ba7c6e8",
+    "origin": "Reports/IllustrationReview/CX-008/017/268b30e3-6b21-5a2d-810d-16f2755727df/generation.json",
+    "originSHA256": "b324e68f4c82119cdc5d78b516afa691ea3fcf95263ef5f1aa708c746ba7c6e8"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8529aaa4e9fde80eab6be911b95342df52bcabbd3397bcb37cd4415a668eaf28",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      6,
+      1747,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 562,
+  "path": "display/268b30e3-6b21-5a2d-810d-16f2755727df-illus-adult-lateral-r1.webp",
+  "bytes": 136796,
+  "format": "webp",
+  "sha256": "bb6f10eee89ef97e9953af54a32eebb685432b3b74ba06e89ceb227043c74a46",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          57,
+          46,
+          979,
+          506
+        ],
+        "margins": [
+          57,
+          46,
+          45,
+          56
+        ],
+        "occupancy": [
+          0.900390625,
+          0.8185053380782918
+        ],
+        "centerOffset": [
+          6.0,
+          -5.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          94,
+          48,
+          977,
+          505
+        ],
+        "margins": [
+          94,
+          48,
+          47,
+          57
+        ],
+        "occupancy": [
+          0.8623046875,
+          0.8131672597864769
+        ],
+        "centerOffset": [
+          23.5,
+          -4.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          95,
+          49,
+          975,
+          504
+        ],
+        "margins": [
+          95,
+          49,
+          49,
+          58
+        ],
+        "occupancy": [
+          0.859375,
+          0.8096085409252669
+        ],
+        "centerOffset": [
+          23.0,
+          -4.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 70,
+    "outsideLargest": 204,
+    "enclosedTransparent": 2120,
+    "faint": 6056,
+    "possibleMatte": 1488
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0611,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:09:05.247172+00:00"
+}

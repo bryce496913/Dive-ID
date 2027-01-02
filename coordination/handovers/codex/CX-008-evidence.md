@@ -487,3 +487,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 015 follow-up
 
 940/4798 generated. Sheets inspected, 42 tests and Debug passed. Review rear bar, white flank spot and native resolution. Next 016 Neopomacentrus azysron evidence check.
+
+## CX-008 · 016,017 follow-up
+
+945/4798 generated. Sheets inspected, 42 tests and Debug passed. Check fin colours, striping and native resolution. Next 017 Pomacentrus azuremaculatus revision 2 capture.
