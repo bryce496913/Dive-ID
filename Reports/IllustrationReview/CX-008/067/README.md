@@ -19,7 +19,7 @@ Eviota masudai | — | — | Overlapping rubble hides posterior markings and cau
 Eviota queenslandica | — | — | Distant shadowed individual. Need head and flank at higher contrast. inaturalist:photo:38542924
 Eviota smaragdus | — | — | Cannot reliably distinguish subject from algae. inaturalist:photo:426609541
 Evorthodus lyricus | — | — | Need live specimen to reconcile pointed tail descriptor with spread orange marked fin and possible damage. inaturalist:photo:348353313
-Exyrias akihito | — | — | Colour cast and shadow obscure tail and spots. inaturalist:photo:624840607
+[Exyrias akihito](1896c61f-49d5-5d8f-94b0-b9b34924ae6b/) | 1 | [master](1896c61f-49d5-5d8f-94b0-b9b34924ae6b/native.png) · [display](exports/contract/1896c61f-49d5-5d8f-94b0-b9b34924ae6b/7c70c7f2a9ae117b/display/1896c61f-49d5-5d8f-94b0-b9b34924ae6b-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/1896c61f-49d5-5d8f-94b0-b9b34924ae6b/e4f795ff111d9b8e/thumbnails/1896c61f-49d5-5d8f-94b0-b9b34924ae6b-illus-adult-lateral-r1-thumb.webp) | display strict margins, thumbnail strict margins · Check number of elongated rays, margin and spot size.
 Exyrias belissimus | — | — | Dorsal angle obscures silver and yellow edge detail. inaturalist:photo:409973241
 Exyrias puntang | — | — | Pale distant subject. Need ventral view to resolve pelvic pigmentation. inaturalist:photo:668345756
 Favonigobius reichei | — | — | Substrate obscures rear contour and pelvic fins. inaturalist:photo:310662846

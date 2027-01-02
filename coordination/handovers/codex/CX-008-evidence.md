@@ -419,3 +419,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 064,066 follow-up
 
 906/4798 generated. Sheets inspected, 42 tests and Debug passed. Sphinx goby r2 and Belize sponge goby. Check spots and stripe extent. 065 held. Next 067 Exyrias akihito.
+
+## CX-008 · 067,068 follow-up
+
+908/4798 generated. Sheets inspected, 42 tests and Debug passed. Review dorsal filament and red flank lines. Next 069 Myersina lachneri.
