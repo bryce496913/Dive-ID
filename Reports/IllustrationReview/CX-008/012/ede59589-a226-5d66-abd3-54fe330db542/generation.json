@@ -1,0 +1,95 @@
+{
+  "speciesId": "ede59589-a226-5d66-abd3-54fe330db542",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:11840",
+    "inaturalist:photo:608915830"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmphiprion ephippium (Saddle anemonefish), ede59589-a226-5d66-abd3-54fe330db542. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian and Pacific Oceans. Reaches about 14 cm total length. Recorded at depths of 2–15 m.\n\nG — Biology\nAdult. Adult red saddleback anemonefish. Entire body and fins warm vermilion red orange except ONE large diffuse black oval saddle blotch centered high on posterior flank below soft dorsal. No white markings at all. Deep compressed body with short snout, rounded pectoral, continuous dorsal and broad truncate orange red tail. compressed. truncate. terminal mouth. Dorsal fin: 10–11 spines, 16–18 soft rays. Anal fin: 2 spines, 13–14 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "eb1ace73ab8d1b71dbcbc4d4a1f998569ba384b0ef9b673b43a797ee7ae57f92",
+  "appearanceSHA256": "d3c8f40b1ef069593dca24fb9e9cb2f846b1c8fab13b3110744dca49c7c322f1",
+  "identitySHA256": "1d85b7b1d145a66c7aa00a39742eb5100e88737df0f5d4aceabf0c3860b49d0d",
+  "promptSHA256": "1d7cfc485536ab4fe23de0b0456687b2c7651d08fc4159f20c5f5c84c0c5e8ae",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "placeholder_order: The order is recorded as Ovalentaria/misc.",
+    "recorded_variation: Recorded forms: Juvenile: white; stripes."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "ede59589-a226-5d66-abd3-54fe330db542",
+    "scientificName": "Amphiprion ephippium",
+    "commonName": "Saddle anemonefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:11840",
+      "inaturalist:photo:608915830"
+    ],
+    "priorHold": "Small and largely hidden in host. Cannot verify black saddle extent. inaturalist:photo:608915830",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:11840",
+        "lineSHA256": "6d23018c61a347fd70ce2a56c38f0256995d99736b1cfdf878d9c99d5f5f3728"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Red saddleback anemonefish",
+        "lineSHA256": "31d027af67e035dc7a1733effb1d213b2e95bd6264bdc3793baf6923dfd1b98d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Glühkohlen-Anemonenfisch, fr:Amphiprion ephippium, es:Amphiprion ephippium",
+        "lineSHA256": "9fd39a069542173842e35b18ae9aa2bdeb9e07ae4c7fc7bace5277836ca48af9"
+      }
+    ],
+    "diagnostics": "Adult. Adult red saddleback anemonefish. Entire body and fins warm vermilion red orange except ONE large diffuse black oval saddle blotch centered high on posterior flank below soft dorsal. No white markings at all. Deep compressed body with short snout, rounded pectoral, continuous dorsal and broad truncate orange red tail. compressed. truncate. terminal mouth. Dorsal fin: 10–11 spines, 16–18 soft rays. Anal fin: 2 spines, 13–14 soft rays",
+    "reviewEvidence": "Archive shows red fish with darker back among tentacles. FishBase 11840 and translated accounts distinguish single black adult marking from juvenile white stripe. Review variable saddle extent."
+  },
+  "photo": "archive/legacy-species-images/Images/ede59589-a226-5d66-abd3-54fe330db542-inat-608915830.jpg",
+  "photoSHA256": "ca70760e746c4a4735d0a37a21bd89cd653cb51a917948aa9b4cbc493fefa69b",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/012/ede59589-a226-5d66-abd3-54fe330db542/native.png",
+    "sha256": "02a8106b46e6913335f8496e808c432e6f95aafac3988d5b71c2c9098bcf4104"
+  }
+}

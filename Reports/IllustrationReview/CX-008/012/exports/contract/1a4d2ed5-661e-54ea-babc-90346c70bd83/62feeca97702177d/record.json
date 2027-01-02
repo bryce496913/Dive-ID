@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "1a4d2ed5-661e-54ea-babc-90346c70bd83",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "1a4d2ed5-661e-54ea-babc-90346c70bd83",
+    "assetID": "illus:1a4d2ed5-661e-54ea-babc-90346c70bd83:adult:lateral",
+    "scientificName": "Amphiprion polymnus",
+    "commonName": "Saddleback clownfish",
+    "master": "Reports/IllustrationReview/CX-008/012/1a4d2ed5-661e-54ea-babc-90346c70bd83/native.png",
+    "nativeSHA256": "bf13aed663073371d5b72061b6393c38596554a59da1e49fc11cf9004f35de24",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check white soft dorsal, saddle shape, tail edge and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/1a4d2ed5-661e-54ea-babc-90346c70bd83/generation.json",
+    "generationSHA256": "cb26e454f2a1f7b45abf0d616822363a7871d45d8e61278fafa1f91905fd0f0b",
+    "origin": "Reports/IllustrationReview/CX-008/012/1a4d2ed5-661e-54ea-babc-90346c70bd83/generation.json",
+    "originSHA256": "cb26e454f2a1f7b45abf0d616822363a7871d45d8e61278fafa1f91905fd0f0b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "62feeca97702177de729a6db3f304c796bf48540967c6e3d5749e173f2e20563",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1742,
+      887
+    ],
+    "pad": 86
+  },
+  "width": 1024,
+  "height": 567,
+  "path": "display/1a4d2ed5-661e-54ea-babc-90346c70bd83-illus-adult-lateral-r1.webp",
+  "bytes": 112594,
+  "format": "webp",
+  "sha256": "f9c04978565caa4780d7d2f9c8ac0d4bbfd16338634d068b7f3bd8c4fb94c820",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          64,
+          46,
+          973,
+          521
+        ],
+        "margins": [
+          64,
+          46,
+          51,
+          46
+        ],
+        "occupancy": [
+          0.8876953125,
+          0.8377425044091711
+        ],
+        "centerOffset": [
+          6.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          75,
+          55,
+          968,
+          512
+        ],
+        "margins": [
+          75,
+          55,
+          56,
+          55
+        ],
+        "occupancy": [
+          0.8720703125,
+          0.8059964726631393
+        ],
+        "centerOffset": [
+          9.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          76,
+          56,
+          967,
+          511
+        ],
+        "margins": [
+          76,
+          56,
+          57,
+          56
+        ],
+        "occupancy": [
+          0.8701171875,
+          0.8024691358024691
+        ],
+        "centerOffset": [
+          9.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 132,
+    "outsideLargest": 643,
+    "enclosedTransparent": 1818,
+    "faint": 6111,
+    "possibleMatte": 4449
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.891,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:08:26.301748+00:00"
+}

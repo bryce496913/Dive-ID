@@ -1,0 +1,91 @@
+{
+  "speciesId": "04a3f621-2c70-59f7-a988-da3199a20222",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:7809",
+    "inaturalist:photo:456296847"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAmphiprion nigripes (Maldive anemonefish), 04a3f621-2c70-59f7-a988-da3199a20222. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Pomacentridae (damselfishes), recorded from the Indian Ocean. Reaches about 11 cm total length. Recorded at depths of 2–25 m.\n\nG — Biology\nAdult. Maldives anemonefish. Warm orange brown flanks with orange head, orange pectoral, dorsal and truncate orange tail. Black lower belly merging into distinctly black pelvic and anal fins. Exactly ONE slim vertical white band directly behind eye, from crown to lower gill cover. Rest of body unstriped. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 10–11 spines, 17–18 soft rays. Anal fin: 2 spines, 13–15 soft rays\nCompare against compare mouth and dorsal origins. Prevent generic fin plan and extra fins. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, horizontal glide. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "e2ac2949f67f5187759c0d3c164a30db8ce4a16c34709eec4b849ca94c4bbd16",
+  "appearanceSHA256": "e6aa303997b2b53219bbeb753ecb8bf5644c9aea080f0012e7b3e9f9dcfda6d9",
+  "identitySHA256": "0b452b1ef84bebc055572e0379b941ebdf69fa2440ad98f5be39942c09185c37",
+  "promptSHA256": "8e0571ad7cd0a05ea3f1579bfca917cc4f9393b07379e0ef5d335fb4d65b629f",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_colours: No colour is recorded.",
+    "placeholder_order: The order is recorded as Ovalentaria/misc."
+  ],
+  "group": "reef",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "reef",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/7ebe7f91-c40d-5a59-9ba7-ae78b9f3b207-illus-adult-lateral-r1.webp",
+      "sha256": "9d246a773fe090c6ec02df78e3ac27f273ce3935b41bc697d4c68570e9eaf4b4",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "reef"
+    },
+    "speciesId": "04a3f621-2c70-59f7-a988-da3199a20222",
+    "scientificName": "Amphiprion nigripes",
+    "commonName": "Maldive anemonefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:7809",
+      "inaturalist:photo:456296847"
+    ],
+    "priorHold": "Only partial orange head resolves between tentacles. inaturalist:photo:456296847",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:7809",
+        "lineSHA256": "8abe4e548a613e5be8c9e9948ee3aafb63abb956e8e0779fc8ae58b644a1a1da"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Amphiprion nigripes",
+        "lineSHA256": "7fa9dead55c3a61722f36aa5b8a842b8eaa2cc3d6c20214b72201087f038733a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Malediven-Anemonenfisch, fr:Amphiprion nigripes, es:Amphiprion nigripes",
+        "lineSHA256": "e2a27346f00400890556f90fa32c756ee278014d91b45945646122e11ebf6fe1"
+      }
+    ],
+    "diagnostics": "Adult. Maldives anemonefish. Warm orange brown flanks with orange head, orange pectoral, dorsal and truncate orange tail. Black lower belly merging into distinctly black pelvic and anal fins. Exactly ONE slim vertical white band directly behind eye, from crown to lower gill cover. Rest of body unstriped. compressed. torpedo. truncate. terminal mouth. Dorsal fin: 10–11 spines, 17–18 soft rays. Anal fin: 2 spines, 13–15 soft rays",
+    "reviewEvidence": "Archive shows orange anterior body among tentacles. FishBase 7809 and Wikipedia support band, translated main form confirms single white eye region band with black belly, pelvic and anal fins. Review ventral boundary and fin hues."
+  },
+  "photo": "archive/legacy-species-images/Images/04a3f621-2c70-59f7-a988-da3199a20222-inat-456296847.jpg",
+  "photoSHA256": "0cfa806bd41a65d125621b2788fd3efb9e69c37476f24b94192f231c411a3028"
+}

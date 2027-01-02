@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "ede59589-a226-5d66-abd3-54fe330db542",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "ede59589-a226-5d66-abd3-54fe330db542",
+    "assetID": "illus:ede59589-a226-5d66-abd3-54fe330db542:adult:lateral",
+    "scientificName": "Amphiprion ephippium",
+    "commonName": "Saddle anemonefish",
+    "master": "Reports/IllustrationReview/CX-008/012/ede59589-a226-5d66-abd3-54fe330db542/native.png",
+    "nativeSHA256": "02a8106b46e6913335f8496e808c432e6f95aafac3988d5b71c2c9098bcf4104",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify saddle size, dorsal rays and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/012/ede59589-a226-5d66-abd3-54fe330db542/generation.json",
+    "generationSHA256": "312af5d7e63a3909ba9ad9d8d884749f0da3dae27540a37660d18b182128192c",
+    "origin": "Reports/IllustrationReview/CX-008/012/ede59589-a226-5d66-abd3-54fe330db542/generation.json",
+    "originSHA256": "312af5d7e63a3909ba9ad9d8d884749f0da3dae27540a37660d18b182128192c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "ed5504b234fb2bdf9b35055d318375722920b86ed94cb9ef53ae42420f823da1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "pad": 76
+  },
+  "width": 256,
+  "height": 178,
+  "path": "thumbnails/ede59589-a226-5d66-abd3-54fe330db542-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 13292,
+  "format": "webp",
+  "sha256": "32899ef602d55d0dd3ffb0cb66d5655196122096470d633f419e11d21c95e20e",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          11,
+          11,
+          245,
+          164
+        ],
+        "margins": [
+          11,
+          11,
+          11,
+          14
+        ],
+        "occupancy": [
+          0.9140625,
+          0.8595505617977528
+        ],
+        "centerOffset": [
+          0.0,
+          -1.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          17,
+          21,
+          238,
+          155
+        ],
+        "margins": [
+          17,
+          21,
+          18,
+          23
+        ],
+        "occupancy": [
+          0.86328125,
+          0.7528089887640449
+        ],
+        "centerOffset": [
+          -0.5,
+          -1.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          18,
+          22,
+          238,
+          155
+        ],
+        "margins": [
+          18,
+          22,
+          18,
+          23
+        ],
+        "occupancy": [
+          0.859375,
+          0.7471910112359551
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 94,
+    "outsideLargest": 964,
+    "enclosedTransparent": 502,
+    "faint": 1783,
+    "possibleMatte": 989
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.3377,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T08:07:34.642140+00:00"
+}

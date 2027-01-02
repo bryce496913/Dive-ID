@@ -475,3 +475,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 011 follow-up
 
 932/4798 generated. Sheets inspected, 42 tests and Debug passed. Review tail edging, cheek spine and native resolution. Next 012 Amphiprion ephippium.
+
+## CX-008 · 012 follow-up
+
+935/4798 generated. Sheets inspected, 42 tests and Debug passed. Review saddle extent, ventral pigmentation and native resolutions. Next 013 Chromis flavaxilla evidence check.
