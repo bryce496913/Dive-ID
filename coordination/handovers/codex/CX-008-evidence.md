@@ -451,3 +451,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 002 follow-up
 
 919/4798 generated. Sheets inspected, 42 tests and Debug passed. Check band endpoints and fifth stripe in r2. Next 003 Ostorhinchus endekataenia.
+
+## CX-008 · 003 follow-up
+
+920/4798 generated. Sheets inspected, 42 tests and Debug passed. Check six stripes in r2, fin counts and sub-2048 natives. Holds retained in 004 and 005. Next 006 Plectorhinchus albovittatus evidence check.

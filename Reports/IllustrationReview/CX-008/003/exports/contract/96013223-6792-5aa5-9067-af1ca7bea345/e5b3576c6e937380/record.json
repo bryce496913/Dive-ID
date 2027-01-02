@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "96013223-6792-5aa5-9067-af1ca7bea345",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 2,
+    "id": "96013223-6792-5aa5-9067-af1ca7bea345",
+    "assetID": "illus:96013223-6792-5aa5-9067-af1ca7bea345:adult:lateral",
+    "scientificName": "Ostorhinchus endekataenia",
+    "commonName": "Candystripe cardinalfish",
+    "master": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/r2/native.png",
+    "nativeSHA256": "8298a4b85779119424251ea7de18e82537c046dbe515fcb2c8b185c182e8f041",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Review spot size, stripe alignment, fin rays and native resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/r2/generation.json",
+    "generationSHA256": "17dee127b3d96aeb7235c695198b6ed205dba4d81ab89cc135e18c684797e48c",
+    "origin": "Reports/IllustrationReview/CX-008/003/96013223-6792-5aa5-9067-af1ca7bea345/r2/generation.json",
+    "originSHA256": "17dee127b3d96aeb7235c695198b6ed205dba4d81ab89cc135e18c684797e48c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "e5b3576c6e937380d1a4f2c1a4f57d2e3589013850951e6a919d627b6985bee9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      29,
+      9,
+      1754,
+      887
+    ],
+    "pad": 85
+  },
+  "width": 256,
+  "height": 142,
+  "path": "thumbnails/96013223-6792-5aa5-9067-af1ca7bea345-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 12980,
+  "format": "webp",
+  "sha256": "44d9c4e916fdefd93de42f20bb3a5e2d738580c9fddb23ed03103cb3cd4831ec",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          13,
+          245,
+          129
+        ],
+        "margins": [
+          10,
+          13,
+          11,
+          13
+        ],
+        "occupancy": [
+          0.91796875,
+          0.8169014084507042
+        ],
+        "centerOffset": [
+          -0.5,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          12,
+          16,
+          243,
+          127
+        ],
+        "margins": [
+          12,
+          16,
+          13,
+          15
+        ],
+        "occupancy": [
+          0.90234375,
+          0.7816901408450704
+        ],
+        "centerOffset": [
+          -0.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          17,
+          242,
+          126
+        ],
+        "margins": [
+          12,
+          17,
+          14,
+          16
+        ],
+        "occupancy": [
+          0.8984375,
+          0.7676056338028169
+        ],
+        "centerOffset": [
+          -1.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 8,
+    "outsideLargest": 14,
+    "enclosedTransparent": 441,
+    "faint": 771,
+    "possibleMatte": 263
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 4.4767,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T05:03:43.741359+00:00"
+}
