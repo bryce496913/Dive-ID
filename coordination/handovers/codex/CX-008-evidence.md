@@ -423,3 +423,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 067,068 follow-up
 
 908/4798 generated. Sheets inspected, 42 tests and Debug passed. Review dorsal filament and red flank lines. Next 069 Myersina lachneri.
+
+## CX-008 · 069,070 follow-up
+
+910/4798 generated. Sheets inspected, 42 tests and Debug passed. Check blue rims and four bars in r2. Next 071 Stonogobiops yasha.

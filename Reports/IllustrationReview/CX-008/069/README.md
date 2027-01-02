@@ -29,7 +29,7 @@ Microgobius microlepis | — | — | Foreshortened rear half prevents reliable b
 Microgobius signatus | — | — | Distant patch of grass lacks identifiable lateral detail. inaturalist:photo:279149547
 Microgobius thalassinus | — | — | Folded spines and finger overlap obscure fin contours and colour. inaturalist:photo:215548952
 Myersina filifer | — | — | Bag obscures filament length and tail margins. inaturalist:photo:596927856
-Myersina lachneri | — | — | Burrow hides diagnostic blue edged tail. inaturalist:photo:454617237
+[Myersina lachneri](26be8f5b-c582-5eba-b53d-b1bb32df8f49/) | 1 | [master](26be8f5b-c582-5eba-b53d-b1bb32df8f49/native.png) · [display](exports/contract/26be8f5b-c582-5eba-b53d-b1bb32df8f49/e5f7c73dc0ae3951/display/26be8f5b-c582-5eba-b53d-b1bb32df8f49-illus-adult-lateral-r1.webp) · [thumbnail](exports/contract/26be8f5b-c582-5eba-b53d-b1bb32df8f49/55fc2c49950454fe/thumbnails/26be8f5b-c582-5eba-b53d-b1bb32df8f49-illus-adult-lateral-r1-thumb.webp) | Pair passes · Review blue edging, filament and tail.
 [Myersina macrostoma](dd44f15d-e62f-5457-998a-79301c5a02f0/) | 2 | [master](dd44f15d-e62f-5457-998a-79301c5a02f0/r2/native.png) · [display](exports/contract/dd44f15d-e62f-5457-998a-79301c5a02f0/9152210c26a4d36a/display/dd44f15d-e62f-5457-998a-79301c5a02f0-illus-adult-lateral-r2.webp) · [thumbnail](exports/contract/dd44f15d-e62f-5457-998a-79301c5a02f0/0e842eca1e9db58a/thumbnails/dd44f15d-e62f-5457-998a-79301c5a02f0-illus-adult-lateral-r2-thumb.webp) | thumbnail strict margins · Jaw angle reduced and dorsal pennant smoother. Verify gape length, pelvic size and saturated tail.
 
 [Margin and encoding flags](issues.jpg)
