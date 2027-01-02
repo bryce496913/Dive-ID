@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "variant": "adult",
+    "group": "reef",
+    "view": "lateral",
+    "revision": 1,
+    "id": "a4f91fc5-e9d8-55fc-8564-1a282752f2d4",
+    "assetID": "illus:a4f91fc5-e9d8-55fc-8564-1a282752f2d4:adult:lateral",
+    "scientificName": "Abudefduf concolor",
+    "commonName": "Dusky seargent",
+    "master": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/native.png",
+    "nativeSHA256": "5af266e010d5167350d16b40922fbefd10074c252a3b97a0dde93dbebb122332",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Extra caudal bar. Correct to six including eye."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/generation.json",
+    "generationSHA256": "70be9f8fe708fe96656767c51e0bea950da40736913f7eda7ef5a6919a236335",
+    "origin": "Reports/IllustrationReview/CX-008/010/a4f91fc5-e9d8-55fc-8564-1a282752f2d4/generation.json",
+    "originSHA256": "70be9f8fe708fe96656767c51e0bea950da40736913f7eda7ef5a6919a236335"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "4d086990d85a2c25ec66e7160199de8a4f7cde3774fa34bed28c5d40c76ce2a9",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      1770,
+      887
+    ],
+    "pad": 88
+  },
+  "width": 256,
+  "height": 140,
+  "path": "thumbnails/a4f91fc5-e9d8-55fc-8564-1a282752f2d4-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 11396,
+  "format": "webp",
+  "sha256": "e3e3806ad7156b0e18f922dd1d29ba9dfacae285fe58d11665b9d56eea73ddb7",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          20,
+          11,
+          241,
+          130
+        ],
+        "margins": [
+          20,
+          11,
+          15,
+          10
+        ],
+        "occupancy": [
+          0.86328125,
+          0.85
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          22,
+          13,
+          239,
+          128
+        ],
+        "margins": [
+          22,
+          13,
+          17,
+          12
+        ],
+        "occupancy": [
+          0.84765625,
+          0.8214285714285714
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          23,
+          14,
+          239,
+          127
+        ],
+        "margins": [
+          23,
+          14,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.84375,
+          0.8071428571428572
+        ],
+        "centerOffset": [
+          3.0,
+          0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 17,
+    "outsideLargest": 71,
+    "enclosedTransparent": 467,
+    "faint": 747,
+    "possibleMatte": 226
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0132,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T07:06:57.086729+00:00"
+}
