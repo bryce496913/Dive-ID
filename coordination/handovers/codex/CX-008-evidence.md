@@ -427,3 +427,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 069,070 follow-up
 
 910/4798 generated. Sheets inspected, 42 tests and Debug passed. Check blue rims and four bars in r2. Next 071 Stonogobiops yasha.
+
+## CX-008 · 071,072 follow-up
+
+912/4798 generated. Sheets inspected, 42 tests and Debug passed. Review dorsal pennant and spot spacing. Next 073 Hippocampus jayakari evidence check.
