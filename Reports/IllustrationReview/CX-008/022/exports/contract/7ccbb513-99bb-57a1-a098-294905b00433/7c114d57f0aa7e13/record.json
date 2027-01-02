@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "7ccbb513-99bb-57a1-a098-294905b00433",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "7ccbb513-99bb-57a1-a098-294905b00433",
+    "assetID": "illus:7ccbb513-99bb-57a1-a098-294905b00433:adult:lateral",
+    "scientificName": "Isurus oxyrinchus",
+    "commonName": "Shortfin mako",
+    "master": "Reports/IllustrationReview/CX-008/022/7ccbb513-99bb-57a1-a098-294905b00433/native.png",
+    "nativeSHA256": "468745b7d9eb4f61c7358abaffd9e08f346d779a8e11d92acebd1455565ac9c6",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check pectoral length, caudal symmetry and eye size."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/7ccbb513-99bb-57a1-a098-294905b00433/generation.json",
+    "generationSHA256": "2404c8ae4320db41720d6648d8b20938cf4c506886540461c2c41b37b8cba2be",
+    "origin": "Reports/IllustrationReview/CX-008/022/7ccbb513-99bb-57a1-a098-294905b00433/generation.json",
+    "originSHA256": "2404c8ae4320db41720d6648d8b20938cf4c506886540461c2c41b37b8cba2be"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7c114d57f0aa7e13d6981fe8606c397637f484008d3bde7ea15e7dff1a4889dc",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      10,
+      2156,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 100,
+  "path": "thumbnails/7ccbb513-99bb-57a1-a098-294905b00433-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6426,
+  "format": "webp",
+  "sha256": "c8ced12a908611cfcd485ff3a84f33d70bc9efb6396ad0abeaa74600383f14f9",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          12,
+          10,
+          245,
+          88
+        ],
+        "margins": [
+          12,
+          10,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.91015625,
+          0.78
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          14,
+          12,
+          243,
+          86
+        ],
+        "margins": [
+          14,
+          12,
+          13,
+          14
+        ],
+        "occupancy": [
+          0.89453125,
+          0.74
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          15,
+          13,
+          242,
+          85
+        ],
+        "margins": [
+          15,
+          13,
+          14,
+          15
+        ],
+        "occupancy": [
+          0.88671875,
+          0.72
+        ],
+        "centerOffset": [
+          0.5,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 14,
+    "outsideLargest": 40,
+    "enclosedTransparent": 328,
+    "faint": 616,
+    "possibleMatte": 150
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4744,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:26:19.690114+00:00"
+}

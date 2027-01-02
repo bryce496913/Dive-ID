@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "e635827d-193f-5e38-9b20-f4eb8731b952",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "e635827d-193f-5e38-9b20-f4eb8731b952",
+    "assetID": "illus:e635827d-193f-5e38-9b20-f4eb8731b952:adult:lateral",
+    "scientificName": "Negaprion acutidens",
+    "commonName": "Sicklefin lemon shark",
+    "master": "Reports/IllustrationReview/CX-008/022/e635827d-193f-5e38-9b20-f4eb8731b952/r2/native.png",
+    "nativeSHA256": "124c3f735542e71ac90a791f46d916c7cb55bc396136af2cddcad5186a4ec9e1",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Gill count corrected. Check curvature and snout shape."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/022/e635827d-193f-5e38-9b20-f4eb8731b952/r2/generation.json",
+    "generationSHA256": "cc36a72a6f72742b449dd5a0301e58f7469d02c3daf82d1acd1b992f201af10c",
+    "origin": "Reports/IllustrationReview/CX-008/022/e635827d-193f-5e38-9b20-f4eb8731b952/r2/generation.json",
+    "originSHA256": "cc36a72a6f72742b449dd5a0301e58f7469d02c3daf82d1acd1b992f201af10c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "576ce84320c9044b9e871b8199f134266f3efe96dd49113827f18cf5610e4ad6",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2142,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/e635827d-193f-5e38-9b20-f4eb8731b952-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 7138,
+  "format": "webp",
+  "sha256": "5038b731ed2c2ca1d459eace3a78f958aaeb5a03eff30b4925209ac6d08c606a",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          245,
+          91
+        ],
+        "margins": [
+          16,
+          11,
+          11,
+          11
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7843137254901961
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          18,
+          13,
+          243,
+          89
+        ],
+        "margins": [
+          18,
+          13,
+          13,
+          13
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7450980392156863
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          19,
+          14,
+          242,
+          88
+        ],
+        "margins": [
+          19,
+          14,
+          14,
+          14
+        ],
+        "occupancy": [
+          0.87109375,
+          0.7254901960784313
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 25,
+    "outsideLargest": 66,
+    "enclosedTransparent": 369,
+    "faint": 686,
+    "possibleMatte": 164
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3888,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:24:18.653674+00:00"
+}

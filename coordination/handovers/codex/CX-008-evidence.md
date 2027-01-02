@@ -495,3 +495,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 017,018,019,020,021 follow-up
 
 951/4798 generated. Sheets inspected, 42 tests and Debug passed. Check fin marks, stripe placement and sub-2048 native resolution. Two r2 corrections retained with originals. Next 021 Carcharhinus brevipinna.
+
+## CX-008 · 021,022 follow-up
+
+957/4798 generated. Sheets inspected, 42 tests and Debug passed. Check shark dorsal placement, margins and caudal shape. Three gill revisions preserved. Next 023 Fontitrygon ukpam capture.

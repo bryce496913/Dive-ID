@@ -1,0 +1,101 @@
+{
+  "speciesId": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:865",
+    "inaturalist:photo:147754605"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCarcharhinus brevipinna (Spinner shark), 4e3e4d22-5282-586d-8ce4-e557be428f62. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated shark of the family Carcharhinidae (requiem sharks), recorded from the Atlantic, Indian and Pacific Oceans and the Mediterranean and Black Sea. Reaches about 309 cm total length. Recorded at depths of 0–100 m.\n\nG — Biology\nAdult. Slender streamlined spinner shark with long pointed snout, five gill slits, grey back white belly and horizontal white flank streak. Swept black tipped pectoral. First dorsal starts behind pectoral base. Tiny second dorsal, pelvic followed by clearly distinct black tipped anal opposite second dorsal. Black tips on dorsal and heterocercal tail. torpedo. heterocercal. inferior mouth\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Correct six gill slits to exactly FIVE visible slim vertical gill openings on the near side. Count five only. Keep every fin fully inside generous transparent margins.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "ea8180d6fac6ccf6d75fbc47191a4125de3499be95183a70eec6a0d612031368",
+  "appearanceSHA256": "58c1ad34da95e77aa3494ac79324b55eeeea0c11a14957993853a3c7b601c8b1",
+  "identitySHA256": "0b68fddae0e873767729f11ac84a9a0c821681300affa7920c342f018b193c56",
+  "promptSHA256": "febb771395882189648eae9b1a21469571d3b37d2b8b2b824eeabe6a549d2643",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors. Some may be missing here."
+  ],
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "shark",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    },
+    "speciesId": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+    "scientificName": "Carcharhinus brevipinna",
+    "commonName": "Spinner shark",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:865",
+      "inaturalist:photo:147754605"
+    ],
+    "priorHold": "Twisting breach obscures anal tip and body length. inaturalist:photo:147754605",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:278,731,880",
+        "lineSHA256": "2f22ecf62a0899acef63528aadf7d92c0db3bea3b171542c9606942c216b4832"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:865",
+        "lineSHA256": "dc3a6cd910c52d278ab916cec38aee6fb0ee0247ae722a173dcee9832768f05f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Spinner shark",
+        "lineSHA256": "80c4e3d9352423178d3467e8190279e92ccb0677d76132c8afd198a5f84ef6af"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:147754605",
+        "lineSHA256": "65fbd0c2823d3f7934538b55d4ad884b033c89a29751e0a05d94c268241d698c"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Großer Schwarzspitzenhai, fr:Requin tisserand, es:Carcharhinus brevipinna, it:Carcharhinus brevipinna",
+        "lineSHA256": "944cf7a90b704144af575a7caeb06b12bc3aa6e483b20178ebffa2e475937bfe"
+      }
+    ],
+    "diagnostics": "Adult. Slender streamlined spinner shark with long pointed snout, five gill slits, grey back white belly and horizontal white flank streak. Swept black tipped pectoral. First dorsal starts behind pectoral base. Tiny second dorsal, pelvic followed by clearly distinct black tipped anal opposite second dorsal. Black tips on dorsal and heterocercal tail. torpedo. heterocercal. inferior mouth",
+    "reviewEvidence": "Breach shows long pointed snout, pale belly and black fin tip. Article and translations resolve black anal tip. Key 731 supports small second dorsal and horizontal stripe, FishBase 865 resolves grey and white.",
+    "correction": "Revision 2. Correct six gill slits to exactly FIVE visible slim vertical gill openings on the near side. Count five only. Keep every fin fully inside generous transparent margins."
+  },
+  "photo": "archive/legacy-species-images/Images/4e3e4d22-5282-586d-8ce4-e557be428f62-inat-147754605.jpg",
+  "photoSHA256": "ec8c92ae805135fbb4c02ac1890b9ac359bb0aa03ef7b716c1e73359f580dce6"
+}

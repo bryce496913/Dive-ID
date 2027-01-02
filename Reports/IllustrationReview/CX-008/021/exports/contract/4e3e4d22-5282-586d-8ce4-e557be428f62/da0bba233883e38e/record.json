@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "4e3e4d22-5282-586d-8ce4-e557be428f62",
+    "assetID": "illus:4e3e4d22-5282-586d-8ce4-e557be428f62:adult:lateral",
+    "scientificName": "Carcharhinus brevipinna",
+    "commonName": "Spinner shark",
+    "master": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/native.png",
+    "nativeSHA256": "76128100a47c6cb3d3f38f01e1f1d7262d23ad0e6ca6458a1f0c36bd01d1d5f9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Six gills in error. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/generation.json",
+    "generationSHA256": "8e75d803fe4baafcc1bf41fb70a1f3f4aa8d820e78b072957e3cb2fc7a49db52",
+    "origin": "Reports/IllustrationReview/CX-008/021/4e3e4d22-5282-586d-8ce4-e557be428f62/generation.json",
+    "originSHA256": "8e75d803fe4baafcc1bf41fb70a1f3f4aa8d820e78b072957e3cb2fc7a49db52"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "da0bba233883e38e86851a9ccc15f104f7b95c440010fff2fbbf5b129a152072",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      19,
+      16,
+      2157,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 1024,
+  "height": 401,
+  "path": "display/4e3e4d22-5282-586d-8ce4-e557be428f62-illus-adult-lateral-r1.webp",
+  "bytes": 41414,
+  "format": "webp",
+  "sha256": "b3771ce6e83e0b9a06b5a66a09b952982370ef61c9556218f12ccb536bdf0050",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          979,
+          355
+        ],
+        "margins": [
+          46,
+          45,
+          45,
+          46
+        ],
+        "occupancy": [
+          0.9111328125,
+          0.773067331670823
+        ],
+        "centerOffset": [
+          0.5,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          47,
+          977,
+          351
+        ],
+        "margins": [
+          48,
+          47,
+          47,
+          50
+        ],
+        "occupancy": [
+          0.9072265625,
+          0.7581047381546134
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          48,
+          48,
+          976,
+          351
+        ],
+        "margins": [
+          48,
+          48,
+          48,
+          50
+        ],
+        "occupancy": [
+          0.90625,
+          0.7556109725685786
+        ],
+        "centerOffset": [
+          0.0,
+          -1.0
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 7,
+    "outsideLargest": 12,
+    "enclosedTransparent": 1848,
+    "faint": 2855,
+    "possibleMatte": 1276
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2149,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:19:58.000323+00:00"
+}

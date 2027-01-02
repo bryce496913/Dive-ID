@@ -1,0 +1,100 @@
+{
+  "speciesId": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:879",
+    "inaturalist:photo:7443256"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCarcharhinus perezii (Caribbean reef shark), 627b5173-dd35-5ff8-95a7-fe3f802ca914. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated shark of the family Carcharhinidae (requiem sharks), recorded from the Atlantic Ocean. Reaches about 300 cm total length. Recorded at depths of 1–65 m.\n\nG — Biology\nAdult. Robust Caribbean reef shark with moderately short blunt snout, five visible gill slits, grey brown above cream white below, very subtle pale side stripe. Swept pectorals, triangular dorsal above rear pectoral, much smaller second dorsal above anal, pelvic anterior to anal. Heterocercal caudal, darker fin and tail edges, no bold black caps. torpedo\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "5d84682d926104b68217183969412bd3c7d11e7564c02eb90a9221ff3e2bfdd4",
+  "appearanceSHA256": "b296405384b103addb70077996b324ffff5452b10dcc7a6624c0c49302175c21",
+  "identitySHA256": "ec880add81c2199878c9b5685cbe9b0442535205bab80274a6a82f3198c8c341",
+  "promptSHA256": "4038143824ae3ea3b79dd813c7f1871fdb2a87d09c4d4182c47e6f35c0b57b21",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "updated_scientific_name: First listed as Carcharhinus perezi."
+  ],
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "shark",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    },
+    "speciesId": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+    "scientificName": "Carcharhinus perezii",
+    "commonName": "Caribbean reef shark",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:879",
+      "inaturalist:photo:7443256"
+    ],
+    "priorHold": "Tail clipped. Need complete lateral view for comparison to related reef sharks. inaturalist:photo:7443256",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:731,880",
+        "lineSHA256": "101bbdf8a28db90e3dc3c62bee449c5dbef80b55f3e744bbfa1cd6fb4912b6ae"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:879",
+        "lineSHA256": "f1a967658adc7c8fac850d4da434895f371ca378e9f93a5dbf965dc210db7698"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Caribbean reef shark",
+        "lineSHA256": "e9ce2c4d1bdd903463b905886f52c418b8234b6d7949ced951de798f8d72af66"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Karibischer Riffhai, fr:Carcharhinus perezii, es:Carcharhinus perezi, it:Carcharhinus perezi",
+        "lineSHA256": "bb82adc7f15df9ffc02adcecd7b4c70d48d0519403f277b0e5d6a1720d077e03"
+      }
+    ],
+    "diagnostics": "Adult. Robust Caribbean reef shark with moderately short blunt snout, five visible gill slits, grey brown above cream white below, very subtle pale side stripe. Swept pectorals, triangular dorsal above rear pectoral, much smaller second dorsal above anal, pelvic anterior to anal. Heterocercal caudal, darker fin and tail edges, no bold black caps. torpedo",
+    "reviewEvidence": "Archive lateral view supports snout, first dorsal and swept pectoral. FishBase 879 confirms blunt head, key small second dorsal and article dark tail, grey brown back and pale underside. Check caudal proportions."
+  },
+  "photo": "archive/legacy-species-images/Images/627b5173-dd35-5ff8-95a7-fe3f802ca914-inat-7443256.jpg",
+  "photoSHA256": "23a60391967ec8cf4a86c24566cd7f4a80ef4b4502d7906312ffb93366e85147",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/native.png",
+    "sha256": "eaa49fd4433c7027dd080039debd33bc54cf4234a31ea93e96dca614a091f726"
+  }
+}

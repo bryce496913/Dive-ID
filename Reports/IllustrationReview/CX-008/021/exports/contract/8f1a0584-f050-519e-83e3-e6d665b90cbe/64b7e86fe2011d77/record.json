@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "8f1a0584-f050-519e-83e3-e6d665b90cbe",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 1,
+    "id": "8f1a0584-f050-519e-83e3-e6d665b90cbe",
+    "assetID": "illus:8f1a0584-f050-519e-83e3-e6d665b90cbe:adult:lateral",
+    "scientificName": "Carcharhinus leucas",
+    "commonName": "Bull shark",
+    "master": "Reports/IllustrationReview/CX-008/021/8f1a0584-f050-519e-83e3-e6d665b90cbe/native.png",
+    "nativeSHA256": "40c3caf0eabf0cb1ddcde79b2309514bb6144367365cc6df8eac0a111e3b4e1a",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal placement, snout and pectoral margin."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/8f1a0584-f050-519e-83e3-e6d665b90cbe/generation.json",
+    "generationSHA256": "aec905dc3f792815d82a3ee6d71692b7b784d2b31b8b626cf37670a9fb7892b1",
+    "origin": "Reports/IllustrationReview/CX-008/021/8f1a0584-f050-519e-83e3-e6d665b90cbe/generation.json",
+    "originSHA256": "aec905dc3f792815d82a3ee6d71692b7b784d2b31b8b626cf37670a9fb7892b1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "64b7e86fe2011d77e6a18f423f81923972c4a708a86e328b131442b95338d44d",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      113,
+      1,
+      2127,
+      724
+    ],
+    "pad": 100
+  },
+  "width": 256,
+  "height": 107,
+  "path": "thumbnails/8f1a0584-f050-519e-83e3-e6d665b90cbe-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 6188,
+  "format": "webp",
+  "sha256": "a8dea8bffd7fd6df8774ee2fcc78e7d13053a49454c0bb8c913c3a8bee69ff45",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          9,
+          10,
+          247,
+          97
+        ],
+        "margins": [
+          9,
+          10,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.9296875,
+          0.8130841121495327
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          11,
+          12,
+          245,
+          95
+        ],
+        "margins": [
+          11,
+          12,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.9140625,
+          0.7757009345794392
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "128": {
+        "bounds": [
+          12,
+          13,
+          244,
+          95
+        ],
+        "margins": [
+          12,
+          13,
+          12,
+          12
+        ],
+        "occupancy": [
+          0.90625,
+          0.7663551401869159
+        ],
+        "centerOffset": [
+          0.0,
+          0.5
+        ],
+        "safe": true
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 2,
+    "outsideLargest": 1,
+    "enclosedTransparent": 416,
+    "faint": 600,
+    "possibleMatte": 153
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2347,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:22:09.110050+00:00"
+}

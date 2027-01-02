@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+    "variant": "adult",
+    "group": "shark",
+    "view": "lateral",
+    "revision": 2,
+    "id": "627b5173-dd35-5ff8-95a7-fe3f802ca914",
+    "assetID": "illus:627b5173-dd35-5ff8-95a7-fe3f802ca914:adult:lateral",
+    "scientificName": "Carcharhinus perezii",
+    "commonName": "Caribbean reef shark",
+    "master": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/r2/native.png",
+    "nativeSHA256": "7dcfe5339136f61f6a849c8034c4dda53fe0fc1db89d608c87387947a34ee1ce",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Gill count corrected. Check tail shape, margins and dorsal alignment."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/r2/generation.json",
+    "generationSHA256": "61d1d0580700b9ac5bacb991328c4c73e8963fea4007c0b550b7d4451385286f",
+    "origin": "Reports/IllustrationReview/CX-008/021/627b5173-dd35-5ff8-95a7-fe3f802ca914/r2/generation.json",
+    "originSHA256": "61d1d0580700b9ac5bacb991328c4c73e8963fea4007c0b550b7d4451385286f"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "29833d9e8be0fb7fc9f9066bd4d90bad395ff64c1c29fcf132512628256a5ff5",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2145,
+      724
+    ],
+    "pad": 106
+  },
+  "width": 256,
+  "height": 102,
+  "path": "thumbnails/627b5173-dd35-5ff8-95a7-fe3f802ca914-illus-adult-lateral-r2-thumb.webp",
+  "bytes": 6336,
+  "format": "webp",
+  "sha256": "31209d96f5d55c00b36ff85a88690f4869e52047cceed280ac04284ef8c0ed09",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          14,
+          11,
+          247,
+          92
+        ],
+        "margins": [
+          14,
+          11,
+          9,
+          10
+        ],
+        "occupancy": [
+          0.91015625,
+          0.7941176470588235
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          16,
+          13,
+          245,
+          90
+        ],
+        "margins": [
+          16,
+          13,
+          11,
+          12
+        ],
+        "occupancy": [
+          0.89453125,
+          0.7549019607843137
+        ],
+        "centerOffset": [
+          2.5,
+          0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          17,
+          13,
+          244,
+          89
+        ],
+        "margins": [
+          17,
+          13,
+          12,
+          13
+        ],
+        "occupancy": [
+          0.88671875,
+          0.7450980392156863
+        ],
+        "centerOffset": [
+          2.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 12,
+    "enclosedTransparent": 406,
+    "faint": 606,
+    "possibleMatte": 171
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3056,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:22:12.741826+00:00"
+}

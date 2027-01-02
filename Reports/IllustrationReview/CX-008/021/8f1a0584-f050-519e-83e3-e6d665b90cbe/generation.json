@@ -1,0 +1,105 @@
+{
+  "speciesId": "8f1a0584-f050-519e-83e3-e6d665b90cbe",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:873",
+    "inaturalist:photo:369731652"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nCarcharhinus leucas (Bull shark), 8f1a0584-f050-519e-83e3-e6d665b90cbe. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated shark of the family Carcharhinidae (requiem sharks), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 360 cm total length. Recorded at depths of 1–164 m.\n\nG — Biology\nAdult. Stocky powerful adult bull shark with very short broad blunt rounded snout, small eye, exactly five gill slits, grey back white underside. Broad triangular pectoral, tall triangular first dorsal originating above rear pectoral base, small second dorsal opposite anal behind pelvic. Heterocercal tail, subdued dusky fin ends without bold black caps. torpedo. heterocercal. inferior mouth\nCompare against check dorsal spacing and caudal notch. Prevent symmetric tail and invented fin tips. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, level swim. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "fab5e3174c86cf48ec793cd050dea7c5f6d5ee9df07dffa867476b54e682e40f",
+  "appearanceSHA256": "695cdaa1090bf2301711ce3744bd88ea477e73c8f80e817be461e455b643a58f",
+  "identitySHA256": "d4f0166b9b11830e4581e41f208b8f9a24b0b65e5e2f573c59ba8288315779e8",
+  "promptSHA256": "7d7bda6f2d2cfef976150ce9f43fcfeab009c26d82f830cb2c05ac11b8fd5d46",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "recorded_variation: Recorded forms: Juvenile: black."
+  ],
+  "group": "shark",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "shark",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/21d05aa9-f12e-594a-9da2-f07d8e1e2fa6-illus-adult-lateral-r1.webp",
+      "sha256": "d4e1ee2313c9f2e0ad9661ce23a6d9b7d67431a9112c4a6d2001da00ec9f985d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "shark"
+    },
+    "speciesId": "8f1a0584-f050-519e-83e3-e6d665b90cbe",
+    "scientificName": "Carcharhinus leucas",
+    "commonName": "Bull shark",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:873",
+      "inaturalist:photo:369731652"
+    ],
+    "priorHold": "Surface obscures blunt head silhouette and dorsal origin. inaturalist:photo:369731652",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:278,731,880,1707",
+        "lineSHA256": "bbfd2597bd5a5195ad797eb657273764318a68bbdd048a5703e6d3bb009e0e1f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:873",
+        "lineSHA256": "ecb6e31b167f56ca83f90a268a65311108eb52b35ced115c082cc7ecaad7378a"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Bull shark",
+        "lineSHA256": "16232277096e9d0827f941fe0d9d7a222c9bf3baf6f4582f551621f2b86906b1"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:369731652",
+        "lineSHA256": "82aa392e6176d8d99a23d7bdb47926d4ba67008ff6054d123fae420314af39e8"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Bullenhai, fr:Requin-bouledogue, es:Carcharhinus leucas, it:Carcharhinus leucas",
+        "lineSHA256": "9ba2b92356cf79b22c66ed9df0b66733bb05f113da9e7d2454fd73721222bcad"
+      }
+    ],
+    "diagnostics": "Adult. Stocky powerful adult bull shark with very short broad blunt rounded snout, small eye, exactly five gill slits, grey back white underside. Broad triangular pectoral, tall triangular first dorsal originating above rear pectoral base, small second dorsal opposite anal behind pelvic. Heterocercal tail, subdued dusky fin ends without bold black caps. torpedo. heterocercal. inferior mouth",
+    "reviewEvidence": "Surface view supports robust build, white belly and broad pectoral. FishBase 873 confirms blunt head, grey ground, white underside and smaller second dorsal corroborated by key. Check first dorsal alignment."
+  },
+  "photo": "archive/legacy-species-images/Images/8f1a0584-f050-519e-83e3-e6d665b90cbe-inat-369731652.jpg",
+  "photoSHA256": "efaee3c659050af31a4db4041854dcc34463020ff3157aeeb1813aafc7e0e940",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/021/8f1a0584-f050-519e-83e3-e6d665b90cbe/native.png",
+    "sha256": "40c3caf0eabf0cb1ddcde79b2309514bb6144367365cc6df8eac0a111e3b4e1a"
+  }
+}
