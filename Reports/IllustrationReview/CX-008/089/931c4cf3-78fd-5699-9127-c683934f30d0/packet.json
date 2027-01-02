@@ -1,0 +1,100 @@
+{
+  "speciesId": "931c4cf3-78fd-5699-9127-c683934f30d0",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:4275",
+    "inaturalist:photo:280143161"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nDistinguish rigid spine tips, plate texture and thin membranes. Keep rays separate through translucent tissue.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nAluterus scriptus (Scrawled Filefish), 931c4cf3-78fd-5699-9127-c683934f30d0. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated fish of the family Monacanthidae (filefishes), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 110 cm total length. Recorded at depths of 3–120 m.\n\nG — Biology\nAdult. Scrawled filefish in brown olive phase. Long laterally flattened narrow oval profile tapering forward to tiny upturned mouth, high eye, single conspicuous slender trigger spine just over eye. Irregular fine wavy broken turquoise blue scribbles and short blue dashes interspersed with small black spots on head and flanks. Long low translucent opposed rear dorsal and anal fins. Large elongated rounded dusky caudal fan about one quarter total length. compressed. rounded. Dorsal fin: 2 spines, 43–50 soft rays. Anal fin: 46–52 soft rays\nCompare against compare spine posture. Prevent upright trigger assumed and duplicate trigger. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "fa9d9b279b2951d8cfc3a186ef7888c674a48bc04e74934284641e1898e94aae",
+  "appearanceSHA256": "1fdb9d43a0d282114b04661d681ca36c38730271c092b2ccd2509cc6b13e8f3e",
+  "identitySHA256": "40c9cbca526a9f74487630d87d2e0701eb61e5efd31dc9d066285db4f8123e1e",
+  "promptSHA256": "daa5044dbe9787e05dc36a61eb52aefa142695cbf6edbac0bd9897bb0b72aefa",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "low_confidence_transcription: The import could not read every source statement about: colors, markings. Some may be missing here."
+  ],
+  "group": "trigger",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "trigger",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/c0054f78-e7a1-52b2-9643-835008ea5438-illus-adult-lateral-r2.webp",
+      "sha256": "8c589ec6cebfca100708ab4fc3080d58c15bd344f903b3e9f119364bb57915df",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "trigger"
+    },
+    "speciesId": "931c4cf3-78fd-5699-9127-c683934f30d0",
+    "scientificName": "Aluterus scriptus",
+    "commonName": "Scrawled Filefish",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:4275",
+      "inaturalist:photo:280143161"
+    ],
+    "priorHold": "Multiple filefish overlap. Resolve scrawls and adult tail length. inaturalist:photo:280143161",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:1107",
+        "lineSHA256": "e1a3b75b52348dc909de95ec181de5b19f33f62ae488f82e0fc839262108a678"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:4275",
+        "lineSHA256": "d57104a66d4fde7a178d7189f0528f475acc781905480e74288801e741390f1d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Aluterus scriptus",
+        "lineSHA256": "1cef5f9ea95d5ed06a72ffda53a0810d43670962a53bcd8738673c6e6a82c359"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:280143161",
+        "lineSHA256": "d05cf05826de1bc913ec28d8fab1442114f98edf6a487ba6507965a631cd63ff"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Schrift-Feilenfisch, fr:Aluterus scriptus, es:Aluterus scriptus",
+        "lineSHA256": "ce335ea525efcb64d9f2b40bd346c809eff1e478ceb554eede82949fc4774ff9"
+      }
+    ],
+    "diagnostics": "Adult. Scrawled filefish in brown olive phase. Long laterally flattened narrow oval profile tapering forward to tiny upturned mouth, high eye, single conspicuous slender trigger spine just over eye. Irregular fine wavy broken turquoise blue scribbles and short blue dashes interspersed with small black spots on head and flanks. Long low translucent opposed rear dorsal and anal fins. Large elongated rounded dusky caudal fan about one quarter total length. compressed. rounded. Dorsal fin: 2 spines, 43–50 soft rays. Anal fin: 46–52 soft rays",
+    "reviewEvidence": "Lower diagonal fish shows extended rounded caudal and narrow silhouette despite overlaps. FishBase 4275 resolves blue lines, black head spots and rounded tail, translated accounts support olive brown with blue spots. Check adult tail length and scrawls against variable mottled phase."
+  },
+  "photo": "archive/legacy-species-images/Images/931c4cf3-78fd-5699-9127-c683934f30d0-inat-280143161.jpg",
+  "photoSHA256": "93356aaaba1bc2b4322932dc7e4af4ef20a63433932e45930cd2cc2c83e1e12e"
+}

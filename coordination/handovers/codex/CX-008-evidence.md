@@ -439,3 +439,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 077 follow-up
 
 914/4798 generated. Sheets inspected, 42 tests and Debug passed. Check filament lengths, cheek and margins. Next 082 Cyclichthys orbicularis evidence check.
+
+## CX-008 · 083,089 follow-up
+
+916/4798 generated. Sheets inspected, 42 tests and Debug passed. Check filament length and r2 pectoral. Next 090 Pervagor janthinosoma.
