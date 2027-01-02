@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 2,
+    "id": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "assetID": "illus:334e1410-c5d3-5009-8e5d-6185920ba48b:adult:dorsal",
+    "scientificName": "Pastinachus sephen",
+    "commonName": "Cowtail stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/native.png",
+    "nativeSHA256": "4a313c1145ee3d51b1f699b336267a2a700634d32ade8052a8c20975e60cab30",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Length improved. Check ribbon depth, corners and sub-2048 resolution."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/generation.json",
+    "generationSHA256": "1ad8f4e6a62290832f076a14475d12bc732bfbc19a3e01e184c26aab6ba8dd90",
+    "origin": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/r2/generation.json",
+    "originSHA256": "1ad8f4e6a62290832f076a14475d12bc732bfbc19a3e01e184c26aab6ba8dd90"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "f55bb035e184978c4ffc7fb50b6e73ed1001f663a32aef16109bd4ab3f5dcf44",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      19,
+      1010,
+      1524
+    ],
+    "pad": 74
+  },
+  "width": 717,
+  "height": 1024,
+  "path": "display/334e1410-c5d3-5009-8e5d-6185920ba48b-illus-adult-dorsal-r2.webp",
+  "bytes": 60452,
+  "format": "webp",
+  "sha256": "d773363191e3881ce758c7cb72b6d55af5751c309340e3edf9029c78b2cd6aad",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          47,
+          50,
+          669,
+          978
+        ],
+        "margins": [
+          47,
+          50,
+          48,
+          46
+        ],
+        "occupancy": [
+          0.8675034867503487,
+          0.90625
+        ],
+        "centerOffset": [
+          -0.5,
+          2.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          116,
+          52,
+          607,
+          976
+        ],
+        "margins": [
+          116,
+          52,
+          110,
+          48
+        ],
+        "occupancy": [
+          0.6847977684797768,
+          0.90234375
+        ],
+        "centerOffset": [
+          3.0,
+          2.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          117,
+          53,
+          606,
+          973
+        ],
+        "margins": [
+          117,
+          53,
+          111,
+          51
+        ],
+        "occupancy": [
+          0.6820083682008368,
+          0.8984375
+        ],
+        "centerOffset": [
+          3.0,
+          1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 188,
+    "outsideLargest": 674,
+    "enclosedTransparent": 1740,
+    "faint": 4628,
+    "possibleMatte": 3000
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.1287,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:30:23.043087+00:00"
+}

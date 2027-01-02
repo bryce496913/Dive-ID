@@ -499,3 +499,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 021,022 follow-up
 
 957/4798 generated. Sheets inspected, 42 tests and Debug passed. Check shark dorsal placement, margins and caudal shape. Three gill revisions preserved. Next 023 Fontitrygon ukpam capture.
+
+## CX-008 · 023,025,026 follow-up
+
+966/4798 generated. Sheets inspected, 42 tests and Debug passed. Check ray tails, native resolution and moray proportions. 024 holds unresolved. Next 026 Gymnothorax nigromarginatus capture.

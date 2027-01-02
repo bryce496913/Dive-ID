@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+    "assetID": "illus:31b67359-5dd2-5c7e-a196-1d5e412c0893:adult:dorsal",
+    "scientificName": "Hypanus americanus",
+    "commonName": "Southern stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/native.png",
+    "nativeSHA256": "b8a8f375b23e08a85b483e21e2623974a5dd215a3ca489521a0bf3f4f901e149",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Short tail. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/generation.json",
+    "generationSHA256": "aee8a13adc65b416ca3392929254a9884fa26f8763e17c08a826e3060275d44c",
+    "origin": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/generation.json",
+    "originSHA256": "aee8a13adc65b416ca3392929254a9884fa26f8763e17c08a826e3060275d44c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "b73fd507a886d4cd514ca2f97e14497d14155a8fe3f14dc658062ce0e4b725c9",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1153,
+      1333
+    ],
+    "pad": 65
+  },
+  "width": 909,
+  "height": 1024,
+  "path": "display/31b67359-5dd2-5c7e-a196-1d5e412c0893-illus-adult-dorsal-r1.webp",
+  "bytes": 96626,
+  "format": "webp",
+  "sha256": "25b41503ada23403229600d303295f63d98175227f91cf4ee2ffcdf36c69a349",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          863,
+          978
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8987898789878987,
+          0.91015625
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          104,
+          48,
+          819,
+          975
+        ],
+        "margins": [
+          104,
+          48,
+          90,
+          49
+        ],
+        "occupancy": [
+          0.7865786578657866,
+          0.9052734375
+        ],
+        "centerOffset": [
+          7.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          105,
+          49,
+          819,
+          973
+        ],
+        "margins": [
+          105,
+          49,
+          90,
+          51
+        ],
+        "occupancy": [
+          0.7854785478547854,
+          0.90234375
+        ],
+        "centerOffset": [
+          7.5,
+          -1.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 464,
+    "outsideLargest": 2627,
+    "enclosedTransparent": 2021,
+    "faint": 8467,
+    "possibleMatte": 5322
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3231,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:28:55.024963+00:00"
+}

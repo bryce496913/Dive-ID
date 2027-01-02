@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "assetID": "illus:334e1410-c5d3-5009-8e5d-6185920ba48b:adult:dorsal",
+    "scientificName": "Pastinachus sephen",
+    "commonName": "Cowtail stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/native.png",
+    "nativeSHA256": "46bbcd53a0f39124cb03ed883f1101806ccf8e84f78dd5dfdf44dcba7c44cbe0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Short tail. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/generation.json",
+    "generationSHA256": "80b4a70fb1ca1e7bb6037a2918d3a4eee8622770854dc6a567a9262f3f458136",
+    "origin": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/generation.json",
+    "originSHA256": "80b4a70fb1ca1e7bb6037a2918d3a4eee8622770854dc6a567a9262f3f458136"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "8afad5ba485486f2d82d619c73b32badfad79f0de87a97d86c4b896e79b031c7",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1056,
+      1440
+    ],
+    "pad": 70
+  },
+  "width": 784,
+  "height": 1024,
+  "path": "display/334e1410-c5d3-5009-8e5d-6185920ba48b-illus-adult-dorsal-r1.webp",
+  "bytes": 97830,
+  "format": "webp",
+  "sha256": "0a55dd753be524ff975431215621f9a911e8e32a08a8a2d3e839d53f6a108e79",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          45,
+          738,
+          978
+        ],
+        "margins": [
+          46,
+          45,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.8826530612244898,
+          0.9111328125
+        ],
+        "centerOffset": [
+          0.0,
+          -0.5
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          87,
+          47,
+          716,
+          976
+        ],
+        "margins": [
+          87,
+          47,
+          68,
+          48
+        ],
+        "occupancy": [
+          0.8022959183673469,
+          0.9072265625
+        ],
+        "centerOffset": [
+          9.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          88,
+          48,
+          716,
+          975
+        ],
+        "margins": [
+          88,
+          48,
+          68,
+          49
+        ],
+        "occupancy": [
+          0.8010204081632653,
+          0.9052734375
+        ],
+        "centerOffset": [
+          10.0,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 91,
+    "outsideLargest": 285,
+    "enclosedTransparent": 1820,
+    "faint": 4506,
+    "possibleMatte": 2219
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.4419,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:30:21.457355+00:00"
+}

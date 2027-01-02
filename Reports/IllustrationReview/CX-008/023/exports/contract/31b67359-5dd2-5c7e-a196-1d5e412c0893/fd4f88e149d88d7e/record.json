@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+    "assetID": "illus:31b67359-5dd2-5c7e-a196-1d5e412c0893:adult:dorsal",
+    "scientificName": "Hypanus americanus",
+    "commonName": "Southern stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/native.png",
+    "nativeSHA256": "b8a8f375b23e08a85b483e21e2623974a5dd215a3ca489521a0bf3f4f901e149",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Short tail. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/generation.json",
+    "generationSHA256": "aee8a13adc65b416ca3392929254a9884fa26f8763e17c08a826e3060275d44c",
+    "origin": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/generation.json",
+    "originSHA256": "aee8a13adc65b416ca3392929254a9884fa26f8763e17c08a826e3060275d44c"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "fd4f88e149d88d7e88f0d0f7f4aa9c451ad9fe324bc098b3e12b9e24ae67b6b1",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1153,
+      1333
+    ],
+    "pad": 65
+  },
+  "width": 227,
+  "height": 256,
+  "path": "thumbnails/31b67359-5dd2-5c7e-a196-1d5e412c0893-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 8930,
+  "format": "webp",
+  "sha256": "99db9abbf481bfdcd37f8477838e5f279a82bf86bf6b1c304fe5b0c9c304972d",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          23,
+          10,
+          207,
+          246
+        ],
+        "margins": [
+          23,
+          10,
+          20,
+          10
+        ],
+        "occupancy": [
+          0.8105726872246696,
+          0.921875
+        ],
+        "centerOffset": [
+          1.5,
+          0.0
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          26,
+          12,
+          205,
+          244
+        ],
+        "margins": [
+          26,
+          12,
+          22,
+          12
+        ],
+        "occupancy": [
+          0.788546255506608,
+          0.90625
+        ],
+        "centerOffset": [
+          2.0,
+          0.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          26,
+          12,
+          204,
+          233
+        ],
+        "margins": [
+          26,
+          12,
+          23,
+          23
+        ],
+        "occupancy": [
+          0.7841409691629956,
+          0.86328125
+        ],
+        "centerOffset": [
+          1.5,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 27,
+    "outsideLargest": 110,
+    "enclosedTransparent": 399,
+    "faint": 766,
+    "possibleMatte": 212
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.2979,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:28:55.071618+00:00"
+}

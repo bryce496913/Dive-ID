@@ -1,0 +1,107 @@
+{
+  "speciesId": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:1247",
+    "inaturalist:photo:503962108"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nMatte denticle texture where supported. Broad light follows cartilage and body volume. No bony fish scales.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nHypanus americanus (Southern stingray), 31b67359-5dd2-5c7e-a196-1d5e412c0893. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated ray of the family Dasyatidae (stingrays), recorded from the Atlantic Ocean. Reaches about 200 cm disc width. Recorded at depths of 0–53 m.\n\nG — Biology\nAdult. Southern stingray from directly above. Broad angular diamond disc wider than long, pointed short snout, distinct lateral corners, swept rounded posterior margins. Plain dark olive grey-brown back, paired small eyes and spiracles. Very long thin whip tail longer than disc with subtle lower fold. Show entire tail to fine tip. No spots. \nCompare against trace disc edge and spot map. Prevent short tail and added stings. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\ndorsal, dorsal, head up, disc relaxed. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\nRevision 2. Use tall portrait format. Disc occupies only upper 38 percent of canvas. Long thin blackish whip tail extends through lower 58 percent with a slight natural curve, at least 1.5 times disc length. Full tail tip inside margin.\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "f68e65068a3ba497cd903f2c029c15d353b35bcdf82f8e46805973af21e53801",
+  "appearanceSHA256": "3055cfca979977e4f11cac2fc6652002879a47b66a9cf564a13d359a2338f525",
+  "identitySHA256": "f2dbd304d3c5023024c9448f8d7c1a1d7177132685ca74d7e8668a223a804b0a",
+  "promptSHA256": "fc7e33704787875d8df61d8bf9f1b0ff77c44450b7897c2e57cceb85f8d7495c",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "missing_markings: No marking is recorded.",
+    "low_confidence_transcription: The import could not read every source statement about: behaviors. Some may be missing here.",
+    "recorded_variation: Recorded forms: Juvenile: brown."
+  ],
+  "group": "ray",
+  "variant": "adult",
+  "view": "dorsal",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 2,
+  "study": {
+    "group": "ray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/50020f47-9605-5ed9-bb79-7a2e43db22b9-illus-adult-dorsal-r1.webp",
+      "sha256": "8d623a5410d950c1e32fbca4a5d8e187959fb2462c1b7f2a857c1abc18e3c50d",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "ray"
+    },
+    "speciesId": "31b67359-5dd2-5c7e-a196-1d5e412c0893",
+    "scientificName": "Hypanus americanus",
+    "commonName": "Southern stingray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:1247",
+      "inaturalist:photo:503962108"
+    ],
+    "priorHold": "Wing folded alongside rock hides full disc outline. inaturalist:photo:503962108",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:888",
+        "lineSHA256": "baea996fa7081c6ed5d3b521dd869859d46cd715153f4f18402f2b644ee35bf2"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:1247",
+        "lineSHA256": "500642f6a071348ea0b5badd916375cd6a25b651b05db52424aaa01bd2efbb14"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Southern stingray",
+        "lineSHA256": "db0d81026035563678925df12edffbea60d2c0e0d8851b6ff20e70df5455238d"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:503962108",
+        "lineSHA256": "1862702c27f4d076d1c952e4248146b53cdec19e5a2f9d98299836a1179cd882"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Amerikanischer Stechrochen, fr:Dasyatis americana, es:Hypanus americanus, it:Dasyatis americana",
+        "lineSHA256": "8b522474f4d476345a3a039e85bfab2e22351f5aa2f2f7d90874d4f6fc62049c"
+      }
+    ],
+    "diagnostics": "Adult. Southern stingray from directly above. Broad angular diamond disc wider than long, pointed short snout, distinct lateral corners, swept rounded posterior margins. Plain dark olive grey-brown back, paired small eyes and spiracles. Very long thin whip tail longer than disc with subtle lower fold. Show entire tail to fine tip. No spots. ",
+    "reviewEvidence": "Archive shows dark folded wing and pointed corner. Southern stingray article explicitly resolves diamond disc, fan fins and grey back. FishBase 1247 supports dark olive brown and tail fold.",
+    "correction": "Revision 2. Use tall portrait format. Disc occupies only upper 38 percent of canvas. Long thin blackish whip tail extends through lower 58 percent with a slight natural curve, at least 1.5 times disc length. Full tail tip inside margin."
+  },
+  "photo": "archive/legacy-species-images/Images/31b67359-5dd2-5c7e-a196-1d5e412c0893-inat-503962108.jpg",
+  "photoSHA256": "7644cc5229d3d815dc3ee531d0b2bdebe89274a2e4743090baf2f798265d8ba9",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/023/31b67359-5dd2-5c7e-a196-1d5e412c0893/r2/native.png",
+    "sha256": "ef3ce8132419317794cd4ad4c301f3afa75e795b1a0b460d9a3f0d48e0682ad0"
+  }
+}

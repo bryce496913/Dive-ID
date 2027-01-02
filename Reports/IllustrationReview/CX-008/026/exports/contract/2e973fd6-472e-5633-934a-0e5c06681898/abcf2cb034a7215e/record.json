@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "2e973fd6-472e-5633-934a-0e5c06681898",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2e973fd6-472e-5633-934a-0e5c06681898",
+    "assetID": "illus:2e973fd6-472e-5633-934a-0e5c06681898:adult:lateral",
+    "scientificName": "Gymnothorax fimbriatus",
+    "commonName": "Fimbriate moray",
+    "master": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/native.png",
+    "nativeSHA256": "5bd0f9d8547715e017ef0d376c30e4f8d0593c26a8a9429d45be2f8ab2723136",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Check dorsal height, spot scale and muzzle."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/generation.json",
+    "generationSHA256": "60d46abc7508cce88f87cc2b8458f65ac8cba51961e1b0d2bd0c02711515d6c1",
+    "origin": "Reports/IllustrationReview/CX-008/026/2e973fd6-472e-5633-934a-0e5c06681898/generation.json",
+    "originSHA256": "60d46abc7508cce88f87cc2b8458f65ac8cba51961e1b0d2bd0c02711515d6c1"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "abcf2cb034a7215e8db0a107adee77a35c47d45ebe5a659ac141695b02adec8a",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      55,
+      9,
+      2114,
+      650
+    ],
+    "pad": 102
+  },
+  "width": 256,
+  "height": 96,
+  "path": "thumbnails/2e973fd6-472e-5633-934a-0e5c06681898-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 8544,
+  "format": "webp",
+  "sha256": "48a8ac12c0528505932f3e23185449fa16b1dea3e420ef15497b70aaec4f8f05",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          10,
+          21,
+          247,
+          78
+        ],
+        "margins": [
+          10,
+          21,
+          9,
+          18
+        ],
+        "occupancy": [
+          0.92578125,
+          0.59375
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          12,
+          23,
+          245,
+          76
+        ],
+        "margins": [
+          12,
+          23,
+          11,
+          20
+        ],
+        "occupancy": [
+          0.91015625,
+          0.5520833333333334
+        ],
+        "centerOffset": [
+          0.5,
+          1.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          12,
+          24,
+          244,
+          75
+        ],
+        "margins": [
+          12,
+          24,
+          12,
+          21
+        ],
+        "occupancy": [
+          0.90625,
+          0.53125
+        ],
+        "centerOffset": [
+          0.0,
+          1.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 4,
+    "outsideLargest": 8,
+    "enclosedTransparent": 374,
+    "faint": 517,
+    "possibleMatte": 88
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.7755,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:36:59.439814+00:00"
+}

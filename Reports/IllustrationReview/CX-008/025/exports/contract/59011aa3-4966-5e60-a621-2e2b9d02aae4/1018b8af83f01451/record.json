@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 2,
+    "id": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+    "assetID": "illus:59011aa3-4966-5e60-a621-2e2b9d02aae4:adult:lateral",
+    "scientificName": "Echidna nebulosa",
+    "commonName": "Starry moray",
+    "master": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/r2/native.png",
+    "nativeSHA256": "e9d25a5e1effefb281e842bbfa3bd15422aace8cda27ec986c373edf07014ca9",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Jaws closed. Verify nostril, gill visibility and patch spacing."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/r2/generation.json",
+    "generationSHA256": "fab48565208e08cd1da146ede77a98ba36033a819afea6b3808bda974096f61b",
+    "origin": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/r2/generation.json",
+    "originSHA256": "fab48565208e08cd1da146ede77a98ba36033a819afea6b3808bda974096f61b"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "1018b8af83f014515a0c82b80d8b7286bdb1d1edfe0253894a0246a7191179e8",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      37,
+      8,
+      2150,
+      724
+    ],
+    "pad": 104
+  },
+  "width": 1024,
+  "height": 408,
+  "path": "display/59011aa3-4966-5e60-a621-2e2b9d02aae4-illus-adult-lateral-r2.webp",
+  "bytes": 76078,
+  "format": "webp",
+  "sha256": "3c9df96a18dd368d23178e00251652c3f1a1d7bf21301912c720db7bda72bff2",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          45,
+          46,
+          975,
+          354
+        ],
+        "margins": [
+          45,
+          46,
+          49,
+          54
+        ],
+        "occupancy": [
+          0.908203125,
+          0.7549019607843137
+        ],
+        "centerOffset": [
+          -2.0,
+          -4.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          48,
+          107,
+          970,
+          289
+        ],
+        "margins": [
+          48,
+          107,
+          54,
+          119
+        ],
+        "occupancy": [
+          0.900390625,
+          0.44607843137254904
+        ],
+        "centerOffset": [
+          -3.0,
+          -6.0
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          48,
+          108,
+          969,
+          289
+        ],
+        "margins": [
+          48,
+          108,
+          55,
+          119
+        ],
+        "occupancy": [
+          0.8994140625,
+          0.44362745098039214
+        ],
+        "centerOffset": [
+          -3.5,
+          -5.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 145,
+    "outsideLargest": 553,
+    "enclosedTransparent": 1612,
+    "faint": 3422,
+    "possibleMatte": 1153
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.6318,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:32:37.858415+00:00"
+}

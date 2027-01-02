@@ -1,0 +1,175 @@
+{
+  "source": {
+    "speciesId": "2c49ef02-307a-541c-ab04-053de6289f22",
+    "variant": "adult",
+    "group": "moray",
+    "view": "lateral",
+    "revision": 1,
+    "id": "2c49ef02-307a-541c-ab04-053de6289f22",
+    "assetID": "illus:2c49ef02-307a-541c-ab04-053de6289f22:adult:lateral",
+    "scientificName": "Gymnothorax miliaris",
+    "commonName": "Goldentail moray",
+    "master": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/native.png",
+    "nativeSHA256": "b11ea14ed96a62b9315de48aec2072399dd21e39744da4d6f8159d8279e103ed",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify density and yellow boundary."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/generation.json",
+    "generationSHA256": "aa680ab759c2ae5d772c59f5a8e16531be9fa6aa0f844c08d8487519a0b19d4a",
+    "origin": "Reports/IllustrationReview/CX-008/026/2c49ef02-307a-541c-ab04-053de6289f22/generation.json",
+    "originSHA256": "aa680ab759c2ae5d772c59f5a8e16531be9fa6aa0f844c08d8487519a0b19d4a"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "cebcc7f752a45587d0e890d47431480d115e0929e2b2f7e9626e83192b49888e",
+  "rendition": "display",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2172,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 1024,
+  "height": 403,
+  "path": "display/2c49ef02-307a-541c-ab04-053de6289f22-illus-adult-lateral-r1.webp",
+  "bytes": 79334,
+  "format": "webp",
+  "sha256": "1778e18e4c47007fab57a758136feea2d9c3d4ea4041fae77d31cb99e40e65c6",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          46,
+          46,
+          978,
+          357
+        ],
+        "margins": [
+          46,
+          46,
+          46,
+          46
+        ],
+        "occupancy": [
+          0.91015625,
+          0.771712158808933
+        ],
+        "centerOffset": [
+          0.0,
+          0.0
+        ],
+        "safe": true
+      },
+      "8": {
+        "bounds": [
+          79,
+          107,
+          948,
+          289
+        ],
+        "margins": [
+          79,
+          107,
+          76,
+          114
+        ],
+        "occupancy": [
+          0.8486328125,
+          0.45161290322580644
+        ],
+        "centerOffset": [
+          1.5,
+          -3.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          79,
+          108,
+          947,
+          289
+        ],
+        "margins": [
+          79,
+          108,
+          77,
+          114
+        ],
+        "occupancy": [
+          0.84765625,
+          0.4491315136476427
+        ],
+        "centerOffset": [
+          1.0,
+          -3.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 712,
+    "outsideLargest": 6828,
+    "enclosedTransparent": 1882,
+    "faint": 13239,
+    "possibleMatte": 10759
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 3.0697,
+  "issues": [],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:37:01.063057+00:00"
+}

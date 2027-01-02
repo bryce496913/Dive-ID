@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "variant": "adult",
+    "group": "ray",
+    "view": "dorsal",
+    "revision": 1,
+    "id": "334e1410-c5d3-5009-8e5d-6185920ba48b",
+    "assetID": "illus:334e1410-c5d3-5009-8e5d-6185920ba48b:adult:dorsal",
+    "scientificName": "Pastinachus sephen",
+    "commonName": "Cowtail stingray",
+    "master": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/native.png",
+    "nativeSHA256": "46bbcd53a0f39124cb03ed883f1101806ccf8e84f78dd5dfdf44dcba7c44cbe0",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Short tail. Supersede with revision two."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/generation.json",
+    "generationSHA256": "80b4a70fb1ca1e7bb6037a2918d3a4eee8622770854dc6a567a9262f3f458136",
+    "origin": "Reports/IllustrationReview/CX-008/023/334e1410-c5d3-5009-8e5d-6185920ba48b/generation.json",
+    "originSHA256": "80b4a70fb1ca1e7bb6037a2918d3a4eee8622770854dc6a567a9262f3f458136"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "35f2a2181ecf6e36f90ac8b1eab901a539d9d96d9c503d1bff0330874c9563d4",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      17,
+      1056,
+      1440
+    ],
+    "pad": 70
+  },
+  "width": 196,
+  "height": 256,
+  "path": "thumbnails/334e1410-c5d3-5009-8e5d-6185920ba48b-illus-adult-dorsal-r1-thumb.webp",
+  "bytes": 8808,
+  "format": "webp",
+  "sha256": "919ad854c3c744be6c22a7a0e43125b2afc465ae2a824df0abff11326d3b6c95",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          19,
+          9,
+          182,
+          246
+        ],
+        "margins": [
+          19,
+          9,
+          14,
+          10
+        ],
+        "occupancy": [
+          0.8316326530612245,
+          0.92578125
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          11,
+          180,
+          244
+        ],
+        "margins": [
+          21,
+          11,
+          16,
+          12
+        ],
+        "occupancy": [
+          0.8112244897959183,
+          0.91015625
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          22,
+          12,
+          179,
+          243
+        ],
+        "margins": [
+          22,
+          12,
+          17,
+          13
+        ],
+        "occupancy": [
+          0.8010204081632653,
+          0.90234375
+        ],
+        "centerOffset": [
+          2.5,
+          -0.5
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 6,
+    "outsideLargest": 11,
+    "enclosedTransparent": 451,
+    "faint": 716,
+    "possibleMatte": 192
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 1.3082,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T10:30:21.506354+00:00"
+}

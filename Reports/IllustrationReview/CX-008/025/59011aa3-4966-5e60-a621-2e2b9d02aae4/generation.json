@@ -1,0 +1,102 @@
+{
+  "speciesId": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:5388",
+    "inaturalist:photo:594820523"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nRespect bare or finely scaled skin. Broad subdued reflections, no stamped scales or invented bumps.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nEchidna nebulosa (Starry moray), 59011aa3-4966-5e60-a621-2e2b9d02aae4. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A reef-associated eel of the family Muraenidae (moray eels), recorded from the Atlantic, Indian and Pacific Oceans. Reaches about 100 cm total length. Recorded at depths of 0–48 m.\n\nG — Biology\nAdult. Snowflake moray, white blunt snout, yellow iris, creamy white body with irregular branching black star-like patches along flank, finer black and yellow flecks, spots extending onto continuous low fin. No paired fins. Long sinuous body. compressed. serpentine. truncate. terminal mouth\nCompare against trace dorsal start and jaw. Prevent added paired fins and tight coils. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nelongated, lateral, left, extended shallow S. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "a6990e0b47897d4cdf17b459ee5a6a6561d84711c9cd9720456f288920f5a8c0",
+  "appearanceSHA256": "bba8efcfd401f00752e47e2c61365fe047125a4d607ab840003ac8a6bef0ad59",
+  "identitySHA256": "bc52b3a135484c89c47013c0abafb8856e60120e2dd94bc4c22f148483eee971",
+  "promptSHA256": "edd42dfab1566e0ce2189e86a3c1f89ff33e98850d79f4294b8931330ce52dd0",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [],
+  "group": "moray",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "moray",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/25a26fc7-490a-544c-ac44-eb7aed59a32a-illus-adult-lateral-r1.webp",
+      "sha256": "a76fafa81e1dff1a53ffa93df971b0632772bb8f865bcd839d3b421a5afe63a3",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "moray"
+    },
+    "speciesId": "59011aa3-4966-5e60-a621-2e2b9d02aae4",
+    "scientificName": "Echidna nebulosa",
+    "commonName": "Starry moray",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:5388",
+      "inaturalist:photo:594820523"
+    ],
+    "priorHold": "Mixed species heads in crevice. Need star pattern along flank. inaturalist:photo:594820523",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/KeyObservations.jsonl",
+        "source": "FishBase:Keys:128",
+        "lineSHA256": "0b135588b09db71f2f73599d8b26a8ce333a8686b64eccfcf13d34581ec175fe"
+      },
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:5388",
+        "lineSHA256": "5f107f03adcf9c34beab2e111147554d4e768dd7b9ead1c18c97ca4f4a5e46af"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Snowflake moray",
+        "lineSHA256": "dfe1ae5d1f09fea93997c708ef120c0429d6017936e4c35e3e5a1d065b20ba0f"
+      },
+      {
+        "file": "Data/Identification/Enrichment/PhotoObservations.jsonl",
+        "source": "iNaturalist:photo:594820523",
+        "lineSHA256": "d59d1098f44b04be90e1036f596e7063b5192d82f80f02e431cc811bbeaa466b"
+      },
+      {
+        "file": "Data/Identification/Enrichment/TranslatedObservations.jsonl",
+        "source": "Wikipedia:de:Sternfleckenmuräne, fr:Murène étoilée, es:Echidna nebulosa, it:Echidna nebulosa",
+        "lineSHA256": "ac53638c86f46554bd72c6c20279ac45a59c111eb2df19d3eff2aa18c08f42bc"
+      }
+    ],
+    "diagnostics": "Adult. Snowflake moray, white blunt snout, yellow iris, creamy white body with irregular branching black star-like patches along flank, finer black and yellow flecks, spots extending onto continuous low fin. No paired fins. Long sinuous body. compressed. serpentine. truncate. terminal mouth",
+    "reviewEvidence": "Mixed archive shows speckled pale snout at right. Rely on FishBase 5388 for white ground, black patches and yellow eye, key 128 for patch pattern and translated records for yellow and black spots."
+  },
+  "photo": "archive/legacy-species-images/Images/59011aa3-4966-5e60-a621-2e2b9d02aae4-inat-594820523.jpg",
+  "photoSHA256": "da5a96b5d1cfc1e3faecf92da0255a0a640cb74b29125258c6fe62693812e7f3",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/025/59011aa3-4966-5e60-a621-2e2b9d02aae4/native.png",
+    "sha256": "b3824fb23549f3d6498b8edcf625aa0c929e6be17854ca7d03f34c24d877573e"
+  }
+}
