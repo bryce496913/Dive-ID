@@ -1,0 +1,177 @@
+{
+  "source": {
+    "speciesId": "3825230c-cde9-51c2-9748-f9a513d8abca",
+    "variant": "adult",
+    "group": "benthic",
+    "view": "lateral",
+    "revision": 1,
+    "id": "3825230c-cde9-51c2-9748-f9a513d8abca",
+    "assetID": "illus:3825230c-cde9-51c2-9748-f9a513d8abca:adult:lateral",
+    "scientificName": "Elacatinus colini",
+    "commonName": "Belize sponge goby",
+    "master": "Reports/IllustrationReview/CX-008/066/3825230c-cde9-51c2-9748-f9a513d8abca/native.png",
+    "nativeSHA256": "62504e5ce7a032692657b07a684ce4a582c7c0036441cac860328f6e660df73f",
+    "style": "marine-naturalist-1.0",
+    "review": [
+      "Verify dorsal white line length, fin sizes and lateral stripe width."
+    ],
+    "generation": "Reports/IllustrationReview/CX-008/066/3825230c-cde9-51c2-9748-f9a513d8abca/generation.json",
+    "generationSHA256": "3ade859b67014f34d30cc3e7a1f0bd97f9686b2dbd72f9775ac5c63f132ca440",
+    "origin": "Reports/IllustrationReview/CX-008/066/3825230c-cde9-51c2-9748-f9a513d8abca/generation.json",
+    "originSHA256": "3ade859b67014f34d30cc3e7a1f0bd97f9686b2dbd72f9775ac5c63f132ca440"
+  },
+  "parameters": {
+    "id": "cx006",
+    "version": 1,
+    "contract": "1.0",
+    "source": "PNG",
+    "mode": "RGBA",
+    "output": "WEBP",
+    "minimumNative": 2048,
+    "colour": "sRGB",
+    "alpha": [
+      1,
+      8,
+      128
+    ],
+    "margin": [
+      0.03,
+      0.06
+    ],
+    "filter": "LANCZOS",
+    "method": 4,
+    "exceptions": [],
+    "renditions": {
+      "display": {
+        "edge": 1024,
+        "minShort": 256,
+        "target": 100000,
+        "limit": 300000
+      },
+      "thumbnail": {
+        "edge": 256,
+        "minShort": 64,
+        "target": 14000,
+        "limit": 40000
+      },
+      "medium": {
+        "edge": 512,
+        "minShort": 128,
+        "experimental": true
+      }
+    },
+    "profile": "contract",
+    "settings": {
+      "pad": 0.045,
+      "quality": 90
+    },
+    "engine": "cx006.1",
+    "pillow": "13.0.0",
+    "webp": "1.6.0"
+  },
+  "processingID": "7f5cef92c5d3c60f8a5d458e71ae90045151a9d0bd75afab75540de0f20c1f59",
+  "rendition": "thumbnail",
+  "framing": {
+    "sourceBox": [
+      0,
+      0,
+      2164,
+      724
+    ],
+    "pad": 107
+  },
+  "width": 256,
+  "height": 101,
+  "path": "thumbnails/3825230c-cde9-51c2-9748-f9a513d8abca-illus-adult-lateral-r1-thumb.webp",
+  "bytes": 9302,
+  "format": "webp",
+  "sha256": "6a9a5a9241d055542aeb2d88dcadbc9361f4dc20c8d8727b079805fbd5ce3074",
+  "alpha": {
+    "bounds": {
+      "1": {
+        "bounds": [
+          16,
+          11,
+          241,
+          87
+        ],
+        "margins": [
+          16,
+          11,
+          15,
+          14
+        ],
+        "occupancy": [
+          0.87890625,
+          0.7524752475247525
+        ],
+        "centerOffset": [
+          0.5,
+          -1.5
+        ],
+        "safe": false
+      },
+      "8": {
+        "bounds": [
+          21,
+          16,
+          237,
+          84
+        ],
+        "margins": [
+          21,
+          16,
+          19,
+          17
+        ],
+        "occupancy": [
+          0.84375,
+          0.6732673267326733
+        ],
+        "centerOffset": [
+          1.0,
+          -0.5
+        ],
+        "safe": false
+      },
+      "128": {
+        "bounds": [
+          21,
+          17,
+          236,
+          84
+        ],
+        "margins": [
+          21,
+          17,
+          20,
+          17
+        ],
+        "occupancy": [
+          0.83984375,
+          0.6633663366336634
+        ],
+        "centerOffset": [
+          0.5,
+          0.0
+        ],
+        "safe": false
+      }
+    },
+    "edgePixels": 0,
+    "opaqueEdge": 0,
+    "components": 23,
+    "outsideLargest": 53,
+    "enclosedTransparent": 374,
+    "faint": 608,
+    "possibleMatte": 228
+  },
+  "alphaPreservedByCodec": true,
+  "neutralRGB_RMSE": 2.0952,
+  "issues": [
+    "strict margins"
+  ],
+  "approval": null,
+  "productionEligible": false,
+  "createdUTC": "2027-01-02T03:04:29.539323+00:00"
+}

@@ -415,3 +415,7 @@ Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shap
 ## CX-008 · 062,063 follow-up
 
 904/4798 generated. Sheets inspected, 42 tests and Debug passed. Check rockskipper pelvic fins and shrimp goby mask. Next 064 Amblygobius sphynx.
+
+## CX-008 · 064,066 follow-up
+
+906/4798 generated. Sheets inspected, 42 tests and Debug passed. Sphinx goby r2 and Belize sponge goby. Check spots and stripe extent. 065 held. Next 067 Exyrias akihito.
