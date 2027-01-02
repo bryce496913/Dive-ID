@@ -1,0 +1,89 @@
+{
+  "speciesId": "81726cb1-ab40-5956-a8e5-57610a18d5f8",
+  "references": [
+    {
+      "role": "collection finish only",
+      "path": "Data/SpeciesIllustrations/Styles/marine-naturalist-1.0/r1/master-reference.png",
+      "sha256": "81b30f00be504997beee0f7e642a3a8c4ff602622c6d1754ce46630ea5769b54"
+    },
+    {
+      "role": "group presentation only",
+      "path": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73"
+    }
+  ],
+  "evidence": [
+    "FishBase:SpecCode:59663",
+    "inaturalist:photo:344673434"
+  ],
+  "prompt": "A — Collection identity\nCreate one original Dive-ID Hybrid marine field-guide illustration, marine-naturalist-1.0. Use the same rendering language across body plans.\n\nB — References\nImage 1: collection finish only Image 2: group presentation only Target evidence is supplied as text only. Never copy reference biology.\nCarry over only how the master handles form, boundaries, light and surface detail. Independent verified target anatomy always wins. Do not copy subject, pose, pigmentation, pattern, scales, eyes, mouth, tail or fin layout from the style image.\n\nC — Technique\nB primary: convincing sculptural natural history painting with restrained directional brushwork. A: quiet hand-painted detail that fades across softer planes.\nC: organic pigment variation, lifelike eyes and delicate transmission in thin membranes. D: precise clean silhouette and readable colour masses at 64 pixels. No outline, glow or matte.\nPlace the sharpest local detail at diagnostic structures. Model each eye in its actual position and relative size. Avoid manufactured catchlights or expression.\n\nD — Light\nDiffuse neutral daylight from upper left, gently darker lower planes, modest contrast and small natural eye reflection.\nKeep shading inside the subject. Preserve detail within black and white pigment. Match observed hues without global saturation, tinted water or dramatic rim effects.\n\nE — Material\nUse fine directional scales only where documented. Preserve natural reflectance and individual pigment boundaries. Thick fin supports stay opaque, thin membranes transmit light.\nRender only documented tissues. Separate rigid support, soft tissue and translucent membranes by value, surface texture and transmission. Keep fine structures continuous. No generic texture stamp.\n\nF — Identity\nPraealticus margaritatus (Pearly rockskipper), 81726cb1-ab40-5956-a8e5-57610a18d5f8. Draw only this form: adult.\nCatalogue context only, never draw a habitat: A coastal open-water fish of the family Blenniidae (combtooth blennies), recorded from the Pacific Ocean. Reaches about 7.3 cm standard length.\n\nG — Biology\nAdult. Slender elongated olive brown rockskipper with blunt head, large high eye, mottled darker saddles and scattered tiny pearly blue-white spots on sides. Long low brown dorsal with dark spotting. Broad brown pectoral, short black pelvic fins under throat, brown anal and truncate brown tail. elongated. truncate. Dorsal fin: 12–13 spines, 17–19 soft rays. Anal fin: 2 spines, 18–21 soft rays. Black pelvic fins\nCompare against verify pelvic fusion and dorsal divisions. Prevent invented sucker and unverified cirri. Evidence overrides generic group defaults. Do not infer missing identification features.\n\nH — Presentation\nlandscape, lateral, left, natural rest. Whole animal, natural posture, no clipping or stretching. Center visible bounds with 3–6% of the long edge clear on all sides. Preserve the outermost ray, streamer, antenna, tentacle or ceras.\n\nI — Exclusions\nNo extra or missing anatomy, borrowed markings, mirrored asymmetry, scenery, bubbles, cast shadows, borders, labels, lettering, watermarks or baked background. Never add orange pigment, three white bars, a rounded fan tail or paired fish fins unless independently supported for this target.\n\n\nJ — Output\nReturn one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.\n",
+  "versions": {
+    "styleVersion": "marine-naturalist-1.0",
+    "referenceRevision": 1,
+    "promptVersion": "cx004.1",
+    "processingVersion": "cc002-review.1",
+    "anatomicalVersion": "groups-v1+materials-v1"
+  },
+  "researchRevision": "cx008.2",
+  "researchDigest": "05925877e0a382de67eabbd349b8a6a10465e5e38154eb61dc740263e3035a36",
+  "appearanceSHA256": "93e24d5d64e98d3f14af4f53c7a327363c4b2061e39982e5a29ef04959439792",
+  "identitySHA256": "0250bd2e2558981ac9e4f49c5ec31bb93c5937e683897d0baf86f73781270ef7",
+  "promptSHA256": "679f25d23c8eee6e7a62cd127dda879433e0a9a01881c382692a387c93b4647a",
+  "output": "Return one transparent lossless 8-bit sRGB PNG at maximum native resolution, at least 2048 px long edge. Preserve alpha. Later export WebP at 1024 px (short side at least 256, maximum 300000 bytes) and proportional 256 px (maximum 40000 bytes). Never draw a sheet.",
+  "readiness": "STUDY_ONLY",
+  "approval": null,
+  "blockers": [],
+  "warnings": [
+    "recorded_variation: Recorded forms: Male: spots. Female: brown."
+  ],
+  "group": "benthic",
+  "variant": "adult",
+  "view": "lateral",
+  "limitations": "Single observation. Confirm maturity, sex, geographic colour variation, markings and fin counts. Lighting and viewing angle affect subtle markings.",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "seed": null,
+  "model": null,
+  "revision": 1,
+  "study": {
+    "group": "benthic",
+    "variant": "adult",
+    "groupReference": {
+      "source": "Reports/IllustrationReview/CX-005/display/057a4730-aac2-5a14-8aac-5ac8b76e32a3-illus-adult_male-lateral-r1.webp",
+      "sha256": "fefdf2eb75372a832c8d2338053da3e76ce9742e433ef730abe03d349df01a73",
+      "kind": "illustration",
+      "rightsEvidence": "CX-008 direction",
+      "decision": "D-CX-05",
+      "group": "benthic"
+    },
+    "speciesId": "81726cb1-ab40-5956-a8e5-57610a18d5f8",
+    "scientificName": "Praealticus margaritatus",
+    "commonName": "Pearly rockskipper",
+    "researchRevision": "cx008.2",
+    "evidence": [
+      "FishBase:SpecCode:59663",
+      "inaturalist:photo:344673434"
+    ],
+    "priorHold": "Strong overhead curvature hides black pelvic fins and lateral spot boundaries. inaturalist:photo:344673434",
+    "supplementalRecords": [
+      {
+        "file": "Data/Identification/Enrichment/SourceObservations.jsonl",
+        "source": "FishBase:SpecCode:59663",
+        "lineSHA256": "69be1fc952069767e7c6d3bbbfef41555b7620f087e2d3a68fb2e90c2bfd6379"
+      },
+      {
+        "file": "Data/Identification/Enrichment/ArticleObservations.jsonl",
+        "source": "Wikipedia:Praealticus margaritatus",
+        "lineSHA256": "2346612420308452d99ee579a4f03470bebd06bbff57b85e23c14a17a995db02"
+      }
+    ],
+    "diagnostics": "Adult. Slender elongated olive brown rockskipper with blunt head, large high eye, mottled darker saddles and scattered tiny pearly blue-white spots on sides. Long low brown dorsal with dark spotting. Broad brown pectoral, short black pelvic fins under throat, brown anal and truncate brown tail. elongated. truncate. Dorsal fin: 12–13 spines, 17–19 soft rays. Anal fin: 2 spines, 18–21 soft rays. Black pelvic fins",
+    "reviewEvidence": "Archive 344673434 confirms pale flank dots and mottled olive colour. FishBase 59663 confirms black pelvics, blue spots and brown fins obscured by curvature. Review spot density and pelvic position."
+  },
+  "photo": "archive/legacy-species-images/Images/81726cb1-ab40-5956-a8e5-57610a18d5f8-inat-344673434.jpg",
+  "photoSHA256": "ff9819518b77a359c2eabcab40027a7ce1b0655da2fc6aa511247ef310e3e5ec",
+  "native": {
+    "path": "Reports/IllustrationReview/CX-008/062/81726cb1-ab40-5956-a8e5-57610a18d5f8/native.png",
+    "sha256": "7a5fb8670aba50b3246abda7910a332f17fffeb38edf7a5a5f747eb53ddb73b2"
+  }
+}

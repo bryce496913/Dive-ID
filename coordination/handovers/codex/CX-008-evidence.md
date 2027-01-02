@@ -411,3 +411,7 @@ Sheets, 42 tests and Debug passed. Eight bars restored in r3 and dorsal streamer
 ## CX-008 · 061 follow-up
 
 Sheets, 42 tests and Debug passed. Meiacanthus lineatus added. Check caudal shape and stripe heights. 902 of 4798 generated including 20 pilots, 3896 remaining. Next 062 Plagiotremus goslinei evidence check. Skip if only the head is visible. Keep all unresolved rows held.
+
+## CX-008 · 062,063 follow-up
+
+904/4798 generated. Sheets inspected, 42 tests and Debug passed. Check rockskipper pelvic fins and shrimp goby mask. Next 064 Amblygobius sphynx.
